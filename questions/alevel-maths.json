@@ -272,34 +272,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Prove that $(n+27)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+27)^2$ is even, then $n+27$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+27$ is an integer, it is either even or odd. [M1]\nIf $n+27=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+27=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+27)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+27)^2$ is even but $n+27$ is odd. [M1]\nThen $n+27=2k+1$, so $(n+27)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+27$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2019jun-p1-q10b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2019, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+32)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+32)^2$ is even, then $n+32$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+32$ is an integer, it is either even or odd. [M1]\nIf $n+32=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+32=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+32)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+32)^2$ is even but $n+32$ is odd. [M1]\nThen $n+32=2k+1$, so $(n+32)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+32$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2019jun-p1-q10c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2019, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Prove that $(n+17)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+17)^2$ is even, then $n+17$ is even. (3)",
           "hints": [
             "Split integers into even and odd cases.",
@@ -314,34 +286,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Prove that $(n+22)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+22)^2$ is even, then $n+22$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+22$ is an integer, it is either even or odd. [M1]\nIf $n+22=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+22=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+22)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+22)^2$ is even but $n+22$ is odd. [M1]\nThen $n+22=2k+1$, so $(n+22)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+22$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2020oct-p1-q16b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+27)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+27)^2$ is even, then $n+27$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+27$ is an integer, it is either even or odd. [M1]\nIf $n+27=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+27=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+27)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+27)^2$ is even but $n+27$ is odd. [M1]\nThen $n+27=2k+1$, so $(n+27)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+27$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2020oct-p1-q16c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Prove that $(n+12)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+12)^2$ is even, then $n+12$ is even. (3)",
           "hints": [
             "Split integers into even and odd cases.",
@@ -351,34 +295,6 @@
           "subtopic": "Proof by exhaustion and contradiction",
           "marks": 6,
           "id": "al-2020oct-p2-q16a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+17)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+17)^2$ is even, then $n+17$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+17$ is an integer, it is either even or odd. [M1]\nIf $n+17=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+17=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+17)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+17)^2$ is even but $n+17$ is odd. [M1]\nThen $n+17=2k+1$, so $(n+17)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+17$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2020oct-p2-q16b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+22)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+22)^2$ is even, then $n+22$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+22$ is an integer, it is either even or odd. [M1]\nIf $n+22=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+22=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+22)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+22)^2$ is even but $n+22$ is odd. [M1]\nThen $n+22=2k+1$, so $(n+22)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+22$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2020oct-p2-q16c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q16",
           "year": "",
           "paper": ""
@@ -464,48 +380,6 @@
           "marks": 6,
           "id": "al-2022jun-p1-q07c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q7",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+22)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+22)^2$ is even, then $n+22$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+22$ is an integer, it is either even or odd. [M1]\nIf $n+22=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+22=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+22)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+22)^2$ is even but $n+22$ is odd. [M1]\nThen $n+22=2k+1$, so $(n+22)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+22$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2022jun-p2-q11a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+27)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+27)^2$ is even, then $n+27$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+27$ is an integer, it is either even or odd. [M1]\nIf $n+27=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+27=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+27)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+27)^2$ is even but $n+27$ is odd. [M1]\nThen $n+27=2k+1$, so $(n+27)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+27$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2022jun-p2-q11b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Prove that $(n+32)^2$ is congruent to $0$ or $1$ modulo $4$ for every integer $n$. (3)\n(b) Prove by contradiction that if $(n+32)^2$ is even, then $n+32$ is even. (3)",
-          "hints": [
-            "Split integers into even and odd cases.",
-            "For contradiction, assume the square is even but its base is odd."
-          ],
-          "solution": "(a) Since $n+32$ is an integer, it is either even or odd. [M1]\nIf $n+32=2k$, its square is $4k^2\\equiv0\\pmod4$; if $n+32=2k+1$, its square is $4k^2+4k+1\\equiv1\\pmod4$. [M1]\nHence $(n+32)^2$ is congruent to 0 or 1 modulo 4. [A1]\n(b) Suppose $(n+32)^2$ is even but $n+32$ is odd. [M1]\nThen $n+32=2k+1$, so $(n+32)^2=4k^2+4k+1$, which is odd. [M1]\nThis contradicts the assumption, so $n+32$ must be even. [A1]",
-          "subtopic": "Proof by exhaustion and contradiction",
-          "marks": 6,
-          "id": "al-2022jun-p2-q11c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q11",
           "year": "",
           "paper": ""
         }
@@ -1264,76 +1138,6 @@
           "paper": ""
         },
         {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+11x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=11x$: [M1]\n$1+5.5x-15.125x^2+83.1875x^3+\\cdots$. [A1] [A1]\nValidity requires $|11x|<1$, so $|x|<1/11$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2019jun-p1-q04c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2019, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+11x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=11x$: [M1]\n$1+5.5x-15.125x^2+83.1875x^3+\\cdots$. [A1] [A1]\nValidity requires $|11x|<1$, so $|x|<1/11$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2020oct-p1-q01a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+12x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=12x$: [M1]\n$1+6x-18x^2+108x^3+\\cdots$. [A1] [A1]\nValidity requires $|12x|<1$, so $|x|<1/12$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2020oct-p1-q01b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+13x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=13x$: [M1]\n$1+6.5x-21.125x^2+137.312x^3+\\cdots$. [A1] [A1]\nValidity requires $|13x|<1$, so $|x|<1/13$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2020oct-p1-q01c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Write $x^2-12x+40$ in the form $(x-a)^2+b$. (2)\n(b) Hence solve $x^2-12x+40\\le 8$. (3)",
-          "hints": [
-            "Complete the square first.",
-            "Turn the inequality into a bound on a square."
-          ],
-          "solution": "(a) $x^2-12x+40=(x-6)^2+4$. [M1] [A1]\n(b) $(x-6)^2+4\\le 8$, so $(x-6)^2\\le4$. [M1]\nThus $-2\\le x-6\\le2$ [M1], giving $4\\le x\\le 8$. [A1]",
-          "subtopic": "Completing the square and inequalities",
-          "marks": 5,
-          "id": "al-2020oct-p1-q07a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q7",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Write $x^2-14x+54$ in the form $(x-a)^2+b$. (2)\n(b) Hence solve $x^2-14x+54\\le 9$. (3)",
           "hints": [
             "Complete the square first.",
@@ -1530,34 +1334,6 @@
           "paper": ""
         },
         {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+5x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=5x$: [M1]\n$1+2.5x-3.125x^2+7.8125x^3+\\cdots$. [A1] [A1]\nValidity requires $|5x|<1$, so $|x|<1/5$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2021oct-p1-q09a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+6x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
-          "hints": [
-            "Use the general binomial expansion with exponent 1/2.",
-            "The expansion is valid when the inner variable has modulus less than 1."
-          ],
-          "solution": "Using $(1+u)^{1/2}=1+\\frac12u-\\frac18u^2+\\frac1{16}u^3+\\cdots$. [M1]\nWith $u=6x$: [M1]\n$1+3x-4.5x^2+13.5x^3+\\cdots$. [A1] [A1]\nValidity requires $|6x|<1$, so $|x|<1/6$. [A1]",
-          "subtopic": "Binomial expansion with a rational power",
-          "marks": 5,
-          "id": "al-2021oct-p1-q09b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "Find the first four terms, in ascending powers of $x$, of $(1+7x)^{1/2}$. State the range of $x$ for which the expansion is valid. (5)",
           "hints": [
             "Use the general binomial expansion with exponent 1/2.",
@@ -1642,20 +1418,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Write $x^2-8x+18$ in the form $(x-a)^2+b$. (2)\n(b) Hence solve $x^2-8x+18\\le 6$. (3)",
-          "hints": [
-            "Complete the square first.",
-            "Turn the inequality into a bound on a square."
-          ],
-          "solution": "(a) $x^2-8x+18=(x-4)^2+2$. [M1] [A1]\n(b) $(x-4)^2+2\\le 6$, so $(x-4)^2\\le4$. [M1]\nThus $-2\\le x-4\\le2$ [M1], giving $2\\le x\\le 6$. [A1]",
-          "subtopic": "Completing the square and inequalities",
-          "marks": 5,
-          "id": "al-2022jun-p1-q06c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q6",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Write $x^2-14x+53$ in the form $(x-a)^2+b$. (2)\n(b) Hence solve $x^2-14x+53\\le 8$. (3)",
           "hints": [
             "Complete the square first.",
@@ -1679,20 +1441,6 @@
           "subtopic": "Completing the square and inequalities",
           "marks": 5,
           "id": "al-2022jun-p1-q11b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Write $x^2-4x+10$ in the form $(x-a)^2+b$. (2)\n(b) Hence solve $x^2-4x+10\\le 10$. (3)",
-          "hints": [
-            "Complete the square first.",
-            "Turn the inequality into a bound on a square."
-          ],
-          "solution": "(a) $x^2-4x+10=(x-2)^2+6$. [M1] [A1]\n(b) $(x-2)^2+6\\le 10$, so $(x-2)^2\\le4$. [M1]\nThus $-2\\le x-2\\le2$ [M1], giving $0\\le x\\le 4$. [A1]",
-          "subtopic": "Completing the square and inequalities",
-          "marks": 5,
-          "id": "al-2022jun-p1-q11c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q11",
           "year": "",
           "paper": ""
@@ -2276,48 +2024,6 @@
           "marks": 6,
           "id": "al-2021oct-p2-q11c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The functions are $f(x)=10-5x^2$ for $x\\ge0$ and $g(x)=\\dfrac{4x}{4x+1}$.\n(a) State the range of $f$. (1)\n(b) Find $g(f(1))$. (2)\n(c) Find $g^{-1}(x)$ and state its domain. (3)",
-          "hints": [
-            "For the range, use the stated domain.",
-            "For the inverse, interchange x and y after rearranging."
-          ],
-          "solution": "(a) Since $x\\ge0$, $f(x)\\le 10$, so the range is $(-\\infty,10]$. [B1]\n(b) $f(1)=5$ [M1], so $g(f(1))=\\dfrac{20}{21}$. [A1]\n(c) Put $y=\\dfrac{4x}{4x+1}$. Then $y(4x+1)=4x$ [M1], so $x=\\dfrac{y}{4-4y}$. [A1]\nTherefore $g^{-1}(x)=\\dfrac{x}{4-4x}$, with $x\\ne 4/4$. [A1]",
-          "subtopic": "Composite and inverse functions",
-          "marks": 6,
-          "id": "al-2022jun-p1-q01a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The functions are $f(x)=12-2x^2$ for $x\\ge0$ and $g(x)=\\dfrac{5x}{3x+1}$.\n(a) State the range of $f$. (1)\n(b) Find $g(f(1))$. (2)\n(c) Find $g^{-1}(x)$ and state its domain. (3)",
-          "hints": [
-            "For the range, use the stated domain.",
-            "For the inverse, interchange x and y after rearranging."
-          ],
-          "solution": "(a) Since $x\\ge0$, $f(x)\\le 12$, so the range is $(-\\infty,12]$. [B1]\n(b) $f(1)=10$ [M1], so $g(f(1))=\\dfrac{50}{31}$. [A1]\n(c) Put $y=\\dfrac{5x}{3x+1}$. Then $y(3x+1)=5x$ [M1], so $x=\\dfrac{y}{5-3y}$. [A1]\nTherefore $g^{-1}(x)=\\dfrac{x}{5-3x}$, with $x\\ne 5/3$. [A1]",
-          "subtopic": "Composite and inverse functions",
-          "marks": 6,
-          "id": "al-2022jun-p1-q01b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The functions are $f(x)=14-3x^2$ for $x\\ge0$ and $g(x)=\\dfrac{6x}{2x+1}$.\n(a) State the range of $f$. (1)\n(b) Find $g(f(1))$. (2)\n(c) Find $g^{-1}(x)$ and state its domain. (3)",
-          "hints": [
-            "For the range, use the stated domain.",
-            "For the inverse, interchange x and y after rearranging."
-          ],
-          "solution": "(a) Since $x\\ge0$, $f(x)\\le 14$, so the range is $(-\\infty,14]$. [B1]\n(b) $f(1)=11$ [M1], so $g(f(1))=\\dfrac{66}{23}$. [A1]\n(c) Put $y=\\dfrac{6x}{2x+1}$. Then $y(2x+1)=6x$ [M1], so $x=\\dfrac{y}{6-2y}$. [A1]\nTherefore $g^{-1}(x)=\\dfrac{x}{6-2x}$, with $x\\ne 6/2$. [A1]",
-          "subtopic": "Composite and inverse functions",
-          "marks": 6,
-          "id": "al-2022jun-p1-q01c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q1",
           "year": "",
           "paper": ""
         },
@@ -3285,34 +2991,6 @@
           "paper": ""
         },
         {
-          "prompt": "A curve has parametric equations $x=t^2+4$, $y=t^3-12t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=2$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-12$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-12}{2t}$. [A1]\n(b) At $t=2$, the point is $(8,-16)$ and gradient $0$. [M1]\n$y+16=0(x-8)$. [M1]\nSo $y=0x-16$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2021oct-p1-q13a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+5$, $y=t^3-15t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=3$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-15$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-15}{2t}$. [A1]\n(b) At $t=3$, the point is $(14,-18)$ and gradient $2$. [M1]\n$y+18=2(x-14)$. [M1]\nSo $y=2x-46$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2021oct-p1-q13b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "A curve has parametric equations $x=t^2+1$, $y=t^3-3t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=1$. (3)",
           "hints": [
             "Use dy/dx=(dy/dt)/(dx/dt).",
@@ -3323,62 +3001,6 @@
           "marks": 6,
           "id": "al-2021oct-p1-q13c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+4$, $y=t^3-12t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=2$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-12$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-12}{2t}$. [A1]\n(b) At $t=2$, the point is $(8,-16)$ and gradient $0$. [M1]\n$y+16=0(x-8)$. [M1]\nSo $y=0x-16$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2021oct-p2-q13a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+5$, $y=t^3-15t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=3$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-15$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-15}{2t}$. [A1]\n(b) At $t=3$, the point is $(14,-18)$ and gradient $2$. [M1]\n$y+18=2(x-14)$. [M1]\nSo $y=2x-46$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2021oct-p2-q13b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+1$, $y=t^3-3t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=1$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-3$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-3}{2t}$. [A1]\n(b) At $t=1$, the point is $(2,-2)$ and gradient $0$. [M1]\n$y+2=0(x-2)$. [M1]\nSo $y=0x-2$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2021oct-p2-q13c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+2$, $y=t^3-6t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=1$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-6$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-6}{2t}$. [A1]\n(b) At $t=1$, the point is $(3,-5)$ and gradient $-1.5$. [M1]\n$y+5=-1.5(x-3)$. [M1]\nSo $y=-1.5x-0.5$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2022jun-p1-q16a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q16",
           "year": "",
           "paper": ""
         },
@@ -3407,48 +3029,6 @@
           "marks": 6,
           "id": "al-2022jun-p1-q16c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+2$, $y=t^3-6t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=1$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-6$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-6}{2t}$. [A1]\n(b) At $t=1$, the point is $(3,-5)$ and gradient $-1.5$. [M1]\n$y+5=-1.5(x-3)$. [M1]\nSo $y=-1.5x-0.5$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2022jun-p2-q16a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+3$, $y=t^3-9t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=2$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-9$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-9}{2t}$. [A1]\n(b) At $t=2$, the point is $(7,-10)$ and gradient $0.75$. [M1]\n$y+10=0.75(x-7)$. [M1]\nSo $y=0.75x-15.25$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2022jun-p2-q16b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q16",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A curve has parametric equations $x=t^2+4$, $y=t^3-12t$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $t$. (3)\n(b) Find the equation of the tangent at $t=3$. (3)",
-          "hints": [
-            "Use dy/dx=(dy/dt)/(dx/dt).",
-            "Substitute the parameter into both x and y to get the point."
-          ],
-          "solution": "$\\dfrac{dx}{dt}=2t$ and $\\dfrac{dy}{dt}=3t^2-12$. [M1] [M1]\n(a) $\\dfrac{dy}{dx}=\\dfrac{3t^2-12}{2t}$. [A1]\n(b) At $t=3$, the point is $(13,-9)$ and gradient $2.5$. [M1]\n$y+9=2.5(x-13)$. [M1]\nSo $y=2.5x-41.5$. [A1]",
-          "subtopic": "Parametric differentiation",
-          "marks": 6,
-          "id": "al-2022jun-p2-q16c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q16",
           "year": "",
           "paper": ""
         }
@@ -4992,48 +4572,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Express $35\\cos x-120\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $35\\cos x-120\\sin x=62.5$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{15625}=125$. [M1]\n$R\\cos\\alpha=35$ and $R\\sin\\alpha=120$, so $\\alpha=1.287$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=3.949,\\ 6.043$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2018jun-p2-q12a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $120\\cos x-126\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $120\\cos x-126\\sin x=87$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{30276}=174$. [M1]\n$R\\cos\\alpha=120$ and $R\\sin\\alpha=126$, so $\\alpha=0.810$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=0.237,\\ 4.426$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2018jun-p2-q12b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $63\\cos x-280\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $63\\cos x-280\\sin x=143.5$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{82369}=287$. [M1]\n$R\\cos\\alpha=63$ and $R\\sin\\alpha=280$, so $\\alpha=1.349$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=3.887,\\ 5.981$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2018jun-p2-q12c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Express $10\\cos x-24\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $10\\cos x-24\\sin x=13$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
           "hints": [
             "Match coefficients after expanding R cos(x+α).",
@@ -5216,34 +4754,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Express $63\\cos x-216\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $63\\cos x-216\\sin x=112.5$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{50625}=225$. [M1]\n$R\\cos\\alpha=63$ and $R\\sin\\alpha=216$, so $\\alpha=1.287$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=3.949,\\ 6.043$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2020oct-p1-q12b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $20\\cos x-21\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $20\\cos x-21\\sin x=14.5$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{841}=29$. [M1]\n$R\\cos\\alpha=20$ and $R\\sin\\alpha=21$, so $\\alpha=0.810$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=0.237,\\ 4.426$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2020oct-p1-q12c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2020, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Express $54\\cos x-240\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $54\\cos x-240\\sin x=123$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
           "hints": [
             "Match coefficients after expanding R cos(x+α).",
@@ -5295,34 +4805,6 @@
           "subtopic": "R-form and trigonometric equations",
           "marks": 6,
           "id": "al-2021oct-p1-q10a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $35\\cos x-120\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $35\\cos x-120\\sin x=62.5$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{15625}=125$. [M1]\n$R\\cos\\alpha=35$ and $R\\sin\\alpha=120$, so $\\alpha=1.287$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=3.949,\\ 6.043$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2021oct-p1-q10b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $120\\cos x-126\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $120\\cos x-126\\sin x=87$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{30276}=174$. [M1]\n$R\\cos\\alpha=120$ and $R\\sin\\alpha=126$, so $\\alpha=0.810$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=0.237,\\ 4.426$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2021oct-p1-q10c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q10",
           "year": "",
           "paper": ""
@@ -5393,20 +4875,6 @@
           "subtopic": "R-form and trigonometric equations",
           "marks": 6,
           "id": "al-2021oct-p2-q06b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q6",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Express $36\\cos x-160\\sin x$ in the form $R\\cos(x+\\alpha)$, where $R>0$ and $0<\\alpha<\\pi/2$. (3)\n(b) Hence solve $36\\cos x-160\\sin x=82$ for $0\\le x<2\\pi$, giving answers to 3 d.p. (3)",
-          "hints": [
-            "Match coefficients after expanding R cos(x+α).",
-            "Then solve a standard cosine equation."
-          ],
-          "solution": "(a) $R=\\sqrt{26896}=164$. [M1]\n$R\\cos\\alpha=36$ and $R\\sin\\alpha=160$, so $\\alpha=1.349$. [M1] [A1]\n(b) $\\cos(x+\\alpha)=1/2$. [M1]\nThus $x+\\alpha=\\pi/3$ or $5\\pi/3$ modulo $2\\pi$. [M1]\n$x=3.887,\\ 5.981$. [A1]",
-          "subtopic": "R-form and trigonometric equations",
-          "marks": 6,
-          "id": "al-2021oct-p2-q06c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q6",
           "year": "",
           "paper": ""
@@ -6256,258 +5724,6 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q5",
           "year": "",
           "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_12(3x+1)-\\log_12(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{12}\\left(\\dfrac{3x+1}{x-1}\\right)=1$. [M1]\n$(3x+1)/(x-1)=12$, so $x=1.44444$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q09a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_28(4x+1)-\\log_28(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{28}\\left(\\dfrac{4x+1}{x-1}\\right)=1$. [M1]\n$(4x+1)/(x-1)=28$, so $x=1.20833$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q09b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_50(5x+1)-\\log_50(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{50}\\left(\\dfrac{5x+1}{x-1}\\right)=1$. [M1]\n$(5x+1)/(x-1)=50$, so $x=1.13333$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q09c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_84(7x+1)-\\log_84(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{84}\\left(\\dfrac{7x+1}{x-1}\\right)=1$. [M1]\n$(7x+1)/(x-1)=84$, so $x=1.1039$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q13a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_32(8x+1)-\\log_32(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{32}\\left(\\dfrac{8x+1}{x-1}\\right)=1$. [M1]\n$(8x+1)/(x-1)=32$, so $x=1.375$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q13b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_63(9x+1)-\\log_63(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{63}\\left(\\dfrac{9x+1}{x-1}\\right)=1$. [M1]\n$(9x+1)/(x-1)=63$, so $x=1.18519$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2020oct-p2-q13c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_70(10x+1)-\\log_70(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{70}\\left(\\dfrac{10x+1}{x-1}\\right)=1$. [M1]\n$(10x+1)/(x-1)=70$, so $x=1.18333$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p1-q08a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q8",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_110(11x+1)-\\log_110(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{110}\\left(\\dfrac{11x+1}{x-1}\\right)=1$. [M1]\n$(11x+1)/(x-1)=110$, so $x=1.12121$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p1-q08b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q8",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_24(12x+1)-\\log_24(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{24}\\left(\\dfrac{12x+1}{x-1}\\right)=1$. [M1]\n$(12x+1)/(x-1)=24$, so $x=2.08333$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p1-q08c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q8",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_45(9x+1)-\\log_45(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{45}\\left(\\dfrac{9x+1}{x-1}\\right)=1$. [M1]\n$(9x+1)/(x-1)=45$, so $x=1.27778$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q03a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_80(10x+1)-\\log_80(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{80}\\left(\\dfrac{10x+1}{x-1}\\right)=1$. [M1]\n$(10x+1)/(x-1)=80$, so $x=1.15714$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q03b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_121(11x+1)-\\log_121(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{121}\\left(\\dfrac{11x+1}{x-1}\\right)=1$. [M1]\n$(11x+1)/(x-1)=121$, so $x=1.10909$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q03c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_40(5x+1)-\\log_40(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{40}\\left(\\dfrac{5x+1}{x-1}\\right)=1$. [M1]\n$(5x+1)/(x-1)=40$, so $x=1.17143$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q10a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_66(6x+1)-\\log_66(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{66}\\left(\\dfrac{6x+1}{x-1}\\right)=1$. [M1]\n$(6x+1)/(x-1)=66$, so $x=1.11667$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q10b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_21(7x+1)-\\log_21(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{21}\\left(\\dfrac{7x+1}{x-1}\\right)=1$. [M1]\n$(7x+1)/(x-1)=21$, so $x=1.57143$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2021oct-p2-q10c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_45(9x+1)-\\log_45(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=500$ and that it doubles every $3$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{45}\\left(\\dfrac{9x+1}{x-1}\\right)=1$. [M1]\n$(9x+1)/(x-1)=45$, so $x=1.27778$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=500$. [B1]\n$2A=Ae^{3k}$, so $e^{3k}=2$. [M1]\n$k=\\dfrac{\\ln2}{3}=0.2310$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2022jun-p2-q02a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q2",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_80(10x+1)-\\log_80(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=600$ and that it doubles every $4$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{80}\\left(\\dfrac{10x+1}{x-1}\\right)=1$. [M1]\n$(10x+1)/(x-1)=80$, so $x=1.15714$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=600$. [B1]\n$2A=Ae^{4k}$, so $e^{4k}=2$. [M1]\n$k=\\dfrac{\\ln2}{4}=0.1733$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2022jun-p2-q02b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q2",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Solve $\\log_121(11x+1)-\\log_121(x-1)=1$. (3)\n(b) A quantity is modelled by $N=Ae^{kt}$. Given $N(0)=700$ and that it doubles every $5$ hours, find $A$ and $k$. (3)",
-          "hints": [
-            "Combine the logarithms before removing the log.",
-            "For the model use the doubling condition as a ratio."
-          ],
-          "solution": "(a) $\\log_{121}\\left(\\dfrac{11x+1}{x-1}\\right)=1$. [M1]\n$(11x+1)/(x-1)=121$, so $x=1.10909$. [A1]\nThis satisfies $x>1$. [B1]\n(b) $A=N(0)=700$. [B1]\n$2A=Ae^{5k}$, so $e^{5k}=2$. [M1]\n$k=\\dfrac{\\ln2}{5}=0.1386$. [A1]",
-          "subtopic": "Logarithms and exponential modelling",
-          "marks": 6,
-          "id": "al-2022jun-p2-q02c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q2",
-          "year": "",
-          "paper": ""
         }
       ]
     },
@@ -6747,20 +5963,6 @@
           "paper": ""
         },
         {
-          "prompt": "The equation $x^3+6x-9=0$ has one real root $\\alpha$.\n(a) Show that $1<\\alpha<2$. (2)\n(b) Starting with $x_0=1$, apply Newton–Raphson twice to find $x_2$ to 4 d.p. (4)",
-          "hints": [
-            "Use a sign change for part (a).",
-            "Write f and f′ explicitly before applying Newton–Raphson."
-          ],
-          "solution": "(a) $f(1)=-2$ and $f(2)=11$ have opposite signs, so a root lies in $(1,2)$. [M1] [A1]\n(b) $x_{n+1}=x_n-\\dfrac{x_n^3+6x_n-9}{3x_n^2+6}$. [M1]\n$x_1=1.222222$. [A1]\n$x_2=1.207041$. [M1]\nSo $x_2=1.2070$ to 4 d.p. [A1]",
-          "subtopic": "Root location and Newton–Raphson",
-          "marks": 6,
-          "id": "al-2019jun-p2-q11a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2019, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "The equation $x^3+7x-10=0$ has one real root $\\alpha$.\n(a) Show that $1<\\alpha<2$. (2)\n(b) Starting with $x_0=1$, apply Newton–Raphson twice to find $x_2$ to 4 d.p. (4)",
           "hints": [
             "Use a sign change for part (a).",
@@ -6785,34 +5987,6 @@
           "marks": 6,
           "id": "al-2019jun-p2-q11c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2019, Q11",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The equation $x^3+7x-10=0$ has one real root $\\alpha$.\n(a) Show that $1<\\alpha<2$. (2)\n(b) Starting with $x_0=1$, apply Newton–Raphson twice to find $x_2$ to 4 d.p. (4)",
-          "hints": [
-            "Use a sign change for part (a).",
-            "Write f and f′ explicitly before applying Newton–Raphson."
-          ],
-          "solution": "(a) $f(1)=-2$ and $f(2)=12$ have opposite signs, so a root lies in $(1,2)$. [M1] [A1]\n(b) $x_{n+1}=x_n-\\dfrac{x_n^3+7x_n-10}{3x_n^2+7}$. [M1]\n$x_1=1.200000$. [A1]\n$x_2=1.188693$. [M1]\nSo $x_2=1.1887$ to 4 d.p. [A1]",
-          "subtopic": "Root location and Newton–Raphson",
-          "marks": 6,
-          "id": "al-2020oct-p2-q07a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q7",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The equation $x^3+8x-11=0$ has one real root $\\alpha$.\n(a) Show that $1<\\alpha<2$. (2)\n(b) Starting with $x_0=1$, apply Newton–Raphson twice to find $x_2$ to 4 d.p. (4)",
-          "hints": [
-            "Use a sign change for part (a).",
-            "Write f and f′ explicitly before applying Newton–Raphson."
-          ],
-          "solution": "(a) $f(1)=-2$ and $f(2)=13$ have opposite signs, so a root lies in $(1,2)$. [M1] [A1]\n(b) $x_{n+1}=x_n-\\dfrac{x_n^3+8x_n-11}{3x_n^2+8}$. [M1]\n$x_1=1.181818$. [A1]\n$x_2=1.173190$. [M1]\nSo $x_2=1.1732$ to 4 d.p. [A1]",
-          "subtopic": "Root location and Newton–Raphson",
-          "marks": 6,
-          "id": "al-2020oct-p2-q07b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q7",
           "year": "",
           "paper": ""
         },
@@ -6869,20 +6043,6 @@
           "marks": 6,
           "id": "al-2021oct-p1-q04c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The equation $x^3+16x-19=0$ has one real root $\\alpha$.\n(a) Show that $1<\\alpha<2$. (2)\n(b) Starting with $x_0=1$, apply Newton–Raphson twice to find $x_2$ to 4 d.p. (4)",
-          "hints": [
-            "Use a sign change for part (a).",
-            "Write f and f′ explicitly before applying Newton–Raphson."
-          ],
-          "solution": "(a) $f(1)=-2$ and $f(2)=21$ have opposite signs, so a root lies in $(1,2)$. [M1] [A1]\n(b) $x_{n+1}=x_n-\\dfrac{x_n^3+16x_n-19}{3x_n^2+16}$. [M1]\n$x_1=1.105263$. [A1]\n$x_2=1.103513$. [M1]\nSo $x_2=1.1035$ to 4 d.p. [A1]",
-          "subtopic": "Root location and Newton–Raphson",
-          "marks": 6,
-          "id": "al-2022jun-p2-q06a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q6",
           "year": "",
           "paper": ""
         },
@@ -7399,20 +6559,6 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q12"
         },
         {
-          "id": "al-2023jun-p1-q12c",
-          "marks": 5,
-          "prompt": "Use differentiation from first principles to show that $\\dfrac{d}{dx}(\\cos x)=-\\sin x$, where $x$ is measured in radians. You may use the addition formula for $\\cos(A+B)$ and the standard limits $\\sin h/h\\to1$ and $(\\cos h-1)/h\\to0$. (5)",
-          "hints": [
-            "Start from the limit definition of the derivative.",
-            "Expand the angle-addition formula before taking the limit."
-          ],
-          "solution": "$\\dfrac{\\cos(x+h)-\\cos x}{h}$ [M1]\n$=\\dfrac{\\cos x(\\cos h-1)-\\sin x\\sin h}{h}$ [M1]\n$=\\cos x\\dfrac{\\cos h-1}{h}-\\sin x\\dfrac{\\sin h}{h}$ [M1]\nTaking $h\\to0$ gives $0-\\sin x$ [A1]\nHence $\\dfrac{d}{dx}(\\cos x)=-\\sin x$ [A1]",
-          "year": "",
-          "paper": "",
-          "subtopic": "Differentiation from first principles",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q12"
-        },
-        {
           "id": "al-2023jun-p2-q01a",
           "marks": 4,
           "prompt": "Let $f(x)=x^3+3x^2-4x+2$.\n(a) Find $f''(x)$. (2)\n(b) (i) Solve $f''(x)=0$.\n(ii) Hence find the range of values of $x$ for which the graph is concave down. (2)",
@@ -7604,20 +6750,6 @@
           "subtopic": "Differentiation and tangents",
           "marks": 7,
           "id": "al-2018jun-p1-q09b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-5x^2-5x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=4$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=4$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-10x-5$. [M1] [A1]\n(b) At $x=4$, $y=-32$ and the gradient is $3$. [M1]\n$y+32=3(x-4)$. [M1]\nSo $y=3x-44$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-10$. [M1]\nAt $x=4$ this is $14$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2018jun-p1-q09c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q9",
           "year": "",
           "paper": ""
@@ -7917,48 +7049,6 @@
           "paper": ""
         },
         {
-          "prompt": "The curve $C$ has equation $y=x^3-5x^2-5x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=4$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=4$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-10x-5$. [M1] [A1]\n(b) At $x=4$, $y=-32$ and the gradient is $3$. [M1]\n$y+32=3(x-4)$. [M1]\nSo $y=3x-44$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-10$. [M1]\nAt $x=4$ this is $14$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2021oct-p2-q05a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q5",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-6x^2-6x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=2$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=2$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-12x-6$. [M1] [A1]\n(b) At $x=2$, $y=-24$ and the gradient is $-18$. [M1]\n$y+24=-18(x-2)$. [M1]\nSo $y=-18x+12$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-12$. [M1]\nAt $x=2$ this is $0$, so the curve is concave. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2021oct-p2-q05b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q5",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-7x^2-7x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=4$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=4$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-14x-7$. [M1] [A1]\n(b) At $x=4$, $y=-72$ and the gradient is $-15$. [M1]\n$y+72=-15(x-4)$. [M1]\nSo $y=-15x-12$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-14$. [M1]\nAt $x=4$ this is $10$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2021oct-p2-q05c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q5",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "The curve $C$ has equation $y=x^3-2x^2-11x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=3$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=3$. (2)",
           "hints": [
             "Differentiate term by term.",
@@ -7997,20 +7087,6 @@
           "marks": 7,
           "id": "al-2021oct-p2-q08c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q8",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-6x^2-11x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=3$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=3$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-12x-11$. [M1] [A1]\n(b) At $x=3$, $y=-56$ and the gradient is $-20$. [M1]\n$y+56=-20(x-3)$. [M1]\nSo $y=-20x+4$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-12$. [M1]\nAt $x=3$ this is $6$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2022jun-p1-q08a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q8",
           "year": "",
           "paper": ""
         },
@@ -8085,20 +7161,6 @@
           "paper": ""
         },
         {
-          "prompt": "The curve $C$ has equation $y=x^3-2x^2-13x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=3$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=3$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-4x-13$. [M1] [A1]\n(b) At $x=3$, $y=-26$ and the gradient is $2$. [M1]\n$y+26=2(x-3)$. [M1]\nSo $y=2x-32$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-4$. [M1]\nAt $x=3$ this is $14$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2022jun-p2-q04a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "The curve $C$ has equation $y=x^3-3x^2-14x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=1$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=1$. (2)",
           "hints": [
             "Differentiate term by term.",
@@ -8123,48 +7185,6 @@
           "marks": 7,
           "id": "al-2022jun-p2-q04c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-4x^2-9x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=3$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=3$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-8x-9$. [M1] [A1]\n(b) At $x=3$, $y=-32$ and the gradient is $-6$. [M1]\n$y+32=-6(x-3)$. [M1]\nSo $y=-6x-14$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-8$. [M1]\nAt $x=3$ this is $10$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2022jun-p2-q12a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-5x^2-10x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=1$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=1$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-10x-10$. [M1] [A1]\n(b) At $x=1$, $y=-10$ and the gradient is $-17$. [M1]\n$y+10=-17(x-1)$. [M1]\nSo $y=-17x+7$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-10$. [M1]\nAt $x=1$ this is $-4$, so the curve is concave. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2022jun-p2-q12b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "The curve $C$ has equation $y=x^3-6x^2-11x+4$.\n(a) Find $\\dfrac{dy}{dx}$. (2)\n(b) Find the equation of the tangent to $C$ at $x=3$. (3)\n(c) Find $\\dfrac{d^2y}{dx^2}$ and state whether the curve is locally convex or concave at $x=3$. (2)",
-          "hints": [
-            "Differentiate term by term.",
-            "For the tangent, find both the point and the gradient."
-          ],
-          "solution": "(a) $\\dfrac{dy}{dx}=3x^2-12x-11$. [M1] [A1]\n(b) At $x=3$, $y=-56$ and the gradient is $-20$. [M1]\n$y+56=-20(x-3)$. [M1]\nSo $y=-20x+4$. [A1]\n(c) $\\dfrac{d^2y}{dx^2}=6x-12$. [M1]\nAt $x=3$ this is $6$, so the curve is convex. [A1]",
-          "subtopic": "Differentiation and tangents",
-          "marks": 7,
-          "id": "al-2022jun-p2-q12c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q12",
           "year": "",
           "paper": ""
         }
@@ -9246,76 +8266,6 @@
           "paper": ""
         },
         {
-          "prompt": "(a) Find $\\displaystyle\\int_0^12 x(x+13)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+13)$ and the $x$-axis bound a finite region between $x=-13$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+13x)dx=\\frac{x^3}3+6.5x^2$. [M1]\nEvaluating from $0$ to $12$ gives $\\frac{1728}3+\\frac{1872}2$. [M1]\n$=1512$. [A1]\n(b) On $[-13,0]$ the curve is below the axis, so area $=-\\int_{-13}^0(x^2+13x)dx$. [M1]\n$=-[x^3/3+6.5x^2]_{-13}^0$. [M1]\nArea $=366.167$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2021oct-p2-q12a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^2 x(x+14)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+14)$ and the $x$-axis bound a finite region between $x=-14$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+14x)dx=\\frac{x^3}3+7x^2$. [M1]\nEvaluating from $0$ to $2$ gives $\\frac{8}3+\\frac{56}2$. [M1]\n$=30.6667$. [A1]\n(b) On $[-14,0]$ the curve is below the axis, so area $=-\\int_{-14}^0(x^2+14x)dx$. [M1]\n$=-[x^3/3+7x^2]_{-14}^0$. [M1]\nArea $=457.333$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2021oct-p2-q12b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^3 x(x+2)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+2)$ and the $x$-axis bound a finite region between $x=-2$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+2x)dx=\\frac{x^3}3+x^2$. [M1]\nEvaluating from $0$ to $3$ gives $\\frac{27}3+\\frac{18}2$. [M1]\n$=18$. [A1]\n(b) On $[-2,0]$ the curve is below the axis, so area $=-\\int_{-2}^0(x^2+2x)dx$. [M1]\n$=-[x^3/3+x^2]_{-2}^0$. [M1]\nArea $=1.33333$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2021oct-p2-q12c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^12 x(x+3)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+3)$ and the $x$-axis bound a finite region between $x=-3$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+3x)dx=\\frac{x^3}3+1.5x^2$. [M1]\nEvaluating from $0$ to $12$ gives $\\frac{1728}3+\\frac{432}2$. [M1]\n$=792$. [A1]\n(b) On $[-3,0]$ the curve is below the axis, so area $=-\\int_{-3}^0(x^2+3x)dx$. [M1]\n$=-[x^3/3+1.5x^2]_{-3}^0$. [M1]\nArea $=4.5$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p1-q04a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^2 x(x+4)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+4)$ and the $x$-axis bound a finite region between $x=-4$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+4x)dx=\\frac{x^3}3+2x^2$. [M1]\nEvaluating from $0$ to $2$ gives $\\frac{8}3+\\frac{16}2$. [M1]\n$=10.6667$. [A1]\n(b) On $[-4,0]$ the curve is below the axis, so area $=-\\int_{-4}^0(x^2+4x)dx$. [M1]\n$=-[x^3/3+2x^2]_{-4}^0$. [M1]\nArea $=10.6667$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p1-q04b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "(a) Find $\\displaystyle\\int_0^3 x(x+5)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+5)$ and the $x$-axis bound a finite region between $x=-5$ and $x=0$. Find its exact area. (3)",
           "hints": [
             "Expand the integrand first.",
@@ -9354,62 +8304,6 @@
           "marks": 6,
           "id": "al-2022jun-p1-q12b",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^8 x(x+13)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+13)$ and the $x$-axis bound a finite region between $x=-13$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+13x)dx=\\frac{x^3}3+6.5x^2$. [M1]\nEvaluating from $0$ to $8$ gives $\\frac{512}3+\\frac{832}2$. [M1]\n$=586.667$. [A1]\n(b) On $[-13,0]$ the curve is below the axis, so area $=-\\int_{-13}^0(x^2+13x)dx$. [M1]\n$=-[x^3/3+6.5x^2]_{-13}^0$. [M1]\nArea $=366.167$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p1-q12c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q12",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^11 x(x+2)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+2)$ and the $x$-axis bound a finite region between $x=-2$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+2x)dx=\\frac{x^3}3+x^2$. [M1]\nEvaluating from $0$ to $11$ gives $\\frac{1331}3+\\frac{242}2$. [M1]\n$=564.667$. [A1]\n(b) On $[-2,0]$ the curve is below the axis, so area $=-\\int_{-2}^0(x^2+2x)dx$. [M1]\n$=-[x^3/3+x^2]_{-2}^0$. [M1]\nArea $=1.33333$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p2-q05a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q5",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^12 x(x+3)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+3)$ and the $x$-axis bound a finite region between $x=-3$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+3x)dx=\\frac{x^3}3+1.5x^2$. [M1]\nEvaluating from $0$ to $12$ gives $\\frac{1728}3+\\frac{432}2$. [M1]\n$=792$. [A1]\n(b) On $[-3,0]$ the curve is below the axis, so area $=-\\int_{-3}^0(x^2+3x)dx$. [M1]\n$=-[x^3/3+1.5x^2]_{-3}^0$. [M1]\nArea $=4.5$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p2-q05b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q5",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "(a) Find $\\displaystyle\\int_0^2 x(x+4)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+4)$ and the $x$-axis bound a finite region between $x=-4$ and $x=0$. Find its exact area. (3)",
-          "hints": [
-            "Expand the integrand first.",
-            "For area, check whether the curve is above or below the x-axis."
-          ],
-          "solution": "(a) $\\int(x^2+4x)dx=\\frac{x^3}3+2x^2$. [M1]\nEvaluating from $0$ to $2$ gives $\\frac{8}3+\\frac{16}2$. [M1]\n$=10.6667$. [A1]\n(b) On $[-4,0]$ the curve is below the axis, so area $=-\\int_{-4}^0(x^2+4x)dx$. [M1]\n$=-[x^3/3+2x^2]_{-4}^0$. [M1]\nArea $=10.6667$. [A1]",
-          "subtopic": "Definite integration and area",
-          "marks": 6,
-          "id": "al-2022jun-p2-q05c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q5",
           "year": "",
           "paper": ""
         },
@@ -9783,48 +8677,6 @@
           "paper": ""
         },
         {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.2N$. Initially $N=80$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=240$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.2dt$. [M1]\n$\\ln N=0.2t+c$. [M1]\n$N=Ae^{0.2t}$. [A1]\nUsing $N(0)=80$ gives $N=80e^{0.2t}$. [A1]\n(b) $240=80e^{0.2t}$, so $t=\\dfrac{\\ln(240/80)}{0.2}=5.49$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2018jun-p2-q10a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.25N$. Initially $N=90$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=450$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.25dt$. [M1]\n$\\ln N=0.25t+c$. [M1]\n$N=Ae^{0.25t}$. [A1]\nUsing $N(0)=90$ gives $N=90e^{0.25t}$. [A1]\n(b) $450=90e^{0.25t}$, so $t=\\dfrac{\\ln(450/90)}{0.25}=6.44$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2018jun-p2-q10b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.30000000000000004N$. Initially $N=100$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=300$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.30000000000000004dt$. [M1]\n$\\ln N=0.30000000000000004t+c$. [M1]\n$N=Ae^{0.30000000000000004t}$. [A1]\nUsing $N(0)=100$ gives $N=100e^{0.30000000000000004t}$. [A1]\n(b) $300=100e^{0.30000000000000004t}$, so $t=\\dfrac{\\ln(300/100)}{0.30000000000000004}=3.66$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2018jun-p2-q10c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.1N$. Initially $N=70$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=210$, giving your answer to 3 s.f. (2)",
           "hints": [
             "Separate variables.",
@@ -10031,48 +8883,6 @@
           "marks": 6,
           "id": "al-2021oct-p2-q14c",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2021, Q14",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.1N$. Initially $N=70$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=210$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.1dt$. [M1]\n$\\ln N=0.1t+c$. [M1]\n$N=Ae^{0.1t}$. [A1]\nUsing $N(0)=70$ gives $N=70e^{0.1t}$. [A1]\n(b) $210=70e^{0.1t}$, so $t=\\dfrac{\\ln(210/70)}{0.1}=11$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2022jun-p1-q10a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.15000000000000002N$. Initially $N=80$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=400$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.15000000000000002dt$. [M1]\n$\\ln N=0.15000000000000002t+c$. [M1]\n$N=Ae^{0.15000000000000002t}$. [A1]\nUsing $N(0)=80$ gives $N=80e^{0.15000000000000002t}$. [A1]\n(b) $400=80e^{0.15000000000000002t}$, so $t=\\dfrac{\\ln(400/80)}{0.15000000000000002}=10.7$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2022jun-p1-q10b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q10",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A population $N$ is modelled by $\\dfrac{dN}{dt}=0.2N$. Initially $N=90$.\n(a) Solve the differential equation to obtain $N$ in terms of $t$. (4)\n(b) Find the time when $N=270$, giving your answer to 3 s.f. (2)",
-          "hints": [
-            "Separate variables.",
-            "Use the initial condition after integrating."
-          ],
-          "solution": "(a) $\\dfrac1N dN=0.2dt$. [M1]\n$\\ln N=0.2t+c$. [M1]\n$N=Ae^{0.2t}$. [A1]\nUsing $N(0)=90$ gives $N=90e^{0.2t}$. [A1]\n(b) $270=90e^{0.2t}$, so $t=\\dfrac{\\ln(270/90)}{0.2}=5.49$. [M1] [A1]",
-          "subtopic": "Separable differential equations and exponential growth",
-          "marks": 6,
-          "id": "al-2022jun-p1-q10c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q10",
           "year": "",
           "paper": ""
         },
@@ -10569,60 +9379,6 @@
           "paper": ""
         },
         {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=4\\mathbf i-1\\mathbf j+3\\mathbf k$ and $\\overrightarrow{BC}=1\\mathbf i+4\\mathbf j-1\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=5\\mathbf i+3\\mathbf j+2\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{3}{\\sqrt{26}\\sqrt{18}}$. [M1]\n$ABC=82^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2020oct-p2-q02a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q2",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=1\\mathbf i+6\\mathbf j-2\\mathbf k$ and $\\overrightarrow{BC}=3\\mathbf i-1\\mathbf j+5\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=4\\mathbf i+5\\mathbf j+3\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{13}{\\sqrt{41}\\sqrt{35}}$. [M1]\n$ABC=70^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2020oct-p2-q02b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q2",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=-2\\mathbf i+4\\mathbf j+5\\mathbf k$ and $\\overrightarrow{BC}=8\\mathbf i+1\\mathbf j-2\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=6\\mathbf i+5\\mathbf j+3\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{22}{\\sqrt{45}\\sqrt{69}}$. [M1]\n$ABC=67^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2020oct-p2-q02c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), October 2020, Q2",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=3\\mathbf i-1\\mathbf j+3\\mathbf k$ and $\\overrightarrow{BC}=1\\mathbf i+3\\mathbf j-1\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
           "hints": [
             "AC = AB + BC.",
@@ -10673,114 +9429,6 @@
           },
           "id": "al-2021oct-p1-q06c",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), October 2021, Q6",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=6\\mathbf i-1\\mathbf j+3\\mathbf k$ and $\\overrightarrow{BC}=1\\mathbf i+6\\mathbf j-1\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=7\\mathbf i+5\\mathbf j+2\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{3}{\\sqrt{46}\\sqrt{38}}$. [M1]\n$ABC=86^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p1-q09a",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=1\\mathbf i+3\\mathbf j-2\\mathbf k$ and $\\overrightarrow{BC}=3\\mathbf i-1\\mathbf j+2\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=4\\mathbf i+2\\mathbf j+0\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{4}{\\sqrt{14}\\sqrt{14}}$. [M1]\n$ABC=73^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p1-q09b",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=-2\\mathbf i+4\\mathbf j+2\\mathbf k$ and $\\overrightarrow{BC}=5\\mathbf i+1\\mathbf j-2\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=3\\mathbf i+5\\mathbf j+0\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{10}{\\sqrt{24}\\sqrt{30}}$. [M1]\n$ABC=68^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p1-q09c",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2022, Q9",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=5\\mathbf i-1\\mathbf j+3\\mathbf k$ and $\\overrightarrow{BC}=1\\mathbf i+5\\mathbf j-1\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=6\\mathbf i+4\\mathbf j+2\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{3}{\\sqrt{35}\\sqrt{27}}$. [M1]\n$ABC=84^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p2-q13a",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=1\\mathbf i+7\\mathbf j-2\\mathbf k$ and $\\overrightarrow{BC}=3\\mathbf i-1\\mathbf j+6\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=4\\mathbf i+6\\mathbf j+4\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{16}{\\sqrt{54}\\sqrt{46}}$. [M1]\n$ABC=71^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p2-q13b",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q13",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Triangle $ABC$ has $\\overrightarrow{AB}=-2\\mathbf i+4\\mathbf j+1\\mathbf k$ and $\\overrightarrow{BC}=4\\mathbf i+1\\mathbf j-2\\mathbf k$.\n(a) Find $\\overrightarrow{AC}$. (2)\n(b) Find angle $ABC$ to the nearest degree. (3)",
-          "hints": [
-            "AC = AB + BC.",
-            "For angle ABC use vectors BA and BC, not AB and BC."
-          ],
-          "solution": "(a) $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}=2\\mathbf i+5\\mathbf j-1\\mathbf k$. [M1] [A1]\n(b) At $B$, use $\\overrightarrow{BA}=-\\overrightarrow{AB}$. [M1]\n$\\cos ABC=\\dfrac{\\overrightarrow{BA}\\cdot\\overrightarrow{BC}}{|BA||BC|}=\\dfrac{6}{\\sqrt{21}\\sqrt{21}}$. [M1]\n$ABC=73^\\circ$ (nearest degree). [A1]",
-          "subtopic": "Vector geometry and scalar product",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\"><polygon points=\"65,180 290,180 205,45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"50\" y=\"195\" fill=\"currentColor\">A</text><text x=\"300\" y=\"195\" fill=\"currentColor\">B</text><text x=\"205\" y=\"34\" fill=\"currentColor\">C</text></svg>",
-            "alt": "Triangle ABC used for the vector geometry question."
-          },
-          "id": "al-2022jun-p2-q13c",
-          "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2022, Q13",
           "year": "",
           "paper": ""
         }
@@ -12339,48 +10987,6 @@
           "paper": ""
         },
         {
-          "prompt": "Let $X\\sim B(45,0.35)$.\n(a) Find $P(X=17)$. (2)\n(b) Find $E(X)$ and $\\mathrm{Var}(X)$. (2)\n(c) State one condition needed for a binomial model to be appropriate. (1)",
-          "hints": [
-            "Use the binomial probability formula.",
-            "Recall E(X)=np and Var(X)=np(1−p)."
-          ],
-          "solution": "(a) $P(X=17)=\\binom{45}{17}(0.35)^17(0.65)^{28}=0.1131$. [M1] [A1]\n(b) $E(X)=np=15.75$ [B1] and $\\mathrm{Var}(X)=np(1-p)=10.2375$. [B1]\n(c) Trials must be independent with a constant success probability (and two outcomes per trial). [B1]",
-          "subtopic": "Binomial and discrete distributions",
-          "marks": 5,
-          "id": "al-2019jun-s-q03a",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2019, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Let $X\\sim B(20,0.4)$.\n(a) Find $P(X=7)$. (2)\n(b) Find $E(X)$ and $\\mathrm{Var}(X)$. (2)\n(c) State one condition needed for a binomial model to be appropriate. (1)",
-          "hints": [
-            "Use the binomial probability formula.",
-            "Recall E(X)=np and Var(X)=np(1−p)."
-          ],
-          "solution": "(a) $P(X=7)=\\binom{20}{7}(0.4)^7(0.6)^{13}=0.1659$. [M1] [A1]\n(b) $E(X)=np=8$ [B1] and $\\mathrm{Var}(X)=np(1-p)=4.8$. [B1]\n(c) Trials must be independent with a constant success probability (and two outcomes per trial). [B1]",
-          "subtopic": "Binomial and discrete distributions",
-          "marks": 5,
-          "id": "al-2019jun-s-q03b",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2019, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "Let $X\\sim B(25,0.15)$.\n(a) Find $P(X=4)$. (2)\n(b) Find $E(X)$ and $\\mathrm{Var}(X)$. (2)\n(c) State one condition needed for a binomial model to be appropriate. (1)",
-          "hints": [
-            "Use the binomial probability formula.",
-            "Recall E(X)=np and Var(X)=np(1−p)."
-          ],
-          "solution": "(a) $P(X=4)=\\binom{25}{4}(0.15)^4(0.85)^{21}=0.2110$. [M1] [A1]\n(b) $E(X)=np=3.75$ [B1] and $\\mathrm{Var}(X)=np(1-p)=3.1875$. [B1]\n(c) Trials must be independent with a constant success probability (and two outcomes per trial). [B1]",
-          "subtopic": "Binomial and discrete distributions",
-          "marks": 5,
-          "id": "al-2019jun-s-q03c",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2019, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
           "prompt": "Let $X\\sim B(35,0.15)$.\n(a) Find $P(X=4)$. (2)\n(b) Find $E(X)$ and $\\mathrm{Var}(X)$. (2)\n(c) State one condition needed for a binomial model to be appropriate. (1)",
           "hints": [
             "Use the binomial probability formula.",
@@ -12809,20 +11415,6 @@
           "marks": 6,
           "id": "al-2019jun-s-q04c",
           "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2019, Q4",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A claim is that the probability of success is greater than $0.35$. A random sample of $40$ trials gives $19$ successes.\n(a) State suitable hypotheses. (2)\n(b) Calculate the one-tailed p-value using a binomial model. (2)\n(c) At the 5% level, state the conclusion in context. (2)",
-          "hints": [
-            "The alternative hypothesis should reflect 'greater than'.",
-            "For an upper-tail test use P(X≥observed)."
-          ],
-          "solution": "(a) $H_0:p=0.35$, $H_1:p>0.35$. [B1] [B1]\n(b) Under $H_0$, $X\\sim B(40,0.35)$ and $P(X\\ge19)=0.0699$. [M1] [A1]\n(c) Since $0.0699 > 0.05$, do not reject $H_0$. [M1]\nThere is insufficient evidence that the success probability is greater than $0.35$. [A1]",
-          "subtopic": "Hypothesis testing",
-          "marks": 6,
-          "id": "al-2020oct-s-q04a",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), October 2020, Q4",
           "year": "",
           "paper": ""
         },
@@ -13379,90 +11971,6 @@
           "marks": 5,
           "id": "al-2018jun-m-q03c",
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q8",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=3t^2+10$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=3$. (2)\n(b) Find its displacement from the origin at $t=3$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=6t$. [M1]\nAt $t=3$, acceleration $=18$ m s$^{-2}$. [A1]\n(b) $s=\\int(3t^2+10)dt=\\frac{3}3t^3+10t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(3)=57$ m. [A1]",
-          "subtopic": "Variable acceleration vectors",
-          "marks": 5,
-          "id": "al-2019jun-m-q01a",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=4t^2+11$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=5$. (2)\n(b) Find its displacement from the origin at $t=5$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=8t$. [M1]\nAt $t=5$, acceleration $=40$ m s$^{-2}$. [A1]\n(b) $s=\\int(4t^2+11)dt=\\frac{4}3t^3+11t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(5)=222$ m. [A1]",
-          "subtopic": "Variable acceleration vectors",
-          "marks": 5,
-          "id": "al-2019jun-m-q01b",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=5t^2+4$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=2$. (2)\n(b) Find its displacement from the origin at $t=2$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=10t$. [M1]\nAt $t=2$, acceleration $=20$ m s$^{-2}$. [A1]\n(b) $s=\\int(5t^2+4)dt=\\frac{5}3t^3+4t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(2)=21.3$ m. [A1]",
-          "subtopic": "Variable acceleration vectors",
-          "marks": 5,
-          "id": "al-2019jun-m-q01c",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=5t^2+6$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=5$. (2)\n(b) Find its displacement from the origin at $t=5$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=10t$. [M1]\nAt $t=5$, acceleration $=50$ m s$^{-2}$. [A1]\n(b) $s=\\int(5t^2+6)dt=\\frac{5}3t^3+6t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(5)=238$ m. [A1]",
-          "subtopic": "Constant acceleration",
-          "marks": 5,
-          "id": "al-2019jun-m-q03a",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=6t^2+7$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=2$. (2)\n(b) Find its displacement from the origin at $t=2$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=12t$. [M1]\nAt $t=2$, acceleration $=24$ m s$^{-2}$. [A1]\n(b) $s=\\int(6t^2+7)dt=\\frac{6}3t^3+7t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(2)=30$ m. [A1]",
-          "subtopic": "Constant acceleration",
-          "marks": 5,
-          "id": "al-2019jun-m-q03b",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q3",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A particle moves in a straight line with velocity $v=2t^2+8$ m s$^{-1}$. At $t=0$, $s=0$.\n(a) Find its acceleration at $t=4$. (2)\n(b) Find its displacement from the origin at $t=4$. (3)",
-          "hints": [
-            "Acceleration is dv/dt.",
-            "Displacement is found by integrating velocity and using the initial condition."
-          ],
-          "solution": "(a) $a_v=dv/dt=4t$. [M1]\nAt $t=4$, acceleration $=16$ m s$^{-2}$. [A1]\n(b) $s=\\int(2t^2+8)dt=\\frac{2}3t^3+8t+C$. [M1]\n$s(0)=0$ gives $C=0$. [B1]\n$s(4)=74.7$ m. [A1]",
-          "subtopic": "Constant acceleration",
-          "marks": 5,
-          "id": "al-2019jun-m-q03c",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2019, Q3",
           "year": "",
           "paper": ""
         },
@@ -14047,42 +12555,6 @@
             "alt": "Block on a rough inclined plane."
           },
           "id": "al-2020oct-m-q01a",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), October 2020, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A block of mass $6$ kg rests on a rough plane inclined at angle $\\alpha$ where $\\tan\\alpha=0.6$. The block is on the point of sliding down the plane.\n(a) Find the normal reaction. (2)\n(b) Find the coefficient of friction. (3)",
-          "hints": [
-            "Resolve perpendicular to the plane first.",
-            "At limiting equilibrium use F=μR."
-          ],
-          "solution": "(a) Perpendicular to the plane, $R=6g\\cos\\alpha$. [M1]\nUsing $g=9.8$, $R=50.4$ N. [A1]\n(b) Limiting friction $F=\\mu R$. [B1]\nAlong the plane, $mg\\sin\\alpha=\\mu mg\\cos\\alpha$. [M1]\nSo $\\mu=\\tan\\alpha=0.6$. [A1]",
-          "subtopic": "Inclined planes and friction",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" role=\"img\"><line x1=\"45\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"currentColor\"/><line x1=\"45\" y1=\"190\" x2=\"325\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"205\" y=\"105\" width=\"35\" height=\"26\" fill=\"none\" stroke=\"currentColor\" transform=\"rotate(-24 222 118)\"/><text x=\"88\" y=\"182\" fill=\"currentColor\">α</text><text x=\"220\" y=\"101\" fill=\"currentColor\">P</text></svg>",
-            "alt": "Block on a rough inclined plane."
-          },
-          "id": "al-2020oct-m-q01b",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), October 2020, Q1",
-          "year": "",
-          "paper": ""
-        },
-        {
-          "prompt": "A block of mass $7$ kg rests on a rough plane inclined at angle $\\alpha$ where $\\tan\\alpha=0.75$. The block is on the point of sliding down the plane.\n(a) Find the normal reaction. (2)\n(b) Find the coefficient of friction. (3)",
-          "hints": [
-            "Resolve perpendicular to the plane first.",
-            "At limiting equilibrium use F=μR."
-          ],
-          "solution": "(a) Perpendicular to the plane, $R=7g\\cos\\alpha$. [M1]\nUsing $g=9.8$, $R=54.9$ N. [A1]\n(b) Limiting friction $F=\\mu R$. [B1]\nAlong the plane, $mg\\sin\\alpha=\\mu mg\\cos\\alpha$. [M1]\nSo $\\mu=\\tan\\alpha=0.75$. [A1]",
-          "subtopic": "Inclined planes and friction",
-          "marks": 5,
-          "diagram": {
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" width=\"100%\" role=\"img\"><line x1=\"45\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"currentColor\"/><line x1=\"45\" y1=\"190\" x2=\"325\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"205\" y=\"105\" width=\"35\" height=\"26\" fill=\"none\" stroke=\"currentColor\" transform=\"rotate(-24 222 118)\"/><text x=\"88\" y=\"182\" fill=\"currentColor\">α</text><text x=\"220\" y=\"101\" fill=\"currentColor\">P</text></svg>",
-            "alt": "Block on a rough inclined plane."
-          },
-          "id": "al-2020oct-m-q01c",
           "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), October 2020, Q1",
           "year": "",
           "paper": ""

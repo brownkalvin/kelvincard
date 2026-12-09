@@ -1296,48 +1296,6 @@
     "category": "Paper 2 – Computational thinking, algorithms and programming",
     "questions": [
       {
-        "id": "gcse-cs-ocr-2-5-programming-languages-and-ides-01a",
-        "marks": 4,
-        "prompt": "Compare a compiler with an interpreter.",
-        "hints": [
-          "Identify the key idea from Translators and languages that the question is testing.",
-          "Make a paired comparison: state what each term does, then give a clear difference between them."
-        ],
-        "solution": "A compiler translates a whole program before execution. [B1]\nIt can produce executable/object code that can be run again without retranslating. [B1]\nAn interpreter translates and executes code statement by statement. [B1]\nInterpreters can make testing/debugging convenient but usually add translation overhead during execution. [B1]",
-        "paper": "Paper 2 – Computational thinking, algorithms and programming",
-        "subtopic": "Translators and languages",
-        "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.5 Programming languages and IDEs family 01",
-        "year": "Current specification"
-      },
-      {
-        "id": "gcse-cs-ocr-2-5-programming-languages-and-ides-01b",
-        "marks": 3,
-        "prompt": "Explain one reason to use a high-level language instead of assembly language.",
-        "hints": [
-          "Identify the key idea from Translators and languages that the question is testing.",
-          "Link each point to why it matters or what effect it has, rather than only naming the term."
-        ],
-        "solution": "High-level code is closer to human-readable notation. [B1]\nComplex tasks can be expressed using fewer statements. [B1]\nIt is usually more portable across processor architectures. [B1]",
-        "paper": "Paper 2 – Computational thinking, algorithms and programming",
-        "subtopic": "Translators and languages",
-        "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.5 Programming languages and IDEs family 01",
-        "year": "Current specification"
-      },
-      {
-        "id": "gcse-cs-ocr-2-5-programming-languages-and-ides-01c",
-        "marks": 3,
-        "prompt": "Explain the purpose of an assembler.",
-        "hints": [
-          "Identify the key idea from Translators and languages that the question is testing.",
-          "Link each point to why it matters or what effect it has, rather than only naming the term."
-        ],
-        "solution": "Assembly language uses mnemonics and symbolic operands. [B1]\nAn assembler translates assembly instructions into machine code. [B1]\nThe resulting machine code can be executed by the processor. [B1]",
-        "paper": "Paper 2 – Computational thinking, algorithms and programming",
-        "subtopic": "Translators and languages",
-        "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.5 Programming languages and IDEs family 01",
-        "year": "Current specification"
-      },
-      {
         "id": "gcse-cs-ocr-2-5-programming-languages-and-ides-02a",
         "marks": 4,
         "prompt": "Give four features of an IDE that support program development.",
