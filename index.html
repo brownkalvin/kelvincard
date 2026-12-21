@@ -195,7 +195,7 @@ button:active:not(:disabled){transform:scale(.975);}
 .qmeta{font-size:.82rem;color:var(--sub);margin-bottom:10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;line-height:1.4;}
 .qmeta .pill{margin-left:0;}
 .qprompt{font-size:1.04rem;line-height:1.6;white-space:pre-wrap;letter-spacing:-.005em;}
-.ink-bar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 8px;}
+.ink-bar{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:6px 0 8px;}
 .ink-bar button{min-height:36px;padding:5px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font:600 .82rem var(--font);}
 .ink-bar button:disabled{opacity:.45;cursor:default;}
 .ink-bar [data-ink-toggle][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
@@ -658,6 +658,8 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .paper-topic{margin:6px 0;}
 .paper-count{color:var(--sub);font-size:.78rem;margin-left:5px;white-space:nowrap;font-variant-numeric:tabular-nums;}
 .paper-folder{margin:12px 0 4px;}
+.paper-difficulty{border:0;padding:0;margin:0;min-width:0;}
+.paper-difficulty legend{padding:0;color:var(--sub);font-size:.78rem;font-weight:600;}
 #paperAllBtn{margin-right:14px;}
 .paper-doc{background:#fff;color:#111;border:.5px solid var(--line);border-radius:16px;padding:28px 26px;margin-top:16px;font-family:Georgia,"Times New Roman",serif;line-height:1.5;box-shadow:var(--shadow-md);}
 .paper-doc .qprompt,.paper-doc .qline .qmark,.paper-doc .diagram{color:#111;}
@@ -3130,7 +3132,7 @@ function attachAnswerHandlers(){
 // Mark-scheme tags may appear inline, together in one bracket, or in consecutive brackets.
 const MARK_TAG = /[ \t]*\[((?:[MABPCE]\d+\s*)+)\]/g;
 const MARK_INFO = { M:"Method mark", A:"Accuracy mark (depends on the method mark before it)", B:"Independent mark", P:"Process mark", C:"Communication mark", E:"Explanation mark" };
-const paper = { topics:null, marks:40, doc:null, view:"paper", error:"", extraPages:(()=>{ try{ return localStorage.getItem("paperExtraPages")!=="0"; }catch(e){ return true; } })() };
+const paper = { topics:null, difficulties:null, marks:40, doc:null, view:"paper", error:"", extraPages:(()=>{ try{ return localStorage.getItem("paperExtraPages")!=="0"; }catch(e){ return true; } })() };
 function setExtraPages(on){ paper.extraPages = !!on; try{ localStorage.setItem("paperExtraPages", on ? "1" : "0"); }catch(e){} }
 function extraPagesToggleHtml(){
   return `<label class="chk" style="margin-top:10px;"><input type="checkbox" data-extra-pages ${paper.extraPages?"checked":""}> <span>Extra lined pages</span></label>`;
@@ -3175,8 +3177,18 @@ function paperTopics(){
   const cat = paperCategory();
   return cat ? ts.filter(t=>(t.category||"General")===cat) : ts;
 }
+function paperQuestionFilter(){
+  const sid = currentSubject();
+  const cutoffs = bandCutoffs(sid);
+  const states = loadQStates();
+  return q => calcAllows(q) && !states[q.id]?.suspended &&
+    (!paper.difficulties || paper.difficulties.has(difficultyOf(q.marks, sid, cutoffs).key));
+}
 function renderPaperSetup(){
   const topics = paperTopics(), subj = subjectInfo();
+  const bands = Object.entries(difficultyBands()).filter(([, label])=>label);
+  paper.difficulties ??= new Set(bands.map(([key])=>key));
+  const eligible = paperQuestionFilter();
   if(paper.topics===null){
     const picked = state.selected.filter(n=>topics.some(t=>t.topic===n));
     paper.topics = picked.length ? picked : topics.map(t=>t.topic);
@@ -3184,14 +3196,14 @@ function renderPaperSetup(){
   const folders = {};
   topics.forEach(t=>{ (folders[t.category] = folders[t.category] || []).push(t); });
   // A paper uses at most one version of each original question, so count the best mark total per original.
-  const families = groupPaperFamilies(paperPool());
+  const families = groupPaperFamilies(paperPool(eligible));
   const avail = [...families.values()].reduce((n, variants)=>n + Math.max(...variants.keys()), 0);
   const chk = t=>{
-    const pool = t.questions.filter(q=>calcAllows(q) && !getQState(q.id).suspended);
+    const pool = t.questions.filter(eligible);
     return `<label class="chk paper-topic"><input type="checkbox" data-paper-topic="${esc(t.topic)}" ${paper.topics.includes(t.topic)?"checked":""}> <span>${esc(t.topic)} <span class="paper-count">${pool.length} q · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks</span></span></label>`;
   };
   return `<div class="toprow"><h2>Generate a paper</h2><button class="link-btn" id="paperBackBtn">Back</button></div>
-    <div class="sub">Pick the topics and how many marks you want. You'll get a numbered exam-style paper, plus a separate mark scheme with fully worked solutions, both ready to save as PDFs.</div>
+    <div class="sub">Pick the topics, difficulty and total marks. The question paper and worked mark scheme can each be saved as a PDF.</div>
     ${!topics.length ? `<div class="card">There aren't any ${esc(subj.name)} questions yet.</div>` : `
     <div class="card paper-controls">
       ${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat" style="margin-top:0;">Paper</label>
@@ -3199,6 +3211,12 @@ function renderPaperSetup(){
       <label class="field" for="paperMarks" ${!isGcseMaths() && paperCategories().length>1 ? "" : 'style="margin-top:0;"'}>Total marks</label>
       <div class="paper-chips">${[20,40,60,80,100].map(n=>`<button type="button" class="icon-btn${paper.marks===n?" accent":""}" data-paper-marks="${n}">${n}</button>`).join("")}</div>
       <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}">
+      <fieldset class="paper-difficulty">
+        <legend>Difficulty</legend>
+        <div class="diff-row">
+          ${bands.map(([key, label])=>`<label class="chk"><input type="checkbox" data-paper-difficulty="${key}" ${paper.difficulties.has(key)?"checked":""}> <span>${esc(label)}</span></label>`).join("")}
+        </div>
+      </fieldset>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}
     </div>
     <div class="card">
@@ -3210,12 +3228,12 @@ function renderPaperSetup(){
     ${paper.error ? `<div class="auth-msg err">${esc(paper.error)}</div>` : ""}
     <button class="btn-primary" id="paperGoBtn">Generate paper</button>`}`;
 }
-function paperPool(){
+function paperPool(eligible = paperQuestionFilter()){
   const chosen = new Set(paper.topics||[]);
   const out = [];
   const prompts = new Set();
   paperTopics().filter(t=>chosen.has(t.topic)).forEach(t=>t.questions.forEach(q=>{
-    if(!calcAllows(q) || getQState(q.id).suspended) return;
+    if(!eligible(q)) return;
     const prompt = JSON.stringify([q.prompt.trim(), q.table, q.diagram]);
     if(prompts.has(prompt)) return;
     prompts.add(prompt);
@@ -3255,8 +3273,10 @@ function closestPaper(pool, target){
 // versions of the same original question.
 function buildPaper(){
   const target = Math.max(5, Math.min(200, parseInt(paper.marks)||40));
+  if(paper.difficulties?.size === 0) return { error:"Select at least one difficulty." };
+  if(!paper.topics?.length) return { error:"Select at least one topic." };
   const pool = shuffleArr(paperPool());
-  if(!pool.length) return { error:"Choose at least one topic with questions." };
+  if(!pool.length) return { error:"No questions match these topics and filters." };
   const byTopic = {};
   pool.forEach(q=>{ (byTopic[q.topic] = byTopic[q.topic] || []).push(q); });
   const topicOrder = shuffleArr(Object.keys(byTopic));
@@ -3325,7 +3345,7 @@ function alevelPaperHtml(doc){
     const total = `<div class="pd-total">(Total for Question ${i+1} is ${m} mark${m===1?"":"s"})</div>${i===last ? `<div class="pd-end">TOTAL FOR PAPER IS ${doc.total} MARKS</div>` : ""}`;
     let html = `<section class="al-page" data-ink-group="${esc(paperInkKey(doc, q))}">
       <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${esc(q.topic)}</span></div>
-      ${inkToolbarHtml()}${inkQuestionHtml(q, "display")}
+      ${inkQuestionHtml(q, "display")}
       ${inkAreaHtml("working", "", "al-lines")}${extra ? "" : total}
     </section>`;
     for(let k=1;k<=extra;k++) html += `<section class="al-page al-extra" data-ink-group="${esc(paperInkKey(doc, q, k))}">
@@ -3339,7 +3359,7 @@ function paperDocHtml(doc){
   if(!isGcse(doc.subject)) return alevelPaperHtml(doc);
   const qs = doc.questions.map((q,i)=>`<section class="pd-q" data-ink-group="${esc(paperInkKey(doc, q))}">
       <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${esc(q.topic)}${isGcseMaths(doc.subject) && typeof q.calculator==="boolean" && doc.calc==="mixed" ? (q.calculator ? " · 🧮 calculator" : " · ✏️ non-calculator") : ""}</span></div>
-      ${inkToolbarHtml()}${inkQuestionHtml(q, "display")}
+      ${inkQuestionHtml(q, "display")}
       ${inkAreaHtml("working", answerLinesHtml(q))}
       <div class="pd-total">(Total for Question ${i+1} is ${q.marks||1} mark${(q.marks||1)===1?"":"s"})</div>
     </section>`).join("");
@@ -3387,13 +3407,21 @@ function printPaper(){
 function attachPaperHandlers(){
   if(state.screen==="paperSetup"){
     const back = document.getElementById("paperBackBtn"); if(back) back.onclick = ()=>{ state.screen = "select"; render(); };
+    document.querySelectorAll("[data-paper-difficulty]").forEach(b=>{ b.onchange = ()=>{
+      const key = b.dataset.paperDifficulty;
+      if(b.checked) paper.difficulties.add(key);
+      else paper.difficulties.delete(key);
+      paper.error = "";
+      render();
+      document.querySelector(`[data-paper-difficulty="${key}"]`)?.focus({preventScroll:true});
+    }; });
     document.querySelectorAll("[data-paper-topic]").forEach(b=>{ b.onchange = ()=>{
       const n = b.dataset.paperTopic;
       paper.topics = b.checked ? [...new Set([...paper.topics, n])] : paper.topics.filter(x=>x!==n);
       paper.error = ""; render();
     }; });
-    const all = document.getElementById("paperAllBtn"); if(all) all.onclick = ()=>{ paper.topics = paperTopics().map(t=>t.topic); render(); };
-    const none = document.getElementById("paperNoneBtn"); if(none) none.onclick = ()=>{ paper.topics = []; render(); };
+    const all = document.getElementById("paperAllBtn"); if(all) all.onclick = ()=>{ paper.topics = paperTopics().map(t=>t.topic); paper.error = ""; render(); };
+    const none = document.getElementById("paperNoneBtn"); if(none) none.onclick = ()=>{ paper.topics = []; paper.error = ""; render(); };
     document.querySelectorAll("[data-paper-marks]").forEach(b=>{ b.onclick = ()=>{ paper.marks = Number(b.dataset.paperMarks); render(); }; });
     const mk = document.getElementById("paperMarks");
     if(mk) mk.oninput = ()=>{   // update without redrawing, so the Generate button still works on the first tap
@@ -3427,7 +3455,7 @@ function attachPaperHandlers(){
   if(pc) pc.onchange = ()=>{ paper.category = pc.value; try{ localStorage.setItem("paperCategory", pc.value); }catch(e){} paper.topics = null; paper.error = ""; render(); };
   document.querySelectorAll("[data-extra-pages]").forEach(b=>{ b.onchange = ()=>{ setExtraPages(b.checked); render(); }; });
   const open = document.getElementById("openPaperBtn");
-  if(open) open.onclick = ()=>{ paper.topics = null; paper.error = ""; state.screen = "paperSetup"; render(); window.scrollTo(0,0); };
+  if(open) open.onclick = ()=>{ paper.topics = null; paper.difficulties = null; paper.error = ""; state.screen = "paperSetup"; render(); window.scrollTo(0,0); };
 }
 
 // ======================= ADVERTS, SPONSOR & SUPPORT =======================
@@ -3867,11 +3895,12 @@ function inkQuestionHtml(q, tableMode){
   const table = tableHtml(q, tableMode), figure = figureHtml(q);
   return inkAreaHtml("prompt", `<div class="qprompt">${fmtPrompt(q.prompt)}</div>`)
     + (table ? inkAreaHtml("table", table) : "")
-    + (figure ? inkAreaHtml("figure", figure) : "");
+    + (figure ? inkAreaHtml("figure", figure) : "")
+    + inkToolbarHtml();
 }
 function practiceInkHtml(q, tableMode){
   return `<div data-ink-group="${esc("question:"+q.id)}">
-    ${inkToolbarHtml()}${inkQuestionHtml(q, tableMode)}
+    ${inkQuestionHtml(q, tableMode)}
     ${inkAreaHtml("working", "", "ink-working", true)}
   </div>`;
 }
@@ -3990,10 +4019,10 @@ function difficultyBands(sid){
     ? { easy:"Easy (1 mark)", medium:"Medium (2–4 marks)", hard:"Hard (5+ marks)" }
     : { easy:"Easy (1–3 marks)", medium:"Medium (4–6 marks)", hard:"Hard (7+ marks)" };
 }
-function difficultyOf(marks, sid){
+function difficultyOf(marks, sid, cutoffs = bandCutoffs(sid)){
   const m = marks||1;
   const E = {key:"easy",label:"Easy"}, M = {key:"medium",label:"Medium"}, H = {key:"hard",label:"Hard"};
-  const c = bandCutoffs(sid);
+  const c = cutoffs;
   if(c){
     if(m >= c.hardMin) return H;
     if(m <= c.easyMax || !c.medium) return E;   // with no middle band, anything below Hard is Easy
@@ -4026,7 +4055,8 @@ function calcToggleHtml(){
 document.addEventListener("click", (e)=>{
   const b = e.target.closest("[data-calc]"); if(!b) return;
   try{ localStorage.setItem(CALC_KEY, b.dataset.calc); }catch(err){}
-  if(state.screen==="browse") render(); else render();
+  if(state.screen==="paperSetup") paper.error = "";
+  render();
 });
 function gradeBadge(pct, small, sid){
   const g = gradeForPct(pct, sid);
@@ -4252,15 +4282,14 @@ const CATEGORY_SHORT = { "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":
   "Genetics, populations, evolution and ecosystems":"Populations & evolution", "The control of gene expression":"Gene expression",
   "Maths and practical skills":"Maths & practicals" };
 function categoryTopicNames(cat){ return getAllTopics().filter(t=>(t.category||"General")===cat && t.questions.length>0).map(t=>t.topic); }
+function categorySelectLabel(cat, names){
+  const all = names.every(n=>state.selected.includes(n));
+  return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
+}
 function categorySelectButtons(topics){
-  if(isGcseMaths()) return "";
   const cats = [...new Set(topics.filter(t=>t.questions.length>0).map(t=>t.category||"General"))];
   if(cats.length<2) return "";
-  return cats.map(cat=>{
-    const names = categoryTopicNames(cat), short = CATEGORY_SHORT[cat] || cat;
-    const all = names.length>0 && names.every(n=>state.selected.includes(n));
-    return `<button class="btn-ghost" data-select-cat="${esc(cat)}">${all ? "Clear " : "Select all "}${esc(short)}</button>`;
-  }).join("");
+  return cats.map(cat=>`<button class="btn-ghost" data-select-cat="${esc(cat)}">${esc(categorySelectLabel(cat, categoryTopicNames(cat)))}</button>`).join("");
 }
 function renderSelect(){
   const topics = getAllTopics();
@@ -4840,20 +4869,31 @@ function attachHandlers(){
     render();
   };
   const selectAllBtn = document.getElementById("selectAllBtn");
-  if(selectAllBtn) selectAllBtn.onclick = ()=>{
-    syncOptionsFromDOM();
-    const allNames = getAllTopics().map(t=>t.topic);
-    const allSelected = allNames.length>0 && allNames.every(n=>state.selected.includes(n));
-    state.selected = allSelected ? [] : allNames;
-    render();
-  };
-  document.querySelectorAll("[data-select-cat]").forEach(b=>{ b.onclick = ()=>{
-    syncOptionsFromDOM();
-    const names = categoryTopicNames(b.dataset.selectCat);
-    const all = names.every(n=>state.selected.includes(n));
-    state.selected = all ? state.selected.filter(n=>!names.includes(n)) : [...new Set([...state.selected, ...names])];
-    render();
-  }; });
+  if(selectAllBtn){
+    const topicChecks = [...document.querySelectorAll("input[data-topic]")];
+    const categoryButtons = [...document.querySelectorAll("[data-select-cat]")].map(button=>{
+      const category = button.dataset.selectCat;
+      return {button, category, names:categoryTopicNames(category)};
+    });
+    const updateSelection = ()=>{
+      syncSelectionFromDOM();
+      selectAllBtn.textContent = topicChecks.every(box=>box.checked) ? "Clear all" : "Select all topics";
+      categoryButtons.forEach(({button, category, names})=>{
+        button.textContent = categorySelectLabel(category, names);
+      });
+    };
+    const toggleTopics = boxes=>{
+      const checked = !boxes.every(box=>box.checked);
+      boxes.forEach(box=>{ box.checked = checked; });
+      updateSelection();
+    };
+    topicChecks.forEach(box=>{ box.onchange = updateSelection; });
+    selectAllBtn.onclick = ()=>toggleTopics(topicChecks);
+    categoryButtons.forEach(({button, names})=>{
+      const boxes = topicChecks.filter(box=>names.includes(box.dataset.topic));
+      button.onclick = ()=>toggleTopics(boxes);
+    });
+  }
   const resetBtn = document.getElementById("resetBtn");
   if(resetBtn) resetBtn.onclick = ()=>{
     if(confirm("Reset all saved progress and scheduling? Your coins and themes are kept.")){ markReset(); state.progress = {}; saveProgress(state.progress); saveQStates({}); saveAttempts([]); render(); }
