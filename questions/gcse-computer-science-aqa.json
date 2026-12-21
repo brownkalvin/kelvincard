@@ -4,6 +4,21 @@
     "category": "Paper 1 – Computational thinking and programming skills",
     "questions": [
       {
+        "id": "gcse-cs-aqa-shadow-parcel-trace",
+        "marks": 5,
+        "prompt": "A volunteer checks parcels containing 11, 6 and 9 badges, in that order. Badges cannot be moved between parcels.\ntotal ← 0\nloose ← 0\nFOR EACH size IN [11, 6, 9]\n  total ← total + size DIV 4\n  loose ← loose + size MOD 4\nENDFOR\nOUTPUT total, loose\n(a) Give total and loose after each parcel size has been processed. (3)\n(b) Give the output and explain what total counts. (2)",
+        "hints": [
+          "DIV gives the integer quotient. MOD gives the remainder.",
+          "Each parcel size is processed separately."
+        ],
+        "solution": "(a) After 11: total = 2, loose = 3. [B1]\nAfter 6: total = 3, loose = 5. [B1]\nAfter 9: total = 5, loose = 6. [B1]\n\n(b) Output: 5, 6. [B1]\ntotal counts full groups of four within individual parcels. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Tracing integer division and remainders",
+        "inspiredBy": "AQA GCSE Computer Science Paper 1A (June 2023) style: Tracing integer division and remainders",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-1/June%202023%20QP%20-%20Paper%201A%20AQA%20Computer%20Science%20GCSE.pdf"
+      },
+      {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-01a",
         "marks": 3,
         "prompt": "Trace this algorithm for the list [4, 7, 2, 9].\ntotal = 0\nFOR each x in the list\n  IF x MOD 2 = 1 THEN total = total + x\nOUTPUT total",
@@ -171,6 +186,21 @@
     "topic": "Programming",
     "category": "Paper 1 – Computational thinking and programming skills",
     "questions": [
+      {
+        "id": "gcse-cs-aqa-shadow-initial-tags",
+        "marks": 4,
+        "prompt": "FIRST(s) returns the first character of a non-empty string and & concatenates strings.\nFUNCTION MakeTag(first, last)\n  IF LENGTH(first) = 0 OR LENGTH(last) = 0 THEN\n    RETURN 'invalid'\n  ENDIF\n  RETURN FIRST(first) & FIRST(last)\nENDFUNCTION\n(a) Give the return values for MakeTag('Mira', 'Patel') and MakeTag('Jo', 'Ng'). (2)\n(b) Explain why MakeTag('', 'Li') returns 'invalid'. (1)\n(c) Give a change that rejects a first name of one character while still accepting 'Jo'. (1)",
+        "hints": [
+          "LENGTH counts characters.",
+          "The guard is evaluated before the return that makes a tag."
+        ],
+        "solution": "(a) 'MP'. [B1]\n'JN'. [B1]\n\n(b) The empty first name has length 0, making the condition true. [B1]\n\n(c) Use LENGTH(first) < 2 in place of LENGTH(first) = 0. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "String functions and conditional validation",
+        "inspiredBy": "AQA GCSE Computer Science Paper 1A (June 2023) style: String functions and conditional validation",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-1/June%202023%20QP%20-%20Paper%201A%20AQA%20Computer%20Science%20GCSE.pdf"
+      },
       {
         "id": "gcse-cs-aqa-programming-01a",
         "marks": 4,
@@ -345,6 +375,21 @@
     "topic": "Fundamentals of data representation",
     "category": "Paper 2 – Computing concepts",
     "questions": [
+      {
+        "id": "gcse-cs-aqa-shadow-field-audio",
+        "marks": 5,
+        "prompt": "A field recorder captures a 12-second mono clip at 8 000 samples per second and 16 bits per sample. Ignore headers and compression.\n(a) Calculate the minimum file size in bytes. (3)\n(b) The recorder can double its sample rate or double its sample resolution. Explain what each change affects. (2)",
+        "hints": [
+          "Count the samples before multiplying by the bits per sample.",
+          "Divide bits by eight to obtain bytes."
+        ],
+        "solution": "(a) 8 000 × 12 = 96 000 samples. [M1]\n96 000 × 16 = 1 536 000 bits. [M1]\n1 536 000 ÷ 8 = 192 000 bytes. [A1]\n\n(b) A higher sample rate measures the signal more often. [B1]\nA higher resolution allows more distinct amplitude levels. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Sampled audio and storage",
+        "inspiredBy": "AQA GCSE Computer Science Paper 2 (June 2023) style: Sampled audio and storage",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-2/June%202023%20QP%20-%20Paper%202%20AQA%20Computer%20Science%20GCSE.pdf"
+      },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-01a",
         "marks": 3,

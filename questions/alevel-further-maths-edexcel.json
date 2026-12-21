@@ -1035,6 +1035,26 @@
    "category": "Core Pure",
    "questions": [
     {
+     "id": "fm-shadow-locus-half-disc",
+     "marks": 7,
+     "prompt": "Let $z=x+iy$. The diagram shows the boundary of $|z-(1+2i)|\\le 4$ and two reference points.\n(a) Show that $|z-(4+2i)|\\le |z-(-2+2i)|$ is equivalent to $x\\ge 1$. (3)\n(b) Find the endpoints of the straight part of the boundary of the region satisfying both inequalities, giving them as complex numbers. (2)\n(c) Find the exact area of the region satisfying both inequalities. (2)",
+     "hints": [
+      "Square both distance expressions and cancel the common terms.",
+      "The line passes through the centre of the disc."
+     ],
+     "solution": "(a) The squared inequality is $(x-4)^2+(y-2)^2\\le(x+2)^2+(y-2)^2$. [M1]\nThis simplifies to $12\\le 12x$. [M1]\nHence $x\\ge1$. [A1]\n\n(b) Set $x=1$ in $(x-1)^2+(y-2)^2=16$ to get $y=2\\pm4$. [M1]\nThe endpoints are $1-2i$ and $1+6i$. [A1]\n\n(c) The allowed region is a semicircle with radius 4. [M1]\nIts area is $\\tfrac12\\pi(4^2)=8\\pi$. [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Intersecting a disc and a distance inequality",
+     "inspiredBy": "Edexcel Further Maths Core Pure 1 (June 2023) style: Intersecting a disc and a distance inequality",
+     "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Core-Pure-1/QP/June%202023%20QP.pdf",
+     "diagram": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 268\" width=\"460\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"16\" y1=\"174\" x2=\"445\" y2=\"174\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"207\" y1=\"250\" x2=\"207\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M439 170l6 4 -6 4 M203 18l4 -6 4 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"432\" y=\"166\" >Re</text><text x=\"216\" y=\"23\" >Im</text><circle cx=\"230\" cy=\"128\" r=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"230\" cy=\"128\" r=\"3\" /><text x=\"237\" y=\"145\" >1+2i</text><circle cx=\"161\" cy=\"128\" r=\"3\" /><text x=\"145\" y=\"104\" >−2+2i</text><circle cx=\"299\" cy=\"128\" r=\"3\" /><text x=\"310\" y=\"108\" text-anchor=\"end\">4+2i</text></g></svg>",
+      "alt": "Argand diagram showing the circle centred at 1+2i with radius 4 and the two reference points −2+2i and 4+2i.",
+      "caption": "The circle and the two reference points. The required region is not shaded."
+     }
+    },
+    {
      "id": "fm-2019jun-cp2-q06a",
      "marks": 9,
      "prompt": "In an Argand diagram, the points $A$, $B$ and $C$ are the vertices of an equilateral triangle with its centre at the origin. The point $A$ represents the complex number $4 + 2 i$.\n(a) Find the complex numbers represented by the points $B$ and $C$, giving your answers in the form $x + iy$, where $x$ and $y$ are real and exact. (6)\nThe points $D$, $E$ and $F$ are the midpoints of the sides of triangle $ABC$.\n(b) Find the exact area of triangle $DEF$. (3)",
@@ -4632,6 +4652,21 @@
    "category": "Core Pure",
    "questions": [
     {
+     "id": "fm-shadow-sensor-settling",
+     "marks": 8,
+     "prompt": "The deviation $y$ of a sensor reading from its resting value is modelled for time $t\\ge0$.\n(a) Solve $y''+4y'+4y=0$ in terms of $t$. (3)\n(b) Find the particular solution given $y(0)=3$ and $y'(0)=-2$. (3)\n(c) Show that $y$ is strictly decreasing for $t\\ge0$. (2)",
+     "hints": [
+      "A repeated characteristic root gives two independent terms.",
+      "Differentiate after applying both initial conditions."
+     ],
+     "solution": "(a) The characteristic equation is $r^2+4r+4=0$. [M1]\nIt has repeated root $r=-2$. [A1]\n$y=(A+Bt)e^{-2t}$. [A1]\n\n(b) $A=3$ from $y(0)$. [B1]\n$y'(0)=B-2A=-2$, so $B=4$. [M1]\n$y=(3+4t)e^{-2t}$. [A1]\n\n(c) $y'=(-2-8t)e^{-2t}$. [M1]\nSince $e^{-2t}>0$ and $-2-8t<0$ for $t\\ge0$, the solution strictly decreases. [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Initial conditions with a repeated root",
+     "inspiredBy": "Edexcel Further Maths Core Pure 2 (June 2023) style: Initial conditions with a repeated root",
+     "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Core-Pure-2/QP/June%202023%20QP.pdf"
+    },
+    {
      "id": "fm-2019jun-cp1-q05a",
      "marks": 13,
      "prompt": "A tank at a chemical plant has a capacity of 100 litres. The tank initially contains 50 litres of pure water. Salt water enters the tank at a rate of 4 litres every minute. Each litre of salt water entering the tank contains 2 grams of salt. It is assumed that the salt water mixes instantly with the contents of the tank upon entry. At the instant when the salt water begins to enter the tank, a valve is opened at the bottom of the tank and the solution in the tank flows out at a rate of 3 litres per minute. Given that there are $S$ grams of salt in the tank after $t$ minutes,\n(a) show that the situation can be modelled by the differential equation $$\\frac{dS}{dt} = 8 - \\frac{3S}{t + 50}$$ (4)\n(b) Hence find the number of grams of salt in the tank after 10 minutes. (5)\nWhen the concentration of salt in the tank reaches 1.5 grams per litre, the valve at the bottom of the tank must be closed.\n(c) Find, to the nearest minute, when the valve would need to be closed. (3)\n(d) Evaluate the model. (1)",
@@ -5380,162 +5415,712 @@
   {
    "topic": "Further trigonometry",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-half-angle-rewrite",
+       "marks": 4,
+       "prompt": "Use $t=\\tan(x/2)$ to rewrite $\\sin x+2\\cos x=2$ as an equation in $t$. Find every solution for $0\\le x<\\pi$, in exact form. (4)",
+       "hints": [
+         "Use $\\sin x=2t/(1+t^2)$ and $\\cos x=(1-t^2)/(1+t^2)$."
+       ],
+       "solution": "Substituting gives $2t+2(1-t^2)=2(1+t^2)$. [M1]\nTherefore $2t(1-2t)=0$ and $t=0$ or $1/2$. [M1 A1]\nThus $x=0$ or $2\\arctan(1/2)$. Both lie in the stated interval. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further trigonometry",
+       "inspiredBy": "Edexcel Further Maths option practice · half angle rewrite"
+     }
+   ]
   },
   {
    "topic": "Further calculus",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-moving-point-arc",
+       "marks": 4,
+       "prompt": "The curve $y=\\cosh x$ is defined for $0\\le x\\le\\ln 2$. Find its exact arc length. (4)",
+       "hints": [
+         "Use $1+\\sinh^2x=\\cosh^2x$ in the arc-length integral."
+       ],
+       "solution": "$y'=\\sinh x$ and the arc length is $\\int_0^{\\ln2}\\sqrt{1+\\sinh^2x}\\,dx$. [M1]\nAs $\\cosh x>0$, the integrand is $\\cosh x$. [A1]\nThe length is $[\\sinh x]_0^{\\ln2}=(2-1/2)/2=3/4$. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further calculus",
+       "inspiredBy": "Edexcel Further Maths option practice · moving point arc"
+     }
+   ]
   },
   {
    "topic": "Further differential equations",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-separable-via-square",
+       "marks": 5,
+       "prompt": "For $x\\ge0$ and $y>0$, the function $y$ satisfies $y'+y=-\\frac{x}{y}$ and $y(0)=2$. Use $u=y^2$ to find an expression for $y$ on its interval of positivity. (5)",
+       "hints": [
+         "Multiply the ODE by $2y$ to obtain a linear equation in $u$."
+       ],
+       "solution": "$u'+2u=-2x$. [M1 A1]\nA particular solution is $-x+1/2$, so $u=Ce^{-2x}-x+1/2$. [M1 A1]\n$u(0)=4$ gives $C=7/2$. Hence $y=\\sqrt{(7/2)e^{-2x}-x+1/2}$ wherever this solution starting at $x=0$ has positive radicand. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further differential equations",
+       "inspiredBy": "Edexcel Further Maths option practice · separable via square"
+     }
+   ]
   },
   {
    "topic": "Coordinate systems (conics)",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-parabola-focus",
+       "marks": 4,
+       "prompt": "On the parabola $y^2=12x$, find the focus and directrix. Show that the point $(3,6)$ is equidistant from the focus and directrix. (4)",
+       "hints": [
+         "Match the equation to $y^2=4ax$."
+       ],
+       "solution": "$4a=12$, so $a=3$. [M1]\nThe focus is $(3,0)$ and directrix is $x=-3$. [A1]\nThe distance to the focus is 6, and the horizontal distance to the directrix is also 6. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Coordinate systems (conics)",
+       "inspiredBy": "Edexcel Further Maths option practice · parabola focus",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 395 253\" width=\"395\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M47 139H367 M137 22V231 M84 37V225\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M272 33Q2 139 272 245\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"190\" cy=\"139\" r=\"4\" /><circle cx=\"190\" cy=\"72.6\" r=\"4\" /><text x=\"199\" y=\"157\" >F</text><text x=\"199\" y=\"60\" >P(3,6)</text><text x=\"16\" y=\"228\" >directrix</text><text x=\"349\" y=\"130\" >x</text><text x=\"147\" y=\"28\" >y</text></g></svg>",
+         "alt": "Right-facing parabola y squared equals 12x, showing the focus F, the vertical directrix and the point P(3,6)."
+       }
+     },
+     {
+       "id": "fm-shadow-ellipse-reflector",
+       "marks": 8,
+       "prompt": "The ellipse has equation $\\frac{x^2}{25}+\\frac{y^2}{9}=1$. The first-quadrant point $P=(3,\\frac{12}{5})$ lies on the ellipse.\n(a) Find the coordinates of both foci. (2)\n(b) Find the equation of the tangent at $P$ in the form $Ax+By=C$, where $A,B,C$ are integers. (3)\n(c) Calculate the exact distance from $P$ to each focus and find their sum. (3)",
+       "hints": [
+         "For this ellipse $c^2=a^2-b^2$.",
+         "Implicit differentiation gives the tangent gradient."
+       ],
+       "solution": "(a) $c^2=25-9=16$. [M1]\nThe foci are $(-4,0)$ and $(4,0)$. [A1]\n\n(b) Implicit differentiation gives $\\frac{2x}{25}+\\frac{2y}{9}y'=0$. [M1]\nAt $P$, $y'=-\\frac{9}{20}$. [A1]\n$y-\\frac{12}{5}=-\\frac{9}{20}(x-3)$, so $9x+20y=75$. [A1]\n\n(c) Use the differences in the $x$-coordinates of 7 and 1, and the common difference in $y$ of $\\frac{12}{5}$. [M1]\nThe distances from the left and right foci are respectively $\\frac{37}{5}$ and $\\frac{13}{5}$. [A1]\nTheir sum is 10. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Tangents and focal distances of an ellipse",
+       "inspiredBy": "Edexcel Further Maths Further Pure 1 (June 2023) style: Tangents and focal distances of an ellipse",
+       "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Further-Pure-1/QP/June%202023%20QP.pdf",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 250\" width=\"490\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"16\" y1=\"123\" x2=\"475\" y2=\"123\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"245\" y1=\"232\" x2=\"245\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M469 119l6 4 -6 4 M241 18l4 -6 4 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"462\" y=\"115\" >x</text><text x=\"254\" y=\"23\" >y</text><ellipse cx=\"245\" cy=\"123\" rx=\"150\" ry=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"51\" r=\"3\" /><text x=\"343\" y=\"43\" >P (3, 12/5)</text><text x=\"79\" y=\"141\" text-anchor=\"middle\">−5</text><text x=\"412\" y=\"141\" text-anchor=\"middle\">5</text><text x=\"229\" y=\"28\" >3</text><text x=\"220\" y=\"229\" >−3</text></g></svg>",
+         "alt": "Ellipse centred at the origin with horizontal and vertical semi-axes of lengths 5 and 3. P is marked on the ellipse in the first quadrant at (3, 12/5)."
+       }
+     }
+   ]
   },
   {
    "topic": "Further vectors",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-intersection-two-planes",
+       "marks": 5,
+       "prompt": "Find a vector equation for the line common to the planes $x+y+z=4$ and $2x-y+z=1$. (5)",
+       "hints": [
+         "Set $z$ to zero for one point. A vector perpendicular to both normals is parallel to the line."
+       ],
+       "solution": "With $z=0$, solving gives $x=5/3$, $y=7/3$. [M1 A1]\n$ (1,1,1)\\times(2,-1,1)=(2,1,-3)$. [M1 A1]\nThe line is $\\mathbf r=(5/3,7/3,0)+\\lambda(2,1,-3)$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further vectors",
+       "inspiredBy": "Edexcel Further Maths option practice · intersection two planes"
+     }
+   ]
   },
   {
    "topic": "Inequalities",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-sign-chart-rational",
+       "marks": 4,
+       "prompt": "Solve $\\frac{x-3}{(x-1)(x+2)}\\ge0$ for real $x$. (4)",
+       "hints": [
+         "Split the number line at the two poles and the zero."
+       ],
+       "solution": "Critical values are $-2,1,3$, with the poles excluded. [M1]\nTesting the intervals gives signs $-,+,-,+$ in order. [M1 A1]\nThe solution is $(-2,1)\\cup[3,\\infty)$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Inequalities",
+       "inspiredBy": "Edexcel Further Maths option practice · sign chart rational"
+     }
+   ]
   },
   {
    "topic": "Numerical methods",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-newton-cubic",
+       "marks": 4,
+       "prompt": "Starting with $x_0=2$, apply two Newton–Raphson iterations to solve $x^3-x-6=0$ for the root near 2. State what happens and explain why. (4)",
+       "hints": [
+         "Check the value of the function at the starting point first."
+       ],
+       "solution": "$f'(x)=3x^2-1$ and the update is $x_{n+1}=x_n-(x_n^3-x_n-6)/(3x_n^2-1)$. [M1 A1]\n$f(2)=0$ and $f'(2)=11$, so $x_1=x_2=2$. [A1]\nThe starting point already equals an exact root, so the Newton correction vanishes at each step. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Numerical methods",
+       "inspiredBy": "Edexcel Further Maths option practice · newton cubic"
+     },
+     {
+       "id": "fm-coverage-newton-log-equation",
+       "marks": 4,
+       "prompt": "Use $x_0=2$ and two Newton–Raphson iterations to approximate the root of $\\ln x+x-3=0$. Give $x_1$ and $x_2$ to four decimal places. (4)",
+       "hints": [
+         "Differentiate $\\ln x+x-3$ before applying the update."
+       ],
+       "solution": "$f'(x)=1/x+1$. [B1]\n$x_{n+1}=x_n-(\\ln x_n+x_n-3)/(1+1/x_n)$. [M1]\n$x_1=2.2046$ to 4 d.p. [A1]\nUsing the unrounded iterate gives $x_2=2.2079$ to 4 d.p. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Numerical methods",
+       "inspiredBy": "Edexcel Further Maths option practice · newton log equation"
+     }
+   ]
   },
   {
    "topic": "Number theory",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-consecutive-sum-parity",
+       "marks": 3,
+       "prompt": "Prove that the sum of any four consecutive integers cannot be divisible by 4. (3)",
+       "hints": [
+         "Write the four integers in terms of the first one."
+       ],
+       "solution": "The sum is $n+(n+1)+(n+2)+(n+3)=4n+6$. [M1 A1]\n$4n+6=4(n+1)+2$ has remainder 2 on division by 4, so the sum cannot be divisible by 4. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Number theory",
+       "inspiredBy": "Edexcel Further Maths option practice · consecutive sum parity"
+     }
+   ]
   },
   {
    "topic": "Groups",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-rectangle-symmetry-group",
+       "marks": 5,
+       "prompt": "A non-square rectangle has symmetry operations $e$ (identity), $h$ (horizontal reflection), $v$ (vertical reflection) and $r$ (half-turn). Calculate $hv$, $rh$ and the order of every element. Explain whether the group is cyclic. (5)",
+       "hints": [
+         "Applying either reflection twice returns every point to its original position."
+       ],
+       "solution": "Horizontal and vertical reflections compose to give the half-turn, so $hv=r$. [B1]\nSince $r=vh$ and $h^2=e$, $rh=v$. [M1 A1]\nThe orders are 1 for $e$ and 2 for each other element. [B1]\nA cyclic group of order 4 would need an element of order 4, so this group is not cyclic. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Groups",
+       "inspiredBy": "Edexcel Further Maths option practice · rectangle symmetry group"
+     }
+   ]
   },
   {
    "topic": "Further complex numbers",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-angle-doubling-preimages",
+       "marks": 3,
+       "prompt": "Let $z$ lie on the unit circle in the Argand plane. Find all $z$ such that $z^2=(1+i)/\\sqrt2$. Give the solutions in exponential form and explain their geometric separation. (3)",
+       "hints": [
+         "The arguments of $z^2$ equal $\\pi/4$ modulo $2\\pi$."
+       ],
+       "solution": "Write $z=e^{i\\theta}$, so $2\\theta=\\pi/4+2k\\pi$. [M1]\nHence $z=e^{i\\pi/8}$ or $z=e^{9i\\pi/8}$. [A1]\nTheir arguments differ by $\\pi$, so the points are diametrically opposite. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further complex numbers",
+       "inspiredBy": "Edexcel Further Maths option practice · angle doubling preimages"
+     }
+   ]
   },
   {
    "topic": "Recurrence relations",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-two-root-recurrence",
+       "marks": 5,
+       "prompt": "Given $u_{n+2}-5u_{n+1}+6u_n=0$, $u_0=4$ and $u_1=9$, find a formula for $u_n$ and calculate $u_4$. (5)",
+       "hints": [
+         "Find both roots of the characteristic equation."
+       ],
+       "solution": "$r^2-5r+6=(r-2)(r-3)$. [M1]\nHence $u_n=A2^n+B3^n$. [A1]\nThe initial conditions give $A+B=4$ and $2A+3B=9$, so $A=3,B=1$. [M1 A1]\n$u_4=3(16)+81=129$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Recurrence relations",
+       "inspiredBy": "Edexcel Further Maths option practice · two root recurrence"
+     }
+   ]
   },
   {
    "topic": "Further matrix algebra",
    "category": "Further Pure",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-diagonalise-two-by-two",
+       "marks": 5,
+       "prompt": "The matrix $M=\\begin{pmatrix}3&1\\\\1&3\\end{pmatrix}$ acts on the plane. Find a real diagonal matrix $D$ and an invertible $P$ satisfying $M=PDP^{-1}$, and hence find the top-left entry of $M^4$. (5)",
+       "hints": [
+         "Check the vectors $(1,1)$ and $(1,-1)$."
+       ],
+       "solution": "Eigenvalues are 4 and 2, with eigenvectors $(1,1)$ and $(1,-1)$. [M1 A1]\nTake $P=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}$ and $D=\\operatorname{diag}(4,2)$. [A1]\nSince $P^{-1}=P/2$, the top-left entry of $PD^4P^{-1}$ is $(4^4+2^4)/2=136$. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further matrix algebra",
+       "inspiredBy": "Edexcel Further Maths option practice · diagonalise two by two"
+     }
+   ]
   },
   {
    "topic": "Momentum and impulse",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-impulse-force-function",
+       "marks": 5,
+       "prompt": "A 3 kg trolley moves along a line at $-2$ m/s. It experiences a resultant force $F=12t$ newtons for $0\\le t\\le2$ seconds, with positive $F$ acting to the right. Find its velocity at $t=2$ and the time at which it reverses direction. (5)",
+       "hints": [
+         "Set the accumulated impulse equal to the change of momentum."
+       ],
+       "solution": "At time $t$ the impulse is $\\int_0^t12s\\,ds=6t^2$. [M1 A1]\n$3v=-6+6t^2$, so $v(2)=6$ m/s. [M1 A1]\nMomentum crosses zero at $t=1$ second. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Momentum and impulse",
+       "inspiredBy": "Edexcel Further Maths option practice · impulse force function"
+     }
+   ]
   },
   {
    "topic": "Work, energy and power",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-lift-power-model",
+       "marks": 4,
+       "prompt": "A 120 kg load is lifted at constant speed 0.75 m/s. The motor takes 1.40 kW of electrical power. Find the useful power delivered to the load and the efficiency. Use $g=9.8$ m/s$^2$. (4)",
+       "hints": [
+         "For constant speed the lifting force balances the weight."
+       ],
+       "solution": "The lifting force is $120(9.8)=1176$ N. [B1]\nUseful power is $Fv=1176(0.75)=882$ W. [M1 A1]\nEfficiency is $882/1400=0.630=63.0\\%$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Work, energy and power",
+       "inspiredBy": "Edexcel Further Maths option practice · lift power model"
+     }
+   ]
   },
   {
    "topic": "Elastic collisions",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-colliding-identical-pucks",
+       "marks": 4,
+       "prompt": "Two identical pucks collide directly on a smooth horizontal surface. Puck A initially moves east at 5 m/s and B is at rest. Immediately afterwards B moves east at 4 m/s. Find A's final velocity and the coefficient of restitution. (4)",
+       "hints": [
+         "Cancel the common mass in conservation of momentum."
+       ],
+       "solution": "Conservation of momentum gives $5=v_A+4$, so $v_A=1$ m/s east. [M1 A1]\nThe separation speed is $4-1=3$ m/s. [M1]\nRestitution gives $e=3/5=0.6$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Elastic collisions",
+       "inspiredBy": "Edexcel Further Maths option practice · colliding identical pucks"
+     },
+     {
+       "id": "fm-shadow-opposing-trolleys",
+       "marks": 10,
+       "prompt": "Two trolleys move on a smooth horizontal track as shown. They collide directly with coefficient of restitution $\\tfrac12$. Take rightwards as positive.\n(a) Find the velocities of A and B immediately after the collision. (5)\n(b) Calculate the total kinetic energy lost in the collision. (3)\n(c) Give the magnitude and direction of the impulse on A. (2)",
+       "hints": [
+         "Take rightwards as positive and keep the sign of each velocity.",
+         "The speed of separation is half the speed of approach."
+       ],
+       "solution": "(a) The initial momentum is $2(5)+3(-1)=7$. [M1]\n$2v_A+3v_B=7$. [A1]\nRestitution gives $v_B-v_A=\\tfrac12(5-(-1))=3$. [M1]\nSolving gives $v_A=-0.4\\,\\mathrm{m\\,s^{-1}}$. [A1]\n$v_B=2.6\\,\\mathrm{m\\,s^{-1}}$. [A1]\n\n(b) Initial kinetic energy is $\\tfrac12(2)(5^2)+\\tfrac12(3)(1^2)=26.5\\,\\mathrm J$. [M1]\nFinal kinetic energy is $\\tfrac12(2)(0.4^2)+\\tfrac12(3)(2.6^2)=10.3\\,\\mathrm J$. [M1]\nThe loss is $16.2\\,\\mathrm J$. [A1]\n\n(c) Impulse on A is $2(-0.4)-2(5)=-10.8\\,\\mathrm{N\\,s}$. [M1]\nThe magnitude is $10.8\\,\\mathrm{N\\,s}$, to the left. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Restitution and energy loss in a direct collision",
+       "inspiredBy": "Edexcel Further Maths Further Mechanics 1 (June 2023) style: Restitution and energy loss in a direct collision",
+       "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Mechanics-1/QP/June%202023%20QP.pdf",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 145\" width=\"500\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"30\" y1=\"111\" x2=\"470\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M100 36H193l-7 -4m7 4l-7 4 M400 36H307l7 -4m-7 4l7 4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"86\" y=\"61\" width=\"110\" height=\"38\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"304\" y=\"61\" width=\"110\" height=\"38\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"141\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"central\">A: 2 kg</text><text x=\"359\" y=\"80\" text-anchor=\"middle\" dominant-baseline=\"central\">B: 3 kg</text><text x=\"143\" y=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\">5 m/s</text><text x=\"357\" y=\"21\" text-anchor=\"middle\" dominant-baseline=\"central\">1 m/s</text><circle cx=\"105\" cy=\"105\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"176\" cy=\"105\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"323\" cy=\"105\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"394\" cy=\"105\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></g></svg>",
+         "alt": "Before the collision, trolley A has mass 2 kg and moves to the right at 5 m/s. Trolley B has mass 3 kg and moves to the left at 1 m/s.",
+         "caption": "Velocities before impact."
+       }
+     }
+   ]
   },
   {
    "topic": "Elastic strings and springs",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-spring-static-and-work",
+       "marks": 5,
+       "prompt": "A light spring of natural length 0.40 m stretches by 0.12 m when its tension is 9 N. Find its modulus of elasticity and the work needed to extend it a further 0.08 m from this position. (5)",
+       "hints": [
+         "The work is the increase in elastic potential energy, not the total from natural length."
+       ],
+       "solution": "Hooke's law gives $9=\\lambda(0.12)/0.40$, so $\\lambda=30$ N. [M1 A1]\nThe spring constant is $30/0.40=75$ N/m. [B1]\nWork $=\\tfrac12(75)(0.20^2-0.12^2)=0.96$ J. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Elastic strings and springs",
+       "inspiredBy": "Edexcel Further Maths option practice · spring static and work"
+     }
+   ]
   },
   {
    "topic": "Centres of mass",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-rod-added-mass",
+       "marks": 4,
+       "prompt": "A uniform 4 m rod has mass 6 kg. A 2 kg mass is fixed 0.5 m from its left end and a 4 kg mass is fixed at its right end. Find the centre of mass of the system, giving its distance from the left end. (4)",
+       "hints": [
+         "Take moments of the masses about the left end."
+       ],
+       "solution": "The rod's centre is 2 m from the left. [B1]\nThe first moment is $6(2)+2(0.5)+4(4)=29$ kg m. [M1 A1]\nDivide by the total mass 12 kg to get $29/12$ m from the left. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Centres of mass",
+       "inspiredBy": "Edexcel Further Maths option practice · rod added mass",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 440 127\" width=\"440\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><rect x=\"41\" y=\"63\" width=\"340\" height=\"12\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"41\" width=\"39\" height=\"22\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"32\" width=\"48\" height=\"31\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"62\" y=\"33\" >2 kg</text><text x=\"353\" y=\"23\" >4 kg</text><line x1=\"41\" y1=\"91\" x2=\"381\" y2=\"91\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"41\" y1=\"86\" x2=\"41\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"83.5\" y1=\"86\" x2=\"83.5\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"381\" y1=\"86\" x2=\"381\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"37\" y=\"113\" >0</text><text x=\"70\" y=\"113\" >0.5</text><text x=\"365\" y=\"113\" >4 m</text></g></svg>",
+         "alt": "Four-metre rod with a 2 kg mass at 0.5 metres from its left end and a 4 kg mass attached at its right end."
+       }
+     }
+   ]
   },
   {
    "topic": "Further kinematics",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-acceleration-polynomial",
+       "marks": 5,
+       "prompt": "A particle moves along a line with acceleration $a=6t-4$ m/s$^2$ for $0\\le t\\le3$. Its position is 0 m and its velocity is 1 m/s at $t=0$. Find its position and velocity at $t=3$. (5)",
+       "hints": [
+         "Integrate acceleration, applying the initial conditions after each integration."
+       ],
+       "solution": "$v=3t^2-4t+1$. [M1 A1]\n$s=t^3-2t^2+t$. [M1 A1]\nThus $s(3)=12$ m and $v(3)=16$ m/s. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Further kinematics",
+       "inspiredBy": "Edexcel Further Maths option practice · acceleration polynomial"
+     }
+   ]
   },
   {
    "topic": "Circular motion",
    "category": "Further Mechanics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-smooth-bank",
+       "marks": 3,
+       "prompt": "A vehicle travels around a curve of radius 45 m. The track is banked at $18^\\circ$. Find the speed at which there is no sideways friction, to three significant figures. Use $g=9.8$ m/s$^2$. (3)",
+       "hints": [
+         "Resolve the normal reaction vertically and horizontally towards the circle centre."
+       ],
+       "solution": "Vertical balance: $R\\cos18^\\circ=mg$. [M1]\nRadial equation: $R\\sin18^\\circ=mv^2/45$. [M1]\nHence $v^2=45g\\tan18^\\circ$, so $v=12.0$ m/s (3 s.f.). [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Circular motion",
+       "inspiredBy": "Edexcel Further Maths option practice · smooth bank",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 371 157\" width=\"371\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M31 121H331 M57 121L320 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"153\" y=\"62\" width=\"57\" height=\"25\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\" transform=\"rotate(-18 153 62)\"/><text x=\"110\" y=\"111\" >18°</text><text x=\"24\" y=\"145\" >Towards centre ←</text></g></svg>",
+         "alt": "Cross-section of the banked track, sloping upwards to the right. The circle centre is to the left. The bank angle is 18 degrees."
+       }
+     }
+   ]
   },
   {
    "topic": "Discrete distributions",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-weighted-spinner-moments",
+       "marks": 5,
+       "prompt": "A spinner gives score $0,1,2,4$ with probabilities $k,2k,3k,4k$ respectively. Find $k$, the expectation of the score and its variance. (5)",
+       "hints": [
+         "Find $E(X)$ and $E(X^2)$ separately."
+       ],
+       "solution": "Probabilities total $10k=1$, so $k=0.1$. [B1]\n$E(X)=0.2+0.6+1.6=2.4$. [M1 A1]\n$E(X^2)=0.2+1.2+6.4=7.8$, so $\\operatorname{Var}(X)=7.8-2.4^2=2.04$. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Discrete distributions",
+       "inspiredBy": "Edexcel Further Maths option practice · weighted spinner moments"
+     }
+   ]
   },
   {
    "topic": "Poisson and binomial distributions",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-sum-independent-counters",
+       "marks": 4,
+       "prompt": "Independent random variables $X$ and $Y$ count alerts in two monitoring periods. Assume $X\\sim\\mathrm{Po}(1.3)$ and $Y\\sim\\mathrm{Po}(2.7)$. Find the probability of at least two alerts overall, to three significant figures. (4)",
+       "hints": [
+         "First find the Poisson parameter for the sum. Use the complement of 0 or 1 alerts."
+       ],
+       "solution": "The sum is Poisson with parameter $1.3+2.7=4$. [B1]\nThe probability is $1-P(T=0)-P(T=1)=1-e^{-4}(1+4)$. [M1 A1]\nThis gives $0.908$ (3 s.f.). [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Poisson and binomial distributions",
+       "inspiredBy": "Edexcel Further Maths option practice · sum independent counters"
+     },
+     {
+       "id": "fm-shadow-observatory-arrivals",
+       "marks": 6,
+       "prompt": "An observatory models the number of usable records per hour by a Poisson distribution with mean 2.4, with counts independent in disjoint time intervals.\n(a) Find the probability of exactly three records in the first 90 minutes, to three significant figures. (3)\n(b) Given that exactly three records occurred in those first 90 minutes, find the probability of at least one record in the next half hour, to three significant figures. (3)",
+       "hints": [
+         "Scale the hourly mean to the length of each interval.",
+         "The count in the next half hour is independent of the earlier count."
+       ],
+       "solution": "(a) The mean for 90 minutes is $1.5(2.4)=3.6$. [M1]\n$\\Pr(X=3)=e^{-3.6}\\frac{3.6^3}{3!}$. [M1]\nThe probability is $0.212$ (3 s.f.). [A1]\n\n(b) The second count is independent of the first and has mean $0.5(2.4)=1.2$. [B1]\nSubtract the zero-count probability: $1-e^{-1.2}$. [M1]\nThe probability is $0.699$ (3 s.f.). [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Poisson rates and disjoint time intervals",
+       "inspiredBy": "Edexcel Further Maths Further Statistics 1 (June 2023) style: Poisson rates and disjoint time intervals",
+       "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Statistics-1/QP/June%202023%20QP.pdf"
+     }
+   ]
   },
   {
    "topic": "Geometric and negative binomial",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-second-usable-item",
+       "marks": 4,
+       "prompt": "Independently, a produced item is usable with probability 0.4. Find the probability that the second usable item occurs on the sixth trial. Then find the expected number of trials needed to obtain two usable items. (4)",
+       "hints": [
+         "The sixth trial is a success, and exactly one of the previous five is a success."
+       ],
+       "solution": "Choose the position of the first success in $\\binom51$ ways. [M1]\nThe probability is $5(0.4)^2(0.6)^4=0.10368$. [A1]\nThe expected total is the sum of two geometric waiting times, $2/0.4=5$ trials. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Geometric and negative binomial",
+       "inspiredBy": "Edexcel Further Maths option practice · second usable item"
+     }
+   ]
   },
   {
    "topic": "Hypothesis testing",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-binomial-improvement",
+       "marks": 5,
+       "prompt": "A process usually passes 60% of quality checks. After a change, all of a random sample of 8 independent checks pass. Test at the 5% level whether the pass probability increased, giving the exact tail calculation. (5)",
+       "hints": [
+         "Under the null hypothesis let $X\\sim B(8,0.6)$. The only result at least as extreme as 8 is 8 itself."
+       ],
+       "solution": "$H_0:p=0.6$; $H_1:p>0.6$. [B1]\nThe exact right-tail probability is $P(X\\ge8)=0.6^8=0.01679616$. [M1 A1]\nThis is below 0.05, so reject $H_0$. [B1]\nThere is evidence at the 5% level that the pass probability increased. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Hypothesis testing",
+       "inspiredBy": "Edexcel Further Maths option practice · binomial improvement"
+     }
+   ]
   },
   {
    "topic": "Central limit theorem",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-crate-mean-mass",
+       "marks": 4,
+       "prompt": "Package masses are independent with mean 500 g and standard deviation 36 g. A crate contains 64 randomly chosen packages. Use the central limit theorem to estimate the probability that their mean mass exceeds 509 g, to three significant figures. (4)",
+       "hints": [
+         "Use the standard error of the mean, not the standard deviation of an individual package."
+       ],
+       "solution": "The sample mean is approximately normal with mean 500 and standard deviation $36/\\sqrt{64}=4.5$ g. [M1 A1]\nStandardise: $(509-500)/4.5=2$. [M1]\n$P(Z>2)=0.0228$ (3 s.f.). [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Central limit theorem",
+       "inspiredBy": "Edexcel Further Maths option practice · crate mean mass"
+     }
+   ]
   },
   {
    "topic": "Chi-squared tests",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-even-booking-goodness",
+       "marks": 5,
+       "prompt": "Four time slots were chosen by 24, 32, 21 and 23 customers. Test whether the choice is uniform at the 5% level. Assume independent observations and use critical value 7.815 for 3 degrees of freedom. (5)",
+       "hints": [
+         "Find the expected counts from the null model before calculating deviations."
+       ],
+       "solution": "$H_0$: choices are equally likely; $H_1$: they are not all equally likely. [B1]\nEach expected count is $100/4=25$. [B1]\n$\\chi^2=(1+49+16+4)/25=2.80$, with 3 d.f. [M1 A1]\nSince $2.80<7.815$, there is insufficient evidence against uniform choice. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Chi-squared tests",
+       "inspiredBy": "Edexcel Further Maths option practice · even booking goodness"
+     }
+   ]
   },
   {
    "topic": "Probability generating functions",
    "category": "Further Statistics",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-two-orders-pgf",
+       "marks": 4,
+       "prompt": "A random variable $X$ has probability generating function $G_X(s)=\\frac12+\\frac14s+\\frac14s^2$. Two independent copies of $X$ are added to give $T$. Find $P(T=2)$ and $E(T)$. (4)",
+       "hints": [
+         "Square the generating function. The coefficient of $s^2$ includes three products."
+       ],
+       "solution": "$G_T(s)=G_X(s)^2$ by independence. [M1]\nThe coefficient of $s^2$ is $2(1/2)(1/4)+(1/4)^2=5/16$. [A1]\nSince $G'_X(1)=1/4+2(1/4)=3/4$, $E(T)=2E(X)=3/2$. [M1 A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Probability generating functions",
+       "inspiredBy": "Edexcel Further Maths option practice · two orders pgf"
+     }
+   ]
   },
   {
    "topic": "Algorithms",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-mergesort-two-runs",
+       "marks": 3,
+       "prompt": "Merge the already sorted lists $[2,7,12,16]$ and $[3,4,11,19]$ into ascending order using the merge step of merge sort. Give the number of comparisons between elements, assuming an exhausted list is bypassed. (3)",
+       "hints": [
+         "Compare the current heads until one list is empty, then append the remaining tail."
+       ],
+       "solution": "The selected heads before exhaustion are $2,3,4,7,11,12,16$. [M1]\nAppend 19 to get $[2,3,4,7,11,12,16,19]$. [A1]\nEach of the first seven selections makes one comparison between elements, so there are 7. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Algorithms",
+       "inspiredBy": "Edexcel Further Maths option practice · mergesort two runs"
+     }
+   ]
   },
   {
    "topic": "Graphs and networks",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-lake-spanning-tree",
+       "marks": 5,
+       "prompt": "Use Kruskal's algorithm to connect all four lake stations with a minimum spanning tree. Give the selected edges in order and the total weight. (5)",
+       "hints": [
+         "Choose available edges in order of increasing weight, skipping any that make a cycle."
+       ],
+       "solution": "Choose B–C (1), then A–C (2). [M1 A1]\nReject A–B (3) because it closes a cycle. Choose B–D (4). [M1 A1]\nThe total weight is $1+2+4=7$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Graphs and networks",
+       "inspiredBy": "Edexcel Further Maths option practice · lake spanning tree",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 403 219\" width=\"403\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><line x1=\"61.63900242472829\" y1=\"105.75679466473704\" x2=\"176.3609975752717\" y2=\"53.24320533526295\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"112\" y=\"63\" text-anchor=\"middle\">3</text><line x1=\"61.711152050364404\" y1=\"118.08311675473914\" x2=\"176.2888479496356\" y2=\"168.91688324526086\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"108\" y=\"160\" text-anchor=\"middle\">2</text><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"203\" y=\"116\" text-anchor=\"middle\">1</text><line x1=\"203.93303765234745\" y1=\"52.5561193092183\" x2=\"339.0669623476526\" y2=\"106.4438806907817\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"275\" y=\"61\" text-anchor=\"middle\">4</text><line x1=\"203.9913160852497\" y1=\"169.5923134149035\" x2=\"339.0086839147503\" y2=\"117.40768658509651\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"286\" y=\"164\" text-anchor=\"middle\">6</text><circle cx=\"48\" cy=\"112\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"48\" y=\"117\" text-anchor=\"middle\">A</text><circle cx=\"190\" cy=\"47\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"190\" y=\"52\" text-anchor=\"middle\">B</text><circle cx=\"190\" cy=\"175\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"190\" y=\"180\" text-anchor=\"middle\">C</text><circle cx=\"353\" cy=\"112\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"353\" y=\"117\" text-anchor=\"middle\">D</text></g></svg>",
+         "alt": "Undirected network: A–B 3, A–C 2, B–C 1, B–D 4 and C–D 6."
+       }
+     }
+   ]
   },
   {
    "topic": "Route inspection",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-shortest-inspection-repeat",
+       "marks": 5,
+       "prompt": "A network has undirected edges AB 3, BC 4, CD 3, DA 4 and AC 6 km. Find the length of a shortest route that starts and ends at A and covers every edge, and give one such route. (5)",
+       "hints": [
+         "Find the two odd-degree vertices and the shortest route joining them."
+       ],
+       "solution": "The odd vertices are A and C. [B1]\nTheir shortest connecting path is AC, of length 6, rather than the 7 km alternatives. [M1 A1]\nThe required length is $3+4+3+4+6+6=26$ km. [A1]\nA–B–C–A–D–C–A attains it. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Route inspection",
+       "inspiredBy": "Edexcel Further Maths option practice · shortest inspection repeat"
+     },
+     {
+       "id": "fm-shadow-canal-inspection",
+       "marks": 7,
+       "prompt": "A canal inspector starts and ends at A and must walk along every edge of the network at least once. Edge weights are lengths in kilometres.\n(a) Identify the odd-degree vertices and find the length of a shortest path between them. (3)\n(b) Find the minimum total length of a closed inspection tour and give one tour that achieves it. (4)",
+       "hints": [
+         "Only vertices of odd degree need pairing.",
+         "A closed tour can traverse an edge more than once."
+       ],
+       "solution": "(a) B and D have degree 3, and all other degrees are even. [B1]\nThe direct B–D edge has length 4. [M1]\nAny alternative from B to D has length at least 5, so 4 is the minimum. [A1]\n\n(b) The seven edges total $3+5+2+4+3+4+2=23$. [M1]\nRepeat B–D so that both odd degrees become even. [B1]\nThe minimum is $23+4=27$ km. [A1]\nA–B–D–E–C–D–B–C–A is one such tour. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Route inspection with two odd vertices",
+       "inspiredBy": "Edexcel Further Maths Decision Maths 1 (June 2023) style: Route inspection with two odd vertices",
+       "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Decision-1/QP/June%202023%20QP.pdf",
+       "diagram": {
+         "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 260\" width=\"470\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"60.89345249525039\" y1=\"117.85966150827979\" x2=\"145.1065475047496\" y2=\"53.140338491720215\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"60.94669474524602\" y1=\"136.07063860287198\" x2=\"145.05330525475398\" y2=\"199.92936139712802\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"157\" y1=\"59\" x2=\"157\" y2=\"194\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"171.7395703589301\" y1=\"46.78299580203576\" x2=\"285.2604296410699\" y2=\"68.21700419796424\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"167.79362272572732\" y1=\"198.58377667027713\" x2=\"289.2063772742727\" y2=\"81.41622332972287\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"171.9232313298181\" y1=\"207.48435931806534\" x2=\"398.0767686701819\" y2=\"184.51564068193466\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"310.65363694929124\" y1=\"81.55935697628867\" x2=\"402.34636305070876\" y2=\"172.44064302371132\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"49\" cy=\"127\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"127\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><circle cx=\"157\" cy=\"44\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><circle cx=\"157\" cy=\"209\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"209\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><circle cx=\"300\" cy=\"71\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"300\" y=\"71\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><circle cx=\"413\" cy=\"183\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"413\" y=\"183\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"100\" y=\"71\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"96\" y=\"185\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"170\" y=\"128\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"232\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"244\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"286\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"371\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text></g></svg>",
+         "alt": "Undirected canal network. Edge lengths in kilometres: A–B 3, A–C 5, B–C 2, B–D 4, C–D 3, C–E 4 and D–E 2."
+       }
+     }
+   ]
   },
   {
    "topic": "Travelling salesman",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-four-stop-tour",
+       "marks": 4,
+       "prompt": "The undirected distances between depots are AB 4, AC 6, AD 7, BC 5, BD 3 and CD 4 km. A driver starts at A, visits B, C and D exactly once, and returns directly to A. Use enumeration up to reversal to find a shortest tour. (4)",
+       "hints": [
+         "Fix A as the start and end and treat travelling a tour backwards as equivalent."
+       ],
+       "solution": "Up to reversal compare A–B–C–D–A, A–B–D–C–A and A–C–B–D–A. [M1]\nTheir lengths are 20, 17 and 21 km, respectively. [M1 A1]\nThe shortest tour is A–B–D–C–A, or its reverse, with length 17 km. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Travelling salesman",
+       "inspiredBy": "Edexcel Further Maths option practice · four stop tour"
+     }
+   ]
   },
   {
    "topic": "Critical path analysis",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-exhibition-critical-path",
+       "marks": 5,
+       "prompt": "Activities A and B have no predecessors and take 3 and 5 days. C follows A and takes 4 days. D follows both A and B and takes 2 days. E follows C and D and takes 4 days. Find the earliest project finish, both critical paths, and the total float of A. (5)",
+       "hints": [
+         "The earliest start of an activity is the latest earliest finish among its predecessors."
+       ],
+       "solution": "Earliest finishes are A 3, B 5, C 7 and D 7. [M1 A1]\nE therefore finishes on day 11. [A1]\nCritical paths are A–C–E and B–D–E, each of length 11. [B1]\nA lies on a critical path, so its total float is 0. [B1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Critical path analysis",
+       "inspiredBy": "Edexcel Further Maths option practice · exhibition critical path"
+     }
+   ]
   },
   {
    "topic": "Linear programming",
    "category": "Decision Maths",
-   "questions": []
+   "questions": [
+     {
+       "id": "fm-coverage-poster-batches",
+       "marks": 5,
+       "prompt": "A printer makes $x$ batches of posters and $y$ batches of leaflets. For real $x,y\\ge0$, constraints are $x+2y\\le10$ and $3x+y\\le15$. Maximise profit $P=7x+8y$ by finding and testing the feasible vertices. (5)",
+       "hints": [
+         "Check both axis intersections and the intersection of the two resource lines."
+       ],
+       "solution": "The feasible vertices on the axes are $(0,0),(5,0),(0,5)$. [M1 A1]\nThe two resource lines meet at $(4,3)$. [M1 A1]\nProfits at the four points are $0,35,40,52$ respectively, so the maximum is 52 at $(4,3)$. [A1]",
+       "year": "",
+       "paper": "",
+       "subtopic": "Linear programming",
+       "inspiredBy": "Edexcel Further Maths option practice · poster batches"
+     }
+   ]
   }
  ]
 }

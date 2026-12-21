@@ -6,6 +6,19 @@
       "category": "Pure Maths",
       "questions": [
         {
+          "id": "math-ocrb-coverage-consecutive-square-remainder",
+          "marks": 3,
+          "prompt": "Show that the sum of the squares of two consecutive integers leaves remainder 1 when divided by 4. (3)",
+          "hints": [
+            "In any pair of consecutive integers one is even and the other odd."
+          ],
+          "solution": "The sum is $n^2+(n+1)^2=2n(n+1)+1$. [M1 A1]\n$n(n+1)$ is even, so $2n(n+1)$ is divisible by 4 and the remainder is 1. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Proof",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · consecutive square remainder"
+        },
+        {
           "id": "math-ocrb-proof-01",
           "marks": 5,
           "prompt": "Prove by contradiction that there are infinitely many prime numbers. (5)",
@@ -290,6 +303,19 @@
       "category": "Pure Maths",
       "questions": [
         {
+          "id": "math-ocrb-coverage-sine-quadratic",
+          "marks": 3,
+          "prompt": "Solve $2\\sin^2 x-\\sin x-1=0$ for $0^\\circ\\le x<360^\\circ$. (3)",
+          "hints": [
+            "Factorise a quadratic in $\\sin x$ first."
+          ],
+          "solution": "$(2\\sin x+1)(\\sin x-1)=0$. [M1]\n$\\sin x=1$ gives $90^\\circ$. [A1]\n$\\sin x=-1/2$ gives $210^\\circ$ and $330^\\circ$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trigonometry",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · sine quadratic"
+        },
+        {
           "id": "math-ocrb-trig-01",
           "marks": 6,
           "prompt": "(a) Express $3\\sin\\theta + 4\\cos\\theta$ in the form $R\\sin(\\theta + \\alpha)$, where $R > 0$ and $0 < \\alpha < \\frac{\\pi}{2}$. (3)\n(b) Hence solve $3\\sin\\theta + 4\\cos\\theta = 2.5$ for $0 \\le \\theta \\le 2\\pi$, giving answers to $2$ decimal places. (3)",
@@ -360,6 +386,19 @@
       "topic": "Exponentials and logarithms",
       "category": "Pure Maths",
       "questions": [
+        {
+          "id": "math-ocrb-coverage-log-domain",
+          "marks": 3,
+          "prompt": "Solve $\\ln x+\\ln(x-2)=\\ln 15$ for real $x$. (3)",
+          "hints": [
+            "Both logarithm arguments must be positive."
+          ],
+          "solution": "The domain is $x>2$. [B1]\nCombine the logs to obtain $x(x-2)=15$. [M1]\n$(x-5)(x+3)=0$, so only $x=5$ is in the domain. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Exponentials and logarithms",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · log domain"
+        },
         {
           "id": "math-ocrb-exp-01",
           "marks": 5,
@@ -432,6 +471,19 @@
       "category": "Pure Maths",
       "questions": [
         {
+          "id": "math-ocrb-coverage-damped-signal-maximum",
+          "marks": 5,
+          "prompt": "For $x\\ge0$, find the maximum value of $f(x)=xe^{-x/2}$ and the value of $x$ where it occurs. Justify that it is a maximum. (5)",
+          "hints": [
+            "Use the product rule and check the sign of the derivative around the stationary point."
+          ],
+          "solution": "$f'(x)=e^{-x/2}(1-x/2)$. [M1 A1]\nIt is positive for $0\\le x<2$ and negative for $x>2$, so the maximum occurs at $x=2$. [M1 A1]\nThe maximum is $2/e$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Differentiation",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · damped signal maximum"
+        },
+        {
           "id": "math-ocrb-diff-01",
           "marks": 5,
           "prompt": "Differentiate from first principles $f(x) = x^3$. (5)",
@@ -503,6 +555,19 @@
       "category": "Pure Maths",
       "questions": [
         {
+          "id": "math-ocrb-coverage-integrate-reciprocal-square",
+          "marks": 4,
+          "prompt": "Evaluate $\\int_0^2\\frac{6x}{(1+x^2)^2}\\,dx$ exactly. (4)",
+          "hints": [
+            "Substitute $u=1+x^2$ and change the limits."
+          ],
+          "solution": "$du=2x\\,dx$, so the integral is $3\\int_1^5 u^{-2}\\,du$. [M1 A1]\nThe value is $[-3/u]_1^5=3-3/5=12/5$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Integration",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · integrate reciprocal square"
+        },
+        {
           "id": "math-ocrb-int-01",
           "marks": 6,
           "prompt": "Use integration by parts to find the exact value of $\\displaystyle\\int_1^e x^2 \\ln x\\,\\mathrm{d}x$. (6)",
@@ -573,6 +638,19 @@
       "topic": "Numerical methods",
       "category": "Pure Maths",
       "questions": [
+        {
+          "id": "math-ocrb-coverage-log-trapezium",
+          "marks": 4,
+          "prompt": "Use the trapezium rule with four equal strips to estimate $\\int_0^2\\ln(1+x)\\,dx$. Give the estimate to three decimal places and state whether it is an overestimate or an underestimate. (4)",
+          "hints": [
+            "The graph is concave down. Chords lie below it."
+          ],
+          "solution": "The strip width is $0.5$. [B1]\nThe estimate is $0.25[\\ln1+2(\\ln1.5+\\ln2+\\ln2.5)+\\ln3]$. [M1]\nThis gives $1.282$ (3 d.p.). [A1]\nSince $f''(x)=-1/(1+x)^2<0$, the estimate is an underestimate. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Numerical methods",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · log trapezium"
+        },
         {
           "id": "math-ocrb-num-01",
           "marks": 5,
@@ -787,6 +865,19 @@
       "category": "Statistics",
       "questions": [
         {
+          "id": "math-ocrb-coverage-club-conditional",
+          "marks": 4,
+          "prompt": "A club has 28 members. Sixteen take music lessons, 10 take drama and 6 take both. A randomly chosen member takes drama. Find the probability that they also take music. Decide whether taking the two classes is independent in this club. (4)",
+          "hints": [
+            "For the conditional probability use the drama group as the denominator."
+          ],
+          "solution": "$P(M\\mid D)=6/10=3/5$. [M1 A1]\n$P(M)=16/28=4/7$. [B1]\nThe probabilities differ, so the two events are not independent. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Probability",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · club conditional"
+        },
+        {
           "id": "math-ocrb-prob-01",
           "marks": 6,
           "prompt": "For events $A$ and $B$, $P(A) = 0.3$, $P(B \\mid A) = 0.6$, and $P(B \\mid A') = 0.2$.\n(a) Find $P(B)$. (3)\n(b) Find $P(A \\mid B)$. (3)",
@@ -857,6 +948,19 @@
       "topic": "Distributions",
       "category": "Statistics",
       "questions": [
+        {
+          "id": "math-ocrb-coverage-sensor-normal-range",
+          "marks": 4,
+          "prompt": "A measurement is modelled by $X\\sim N(50,16)$. Find $P(46<X<58)$ to four decimal places. You may use $\\Phi(1)=0.8413$ and $\\Phi(2)=0.9772$. (4)",
+          "hints": [
+            "The standard deviation is 4. Use symmetry for the lower tail."
+          ],
+          "solution": "The standardised limits are $-1$ and 2. [M1 A1]\n$\\Phi(-1)=1-0.8413=0.1587$. [M1]\nThe required probability is $0.9772-0.1587=0.8185$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Distributions",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · sensor normal range"
+        },
         {
           "id": "math-ocrb-dist-01",
           "marks": 6,
@@ -929,6 +1033,19 @@
       "category": "Statistics",
       "questions": [
         {
+          "id": "math-ocrb-coverage-small-sample-binomial",
+          "marks": 4,
+          "prompt": "A supplier states that 80% of its seedlings survive. Ten independently selected seedlings are planted and five survive. Test at the 5% level whether the true survival probability is lower. You may use $P(X\\le5)=0.0327935$ for $X\\sim B(10,0.8)$. (4)",
+          "hints": [
+            "Choose the lower tail since the claim concerns a reduction."
+          ],
+          "solution": "$H_0:p=0.8$ and $H_1:p<0.8$. [B1]\nUnder $H_0$, $X\\sim B(10,0.8)$ and the p-value is $P(X\\le5)=0.0327935$. [M1 A1]\nReject $H_0$ because $0.0327935<0.05$. There is evidence of a lower survival probability. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Hypothesis testing",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · small sample binomial"
+        },
+        {
           "id": "math-ocrb-hyp-01",
           "marks": 6,
           "prompt": "A seed supplier claims $75\\%$ of seeds germinate. In a trial of $20$ seeds, only $11$ germinate.\nTest at the $5\\%$ significance level whether the germination rate is lower than claimed. (6)",
@@ -999,6 +1116,19 @@
       "topic": "Kinematics",
       "category": "Mechanics",
       "questions": [
+        {
+          "id": "math-ocrb-coverage-accelerate-and-stop",
+          "marks": 5,
+          "prompt": "A cart initially moves at 2 m/s. It accelerates at 1.5 m/s$^2$ for 4 seconds, then brakes with constant deceleration 2 m/s$^2$ until it stops. Find the total distance travelled. (5)",
+          "hints": [
+            "Treat the acceleration and braking intervals separately."
+          ],
+          "solution": "The speed at the end of the first interval is $2+1.5(4)=8$ m/s. [M1 A1]\nThe first distance is $(2+8)4/2=20$ m. [M1]\nBraking lasts 4 s and covers $(8+0)4/2=16$ m. [M1]\nThe total distance is 36 m. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Kinematics",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · accelerate and stop"
+        },
         {
           "id": "math-ocrb-kin-01",
           "marks": 6,
@@ -1142,6 +1272,23 @@
       "category": "Mechanics",
       "questions": [
         {
+          "id": "math-ocrb-coverage-two-support-beam",
+          "marks": 5,
+          "prompt": "A uniform 4 m beam of mass 6 kg is horizontally supported at both ends. A 100 N load hangs 3.5 m from the left end. Find the two upward reactions. Take $g=9.8$ m/s$^2$. (5)",
+          "hints": [
+            "Take moments about the left end, where the left reaction has zero moment."
+          ],
+          "solution": "The weight of the beam is $58.8$ N and acts at its midpoint. [B1]\nTaking moments about the left gives $4R_R=58.8(2)+100(3.5)$. [M1]\n$R_R=116.9$ N. [A1]\nVertical balance gives $R_L=58.8+100-116.9=41.9$ N. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Moments",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · two support beam",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 462 200\" width=\"462\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><rect x=\"51\" y=\"83\" width=\"360\" height=\"11\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M40 126L51 95 62 126Z M400 126L411 95 422 126Z M231 57V79l-4-6m4 6l4-6 M366 57V79l-4-6m4 6l4-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"194\" y=\"44\" >Beam weight</text><text x=\"345\" y=\"44\" >100 N</text><line x1=\"51\" y1=\"150\" x2=\"411\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"51\" y1=\"144\" x2=\"51\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"231\" y1=\"144\" x2=\"231\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"366\" y1=\"144\" x2=\"366\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"411\" y1=\"144\" x2=\"411\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"46\" y=\"175\" >0</text><text x=\"215\" y=\"175\" >2 m</text><text x=\"343\" y=\"175\" >3.5 m</text><text x=\"402\" y=\"175\" >4 m</text></g></svg>",
+            "alt": "Horizontal beam supported at both ends. Its weight acts at the midpoint, 2 metres from the left, and a 100 newton load acts 3.5 metres from the left."
+          }
+        },
+        {
           "id": "math-ocrb-mom-01",
           "marks": 6,
           "prompt": "A uniform beam $AB$ of length $4\\text{ m}$ and mass $12\\text{ kg}$ rests horizontally on supports at $C$ and $D$ where $AC = 0.5\\text{ m}$ and $AD = 3.5\\text{ m}$. A mass of $8\\text{ kg}$ is placed at $B$. Take $g = 9.8\\text{ m s}^{-2}$.\nFind the reaction forces at $C$ and $D$. (6)",
@@ -1212,6 +1359,19 @@
       "topic": "Mathematical comprehension and modelling",
       "category": "Comprehension",
       "questions": [
+        {
+          "id": "math-ocrb-coverage-cooling-model-half-life",
+          "marks": 5,
+          "prompt": "A cooling object has temperature $T=20+Ae^{-kt}$, with $t$ in minutes. It is at 68°C when $t=0$ and 44°C when $t=5$. Find $A$ and $k$ exactly, then estimate the time when it reaches 23°C. (5)",
+          "hints": [
+            "Subtract the ambient temperature before finding the exponential ratio."
+          ],
+          "solution": "$A=68-20=48$. [B1]\n$24=48e^{-5k}$, so $k=\\ln2/5$. [M1 A1]\nAt $T=23$, the excess is 3, which is $48/16$ and therefore four half-lives. [M1]\nThe model reaches 23°C after 20 minutes. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Mathematical comprehension and modelling",
+          "inspiredBy": "OCR B (MEI) A-Level Maths practice · cooling model half life"
+        },
         {
           "id": "math-ocrb-comp-01",
           "marks": 6,

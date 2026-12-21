@@ -166,6 +166,21 @@
   "category": "Paper 1 – Computer systems",
   "questions": [
    {
+    "id": "cs-ocr-shadow-sound-editor-pages",
+    "marks": 6,
+    "prompt": "An operating system uses virtual memory and paging while three users share a workstation.\n(a) Explain how a page table is used to translate the virtual address of an instruction or data item. (3)\n(b) Explain what may happen when a process accesses a page that is valid for that process but is currently held on secondary storage. (2)\n(c) Give one reason why the operating system applies permissions to pages. (1)",
+    "hints": [
+     "Split the address into its page number and its offset.",
+     "Distinguish an absent but valid page from a forbidden access."
+    ],
+    "solution": "(a) Split the virtual address into a virtual page number and offset. [B1]\nUse the page number to look up the physical frame number in the process's page table. [B1]\nUse the same offset within that physical frame to locate the requested item. [B1]\n\n(b) The missing resident page triggers a page fault. [B1]\nThe operating system loads it into an available or reclaimed frame, updates the mapping, and retries the access. [B1]\n\n(c) Permissions can stop a process writing to read-only code or accessing memory outside its authorised mappings. [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Paging and memory protection",
+    "inspiredBy": "OCR A-level Computer Science Paper 1 (June 2023) style: Paging and memory protection",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/OCR/Paper-1/June%202023%20QP%20-%20Paper%201%20OCR%20Computer%20Science%20A-level.pdf"
+   },
+   {
     "id": "cs-ocr-2019-p1-01-a",
     "marks": 8,
     "prompt": "A smart speaker uses an embedded operating system.\n(i) Describe two characteristics of an embedded OS. (2)\n(ii) Explain why a general-purpose OS is not used. (2)\n(iii) Explain the role of interrupts in the speaker. (2)\n(iv) Explain why the speaker's software is stored in flash memory. (2)",
@@ -528,6 +543,21 @@
   "topic": "1.4 Data types, data structures and algorithms",
   "category": "Paper 1 – Computer systems",
   "questions": [
+   {
+    "id": "cs-ocr-shadow-paint-undo",
+    "marks": 6,
+    "prompt": "A drawing program starts with Grey selected and empty Undo and Redo stacks. P pushes the current colour onto Undo, applies the next supplied colour, and clears Redo. U pushes the current colour onto Redo and pops Undo to set the current colour. R pushes the current colour onto Undo and pops Redo to set the current colour. The first P applies Blue and the second applies Lime.\n(a) State the current colour and the contents of both stacks after P, P, U, R, U. List each stack from top to bottom. (4)\n(b) Explain why applying a new colour after an undo clears the redo stack. (2)",
+    "hints": [
+     "Track current colour separately from the stacks.",
+     "Push the current colour before changing it."
+    ],
+    "solution": "(a) After the two P actions the current colour is Lime and the undo stack is Blue, Grey. [M1]\nFollowing U then R returns the current colour to Lime. [M1]\nThe last U leaves Blue current, with the undo stack containing Grey. [A1]\nThe redo stack contains Lime. [A1]\n\n(b) The new colour creates a new branch of editing history. [B1]\nThe discarded redo entries belong to the old branch and should no longer be replayable. [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Stacks and two-stage undo",
+    "inspiredBy": "OCR A-level Computer Science Paper 1 (June 2023) style: Stacks and two-stage undo",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/OCR/Paper-1/June%202023%20QP%20-%20Paper%201%20OCR%20Computer%20Science%20A-level.pdf"
+   },
    {
     "id": "cs-ocr-2019-p1-02-a",
     "marks": 8,
@@ -1332,6 +1362,26 @@
   "topic": "2.3 Algorithms",
   "category": "Paper 2 – Algorithms and programming",
   "questions": [
+   {
+    "id": "cs-ocr-shadow-trail-shortest-path",
+    "marks": 7,
+    "prompt": "A walker wants to get from A to E. The network shows the cost of each undirected path.\n(a) Starting from A, list the vertices in the order in which their distances become permanent, stopping at E. (3)\n(b) Give the shortest route from A to E and its total cost. (2)\n(c) Explain why a vertex's tentative distance can change before it becomes permanent. (2)",
+    "hints": [
+     "Always choose the unvisited vertex with the smallest tentative distance.",
+     "Record a predecessor each time a distance improves."
+    ],
+    "solution": "(a) Start at A, then make C permanent at distance 2. [B1]\nThen B at 3, followed by D at 6. [B1]\nFinally E becomes permanent at 8. [B1]\n\n(b) A–C–B–D–E. [B1]\nCost 2 + 1 + 3 + 2 = 8. [B1]\n\n(c) A newly visited vertex can offer a different route to that neighbour. [B1]\nReplace its temporary total if the route through the newly visited vertex costs less. [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Tracing Dijkstra's algorithm",
+    "inspiredBy": "OCR A-level Computer Science Paper 2 (June 2023) style: Tracing Dijkstra's algorithm",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/OCR/Paper-2/June%202023%20QP%20-%20Paper%202%20OCR%20Computer%20Science%20A-level.pdf",
+    "diagram": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"56.04400599642199\" y1=\"109.59365761220107\" x2=\"147.955994003578\" y2=\"57.40634238779893\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"55.75628051460895\" y1=\"124.89159726751232\" x2=\"148.24371948539104\" y2=\"182.1084027324877\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"161\" y1=\"65\" x2=\"161\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"176\" y1=\"50\" x2=\"282\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"171.45178526394875\" y1=\"179.2408092871116\" x2=\"286.54821473605125\" y2=\"60.759190712888405\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"308.15449923364395\" y1=\"60.02881582474407\" x2=\"394.84550076635605\" y2=\"137.97118417525593\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"175.78433382219902\" y1=\"187.46554277333732\" x2=\"391.215666177801\" y2=\"150.53445722666268\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"43\" cy=\"117\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"43\" y=\"117\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><circle cx=\"161\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"161\" y=\"50\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><circle cx=\"161\" cy=\"190\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"161\" y=\"190\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><circle cx=\"297\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"297\" y=\"50\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><circle cx=\"406\" cy=\"148\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"406\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"95\" y=\"67\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"91\" y=\"165\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"174\" y=\"120\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><text x=\"229\" y=\"36\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"241\" y=\"133\" text-anchor=\"middle\" dominant-baseline=\"central\">7</text><text x=\"362\" y=\"90\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"291\" y=\"186\" text-anchor=\"middle\" dominant-baseline=\"central\">9</text></g></svg>",
+     "alt": "Undirected weighted graph. Edges and costs: A–B 5, A–C 2, B–C 1, B–D 3, C–D 7, D–E 2 and C–E 9.",
+     "caption": "Walking routes between five trail markers."
+    }
+   },
    {
     "id": "cs-ocr-2019-p2-01-a",
     "marks": 9,

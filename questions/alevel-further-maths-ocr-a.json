@@ -204,6 +204,21 @@
       "category": "Pure Core",
       "questions": [
         {
+          "id": "fmo-shadow-survey-plane",
+          "marks": 8,
+          "prompt": "The line $L$ has vector equation $\\mathbf r=(1,-1,2)+t(2,1,-1)$. The plane $\\Pi$ has equation $x+2y-2z=5$.\n(a) Find the point of intersection of $L$ and $\\Pi$. (3)\n(b) Find the acute angle between $L$ and $\\Pi$, to one decimal place. (3)\n(c) Find the shortest distance from $(1,-1,2)$ to $\\Pi$. (2)",
+          "hints": [
+            "The coefficients of the plane equation give a normal vector.",
+            "The acute angle with the plane is complementary to the acute angle with the normal."
+          ],
+          "solution": "(a) Substitute $(1+2t,-1+t,2-t)$ into the plane equation. [M1]\n$-5+6t=5$, so $t=5/3$. [A1]\nIntersection $=(13/3,2/3,1/3)$. [A1]\n\n(b) The direction and normal have dot product 6 and lengths $\\sqrt6$ and 3. [M1]\nThe sine of the line–plane angle is $6/(3\\sqrt6)$. [M1]\nThe angle is $54.7^\\circ$. [A1]\n\n(c) The signed plane expression relative to the constant is $1-2-4-5=-10$. [M1]\nThe distance is $|-10|/3=10/3$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Intersecting a line and plane",
+          "inspiredBy": "OCR A Further Maths Pure Core 1 (June 2023) style: Intersecting a line and plane",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-Further/Pure-Core-1/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fmo-vec-01",
           "marks": 5,
           "prompt": "The points $A(1, 0, 2)$, $B(3, 1, 0)$ and $C(2, -1, 3)$ lie on a plane $\\Pi$.\n(a) Find the vector product $\\overrightarrow{AB} \\times \\overrightarrow{AC}$. (2)\n(b) Hence find the Cartesian equation of the plane $\\Pi$. (2)\n(c) Find the exact area of triangle $ABC$. (1)",
@@ -402,6 +417,21 @@
       "category": "Pure Core",
       "questions": [
         {
+          "id": "fmo-shadow-hyperbolic-arc-integral",
+          "marks": 7,
+          "prompt": "Let $I=\\int_0^2\\sqrt{x^2+4}\\,dx$.\n(a) Use $x=2\\sinh u$ to show that $I=\\int_0^{\\operatorname{arsinh}1}4\\cosh^2u\\,du$. (3)\n(b) Evaluate $I$ exactly, writing your answer in terms of a natural logarithm and a surd. (4)",
+          "hints": [
+            "Use $1+\\sinh^2u=\\cosh^2u$.",
+            "Replace $2\\cosh^2u$ with $1+\\cosh(2u)$."
+          ],
+          "solution": "(a) $dx=2\\cosh u\\,du$. [B1]\n$\\sqrt{x^2+4}=2\\cosh u$, since $\\cosh u>0$. [M1]\nThe upper limit gives $\\sinh u=1$ and the lower is 0, yielding the stated integral. [A1]\n\n(b) $4\\cosh^2u=2+2\\cosh(2u)$. [M1]\nAn antiderivative is $2u+\\sinh(2u)$. [A1]\nAt $u=\\operatorname{arsinh}1$, $\\sinh(2u)=2(1)\\sqrt2$ and $u=\\ln(1+\\sqrt2)$. [M1]\nThe value is $2\\ln(1+\\sqrt2)+2\\sqrt2$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Integration using a hyperbolic substitution",
+          "inspiredBy": "OCR A Further Maths Pure Core 1 (June 2023) style: Integration using a hyperbolic substitution",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-Further/Pure-Core-1/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fmo-hyp-01",
           "marks": 4,
           "prompt": "(a) Using the exponential definitions of $\\sinh x$ and $\\cosh x$, prove that $\\cosh 2x = 1 + 2\\sinh^2 x$. (3)\n(b) Deduce from $\\cosh^2 x - \\sinh^2 x = 1$ that $\\operatorname{sech}^2 x + \\tanh^2 x = 1$. (1)",
@@ -599,6 +629,21 @@
       "topic": "Differential equations",
       "category": "Pure Core",
       "questions": [
+        {
+          "id": "fmo-shadow-forced-ode",
+          "marks": 8,
+          "prompt": "Consider $y''-3y'+2y=6e^t$.\n(a) Find the complementary function. (2)\n(b) Use a trial particular solution of the form $At e^t$ to find the general solution. (4)\n(c) Find the solution for $y(0)=4$ and $y'(0)=1$. (2)",
+          "hints": [
+            "$e^t$ is already part of the complementary function.",
+            "Substitute and compare the coefficient of $e^t$."
+          ],
+          "solution": "(a) $r^2-3r+2=(r-1)(r-2)$. [M1]\nThe complementary function is $Ce^t+De^{2t}$. [A1]\n\n(b) For the trial solution, $y'=A(t+1)e^t$ and $y''=A(t+2)e^t$. [M1]\nSubstitution gives $-Ae^t$. [A1]\nTherefore $A=-6$. [A1]\nThe general solution is $y=Ce^t+De^{2t}-6te^t$. [A1]\n\n(c) The conditions give $C+D=4$ and $C+2D-6=1$. [M1]\n$C=1$, $D=3$, hence $y=e^t+3e^{2t}-6te^t$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "A resonant particular integral",
+          "inspiredBy": "OCR A Further Maths Pure Core 2 (June 2023) style: A resonant particular integral",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-Further/Pure-Core-2/QP/June%202023%20QP.pdf"
+        },
         {
           "id": "fmo-de-01",
           "marks": 6,
@@ -863,6 +908,21 @@
       "topic": "Hypothesis tests and confidence intervals",
       "category": "Statistics",
       "questions": [
+        {
+          "id": "fmo-shadow-paired-calibration",
+          "marks": 7,
+          "prompt": "Five independent instruments are tested before and after calibration. The differences (after minus before) are 3, 7, 4, 6 and 5 units. Assume the differences are drawn from a normal distribution.\n(a) Calculate the sample mean and sample standard deviation of the differences. (3)\n(b) Calculate a 95% confidence interval for the population mean change. Use $t_{0.975,4}=2.776$. Give the limits to two decimal places. (3)\n(c) Interpret the interval in terms of whether there is evidence of an increase in mean output. (1)",
+          "hints": [
+            "Work with the differences rather than the before and after readings separately.",
+            "Use the sample standard deviation with denominator $n-1$."
+          ],
+          "solution": "(a) Mean $\\bar d=5$. [B1]\nThe sum of squared deviations about 5 is 10. [M1]\nThe sample standard deviation is $s_d=\\sqrt{10/4}=\\sqrt{2.5}$. [A1]\n\n(b) The standard error is $\\sqrt{2.5}/\\sqrt5=1/\\sqrt2$. [M1]\nUse $5\\pm2.776/\\sqrt2$. [M1]\nThe interval is $(3.04,6.96)$. [A1]\n\n(c) The whole interval is positive, indicating an increase in mean output at the corresponding two-sided 5% significance level. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Paired t confidence interval",
+          "inspiredBy": "OCR A Further Maths Statistics (June 2023) style: Paired t confidence interval",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-Further/Statistics/QP/June%202023%20QP.pdf"
+        },
         {
           "id": "fmo-htci-01",
           "marks": 6,

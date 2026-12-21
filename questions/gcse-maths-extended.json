@@ -4,17 +4,62 @@
     {
       "topic": "Number types and sets",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-prime-intersection",
+          "marks": 3,
+          "prompt": "Let $U=\\{1,2,\\ldots,24\\}$. Let $A$ be the set of factors of 24 and $B$ the set of prime numbers in $U$. Find $A\\cap B$ and the number of elements in $A\\setminus B$. (3)",
+          "hints": [
+            "List the factors in pairs and remember that 1 is not prime."
+          ],
+          "solution": "$A=\\{1,2,3,4,6,8,12,24\\}$. [M1]\n$A\\cap B=\\{2,3\\}$. [A1]\nThere are $8-2=6$ elements in $A\\setminus B$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Number types and sets",
+          "inspiredBy": "Extended Maths practice · prime intersection",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Fractions, decimals and percentages",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-workshop-attendance",
+          "marks": 3,
+          "prompt": "Of the original 240 workshop bookings, $\\frac38$ are morning bookings and 0.45 are afternoon bookings. The rest are evening bookings. Find the number of evening bookings and express them as a percentage of the original bookings. (3)",
+          "hints": [
+            "Subtract both known fractions from one whole."
+          ],
+          "solution": "Morning is $\\frac38=0.375$ of the bookings. [M1]\nEvening is $1-0.375-0.45=0.175=17.5\\%$. [A1]\n$0.175\\times240=42$ evening bookings. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Fractions, decimals and percentages",
+          "inspiredBy": "Extended Maths practice · workshop attendance",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Powers, roots and standard form",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-particle-packages",
+          "marks": 4,
+          "prompt": "A laboratory divides $9.6\\times10^8$ identical particles equally between $3.2\\times10^4$ samples. Find the number per sample in standard form. A sample then loses $2.5\\times10^3$ particles. Give its new total in standard form. (4)",
+          "hints": [
+            "Divide the leading numbers and subtract the powers of ten."
+          ],
+          "solution": "The initial total is $(9.6/3.2)\\times10^{8-4}=3\\times10^4$. [M1 A1]\n$30\\,000-2\\,500=27\\,500=2.75\\times10^4$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Powers, roots and standard form",
+          "inspiredBy": "Extended Maths practice · particle packages",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Surds",
@@ -70,17 +115,62 @@
     {
       "topic": "Ratio and proportion",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-paint-mixture",
+          "marks": 3,
+          "prompt": "White and blue paint are mixed in the ratio $5:3$ by volume. After 2 litres of blue paint are added, the ratio is $5:4$. Find the volume of the original mixture. (3)",
+          "hints": [
+            "Let the original volumes be $5k$ and $3k$. The white volume stays fixed."
+          ],
+          "solution": "The new amounts must be $5k$ and $4k$. [M1]\n$4k-3k=2$, so $k=2$. [A1]\nThe original volume was $8k=16$ litres. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Ratio and proportion",
+          "inspiredBy": "Extended Maths practice · paint mixture",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Rates and compound measures",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-two-leg-cycling",
+          "marks": 3,
+          "prompt": "A cyclist covers 12 km at 18 km/h, then 15 km at 20 km/h. They stop for 10 minutes between the legs. Find the average speed for the whole journey, including the stop, to three significant figures. (3)",
+          "hints": [
+            "Average speed is total distance divided by total elapsed time."
+          ],
+          "solution": "The cycling times are $12/18=2/3$ hours and $15/20=3/4$ hours. [M1]\nIncluding the $1/6$ hour stop gives $19/12$ hours. [M1]\nAverage speed is $27\\div(19/12)=324/19=17.1$ km/h (3 s.f.). [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rates and compound measures",
+          "inspiredBy": "Extended Maths practice · two leg cycling",
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Percentages and interest",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-rebuild-savings",
+          "marks": 3,
+          "prompt": "An account pays 3% compound interest each year. There are no deposits or withdrawals after opening. After two years the balance is £1,272. Find the opening balance to the nearest pound. (3)",
+          "hints": [
+            "Divide by the compound multiplier instead of subtracting 6%."
+          ],
+          "solution": "The two-year multiplier is $1.03^2$. [M1]\nThe opening balance was $1272\\div1.03^2\\approx1198.9820$. [M1]\nTo the nearest pound, it was £1,199. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Percentages and interest",
+          "inspiredBy": "Extended Maths practice · rebuild savings",
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Exponential growth and decay",
@@ -136,17 +226,62 @@
     {
       "topic": "Bounds and error intervals",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-board-area-bounds",
+          "marks": 4,
+          "prompt": "A rectangular board is measured as 84 cm by 56 cm, each to the nearest centimetre. Give the lower and upper bounds for its area and write the error interval for the area $A$. (4)",
+          "hints": [
+            "Use 0.5 cm on either side of each stated length, then multiply corresponding endpoints."
+          ],
+          "solution": "The length is in $[83.5,84.5)$ and the width in $[55.5,56.5)$. [B1]\nThe lower and upper products are $83.5\\times55.5=4634.25$ and $84.5\\times56.5=4774.25$. [M1 A1]\nThus $4634.25\\le A<4774.25$ cm$^2$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Bounds and error intervals",
+          "inspiredBy": "GCSE Higher crossover practice · board area bounds",
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Money and everyday calculations",
       "category": "Number",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-travel-rate-comparison",
+          "marks": 4,
+          "prompt": "A ticket costs €84. Provider A exchanges £1 for €1.20 and adds a £4 fee. Provider B exchanges £1 for €1.12 with no fee. Find the cheaper provider and the difference in sterling. (4)",
+          "hints": [
+            "Convert euros to pounds by dividing by the quoted exchange rate."
+          ],
+          "solution": "A costs $84/1.20+4=74$ pounds. [M1 A1]\nB costs $84/1.12=75$ pounds. [A1]\nA is cheaper by £1. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Money and everyday calculations",
+          "inspiredBy": "GCSE Higher crossover practice · travel rate comparison",
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Expressions and simplifying",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-distributive-cancellation",
+          "marks": 3,
+          "prompt": "Simplify fully $3(2a-b)-2(a+4b)+5(b-a)$. Then evaluate the expression when $a=-2$ and $b=3$. (3)",
+          "hints": [
+            "Multiply each term inside each bracket, including the negative multiplier."
+          ],
+          "solution": "Expansion gives $6a-3b-2a-8b+5b-5a$. [M1]\nCollecting like terms gives $-a-6b$. [A1]\nSubstitution gives $2-18=-16$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Expressions and simplifying",
+          "inspiredBy": "Extended Maths practice · distributive cancellation",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Expanding and factorising",
@@ -202,47 +337,182 @@
     {
       "topic": "Algebraic fractions",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-subtract-over-linear",
+          "marks": 3,
+          "prompt": "Simplify $\\frac{4}{x-2}-\\frac{1}{x+2}$ to a single fraction. State all real values of $x$ excluded from the original expression. (3)",
+          "hints": [
+            "Use the common denominator $(x-2)(x+2)$."
+          ],
+          "solution": "The combined numerator is $4(x+2)-(x-2)=3x+10$. [M1 A1]\nThe answer is $\\frac{3x+10}{(x-2)(x+2)}$, with $x\\ne2$ and $x\\ne-2$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic fractions",
+          "inspiredBy": "Extended Maths practice · subtract over linear",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Linear equations and inequalities",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-compound-inequality",
+          "marks": 3,
+          "prompt": "Solve $-5\\le 3-2x<9$. List the integers satisfying both inequalities. (3)",
+          "hints": [
+            "Division by a negative number reverses both inequality signs."
+          ],
+          "solution": "Subtract 3 to obtain $-8\\le-2x<6$. [M1]\nDivide by $-2$ to obtain $-3<x\\le4$. [A1]\nThe allowed integers are $-2,-1,0,1,2,3,4$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Linear equations and inequalities",
+          "inspiredBy": "Extended Maths practice · compound inequality",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Simultaneous equations",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-two-seed-packets",
+          "marks": 3,
+          "prompt": "Three herb packets and two flower packets cost £12.10. Two herb packets and three flower packets cost £12.65. Find the price of one of each type. (3)",
+          "hints": [
+            "Work in pence so that the simultaneous equations have integer constants."
+          ],
+          "solution": "With prices $h$ and $f$ in pence, $3h+2f=1210$ and $2h+3f=1265$. [M1]\nMake the coefficients of $f$ both 6 and subtract to obtain $5h=1100$. [M1]\n$h=220$ and $f=275$, so the prices are £2.20 and £2.75. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Simultaneous equations",
+          "inspiredBy": "Extended Maths practice · two seed packets",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Quadratic equations",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-square-form-roots",
+          "marks": 3,
+          "prompt": "Solve $2x^2-8x-1=0$, giving your answers in exact form. (3)",
+          "hints": [
+            "Divide by 2 before completing the square."
+          ],
+          "solution": "$x^2-4x=1/2$, so $(x-2)^2=9/2$. [M1 A1]\nTaking both square roots gives $x=2\\pm\\frac{3\\sqrt2}{2}$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratic equations",
+          "inspiredBy": "Extended Maths practice · square form roots",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Rearranging formulae",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-rearrange-square-root",
+          "marks": 3,
+          "prompt": "Make $r$ the subject of $P=4\\sqrt{r+s}-q$. State the restriction on $P+q$ needed when reversing your rearrangement. (3)",
+          "hints": [
+            "Isolate the principal square root before squaring."
+          ],
+          "solution": "$\\sqrt{r+s}=(P+q)/4$. [M1]\nHence $r=(P+q)^2/16-s$. [A1]\nRequire $P+q\\ge0$, since the square root is non-negative. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rearranging formulae",
+          "inspiredBy": "Extended Maths practice · rearrange square root",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Sequences",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-quadratic-pattern",
+          "marks": 3,
+          "prompt": "The first five terms of a sequence are 3, 8, 15, 24 and 35. Find an expression for the $n$th term, assuming a quadratic pattern, and use it to find the 20th term. (3)",
+          "hints": [
+            "Use the second difference to find the coefficient of $n^2$."
+          ],
+          "solution": "The second difference is 2, so the $n^2$ coefficient is 1. [M1]\nSubtracting $n^2$ leaves $2,4,6,8,10$, hence $n^2+2n$. [A1]\nThe 20th term is $400+40=440$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sequences",
+          "inspiredBy": "Extended Maths practice · quadratic pattern",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Direct and inverse proportion",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-flow-scaling",
+          "marks": 3,
+          "prompt": "A quantity $y$ is directly proportional to $x^2$ and inversely proportional to $t$. When $x=3$ and $t=2$, $y=18$. Find $y$ when $x=5$ and $t=10$. (3)",
+          "hints": [
+            "Combine both proportionalities in one equation with a constant."
+          ],
+          "solution": "Write $y=kx^2/t$. [M1]\n$18=9k/2$, giving $k=4$. [A1]\nThe new value is $4(25)/10=10$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Direct and inverse proportion",
+          "inspiredBy": "Extended Maths practice · flow scaling",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Indices",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-fractional-negative-index",
+          "marks": 4,
+          "prompt": "Evaluate $27^{-2/3}$ without a calculator. Then simplify $(a^{3/2}a^{-1/2})^4$ for $a>0$. (4)",
+          "hints": [
+            "For the first part take the cube root, square and reciprocate."
+          ],
+          "solution": "$27^{1/3}=3$, so $27^{-2/3}=1/3^2=1/9$. [M1 A1]\nThe exponents inside the bracket add to 1, so the expression is $a^4$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Indices",
+          "inspiredBy": "Extended Maths practice · fractional negative index",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Graphs of functions",
       "category": "Algebra and graphs",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-quadratic-intercepts",
+          "marks": 5,
+          "prompt": "For the curve $y=x^2-6x+5$, find both intercepts with the $x$-axis and the coordinates of the turning point. State whether the turning point is a maximum or minimum. (5)",
+          "hints": [
+            "Factorise for the intercepts and complete the square for the turning point."
+          ],
+          "solution": "$(x-1)(x-5)=0$, so the intercepts are $(1,0)$ and $(5,0)$. [M1 A1]\n$y=(x-3)^2-4$, so the turning point is $(3,-4)$. [M1 A1]\nIt is a minimum because the squared term cannot be negative. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Graphs of functions",
+          "inspiredBy": "Extended Maths practice · quadratic intercepts",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Functions (composite and inverse)",
@@ -361,12 +631,42 @@
     {
       "topic": "Straight-line graphs",
       "category": "Coordinate geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-two-points-line",
+          "marks": 3,
+          "prompt": "Find the equation of the line through $(-2,7)$ and $(4,-2)$. Find where it crosses the $x$-axis. (3)",
+          "hints": [
+            "Calculate change in $y$ divided by change in $x$."
+          ],
+          "solution": "Gradient is $(-2-7)/(4-(-2))=-3/2$. [M1]\nUse either point to obtain $y=-\\frac32x+4$. [A1]\nSetting $y=0$ gives the intercept $(8/3,0)$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Straight-line graphs",
+          "inspiredBy": "Extended Maths practice · two points line",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Gradient, midpoint and length",
       "category": "Coordinate geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-diagonal-midpoint",
+          "marks": 4,
+          "prompt": "The endpoints of a line segment are $P(-3,4)$ and $Q(5,-2)$. Find its gradient, its midpoint and its length. (4)",
+          "hints": [
+            "Compute both coordinate differences before using any formulas."
+          ],
+          "solution": "Gradient is $(-2-4)/(5-(-3))=-3/4$. [B1]\nThe midpoint is $(({-3+5})/2,(4-2)/2)=(1,1)$. [B1]\nThe distance is $\\sqrt{8^2+(-6)^2}=10$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Gradient, midpoint and length",
+          "inspiredBy": "Extended Maths practice · diagonal midpoint",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Parallel and perpendicular lines",
@@ -422,47 +722,194 @@
     {
       "topic": "Angles and polygons",
       "category": "Geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-two-exterior-angles",
+          "marks": 4,
+          "prompt": "A regular polygon has exterior angle $24^\\circ$. A second regular polygon has twice as many sides. Find the number of sides of each polygon and the interior angle of the second. (4)",
+          "hints": [
+            "Exterior angles sum to 360 degrees."
+          ],
+          "solution": "The first polygon has $360/24=15$ sides. [M1 A1]\nThe second has 30 sides and each exterior angle is $12^\\circ$. [M1]\nIts interior angle is $180-12=168^\\circ$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Angles and polygons",
+          "inspiredBy": "Extended Maths practice · two exterior angles",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Circle theorems",
       "category": "Geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-opposite-angles-in-circle",
+          "marks": 4,
+          "prompt": "The vertices $A,B,C,D$ of a quadrilateral lie on a circle. The interior angles at $A$ and $C$ are $(3x+12)^\\circ$ and $(5x-8)^\\circ$. Find $x$ and both angles, giving a geometric reason. (4)",
+          "hints": [
+            "Use the relationship between opposite angles in a cyclic quadrilateral."
+          ],
+          "solution": "Opposite angles of a cyclic quadrilateral sum to $180^\\circ$. [B1]\n$8x+4=180$, so $x=22$. [M1 A1]\nAngles $A$ and $C$ are $78^\\circ$ and $102^\\circ$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Circle theorems",
+          "inspiredBy": "GCSE Higher crossover practice · opposite angles in circle",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 310 210\" width=\"310\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><circle cx=\"155\" cy=\"105\" r=\"77\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M101 50 L219 62 L209 160 L91 148 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"85\" y=\"47\" >A</text><text x=\"226\" y=\"60\" >B</text><text x=\"218\" y=\"175\" >C</text><text x=\"73\" y=\"158\" >D</text></g></svg>",
+            "alt": "Cyclic quadrilateral with A at top left, B at top right, C at bottom right and D at bottom left."
+          },
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Similarity and congruence",
       "category": "Geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-similar-castings",
+          "marks": 4,
+          "prompt": "Two geometrically similar solid castings have surface areas 54 cm$^2$ and 96 cm$^2$. The smaller casting has volume 81 cm$^3$. Find the length scale factor from smaller to larger and the volume of the larger casting. (4)",
+          "hints": [
+            "Take the square root of the area scale factor before cubing it."
+          ],
+          "solution": "The area factor is $96/54=16/9$. [M1]\nThe length factor is $4/3$. [A1]\nThe volume is $81(4/3)^3=192$ cm$^3$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Similarity and congruence",
+          "inspiredBy": "Extended Maths practice · similar castings",
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Constructions and symmetry",
       "category": "Geometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-perpendicular-bisector-locus",
+          "marks": 4,
+          "prompt": "On a sketch, show the locus of points equidistant from $A$ and $B$ that are also at most 4 cm from $A$. Explain how to construct the locus if $AB=6$ cm. (4)",
+          "hints": [
+            "Intersect a perpendicular bisector with a circle."
+          ],
+          "solution": "Construct the perpendicular bisector of $AB$ with intersecting arcs of equal radius greater than 3 cm from the two endpoints. [M1 A1]\nDraw the circle with centre $A$ and radius 4 cm. [M1]\nThe required locus is the closed segment of the bisector inside or on the circle. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Constructions and symmetry",
+          "inspiredBy": "GCSE Higher crossover practice · perpendicular bisector locus",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Perimeter and area",
       "category": "Mensuration",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-notched-platform",
+          "marks": 4,
+          "prompt": "A $14$ cm by $9$ cm rectangular plate has a $5$ cm by $3$ cm rectangular notch cut into the middle of one long edge, so the notch does not touch either corner. Find the area and perimeter of the remaining plate. (4)",
+          "hints": [
+            "The notch replaces a straight edge segment by three edges."
+          ],
+          "solution": "Area is $14(9)-5(3)=111$ cm$^2$. [M1 A1]\nThe unchanged full perimeter is $46$ cm. The removed 5 cm edge is replaced by $3+5+3=11$ cm. [M1]\nThe new perimeter is $46-5+11=52$ cm. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Perimeter and area",
+          "inspiredBy": "Extended Maths practice · notched platform",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 372 205\" width=\"372\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M65 45H138V90H218V45H291V169H65Z\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"144\" y=\"192\" >14 cm</text><text x=\"299\" y=\"113\" >9 cm</text><text x=\"159\" y=\"29\" >5 cm</text><text x=\"164\" y=\"78\" >3 cm</text></g></svg>",
+            "alt": "Rectangular plate with outside dimensions 14 cm by 9 cm and a centred 5 cm wide, 3 cm deep notch cut from its top edge."
+          },
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Arcs and sectors",
       "category": "Mensuration",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-sector-with-boundary",
+          "marks": 4,
+          "prompt": "A sector has radius 12 cm and central angle $150^\\circ$. Find its area and the perimeter of the sector, giving your answers exactly. (4)",
+          "hints": [
+            "Both the arc length and area are $150/360$ of their full-circle counterparts."
+          ],
+          "solution": "The sector area is $(150/360)\\pi(12^2)=60\\pi$ cm$^2$. [M1 A1]\nThe arc length is $(150/360)2\\pi(12)=10\\pi$ cm. [M1]\nThe perimeter is $24+10\\pi$ cm. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Arcs and sectors",
+          "inspiredBy": "GCSE Higher crossover practice · sector with boundary",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Surface area and volume",
       "category": "Mensuration",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-cylinder-design",
+          "marks": 4,
+          "prompt": "A closed cylindrical tin has radius 4 cm and height 10 cm. Find its volume and total outside surface area, giving both answers in terms of $\\pi$. (4)",
+          "hints": [
+            "Include both circular ends as well as the curved surface."
+          ],
+          "solution": "The volume is $\\pi(4^2)(10)=160\\pi$ cm$^3$. [M1 A1]\nThe curved area is $(2\\pi\\times4)(10)=80\\pi$ cm$^2$. [M1]\nIncluding two ends gives $80\\pi+32\\pi=112\\pi$ cm$^2$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Surface area and volume",
+          "inspiredBy": "GCSE Higher crossover practice · cylinder design",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Pythagoras' theorem",
       "category": "Trigonometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-ladder-reach",
+          "marks": 4,
+          "prompt": "A 13 m ladder rests against a vertical wall with its base 5 m from the wall. How much lower does the top reach if the base is moved to 12 m from the wall? Assume level ground. (4)",
+          "hints": [
+            "Use the ladder length as the hypotenuse in both positions."
+          ],
+          "solution": "Original height $=\\sqrt{13^2-5^2}=12$ m. [M1 A1]\nNew height $=\\sqrt{13^2-12^2}=5$ m. [M1]\nThe top reaches $12-5=7$ m lower. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Pythagoras' theorem",
+          "inspiredBy": "Extended Maths practice · ladder reach",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Right-angled trigonometry",
       "category": "Trigonometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-ramp-angle",
+          "marks": 4,
+          "prompt": "A straight access ramp rises by 0.72 m over a horizontal distance of 5.4 m. Find its angle above the horizontal to one decimal place and its length to two decimal places. (4)",
+          "hints": [
+            "The two given measurements are the opposite and adjacent sides of the angle."
+          ],
+          "solution": "$\\tan\\theta=0.72/5.4$. [M1]\n$\\theta=7.6^\\circ$ (1 d.p.). [A1]\nLength $=\\sqrt{5.4^2+0.72^2}=5.45$ m (2 d.p.). [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Right-angled trigonometry",
+          "inspiredBy": "Extended Maths practice · ramp angle",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 383 160\" width=\"383\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M36 115H315V68Z M298 115V98H315 M107 115Q107 109 105 103\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"134\" y=\"139\" >5.4 m</text><text x=\"323\" y=\"97\" >0.72 m</text><text x=\"129\" y=\"112\" >θ</text><text x=\"134\" y=\"82\" >ramp</text></g></svg>",
+            "alt": "Right triangle for the ramp, with a horizontal run of 5.4 metres and a vertical rise of 0.72 metres. The angle sought is between ramp and ground at the left."
+          },
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Sine and cosine rules",
@@ -530,22 +977,90 @@
     {
       "topic": "Trigonometric graphs and equations",
       "category": "Trigonometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-cosine-double-angle-range",
+          "marks": 3,
+          "prompt": "Solve $2\\cos x+1=0$ for $0^\\circ\\le x\\le360^\\circ$. Give a reason that there are exactly two solutions in the interval. (3)",
+          "hints": [
+            "Identify the reference angle and which quadrants have negative cosine."
+          ],
+          "solution": "The equation is $\\cos x=-1/2$, with reference angle $60^\\circ$. [M1]\nCosine is negative in quadrants II and III, once at this value in each. [B1]\n$x=120^\\circ$ or $240^\\circ$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trigonometric graphs and equations",
+          "inspiredBy": "Extended Maths practice · cosine double angle range",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Bearings",
       "category": "Trigonometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-harbour-bearing",
+          "marks": 4,
+          "prompt": "A boat travels 8 km due east from a harbour, then 6 km due north. Find its distance from the harbour and the three-figure bearing of the boat from the harbour to the nearest degree. (4)",
+          "hints": [
+            "A bearing is measured clockwise from north."
+          ],
+          "solution": "Distance is $\\sqrt{8^2+6^2}=10$ km. [M1 A1]\nThe angle measured from north is $\\tan^{-1}(8/6)\\approx53.13^\\circ$. [M1]\nThe bearing is $053^\\circ$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Bearings",
+          "inspiredBy": "GCSE Higher crossover practice · harbour bearing",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 344 207\" width=\"344\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M54 161H257V43 M54 161L257 43 M54 144V81l-4 7m4-7l4 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"32\" y=\"177\" >H</text><text x=\"49\" y=\"73\" >N</text><text x=\"265\" y=\"42\" >B</text><text x=\"135\" y=\"182\" >8 km</text><text x=\"268\" y=\"109\" >6 km</text></g></svg>",
+            "alt": "From harbour H travel 8 km east, then 6 km directly north to the boat B. A north arrow is marked at H."
+          },
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "3D trigonometry",
       "category": "Trigonometry",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-crate-space-diagonal",
+          "marks": 4,
+          "prompt": "A cuboid has base dimensions 9 cm by 12 cm and height 8 cm. Find the length of a space diagonal and its angle with the base to one decimal place. (4)",
+          "hints": [
+            "The projection of the space diagonal onto the base is a base diagonal."
+          ],
+          "solution": "The base diagonal is $\\sqrt{9^2+12^2}=15$ cm. [M1]\nThe space diagonal is $\\sqrt{15^2+8^2}=17$ cm. [A1]\nThe angle with the base is $\\tan^{-1}(8/15)=28.1^\\circ$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "3D trigonometry",
+          "inspiredBy": "Extended Maths practice · crate space diagonal",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 355 204\" width=\"355\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M66 160H228L296 120V32H134L66 72Z M66 72H228L296 32 M228 72V160 M134 32V120H296 M134 120L66 160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M66 160L296 32 M66 160L296 120\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><text x=\"135\" y=\"180\" >12 cm</text><text x=\"266\" y=\"153\" >9 cm</text><text x=\"302\" y=\"82\" >8 cm</text></g></svg>",
+            "alt": "Cuboid with a 9 cm by 12 cm base and height 8 cm. The space diagonal rises from the lower front-left corner to the upper back-right corner."
+          },
+          "calculator": true
+        }
+      ]
     },
     {
       "topic": "Transformations",
       "category": "Transformations and vectors",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-rotation-then-translation",
+          "marks": 4,
+          "prompt": "Triangle $ABC$ has vertices $A(1,1)$, $B(3,1)$ and $C(1,2)$. Rotate it $90^\\circ$ anticlockwise about the origin, then translate it by the vector $\\binom{4}{-1}$. Give the final coordinates. (4)",
+          "hints": [
+            "For the rotation, $(x,y)$ maps to $(-y,x)$."
+          ],
+          "solution": "The rotated coordinates are $(-1,1),(-1,3),(-2,1)$. [M1 A1]\nAdd 4 to each $x$ and subtract 1 from each $y$. [M1]\nThe final vertices are $(3,0),(3,2),(2,0)$ respectively. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Transformations",
+          "inspiredBy": "GCSE Higher crossover practice · rotation then translation",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Vectors",
@@ -601,12 +1116,42 @@
     {
       "topic": "Basic probability",
       "category": "Probability",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-counter-complement",
+          "marks": 3,
+          "prompt": "A bag contains 5 green, 7 blue and 8 white counters. One counter is taken at random. Find the probability it is not white. White counters are then added until the probability of drawing a white counter is $1/2$. How many white counters are added? (3)",
+          "hints": [
+            "The non-white count stays at 12 as white counters are added."
+          ],
+          "solution": "The first probability is $12/20=3/5$. [B1]\nFor equal probabilities white and non-white totals must both be 12. [M1]\nAdd $12-8=4$ white counters. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Basic probability",
+          "inspiredBy": "Extended Maths practice · counter complement",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Tree diagrams and combined events",
       "category": "Probability",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-counters-without-replacement",
+          "marks": 4,
+          "prompt": "A bag contains 5 bronze and 3 silver counters. Two are drawn without replacement. Draw a probability tree and find the probability that exactly one of the two is silver. (4)",
+          "hints": [
+            "The silver count in the second draw depends on the first draw."
+          ],
+          "solution": "First branches: bronze $5/8$, silver $3/8$. [B1]\nAfter bronze: bronze $4/7$, silver $3/7$. After silver: bronze $5/7$, silver $2/7$. [B1]\nExactly one silver occurs on bronze–silver or silver–bronze. [M1]\nAdd $\\frac58\\frac37+\\frac38\\frac57=\\frac{15}{28}$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Tree diagrams and combined events",
+          "inspiredBy": "Extended Maths practice · counters without replacement",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Conditional probability",
@@ -662,32 +1207,138 @@
     {
       "topic": "Venn diagrams and set notation",
       "category": "Probability",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-clubs-venn",
+          "marks": 4,
+          "prompt": "In a group of 40 students, 23 study drama, 18 study music and 7 study neither. Let $D$ and $M$ denote the sets of students taking drama and music. Find $n(D\\cap M)$ and the probability that a random student takes exactly one of the two. (4)",
+          "hints": [
+            "Find the union by subtracting the number who take neither."
+          ],
+          "solution": "$n(D\\cup M)=40-7=33$. [M1]\n$n(D\\cap M)=23+18-33=8$. [A1]\nExactly one: $33-8=25$, so the probability is $25/40=5/8$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Venn diagrams and set notation",
+          "inspiredBy": "Extended Maths practice · clubs venn",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 350 194\" width=\"350\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><rect x=\"30\" y=\"18\" width=\"291\" height=\"157\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"132\" cy=\"97\" r=\"55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"220\" cy=\"97\" r=\"55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"84\" y=\"51\" >D</text><text x=\"253\" y=\"51\" >M</text><text x=\"39\" y=\"40\" >U</text></g></svg>",
+            "alt": "Blank Venn diagram with two intersecting sets, D for drama and M for music, within the universal set of 40 students."
+          },
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Averages and range",
       "category": "Statistics",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-combined-mean",
+          "marks": 4,
+          "prompt": "A group of 12 students has mean score 15. Another group of 8 students has mean score 20. Find the combined mean. A score of 31 is then removed from the combined group. Find the new mean. (4)",
+          "hints": [
+            "Recover the two totals before averaging."
+          ],
+          "solution": "The original total is $12(15)+8(20)=340$. [M1]\nThe combined mean is $340/20=17$. [A1]\nThe new mean is $(340-31)/19=309/19\\approx16.26$. [M1 A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Averages and range",
+          "inspiredBy": "GCSE Higher crossover practice · combined mean",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Charts and diagrams",
       "category": "Statistics",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-community-chart",
+          "marks": 3,
+          "prompt": "A pie chart represents how 72 visitors reached a museum. The bus sector is $110^\\circ$ and the walking sector is $95^\\circ$. All other visitors arrived by car. Find the number of visitors in each group. (3)",
+          "hints": [
+            "Each visitor is represented by the same angle."
+          ],
+          "solution": "Each visitor accounts for $360/72=5^\\circ$. [M1]\nBus: $110/5=22$. Walking: $95/5=19$. [A1]\nCar: $72-22-19=31$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Charts and diagrams",
+          "inspiredBy": "GCSE Higher crossover practice · community chart",
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Cumulative frequency and box plots",
       "category": "Statistics",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-compare-box-plots",
+          "marks": 4,
+          "prompt": "The two box plots show walking times for routes A and B. Find the interquartile range of each route and compare their typical times and the spread of their middle halves. (4)",
+          "hints": [
+            "Read the line inside each box as the median. Subtract its lower edge from its upper edge to get the IQR."
+          ],
+          "solution": "A has IQR $22-14=8$ min and B has IQR $30-16=14$ min. [M1 A1]\nThe median is 18 min for A and 24 min for B, so A has the lower typical time. [B1]\nA has the smaller IQR, so its middle half is less spread out. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Cumulative frequency and box plots",
+          "inspiredBy": "GCSE Higher crossover practice · compare box plots",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 480 196\" width=\"480\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><line x1=\"71\" y1=\"154\" x2=\"435\" y2=\"154\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"72\" y1=\"150\" x2=\"72\" y2=\"159\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"72\" y=\"176\" text-anchor=\"middle\">0</text><line x1=\"157\" y1=\"150\" x2=\"157\" y2=\"159\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"176\" text-anchor=\"middle\">10</text><line x1=\"242\" y1=\"150\" x2=\"242\" y2=\"159\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"242\" y=\"176\" text-anchor=\"middle\">20</text><line x1=\"327\" y1=\"150\" x2=\"327\" y2=\"159\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"327\" y=\"176\" text-anchor=\"middle\">30</text><line x1=\"412\" y1=\"150\" x2=\"412\" y2=\"159\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"412\" y=\"176\" text-anchor=\"middle\">40</text><text x=\"40\" y=\"55\" >A</text><line x1=\"157\" y1=\"50\" x2=\"191\" y2=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"259\" y1=\"50\" x2=\"327\" y2=\"50\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"191\" y=\"36\" width=\"68\" height=\"28\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"157\" y1=\"37\" x2=\"157\" y2=\"63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"225\" y1=\"37\" x2=\"225\" y2=\"63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"327\" y1=\"37\" x2=\"327\" y2=\"63\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"40\" y=\"110\" >B</text><line x1=\"140\" y1=\"105\" x2=\"208\" y2=\"105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"327\" y1=\"105\" x2=\"378\" y2=\"105\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"208\" y=\"91\" width=\"119\" height=\"28\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"92\" x2=\"140\" y2=\"118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"276\" y1=\"92\" x2=\"276\" y2=\"118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"378\" y1=\"92\" x2=\"378\" y2=\"118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"433\" y=\"176\" >min</text></g></svg>",
+            "alt": "Box plots on a common scale in minutes. Route A: min 10, lower quartile 14, median 18, upper quartile 22, max 30. Route B: min 8, lower quartile 16, median 24, upper quartile 30, max 36."
+          },
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Histograms",
       "category": "Statistics",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-read-frequency-density",
+          "marks": 4,
+          "prompt": "A histogram shows the time spent on a task. Find the frequency for each class, the total frequency, and the proportion of times from 10 up to but not including 30 minutes. (4)",
+          "hints": [
+            "Frequency equals class width multiplied by the bar height."
+          ],
+          "solution": "Frequencies are $(10-0)\\times2=20$, $(15-10)\\times4=20$, and $(30-15)\\times2=30$. [M1 A1]\nThe total is 70. [A1]\nThe proportion is $(20+30)/70=5/7$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Histograms",
+          "inspiredBy": "GCSE Higher crossover practice · read frequency density",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 440 230\" width=\"440\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M62 25V180H410\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"62\" y=\"114\" width=\"110\" height=\"66\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"172\" y=\"48\" width=\"55\" height=\"132\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"227\" y=\"114\" width=\"165\" height=\"66\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"62\" y=\"201\" text-anchor=\"middle\">0</text><text x=\"172\" y=\"201\" text-anchor=\"middle\">10</text><text x=\"227\" y=\"201\" text-anchor=\"middle\">15</text><text x=\"392\" y=\"201\" text-anchor=\"middle\">30</text><line x1=\"56\" y1=\"147\" x2=\"62\" y2=\"147\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"152\" text-anchor=\"end\">1</text><line x1=\"56\" y1=\"114\" x2=\"62\" y2=\"114\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"119\" text-anchor=\"end\">2</text><line x1=\"56\" y1=\"81\" x2=\"62\" y2=\"81\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"86\" text-anchor=\"end\">3</text><line x1=\"56\" y1=\"48\" x2=\"62\" y2=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"53\" text-anchor=\"end\">4</text><text x=\"65\" y=\"22\" >Frequency density</text><text x=\"345\" y=\"220\" >Time (min)</text></g></svg>",
+            "alt": "Histogram. From 0 to 10 minutes the density is 2, from 10 to 15 it is 4, and from 15 to 30 it is 2."
+          },
+          "calculator": false
+        }
+      ]
     },
     {
       "topic": "Scatter graphs",
       "category": "Statistics",
-      "questions": []
+      "questions": [
+        {
+          "id": "gcse-e-coverage-scatter-extrapolation",
+          "marks": 3,
+          "prompt": "The scatter plot relates weekly study time to scores. Describe the correlation, estimate a score at 4 hours using the drawn line, and explain why using this line at 12 hours may be unreliable. (3)",
+          "hints": [
+            "Check whether the requested value lies inside the observed range."
+          ],
+          "solution": "The correlation is positive. [B1]\nReading the line at 4 hours gives 60 marks. [B1]\nTwelve hours is outside the range of the observed data, so the estimate extrapolates a relation that may change. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Scatter graphs",
+          "inspiredBy": "GCSE Higher crossover practice · scatter extrapolation",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 433 219\" width=\"433\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M64 31V170H371\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M104 145L344 49\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><circle cx=\"104\" cy=\"141.8\" r=\"4\" /><circle cx=\"144\" cy=\"137\" r=\"4\" /><circle cx=\"184\" cy=\"101.8\" r=\"4\" /><circle cx=\"224\" cy=\"103.39999999999999\" r=\"4\" /><circle cx=\"264\" cy=\"74.6\" r=\"4\" /><circle cx=\"304\" cy=\"69.8\" r=\"4\" /><circle cx=\"344\" cy=\"44.19999999999999\" r=\"4\" /><line x1=\"104\" y1=\"170\" x2=\"104\" y2=\"175\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"104\" y=\"191\" text-anchor=\"middle\">1</text><line x1=\"224\" y1=\"170\" x2=\"224\" y2=\"175\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"224\" y=\"191\" text-anchor=\"middle\">4</text><line x1=\"344\" y1=\"170\" x2=\"344\" y2=\"175\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"344\" y=\"191\" text-anchor=\"middle\">7</text><line x1=\"58\" y1=\"145\" x2=\"64\" y2=\"145\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"50\" y=\"150\" text-anchor=\"end\">30</text><line x1=\"58\" y1=\"97\" x2=\"64\" y2=\"97\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"50\" y=\"102\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"49\" x2=\"64\" y2=\"49\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"50\" y=\"54\" text-anchor=\"end\">90</text><text x=\"67\" y=\"25\" >Score</text><text x=\"310\" y=\"211\" >Study time (h)</text></g></svg>",
+            "alt": "Scatter plot with a drawn increasing trend line through (1,30), (4,60) and (7,90). Observed study times run from 1 to 7 hours."
+          },
+          "calculator": false
+        }
+      ]
     }
   ]
 }

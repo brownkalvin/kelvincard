@@ -60,6 +60,21 @@
     "category": "Paper 1 – Computer systems",
     "questions": [
       {
+        "id": "gcse-cs-ocr-shadow-archive-memory",
+        "marks": 5,
+        "prompt": "A local archive edits large scans on a workstation with RAM and an SSD.\n(a) State where the open project is held while the program is editing it, and where it is stored after it is saved. (2)\n(b) Explain why an SSD-based swap area may allow editing to continue when RAM is nearly full, and why the editor may become slower. (3)",
+        "hints": [
+          "Distinguish working storage from long-term storage.",
+          "Think about which direction the data has to move before the processor can use it."
+        ],
+        "solution": "(a) The open project is held in RAM while being edited. [B1]\nThe saved project is written to secondary storage, such as the SSD. [B1]\n\n(b) The operating system can move less-used pages from RAM to a swap area on the SSD to free RAM. [B1]\nPages can be fetched back into RAM when needed. [B1]\nMoving pages to and from the SSD is slower than accessing RAM. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "RAM, SSDs and virtual memory",
+        "inspiredBy": "OCR GCSE Computer Science Paper 1 (June 2023) style: RAM, SSDs and virtual memory",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/OCR/Paper-1/June%202023%20QP%20-%20Paper%201%20OCR%20Computer%20Science%20GCSE.pdf"
+      },
+      {
         "id": "gcse-cs-ocr-1-2-memory-and-storage-01a",
         "marks": 4,
         "prompt": "Compare RAM and ROM.",
@@ -812,6 +827,26 @@
     "category": "Paper 2 – Computational thinking, algorithms and programming",
     "questions": [
       {
+        "id": "gcse-cs-ocr-shadow-tram-flow",
+        "marks": 5,
+        "prompt": "The flowchart processes a single integer input n.\n(a) Give the outputs for inputs 3, 5 and 8 respectively. (3)\n(b) Identify the two flowchart paths taken for inputs 5 and 8. Explain why those inputs alone fail to test both branches. (2)",
+        "hints": [
+          "Read the comparison as greater than or equal to.",
+          "Follow each arrow to its output box."
+        ],
+        "solution": "(a) 3 outputs 7. [B1]\n5 outputs 6. [B1]\n8 outputs 9. [B1]\n\n(b) Both inputs take the Yes branch. [B1]\nNeither produces a value below 5, so the No branch is untested. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Tracing a decision in a flowchart",
+        "inspiredBy": "OCR GCSE Computer Science Paper 2 (June 2023) style: Tracing a decision in a flowchart",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/OCR/Paper-2/June%202023%20QP%20-%20Paper%202%20OCR%20Computer%20Science%20GCSE.pdf",
+        "diagram": {
+          "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 241\" width=\"380\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><path d=\"M190 34V50 M190 77V93 M264 119H296V155 M116 119H84V155 M84 184V202H190 M296 184V202H190V211\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M186 44l4 6 4-6 M186 87l4 6 4-6 M80 149l4 6 4-6 M292 149l4 6 4-6 M186 205l4 6 4-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"151\" y=\"7\" width=\"78\" height=\"27\" rx=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M148 50H241L232 77H139Z M190 93L264 119L190 145L116 119Z M36 155H141L132 184H27Z M248 155H353L344 184H239Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"151\" y=\"211\" width=\"78\" height=\"25\" rx=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"190\" y=\"20\" text-anchor=\"middle\" dominant-baseline=\"central\">Start</text><text x=\"190\" y=\"63\" text-anchor=\"middle\" dominant-baseline=\"central\">Input n</text><text x=\"190\" y=\"119\" text-anchor=\"middle\" dominant-baseline=\"central\">n ≥ 5?</text><text x=\"81\" y=\"105\" text-anchor=\"middle\" dominant-baseline=\"central\">No</text><text x=\"298\" y=\"105\" text-anchor=\"middle\" dominant-baseline=\"central\">Yes</text><text x=\"84\" y=\"169\" text-anchor=\"middle\" dominant-baseline=\"central\">Output 2n + 1</text><text x=\"296\" y=\"169\" text-anchor=\"middle\" dominant-baseline=\"central\">Output n + 1</text><text x=\"190\" y=\"223\" text-anchor=\"middle\" dominant-baseline=\"central\">Stop</text></g></svg>",
+          "alt": "Flowchart: Start, input n, test n ≥ 5. The Yes branch outputs n + 1, and the No branch outputs 2n + 1. Both branches end at Stop.",
+          "caption": "A tram kiosk's fee algorithm."
+        }
+      },
+      {
         "id": "gcse-cs-ocr-2-1-algorithms-01a",
         "marks": 3,
         "prompt": "Trace this algorithm for the list [4, 7, 2, 9].\ntotal = 0\nFOR each x in the list\n  IF x MOD 2 = 1 THEN total = total + x\nOUTPUT total",
@@ -1153,6 +1188,21 @@
     "topic": "2.3 Producing robust programs",
     "category": "Paper 2 – Computational thinking, algorithms and programming",
     "questions": [
+      {
+        "id": "gcse-cs-ocr-shadow-track-validation",
+        "marks": 6,
+        "prompt": "A booking form accepts whole-number team sizes from 3 to 12 inclusive. Entries outside the range are rejected.\n(a) Choose four test values that test the lower and upper boundaries, using one accepted and one rejected value at each boundary. (4)\n(b) Explain why the input 'blue' needs testing separately from those four values. (2)",
+        "hints": [
+          "Use integers immediately on either side of each acceptance boundary.",
+          "A range check assumes comparison with a number is possible."
+        ],
+        "solution": "(a) 2 is rejected. [B1]\n3 is accepted. [B1]\n12 is accepted. [B1]\n13 is rejected. [B1]\n\n(b) 'blue' tests validity of the input type or numeric conversion. [B1]\nThe program should handle failed conversion and ask again without crashing. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Boundary values and error handling",
+        "inspiredBy": "OCR GCSE Computer Science Paper 2 (June 2023) style: Boundary values and error handling",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/OCR/Paper-2/June%202023%20QP%20-%20Paper%202%20OCR%20Computer%20Science%20GCSE.pdf"
+      },
       {
         "id": "gcse-cs-ocr-2-3-producing-robust-programs-01a",
         "marks": 3,

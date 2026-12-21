@@ -6,6 +6,19 @@
    "category": "Storylines",
    "questions": [
     {
+     "id": "chem-ocrb-coverage-three-isotope-average",
+     "marks": 3,
+     "prompt": "A sample contains isotopes of mass numbers 24, 25 and 26 with percentage abundances 79.0%, 10.0% and 11.0% respectively. Estimate the relative atomic mass using the mass numbers, and explain why it need not be an integer. (3)",
+     "hints": [
+      "Use a weighted mean."
+     ],
+     "solution": "Relative atomic mass $=(24\\times79+25\\times10+26\\times11)/100$. [M1]\nThis gives $24.32$. [A1]\nThe value is an abundance-weighted average of isotope masses, so it need not be a whole number. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Elements of life",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · three isotope average"
+    },
+    {
      "id": "chem-ocrb-2022-p2-01a-b",
      "marks": 8,
      "prompt": "(i) Give the flame colour of calcium. (1)\n(ii) Explain how lines in an atomic emission spectrum form. (2)\n(iii) Calculate the frequency of a line at 6.16 × 10⁻⁷ m. (2)\n(iv) Calculate the energy of one photon of this light. (2)\n(v) Explain why the spectrum is a series of lines, not continuous. (1)",
@@ -491,6 +504,19 @@
    "category": "Storylines",
    "questions": [
     {
+     "id": "chem-ocrb-coverage-initial-rate-orders",
+     "marks": 5,
+     "prompt": "For a model reaction, experiments give the initial concentrations $(A,B)$ and rates: $(0.10,0.20)$ gives 0.0050; $(0.20,0.20)$ gives 0.0100; $(0.20,0.40)$ gives 0.0200. Concentrations are in mol dm⁻³ and rates in mol dm⁻³ s⁻¹. Deduce the rate equation and calculate the rate constant with units. (5)",
+     "hints": [
+      "Find a pair where only one reactant concentration changes."
+     ],
+     "solution": "From runs 1 and 2, doubling $[A]$ doubles rate, so first order in A. [B1]\nRuns 2 and 3 similarly show first order in B. [B1]\nRate $=k[A][B]$. [A1]\n$k=0.0050/(0.10\\times0.20)=0.25$ dm³ mol⁻¹ s⁻¹. [M1 A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "The chemical industry",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · initial rate orders"
+    },
+    {
      "id": "chem-ocrb-2022-p1-34a-a",
      "marks": 7,
      "prompt": "CO(g) + 2H₂(g) ⇌ CH₃OH(g), ΔH = −91 kJ mol⁻¹.\n(i) Evaluate two students' views of dynamic equilibrium: \"concentrations are equal\" and \"reactions have stopped\". (2)\n(ii) Write Kc. (1)\n(iii) At 657 K, Kc = 4.75 × 10³ dm⁶ mol⁻². A 9.40 dm³ flask contains 0.452 mol CO and 0.273 mol CH₃OH. Calculate the amount of H₂. (4)",
@@ -627,6 +653,19 @@
    "category": "Storylines",
    "questions": [
     {
+     "id": "chem-ocrb-coverage-condensation-link",
+     "marks": 3,
+     "prompt": "A linear polyester is made from a diol and a dicarboxylic acid. Name the link joining monomer residues, state the small molecule released when a link forms, and explain why both monomers have two reactive groups. (3)",
+     "hints": [
+      "Think of the product of an alcohol group reacting with a carboxylic acid group."
+     ],
+     "solution": "An ester link, $\\mathrm{-C(=O)-O-}$, joins residues. [B1]\nWater is released when an ester link forms. [B1]\nEach monomer must be able to react at both ends so links can continue in both directions along a chain. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Polymers and life",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · condensation link"
+    },
+    {
      "id": "chem-ocrb-2022-p2-02-a",
      "marks": 12,
      "prompt": "(i) Draw and name the straight-chain isomer of but-2-ene with a terminal C=C. (1)\n(ii) Give the number of σ and π bonds in but-2-ene. (1)\n(iii) Draw E-but-2-ene. (1)\n(iv) Explain whether 2-methylpropene shows E/Z isomerism. (1)\n(v) Draw the repeat unit of poly(2-methylpropene). (1)\n(vi) Name the bonds between polybutene chains. (1)\n(vii) Outline the mechanism for but-2-ene with HBr. (3)\n(viii) Give the catalyst for hydrogenation. (1)\n(ix) Complete: 2C₄H₈ + C₄H₁₀ → … (1)\n(x) Name the first step in heterogeneous catalysis. (1)",
@@ -711,6 +750,32 @@
    "category": "Storylines",
    "questions": [
     {
+     "id": "chem-ocrb-coverage-weak-acid-approximation",
+     "marks": 5,
+     "prompt": "A weak monoprotic acid has concentration 0.100 mol dm⁻³ and $K_a=1.80\\times10^{-5}$ mol dm⁻³. Estimate its pH and check the assumption that dissociation has little effect on the undissociated acid concentration. (5)",
+     "hints": [
+      "Use $[\\mathrm{H^+}]\\approx\\sqrt{K_ac}$ and compare the result with the initial concentration."
+     ],
+     "solution": "$K_a=[\\mathrm{H^+}][\\mathrm{A^-}]/[\\mathrm{HA}]$. [B1]\nWith $[\\mathrm{HA}]\\approx0.100$, $[\\mathrm{H^+}]\\approx\\sqrt{1.80\\times10^{-6}}=1.34\\times10^{-3}$ mol dm⁻³. [M1 A1]\nThe pH is $2.87$ (2 d.p.). [A1]\nThe estimated fraction dissociated is 0.0134, about 1.34%, which supports the approximation. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Oceans",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · weak acid approximation"
+    },
+    {
+     "id": "chem-ocrb-coverage-solubility-stoichiometry",
+     "marks": 4,
+     "prompt": "A fictional salt $\\mathrm{MX_2}$ dissolves in water to form $\\mathrm{M^{2+}}$ and $\\mathrm{X^-}$. Its solubility product is $3.20\\times10^{-11}$ in concentration units at the stated temperature. Find its molar solubility in pure water. (4)",
+     "hints": [
+      "If $s$ dissolves per cubic decimetre, use $s$ and $2s$ in the expression for $K_{sp}$."
+     ],
+     "solution": "$[\\mathrm{M^{2+}}]=s$ and $[\\mathrm{X^-}]=2s$. [B1]\n$K_{sp}=s(2s)^2=4s^3$. [M1 A1]\n$s=\\sqrt[3]{8.00\\times10^{-12}}=2.00\\times10^{-4}$ mol dm⁻³. [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Oceans",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · solubility stoichiometry"
+    },
+    {
      "id": "chem-ocrb-2022-p2-05-a",
      "marks": 22,
      "prompt": "(i) Write Ka for HF and give its units; pKa = 3.14. (2)\n(ii) Calculate [F⁻]/[HF] at pH 5.0. (3)\n(iii) Give the conjugate base of HPO₄²⁻. (2)\n(iv) Suggest an equation for SnF₂ with OH⁻. (1)\n(v) Give the shape around N in –NH₃⁺. (1)\n(vi) Explain the relationship between ion product and Ksp. (2)\n(vii) Calculate the ppm by mass of fluorine in fluoroapatite, Ca₅(PO₄)₃F (Mr 504.5). (2)\n(viii) Describe how fluoride improves dental health. (6)\n(ix) Calculate Ka. (1)\n(x) Explain why HF is a weak acid. (2)",
@@ -794,6 +859,19 @@
    "topic": "Developing metals",
    "category": "Storylines",
    "questions": [
+    {
+     "id": "chem-ocrb-coverage-electrochemical-cell",
+     "marks": 4,
+     "prompt": "Standard reduction potentials are $E^\\circ(\\mathrm{Zn^{2+}/Zn})=-0.76$ V and $E^\\circ(\\mathrm{Cu^{2+}/Cu})=+0.34$ V. Give the oxidation and reduction half-equations and calculate the standard cell potential. (4)",
+     "hints": [
+      "The half-cell with the more positive reduction potential undergoes reduction."
+     ],
+     "solution": "Oxidation: $\\mathrm{Zn\\rightarrow Zn^{2+}+2e^-}$. [B1]\nReduction: $\\mathrm{Cu^{2+}+2e^-\\rightarrow Cu}$. [B1]\n$E^\\circ_{\\rm cell}=0.34-(-0.76)=+1.10$ V. [M1 A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Developing metals",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · electrochemical cell"
+    },
     {
      "id": "chem-ocrb-2022-p2-01a-a",
      "marks": 8,
@@ -892,6 +970,62 @@
    "category": "Storylines",
    "questions": [
     {
+     "id": "chem-ocrb-coverage-absorbance-dilution",
+     "marks": 4,
+     "prompt": "A dye calibration follows $A=0.0800c+0.020$, where $c$ is in micromoles per cubic decimetre. A sample is diluted from 10.0 cm³ to 40.0 cm³, and the diluted solution has absorbance 0.420. Calculate the original concentration. (4)",
+     "hints": [
+      "Use the calibration on the diluted sample before reversing the dilution."
+     ],
+     "solution": "$c_{\\rm diluted}=(0.420-0.020)/0.0800=5.00$ μmol dm⁻³. [M1 A1]\nThe concentration factor is $40.0/10.0=4$. [M1]\nThe original concentration was $20.0$ μmol dm⁻³. [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Colour by design",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · absorbance dilution",
+     "diagram": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 415 196\" width=\"415\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M57 22V152H381 M57 147.6L339 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"57\" y1=\"152\" x2=\"57\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"53\" y=\"175\" >0</text><line x1=\"151\" y1=\"152\" x2=\"151\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"147\" y=\"175\" >2</text><line x1=\"245\" y1=\"152\" x2=\"245\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"241\" y=\"175\" >4</text><line x1=\"339\" y1=\"152\" x2=\"339\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"335\" y=\"175\" >6</text><line x1=\"51\" y1=\"108\" x2=\"57\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"113\" text-anchor=\"end\">0.2</text><line x1=\"51\" y1=\"64\" x2=\"57\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"69\" text-anchor=\"end\">0.4</text><line x1=\"51\" y1=\"20\" x2=\"57\" y2=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"25\" text-anchor=\"end\">0.6</text><text x=\"58\" y=\"24\" >Absorbance</text><text x=\"209\" y=\"188\" >Concentration (μmol dm⁻³)</text></g></svg>",
+      "alt": "Absorbance is plotted against concentration in micromoles per cubic decimetre. The straight calibration line has intercept 0.020 and slope 0.080 per concentration unit."
+     }
+    },
+    {
+     "id": "chem-ocrb-coverage-photon-energy-dye",
+     "marks": 5,
+     "prompt": "A dye absorbs light of wavelength 550 nm. Calculate the energy of one photon and the energy per mole of photons in kJ mol⁻¹. Use $h=6.63\\times10^{-34}$ J s, $c=3.00\\times10^8$ m s⁻¹ and $N_A=6.02\\times10^{23}$ mol⁻¹. (5)",
+     "hints": [
+      "Convert the wavelength to metres before using $E=hc/\\lambda$."
+     ],
+     "solution": "$550$ nm is $5.50\\times10^{-7}$ m. [B1]\n$E=hc/\\lambda=3.62\\times10^{-19}$ J per photon (3 s.f.). [M1 A1]\nMultiply by $N_A$ and divide by 1000 to get $218$ kJ mol⁻¹ (3 s.f.). [M1 A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Colour by design",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · photon energy dye"
+    },
+    {
+     "id": "chem-ocrb-coverage-conjugation-shift",
+     "marks": 3,
+     "prompt": "Dye X and dye Y have similar molecular structures, but Y has a longer continuous conjugated system. Explain why the wavelength of maximum absorption may be longer for Y. (3)",
+     "hints": [
+      "Connect the energy gap to the photon wavelength."
+     ],
+     "solution": "In a conjugated system, π electrons are delocalised. [B1]\nExtending conjugation can narrow the energy gap for the electronic transition. [B1]\nLower-energy photons have longer wavelength since $E=hc/\\lambda$. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Colour by design",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · conjugation shift"
+    },
+    {
+     "id": "chem-ocrb-coverage-transmitted-colour",
+     "marks": 3,
+     "prompt": "A solution selectively absorbs red light from a white beam and transmits green and blue light. State its transmitted colour, and explain what happens to the red light and how using a red filter would change the viewing result. (3)",
+     "hints": [
+      "Use additive mixing of the components that reach the observer."
+     ],
+     "solution": "Green and blue together give cyan. [B1]\nRed light is removed from the transmitted beam by absorption. [B1]\nA red filter placed before the solution removes most other wavelengths, leaving red that the solution selectively absorbs, so little light is transmitted. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Colour by design",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · transmitted colour"
+    },
+    {
      "id": "chem-ocrb-2023-col-a",
      "marks": 8,
      "prompt": "(i) Give the reagents and conditions to make a diazonium salt from phenylamine. (3)\n(ii) Write the equation for coupling benzenediazonium with phenol in alkali. (2)\n(iii) Explain why azo dyes are coloured. (3)",
@@ -936,6 +1070,19 @@
    "topic": "Practical skills",
    "category": "Practical skills",
    "questions": [
+    {
+     "id": "chem-ocrb-coverage-concordant-burette",
+     "marks": 4,
+     "prompt": "Three non-rough titres are 24.05, 24.60 and 24.65 cm³. The two titres chosen must be within 0.10 cm³. Calculate the mean titre and the percentage uncertainty due to two burette readings, each with an absolute uncertainty of ±0.05 cm³. Use worst-case uncertainty addition. (4)",
+     "hints": [
+      "Use only the mutually concordant pair, then add the two reading uncertainties."
+     ],
+     "solution": "The concordant pair is 24.60 and 24.65 cm³. [B1]\nThe mean is 24.625 cm³, or 24.63 cm³ to 2 d.p. [A1]\nThe titre uncertainty is ±0.10 cm³. [M1]\nPercentage uncertainty $=100(0.10/24.625)=0.406\\%$ (3 s.f.). [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Practical skills",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · concordant burette"
+    },
     {
      "id": "chem-ocrb-2022-p2-01b-a",
      "marks": 12,
@@ -1046,6 +1193,19 @@
    "topic": "Chemical literacy",
    "category": "Chemical literacy",
    "questions": [
+    {
+     "id": "chem-ocrb-coverage-uncertainty-intervals",
+     "marks": 4,
+     "prompt": "Two methods estimate the concentration of the same solution as 0.410 ± 0.015 and 0.432 ± 0.012 mol dm⁻³. State each uncertainty interval. Does overlap alone establish that the methods have no systematic bias? Explain. (4)",
+     "hints": [
+      "Find the lower and upper endpoints of both intervals."
+     ],
+     "solution": "Method 1: 0.395–0.425 mol dm⁻³. [B1]\nMethod 2: 0.420–0.444 mol dm⁻³. [B1]\nThe intervals overlap from 0.420 to 0.425 mol dm⁻³. [B1]\nOverlap does not rule out systematic bias, which would require comparison against a suitable reference or further evidence. [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Chemical literacy",
+     "inspiredBy": "OCR B Salters A-Level Chemistry practice · uncertainty intervals"
+    },
     {
      "id": "chem-ocrb-2022-p1-35b-a",
      "marks": 8,

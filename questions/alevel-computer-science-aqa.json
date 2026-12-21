@@ -88,6 +88,26 @@
   "category": "Paper 1 – Programming and theory",
   "questions": [
    {
+    "id": "cs-aqa-shadow-bst-library",
+    "marks": 7,
+    "prompt": "A small catalogue stores distinct integer keys in the binary search tree shown.\n(a) List the nodes visited when searching for 15, in order. (2)\n(b) Insert 12 and then 21. Give the parent of each inserted item and state whether it is a left or right child. (2)\n(c) Give the in-order traversal after both insertions. Explain why it returns the keys in ascending order. (3)",
+    "hints": [
+     "Each comparison moves to one child.",
+     "In-order means left subtree, current node, right subtree."
+    ],
+    "solution": "(a) Visit 14, then 20. [B1]\nThen visit 17, discover that its left child is absent, and stop unsuccessfully. [B1]\n\n(b) 12 is the right child of 11. [B1]\n21 is the left child of 24. [B1]\n\n(c) 6, 9, 11, 12, 14, 17, 20, 21, 24. [B1]\nThe left subtree contains smaller keys and is visited first. [B1]\nThe right subtree contains larger keys and is visited after its parent. [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Binary search tree insertion and traversal",
+    "inspiredBy": "AQA A-level Computer Science Paper 1 (June 2023) style: Binary search tree insertion and traversal",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/AQA/Paper-1/June%202023%20QP%20-%20Paper%201%20AQA%20Computer%20Science%20A-level.pdf",
+    "diagram": {
+     "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 180\" width=\"500\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"236.8447035802284\" y1=\"33.206814560396616\" x2=\"148.1552964197716\" y2=\"81.79318543960339\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"263.1552964197716\" y1=\"33.206814560396616\" x2=\"351.8447035802284\" y2=\"81.79318543960339\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"124.48141535824668\" y1=\"99.69389438578254\" x2=\"85.51858464175332\" y2=\"139.30610561421747\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"145.5185846417533\" y1=\"99.69389438578254\" x2=\"184.4814153582467\" y2=\"139.30610561421747\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"354.4814153582467\" y1=\"99.69389438578254\" x2=\"315.5185846417533\" y2=\"139.30610561421747\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"375.5185846417533\" y1=\"99.69389438578254\" x2=\"414.4814153582467\" y2=\"139.30610561421747\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"75\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"75\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"central\">6</text><circle cx=\"135\" cy=\"89\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"135\" y=\"89\" text-anchor=\"middle\" dominant-baseline=\"central\">9</text><circle cx=\"195\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"195\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"central\">11</text><circle cx=\"250\" cy=\"26\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" dominant-baseline=\"central\">14</text><circle cx=\"305\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"305\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"central\">17</text><circle cx=\"365\" cy=\"89\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"365\" y=\"89\" text-anchor=\"middle\" dominant-baseline=\"central\">20</text><circle cx=\"425\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"425\" y=\"150\" text-anchor=\"middle\" dominant-baseline=\"central\">24</text></g></svg>",
+     "alt": "Binary search tree rooted at 14. Its left child 9 has children 6 and 11. Its right child 20 has children 17 and 24. The four bottom nodes are leaves.",
+     "caption": "Binary search tree of catalogue keys."
+    }
+   },
+   {
     "id": "cs-aqa-2018-p1-03-b",
     "marks": 7,
     "prompt": "(i) Explain when an adjacency list is better than an adjacency matrix. (2)\n(ii) Give one reason a graph with a cycle is not a tree. (1)\n(iii) Define weighted graph. (1)\n(iv) Explain the difference between directed and undirected graphs. (2)\n(v) Give one real-world use of a graph. (1)",
@@ -275,6 +295,21 @@
   "topic": "Fundamentals of algorithms",
   "category": "Paper 1 – Programming and theory",
   "questions": [
+   {
+    "id": "cs-aqa-shadow-tree-search-cost",
+    "marks": 6,
+    "prompt": "A binary search tree contains 15 distinct keys. Compare two layouts: a perfectly balanced tree with four levels, and a tree where every node except the last has exactly one right child. Count one key comparison per node visited.\n(a) Give the maximum number of key comparisons in a successful search in the balanced tree. Explain your answer. (2)\n(b) Give the maximum number in the chain-shaped tree and state the worst-case time complexity as a function of the number of keys. (2)\n(c) Explain why using the chain-shaped tree can be slower even though both trees use the same search algorithm. (2)",
+    "hints": [
+     "Count the number of nodes visited, including the target.",
+     "A child link can reduce the remaining search space by very different amounts."
+    ],
+    "solution": "(a) 4 comparisons. [B1]\nSearching for a key at the deepest level visits one node on each of four levels. [B1]\n\n(b) 15 comparisons. [B1]\nO(n). [B1]\n\n(c) In a balanced tree each step discards a large fraction of the remaining nodes. [B1]\nIn a chain, taking the only child may discard just the current node. [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Depth and search complexity",
+    "inspiredBy": "AQA A-level Computer Science Paper 1 (June 2023) style: Depth and search complexity",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/AQA/Paper-1/June%202023%20QP%20-%20Paper%201%20AQA%20Computer%20Science%20A-level.pdf"
+   },
    {
     "id": "cs-aqa-2018-p1-02-a",
     "marks": 10,
@@ -2046,6 +2081,21 @@
   "topic": "Fundamentals of databases",
   "category": "Paper 2 – Computing concepts",
   "questions": [
+   {
+    "id": "cs-aqa-shadow-gallery-join",
+    "marks": 7,
+    "prompt": "A gallery stores Artwork(ArtworkID, Title) and Loan(LoanID, ArtworkID, Venue). ArtworkID identifies individual artworks and LoanID identifies individual loans.\n(a) Identify the primary key of Loan and the foreign key linking Loan to Artwork. (2)\n(b) Write an SQL query returning Artwork.Title and the number of loan records for each artwork that has been loaned at least twice. Group by artwork so titles can be repeated. (5)",
+    "hints": [
+     "A foreign key references a key in another table.",
+     "Filter grouped counts using HAVING."
+    ],
+    "solution": "(a) LoanID is the primary key. [B1]\nLoan.ArtworkID is a foreign key referencing Artwork.ArtworkID. [B1]\n\n(b) SELECT Artwork.Title, COUNT(*) AS LoanCount [B1]\nFROM Artwork INNER JOIN Loan [B1]\nON Artwork.ArtworkID = Loan.ArtworkID [B1]\nGROUP BY Artwork.ArtworkID, Artwork.Title [B1]\nHAVING COUNT(*) >= 2; [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Primary keys, joins and grouped counts",
+    "inspiredBy": "AQA A-level Computer Science Paper 2 (June 2023) style: Primary keys, joins and grouped counts",
+    "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/A-level/Past-Papers/AQA/Paper-2/June%202023%20QP%20-%20Paper%202%20AQA%20Computer%20Science%20A-level.pdf"
+   },
    {
     "id": "cs-aqa-2018-p2-04-a",
     "marks": 12,

@@ -336,6 +336,21 @@
       "category": "Core Pure",
       "questions": [
         {
+          "id": "fmb-shadow-series-tail",
+          "marks": 7,
+          "prompt": "For non-negative integers $r$, let $a_r=\\frac1{(3r+1)(3r+4)}$.\n(a) Find the sum of $a_r$ for $r=0,1,\\dots,n$ in terms of $n$. (4)\n(b) Hence find the smallest integer $n$ for which the error when using this partial sum for the infinite sum is less than $1/100$. (3)",
+          "hints": [
+            "The two factors in the denominator differ by three.",
+            "The error is the remaining positive tail."
+          ],
+          "solution": "(a) $a_r=\\tfrac13\\left(\\frac1{3r+1}-\\frac1{3r+4}\\right)$. [M1 A1]\nEach negative term cancels the next positive term. [M1]\nThe partial sum is $\\tfrac13\\left(1-\\frac1{3n+4}\\right)$. [A1]\n\n(b) The infinite sum is $1/3$, so the error is $1/(9n+12)$. [B1]\nSolve $9n+12>100$, so $n>88/9$. [M1]\nThe smallest integer is $n=10$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Telescoping sums and a tail estimate",
+          "inspiredBy": "OCR B (MEI) Further Maths Core Pure (June 2023) style: Telescoping sums and a tail estimate",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-MEI-Further/Pure-Core/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fmb-ser-01",
           "marks": 6,
           "prompt": "(a) Using standard summation formulae, show that\n$$\\sum_{r=1}^{n} r(2r + 1)(r - 1) = \\frac{1}{6}n(n+1)(3n^2 + n - 4).$$ (4)\n(b) Factorise the expression completely and deduce the value of $\\sum_{r=1}^{10} r(2r + 1)(r - 1)$. (2)",
@@ -467,6 +482,26 @@
       "topic": "Polar coordinates",
       "category": "Core Pure",
       "questions": [
+        {
+          "id": "fmb-shadow-cardioid-sector",
+          "marks": 7,
+          "prompt": "The curve $r=2+2\\cos\\theta$ bounds a region in the plane. The shaded part is the sector inside the curve between $\\theta=-\\pi/3$ and $\\theta=\\pi/3$, as shown.\n(a) Find $r$ on each of the bounding rays and explain why the sector is symmetric about the initial line. (2)\n(b) Calculate the exact area of the shaded sector. (5)",
+          "hints": [
+            "Cosine is an even function.",
+            "The polar area formula uses $\\frac12\\int r^2\\,d\\theta$. You can double the area above the initial line."
+          ],
+          "solution": "(a) For $\\theta=\\pm\\pi/3$, $r=2+2(1/2)=3$. [B1]\n$r(-\\theta)=r(\\theta)$, so the sector is symmetric. [B1]\n\n(b) The area is $\\tfrac12\\int_{-\\pi/3}^{\\pi/3}(2+2\\cos\\theta)^2\\,d\\theta$. [M1]\nBy symmetry this is $4\\int_0^{\\pi/3}(1+2\\cos\\theta+\\cos^2\\theta)\\,d\\theta$. [M1]\nUse $\\cos^2\\theta=(1+\\cos 2\\theta)/2$. [M1]\nEvaluate $[6\\theta+8\\sin\\theta+\\sin 2\\theta]_0^{\\pi/3}$. [A1]\nThe exact area is $2\\pi+\\tfrac92\\sqrt3$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Area of a sector of a polar curve",
+          "inspiredBy": "OCR B (MEI) Further Maths Core Pure (June 2023) style: Area of a sector of a polar curve",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-MEI-Further/Pure-Core/QP/June%202023%20QP.pdf",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 460\" width=\"520\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"16\" y1=\"235\" x2=\"505\" y2=\"235\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"170\" y1=\"442\" x2=\"170\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M499 231l6 4 -6 4 M166 18l4 -6 4 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"492\" y=\"227\" >x</text><text x=\"179\" y=\"23\" >y</text><path d=\"M170 235L282.50 429.86 L289.33 429.72 L296.19 429.32 L303.08 428.64 L309.99 427.68 L316.90 426.45 L323.80 424.93 L330.68 423.14 L337.53 421.06 L344.33 418.70 L351.07 416.07 L357.73 413.15 L364.31 409.96 L370.79 406.49 L377.17 402.76 L383.41 398.76 L389.53 394.50 L395.50 389.98 L401.31 385.21 L406.95 380.20 L412.40 374.95 L417.67 369.47 L422.73 363.77 L427.59 357.86 L432.22 351.75 L436.61 345.44 L440.77 338.94 L444.68 332.27 L448.33 325.44 L451.72 318.45 L454.84 311.32 L457.68 304.07 L460.24 296.69 L462.51 289.21 L464.48 281.64 L466.16 273.99 L467.54 266.27 L468.61 258.50 L469.38 250.69 L469.85 242.85 L470.00 235.00 L469.85 227.15 L469.38 219.31 L468.61 211.50 L467.54 203.73 L466.16 196.01 L464.48 188.36 L462.51 180.79 L460.24 173.31 L457.68 165.93 L454.84 158.68 L451.72 151.55 L448.33 144.56 L444.68 137.73 L440.77 131.06 L436.61 124.56 L432.22 118.25 L427.59 112.14 L422.73 106.23 L417.67 100.53 L412.40 95.05 L406.95 89.80 L401.31 84.79 L395.50 80.02 L389.53 75.50 L383.41 71.24 L377.17 67.24 L370.79 63.51 L364.31 60.04 L357.73 56.85 L351.07 53.93 L344.33 51.30 L337.53 48.94 L330.68 46.86 L323.80 45.07 L316.90 43.55 L309.99 42.32 L303.08 41.36 L296.19 40.68 L289.33 40.28 L282.50 40.14 Z\" fill=\"currentColor\" fill-opacity=\".15\"/><path d=\"M470.00 235.00 L469.85 227.15 L469.38 219.31 L468.61 211.50 L467.54 203.73 L466.16 196.01 L464.48 188.36 L462.51 180.79 L460.24 173.31 L457.68 165.93 L454.84 158.68 L451.72 151.55 L448.33 144.56 L444.68 137.73 L440.77 131.06 L436.61 124.56 L432.22 118.25 L427.59 112.14 L422.73 106.23 L417.67 100.53 L412.40 95.05 L406.95 89.80 L401.31 84.79 L395.50 80.02 L389.53 75.50 L383.41 71.24 L377.17 67.24 L370.79 63.51 L364.31 60.04 L357.73 56.85 L351.07 53.93 L344.33 51.30 L337.53 48.94 L330.68 46.86 L323.80 45.07 L316.90 43.55 L309.99 42.32 L303.08 41.36 L296.19 40.68 L289.33 40.28 L282.50 40.14 L275.73 40.28 L269.01 40.67 L262.38 41.33 L255.83 42.23 L249.37 43.39 L243.02 44.78 L236.79 46.40 L230.68 48.26 L224.70 50.33 L218.87 52.61 L213.19 55.10 L207.67 57.77 L202.32 60.63 L197.14 63.67 L192.13 66.87 L187.32 70.23 L182.69 73.73 L178.26 77.37 L174.03 81.13 L170.00 85.00 L166.18 88.98 L162.56 93.05 L159.15 97.19 L155.96 101.42 L152.98 105.69 L150.21 110.02 L147.65 114.39 L145.30 118.78 L143.16 123.19 L141.23 127.61 L139.50 132.02 L137.97 136.43 L136.64 140.80 L135.51 145.15 L134.56 149.45 L133.80 153.70 L133.22 157.90 L132.82 162.03 L132.58 166.08 L132.50 170.05 L132.58 173.93 L132.80 177.72 L133.16 181.40 L133.66 184.98 L134.27 188.44 L135.01 191.79 L135.85 195.02 L136.79 198.12 L137.82 201.09 L138.93 203.93 L140.12 206.64 L141.37 209.22 L142.67 211.66 L144.02 213.96 L145.41 216.13 L146.82 218.16 L148.26 220.06 L149.70 221.82 L151.15 223.45 L152.60 224.95 L154.03 226.33 L155.43 227.58 L156.81 228.71 L158.15 229.73 L159.45 230.63 L160.70 231.43 L161.89 232.13 L163.02 232.73 L164.08 233.25 L165.06 233.68 L165.97 234.03 L166.79 234.32 L167.53 234.54 L168.18 234.71 L168.73 234.83 L169.18 234.91 L169.54 234.96 L169.79 234.99 L169.95 235.00 L170.00 235.00 L169.95 235.00 L169.79 235.01 L169.54 235.04 L169.18 235.09 L168.73 235.17 L168.18 235.29 L167.53 235.46 L166.79 235.68 L165.97 235.97 L165.06 236.32 L164.08 236.75 L163.02 237.27 L161.89 237.87 L160.70 238.57 L159.45 239.37 L158.15 240.27 L156.81 241.29 L155.43 242.42 L154.03 243.67 L152.60 245.05 L151.15 246.55 L149.70 248.18 L148.26 249.94 L146.82 251.84 L145.41 253.87 L144.02 256.04 L142.67 258.34 L141.37 260.78 L140.12 263.36 L138.93 266.07 L137.82 268.91 L136.79 271.88 L135.85 274.98 L135.01 278.21 L134.27 281.56 L133.66 285.02 L133.16 288.60 L132.80 292.28 L132.58 296.07 L132.50 299.95 L132.58 303.92 L132.82 307.97 L133.22 312.10 L133.80 316.30 L134.56 320.55 L135.51 324.85 L136.64 329.20 L137.97 333.57 L139.50 337.98 L141.23 342.39 L143.16 346.81 L145.30 351.22 L147.65 355.61 L150.21 359.98 L152.98 364.31 L155.96 368.58 L159.15 372.81 L162.56 376.95 L166.18 381.02 L170.00 385.00 L174.03 388.87 L178.26 392.63 L182.69 396.27 L187.32 399.77 L192.13 403.13 L197.14 406.33 L202.32 409.37 L207.67 412.23 L213.19 414.90 L218.87 417.39 L224.70 419.67 L230.68 421.74 L236.79 423.60 L243.02 425.22 L249.37 426.61 L255.83 427.77 L262.38 428.67 L269.01 429.33 L275.73 429.72 L282.50 429.86 L289.33 429.72 L296.19 429.32 L303.08 428.64 L309.99 427.68 L316.90 426.45 L323.80 424.93 L330.68 423.14 L337.53 421.06 L344.33 418.70 L351.07 416.07 L357.73 413.15 L364.31 409.96 L370.79 406.49 L377.17 402.76 L383.41 398.76 L389.53 394.50 L395.50 389.98 L401.31 385.21 L406.95 380.20 L412.40 374.95 L417.67 369.47 L422.73 363.77 L427.59 357.86 L432.22 351.75 L436.61 345.44 L440.77 338.94 L444.68 332.27 L448.33 325.44 L451.72 318.45 L454.84 311.32 L457.68 304.07 L460.24 296.69 L462.51 289.21 L464.48 281.64 L466.16 273.99 L467.54 266.27 L468.61 258.50 L469.38 250.69 L469.85 242.85 L470.00 235.00 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"170\" y1=\"235\" x2=\"299\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"235\" x2=\"294\" y2=\"450\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><text x=\"306\" y=\"25\" >θ = π/3</text><text x=\"304\" y=\"448\" >θ = −π/3</text><text x=\"155\" y=\"255\" >O</text></g></svg>",
+            "alt": "A right-facing cardioid with cusp at the origin. Two rays from the origin make angles π/3 and −π/3 with the positive horizontal axis. The sector on the right between these rays is shaded.",
+            "caption": "The shaded sector is bounded by the two rays and the cardioid."
+          }
+        },
         {
           "id": "fmb-pol-01",
           "marks": 5,
@@ -1392,6 +1427,21 @@
       "category": "Statistics",
       "questions": [
         {
+          "id": "fmb-shadow-sensor-density",
+          "marks": 7,
+          "prompt": "A sensor output $X$ is modelled by the probability density $f(x)=\\frac{3x^2}{8}$ for $0\\le x\\le2$, with $f(x)=0$ elsewhere.\n(a) Find the cumulative distribution function for $0\\le x\\le2$. (2)\n(b) Find the median exactly. (2)\n(c) Find $\\Pr(X>1.5\\mid X>1)$ exactly. (3)",
+          "hints": [
+            "Integrate the density from 0 to $x$.",
+            "The event $X>1.5$ is contained in $X>1$."
+          ],
+          "solution": "(a) $F(x)=\\int_0^x\\frac{3t^2}{8}\\,dt$. [M1]\n$F(x)=x^3/8$ on this interval. [A1]\n\n(b) Set $x^3/8=1/2$. [M1]\nThe median is $\\sqrt[3]{4}$. [A1]\n\n(c) The numerator is $1-F(1.5)=37/64$. [B1]\nThe denominator is $1-F(1)=7/8$. [B1]\nThe conditional probability is $(37/64)/(7/8)=37/56$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Continuous distribution functions and conditional probability",
+          "inspiredBy": "OCR B (MEI) Further Maths Statistics Major (June 2023) style: Continuous distribution functions and conditional probability",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-MEI-Further/Statistics-Major/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fmb-crv-01",
           "marks": 6,
           "prompt": "A continuous random variable $X$ has probability density function\n$$f(x) = \\begin{cases} k(3x - x^2), & 0 \\le x \\le 3, \\\\ 0, & \\text{otherwise.} \\end{cases}$$\n(a) Show that $k = \\frac{2}{9}$. (2)\n(b) By symmetry (or integration), state $\\mathrm{E}(X)$, and calculate $\\mathrm{Var}(X)$. (4)",
@@ -2004,6 +2054,21 @@
       "topic": "Numerical integration",
       "category": "Numerical Methods",
       "questions": [
+        {
+          "id": "fmb-shadow-quadrature-benchmark",
+          "marks": 8,
+          "prompt": "Let $f(x)=\\frac1{1+x^2}$ and $I=\\int_0^2 f(x)\\,dx$.\n(a) Calculate the five ordinates at $x=0,0.5,1,1.5,2$. (2)\n(b) Use the trapezium rule with four strips to approximate $I$, giving six decimal places. (2)\n(c) Use Simpson's rule with four strips to approximate $I$ to six decimal places. Use the exact value $\\arctan 2$ to identify the closer approximation. (4)",
+          "hints": [
+            "The common strip width is $0.5$.",
+            "Simpson's weights are 1, 4, 2, 4, 1."
+          ],
+          "solution": "(a) Substitute the five specified $x$ values into $f(x)$. [M1]\nThe values are $1,4/5,1/2,4/13,1/5$ respectively. [A1]\n\n(b) Use $\\tfrac{0.5}{2}[1+1/5+2(4/5+1/2+4/13)]$. [M1]\nThe estimate is $1.103846$. [A1]\n\n(c) Use $\\tfrac{0.5}{3}[1+1/5+4(4/5+4/13)+2(1/2)]$. [M1]\nThe estimate is $1.105128$. [A1]\nThe exact value is approximately $1.107149$. The absolute errors are about $0.003303$ and $0.002021$ respectively. [M1]\nSimpson's rule is closer for this integral. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trapezium and Simpson rules",
+          "inspiredBy": "OCR B (MEI) Further Maths Numerical Methods (June 2023) style: Trapezium and Simpson rules",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/OCR-MEI-Further/Numerical-Methods/QP/June%202023%20QP.pdf"
+        },
         {
           "id": "fmb-ni-01",
           "marks": 6,

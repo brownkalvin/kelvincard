@@ -392,6 +392,21 @@
     "category": "Paper 1 – Principles of Computer Science",
     "questions": [
       {
+        "id": "gcse-cs-edx-shadow-greenhouse-controller",
+        "marks": 5,
+        "prompt": "A greenhouse controller reads a temperature sensor and switches a fan on when the temperature exceeds a stored limit.\n(a) Identify one input device and one output device in the greenhouse system. (2)\n(b) Explain why this controller is an embedded system. (2)\n(c) Explain why the controller needs non-volatile storage for its program. (1)",
+        "hints": [
+          "Separate measurements from actions.",
+          "Consider what happens overnight if power is switched off."
+        ],
+        "solution": "(a) The temperature sensor is an input. [B1]\nThe fan is an output device. [B1]\n\n(b) The controller is built into the greenhouse equipment. [B1]\nIt is designed for a dedicated control function, such as operating the fan from temperature readings. [B1]\n\n(c) The program must survive loss of power so it remains available when the controller restarts. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Embedded systems and input/output",
+        "inspiredBy": "Edexcel GCSE Computer Science Paper 1 (June 2023) style: Embedded systems and input/output",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/Edexcel/Paper-1/New/June%202023%20QP%20-%20Paper%201%20Edexcel%20Computer%20Science%20GCSE.pdf"
+      },
+      {
         "id": "gcse-cs-edx-topic-3-computers-01a",
         "marks": 4,
         "prompt": "Describe the roles of the program counter (PC), memory address register (MAR) and current instruction register (CIR) during instruction fetching.",
@@ -929,6 +944,36 @@
     "topic": "Topic 6: Problem solving with programming",
     "category": "Paper 2 – Application of Computational Thinking",
     "questions": [
+      {
+        "id": "gcse-cs-edx-shadow-library-returns",
+        "marks": 5,
+        "prompt": "A library uses this Python function. Each value in returns is a non-negative whole number of days late.\ndef charge(returns):\n    total = 0\n    for days in returns:\n        if days >= 4:\n            total += 100\n        elif days > 0:\n            total += 25 * days\n    return total\n(a) Give the returned value for [0, 2, 1, 0, 5]. (2)\n(b) Change the loop so that late returns always cost 30 pence per day. (2)\n(c) Give suitable test data for an empty list and its expected return value. (1)",
+        "hints": [
+          "A value of zero takes neither charging branch.",
+          "Keep the result in pence."
+        ],
+        "solution": "(a) The positive values add charges 50, 25 and 100 pence. [M1]\nThe return value is 175. [A1]\n\n(b) Keep one branch for days > 0 and remove the separate cap for four or more days. [B1]\nIn that branch add 30 * days to total. [B1]\n\n(c) Input [] should return 0. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Processing records in Python",
+        "inspiredBy": "Edexcel GCSE Computer Science Paper 2 (June 2023) style: Processing records in Python",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/Edexcel/Paper-2/New/June%202023%20QP%20-%20Paper%202%20Edexcel%20Computer%20Science%20GCSE.pdf"
+      },
+      {
+        "id": "gcse-cs-edx-shadow-kiln-batches",
+        "marks": 6,
+        "prompt": "A ceramics workshop records whole-number kiln temperatures in a list.\n(a) Write a Python function that returns the number of readings strictly below 760 and the number strictly above 820, in that order. (4)\n(b) Give the expected return value for [759, 760, 820, 821] and explain why it is useful test data. (2)",
+        "hints": [
+          "Keep separate counters.",
+          "Exactly 760 and exactly 820 belong to neither count."
+        ],
+        "solution": "(a) Example solution:\ndef count_outside(readings):\n    below = 0\n    above = 0 [B1]\n    for temperature in readings: [B1]\n        if temperature < 760:\n            below += 1\n        elif temperature > 820:\n            above += 1 [B1]\n    return below, above [B1]\n\n(b) The return value is (1, 1). [B1]\nThe data checks both exact boundaries and the values immediately outside them. [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Frequency counts and boundary tests",
+        "inspiredBy": "Edexcel GCSE Computer Science Paper 2 (June 2023) style: Frequency counts and boundary tests",
+        "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/Edexcel/Paper-2/New/June%202023%20QP%20-%20Paper%202%20Edexcel%20Computer%20Science%20GCSE.pdf"
+      },
       {
         "id": "gcse-cs-edx-topic-6-problem-solving-with-programming-01a",
         "marks": 4,

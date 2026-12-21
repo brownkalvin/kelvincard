@@ -162,6 +162,21 @@
       "category": "Compulsory Pure",
       "questions": [
         {
+          "id": "fma-shadow-matrix-fixed-line",
+          "marks": 7,
+          "prompt": "The linear transformation $T$ is represented by the matrix $\\begin{pmatrix}2&1\\\\0&1\\end{pmatrix}$.\n(a) Find the equation of the line consisting of all fixed points of $T$. (3)\n(b) Find the matrix representing $T^{-1}$. (2)\n(c) Find the point whose image under $T$ is $(4,2)$. (2)",
+          "hints": [
+            "A fixed point satisfies $T(x,y)=(x,y)$.",
+            "Check the direction of the inverse transformation."
+          ],
+          "solution": "(a) The image of $(x,y)$ is $(2x+y,y)$. [M1]\nEquating the first coordinates gives $2x+y=x$, while the second coordinates agree automatically. [M1]\nThus the fixed line is $y=-x$. [A1]\n\n(b) The determinant is 2. [M1]\nThe inverse matrix is $\\begin{pmatrix}\\tfrac12&-\\tfrac12\\\\0&1\\end{pmatrix}$. [A1]\n\n(c) Apply $T^{-1}$ to $(4,2)$. [M1]\nThe required point is $(1,2)$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Fixed points and inverse transformations",
+          "inspiredBy": "AQA Further Maths Paper 1 (June 2023) style: Fixed points and inverse transformations",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/AQA-Further/Paper-1/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fma-matrices-01",
           "marks": 5,
           "prompt": "A linear transformation $T_1$ is an anticlockwise rotation about the origin through $\\frac{\\pi}{2}$ radians, and $T_2$ is a stretch parallel to the $x$-axis of scale factor $3$.\n(a) Find the matrix $\\mathbf{M}$ representing $T_1$ followed by $T_2$. (3)\n(b) A triangle of area $7\\text{ cm}^2$ is transformed by $\\mathbf{M}$. Find the area of the image triangle. (2)",
@@ -1098,6 +1113,26 @@
       "category": "Mechanics",
       "questions": [
         {
+          "id": "fma-shadow-cutout-centroid",
+          "marks": 6,
+          "prompt": "A uniform lamina is cut from the rectangle $0\\le x\\le6$, $0\\le y\\le4$, with coordinates in centimetres. The square $4\\le x\\le6$, $2\\le y\\le4$ is removed.\n(a) Find the area of the remaining lamina and the coordinates of the centre of mass of the removed square. (2)\n(b) Use moments to find the coordinates of the centre of mass of the remaining lamina. (4)",
+          "hints": [
+            "Treat the original rectangle and the missing square separately.",
+            "Subtract the moments contributed by the missing square."
+          ],
+          "solution": "(a) Area $=6(4)-2(2)=20\\,\\mathrm{cm^2}$. [B1]\nThe removed square's centre is $(5,3)$. [B1]\n\n(b) The full rectangle has centre $(3,2)$ and area 24. [B1]\nAbout the $y$-axis, $20\\bar x=24(3)-4(5)=52$. [M1]\nAbout the $x$-axis, $20\\bar y=24(2)-4(3)=36$. [M1]\nThe centre of mass is $(2.6,1.8)$ cm. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Centre of mass by subtraction",
+          "inspiredBy": "AQA Further Maths Paper 3 Mechanics (June 2023) style: Centre of mass by subtraction",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/AQA-Further/Paper-3-Mechanics/QP/June%202023%20QP.pdf",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 245\" width=\"440\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"52\" y1=\"201\" x2=\"415\" y2=\"201\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"62\" y1=\"217\" x2=\"62\" y2=\"23\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M409 197l6 4 -6 4 M58 29l4 -6 4 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M62 201H362V125H262V49H62Z\" fill=\"currentColor\" fill-opacity=\".12\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M262 49H362V125\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><text x=\"397\" y=\"224\" >x</text><text x=\"75\" y=\"32\" >y</text><text x=\"47\" y=\"220\" >O</text><text x=\"262\" y=\"219\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"362\" y=\"219\" text-anchor=\"middle\" dominant-baseline=\"central\">6</text><text x=\"46\" y=\"125\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"46\" y=\"49\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"312\" y=\"88\" text-anchor=\"middle\" dominant-baseline=\"central\">Removed</text></g></svg>",
+            "alt": "A six-by-four centimetre rectangle has its top-right two-by-two square removed. The coordinate origin is at the original rectangle's bottom-left corner.",
+            "caption": "Lamina and removed square. Dimensions in centimetres."
+          }
+        },
+        {
           "id": "fma-com-01",
           "marks": 6,
           "prompt": "A uniform rectangular lamina $ABCD$ has $AB = 8\\text{ cm}$ and $AD = 6\\text{ cm}$, with $A$ at the origin $(0,0)$, $B$ at $(8,0)$, $C$ at $(8,6)$ and $D$ at $(0,6)$. A smaller rectangular section of width $4\\text{ cm}$ and height $2\\text{ cm}$ with corners $(4,4)$, $(8,4)$, $(8,6)$ and $(4,6)$ is cut out and removed.\n(a) Find the coordinates $(\\bar{x}, \\bar{y})$ of the centre of mass of the remaining lamina. (4)\n(b) The remaining lamina is freely suspended from $A$ and hangs in equilibrium. Find the angle that the edge $AB$ makes with the downward vertical, to the nearest $0.1^\\circ$. (2)",
@@ -1460,6 +1495,21 @@
       "category": "Statistics",
       "questions": [
         {
+          "id": "fma-shadow-makerspace-choices",
+          "marks": 8,
+          "prompt": "A makerspace surveys 100 independently sampled members. Each chooses one of four workshop times. The observed counts are 17, 31, 28 and 24.\n(a) Give the expected count in each category under $H_0$. (1)\n(b) Calculate the chi-squared test statistic. (3)\n(c) Test the model at the 5% level, stating the hypotheses, degrees of freedom and conclusion. The critical value for 3 degrees of freedom is 7.815. (4)",
+          "hints": [
+            "There are four categories and no fitted parameters.",
+            "Use $\\sum (O-E)^2/E$."
+          ],
+          "solution": "(a) The four expected counts are all $100/4=25$. [B1]\n\n(b) Use $\\chi^2=\\sum\\frac{(O-E)^2}{E}$. [M1]\nThe sum of squared deviations is $64+36+9+1=110$. [M1]\nThe statistic is $110/25=4.40$. [A1]\n\n(c) $H_0$: all four options are equally likely. $H_1$: they are not all equally likely. [B1]\nDegrees of freedom: $4-1=3$. [B1]\n$4.40<7.815$, so do not reject $H_0$. [B1]\nThere is insufficient evidence at 5% that option preferences differ from an equal split. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Chi-squared goodness of fit",
+          "inspiredBy": "AQA Further Maths Paper 3 Statistics (June 2023) style: Chi-squared goodness of fit",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/AQA-Further/Paper-3-Statistics/QP/June%202023%20QP.pdf"
+        },
+        {
           "id": "fma-chi-01",
           "marks": 7,
           "prompt": "A $2 \\times 3$ contingency table records snack preferences (Sweet / Savoury) across three age groups ($n = 120$). Observed counts: Sweet $(20, 18, 12)$; Savoury $(20, 22, 28)$.\nTest at the $5\\%$ significance level whether snack preference is independent of age group, given $\\chi^2_{2}(0.95) = 5.991$. (7)",
@@ -1743,6 +1793,25 @@
       "topic": "Networks",
       "category": "Discrete",
       "questions": [
+        {
+          "id": "fma-shadow-orchard-spanning-tree",
+          "marks": 7,
+          "prompt": "A grower plans service paths linking five orchards. The graph shows the available paths and their weights.\n(a) Use Kruskal's algorithm to find a minimum spanning tree. List the chosen edges and find their total length. (4)\n(b) One extra edge A–E is available, with weight $w>0$. Find the set of $w$ for which adding it reduces the minimum spanning-tree weight. (3)",
+          "hints": [
+            "Process edges in ascending order and do not create a cycle.",
+            "Adding an edge to a spanning tree creates one cycle."
+          ],
+          "solution": "(a) Choose B–C with weight 1. [B1]\nChoose A–C and D–E, both of weight 2, in either order. [B1]\nReject A–B because it closes a cycle, then choose B–D with weight 5. [M1]\nThe total length is $1+2+2+5=10$. [A1]\n\n(b) Adding A–E to the current tree creates the cycle A–C–B–D–E–A. [M1]\nIts largest existing edge has weight 5, so replacing B–D improves the cost precisely when $w<5$. [M1]\nHence $0<w<5$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Minimum spanning trees and sensitivity",
+          "inspiredBy": "AQA Further Maths Paper 3 Discrete (June 2023) style: Minimum spanning trees and sensitivity",
+          "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/AQA-Further/Paper-3-Discrete/QP/June%202023%20QP.pdf",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 254\" width=\"460\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"56.395575233211176\" y1=\"105.25029154915715\" x2=\"158.6044247667888\" y2=\"53.749708450842846\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"55.30190431451775\" y1=\"120.58272394036122\" x2=\"159.69809568548226\" y2=\"193.41727605963877\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"172\" y1=\"62\" x2=\"172\" y2=\"187\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"187\" y1=\"47\" x2=\"401\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"184.66132833353265\" y1=\"193.95694306681327\" x2=\"403.33867166646735\" y2=\"55.04305693318673\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"187\" y1=\"202\" x2=\"401\" y2=\"202\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"416\" y1=\"62\" x2=\"416\" y2=\"187\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"184.66132833353265\" y1=\"55.04305693318673\" x2=\"403.33867166646735\" y2=\"193.95694306681327\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"43\" cy=\"112\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"43\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><circle cx=\"172\" cy=\"47\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"172\" y=\"47\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><circle cx=\"172\" cy=\"202\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"172\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><circle cx=\"416\" cy=\"47\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"416\" y=\"47\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><circle cx=\"416\" cy=\"202\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"416\" y=\"202\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"95\" y=\"65\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"97\" y=\"177\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"187\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><text x=\"294\" y=\"32\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"363\" y=\"66\" text-anchor=\"middle\" dominant-baseline=\"central\">8</text><text x=\"294\" y=\"219\" text-anchor=\"middle\" dominant-baseline=\"central\">10</text><text x=\"433\" y=\"124\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"333\" y=\"161\" text-anchor=\"middle\" dominant-baseline=\"central\">7</text></g></svg>",
+            "alt": "Undirected weighted graph. Edges and weights are A–B 4, A–C 2, B–C 1, B–D 5, C–D 8, C–E 10, D–E 2 and B–E 7."
+          }
+        },
         {
           "id": "fma-net-01",
           "marks": 6,
