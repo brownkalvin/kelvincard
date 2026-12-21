@@ -1,0 +1,157 @@
+{
+  "phys-edx-gravitationa-014": {
+    "result": "The prompt gives radius 245 m and density 1,260 kg/m³. The spherical mass is about 7.76 × 10¹⁰ kg. With the stated separation 7.49 × 10⁸ m, GmM/r² is about 5.5 × 10⁷ N.",
+    "findings": [{"code":"wrong-final-answer","details":"The worked solution gives 55 N. Its own substituted inputs give approximately 55 million newtons. Fix the separation in the prompt if 55 N was intended, or correct the result to the stated data."}]
+  },
+  "phys-aqa-mechanicsand-014": {
+    "result": "The solution assumes an initial speed of 25 m/s, uniform deceleration and a 10 s stop to get 125 m.",
+    "findings": [{"code":"missing-standalone-inputs","details":"The prompt refers to ‘the lorry above’ and only supplies the escape lane length. Include the lorry data and the deceleration assumption."}]
+  },
+  "phys-aqa-mechanicsand-018": {
+    "result": "The solution uses a 15,000 kg truck and the speeds 0.52 m/s and 3.0 m/s in Δp.",
+    "findings": [{"code":"missing-standalone-inputs","details":"The prompt refers to a collision above. Give truck A's mass and its signed initial and final velocities in the question."}]
+  },
+  "phys-aqa-mechanicsand-042": {
+    "result": "The horizontal and vertical velocity components are missing. Substituting the displayed working's time of 2.48 s gives a height about 1.79 m, still below the crossbar.",
+    "findings": [
+      {"code":"missing-standalone-inputs","details":"The prompt supplies the 38 m horizontal distance and crossbar height but refers to ‘the ball above’. Add both launch velocity components or the launch speed and angle, plus the launch height."},
+      {"code":"wrong-intermediate-working","details":"The printed expression using 2.48 seconds evaluates to about 1.79 m, which rounds to 1.8 m to one decimal place. The conclusion remains below 3.00 m."}
+    ]
+  },
+  "phys-aqa-fieldsandthe-051": {
+    "result": "Using the values assumed in the solution, qE/m gives about 2.24 × 10³ m/s².",
+    "findings": [{"code":"missing-standalone-inputs","details":"The question only gives the electric field. Specify the ion's mass and charge (5.31 × 10⁻²⁶ kg and 3.20 × 10⁻¹⁹ C are used in the solution)."}]
+  },
+  "phys-aqa-turningpoint-013": {
+    "result": "The solution balances a 1.0 × 10⁻¹⁴ N drop weight against qE to obtain q ≈ 4.8 × 10⁻¹⁹ C, about 3e.",
+    "findings": [{"code":"missing-standalone-inputs","details":"The drop's weight or the data needed to calculate it are missing. The prompt only gives the field."}]
+  },
+  "phys-edx-gravitationa-003": {
+    "result": "The solution uses Mercury's radius of about 2.44 × 10⁶ m and GM ≈ 2.20 × 10¹³ m³/s² to get about 3.9 km/s.",
+    "findings": [{"code":"missing-standalone-inputs","details":"The prompt only gives the height above Mercury. Include the radius and either its mass or GM in the question or a clearly linked data table."}]
+  },
+  "phys-edx-oscillations-011": {
+    "result": "Self-contained despite the wording ‘mass above’. Peak amplitude is 0.15 m, so (2π × 0.35)² × 0.15 ≈ 0.725 m/s², which rounds to 0.73 m/s².",
+    "dismiss": ["references-another-question"]
+  },
+  "phys-ocra-developmento-013": {
+    "result": "The proposed 940 µF parallel pair has less capacitance than the labelled 1,000 µF. The effect on T depends on the preceding experimental setup, which the question does not describe.",
+    "findings": [{"code":"missing-standalone-inputs","details":"Define N, the circuit or experiment, and what T measures before asking about the sixth component and the effect on T."}]
+  },
+  "phys-ocra-forcesinacti-009": {
+    "result": "Taking the unstated drag model as F = kv², the steady speed is (75,000/0.90)^(1/3) ≈ 43.7 m/s.",
+    "findings": [{"code":"missing-standalone-inputs","details":"Define k and state the drag law F = kv². The standalone prompt only supplies k and engine power."}]
+  },
+  "phys-ocra-circularmoti-008": {
+    "result": "For a suspended seat in a horizontal circle with its support angled 35° from the vertical, sqrt(g tan 35°/r) ≈ 0.82 rad/s.",
+    "findings": [{"code":"missing-standalone-inputs","details":"Specify the orbit plane and that 35° is measured from vertical. The prompt refers to ‘the seat above’ without supplying the configuration."}]
+  },
+  "phys-ocra-capacitors-009": {
+    "result": "Self-contained despite ‘capacitor above’. RC ln(6/4.12) ≈ 3.76 ms; the energy loss is 9.51 µJ, so the average power is 2.53 mW.",
+    "dismiss": ["references-another-question"]
+  },
+  "phys-aqa-fieldsandthe-043": {
+    "result": "The magnitude is 3.2 × 10⁻¹⁷ J. An electron's electric force points opposite the field. If its displacement is along the field, the work done by the field is negative.",
+    "findings": [{"code":"ambiguous-work-agent-and-sign","details":"Specify whether the question asks for the signed work done by the electric field, work done by an external agent, or magnitude. The published answer gives positive work without saying which."}]
+  },
+  "phys-aqa-furthermecha-015": {
+    "result": "Using the original length, a_max = (9.81/0.090) × 0.0040 = 0.436 m/s², so the stated 0.44 m/s² is correct.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Use a_max = gA/l or show that unrounded angular frequency is carried forward. The displayed 10.4² × 0.0040 rounds to 0.43, not 0.44."}]
+  },
+  "phys-aqa-medicalphysi-007": {
+    "result": "The magnitude of the magnification using unrounded image distance is 0.714…, so 0.71 is valid.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The step 0.43 ÷ 0.60 rounds to 0.72. Preserve unrounded 1/(4 − 1/0.60), or write 0.42857… for the image distance."}]
+  },
+  "phys-aqa-medicalphysi-032": {
+    "result": "Using the unrounded angle 0.012/61, image separation is 4.13 µm, above the solution's two-cone threshold of 3.0 µm.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The printed multiplication by 2.0 × 10⁻⁴ gives 4.2 µm. Use 0.021 × (0.012/61) or show the extra digits of the angle for 4.1 µm."}]
+  },
+  "phys-edx-electriccirc-004": {
+    "result": "Using the unrounded circular cross-section, R is about 8.75 Ω, which rounds to 8.8 Ω.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Using the displayed rounded area 1.26 × 10⁻⁷ m² gives 8.73 Ω. Carry the area forward in exact form or show more digits."}]
+  },
+  "phys-edx-furthermecha-005": {
+    "result": "At one revolution per second, a = (2π)² × 8.0 ≈ 315.83 m/s², about 32g.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Write (2π)² × 8.0 to justify 316 m/s². The displayed 6.3² × 8.0 gives 317.52."}]
+  },
+  "phys-edx-thermodynami-002": {
+    "result": "Using (4π/3)(0.075)³ gives 1.77 × 10⁻³ m³ and pV/(kT) gives about 6.4 × 10¹⁷ atoms.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "phys-edx-nuclearradia-004": {
+    "result": "With 1 year ≈ 3.15 × 10⁷ s, λ ≈ 1.375 × 10⁻¹¹ s⁻¹ and N ≈ 1.45 × 10¹¹, which rounds to 1.5 × 10¹¹.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Carry the decay constant unrounded. The printed 2.0/(1.4 × 10⁻¹¹) gives 1.43 × 10¹¹."}]
+  },
+  "phys-edx-nuclearradia-020": {
+    "result": "Correct for background to get 26 counts in 600 s. The efficiency is 100(26/600)/5.1 ≈ 0.850%, below 7.5%.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Use (26/600) ÷ 5.1 × 100% to obtain 0.85%, rather than treating 0.043 counts/s as exact."}]
+  },
+  "phys-ocra-gravitationa-010": {
+    "result": "Using T = 86,400 s, r³ = GMT²/(4π²) ≈ 7.57 × 10²² m³, giving about 4.23 × 10⁷ m. The intermediate and final values agree with the data.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "phys-ocra-chargeandcur-013": {
+    "result": "With the solution's 5 mm transverse width, the unrounded drift speed is 3.125 m/s and Bva = 1.25 mV.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"ambiguous-hall-width","details":"The prompt lists two cross-section dimensions and gives V = Bva but never defines a or describes the field orientation relative to the cross-section. Specify which transverse dimension the Hall voltage is measured across."}]
+  },
+  "phys-ocra-nuclearandpa-005": {
+    "result": "The mass-number estimates divided by spherical volumes give densities about 2.27 × 10¹⁷ and 2.30 × 10¹⁷ kg/m³. The conceptual comparison is sound.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "phys-ocrb-electriccirc-026": {
+    "result": "Using unrounded current, R₂ = (1.5 − 0.4)/(0.4/30) = 82.5 Ω, which can be written as 83 Ω.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The displayed 0.013 A would yield 84.6 Ω. Carry through 0.4/30 A or retain an extra digit when showing the work."}]
+  },
+  "phys-ocrb-wavesandquan-025": {
+    "result": "Magnification is 2.0/25 = 0.080, image height is 0.080 × 4.0 mm = 0.32 mm, and the thin-lens power in part (ii) is +2.0 D.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"missing-multiplication-step","details":"Part (i) says m = 2.0 ÷ 25, then immediately equates that dimensionless result to 0.32 mm. Insert the multiplication by the original 4.0 mm letter height."}]
+  },
+  "phys-ocrb-spacetimeand-002": {
+    "result": "Using β = sqrt(1 − 1/1.5²) rather than 0.75, the stated 8.7 m is correct to two significant figures.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The displayed substitution gives 8.775 m. Write β unrounded in the final expression or use an approximate sign with consistent rounding."}]
+  },
+  "phys-ocrb-spacetimeand-040": {
+    "result": "Using the unrounded upstream and downstream speeds, the change is about 36.22 m/s and the force is about 724 N. This supports ‘about 700 N’.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"wrong-intermediate-working","details":"20 × 36 = 720 N, not 730 N. Use the unrounded speeds and give about 720 N to two significant figures."}]
+  },
+  "phys-ocrb-electromagne-020": {
+    "result": "Using the unrounded vertical field component, 58 µT × sin 70° × 60 × 200 ≈ 0.654 V. The expected 0.65 V is valid.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"Using the printed 55 µT gives 0.66 V. Write the exact field component expression in the final step."}]
+  },
+  "phys-ocrb-chargeandfie-015": {
+    "result": "Using the unrounded speed from the 1 kV acceleration gives about 5.33 mm with a perpendicular 20 mT field, consistent with 5.3 mm.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The displayed 1.9 × 10⁷ m/s gives about 5.41 mm. Keep extra digits in the speed before the radius calculation."}]
+  },
+  "phys-ocrb-chargeandfie-030": {
+    "result": "The full circular area gives about 2.37 pF, and the capacitor then stores about 1.71 × 10⁻¹⁰ J at 12.0 V.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"working-uses-rounded-intermediate-as-exact","details":"The displayed rounded area gives 2.33 pF rather than 2.4 pF at two significant figures. Retain the exact area expression."}]
+  },
+  "phys-ocrb-probingdeepi-002": {
+    "result": "Within the equation specified in the prompt, using the original constants gives about 8.34 × 10⁸ K. The estimate 8 × 10⁸ K is reasonable at one significant figure.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "phys-ocrb-probingdeepi-029": {
+    "result": "Using the original values and standard conversions gives approximately 4.82 kW and a surviving fraction about 0.93. The final answers are consistent.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "phys-ocrb-scientificli-027": {
+    "result": "9 Ah is 32,400 C. Dividing by the Faraday constant gives about 0.336 mol of singly charged ions.",
+    "dismiss": ["worked-arithmetic-candidate"],
+    "findings": [{"code":"missing-conversion-step","details":"Show the division by Avogadro's constant from the ion count to moles, or use n = Q/F. The answer itself is correct."}]
+  }
+}

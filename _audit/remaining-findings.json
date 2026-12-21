@@ -1,0 +1,894 @@
+{
+  "active": {
+    "records": 13149,
+    "flaggedRecords": 30,
+    "confirmedRecords": 30,
+    "evidence": {
+      "editorial check": 31,
+      "structural and targeted checks only": 11780,
+      "at least one prompt-derived value matched": 133,
+      "named concept rubric checked": 18,
+      "worked arithmetic checked": 1187
+    },
+    "calculatorOrArithmeticMatches": 133,
+    "arithmeticEqualities": 1878,
+    "matchedEqualities": 1866,
+    "matchedConcepts": 18,
+    "optionalMarkPoints": 217,
+    "findingTypes": {
+      "missing-worked-answer": 4,
+      "already-rational-denominator": 1,
+      "continuous-vs-whole-year-wording": 3,
+      "incomplete-triangle-solution": 1,
+      "incorrect-recurrence-solution": 3,
+      "invalid-text-control-character": 6,
+      "browser-asset-or-maths-error": 6,
+      "negative-square-missing-parentheses": 1,
+      "unfinished-question-and-solution": 1,
+      "worked-mark-breakdown-exceeds-total": 1,
+      "worked-mark-breakdown-short": 1,
+      "rounded-intermediate-shown-as-exact": 2,
+      "prompt-gives-away-answer": 1,
+      "ambiguous-grouping-in-worked-calculation": 1,
+      "trace-order-unspecified": 1,
+      "code-block-scope-ambiguous": 1,
+      "malformed-code-block-and-keyword-example": 1,
+      "ambiguous-encoding-mark-scheme": 1
+    },
+    "confirmedFindingTypes": {
+      "missing-worked-answer": 4,
+      "already-rational-denominator": 1,
+      "continuous-vs-whole-year-wording": 3,
+      "incomplete-triangle-solution": 1,
+      "incorrect-recurrence-solution": 3,
+      "invalid-text-control-character": 6,
+      "browser-asset-or-maths-error": 6,
+      "negative-square-missing-parentheses": 1,
+      "unfinished-question-and-solution": 1,
+      "worked-mark-breakdown-exceeds-total": 1,
+      "worked-mark-breakdown-short": 1,
+      "rounded-intermediate-shown-as-exact": 2,
+      "prompt-gives-away-answer": 1,
+      "ambiguous-grouping-in-worked-calculation": 1,
+      "trace-order-unspecified": 1,
+      "code-block-scope-ambiguous": 1,
+      "malformed-code-block-and-keyword-example": 1,
+      "ambiguous-encoding-mark-scheme": 1
+    }
+  },
+  "archive": {
+    "records": 408,
+    "flaggedRecords": 0,
+    "confirmedRecords": 0,
+    "evidence": {
+      "structural and targeted checks only": 366,
+      "at least one prompt-derived value matched": 42
+    },
+    "calculatorOrArithmeticMatches": 42,
+    "arithmeticEqualities": 3,
+    "matchedEqualities": 3,
+    "matchedConcepts": 0,
+    "optionalMarkPoints": 0,
+    "findingTypes": {},
+    "confirmedFindingTypes": {}
+  },
+  "banks": {
+    "gcse-maths-extended": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 27,
+      "topics": 50,
+      "emptyTopics": [
+        "Number types and sets",
+        "Fractions, decimals and percentages",
+        "Powers, roots and standard form",
+        "Ratio and proportion",
+        "Rates and compound measures",
+        "Percentages and interest",
+        "Bounds and error intervals",
+        "Money and everyday calculations",
+        "Expressions and simplifying",
+        "Algebraic fractions",
+        "Linear equations and inequalities",
+        "Simultaneous equations",
+        "Quadratic equations",
+        "Rearranging formulae",
+        "Sequences",
+        "Direct and inverse proportion",
+        "Indices",
+        "Graphs of functions",
+        "Straight-line graphs",
+        "Gradient, midpoint and length",
+        "Angles and polygons",
+        "Circle theorems",
+        "Similarity and congruence",
+        "Constructions and symmetry",
+        "Perimeter and area",
+        "Arcs and sectors",
+        "Surface area and volume",
+        "Pythagoras' theorem",
+        "Right-angled trigonometry",
+        "Trigonometric graphs and equations",
+        "Bearings",
+        "3D trigonometry",
+        "Transformations",
+        "Basic probability",
+        "Tree diagrams and combined events",
+        "Venn diagrams and set notation",
+        "Averages and range",
+        "Charts and diagrams",
+        "Cumulative frequency and box plots",
+        "Histograms",
+        "Scatter graphs"
+      ],
+      "sha256": "e6a65e3abbcc563d73e58dc82c5d55b879cf4bf519b1893217d961ba2044797a"
+    },
+    "gcse-combined-biology-aqa-foundation": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 686,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "17e741f25be37fef832c0d53f19124b57bc613e965aabe306c797e050b9f4fb4"
+    },
+    "gcse-combined-chemistry-aqa-foundation": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 720,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "cb2749772f9bcc26575d76865842918cc8b335223d41931dc3795e249f6cffa7"
+    },
+    "gcse-combined-biology-aqa-higher": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 839,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "38c7a78bb5732aa4043052d928a3e617641a1c8e648950dd577139eb500659eb"
+    },
+    "gcse-combined-chemistry-aqa-higher": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 953,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "eaca4a9e437b022a669ba8c1cd1c4d17cb4eea88f9dc2b36b765cab313910e1d"
+    },
+    "gcse-biology-aqa-foundation": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 343,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "3757be9f64536351176c63d165729b051cc43d023926b51fd3ef9f202c47766d"
+    },
+    "gcse-chemistry-aqa-foundation": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 430,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "4dc8d0fc89e64a6c68c3ccd9721680d054357c00cabf1f47b346a84085fe3b2c"
+    },
+    "gcse-biology-aqa-higher": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 534,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "1f9472d838a693efa2235a0e7351b0eec9b70e2cb3017f182b0d9ba5c37f490c"
+    },
+    "gcse-chemistry-aqa-higher": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 687,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "a389b58381728258f209eb0a796fccd8552a2e17ab3b37d14e2e979957d59f40"
+    },
+    "gcse-computer-science-aqa": {
+      "scope": "active",
+      "subject": "computing",
+      "records": 87,
+      "topics": 8,
+      "emptyTopics": [],
+      "sha256": "82aa4d0efadc07bfc823081233046f8743da6c04906a333adf29d60652e83caa"
+    },
+    "gcse-computer-science-edexcel": {
+      "scope": "active",
+      "subject": "computing",
+      "records": 81,
+      "topics": 6,
+      "emptyTopics": [],
+      "sha256": "faa0fb40ff7d11585216ebe618163c6f9de08f105bf2d929b953238066dbad47"
+    },
+    "gcse-computer-science-ocr": {
+      "scope": "active",
+      "subject": "computing",
+      "records": 90,
+      "topics": 11,
+      "emptyTopics": [],
+      "sha256": "0fd61111097b8edae7f60b1a85aee21cf9be20558a5f9a8e05632faa6c480424"
+    },
+    "alevel-maths": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 882,
+      "topics": 21,
+      "emptyTopics": [],
+      "sha256": "4c8601983cc638b77fbcdec32a4b9993063f1da3d58aba5fa498fbf4c43174e2"
+    },
+    "alevel-maths-aqa": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 124,
+      "topics": 19,
+      "emptyTopics": [],
+      "sha256": "4598403929500bf662136eddb9fd6ec833b1352bfc63b37abc697a50a059c58f"
+    },
+    "alevel-maths-ocr-a": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 126,
+      "topics": 18,
+      "emptyTopics": [],
+      "sha256": "4116ded86f65b216de40f46814ad4fefbed88f8b5dc6c87d161e64b285edf9f5"
+    },
+    "alevel-maths-ocr-b-mei": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 90,
+      "topics": 18,
+      "emptyTopics": [],
+      "sha256": "eb77c457b06bfbcd7841161f5b4b4d487f946d3f80e4a72203a12673eb57b306"
+    },
+    "alevel-further-maths-edexcel": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 360,
+      "topics": 45,
+      "emptyTopics": [
+        "Further trigonometry",
+        "Further calculus",
+        "Further differential equations",
+        "Coordinate systems (conics)",
+        "Further vectors",
+        "Inequalities",
+        "Numerical methods",
+        "Number theory",
+        "Groups",
+        "Further complex numbers",
+        "Recurrence relations",
+        "Further matrix algebra",
+        "Momentum and impulse",
+        "Work, energy and power",
+        "Elastic collisions",
+        "Elastic strings and springs",
+        "Centres of mass",
+        "Further kinematics",
+        "Circular motion",
+        "Discrete distributions",
+        "Poisson and binomial distributions",
+        "Geometric and negative binomial",
+        "Hypothesis testing",
+        "Central limit theorem",
+        "Chi-squared tests",
+        "Probability generating functions",
+        "Algorithms",
+        "Graphs and networks",
+        "Route inspection",
+        "Travelling salesman",
+        "Critical path analysis",
+        "Linear programming"
+      ],
+      "sha256": "81bdd119e849582453785babad8ac1e972c3d4b2ebc3f9115e60128dd1502019"
+    },
+    "alevel-further-maths-aqa": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 160,
+      "topics": 29,
+      "emptyTopics": [],
+      "sha256": "d9223d8f413e464a70e77c59774df682f304d48ae289f0b3806b963e906fe584"
+    },
+    "alevel-further-maths-ocr-a": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 170,
+      "topics": 34,
+      "emptyTopics": [],
+      "sha256": "60739958489a812d055ec776a9cac78aad45ee534b70b8de186b47f6406ca931"
+    },
+    "alevel-further-maths-ocr-b-mei": {
+      "scope": "active",
+      "subject": "maths",
+      "records": 185,
+      "topics": 37,
+      "emptyTopics": [],
+      "sha256": "dcdbc7ca7d0860334175345375c9a3e47c1bfe62a117e16af2840ad3a3a0f4b0"
+    },
+    "alevel-biology-aqa": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 2872,
+      "topics": 42,
+      "emptyTopics": [],
+      "sha256": "66a63b948987d1981f587ee5dc4ad4d3cdc8ff77e9b7cec68147629719a4f0d1"
+    },
+    "alevel-biology-edexcel-a": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 423,
+      "topics": 9,
+      "emptyTopics": [],
+      "sha256": "89e3d514a9ff5953af2d2ce8fe86e5cdd59a6b8caf195e611ff19e9a8a27ca82"
+    },
+    "alevel-biology-edexcel-b": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 411,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "d0b1f9e384de68761e03cb234f53d1c652b152c4d07ae7cfcbb16aea7129504b"
+    },
+    "alevel-biology-ocr-a": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 570,
+      "topics": 26,
+      "emptyTopics": [],
+      "sha256": "aff250c38887ced9557c2ab7fc551bcf2cc3a0803be36ebd56abd8535cf579fa"
+    },
+    "alevel-biology-ocr-b": {
+      "scope": "active",
+      "subject": "biology",
+      "records": 282,
+      "topics": 12,
+      "emptyTopics": [],
+      "sha256": "ea1d58dde88d3f80072ff8acc8d80af1a7f60abb01a108d332f8a848883b99f1"
+    },
+    "alevel-chemistry-aqa": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 261,
+      "topics": 30,
+      "emptyTopics": [],
+      "sha256": "864183044de2b2d7b4d4274b0e911d228fc0241d5e95795205d2db99262a9851"
+    },
+    "alevel-chemistry-edexcel": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 201,
+      "topics": 20,
+      "emptyTopics": [],
+      "sha256": "b52910cd27cb944bcdb79a055446bd46cd53435ef88da3f07026ab7e9b363c2e"
+    },
+    "alevel-chemistry-ocr-a": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 169,
+      "topics": 25,
+      "emptyTopics": [],
+      "sha256": "ac6cb3f9ec2f95921d6659b2313a168cae0bca459f2d80c48cd1dc9ee62ddf0f"
+    },
+    "alevel-chemistry-ocr-b-salters": {
+      "scope": "active",
+      "subject": "chemistry",
+      "records": 80,
+      "topics": 12,
+      "emptyTopics": [],
+      "sha256": "643327cecce472ebed435c56228dbf2fafbcbf4abe093534365f900a70c46197"
+    },
+    "alevel-computer-science-aqa": {
+      "scope": "active",
+      "subject": "computing",
+      "records": 189,
+      "topics": 13,
+      "emptyTopics": [],
+      "sha256": "af2a9a5c2f13194df2de5dfa5add49c06878f679b6e30680e0801de55da7fbc2"
+    },
+    "alevel-computer-science-ocr": {
+      "scope": "active",
+      "subject": "computing",
+      "records": 117,
+      "topics": 8,
+      "emptyTopics": [],
+      "sha256": "112b11a463b72eb5da636651d0409b130049fa12b85a8c2dcdfebfe46d1866b1"
+    },
+    "gcse-biology-aqa": {
+      "scope": "archive",
+      "subject": "biology",
+      "records": 105,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "9041f1a283149a0aab75c1f3fd21f0fcf703e7abaf629f31126ec09861f83ea9"
+    },
+    "gcse-chemistry-aqa": {
+      "scope": "archive",
+      "subject": "chemistry",
+      "records": 150,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "7eccc3f7de8391aeaa4319913064e1d4ccbe0f441e30584ebef130b28af7dd10"
+    },
+    "gcse-combined-biology-aqa": {
+      "scope": "archive",
+      "subject": "biology",
+      "records": 63,
+      "topics": 7,
+      "emptyTopics": [],
+      "sha256": "86dd5b5dd03c8e4e7b1be11960015af3ebbfe407326d05ca2afbac7f9c480a3c"
+    },
+    "gcse-combined-chemistry-aqa": {
+      "scope": "archive",
+      "subject": "chemistry",
+      "records": 90,
+      "topics": 10,
+      "emptyTopics": [],
+      "sha256": "394d67baad03124e4b85bc8e005ed49788058950d91454e631a0513002ff5d52"
+    }
+  },
+  "rendering": {
+    "records": 13557,
+    "svgCounts": {
+      "gcse-maths-extended": 6,
+      "gcse-combined-biology-aqa-foundation": 53,
+      "gcse-combined-chemistry-aqa-foundation": 62,
+      "gcse-combined-biology-aqa-higher": 74,
+      "gcse-combined-chemistry-aqa-higher": 78,
+      "gcse-biology-aqa-foundation": 19,
+      "gcse-chemistry-aqa-foundation": 34,
+      "gcse-biology-aqa-higher": 30,
+      "gcse-chemistry-aqa-higher": 52,
+      "gcse-computer-science-aqa": 5,
+      "gcse-computer-science-edexcel": 5,
+      "gcse-computer-science-ocr": 5,
+      "alevel-maths": 205,
+      "alevel-maths-aqa": 0,
+      "alevel-maths-ocr-a": 0,
+      "alevel-maths-ocr-b-mei": 0,
+      "alevel-further-maths-edexcel": 42,
+      "alevel-further-maths-aqa": 0,
+      "alevel-further-maths-ocr-a": 0,
+      "alevel-further-maths-ocr-b-mei": 0,
+      "alevel-biology-aqa": 3,
+      "alevel-biology-edexcel-a": 0,
+      "alevel-biology-edexcel-b": 0,
+      "alevel-biology-ocr-a": 0,
+      "alevel-biology-ocr-b": 0,
+      "alevel-chemistry-aqa": 0,
+      "alevel-chemistry-edexcel": 0,
+      "alevel-chemistry-ocr-a": 0,
+      "alevel-chemistry-ocr-b-salters": 0,
+      "alevel-computer-science-aqa": 0,
+      "alevel-computer-science-ocr": 0,
+      "gcse-biology-aqa": 3,
+      "gcse-chemistry-aqa": 0,
+      "gcse-combined-biology-aqa": 3,
+      "gcse-combined-chemistry-aqa": 0
+    },
+    "texExpressions": 20040,
+    "errors": [
+      {
+        "tex": "\\cos x\u0007pprox1-\frac{x^2}{2}",
+        "used": [
+          {
+            "id": "al-2023jun-p1-q04a",
+            "field": "hint"
+          },
+          {
+            "id": "al-2023jun-p1-q04b",
+            "field": "hint"
+          },
+          {
+            "id": "al-2023jun-p1-q04c",
+            "field": "hint"
+          }
+        ],
+        "error": "Cannot read properties of null (reading '4')"
+      },
+      {
+        "tex": "\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c",
+        "used": [
+          {
+            "id": "al-2023jun-p1-q01a",
+            "field": "hint"
+          },
+          {
+            "id": "al-2023jun-p1-q01b",
+            "field": "hint"
+          },
+          {
+            "id": "al-2023jun-p1-q01c",
+            "field": "hint"
+          }
+        ],
+        "error": "Cannot read properties of null (reading '4')"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q01a",
+      "scope": "active",
+      "topic": "Surds",
+      "status": "confirmed",
+      "code": "missing-worked-answer",
+      "details": "Part (b) gives a method only. The simplified result is 3(sqrt(5)+1)/4."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q01b",
+      "scope": "active",
+      "topic": "Surds",
+      "status": "confirmed",
+      "code": "missing-worked-answer",
+      "details": "Part (b) gives a method only. The simplified result is 5(sqrt(7)+1)/6."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q01c",
+      "scope": "active",
+      "topic": "Surds",
+      "status": "confirmed",
+      "code": "already-rational-denominator",
+      "details": "Part (b) asks students to rationalise a denominator that is already rational: sqrt(9)-1=2. The solution omits 7/2."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q09a",
+      "scope": "active",
+      "topic": "Exponential growth and decay",
+      "status": "confirmed",
+      "code": "continuous-vs-whole-year-wording",
+      "details": "Part (c) needs to specify the first whole year with V>2000. For continuous t the open interval starts above about 6.637 years and has no first value. The discrete answer is year 7."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q09b",
+      "scope": "active",
+      "topic": "Exponential growth and decay",
+      "status": "confirmed",
+      "code": "continuous-vs-whole-year-wording",
+      "details": "Part (c) needs to specify the first whole year with V>2000. For continuous t the open interval starts above about 4.937 years and has no first value. The discrete answer is year 5."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q09c",
+      "scope": "active",
+      "topic": "Exponential growth and decay",
+      "status": "confirmed",
+      "code": "continuous-vs-whole-year-wording",
+      "details": "Rounding the crossing threshold 2.159 years gives 2, but V(2)=1984.50 and V(3)=2083.725. Part (c) should ask for the first whole year with V>2000. The discrete answer is year 3."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q05a",
+      "scope": "active",
+      "topic": "Sine and cosine rules",
+      "status": "confirmed",
+      "code": "incomplete-triangle-solution",
+      "details": "Part (a) requests 3 significant figures, so show 6.40 cm. Part (c) gives a method only. Angle ABC is about 73.14 degrees."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q05b",
+      "scope": "active",
+      "topic": "Sine and cosine rules",
+      "status": "confirmed",
+      "code": "missing-worked-answer",
+      "details": "Part (c) gives a method only. Angle ABC is about 68.27 degrees."
+    },
+    {
+      "bank": "gcse-maths-extended",
+      "id": "emc-2025-p1-q05c",
+      "scope": "active",
+      "topic": "Sine and cosine rules",
+      "status": "confirmed",
+      "code": "missing-worked-answer",
+      "details": "Part (c) gives a method only. Angle ABC is about 64.31 degrees."
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p2-q02a",
+      "scope": "active",
+      "topic": "Sequences and series",
+      "status": "confirmed",
+      "code": "incorrect-recurrence-solution",
+      "details": "The repeating block is 20, 20, 15, 15. u_5 is 20, and the sum is 440. The published sum is 500. Balance the maths delimiters in part (b)(ii)."
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p2-q02b",
+      "scope": "active",
+      "topic": "Sequences and series",
+      "status": "confirmed",
+      "code": "incorrect-recurrence-solution",
+      "details": "The repeating block is 30, 30, 26, 26. u_5 is 30, and the sum is 702. The published sum is 750. Balance the maths delimiters in part (b)(ii)."
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p2-q02c",
+      "scope": "active",
+      "topic": "Sequences and series",
+      "status": "confirmed",
+      "code": "incorrect-recurrence-solution",
+      "details": "The repeating block is 18, 18, 12, 12. u_5 is 18, and the sum is 378. The published sum is 450. Balance the maths delimiters in part (b)(ii)."
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04a",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 1",
+        "codePoints": [
+          "U+0007",
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04a",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\cos x\u0007pprox1-\frac{x^2}{2}"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04b",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 1",
+        "codePoints": [
+          "U+0007",
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04b",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\cos x\u0007pprox1-\frac{x^2}{2}"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04c",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 1",
+        "codePoints": [
+          "U+0007",
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q04c",
+      "scope": "active",
+      "topic": "Differentiation",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\cos x\u0007pprox1-\frac{x^2}{2}"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01a",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 2",
+        "codePoints": [
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01a",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01b",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 2",
+        "codePoints": [
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01b",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01c",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "invalid-text-control-character",
+      "details": {
+        "field": "hint 2",
+        "codePoints": [
+          "U+000c"
+        ]
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-p1-q01c",
+      "scope": "active",
+      "topic": "Integration",
+      "status": "confirmed",
+      "code": "browser-asset-or-maths-error",
+      "details": {
+        "field": "hint",
+        "error": "Cannot read properties of null (reading '4')",
+        "expression": "\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c"
+      }
+    },
+    {
+      "bank": "alevel-maths",
+      "id": "al-2023jun-m-q03a",
+      "scope": "active",
+      "topic": "Kinematics",
+      "status": "confirmed",
+      "code": "negative-square-missing-parentheses",
+      "details": "The speed line needs sqrt(10^2+(-2)^2). The final answer 2 sqrt(26) is correct."
+    },
+    {
+      "bank": "alevel-maths-ocr-a",
+      "id": "math-ocra-prob-05",
+      "scope": "active",
+      "topic": "Probability",
+      "status": "confirmed",
+      "code": "unfinished-question-and-solution",
+      "details": "A seven-mark item with draft text in the prompt and solution, a lone part (a), and zero mark tags. The displayed quadratic is valid. Both roots, about 0.07284 and 0.52716, are admissible if the completed prompt asks for p."
+    },
+    {
+      "bank": "alevel-further-maths-ocr-b-mei",
+      "id": "fmb-lp-05",
+      "scope": "active",
+      "topic": "Linear programming",
+      "status": "confirmed",
+      "code": "worked-mark-breakdown-exceeds-total",
+      "details": "Six mandatory marks shown for a five-mark question. The integer optimum (1,3) with objective 17 is correct."
+    },
+    {
+      "bank": "alevel-biology-aqa",
+      "id": "bio-p2-2021-09.3-c",
+      "scope": "active",
+      "topic": "Statistics and evaluating data",
+      "status": "confirmed",
+      "code": "worked-mark-breakdown-short",
+      "details": "Four explicit marks for a five-mark question. The final list gives alternative limitations under one B1 tag. If two can earn credit, specify the two-mark allocation explicitly."
+    },
+    {
+      "bank": "alevel-chemistry-aqa",
+      "id": "chem-aqa-2018-p1-08b-a",
+      "scope": "active",
+      "topic": "Amount of substance",
+      "status": "confirmed",
+      "code": "rounded-intermediate-shown-as-exact",
+      "details": "0.0109 / 0.500 gives 0.0218. The stated 0.0217 comes from the unrounded amount. Keep the original fraction in the worked line or show the extra digits."
+    },
+    {
+      "bank": "alevel-chemistry-edexcel",
+      "id": "chem-edx-2022-p3-09-c",
+      "scope": "active",
+      "topic": "Redox chemistry",
+      "status": "confirmed",
+      "code": "prompt-gives-away-answer",
+      "details": "Part (vi) asks students to name the reaction type and gives the word comproportionation in the prompt."
+    },
+    {
+      "bank": "alevel-chemistry-edexcel",
+      "id": "chem-edx-2019-p1-09-a",
+      "scope": "active",
+      "topic": "Acid-base equilibria",
+      "status": "confirmed",
+      "code": "rounded-intermediate-shown-as-exact",
+      "details": "0.111 x 0.0500 gives 0.00555, while the listed 0.00553 comes from the unrounded concentration. The final mass of 0.453 g is correct using unrounded inputs."
+    },
+    {
+      "bank": "alevel-chemistry-ocr-a",
+      "id": "chem-ocra-2022-p1-16-c",
+      "scope": "active",
+      "topic": "Reaction rates and equilibrium",
+      "status": "confirmed",
+      "code": "ambiguous-grouping-in-worked-calculation",
+      "details": "Put parentheses around the entire scientific-notation denominator or display it as a fraction. Retain unrounded intermediate values to reproduce the final 55.3 kJ/mol."
+    },
+    {
+      "bank": "alevel-computer-science-aqa",
+      "id": "cs-aqa-2022-p1-04-a",
+      "scope": "active",
+      "topic": "Fundamentals of algorithms",
+      "status": "confirmed",
+      "code": "trace-order-unspecified",
+      "details": "Part (vii) marks one DFS call order. The prompt gives no ordering rule for neighbours, so calling G(2,0) before G(1,0) also follows the pseudocode. Specify ascending vertex order or accept both valid orders."
+    },
+    {
+      "bank": "alevel-computer-science-ocr",
+      "id": "cs-ocr-2022-p1-05a-a",
+      "scope": "active",
+      "topic": "1.2 Software and software development",
+      "status": "confirmed",
+      "code": "code-block-scope-ambiguous",
+      "details": "The loop body and return are flattened onto a single line. The expected results 40, 70 and 300 require return to sit outside the loop. Show indentation or an explicit end-of-loop marker."
+    },
+    {
+      "bank": "alevel-computer-science-ocr",
+      "id": "cs-ocr-2022-p1-05a-c",
+      "scope": "active",
+      "topic": "1.2 Software and software development",
+      "status": "confirmed",
+      "code": "malformed-code-block-and-keyword-example",
+      "details": "The Python-style line has invalid statement layout and loses the loop boundary. The listed output 3 requires the decrement and print to be outside the loop. In Python 3, while is a keyword and print is a built-in function name."
+    },
+    {
+      "bank": "alevel-computer-science-ocr",
+      "id": "cs-ocr-2022-p1-05c-a",
+      "scope": "active",
+      "topic": "1.4 Data types, data structures and algorithms",
+      "status": "confirmed",
+      "code": "ambiguous-encoding-mark-scheme",
+      "details": "Standard ASCII uses 7 bits. An 8-bit byte can store an ASCII character. Unicode defines code points and storage width depends on the encoding, for example UTF-8 or UTF-32. The solution conflates these concepts."
+    }
+  ]
+}

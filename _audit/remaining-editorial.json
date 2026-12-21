@@ -1,0 +1,137 @@
+{
+  "emc-2025-p1-q01a": {
+    "result": "Checked both surd tasks.",
+    "findings": [{"code": "missing-worked-answer", "details": "Part (b) gives a method only. The simplified result is 3(sqrt(5)+1)/4."}]
+  },
+  "emc-2025-p1-q01b": {
+    "result": "Checked both surd tasks.",
+    "findings": [{"code": "missing-worked-answer", "details": "Part (b) gives a method only. The simplified result is 5(sqrt(7)+1)/6."}]
+  },
+  "emc-2025-p1-q01c": {
+    "result": "Checked both surd tasks.",
+    "findings": [{"code": "already-rational-denominator", "details": "Part (b) asks students to rationalise a denominator that is already rational: sqrt(9)-1=2. The solution omits 7/2."}]
+  },
+  "emc-2025-p1-q05a": {
+    "result": "Recalculated the side, area and angle.",
+    "findings": [{"code": "incomplete-triangle-solution", "details": "Part (a) requests 3 significant figures, so show 6.40 cm. Part (c) gives a method only. Angle ABC is about 73.14 degrees."}]
+  },
+  "emc-2025-p1-q05b": {
+    "result": "Recalculated the side, area and angle.",
+    "findings": [{"code": "missing-worked-answer", "details": "Part (c) gives a method only. Angle ABC is about 68.27 degrees."}]
+  },
+  "emc-2025-p1-q05c": {
+    "result": "Recalculated the side, area and angle.",
+    "findings": [{"code": "missing-worked-answer", "details": "Part (c) gives a method only. Angle ABC is about 64.31 degrees."}]
+  },
+  "emc-2025-p1-q09a": {
+    "result": "Recalculated the threshold and discrete crossing.",
+    "findings": [{"code": "continuous-vs-whole-year-wording", "details": "Part (c) needs to specify the first whole year with V>2000. For continuous t the open interval starts above about 6.637 years and has no first value. The discrete answer is year 7."}]
+  },
+  "emc-2025-p1-q09b": {
+    "result": "Recalculated the threshold and discrete crossing.",
+    "findings": [{"code": "continuous-vs-whole-year-wording", "details": "Part (c) needs to specify the first whole year with V>2000. For continuous t the open interval starts above about 4.937 years and has no first value. The discrete answer is year 5."}]
+  },
+  "emc-2025-p1-q09c": {
+    "result": "Recalculated the threshold and discrete crossing.",
+    "findings": [{"code": "continuous-vs-whole-year-wording", "details": "Rounding the crossing threshold 2.159 years gives 2, but V(2)=1984.50 and V(3)=2083.725. Part (c) should ask for the first whole year with V>2000. The discrete answer is year 3."}]
+  },
+  "al-2023jun-p2-q02a": {
+    "result": "Recomputed all 25 terms from the recurrence.",
+    "findings": [{"code": "incorrect-recurrence-solution", "details": "The repeating block is 20, 20, 15, 15. u_5 is 20, and the sum is 440. The published sum is 500. Balance the maths delimiters in part (b)(ii)."}],
+    "dismiss": ["unbalanced-maths-delimiters"]
+  },
+  "al-2023jun-p2-q02b": {
+    "result": "Recomputed all 25 terms from the recurrence.",
+    "findings": [{"code": "incorrect-recurrence-solution", "details": "The repeating block is 30, 30, 26, 26. u_5 is 30, and the sum is 702. The published sum is 750. Balance the maths delimiters in part (b)(ii)."}],
+    "dismiss": ["unbalanced-maths-delimiters"]
+  },
+  "al-2023jun-p2-q02c": {
+    "result": "Recomputed all 25 terms from the recurrence.",
+    "findings": [{"code": "incorrect-recurrence-solution", "details": "The repeating block is 18, 18, 12, 12. u_5 is 18, and the sum is 378. The published sum is 450. Balance the maths delimiters in part (b)(ii)."}],
+    "dismiss": ["unbalanced-maths-delimiters"]
+  },
+  "math-ocra-prob-05": {
+    "result": "Checked the prompt and independence equation.",
+    "findings": [{"code": "unfinished-question-and-solution", "details": "A seven-mark item with draft text in the prompt and solution, a lone part (a), and zero mark tags. The displayed quadratic is valid. Both roots, about 0.07284 and 0.52716, are admissible if the completed prompt asks for p."}],
+    "dismiss": ["draft-language", "worked-mark-breakdown-short"]
+  },
+  "al-2023jun-m-q03a": {
+    "result": "Recomputed the velocity magnitude.",
+    "findings": [{"code": "negative-square-missing-parentheses", "details": "The speed line needs sqrt(10^2+(-2)^2). The final answer 2 sqrt(26) is correct."}],
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "fmb-lp-05": {
+    "result": "Checked the integer optimum and counted the marking points.",
+    "findings": [{"code": "worked-mark-breakdown-exceeds-total", "details": "Six mandatory marks shown for a five-mark question. The integer optimum (1,3) with objective 17 is correct."}],
+    "dismiss": ["worked-mark-breakdown-exceeds-total"]
+  },
+  "bio-p2-2021-09.3-c": {
+    "result": "Counted the worked mark allocation.",
+    "findings": [{"code": "worked-mark-breakdown-short", "details": "Four explicit marks for a five-mark question. The final list gives alternative limitations under one B1 tag. If two can earn credit, specify the two-mark allocation explicitly."}],
+    "dismiss": ["worked-mark-breakdown-short"]
+  },
+  "bio-p1-2021-09.1-c": {
+    "result": "All six options are present in the prompt as an inline list.",
+    "dismiss": ["possible-missing-options"]
+  },
+  "fm-2020jun-cp2-q05a": {
+    "result": "Checked the integration and mean value. The angle on the preceding line is an input to the computation.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "fm-2020jun-cp2-q05b": {
+    "result": "Checked the integration and mean value. The angle on the preceding line is an input to the computation.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "fm-2020jun-cp2-q05c": {
+    "result": "Checked the integration and mean value. The angle on the preceding line is an input to the computation.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "bio-p3-2017-02.2-b": {
+    "result": "Checked both magnifications and the ratio. The intermediate lengths are converted from mm to micrometres.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-aqa-2018-p1-08b-a": {
+    "result": "Recomputed the rounded and unrounded concentration.",
+    "findings": [{"code": "rounded-intermediate-shown-as-exact", "details": "0.0109 / 0.500 gives 0.0218. The stated 0.0217 comes from the unrounded amount. Keep the original fraction in the worked line or show the extra digits."}],
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-edx-2019-p1-09-a": {
+    "result": "Recomputed the rounded and unrounded buffer calculation.",
+    "findings": [{"code": "rounded-intermediate-shown-as-exact", "details": "0.111 x 0.0500 gives 0.00555, while the listed 0.00553 comes from the unrounded concentration. The final mass of 0.453 g is correct using unrounded inputs."}],
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-edx-2022-p3-09-c": {
+    "result": "Checked the volume conversion and read the final subpart.",
+    "findings": [{"code": "prompt-gives-away-answer", "details": "Part (vi) asks students to name the reaction type and gives the word comproportionation in the prompt."}],
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-edx-2022-p1-08-b": {
+    "result": "The apparent mismatch is the correct conversion from J/mol to kJ/mol.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-ocra-2022-p1-16-c": {
+    "result": "Recomputed activation energy as 55.323 kJ/mol from the original inputs.",
+    "findings": [{"code": "ambiguous-grouping-in-worked-calculation", "details": "Put parentheses around the entire scientific-notation denominator or display it as a fraction. Retain unrounded intermediate values to reproduce the final 55.3 kJ/mol."}],
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "chem-ocrb-2022-p2-03-a": {
+    "result": "The apparent mismatch is the correct conversion from J/mol to kJ/mol.",
+    "dismiss": ["worked-arithmetic-candidate"]
+  },
+  "cs-ocr-2022-p1-05a-a": {
+    "result": "Traced the three calls by hand using the scope implied by the worked outputs.",
+    "findings": [{"code": "code-block-scope-ambiguous", "details": "The loop body and return are flattened onto a single line. The expected results 40, 70 and 300 require return to sit outside the loop. Show indentation or an explicit end-of-loop marker."}]
+  },
+  "cs-ocr-2022-p1-05a-c": {
+    "result": "Traced the intended loop by hand and checked the lexical-analysis examples.",
+    "findings": [{"code": "malformed-code-block-and-keyword-example", "details": "The Python-style line has invalid statement layout and loses the loop boundary. The listed output 3 requires the decrement and print to be outside the loop. In Python 3, while is a keyword and print is a built-in function name."}]
+  },
+  "cs-aqa-2022-p1-04-a": {
+    "result": "Traced the two possible root-neighbour visitation orders.",
+    "findings": [{"code": "trace-order-unspecified", "details": "Part (vii) marks one DFS call order. The prompt gives no ordering rule for neighbours, so calling G(2,0) before G(1,0) also follows the pseudocode. Specify ascending vertex order or accept both valid orders."}]
+  },
+  "cs-ocr-2022-p1-05c-a": {
+    "result": "Reviewed the character-encoding distinction in part (ii).",
+    "findings": [{"code": "ambiguous-encoding-mark-scheme", "details": "Standard ASCII uses 7 bits. An 8-bit byte can store an ASCII character. Unicode defines code points and storage width depends on the encoding, for example UTF-8 or UTF-32. The solution conflates these concepts."}]
+  }
+}

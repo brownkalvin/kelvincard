@@ -1,0 +1,17 @@
+{
+  "records": 4315,
+  "svgCounts": {
+    "gcse-combined-physics-aqa-foundation": 102,
+    "gcse-combined-physics-aqa-higher": 151,
+    "gcse-physics-aqa-foundation": 65,
+    "gcse-physics-aqa-higher": 93,
+    "alevel-physics-aqa": 0,
+    "alevel-physics-edexcel": 0,
+    "alevel-physics-ocr-a": 0,
+    "alevel-physics-ocr-b": 0,
+    "gcse-physics-aqa": 15,
+    "gcse-combined-physics-aqa": 15
+  },
+  "texExpressions": 39,
+  "errors": []
+}

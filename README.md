@@ -1,75 +1,44 @@
 # kelvincard
 
-**Free GCSE and A-Level revision, with practice questions, hints, worked solutions and printable papers.**
+Free GCSE and A-Level revision with practice questions, hints, worked solutions and printable papers.
 
-🌐 Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
-
----
-
-## About
-
-kelvincard is a free revision platform for GCSE and A-Level students. It started from tutoring: revision often felt passive, and good practice material was scattered across lots of different places. kelvincard puts exam-style questions, step-by-step help and full solutions in one place, so students can practise actively instead of just re-reading notes.
-
-After launch, I watched how students actually used the site and reworked it around the features they relied on most.
+Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 
 ## Features
 
-- **Exam-style practice questions** written in the style of AQA, Edexcel and OCR papers, based on past paper questions
-- **Hints** on every question, so students can get unstuck without seeing the full answer
-- **Fully worked solutions** showing every step of the method
-- **Printable practice papers** generated on demand, each with a mark scheme
-- **Properly rendered maths** for equations and notation
-- **Mobile-friendly** layout that works on phones, tablets and laptops
-- **Completely free**, with no account needed to start practising
+- Practice questions across GCSE and A-Level subjects and exam boards
+- Hints and worked solutions
+- Printable practice papers with mark schemes
+- Mobile-friendly pages and rendered maths
+- No account required to practise
 
-## Subjects
+## Run locally
 
-| GCSE | A-Level |
-|------|---------|
-| Maths | Maths |
-| Science | Further Maths |
-| Computer Science | Biology |
-| | Chemistry |
-| | Physics |
-| | Computer Science |
-
-## Tech stack
-
-- HTML, CSS and JavaScript
-- Maths rendering library loaded from a CDN (equations need an internet connection)
-- <!-- Add your hosting, database and any frameworks here, e.g. Vercel / Netlify / Supabase -->
-
-## Running locally
+This is a static site. Serve the repository root over HTTP so the browser can load question banks from `questions/`:
 
 ```bash
-git clone https://github.com/<your-username>/kelvincard.git
-cd kelvincard
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000) in your browser.
+Then open [http://localhost:8000](http://localhost:8000).
 
-## Project structure
+## Repository layout
 
-```
-kelvincard/
-├── index.html      # Home page
-├── privacy.html    # Privacy notice
-├── terms.html      # Site rules
-└── ...
-```
+- `index.html` — application and home page
+- `questions/` — subject question banks, loaded by subject ID
+- `privacy.html` and `terms.html` — legal pages
+- `CNAME` — custom domain for GitHub Pages
+- `ads.txt` — advertising publisher declaration
 
-## Roadmap
+When editing a question bank, increment `QUESTIONS_VERSION` in `index.html` so browsers fetch the updated data. Active banks are listed in `SUBJECTS` and their filenames match their subject IDs. Keep published question IDs and topic names stable because saved progress and decks use them.
 
-- [ ] More subjects and exam boards
-- [ ] More questions per topic
-- [ ] Progress tracking
+The six untiered GCSE science banks in `questions/` preserve older question content. The site uses the Foundation and Higher banks.
 
 ## Contact
 
 Questions, bug reports or suggestions: [kelvincardsupport@gmail.com](mailto:kelvincardsupport@gmail.com)
 
-Built by **Kelvin Brown**, Engineering Science, University of Oxford.
+Built by Kelvin Brown, Engineering Science, University of Oxford.
 
 ## Licence
 

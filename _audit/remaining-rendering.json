@@ -1,0 +1,79 @@
+{
+  "records": 13557,
+  "svgCounts": {
+    "gcse-maths-extended": 6,
+    "gcse-combined-biology-aqa-foundation": 53,
+    "gcse-combined-chemistry-aqa-foundation": 62,
+    "gcse-combined-biology-aqa-higher": 74,
+    "gcse-combined-chemistry-aqa-higher": 78,
+    "gcse-biology-aqa-foundation": 19,
+    "gcse-chemistry-aqa-foundation": 34,
+    "gcse-biology-aqa-higher": 30,
+    "gcse-chemistry-aqa-higher": 52,
+    "gcse-computer-science-aqa": 5,
+    "gcse-computer-science-edexcel": 5,
+    "gcse-computer-science-ocr": 5,
+    "alevel-maths": 205,
+    "alevel-maths-aqa": 0,
+    "alevel-maths-ocr-a": 0,
+    "alevel-maths-ocr-b-mei": 0,
+    "alevel-further-maths-edexcel": 42,
+    "alevel-further-maths-aqa": 0,
+    "alevel-further-maths-ocr-a": 0,
+    "alevel-further-maths-ocr-b-mei": 0,
+    "alevel-biology-aqa": 3,
+    "alevel-biology-edexcel-a": 0,
+    "alevel-biology-edexcel-b": 0,
+    "alevel-biology-ocr-a": 0,
+    "alevel-biology-ocr-b": 0,
+    "alevel-chemistry-aqa": 0,
+    "alevel-chemistry-edexcel": 0,
+    "alevel-chemistry-ocr-a": 0,
+    "alevel-chemistry-ocr-b-salters": 0,
+    "alevel-computer-science-aqa": 0,
+    "alevel-computer-science-ocr": 0,
+    "gcse-biology-aqa": 3,
+    "gcse-chemistry-aqa": 0,
+    "gcse-combined-biology-aqa": 3,
+    "gcse-combined-chemistry-aqa": 0
+  },
+  "texExpressions": 20040,
+  "errors": [
+    {
+      "tex": "\\cos x\u0007pprox1-\frac{x^2}{2}",
+      "used": [
+        {
+          "id": "al-2023jun-p1-q04a",
+          "field": "hint"
+        },
+        {
+          "id": "al-2023jun-p1-q04b",
+          "field": "hint"
+        },
+        {
+          "id": "al-2023jun-p1-q04c",
+          "field": "hint"
+        }
+      ],
+      "error": "Cannot read properties of null (reading '4')"
+    },
+    {
+      "tex": "\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c",
+      "used": [
+        {
+          "id": "al-2023jun-p1-q01a",
+          "field": "hint"
+        },
+        {
+          "id": "al-2023jun-p1-q01b",
+          "field": "hint"
+        },
+        {
+          "id": "al-2023jun-p1-q01c",
+          "field": "hint"
+        }
+      ],
+      "error": "Cannot read properties of null (reading '4')"
+    }
+  ]
+}

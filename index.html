@@ -690,7 +690,10 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   body.printing-paper::before{display:none !important;}
   body.printing-paper .paper-doc{border:none;padding:0;margin:0;border-radius:0;box-shadow:none;}
   body.printing-paper .pd-q{border-bottom:1px solid #999;}
-  body.printing-paper .al-page{border-top:none;margin-top:0;padding-top:0;}
+  body.printing-paper .al-page{min-height:245mm;border-top:none;margin-top:0;padding-top:0;}
+  body.printing-paper .qtable-wrap{overflow:visible;}
+  body.printing-paper .diagram svg,body.printing-paper .diagram img{max-width:100%;}
+  body.printing-paper mjx-container[display="true"]{overflow:visible;}
 }
 
 /* Ads, Sponsor & Support */
@@ -767,26 +770,39 @@ body.ads-on .wrap{padding-bottom:14px !important;}
   *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;}
 }
 </style>
-<script>window.MathJax={loader:{load:['ui/safe']},tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']],processEscapes:true,macros:{pounds:'\\text{£}'}},svg:{fontCache:'local'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code','svg']}};</script>
-<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js"></script>
+<script>
+const mathReady = new Promise(resolve=>{
+  const sources = [
+    "https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js",
+    "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"
+  ];
+  function loadNext(){
+    const src = sources.shift();
+    if(!src){ resolve(false); return; }
+    window.MathJax={startup:{typeset:false},loader:{load:['ui/safe']},tex:{inlineMath:[['$','$']],displayMath:[['$$','$$']],processEscapes:true,macros:{pounds:'\\text{£}'}},svg:{fontCache:'local'},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code','svg']}};
+    const script = document.createElement("script");
+    script.src = src;
+    script.onload = async ()=>{
+      try{
+        if(!window.MathJax.startup?.promise){ script.remove(); loadNext(); return; }
+        await window.MathJax.startup.promise;
+        if(typeof window.MathJax.typesetPromise==="function") resolve(true);
+        else { script.remove(); loadNext(); }
+      }catch(e){ script.remove(); loadNext(); }
+    };
+    script.onerror = ()=>{ script.remove(); loadNext(); };
+    document.head.appendChild(script);
+  }
+  loadNext();
+});
+</script>
 <!-- Google AdSense. The first line must stay before the AdSense script: it makes every ad non-personalised. -->
 <script>(window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6414724621294713"
      crossorigin="anonymous"></script>
 </head>
 <body>
-<div id="mjNote" style="display:none;position:sticky;top:0;z-index:6;background:var(--warn);color:#fff;padding:8px 14px;font-size:.82rem;text-align:center;">Equations need an internet connection to display properly — connect and reload the page.</div>
-<script>
-(function(){
-  var n=0, iv=setInterval(function(){
-    var el=document.getElementById("mjNote"); if(!el) return; n++;
-    var ok = window.MathJax && window.MathJax.typesetPromise;
-    if(ok){ el.style.display="none"; clearInterval(iv); }
-    else if(n>=3){ el.style.display="block"; }
-    if(n>=40) clearInterval(iv);
-  }, 1500);
-})();
-</script>
+<div id="mjNote" hidden role="status" style="position:sticky;top:0;z-index:6;background:var(--warn);color:#fff;padding:8px 14px;font-size:.82rem;text-align:center;">Equations couldn't load. Check your connection and reload to display them.</div>
 <div class="acct-bar" id="acctBar"></div>
 <div id="authScreen" style="display:none"></div>
 <div class="wrap" id="app"><h1>kelvincard: free GCSE and A-Level revision</h1>
@@ -795,11 +811,9 @@ body.ads-on .wrap{padding-bottom:14px !important;}
 
 <!-- Pinned to an exact version so a new release can't change the site without you knowing. -->
 <script>
-// Load the login library. Some school networks and ad blockers block one CDN, so try this site's own copy
-// (vendor/supabase.js) first, then two CDNs. Logins only fail if all three are blocked.
+// Try a second CDN if the first is blocked by a school network or an ad blocker.
 window.__sbLib = (function(){
   const srcs = [
-    "vendor/supabase.js",
     "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js",
     "https://unpkg.com/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"
   ];
@@ -826,9 +840,9 @@ const SUPABASE_KEY = "sb_publishable_YHfamnrt_os7C29yJ0JH-Q_z6TMmaD9";
 const META_KEY = "alevel_maths_meta_v1";
 const GUEST_KEY = "alevel_maths_guest_v1";
 const PENDING_KEY = "alevel_maths_pending_signup_v1";
-let sb = null, user = null, syncTimer = null, syncing = false, syncAgain = false, applyingRemote = false, lastSyncOk = true, barStatus = "";
+let sb = null, user = null, syncTimer = null, syncTask = null, applyingRemote = false, barStatus = "";
 // Cheaper syncing: remember the cloud copy's timestamp so unchanged progress is never downloaded or uploaded again.
-let cloudStamp = 0, localDirty = true;
+let cloudStamp = null, localDirty = true;
 const SYNC_DELAY_MS = 4000; // was 1.5 s; saves also happen straight away when the tab is hidden or closed
 
 function accountsEnabled(){ return !!(SUPABASE_URL && SUPABASE_KEY); }
@@ -1029,51 +1043,57 @@ function cloudSchedule(){
   clearTimeout(syncTimer);
   syncTimer = setTimeout(syncNow, SYNC_DELAY_MS);
 }
-async function syncNow(){
-  if(!user || !sb) return false;
+function syncNow(){
+  if(!user || !sb) return Promise.resolve(false);
   clearTimeout(syncTimer);
-  if(syncing){ syncAgain = true; return false; }
-  syncing = true;
+  if(!syncTask) syncTask = syncProgress(user.id).finally(()=>{ syncTask = null; });
+  return syncTask;
+}
+async function syncProgress(uid){
   try{
-    // 1. A tiny request first: has another device saved since we last synced?
-    const head = await sb.from("progress").select("updated_at").eq("user_id", user.id).maybeSingle();
-    if(head.error) throw head.error;
-    const remoteStamp = head.data && head.data.updated_at ? Date.parse(head.data.updated_at) : 0;
-    const remoteChanged = !cloudStamp || remoteStamp!==cloudStamp;
-    if(!remoteChanged && !localDirty){ lastSyncOk = true; setBar("saved"); flushReports(); flushAwards(); return true; }
-    // 2. Only download the full copy when it changed elsewhere.
-    let remote = null;
-    if(remoteChanged && remoteStamp){
-      const res = await sb.from("progress").select("data").eq("user_id", user.id).maybeSingle();
-      if(res.error) throw res.error;
-      remote = res.data && res.data.data ? res.data.data : {};
+    for(let conflicts = 0; conflicts < 3;){
+      const head = await sb.from("progress").select("updated_at").eq("user_id", uid).maybeSingle();
+      if(head.error) throw head.error;
+      let remoteStamp = head.data?.updated_at || null;
+      let remote = null;
+      if(head.data && remoteStamp!==cloudStamp){
+        const res = await sb.from("progress").select("data,updated_at").eq("user_id", uid).maybeSingle();
+        if(res.error) throw res.error;
+        remote = res.data?.data || null;
+        remoteStamp = res.data?.updated_at || null;
+      }
+      const before = localBlob();
+      const merged = remote ? mergeBlobs(before, remote) : before;
+      if(!sameData(merged, before)){ writeLocal(merged); refreshApp(); }
+      if(localDirty || (remote && !sameData(merged, remote)) || !remoteStamp){
+        const stamp = new Date(Math.max(Date.now(), (Date.parse(remoteStamp)||0) + 1)).toISOString();
+        const data = { data:forCloud(merged), updated_at:stamp };
+        localDirty = false;
+        // Only replace the row we read. Another device may have saved while we merged.
+        const save = remoteStamp
+          ? await sb.from("progress").update(data).eq("user_id", uid).eq("updated_at", remoteStamp).select("updated_at").maybeSingle()
+          : await sb.from("progress").insert({ user_id:uid, ...data }).select("updated_at").single();
+        if((!save.error && !save.data) || save.error?.code==="23505"){
+          localDirty = true;
+          conflicts++;
+          continue;
+        }
+        if(save.error) throw save.error;
+        cloudStamp = save.data.updated_at;
+      }else cloudStamp = remoteStamp;
+      if(localDirty) continue;
+      setBar("saved");
+      flushReports();
+      flushAwards();
+      return true;
     }
-    const before = localBlob();
-    const merged = remote ? mergeBlobs(before, remote) : before;
-    const changed = !sameData(merged, before);
-    if(changed) writeLocal(merged);
-    // 3. Only upload when something is actually different from the cloud copy.
-    if(localDirty || (remote && !sameData(merged, remote)) || !remoteStamp){
-      localDirty = false;
-      const stamp = new Date().toISOString();
-      const up = await sb.from("progress").upsert({ user_id:user.id, data:forCloud(merged), updated_at:stamp });
-      if(up.error){ localDirty = true; throw up.error; }
-      cloudStamp = Date.parse(stamp);
-    }else cloudStamp = remoteStamp;
-    lastSyncOk = true;
-    setBar("saved");
-    flushReports();
-    flushAwards();
-    if(changed) refreshApp();
+    throw new Error("Progress changed repeatedly on another device");
   }catch(e){
-    lastSyncOk = false;
+    localDirty = true;
     setBar(navigator.onLine===false ? "offline" : "error");
     console.error("Sync failed:", e);
-  }finally{
-    syncing = false;
-    if(syncAgain){ syncAgain = false; syncNow(); }
+    return false;
   }
-  return lastSyncOk;
 }
 function refreshApp(){
   state.progress = loadProgress();
@@ -1445,7 +1465,14 @@ async function logOut(){
     const ok = await syncNow();
     if(!ok && !confirm("Your latest progress hasn't reached your account yet (you may be offline). Log out anyway and lose it?")) return;
   }
-  try{ await sb.auth.signOut(); }catch(e){}
+  try{
+    const { error } = await sb.auth.signOut();
+    if(error) throw error;
+  }catch(e){
+    setBar("error");
+    alert("You’re still logged in. Check your connection and try logging out again.");
+    return;
+  }
   clearLocalData();
   localStorage.removeItem(GUEST_KEY);
   location.reload();
@@ -1466,21 +1493,21 @@ function initAccounts(){
   const hash = location.hash + location.search;
   const recovery = /type=recovery/.test(hash);
   const linkError = (hash.match(/error_description=([^&]+)/)||[])[1];
-  const guest = localStorage.getItem(GUEST_KEY)==="1";
   if(recovery){ document.getElementById("app").style.display = "none"; setBar("loading"); }
   let inRecovery = recovery;
   sb.auth.onAuthStateChange((event, session)=>{
     if(event==="PASSWORD_RECOVERY"){ inRecovery = true; setTimeout(()=>showAuth("newpass"), 0); }
   });
-  sb.auth.getSession().then(({ data })=>{
+  sb.auth.getSession().then(({ data, error })=>{
     const s = data && data.session;
     if(linkError){
       cleanUrl();
       return showAuth(recovery ? "forgot" : "login", "That link has expired or was already used. " + (recovery ? "Send a new reset link." : "Log in, or request a new link."));
     }
     if(inRecovery){ if(s) return showAuth("newpass"); return showAuth("forgot", "That reset link has expired. Send a new one."); }
+    if(error) throw error;
     cleanUrl();
-    if(s) afterLogin(s.user, false);
+    if(s) return afterLogin(s.user, false);
     else { document.getElementById("app").style.display = ""; setBar("guest"); }
   }).catch(()=>{ document.getElementById("app").style.display = ""; setBar("unavailable"); });
   window.addEventListener("online", ()=>{ if(user) syncNow(); });
@@ -1838,23 +1865,18 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "39";
+const QUESTIONS_VERSION = "41";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
 function loadSubject(sid){
   if(SUBJECT_BANKS[sid]) return Promise.resolve(SUBJECT_BANKS[sid]);
   if(bankLoads[sid]) return bankLoads[sid];
-  const urls = [
-    `questions/${sid}.json?v=${QUESTIONS_VERSION}`,
-    `${sid}.json?v=${QUESTIONS_VERSION}`
-  ];
-  const tryUrl = i=>fetch(urls[i], {cache:"no-store"}).then(r=>{
+  const path = `questions/${sid}.json`;
+  bankLoads[sid] = fetch(`${path}?v=${QUESTIONS_VERSION}`, {cache:"no-store"}).then(r=>{
     if(r.ok) return r.json();
-    if(i+1<urls.length) return tryUrl(i+1);
-    throw new Error("HTTP " + r.status + " tried " + urls.map(u=>u.split("?")[0]).join(", "));
-  });
-  bankLoads[sid] = tryUrl(0)
+    throw new Error(`HTTP ${r.status} loading ${path}`);
+  })
     .then(data=>{
       const topics = Array.isArray(data) ? data : (data.topics || []);
       if(!Array.isArray(topics)) throw new Error("Invalid question bank format");
@@ -1991,7 +2013,7 @@ async function rpc(fn, args){
 }
 function socialErr(e){
   const t = String(e && e.message || e || "");
-  if(/function .* does not exist|could not find the function/i.test(t)) return "Friends and groups aren't set up on the server yet. Run social-and-coins-setup.sql in Supabase.";
+  if(/function .* does not exist|could not find the function/i.test(t)) return "This account feature is unavailable right now.";
   if(/failed to fetch|network/i.test(t)) return "Couldn't connect. Check your internet connection.";
   return t.replace(/^.*?exception:\s*/i, "") || "Something went wrong. Try again.";
 }
@@ -2068,20 +2090,23 @@ function renderFriendsPage(){
 
 // ---------- a single group ----------
 function openGroup(id){
-  const g = social.groups.find(x=>x.id===id); if(!g) return;
+  const g = social.groups.find(x=>String(x.id)===String(id)); if(!g) return;
   social.group = g; social.gtab = "leaderboard"; social.members = []; social.shares = []; social.board = [];
   state.screen = "group"; render(); window.scrollTo(0,0);
   loadGroupTab();
-  rpc("group_member_list", { p_group:id }).then(m=>{ social.members = m||[]; if(state.screen==="group" && social.gtab==="members") render(); }).catch(()=>{});
 }
 async function loadGroupTab(){
   const g = social.group; if(!g) return;
+  const tab = social.gtab;
+  const requests = {leaderboard:["group_leaderboard","board"], shared:["get_shares","shares"], members:["group_member_list","members"]};
+  const [fn, field] = requests[tab];
+  const current = ()=>social.group===g && social.gtab===tab;
   try{
-    if(social.gtab==="leaderboard"){ social.board = await rpc("group_leaderboard", { p_group:g.id }) || []; }
-    else if(social.gtab==="shared"){ social.shares = await rpc("get_shares", { p_group:g.id }) || []; }
-    else if(social.gtab==="members"){ social.members = await rpc("group_member_list", { p_group:g.id }) || []; if(!social.loaded) await loadSocial(); }
+    const data = await rpc(fn, { p_group:g.id });
+    if(!current()) return;
+    social[field] = data || [];
     social.error = "";
-  }catch(e){ social.error = socialErr(e); }
+  }catch(e){ if(!current()) return; social.error = socialErr(e); }
   if(state.screen==="group") render();
 }
 function fmtWhen(ts){
@@ -2115,11 +2140,13 @@ function importCustom(items){
 }
 async function shareDeck(){
   const sel = document.getElementById("shareDeckSelect"); if(!sel || !sel.value) return;
-  const d = loadDecks().find(x=>x.id===sel.value); if(!d) return;
-  const idx = customQuestionIndex();
-  const payload = { name:d.name, questionIds:d.questionIds.slice(0,500), custom:d.questionIds.filter(id=>idx[id]).map(id=>idx[id]) };
-  try{ await rpc("share_to_group", { p_group:social.group.id, p_kind:"deck", p_title:d.name, p_payload:payload }); socialToast("Deck shared."); social.gtab = "shared"; loadGroupTab(); }
-  catch(e){ socialToast(/pg_column_size|check constraint/i.test(e.message||"") ? "That deck is too big to share (its pictures take up too much space)." : socialErr(e)); }
+  const d = loadDecks().find(x=>x.id===sel.value), group = social.group;
+  if(!d || !group) return;
+  try{
+    if(!await postDeck(d, "group", group.id, document.getElementById("shareDeckBtn"))) return;
+    socialToast("Deck shared.");
+    if(state.screen==="group" && social.group===group && social.gtab==="shared") loadGroupTab();
+  }catch(e){ socialToast(deckShareError(e)); }
 }
 function snipPlain(s, n){ const t = String(s||"").replace(/\$+/g,"").replace(/\s+/g," ").trim(); return t.length>n ? t.slice(0,n)+"…" : (t||"Question"); }
 async function deleteShare(id){
@@ -2140,7 +2167,7 @@ function renderGroupPage(){
       <div class="lb-num"><strong>${r.week_coins}</strong><span>this week</span></div><div class="lb-num"><strong>${r.total_coins}</strong><span>all time</span></div></div>`).join("");
     body = `<div class="card"><div class="sub" style="margin:0 0 8px;">Coins earned from practice. Ranked by the last 7 days.</div>${rows || `<div class="sub">Loading…</div>`}</div>`;
   }else if(social.gtab==="shared"){
-    const decks = loadDecks(), mine = Object.entries(customQuestionIndex());
+    const decks = loadDecks().filter(d=>d.questionIds.length);
     const list = social.shares.map(sh=>{
       const canDel = user && (sh.user_id===user.id || g.role==="owner");
       const count = sh.kind==="deck" ? ((sh.payload && sh.payload.questionIds || []).length) : 1;
@@ -2210,11 +2237,14 @@ function attachSocialHandlers(){
   document.querySelectorAll("[data-group-tab]").forEach(b=>{ b.onclick = ()=>{ social.gtab = b.dataset.groupTab; social.error = ""; render(); loadGroupTab(); }; });
   const sd = document.getElementById("shareDeckBtn"); if(sd) sd.onclick = shareDeck;
   document.querySelectorAll("[data-share-save]").forEach(b=>{ b.onclick = ()=>{
-    const sh = social.shares.find(x=>x.id===Number(b.dataset.shareSave)); if(!sh) return;
+    const sh = social.shares.find(x=>String(x.id)===b.dataset.shareSave); if(!sh) return;
     openSharedItem({ item_key: user && sh.user_id===user.id ? null : "g"+sh.id, source: user && sh.user_id===user.id ? "sent" : "group",
       from_user:sh.username, group_name:social.group.name, kind:sh.kind, title:sh.title, payload:sh.payload, created_at:sh.created_at }, "group");
   }; });
-  document.querySelectorAll("[data-share-del]").forEach(b=>{ b.onclick = ()=>deleteShare(Number(b.dataset.shareDel)); });
+  document.querySelectorAll("[data-share-del]").forEach(b=>{ b.onclick = ()=>{
+    const sh = social.shares.find(x=>String(x.id)===b.dataset.shareDel);
+    if(sh) deleteShare(sh.id);
+  }; });
   document.querySelectorAll("[data-group-invite]").forEach(b=>{ b.onclick = async ()=>{
     b.disabled = true;
     try{ await rpc("invite_to_group", { p_group:social.group.id, p_user:b.dataset.groupInvite }); socialToast("Invite sent."); }
@@ -2256,7 +2286,7 @@ async function loadInbox(){
   try{
     inbox.items = await rpc("inbox_items") || [];
     inbox.error = "";
-  }catch(e){ inbox.error = socialErr(e).replace("social-and-coins-setup.sql", "inbox-setup.sql"); }
+  }catch(e){ inbox.error = socialErr(e); }
   inbox.loaded = true;
   if(["inbox"].includes(state.screen)) render(); else updateTabBar();
 }
@@ -2355,10 +2385,13 @@ function renderSharedItem(){
       <div class="card"><h2 style="font-size:1rem;">What's in it</h2>${list || `<div class="sub" style="margin:0;">This deck is empty.</div>`}</div>`;
   }
   const q = p.question || {};
+  const image = safeImage(q.diagram?.image);
   return `<div class="toprow"><h2>Shared question</h2>${back}</div>
     <div class="card">
       <div class="qlist-topic" style="margin-bottom:8px;">${src} · ${esc(p.topic||"")} · ${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}${reportLink}</div>
       <div class="qprompt">${fmtPrompt(q.prompt||"")}</div>
+      ${tableHtml(q, "display")}
+      ${image ? figureHtml({diagram:{image, alt:q.diagram.alt, caption:q.diagram.caption}}) : ""}
       <div class="btn-row">
         <button class="btn-primary" id="sharedSaveBtn">Save to my questions</button>
         <button class="btn-ghost" id="sharedPractiseBtn">Save and try it</button>
@@ -2605,16 +2638,36 @@ document.addEventListener("click", (e)=>{
 // ======================= SHARING DECKS =======================
 // The only social features are sharing decks (with friends or groups) and group leaderboards.
 // There is no chat: nothing typed by one user is sent to another except deck and question content.
-const shareUI = { deckId:null, sent:{} };
+const shareUI = { deckId:null, sent:new Set(), pending:new Set() };
 function openShareDeck(deckId){
   const decks = loadDecks();
-  shareUI.deckId = deckId || (decks[0] && decks[0].id) || null; shareUI.sent = {};
+  shareUI.deckId = deckId || (decks[0] && decks[0].id) || null; shareUI.sent.clear();
   state.backTo = state.screen; state.screen = "shareDeck"; render(); window.scrollTo(0,0);
   loadSocial();
 }
 function deckPayload(d){
+  if(d.questionIds.length>500) throw new Error("You can share up to 500 questions in one deck.");
   const idx = customQuestionIndex();
-  return { name:d.name, questionIds:d.questionIds.slice(0,500), custom:d.questionIds.filter(id=>idx[id]).map(id=>idx[id]) };
+  return { name:d.name, questionIds:d.questionIds, custom:d.questionIds.filter(id=>Object.hasOwn(idx,id)).map(id=>idx[id]) };
+}
+function deckShareKey(deck, kind, recipient){ return JSON.stringify([deck, kind, recipient]); }
+function deckShareError(e){
+  return /pg_column_size|check constraint/i.test(e.message||"") ? "That deck is too big to share. Try fewer questions or smaller pictures." : socialErr(e);
+}
+async function postDeck(deck, kind, recipient, button){
+  const key = deckShareKey(deck.id, kind, recipient);
+  if(shareUI.pending.has(key)) return false;
+  shareUI.pending.add(key);
+  if(button) button.disabled = true;
+  try{
+    const args = { p_kind:"deck", p_title:deck.name, p_payload:deckPayload(deck) };
+    if(kind==="friend") await rpc("share_to_friend", { ...args, p_to:recipient });
+    else await rpc("share_to_group", { ...args, p_group:recipient });
+    return true;
+  }finally{
+    shareUI.pending.delete(key);
+    if(button) button.disabled = false;
+  }
 }
 function renderShareDeck(){
   const head = `<div class="toprow"><h2>Share a deck</h2><button class="link-btn" id="shareBackBtn">Back</button></div>`;
@@ -2623,32 +2676,32 @@ function renderShareDeck(){
   if(!decks.length) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">You don't have any decks with questions in yet. Make one on the Decks page, then share it here.</div><button class="btn-ghost" id="goDecksBtn">Go to Decks</button></div>`;
   if(!decks.some(d=>d.id===shareUI.deckId)) shareUI.deckId = decks[0].id;
   const friends = social.friends.filter(f=>f.status==="friend");
-  const row = (key, name, sub, attr)=>`<div class="qlist-row"><div><div class="social-name">${name}</div>${sub ? `<div class="qlist-topic">${sub}</div>` : ""}</div>
-    <div class="qlist-actions">${shareUI.sent[key] ? `<span class="pill">Sent ✓</span>` : `<button class="icon-btn accent" ${attr}>Send</button>`}</div></div>`;
+  const row = (kind, id, name, sub)=>{
+    const key = deckShareKey(shareUI.deckId, kind, id);
+    return `<div class="qlist-row"><div><div class="social-name">${name}</div>${sub ? `<div class="qlist-topic">${sub}</div>` : ""}</div>
+      <div class="qlist-actions">${shareUI.sent.has(key) ? `<span class="pill">Sent ✓</span>` : `<button class="icon-btn accent" data-send-${kind}="${esc(id)}" ${shareUI.pending.has(key)?"disabled":""}>Send</button>`}</div></div>`;
+  };
   return `${head}
+    ${social.error ? `<div class="auth-msg err">${esc(social.error)}</div>` : ""}
     <div class="card">
       <label class="field" for="shareDeckPick" style="margin-top:0;">Deck</label>
       <select id="shareDeckPick">${decks.map(d=>`<option value="${esc(d.id)}" ${d.id===shareUI.deckId?"selected":""}>${esc(d.name)} (${d.questionIds.length} question${d.questionIds.length===1?"":"s"})</option>`).join("")}</select>
       <div class="sub" style="margin:4px 0 0;">They'll find it in their Shared tab and can save a copy. Any questions you wrote yourself go with it.</div>
     </div>
     <div class="card"><h2 style="font-size:1rem;">Send to a friend</h2>
-      ${!social.loaded ? `<div class="sub" style="margin:0;">Loading…</div>` : friends.length ? friends.map(f=>row("f"+f.user_id, "@"+esc(f.username||""), "", `data-send-friend="${esc(f.user_id)}"`)).join("") : `<div class="sub" style="margin:0 0 10px;">No friends yet.</div><button class="btn-ghost" id="goFriendsBtn">Find friends</button>`}
+      ${!social.loaded ? `<div class="sub" style="margin:0;">Loading…</div>` : friends.length ? friends.map(f=>row("friend", f.user_id, "@"+esc(f.username||""), "")).join("") : `<div class="sub" style="margin:0 0 10px;">No friends yet.</div><button class="btn-ghost" id="goFriendsBtn">Find friends</button>`}
     </div>
     <div class="card"><h2 style="font-size:1rem;">Share with a group</h2>
-      ${!social.loaded ? `<div class="sub" style="margin:0;">Loading…</div>` : social.groups.length ? social.groups.map(g=>row("g"+g.id, esc(g.name), `${g.members} member${g.members===1?"":"s"}`, `data-send-group="${esc(g.id)}"`)).join("") : `<div class="sub" style="margin:0;">You're not in any groups yet.</div>`}
+      ${!social.loaded ? `<div class="sub" style="margin:0;">Loading…</div>` : social.groups.length ? social.groups.map(g=>row("group", g.id, esc(g.name), `${g.members} member${g.members===1?"":"s"}`)).join("") : `<div class="sub" style="margin:0;">You're not in any groups yet.</div>`}
     </div>`;
 }
 async function sendDeck(kind, id, btn){
   const d = loadDecks().find(x=>x.id===shareUI.deckId); if(!d) return;
-  btn.disabled = true;
   try{
-    if(kind==="friend") await rpc("share_to_friend", { p_to:id, p_kind:"deck", p_title:d.name, p_payload:deckPayload(d) });
-    else await rpc("share_to_group", { p_group:id, p_kind:"deck", p_title:d.name, p_payload:deckPayload(d) });
-    shareUI.sent[(kind==="friend"?"f":"g")+id] = true; render();
-  }catch(e){
-    btn.disabled = false;
-    socialToast(/pg_column_size|check constraint/i.test(e.message||"") ? "That deck is too big to share (its pictures take up too much space)." : socialErr(e));
-  }
+    if(!await postDeck(d, kind, id, btn)) return;
+    shareUI.sent.add(deckShareKey(d.id, kind, id));
+    if(state.screen==="shareDeck") render();
+  }catch(e){ socialToast(deckShareError(e)); }
 }
 function attachShareDeckHandlers(){
   if(state.screen!=="shareDeck") return;
@@ -2657,7 +2710,7 @@ function attachShareDeckHandlers(){
   const lb = document.getElementById("shopLoginBtn"); if(lb) lb.onclick = ()=>showAuth("login");
   const gd = document.getElementById("goDecksBtn"); if(gd) gd.onclick = ()=>goTab("decks");
   const gf = document.getElementById("goFriendsBtn"); if(gf) gf.onclick = ()=>goTab("friends");
-  const pick = document.getElementById("shareDeckPick"); if(pick) pick.onchange = ()=>{ shareUI.deckId = pick.value; shareUI.sent = {}; render(); };
+  const pick = document.getElementById("shareDeckPick"); if(pick) pick.onchange = ()=>{ shareUI.deckId = pick.value; render(); };
   document.querySelectorAll("[data-send-friend]").forEach(b=>{ b.onclick = ()=>sendDeck("friend", b.dataset.sendFriend, b); });
   document.querySelectorAll("[data-send-group]").forEach(b=>{ b.onclick = ()=>sendDeck("group", b.dataset.sendGroup, b); });
 }
@@ -3059,8 +3112,8 @@ function attachAnswerHandlers(){
 // Builds a printable exam-style paper from the chosen topics, up to a target number of marks,
 // plus a separate mark scheme with fully worked solutions. "Save as PDF" uses the browser's
 // print dialog (choose "Save as PDF" / "Save to Files"), so maths and diagrams stay sharp.
-// Mark-scheme marks come from tags at the end of solution lines, e.g. "... = £95 [A1]" or "[M1 M1 A1]".
-const MARK_TAG = /\s*\[((?:[MABPCE]\d\s*)+)\]\s*$/;
+// Mark-scheme tags may appear inline, together in one bracket, or in consecutive brackets.
+const MARK_TAG = /[ \t]*\[((?:[MABPCE]\d+\s*)+)\]/g;
 const MARK_INFO = { M:"Method mark", A:"Accuracy mark (depends on the method mark before it)", B:"Independent mark", P:"Process mark", C:"Communication mark", E:"Explanation mark" };
 const paper = { topics:null, marks:40, doc:null, view:"paper", error:"", extraPages:(()=>{ try{ return localStorage.getItem("paperExtraPages")!=="0"; }catch(e){ return true; } })() };
 function setExtraPages(on){ paper.extraPages = !!on; try{ localStorage.setItem("paperExtraPages", on ? "1" : "0"); }catch(e){} }
@@ -3070,8 +3123,12 @@ function extraPagesToggleHtml(){
 
 function solutionLines(text){
   return String(text||"").split("\n").map(line=>{
-    const m = line.match(MARK_TAG);
-    return { text: m ? line.replace(MARK_TAG,"") : line, marks: m ? m[1].trim().split(/\s+/) : [] };
+    const marks = [];
+    const text = line.replace(MARK_TAG, (_, tags)=>{
+      marks.push(...tags.match(/[MABPCE]\d+/g));
+      return "";
+    });
+    return { text, marks };
   });
 }
 function markBadges(list){ return list.length ? `<span class="mk-wrap">${list.map(k=>`<span class="mk mk-${k[0]}" title="${esc(MARK_INFO[k[0]]||"Mark")}">${esc(k)}</span>`).join("")}</span>` : ""; }
@@ -3081,9 +3138,14 @@ function solutionHtml(text){
     : `<div class="sol-line"><span class="sol-text">${esc(l.text)}</span>${markBadges(l.marks)}</div>`).join("");
 }
 function hasMarkTags(q){ return solutionLines(q.solution).some(l=>l.marks.length); }
-function questionFamily(q){ return q.inspiredBy ? "i:" + q.inspiredBy : "d:" + String(q.id).replace(/[a-z]$/,""); }
+function questionFamily(q){
+  // Numbered GCSE science additions have independent prompts even when their
+  // source label is shared with a topic or a set of variants.
+  if(/^gcse-(?:cb|cc|cp|bio|chem|phys)-aqa-.*-[mn]\d+(?:-f)?$/.test(q.id)) return "d:" + q.id;
+  return q.inspiredBy ? "i:" + q.inspiredBy : "d:" + String(q.id).replace(/[a-z]$/,"");
+}
 
-// A-Level papers come from one area only (Pure, Statistics or Mechanics), chosen in a dropdown.
+// Science and Computer Science use exam paper categories; A-Level Maths uses areas such as Pure.
 function paperCategories(){ return [...new Set(getAllTopics().filter(t=>t.questions.length>0).map(t=>t.category||"General"))]; }
 function paperCategory(){
   if(isGcseMaths()) return null;
@@ -3107,8 +3169,8 @@ function renderPaperSetup(){
   const folders = {};
   topics.forEach(t=>{ (folders[t.category] = folders[t.category] || []).push(t); });
   // A paper uses at most one version of each original question, so count the best mark total per original.
-  const fam = {}; paperPool().forEach(q=>{ const f = questionFamily(q); fam[f] = Math.max(fam[f]||0, q.marks||1); });
-  const avail = Object.values(fam).reduce((n,m)=>n+m, 0);
+  const families = groupPaperFamilies(paperPool());
+  const avail = [...families.values()].reduce((n, variants)=>n + Math.max(...variants.keys()), 0);
   const chk = t=>{
     const pool = t.questions.filter(q=>calcAllows(q) && !getQState(q.id).suspended);
     return `<label class="chk paper-topic"><input type="checkbox" data-paper-topic="${esc(t.topic)}" ${paper.topics.includes(t.topic)?"checked":""}> <span>${esc(t.topic)} <span class="paper-count">${pool.length} q · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks</span></span></label>`;
@@ -3136,11 +3198,43 @@ function renderPaperSetup(){
 function paperPool(){
   const chosen = new Set(paper.topics||[]);
   const out = [];
+  const prompts = new Set();
   paperTopics().filter(t=>chosen.has(t.topic)).forEach(t=>t.questions.forEach(q=>{
     if(!calcAllows(q) || getQState(q.id).suspended) return;
+    const prompt = JSON.stringify([q.prompt.trim(), q.table, q.diagram]);
+    if(prompts.has(prompt)) return;
+    prompts.add(prompt);
     out.push({...q, topic:t.topic});
   }));
   return out;
+}
+function groupPaperFamilies(pool){
+  const families = new Map();
+  for(const q of pool){
+    const family = questionFamily(q), marks = q.marks || 1;
+    if(!families.has(family)) families.set(family, new Map());
+    const variants = families.get(family);
+    if(!variants.has(marks)) variants.set(marks, q);
+  }
+  return families;
+}
+function closestPaper(pool, target){
+  // Keep one way to make each total. Read from the previous family so that
+  // variants of the current question can never be combined.
+  let totals = Array(target + 1).fill(null);
+  totals[0] = [];
+  for(const variants of groupPaperFamilies(pool).values()){
+    const next = totals.slice();
+    for(const [marks, q] of variants){
+      for(let n = marks; n <= target; n++){
+        if(!next[n] && totals[n - marks]) next[n] = [...totals[n - marks], q];
+      }
+    }
+    totals = next;
+    if(totals[target]) return totals[target];
+  }
+  while(!totals[totals.length - 1]) totals.pop();
+  return totals[totals.length - 1];
 }
 // Picks questions to reach the target marks, spreading across topics and never using two
 // versions of the same original question.
@@ -3151,20 +3245,30 @@ function buildPaper(){
   const byTopic = {};
   pool.forEach(q=>{ (byTopic[q.topic] = byTopic[q.topic] || []).push(q); });
   const topicOrder = shuffleArr(Object.keys(byTopic));
-  const chosen = [], usedFam = new Set(), usedId = new Set();
+  let chosen = [];
+  const usedFam = new Set();
   let total = 0, progress = true;
-  const fits = q=>!usedId.has(q.id) && !usedFam.has(questionFamily(q)) && total + (q.marks||1) <= target;
-  const take = q=>{ chosen.push(q); usedId.add(q.id); usedFam.add(questionFamily(q)); total += q.marks||1; };
+  const fits = q=>!usedFam.has(questionFamily(q)) && total + (q.marks||1) <= target;
   while(progress && total < target){           // one question per topic per round
     progress = false;
     for(const t of topicOrder){
       const q = byTopic[t].find(fits);
-      if(q){ take(q); progress = true; if(total>=target) break; }
+      if(q){
+        chosen.push(q);
+        usedFam.add(questionFamily(q));
+        total += q.marks || 1;
+        progress = true;
+        if(total>=target) break;
+      }
     }
   }
-  pool.filter(fits).sort((a,b)=>(b.marks||1)-(a.marks||1)).forEach(q=>{ if(fits(q)) take(q); });   // top up
+  if(total < target){
+    const closest = closestPaper(pool, target);
+    const closestTotal = closest.reduce((sum, q)=>sum + (q.marks || 1), 0);
+    if(closestTotal > total){ chosen = closest; total = closestTotal; }
+  }
   if(!chosen.length) return { error:`No questions fit in ${target} marks. Try a bigger total.` };
-  chosen.sort((a,b)=>(a.marks||1)-(b.marks||1) || (Math.random()-0.5));      // shorter questions first, like an exam
+  chosen.sort((a,b)=>(a.marks||1)-(b.marks||1));      // shorter questions first, like an exam
   const calcSet = new Set(chosen.filter(q=>typeof q.calculator==="boolean").map(q=>q.calculator));
   return { subject:currentSubject(), category:paperCategory(), questions:chosen, total, target, created:Date.now(),
            code:Math.random().toString(36).slice(2,8).toUpperCase(),
@@ -3253,7 +3357,7 @@ function renderPaperView(){
       <div class="sub" style="margin:0 0 10px;">${doc.questions.length} questions · ${doc.total} marks${short ? ` (the closest to ${doc.target} these topics allow)` : ""}. To make a PDF, press Save and choose <strong>Save as PDF</strong> (on a phone: Print, then Share → Save to Files).</div>
       <div class="auth-tabs"><button type="button" data-paper-view="paper" class="${paper.view==="paper"?"on":""}">Question paper</button><button type="button" data-paper-view="ms" class="${paper.view==="ms"?"on":""}">Mark scheme</button></div>
       <div class="btn-row" style="margin-top:0;">
-        <button class="btn-primary" id="paperPrintBtn">Save ${paper.view==="ms" ? "mark scheme" : "paper"} as PDF</button>
+        <button class="btn-primary" id="paperPrintBtn" disabled>Save ${paper.view==="ms" ? "mark scheme" : "paper"} as PDF</button>
         <button class="btn-ghost" id="paperNewBtn">New questions</button>
       </div>
       ${!isGcse(doc.subject) && paper.view==="paper" ? extraPagesToggleHtml() : ""}
@@ -3262,11 +3366,7 @@ function renderPaperView(){
     <div class="paper-pages">${paper.view==="ms" ? msDocHtml(doc) : paperDocHtml(doc)}</div>`;
 }
 function printPaper(){
-  document.body.classList.add("printing-paper");
-  const done = ()=>{ document.body.classList.remove("printing-paper"); window.removeEventListener("afterprint", done); };
-  window.addEventListener("afterprint", done);
-  const go = ()=>{ window.print(); setTimeout(done, 1500); };
-  if(window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([document.getElementById("app")]).then(go, go); else go();
+  window.print();
 }
 function attachPaperHandlers(){
   if(state.screen==="paperSetup"){
@@ -3394,7 +3494,7 @@ function bankLoadingHtml(sid){
   const msg = err==="file"
     ? "The questions can't load when the page is opened straight from a file on your computer. Open the site from its web address instead."
     : err==="missing"
-    ? `These questions aren't available right now. I tried both <strong>questions/${esc(sid)}.json</strong> and <strong>${esc(sid)}.json</strong>. Make sure one of those exact filenames is in the published GitHub Pages branch.`
+    ? `These questions aren't available right now. Make sure <strong>questions/${esc(sid)}.json</strong> is in the published GitHub Pages branch.`
     : `Couldn't load the questions. ${bankErrors[sid+"_detail"] ? `<br><small>${esc(bankErrors[sid+"_detail"])}</small>` : "Check your internet connection and try again."}`;
   return `${back}<div class="card" style="margin-top:12px;"><div class="auth-msg err" style="margin-top:0;">${msg}</div><button class="btn-primary" id="bankRetryBtn">Try again</button></div>`;
 }
@@ -3769,12 +3869,32 @@ function deckAssignFieldHtml(ef){
   if(decks.length===0) return `<div class="sub">No decks yet — create one from the Decks page, then come back here to add this question to it.</div>`;
   return decks.map(d=>`<label class="chk" style="margin-bottom:4px;"><input type="checkbox" data-deck-assign="${esc(d.id)}" ${ef && d.questionIds.includes(ef.id) ? "checked":""}> <span>${esc(d.name)} (${d.questionIds.length})</span></label>`).join("");
 }
+let mathQueue = Promise.resolve();
+let mathRevision = 0;
 function typesetMath(){
-  const mj = window.MathJax;
-  if(mj && mj.typesetPromise){
-    try{ if(mj.typesetClear) mj.typesetClear(); mj.typesetPromise([document.getElementById("app")]).catch(()=>{}); }catch(e){}
-  }
+  const revision = ++mathRevision;
+  const app = document.getElementById("app"), print = document.getElementById("paperPrintBtn");
+  const note = document.getElementById("mjNote");
+  const hasMath = app.textContent.includes("$");
+  if(!hasMath){ note.hidden = true; if(print) print.disabled = false; return; }
+  let failed = true;
+  const unlock = ()=>{
+    if(revision!==mathRevision) return;
+    note.hidden = !failed;
+    if(print) print.disabled = false;
+  };
+  const fallback = setTimeout(unlock, 8000);
+  mathQueue = mathQueue.then(async ()=>{
+    try{
+      if(await mathReady && revision===mathRevision){
+        await window.MathJax.typesetPromise([app]);
+        failed = false;
+      }
+    }catch(e){ console.warn("Equation rendering failed:", e); }
+    finally{ clearTimeout(fallback); unlock(); }
+  });
 }
+function clearTypesetMath(node){ window.MathJax?.typesetClear?.([node]); }
 
 function themeSwitchHtml(){
   return `<label class="theme-switch"><span class="track"><input type="checkbox" id="themeSwitch" ${isDarkActive()?"checked":""}><span class="slider"></span></span>Dark</label>`;
@@ -4054,7 +4174,9 @@ function render(){
   else if(state.screen === "paperView") html = renderPaperView();
   html += footerHtml();
   html += renderToast();
+  clearTypesetMath(app);
   app.innerHTML = html;
+  document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
   attachHandlers();
   attachAdminHandlers();
   attachShopHandlers();
@@ -4237,7 +4359,7 @@ function browseListHtml(){
 
 function refreshBrowseList(){
   const el = document.getElementById("browseList");
-  if(el){ el.innerHTML = browseListHtml(); typesetMath(); }
+  if(el){ clearTypesetMath(el); el.innerHTML = browseListHtml(); typesetMath(); }
 }
 
 function renderBrowse(){

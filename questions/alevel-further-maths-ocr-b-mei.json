@@ -1315,7 +1315,7 @@
             "Both regression lines pass through $(\\bar{x}, \\bar{y})$, so solve the two equations simultaneously.",
             "Use $r^2 = b_{yx} \\cdot b_{xy}$ and match the sign of $r$ to the common sign of the two regression gradients."
           ],
-          "solution": "(a) Substitute $y = 0.8x + 4.4$ into $x = 0.45y - 0.6$: $x = 0.45(0.8x + 4.4) - 0.6 = 0.36x + 1.98 - 0.6$. [M1]\n$0.64x = 1.38$? Let's check exact arithmetic cleanly! Wait: $1.98 - 0.6 = 1.38$, $1.38 / 0.64 = 2.15625$. Let's use clean integers below!",
+          "solution": "(a) The two regression lines meet at the mean point. Substitute $y = 0.8x + 4.4$ into $x = 0.45y - 0.6$ to get $x = 0.45(0.8x + 4.4) - 0.6 = 0.36x + 1.38$. [M1]\nTherefore $0.64x = 1.38$ and $\\bar{x} = 2.15625$. [A1]\nSubstitute back to get $\\bar{y} = 0.8(2.15625) + 4.4 = 6.125$. The mean point is $(2.15625, 6.125)$. [A1]\n(b) Multiply the regression gradients: $r^2 = 0.8 \\times 0.45 = 0.36$. [M1]\nBoth gradients are positive, so $r = +\\sqrt{0.36} = 0.6$. [A1]\nThe linear regression on $x$ explains $36\\%$ of the variation in $y$. [B1]",
           "year": "2024",
           "paper": "OCR MEI Y422/01"
         }

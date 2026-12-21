@@ -860,12 +860,12 @@
         {
           "id": "al-2023jun-p1-q02a",
           "marks": 6,
-          "prompt": "In this question you must show all stages of your working.\\n$$f(x)=2x^3+3x^2-8x+3a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\\n(a) show that $a(2a^2+3a-5)=0$. (2)\\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=3$. (4)",
+          "prompt": "In this question you must show all stages of your working.\n$$f(x)=2x^3+3x^2-8x+3a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\n(a) show that $a(2a^2+3a-5)=0$. (2)\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=3$. (4)",
           "hints": [
             "Use the factor theorem: if $(x-a)$ is a factor then $f(a)=0$.",
             "After finding $a$, substitute it into $f$ before solving the final equation."
           ],
-          "solution": "(a) Since $(x-a)$ is a factor, $f(a)=0$.\\n$2a^3+3a^2-8a+3a=0$ [M1]\\n$a(2a^2+3a-5)=0$ [A1]\\n\\n(b)(i) $2a^2+3a-5=(2a+5)(a-1)=0$. Since $a>0$, $a=1$. [B1]\\n(ii) $f(x)=3$ gives $2x^3+3x^2-8x=0$ [M1]\\n$x(2x^2+3x-8)=0$ [M1]\\n$x=0$ or $x=\\frac{-3\\pm\\sqrt{73}}4$. [A1]",
+          "solution": "(a) Since $(x-a)$ is a factor, $f(a)=0$.\n$2a^3+3a^2-8a+3a=0$ [M1]\n$a(2a^2+3a-5)=0$ [A1]\n\n(b)(i) $2a^2+3a-5=(2a+5)(a-1)=0$. Since $a>0$, $a=1$. [B1]\n(ii) $f(x)=3$ gives $2x^3+3x^2-8x=0$ [M1]\n$x(2x^2+3x-8)=0$ [M1]\n$x=0$ or $x=\\frac{-3\\pm\\sqrt{73}}4$. [A1]",
           "subtopic": "Factor theorem with a parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q2",
           "year": "",
@@ -874,12 +874,12 @@
         {
           "id": "al-2023jun-p1-q02b",
           "marks": 6,
-          "prompt": "In this question you must show all stages of your working.\\n$$f(x)=x^3-x^2-8x+6a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\\n(a) show that $a(a^2-a-2)=0$. (2)\\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=12$. (4)",
+          "prompt": "In this question you must show all stages of your working.\n$$f(x)=x^3-x^2-8x+6a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\n(a) show that $a(a^2-a-2)=0$. (2)\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=12$. (4)",
           "hints": [
             "Use the factor theorem: if $(x-a)$ is a factor then $f(a)=0$.",
             "After finding $a$, substitute it into $f$ before solving the final equation."
           ],
-          "solution": "(a) $f(a)=a^3-a^2-8a+6a=0$ [M1]\\n$a(a^2-a-2)=0$ [A1]\\n\\n(b)(i) $(a-2)(a+1)=0$ and $a>0$, so $a=2$. [B1]\\n(ii) With $a=2$, $f(x)=12$ gives $x^3-x^2-8x=0$ [M1]\\n$x(x^2-x-8)=0$ [M1]\\n$x=0$ or $x=\\frac{1\\pm\\sqrt{33}}2$. [A1]",
+          "solution": "(a) $f(a)=a^3-a^2-8a+6a=0$ [M1]\n$a(a^2-a-2)=0$ [A1]\n\n(b)(i) $(a-2)(a+1)=0$ and $a>0$, so $a=2$. [B1]\n(ii) With $a=2$, $f(x)=12$ gives $x^3-x^2-8x=0$ [M1]\n$x(x^2-x-8)=0$ [M1]\n$x=0$ or $x=\\frac{1\\pm\\sqrt{33}}2$. [A1]",
           "subtopic": "Factor theorem with a parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q2",
           "year": "",
@@ -888,12 +888,12 @@
         {
           "id": "al-2023jun-p1-q02c",
           "marks": 6,
-          "prompt": "In this question you must show all stages of your working.\\n$$f(x)=2x^3-x^2-21x+6a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\\n(a) show that $a(2a^2-a-15)=0$. (2)\\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=18$. (4)",
+          "prompt": "In this question you must show all stages of your working.\n$$f(x)=2x^3-x^2-21x+6a,\\qquad x\\in\\mathbb R$$ where $a$ is a positive constant. Given that $(x-a)$ is a factor of $f(x)$,\n(a) show that $a(2a^2-a-15)=0$. (2)\n(b) Hence (i) find $a$, (ii) use algebra to find the exact solutions of $f(x)=18$. (4)",
           "hints": [
             "Use the factor theorem: if $(x-a)$ is a factor then $f(a)=0$.",
             "After finding $a$, substitute it into $f$ before solving the final equation."
           ],
-          "solution": "(a) $f(a)=2a^3-a^2-21a+6a=0$ [M1]\\n$a(2a^2-a-15)=0$ [A1]\\n\\n(b)(i) $(2a+5)(a-3)=0$ and $a>0$, so $a=3$. [B1]\\n(ii) With $a=3$, $f(x)=18$ gives $2x^3-x^2-21x=0$ [M1]\\n$x(2x^2-x-21)=x(2x-7)(x+3)=0$ [M1]\\n$x=0,\\;\\frac72,\\;-3$. [A1]",
+          "solution": "(a) $f(a)=2a^3-a^2-21a+6a=0$ [M1]\n$a(2a^2-a-15)=0$ [A1]\n\n(b)(i) $(2a+5)(a-3)=0$ and $a>0$, so $a=3$. [B1]\n(ii) With $a=3$, $f(x)=18$ gives $2x^3-x^2-21x=0$ [M1]\n$x(2x^2-x-21)=x(2x-7)(x+3)=0$ [M1]\n$x=0,\\;\\frac72,\\;-3$. [A1]",
           "subtopic": "Factor theorem with a parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q2",
           "year": "",
@@ -6491,12 +6491,12 @@
         {
           "id": "al-2023jun-p1-q04a",
           "marks": 5,
-          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=x+\\frac14\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\\nThe point $P(0,2)$ lies on $C$.\\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
+          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=x+\\frac14\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\nThe point $P(0,2)$ lies on $C$.\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
           "hints": [
             "For small $x$, use $\\cos x\u0007pprox1-\frac{x^2}{2}$.",
             "A stationary point satisfies $f'(x)=0$. For the tangent, evaluate $f'(0)$."
           ],
-          "solution": "(a) At a stationary point, $f'(\\alpha)=0$. Using $\\cos\\alpha\\approx1-\\frac{\\alpha^2}{2}$,\\n$\\alpha+\\frac14\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\\n$\\alpha^2-8\\alpha-2=0$ [M1]\\n$\\alpha=4\\pm3\\sqrt2$. The small root is $\\alpha=4-3\\sqrt2=-0.243$ (3 d.p.). [A1]\\n(b) $f'(0)=\\frac14$, so $y-2=\\frac14(x-0)$. Hence $y=\\frac14x+2$. [M1 A1]",
+          "solution": "(a) At a stationary point, $f'(\\alpha)=0$. Using $\\cos\\alpha\\approx1-\\frac{\\alpha^2}{2}$,\n$\\alpha+\\frac14\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\n$\\alpha^2-8\\alpha-2=0$ [M1]\n$\\alpha=4\\pm3\\sqrt2$. The small root is $\\alpha=4-3\\sqrt2=-0.243$ (3 d.p.). [A1]\n(b) $f'(0)=\\frac14$, so $y-2=\\frac14(x-0)$. Hence $y=\\frac14x+2$. [M1 A1]",
           "subtopic": "Small-angle approximation and tangent gradients",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q4",
           "year": "",
@@ -6505,12 +6505,12 @@
         {
           "id": "al-2023jun-p1-q04b",
           "marks": 5,
-          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=2x+\\frac13\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\\nThe point $P(0,4)$ lies on $C$.\\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
+          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=2x+\\frac13\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\nThe point $P(0,4)$ lies on $C$.\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
           "hints": [
             "For small $x$, use $\\cos x\u0007pprox1-\frac{x^2}{2}$.",
             "A stationary point satisfies $f'(x)=0$. For the tangent, evaluate $f'(0)$."
           ],
-          "solution": "(a) $2\\alpha+\\frac13\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\\n$\\alpha^2-12\\alpha-2=0$ [M1]\\n$\\alpha=6\\pm\\sqrt{38}$. The small root is $6-\\sqrt{38}=-0.164$ (3 d.p.). [A1]\\n(b) $f'(0)=\\frac13$, so $y-4=\\frac13x$. Hence $y=\\frac13x+4$. [M1 A1]",
+          "solution": "(a) $2\\alpha+\\frac13\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\n$\\alpha^2-12\\alpha-2=0$ [M1]\n$\\alpha=6\\pm\\sqrt{38}$. The small root is $6-\\sqrt{38}=-0.164$ (3 d.p.). [A1]\n(b) $f'(0)=\\frac13$, so $y-4=\\frac13x$. Hence $y=\\frac13x+4$. [M1 A1]",
           "subtopic": "Small-angle approximation and tangent gradients",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q4",
           "year": "",
@@ -6519,12 +6519,12 @@
         {
           "id": "al-2023jun-p1-q04c",
           "marks": 5,
-          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=x+\\frac13\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\\nThe point $P(0,-1)$ lies on $C$.\\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
+          "prompt": "A curve $C$ has equation $y=f(x)$, where $x\\in\\mathbb R$. Given that $f'(x)=x+\\frac13\\cos x$ and that $C$ has a stationary point with small $x$-coordinate $\\alpha$,\n(a) use the small-angle approximation for $\\cos x$ to estimate $\\alpha$ to 3 decimal places. (3)\nThe point $P(0,-1)$ lies on $C$.\n(b) Find the equation of the tangent to $C$ at $P$. (2)",
           "hints": [
             "For small $x$, use $\\cos x\u0007pprox1-\frac{x^2}{2}$.",
             "A stationary point satisfies $f'(x)=0$. For the tangent, evaluate $f'(0)$."
           ],
-          "solution": "(a) $\\alpha+\\frac13\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\\n$\\alpha^2-6\\alpha-2=0$ [M1]\\n$\\alpha=3\\pm\\sqrt{11}$. The small root is $3-\\sqrt{11}=-0.317$ (3 d.p.). [A1]\\n(b) $f'(0)=\\frac13$, so $y+1=\\frac13x$. Hence $y=\\frac13x-1$. [M1 A1]",
+          "solution": "(a) $\\alpha+\\frac13\\left(1-\\frac{\\alpha^2}{2}\\right)=0$ [M1]\n$\\alpha^2-6\\alpha-2=0$ [M1]\n$\\alpha=3\\pm\\sqrt{11}$. The small root is $3-\\sqrt{11}=-0.317$ (3 d.p.). [A1]\n(b) $f'(0)=\\frac13$, so $y+1=\\frac13x$. Hence $y=\\frac13x-1$. [M1 A1]",
           "subtopic": "Small-angle approximation and tangent gradients",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q4",
           "year": "",
@@ -7559,7 +7559,7 @@
             "Multiply out the numerator first and write each term as a power of $x$.",
             "Use $\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c$."
           ],
-          "solution": "$\\frac{x^{1/2}(3x-4)}{2}=\\frac32x^{3/2}-2x^{1/2}$ [M1 A1]\\n$\\int\\left(\\frac32x^{3/2}-2x^{1/2}\\right)dx=\\frac35x^{5/2}-\\frac43x^{3/2}+c$ [M1 A1]",
+          "solution": "$\\frac{x^{1/2}(3x-4)}{2}=\\frac32x^{3/2}-2x^{1/2}$ [M1 A1]\n$\\int\\left(\\frac32x^{3/2}-2x^{1/2}\\right)dx=\\frac35x^{5/2}-\\frac43x^{3/2}+c$ [M1 A1]",
           "subtopic": "Integration using powers",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q1",
           "year": "",
@@ -7573,7 +7573,7 @@
             "Multiply out the numerator first and write each term as a power of $x$.",
             "Use $\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c$."
           ],
-          "solution": "$\\frac{x^{1/2}(5x-6)}{4}=\\frac54x^{3/2}-\\frac32x^{1/2}$ [M1 A1]\\n$\\int\\left(\\frac54x^{3/2}-\\frac32x^{1/2}\\right)dx=\\frac12x^{5/2}-x^{3/2}+c$ [M1 A1]",
+          "solution": "$\\frac{x^{1/2}(5x-6)}{4}=\\frac54x^{3/2}-\\frac32x^{1/2}$ [M1 A1]\n$\\int\\left(\\frac54x^{3/2}-\\frac32x^{1/2}\\right)dx=\\frac12x^{5/2}-x^{3/2}+c$ [M1 A1]",
           "subtopic": "Integration using powers",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q1",
           "year": "",
@@ -7587,7 +7587,7 @@
             "Multiply out the numerator first and write each term as a power of $x$.",
             "Use $\\int x^n\\,dx=\frac{x^{n+1}}{n+1}+c$."
           ],
-          "solution": "$\\frac{x^{1/2}(4x-9)}{5}=\\frac45x^{3/2}-\\frac95x^{1/2}$ [M1 A1]\\n$\\int\\left(\\frac45x^{3/2}-\\frac95x^{1/2}\\right)dx=\\frac{8}{25}x^{5/2}-\\frac65x^{3/2}+c$ [M1 A1]",
+          "solution": "$\\frac{x^{1/2}(4x-9)}{5}=\\frac45x^{3/2}-\\frac95x^{1/2}$ [M1 A1]\n$\\int\\left(\\frac45x^{3/2}-\\frac95x^{1/2}\\right)dx=\\frac{8}{25}x^{5/2}-\\frac65x^{3/2}+c$ [M1 A1]",
           "subtopic": "Integration using powers",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q1",
           "year": "",
@@ -7596,12 +7596,12 @@
         {
           "id": "al-2023jun-p1-q05a",
           "marks": 6,
-          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\\n$$\\begin{array}{c|rrrrrr}x&1&1.2&1.4&1.6&1.8&2\\\\\\hline y&a&9.2&b&12.4&11.1&8.5\\end{array}$$\\nThe trapezium rule, using all the values in the table, gives an approximate area of $10.09$ between $x=1$ and $x=2$.\\n(a) Show that $a+2b=27$. (3)\\nGiven also that the sum of all six $y$-values is $58.2$,\\n(b) find $a$ and $b$. (3)",
+          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\n$$\\begin{array}{c|rrrrrr}x&1&1.2&1.4&1.6&1.8&2\\\\\\hline y&a&9.2&b&12.4&11.1&8.5\\end{array}$$\nThe trapezium rule, using all the values in the table, gives an approximate area of $10.09$ between $x=1$ and $x=2$.\n(a) Show that $a+2b=27$. (3)\nGiven also that the sum of all six $y$-values is $58.2$,\n(b) find $a$ and $b$. (3)",
           "hints": [
             "The spacing is $h=0.2$. Use the trapezium rule with the first and last ordinates counted once and the interior ordinates counted twice.",
             "The second condition gives another linear equation in $a$ and $b$."
           ],
-          "solution": "(a) Here $h=0.2$.\\n$10.09=\\frac{0.2}{2}\\{a+8.5+2(9.2+b+12.4+11.1)\\}$ [M1]\\n$100.9=a+8.5+65.4+2b$ [M1]\\n$a+2b=27$. [A1]\\n(b) The sum condition gives $a+b+9.2+12.4+11.1+8.5=58.2$, so $a+b=17$. [M1]\\nSubtracting from $a+2b=27$ gives $b=10$, hence $a=7$. [M1 A1]",
+          "solution": "(a) Here $h=0.2$.\n$10.09=\\frac{0.2}{2}\\{a+8.5+2(9.2+b+12.4+11.1)\\}$ [M1]\n$100.9=a+8.5+65.4+2b$ [M1]\n$a+2b=27$. [A1]\n(b) The sum condition gives $a+b+9.2+12.4+11.1+8.5=58.2$, so $a+b=17$. [M1]\nSubtracting from $a+2b=27$ gives $b=10$, hence $a=7$. [M1 A1]",
           "subtopic": "Trapezium rule with unknown ordinates",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q5",
           "year": "",
@@ -7610,12 +7610,12 @@
         {
           "id": "al-2023jun-p1-q05b",
           "marks": 6,
-          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\\n$$\\begin{array}{c|rrrrrr}x&2&2.2&2.4&2.6&2.8&3\\\\\\hline y&a&14.5&b&17.2&15.8&12.0\\end{array}$$\\nThe trapezium rule, using all the values in the table, gives an approximate area of $15.00$ between $x=2$ and $x=3$.\\n(a) Show that $a+2b=43$. (3)\\nGiven also that the sum of all six $y$-values is $86.5$,\\n(b) find $a$ and $b$. (3)",
+          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\n$$\\begin{array}{c|rrrrrr}x&2&2.2&2.4&2.6&2.8&3\\\\\\hline y&a&14.5&b&17.2&15.8&12.0\\end{array}$$\nThe trapezium rule, using all the values in the table, gives an approximate area of $15.00$ between $x=2$ and $x=3$.\n(a) Show that $a+2b=43$. (3)\nGiven also that the sum of all six $y$-values is $86.5$,\n(b) find $a$ and $b$. (3)",
           "hints": [
             "The spacing is $h=0.2$. Use the trapezium rule with the first and last ordinates counted once and the interior ordinates counted twice.",
             "The second condition gives another linear equation in $a$ and $b$."
           ],
-          "solution": "(a) $h=0.2$.\\n$15=0.1\\{a+12+2(14.5+b+17.2+15.8)\\}$ [M1]\\n$150=a+12+95+2b$ [M1]\\n$a+2b=43$. [A1]\\n(b) The sum condition gives $a+b+14.5+17.2+15.8+12=86.5$, so $a+b=27$. [M1]\\nTherefore $b=16$ and $a=11$. [M1 A1]",
+          "solution": "(a) $h=0.2$.\n$15=0.1\\{a+12+2(14.5+b+17.2+15.8)\\}$ [M1]\n$150=a+12+95+2b$ [M1]\n$a+2b=43$. [A1]\n(b) The sum condition gives $a+b+14.5+17.2+15.8+12=86.5$, so $a+b=27$. [M1]\nTherefore $b=16$ and $a=11$. [M1 A1]",
           "subtopic": "Trapezium rule with unknown ordinates",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q5",
           "year": "",
@@ -7624,12 +7624,12 @@
         {
           "id": "al-2023jun-p1-q05c",
           "marks": 6,
-          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\\n$$\\begin{array}{c|rrrrrr}x&0&0.2&0.4&0.6&0.8&1\\\\\\hline y&a&6.4&b&9.1&8.2&5.7\\end{array}$$\\nThe trapezium rule, using all the values in the table, gives an approximate area of $7.41$ between $x=0$ and $x=1$.\\n(a) Show that $a+2b=21$. (3)\\nGiven also that the sum of all six $y$-values is $42.4$,\\n(b) find $a$ and $b$. (3)",
+          "prompt": "A continuous curve has equation $y=f(x)$. The table shows values of $x$ and $y$, where $a$ and $b$ are constants.\n$$\\begin{array}{c|rrrrrr}x&0&0.2&0.4&0.6&0.8&1\\\\\\hline y&a&6.4&b&9.1&8.2&5.7\\end{array}$$\nThe trapezium rule, using all the values in the table, gives an approximate area of $7.41$ between $x=0$ and $x=1$.\n(a) Show that $a+2b=21$. (3)\nGiven also that the sum of all six $y$-values is $42.4$,\n(b) find $a$ and $b$. (3)",
           "hints": [
             "The spacing is $h=0.2$. Use the trapezium rule with the first and last ordinates counted once and the interior ordinates counted twice.",
             "The second condition gives another linear equation in $a$ and $b$."
           ],
-          "solution": "(a) $h=0.2$.\\n$7.41=0.1\\{a+5.7+2(6.4+b+9.1+8.2)\\}$ [M1]\\n$74.1=a+5.7+47.4+2b$ [M1]\\n$a+2b=21$. [A1]\\n(b) The sum condition gives $a+b+6.4+9.1+8.2+5.7=42.4$, so $a+b=13$. [M1]\\nTherefore $b=8$ and $a=5$. [M1 A1]",
+          "solution": "(a) $h=0.2$.\n$7.41=0.1\\{a+5.7+2(6.4+b+9.1+8.2)\\}$ [M1]\n$74.1=a+5.7+47.4+2b$ [M1]\n$a+2b=21$. [A1]\n(b) The sum condition gives $a+b+6.4+9.1+8.2+5.7=42.4$, so $a+b=13$. [M1]\nTherefore $b=8$ and $a=5$. [M1 A1]",
           "subtopic": "Trapezium rule with unknown ordinates",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q5",
           "year": "",
@@ -9081,12 +9081,12 @@
         {
           "id": "al-2023jun-p1-q03a",
           "marks": 3,
-          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $4\\mathbf i+2\\mathbf j+3\\mathbf k$ and point $B$ has position vector $\\mathbf i+5\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{29}$. (1)\\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
+          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $4\\mathbf i+2\\mathbf j+3\\mathbf k$ and point $B$ has position vector $\\mathbf i+5\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{29}$. (1)\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
           "hints": [
             "Compare the squared magnitudes; this avoids unnecessary square roots.",
             "Remember that the inequality is strict and $a$ must be a positive integer."
           ],
-          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{4^2+2^2+3^2}=\\sqrt{29}$. [B1]\\n(b) $|\\overrightarrow{OB}|^2=1^2+5^2+a^2=26+a^2$. [M1]\\n$26+a^2>29\\Rightarrow a^2>3$. The smallest positive integer is $a=2$. [A1]",
+          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{4^2+2^2+3^2}=\\sqrt{29}$. [B1]\n(b) $|\\overrightarrow{OB}|^2=1^2+5^2+a^2=26+a^2$. [M1]\n$26+a^2>29\\Rightarrow a^2>3$. The smallest positive integer is $a=2$. [A1]",
           "subtopic": "Magnitude of vectors with an integer parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q3",
           "year": "",
@@ -9095,12 +9095,12 @@
         {
           "id": "al-2023jun-p1-q03b",
           "marks": 3,
-          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $6\\mathbf i+\\mathbf j+2\\mathbf k$ and point $B$ has position vector $4\\mathbf i+3\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{41}$. (1)\\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
+          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $6\\mathbf i+\\mathbf j+2\\mathbf k$ and point $B$ has position vector $4\\mathbf i+3\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{41}$. (1)\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
           "hints": [
             "Compare the squared magnitudes; this avoids unnecessary square roots.",
             "Remember that the inequality is strict and $a$ must be a positive integer."
           ],
-          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{36+1+4}=\\sqrt{41}$. [B1]\\n(b) $|\\overrightarrow{OB}|^2=16+9+a^2=25+a^2$. [M1]\\n$25+a^2>41\\Rightarrow a^2>16$. Hence the smallest positive integer is $a=5$. [A1]",
+          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{36+1+4}=\\sqrt{41}$. [B1]\n(b) $|\\overrightarrow{OB}|^2=16+9+a^2=25+a^2$. [M1]\n$25+a^2>41\\Rightarrow a^2>16$. Hence the smallest positive integer is $a=5$. [A1]",
           "subtopic": "Magnitude of vectors with an integer parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q3",
           "year": "",
@@ -9109,12 +9109,12 @@
         {
           "id": "al-2023jun-p1-q03c",
           "marks": 3,
-          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $3\\mathbf i+4\\mathbf j+4\\mathbf k$ and point $B$ has position vector $2\\mathbf i+6\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{41}$. (1)\\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
+          "prompt": "Relative to a fixed origin $O$, point $A$ has position vector $3\\mathbf i+4\\mathbf j+4\\mathbf k$ and point $B$ has position vector $2\\mathbf i+6\\mathbf j+a\\mathbf k$, where $a$ is a positive integer.\n(a) Show that $|\\overrightarrow{OA}|=\\sqrt{41}$. (1)\n(b) Find the smallest value of $a$ for which $|\\overrightarrow{OB}|>|\\overrightarrow{OA}|$. (2)",
           "hints": [
             "Compare the squared magnitudes; this avoids unnecessary square roots.",
             "Remember that the inequality is strict and $a$ must be a positive integer."
           ],
-          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{9+16+16}=\\sqrt{41}$. [B1]\\n(b) $|\\overrightarrow{OB}|^2=4+36+a^2=40+a^2$. [M1]\\n$40+a^2>41\\Rightarrow a^2>1$. Hence the smallest positive integer is $a=2$. [A1]",
+          "solution": "(a) $|\\overrightarrow{OA}|=\\sqrt{9+16+16}=\\sqrt{41}$. [B1]\n(b) $|\\overrightarrow{OB}|^2=4+36+a^2=40+a^2$. [M1]\n$40+a^2>41\\Rightarrow a^2>1$. Hence the smallest positive integer is $a=2$. [A1]",
           "subtopic": "Magnitude of vectors with an integer parameter",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q3",
           "year": "",

@@ -1,0 +1,1542 @@
+{
+  "counts": {
+    "active": 4132,
+    "archived": 183
+  },
+  "banks": {
+    "gcse-combined-physics-aqa-foundation": {
+      "scope": "active",
+      "sha256": "f6173ba3b5afccee486f040bd09eb2d1009131f80dbb3d5536756c1156dd2b22",
+      "topics": 7,
+      "records": 626,
+      "evidence": {
+        "named concept rubric checked": 13,
+        "at least one prompt-derived result matched": 101,
+        "structural and targeted checks only": 449,
+        "worked arithmetic checked": 56,
+        "prompt-derived result needs review": 7
+      },
+      "flags": {
+        "compression-question-shows-hanging-load": 1,
+        "separate-physics-topic-in-combined-bank": 4,
+        "concept-rubric-candidate": 4,
+        "misleading-force-diagram": 3,
+        "qualify-distance-from-velocity-graph": 1,
+        "higher-tier-topic-in-foundation-bank": 5
+      },
+      "equations": 104,
+      "promptMatches": 101,
+      "diagrams": 102,
+      "confirmedRecords": 10
+    },
+    "gcse-combined-physics-aqa-higher": {
+      "scope": "active",
+      "sha256": "834ef853a0e4749063c40d726670df16c302ef24d9180474afff746c8e0e605c",
+      "topics": 7,
+      "records": 839,
+      "evidence": {
+        "named concept rubric checked": 13,
+        "at least one prompt-derived result matched": 121,
+        "structural and targeted checks only": 594,
+        "worked arithmetic checked": 102,
+        "prompt-derived result needs review": 9
+      },
+      "flags": {
+        "compression-question-shows-hanging-load": 1,
+        "separate-physics-topic-in-combined-bank": 12,
+        "concept-rubric-candidate": 4,
+        "misleading-force-diagram": 3,
+        "qualify-distance-from-velocity-graph": 1
+      },
+      "equations": 184,
+      "promptMatches": 121,
+      "diagrams": 151,
+      "confirmedRecords": 11
+    },
+    "gcse-physics-aqa-foundation": {
+      "scope": "active",
+      "sha256": "6ef31df014dd85ef4c0fe0e9fe5e021776f338d7f5eecded4c85114d829e372c",
+      "topics": 8,
+      "records": 370,
+      "evidence": {
+        "named concept rubric checked": 9,
+        "at least one prompt-derived result matched": 76,
+        "structural and targeted checks only": 249,
+        "worked arithmetic checked": 34,
+        "prompt-derived result needs review": 2
+      },
+      "flags": {
+        "concept-rubric-candidate": 2,
+        "misleading-force-diagram": 3,
+        "higher-tier-topic-in-foundation-bank": 13
+      },
+      "equations": 70,
+      "promptMatches": 76,
+      "diagrams": 65,
+      "confirmedRecords": 13
+    },
+    "gcse-physics-aqa-higher": {
+      "scope": "active",
+      "sha256": "bcbb60559136e1b3a7bd2316047d10739b3ef72735e8318f4c420d9243c6648d",
+      "topics": 8,
+      "records": 533,
+      "evidence": {
+        "named concept rubric checked": 10,
+        "at least one prompt-derived result matched": 85,
+        "structural and targeted checks only": 376,
+        "worked arithmetic checked": 60,
+        "prompt-derived result needs review": 2
+      },
+      "flags": {
+        "concept-rubric-candidate": 2,
+        "compression-question-shows-hanging-load": 1,
+        "misleading-force-diagram": 3
+      },
+      "equations": 111,
+      "promptMatches": 85,
+      "diagrams": 93,
+      "confirmedRecords": 1
+    },
+    "alevel-physics-aqa": {
+      "scope": "active",
+      "sha256": "1902f5abe579b52434a4f23dafc2e4114c750f65c2ef9b823ba347dd4ea51adc",
+      "topics": 14,
+      "records": 510,
+      "evidence": {
+        "at least one prompt-derived result matched": 8,
+        "structural and targeted checks only": 317,
+        "worked arithmetic checked": 174,
+        "named concept rubric checked": 2,
+        "editorial check": 9
+      },
+      "flags": {
+        "missing-standalone-inputs": 5,
+        "worked-arithmetic-candidate": 1,
+        "wrong-intermediate-working": 1,
+        "working-uses-rounded-intermediate-as-exact": 3,
+        "ambiguous-work-agent-and-sign": 1
+      },
+      "equations": 248,
+      "promptMatches": 8,
+      "diagrams": 0,
+      "confirmedRecords": 9
+    },
+    "alevel-physics-edexcel": {
+      "scope": "active",
+      "sha256": "ade5df8deab203e16e47b11fb115f0b71c16e68f9c582d507ec09956c525aba2",
+      "topics": 14,
+      "records": 402,
+      "evidence": {
+        "at least one prompt-derived result matched": 6,
+        "structural and targeted checks only": 255,
+        "worked arithmetic checked": 131,
+        "editorial check": 8,
+        "named concept rubric checked": 2
+      },
+      "flags": {
+        "working-uses-rounded-intermediate-as-exact": 4,
+        "missing-standalone-inputs": 1,
+        "worked-arithmetic-candidate": 1,
+        "wrong-final-answer": 1
+      },
+      "equations": 189,
+      "promptMatches": 7,
+      "diagrams": 0,
+      "confirmedRecords": 6
+    },
+    "alevel-physics-ocr-a": {
+      "scope": "active",
+      "sha256": "5bf1a9801efbc5f2d2bef2656c1dbe4d0aa4e1a53d722ca73cea30591e2ab2c9",
+      "topics": 22,
+      "records": 442,
+      "evidence": {
+        "structural and targeted checks only": 238,
+        "worked arithmetic checked": 181,
+        "editorial check": 7,
+        "at least one prompt-derived result matched": 13,
+        "named concept rubric checked": 2,
+        "prompt-derived result needs review": 1
+      },
+      "flags": {
+        "missing-standalone-inputs": 3,
+        "concept-rubric-candidate": 2,
+        "ambiguous-hall-width": 1
+      },
+      "equations": 254,
+      "promptMatches": 13,
+      "diagrams": 0,
+      "confirmedRecords": 4
+    },
+    "alevel-physics-ocr-b": {
+      "scope": "active",
+      "sha256": "5259e950a85096535c2b93b988e8c0316c72ef9fabfeea80ac7d76fd53852ae9",
+      "topics": 13,
+      "records": 410,
+      "evidence": {
+        "worked arithmetic checked": 153,
+        "structural and targeted checks only": 236,
+        "at least one prompt-derived result matched": 11,
+        "editorial check": 10
+      },
+      "flags": {
+        "working-uses-rounded-intermediate-as-exact": 5,
+        "missing-multiplication-step": 1,
+        "wrong-intermediate-working": 1,
+        "missing-conversion-step": 1
+      },
+      "equations": 227,
+      "promptMatches": 11,
+      "diagrams": 0,
+      "confirmedRecords": 8
+    },
+    "gcse-physics-aqa": {
+      "scope": "archive",
+      "sha256": "ee16c7954e7580c69c087ca60e49f22fe76591213574572d34c71009285b8c41",
+      "topics": 8,
+      "records": 120,
+      "evidence": {
+        "named concept rubric checked": 12,
+        "at least one prompt-derived result matched": 32,
+        "structural and targeted checks only": 76
+      },
+      "flags": {
+        "misleading-force-diagram": 3
+      },
+      "equations": 3,
+      "promptMatches": 32,
+      "diagrams": 15,
+      "confirmedRecords": 0
+    },
+    "gcse-combined-physics-aqa": {
+      "scope": "archive",
+      "sha256": "7f0e428602129580660b1b690217c6c524e84fdecec649e1c495b6afacd778b8",
+      "topics": 7,
+      "records": 63,
+      "evidence": {
+        "named concept rubric checked": 12,
+        "at least one prompt-derived result matched": 17,
+        "structural and targeted checks only": 34
+      },
+      "flags": {
+        "misleading-force-diagram": 3
+      },
+      "equations": 3,
+      "promptMatches": 17,
+      "diagrams": 15,
+      "confirmedRecords": 0
+    }
+  },
+  "sharedAcrossBanks": {
+    "promptGroups": 967,
+    "records": 2025
+  },
+  "rendering": {
+    "records": 4315,
+    "svgCounts": {
+      "gcse-combined-physics-aqa-foundation": 102,
+      "gcse-combined-physics-aqa-higher": 151,
+      "gcse-physics-aqa-foundation": 65,
+      "gcse-physics-aqa-higher": 93,
+      "alevel-physics-aqa": 0,
+      "alevel-physics-edexcel": 0,
+      "alevel-physics-ocr-a": 0,
+      "alevel-physics-ocr-b": 0,
+      "gcse-physics-aqa": 15,
+      "gcse-combined-physics-aqa": 15
+    },
+    "texExpressions": 39,
+    "errors": []
+  },
+  "findings": [
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-energy-m007-f",
+      "topic": "Energy",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "compression-question-shows-hanging-load",
+      "details": {
+        "alt": "Spring hanging from a clamp stand with a mass, next to a vertical ruler with a pointer.",
+        "problem": "A mass hanging below a fixed spring stretches it. The prompt describes compression."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-electricit-n020-f",
+      "topic": "Electricity",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only static electricity",
+          "section": "4.2.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-electricit-n039-f",
+      "topic": "Electricity",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only static electricity",
+          "section": "4.2.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-particlemo-n006-f",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "latent heat",
+          "covered": false,
+          "missing": [
+            "state|melt|boil|fusion|vapori"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-particlemo-n028-f",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "latent heat",
+          "covered": false,
+          "missing": [
+            "state|melt|boil|fusion|vapori"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-particlemo-m013-f",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-p2-t05-f01a-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-p2-t05-f01b-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-p2-t05-f01c-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-n013-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "qualify-distance-from-velocity-graph",
+      "details": "Signed area gives displacement. Distance is the sum of the magnitudes of areas when velocity changes sign. The shown graph has only non-negative velocity."
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-n013-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "area under a velocity–time graph",
+          "section": "AQA 8463 §4.5.6.1.5 / AQA 8464 §6.5.4.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-n014-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "Newton's first law",
+          "covered": false,
+          "missing": [
+            "rest|stationary"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-n018-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "terminal velocity",
+          "covered": false,
+          "missing": [
+            "equal|balance"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-n025-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only moments and levers",
+          "section": "4.5.4"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-m046-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-forces-m064-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-p2-t07-f03a-f",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "Fleming's left-hand rule and motor effect",
+          "section": "AQA 8463 §4.7.2 / AQA 8464 §6.7.2"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-foundation",
+      "id": "gcse-cp-aqa-magnetisma-m040-f",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "motor effect",
+          "section": "AQA 8463 §4.7.2 / AQA 8464 §6.7.2"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-energy-m007",
+      "topic": "Energy",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "compression-question-shows-hanging-load",
+      "details": {
+        "alt": "Spring hanging from a clamp stand with a mass, next to a vertical ruler with a pointer.",
+        "problem": "A mass hanging below a fixed spring stretches it. The prompt describes compression."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-electricit-n020",
+      "topic": "Electricity",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only static electricity",
+          "section": "4.2.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-electricit-n039",
+      "topic": "Electricity",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only static electricity",
+          "section": "4.2.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-n006",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "latent heat",
+          "covered": false,
+          "missing": [
+            "state|melt|boil|fusion|vapori"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-n015",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-n028",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "latent heat",
+          "covered": false,
+          "missing": [
+            "state|melt|boil|fusion|vapori"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-n031",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure and volume of gases",
+          "section": "4.3.3.2"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-m013",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-m014",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-m015",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-m034",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-particlemo-m035",
+      "topic": "Particle model of matter",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only pressure/volume or work on gases",
+          "section": "4.3.3.2–3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-p2-t05-f01a",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-p2-t05-f01b",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-p2-t05-f01c",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-forces-n013",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "qualify-distance-from-velocity-graph",
+      "details": "Signed area gives displacement. Distance is the sum of the magnitudes of areas when velocity changes sign. The shown graph has only non-negative velocity."
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-forces-n014",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "Newton's first law",
+          "covered": false,
+          "missing": [
+            "rest|stationary"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-forces-n018",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "terminal velocity",
+          "covered": false,
+          "missing": [
+            "equal|balance"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-forces-n025",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only moments and levers",
+          "section": "4.5.4"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-magnetisma-n026",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "review",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only generator effect or transformer construction",
+          "section": "4.7.3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-combined-physics-aqa-higher",
+      "id": "gcse-cp-aqa-magnetisma-m032",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "review",
+      "code": "separate-physics-topic-in-combined-bank",
+      "details": [
+        {
+          "topic": "physics-only generator effect or transformer construction",
+          "section": "4.7.3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p1-t01-n019-f",
+      "topic": "Energy",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "conservation of energy",
+          "covered": false,
+          "missing": [
+            "not (?:be )?(?:created|destroyed)|cannot be created|conserved"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f01a-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f01b-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f01c-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f05a-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f05b-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-f05c-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-n013-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "terminal velocity",
+          "covered": false,
+          "missing": [
+            "equal|balance"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-n050-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t05-n053-f",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "momentum",
+          "section": "AQA 8463 §4.5.7 / AQA 8464 §6.5.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t06-n018-f",
+      "topic": "Waves",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "ultrasound detection",
+          "section": "AQA 8463 §4.6.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t06-n019-f",
+      "topic": "Waves",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "separate Physics seismic and ultrasound detection",
+          "section": "AQA 8463 §4.6.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t06-n023-f",
+      "topic": "Waves",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "ultrasound detection",
+          "section": "AQA 8463 §4.6.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t06-n024-f",
+      "topic": "Waves",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "separate Physics seismic and ultrasound detection",
+          "section": "AQA 8463 §4.6.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t06-n047-f",
+      "topic": "Waves",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "seismic detection",
+          "section": "AQA 8463 §4.6.1.5"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t07-f03a-f",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "Fleming's left-hand rule and motor effect",
+          "section": "AQA 8463 §4.7.2 / AQA 8464 §6.7.2"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t07-f04a-f",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "generator effect",
+          "section": "AQA 8463 §4.7.3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-foundation",
+      "id": "gcse-phys-aqa-p2-t07-n039-f",
+      "topic": "Magnetism and electromagnetism",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "higher-tier-topic-in-foundation-bank",
+      "details": [
+        {
+          "topic": "generator effect",
+          "section": "AQA 8463 §4.7.3"
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p1-t01-n019",
+      "topic": "Energy",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "conservation of energy",
+          "covered": false,
+          "missing": [
+            "not (?:be )?(?:created|destroyed)|cannot be created|conserved"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p1-t01-n055",
+      "topic": "Energy",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "compression-question-shows-hanging-load",
+      "details": {
+        "alt": "Spring hanging from a clamp stand with a mass, next to a vertical ruler with a pointer.",
+        "problem": "A mass hanging below a fixed spring stretches it. The prompt describes compression."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p2-t05-f01a",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p2-t05-f01b",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p2-t05-f01c",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa-higher",
+      "id": "gcse-phys-aqa-p2-t05-n013",
+      "topic": "Forces",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "terminal velocity",
+          "covered": false,
+          "missing": [
+            "equal|balance"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-mechanicsand-014",
+      "topic": "Mechanics and materials",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The prompt refers to ‘the lorry above’ and only supplies the escape lane length. Include the lorry data and the deceleration assumption."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-mechanicsand-018",
+      "topic": "Mechanics and materials",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The prompt refers to a collision above. Give truck A's mass and its signed initial and final velocities in the question."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-mechanicsand-042",
+      "topic": "Mechanics and materials",
+      "scope": "active",
+      "status": "review",
+      "code": "worked-arithmetic-candidate",
+      "details": [
+        {
+          "line": "t = 38 ÷ 15.3 = 2.48 s, height = 12.9 × 2.48 − 4.91 × 2.48² = 1.7 m [M1]",
+          "left": "12.9 * 2.48 - 4.91 * 2.48^2",
+          "right": "1.7 m",
+          "calculated": 1.7935359999999996,
+          "stated": 1.7,
+          "agrees": false
+        }
+      ]
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-mechanicsand-042",
+      "topic": "Mechanics and materials",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The prompt supplies the 38 m horizontal distance and crossbar height but refers to ‘the ball above’. Add both launch velocity components or the launch speed and angle, plus the launch height."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-mechanicsand-042",
+      "topic": "Mechanics and materials",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "wrong-intermediate-working",
+      "details": "The printed expression using 2.48 seconds evaluates to about 1.79 m, which rounds to 1.8 m to one decimal place. The conclusion remains below 3.00 m."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-furthermecha-015",
+      "topic": "Further mechanics and thermal physics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Use a_max = gA/l or show that unrounded angular frequency is carried forward. The displayed 10.4² × 0.0040 rounds to 0.43, not 0.44."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-fieldsandthe-043",
+      "topic": "Fields and their consequences",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "ambiguous-work-agent-and-sign",
+      "details": "Specify whether the question asks for the signed work done by the electric field, work done by an external agent, or magnitude. The published answer gives positive work without saying which."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-fieldsandthe-051",
+      "topic": "Fields and their consequences",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The question only gives the electric field. Specify the ion's mass and charge (5.31 × 10⁻²⁶ kg and 3.20 × 10⁻¹⁹ C are used in the solution)."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-medicalphysi-007",
+      "topic": "Medical physics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The step 0.43 ÷ 0.60 rounds to 0.72. Preserve unrounded 1/(4 − 1/0.60), or write 0.42857… for the image distance."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-medicalphysi-032",
+      "topic": "Medical physics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The printed multiplication by 2.0 × 10⁻⁴ gives 4.2 µm. Use 0.021 × (0.012/61) or show the extra digits of the angle for 4.1 µm."
+    },
+    {
+      "bank": "alevel-physics-aqa",
+      "id": "phys-aqa-turningpoint-013",
+      "topic": "Turning points in physics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The drop's weight or the data needed to calculate it are missing. The prompt only gives the field."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-electriccirc-004",
+      "topic": "Electric circuits",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Using the displayed rounded area 1.26 × 10⁻⁷ m² gives 8.73 Ω. Carry the area forward in exact form or show more digits."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-furthermecha-005",
+      "topic": "Further mechanics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Write (2π)² × 8.0 to justify 316 m/s². The displayed 6.3² × 8.0 gives 317.52."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-nuclearradia-004",
+      "topic": "Nuclear radiation",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Carry the decay constant unrounded. The printed 2.0/(1.4 × 10⁻¹¹) gives 1.43 × 10¹¹."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-nuclearradia-020",
+      "topic": "Nuclear radiation",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Use (26/600) ÷ 5.1 × 100% to obtain 0.85%, rather than treating 0.043 counts/s as exact."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-gravitationa-003",
+      "topic": "Gravitational fields",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "The prompt only gives the height above Mercury. Include the radius and either its mass or GM in the question or a clearly linked data table."
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-gravitationa-014",
+      "topic": "Gravitational fields",
+      "scope": "active",
+      "status": "review",
+      "code": "worked-arithmetic-candidate",
+      "details": [
+        {
+          "line": "= 55 N [A1]",
+          "left": "6.67 * 10^-11 * 7.8 * 10^10 * 5.98 * 10^24 / (7.49 * 10^8)^2",
+          "right": "55 N",
+          "calculated": 55457205.95863466,
+          "stated": 55,
+          "agrees": false
+        }
+      ]
+    },
+    {
+      "bank": "alevel-physics-edexcel",
+      "id": "phys-edx-gravitationa-014",
+      "topic": "Gravitational fields",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "wrong-final-answer",
+      "details": "The worked solution gives 55 N. Its own substituted inputs give approximately 55 million newtons. Fix the separation in the prompt if 55 N was intended, or correct the result to the stated data."
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-developmento-013",
+      "topic": "Development of practical skills in physics",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "Define N, the circuit or experiment, and what T measures before asking about the sixth component and the effect on T."
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-forcesinacti-009",
+      "topic": "Forces in action",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "Define k and state the drag law F = kv². The standalone prompt only supplies k and engine power."
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-materials-009",
+      "topic": "Materials",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "elastic limit",
+          "covered": false,
+          "missing": [
+            "load|force|deformation"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-chargeandcur-013",
+      "topic": "Charge and current",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "ambiguous-hall-width",
+      "details": "The prompt lists two cross-section dimensions and gives V = Bva but never defines a or describes the field orientation relative to the cross-section. Specify which transverse dimension the Hall voltage is measured across."
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-energypowera-004",
+      "topic": "Energy, power and resistance",
+      "scope": "active",
+      "status": "review",
+      "code": "concept-rubric-candidate",
+      "details": [
+        {
+          "name": "Ohm's law",
+          "covered": false,
+          "missing": [
+            "potential difference|voltage"
+          ]
+        }
+      ]
+    },
+    {
+      "bank": "alevel-physics-ocr-a",
+      "id": "phys-ocra-circularmoti-008",
+      "topic": "Circular motion",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-standalone-inputs",
+      "details": "Specify the orbit plane and that 35° is measured from vertical. The prompt refers to ‘the seat above’ without supplying the configuration."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-electriccirc-026",
+      "topic": "Electric circuits",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The displayed 0.013 A would yield 84.6 Ω. Carry through 0.4/30 A or retain an extra digit when showing the work."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-wavesandquan-025",
+      "topic": "Waves and quantum behaviour",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-multiplication-step",
+      "details": "Part (i) says m = 2.0 ÷ 25, then immediately equates that dimensionless result to 0.32 mm. Insert the multiplication by the original 4.0 mm letter height."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-spacetimeand-002",
+      "topic": "Space, time and motion",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The displayed substitution gives 8.775 m. Write β unrounded in the final expression or use an approximate sign with consistent rounding."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-spacetimeand-040",
+      "topic": "Space, time and motion",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "wrong-intermediate-working",
+      "details": "20 × 36 = 720 N, not 730 N. Use the unrounded speeds and give about 720 N to two significant figures."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-electromagne-020",
+      "topic": "Electromagnetic machines",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "Using the printed 55 µT gives 0.66 V. Write the exact field component expression in the final step."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-chargeandfie-015",
+      "topic": "Charge and field",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The displayed 1.9 × 10⁷ m/s gives about 5.41 mm. Keep extra digits in the speed before the radius calculation."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-chargeandfie-030",
+      "topic": "Charge and field",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "working-uses-rounded-intermediate-as-exact",
+      "details": "The displayed rounded area gives 2.33 pF rather than 2.4 pF at two significant figures. Retain the exact area expression."
+    },
+    {
+      "bank": "alevel-physics-ocr-b",
+      "id": "phys-ocrb-scientificli-027",
+      "topic": "Scientific literacy",
+      "scope": "active",
+      "status": "confirmed",
+      "code": "missing-conversion-step",
+      "details": "Show the division by Avogadro's constant from the ion count to moles, or use n = Q/F. The answer itself is correct."
+    },
+    {
+      "bank": "gcse-physics-aqa",
+      "id": "gcse-phys-aqa-p2-t05-f01a",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa",
+      "id": "gcse-phys-aqa-p2-t05-f01b",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-physics-aqa",
+      "id": "gcse-phys-aqa-p2-t05-f01c",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa",
+      "id": "gcse-cp-aqa-p2-t05-f01a",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa",
+      "id": "gcse-cp-aqa-p2-t05-f01b",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    },
+    {
+      "bank": "gcse-combined-physics-aqa",
+      "id": "gcse-cp-aqa-p2-t05-f01c",
+      "topic": "Forces",
+      "scope": "archive",
+      "status": "review",
+      "code": "misleading-force-diagram",
+      "details": {
+        "alt": "Schematic diagram for Forces.",
+        "visibleLabels": "normal and weight only",
+        "problem": "The diagram omits the horizontal resultant force needed for the described acceleration."
+      }
+    }
+  ]
+}

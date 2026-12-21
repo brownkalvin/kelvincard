@@ -1654,7 +1654,7 @@
           "marks": 6,
           "prompt": "A network from $S$ to $T$ has arc capacities $SA(9), SB(7), AB(3), AC(6), BC(5), CT(12), BT(4)$.\nFind the maximum flow from $S$ to $T$ and prove optimality by stating a minimum cut. (6)",
           "hints": [
-            "Check cut $\\{S, A, B, C\\} \\mid \\{T\\}$ ($16$) vs $\\{S\\} \\mid \\{A,B,C,T\\}$ ($16$) vs $\\{S, A\\} \\mid \\{B, C, T\\}$ ($AC(6) + AB(3) + SB(7) = 16$)! Wait: $B$ only outputs $BC(5)+BT(4)=9$, so check $\\{S,A,B\\} \\mid \\{C,T\\}$: $AC(6)+BC(5)+BT(4) = 15$!"
+            "Try a cut that puts $C$ and $T$ together. Add the capacities of the arcs crossing into that side, then try to construct a feasible flow of the same value."
           ],
           "solution": "Feasible flow of $15$: $S \\to A \\to C \\to T$: $6$; $S \\to A \\to B \\to C \\to T$: $2$; $S \\to B \\to C \\to T$: $3$; $S \\to B \\to T$: $4$. [M1 M1 A1]\nCheck capacities: $SA=8\\le 9, SB=7, AB=2\\le 3, AC=6, BC=5, CT=11\\le 12, BT=4$. [B1]\nCut $\\{S, A, B\\} \\mid \\{C, T\\}$ has forward arcs $AC(6) + BC(5) + BT(4) = 15$. [M1]\nBy Max-Flow Min-Cut, maximum flow is $15$. [A1]",
           "year": "2021",
