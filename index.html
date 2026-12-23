@@ -1341,6 +1341,7 @@ async function syncProgress(uid){
       setBar("saved");
       flushReports();
       flushAwards();
+      sendAvatar();
       return true;
     }
     throw new Error("Progress changed repeatedly on another device");
@@ -2277,7 +2278,7 @@ function heatmapHtml(){
 }
 function yourSettingsHtml(){
   const c = heatColour(), preset = Object.values(HEAT_COLOURS).includes(c);
-  return `<div class="card avatar-setting">${avatarHtml(myAvatar(), "m")}<div><h2 style="font-size:1rem;">Avatar</h2><div class="sub" style="margin:0;">Your picture on the home page and next to your username.</div></div><button class="btn-ghost" data-pick-avatar>Change</button></div>
+  return `<div class="card avatar-setting">${avatarHtml(myAvatar(), "m")}<div><h2 style="font-size:1rem;">Avatar</h2><div class="sub" style="margin:0;">Your picture on the home page. Friends and people in your groups can see it next to your username.</div></div><button class="btn-ghost" data-pick-avatar>Change</button></div>
     <div class="card"><h2 style="font-size:1rem;">Nickname</h2>
       <div class="sub" style="margin:0 0 10px;">Your home page greets you with this. Only you can see it. Leave it empty to use ${user ? "your username" : "no name"}.</div>
       <form class="nick-form" id="nickForm"><input type="text" id="nickInput" maxlength="30" autocomplete="nickname" aria-label="Nickname" placeholder="${esc((user && user.username) || "e.g. Sam")}" value="${esc(state.nickDraft ?? loadPrefs().nickname ?? "")}"><button class="btn-primary">Save</button></form></div>
@@ -2406,7 +2407,7 @@ async function loadSocial(){
     const [friends, invites, groups] = await Promise.all([rpc("my_friends"), rpc("my_group_invites"), rpc("my_groups")]);
     social.friends = friends||[]; social.invites = invites||[]; social.groups = groups||[]; social.error = "";
   }catch(e){ social.error = socialErr(e); }
-  social.loaded = true;
+  social.loaded = true; loadFaces(social.friends);
   if(state.screen==="friends" || state.screen==="shareDeck") render(); else updateTabBar();
 }
 async function runSearch(){
@@ -2486,6 +2487,7 @@ async function loadGroupTab(){
     social.error = "";
   }catch(e){ if(!current()) return; social.error = socialErr(e); }
   if(state.screen==="group") render();
+  if(tab!=="shared") loadFaces(social[field]);
 }
 function fmtWhen(ts){
   const d = new Date(ts), now = new Date();
@@ -4255,8 +4257,6 @@ const THEMES = [
     light:{accent:"#5a2285", ink:"#ffffff", bg:"#d5c3ea"}, dark:{accent:"#dba2f5", ink:"#22082f", bg:"#0b0713"} }
 ];
 const STYLES_VERSION = "7";      // change this whenever a file in styles/ changes
-// TEMPORARY, REMOVE BEFORE PUSHING: everything in the shop is unlocked when the site is opened on this computer.
-const LOCAL_UNLOCK = ["localhost","127.0.0.1"].includes(location.hostname);
 
 // ---------- avatars: drawn here as small pictures, so there are no image files to load ----------
 // Smileys are [id, name, face colour, smile colour, expression]. Every pair has a contrast of at least 4.5 to 1.
@@ -4310,9 +4310,30 @@ function avatarSvg(ref){
 }
 function myAvatar(){ const ref = (loadShop().avatar||{}).id || "av-sunny"; return ownsTheme(ref.split(":")[0]) ? ref : "av-sunny"; }
 function avatarHtml(ref, cls=""){ return `<span class="avatar ${cls}${/^av-lucky/.test(ref) || AVATARS.find(a=>a.id===ref && !a.rows) ? "" : " px"}">${avatarSvg(ref)}</span>`; }
-// The picture beside someone's username. Other people's avatars aren't on the server yet, so they get their initial.
+// Other people's avatars, by user id. The server only answers for your friends and the people in your groups.
+const faces = {};
+async function loadFaces(people){
+  const ids = [...new Set((people||[]).map(p=>p.user_id).filter(Boolean))], uid = user && user.id;
+  if(!uid || !ids.length) return;
+  try{
+    let changed = false;
+    for(let i = 0; i<ids.length; i += 200) (await rpc("avatars_of", { p_users:ids.slice(i, i+200) })||[]).forEach(f=>{ if(faces[f.user_id]!==f.avatar){ faces[f.user_id] = f.avatar; changed = true; } });
+    if(changed && user && user.id===uid && ["friends","group","shareDeck"].includes(state.screen)) render();
+  }catch(e){ console.error("Avatars failed to load:", e); }
+}
+// Tells the server which avatar you chose, so friends can see it. Skipped when it already knows.
+let sentAvatar = "";
+async function sendAvatar(){
+  const ref = (loadShop().avatar||{}).id;
+  if(!user || !sb || !ref || myAvatar()!==ref) return;          // not chosen, or this device doesn't know yet that you own it
+  const key = user.id + " " + ref; if(sentAvatar===key) return;
+  sentAvatar = key;
+  try{ await rpc("set_avatar", { p_avatar:ref }); }catch(e){ if(sentAvatar===key) sentAvatar = ""; console.error("Avatar not sent:", e); }
+}
+// The picture beside someone's username, or their initial if they haven't picked one.
 function faceFor(userId, username){
   if(user && userId===user.id) return avatarHtml(myAvatar(), "s");
+  if(faces[userId]) return avatarHtml(faces[userId], "s");
   return `<span class="avatar s initial" style="background:${deckColour({ id:username||"?" })}" aria-hidden="true">${esc(String(username||"?").charAt(0).toUpperCase())}</span>`;
 }
 
@@ -4323,7 +4344,7 @@ function walletCache(){
   return (w && user && w.uid===user.id) ? w : {earned:0, spent:0, owned:[], is_admin:false};
 }
 function coinBalance(){ const w = walletCache(); return Math.max(0, (w.earned||0) - (w.spent||0)); }
-function ownsTheme(id){ const w = walletCache(); return id==="classic" || id==="av-sunny" || LOCAL_UNLOCK || w.is_admin || (w.owned||[]).includes(id); }
+function ownsTheme(id){ const w = walletCache(); return id==="classic" || id==="av-sunny" || w.is_admin || (w.owned||[]).includes(id); }
 function activeTheme(){ const t = THEMES.find(x=>x.id===loadShop().active.id); return t && ownsTheme(t.id) ? t : THEMES[0]; }
 function carryCoinsBeforeReset(){} // coins live on the server, so resetting practice progress never touches them
 function coinsFor(attempt){ return Math.max(0, Math.floor(ratingDelta(attempt.rating, attempt.hints, attempt.marks||1) + 1e-9)); }
@@ -4338,7 +4359,7 @@ async function refreshWallet(){
   try{
     const { data, error } = await sb.rpc("my_wallet");
     if(error) throw error;
-    storeWallet(data);
+    storeWallet(data); sendAvatar();
     if(["home","select","shop"].includes(state.screen) && document.getElementById("app").style.display!=="none") render();
   }catch(e){ console.error("Wallet refresh failed:", e); }
 }
@@ -4426,7 +4447,7 @@ function switchOn(item){
   const s = loadShop();
   if(item.avatar) s.avatar = { id:item.id==="av-lucky" ? (state.lucky ||= rollSmiley()) : item.id, t:Date.now() };
   else s.active = { id:item.id, t:Date.now() };
-  saveShop(s); if(!item.avatar) applyShopTheme();
+  saveShop(s); if(item.avatar) sendAvatar(); else applyShopTheme();
 }
 function useTheme(id){
   if(!ownsTheme(id)) return;
@@ -4473,7 +4494,6 @@ function renderShop(){
   return `
     <div class="toprow"><h1>Shop</h1><button class="link-btn" id="backSelectBtn">Back</button></div>
     ${top}
-    ${LOCAL_UNLOCK ? `<div class="road-note"><span>Test mode: everything in the shop is unlocked on this computer only.</span></div>` : ""}
     <div class="seg shop-tabs" role="group" aria-label="Shop sections">${[["styles","Styles"],["avatars","Avatars"],["colours","Colours"]].map(([k, l])=>`<button class="${tab===k?"on":""}" data-shop-tab="${k}" aria-pressed="${tab===k}">${l}</button>`).join("")}</div>
     ${tab==="styles" ? `<div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on.</div>
       <div class="style-grid">${THEMES.filter(t=>t.style).map(card).join("")}</div>`
