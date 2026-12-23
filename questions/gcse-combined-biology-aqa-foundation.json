@@ -38,21 +38,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 2"
    },
    {
-    "id": "gcse-cb-aqa-p1-t01-f02b-f",
-    "marks": 3,
-    "prompt": "A microscope image of a bacterium is 24 mm long. The actual bacterium is 4 micrometres long. Calculate the magnification. (3)",
-    "hints": [
-     "Make the units the same first.",
-     "Use magnification = image size ÷ actual size."
-    ],
-    "solution": "Convert 24 mm to 24 000 micrometres. [B1]\nUse magnification = image size / actual size. [B1]\nMagnification = 24 000 / 4 = 6000. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Microscopy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 2"
-   },
-   {
     "id": "gcse-cb-aqa-p1-t01-f02c-f",
     "marks": 3,
     "prompt": "A microscope image of a cell nucleus is 18 mm wide. The actual nucleus is 6 micrometres wide. Calculate the magnification. (3)",
@@ -962,21 +947,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
    },
    {
-    "id": "gcse-cb-aqa-cellbiolog-m021-f",
-    "marks": 2,
-    "prompt": "State the number of chromosomes in a human body cell and explain how they are arranged. (2)",
-    "hints": [
-     "46.",
-     "Pairs."
-    ],
-    "solution": "46 chromosomes [B1]\nIn 23 pairs [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Chromosomes",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-cellbiolog-m022-f",
     "marks": 3,
     "prompt": "A light microscope has a ×10 eyepiece and a ×40 objective. Calculate the total magnification and the real size of a cell that appears 2.0 mm across. (3)",
@@ -1240,36 +1210,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
    },
    {
-    "id": "gcse-cb-aqa-cellbiolog-m043-f",
-    "marks": 1,
-    "prompt": "Give one place in a plant where stem cells are found. (1)",
-    "hints": [
-     "Growing tips.",
-     "Name the tissue."
-    ],
-    "solution": "Meristem tissue, e.g. in root tips or shoot tips [B1]",
-    "year": "June 2018",
-    "paper": "AQA Combined Science Biology Paper 1H Q06",
-    "subtopic": "Stem cells",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-cellbiolog-m047-f",
-    "marks": 2,
-    "prompt": "Describe two differences between a bacterial cell and a eukaryotic cell. (2)",
-    "hints": [
-     "Think about the genetic material.",
-     "Size and extra structures."
-    ],
-    "solution": "Bacteria have no nucleus; DNA is a single loop free in the cytoplasm [B1]\nBacteria may have plasmids / are much smaller [B1]",
-    "year": "June 2019",
-    "paper": "AQA Combined Science Biology Paper 1H Q04",
-    "subtopic": "Prokaryotes",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-cellbiolog-m049-f",
     "marks": 3,
     "prompt": "A villus is 0.8 mm long. It is viewed at ×20 magnification. Calculate the length of the image in mm. (3)",
@@ -1431,21 +1371,6 @@
     "year": "June 2021",
     "paper": "AQA Combined Science Biology Paper 1F Q01",
     "subtopic": "Microscopy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-cellbiolog-m068-f",
-    "marks": 2,
-    "prompt": "Explain how muscle cells are adapted for their function. (2)",
-    "hints": [
-     "Energy.",
-     "Organelles."
-    ],
-    "solution": "Many mitochondria [B1]\nRelease energy by respiration for contraction [B1]",
-    "year": "June 2021",
-    "paper": "AQA Combined Science Biology Paper 1F Q01",
-    "subtopic": "Specialised cells",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
    },
@@ -2368,21 +2293,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
    {
-    "id": "gcse-cb-aqa-organisati-m015-f",
-    "marks": 3,
-    "prompt": "Compare stents and statins as treatments for coronary heart disease. (3)",
-    "hints": [
-     "Mechanical vs drug.",
-     "Drawbacks."
-    ],
-    "solution": "Stents keep arteries open – immediate effect [B1]\nStatins lower cholesterol, slowing fatty deposits [B1]\nStents involve surgery risk; statins have side effects and must be taken long-term [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Coronary heart disease",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-organisati-m017-f",
     "marks": 3,
     "prompt": "Use the data: 20% of smokers get lung cancer, compared with 1% of non-smokers. Calculate how many times more likely smokers are to get lung cancer and comment on causation. (3)",
@@ -2845,21 +2755,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
    {
-    "id": "gcse-cb-aqa-organisati-m060-f",
-    "marks": 2,
-    "prompt": "Describe what is meant by a double circulatory system. (2)",
-    "hints": [
-     "Two circuits.",
-     "Lungs and body."
-    ],
-    "solution": "Blood passes through the heart twice per circuit [B1]\nOne circuit to the lungs and one to the rest of the body [B1]",
-    "year": "June 2023",
-    "paper": "AQA Combined Science Biology Paper 1H Q03",
-    "subtopic": "Heart",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-organisati-m064-f",
     "marks": 2,
     "prompt": "Explain why starch must be digested. (2)",
@@ -2920,21 +2815,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
    {
-    "id": "gcse-cb-aqa-organisati-m075-f",
-    "marks": 2,
-    "prompt": "Explain how a root hair cell is specialised for absorbing water. (2)",
-    "hints": [
-     "Shape.",
-     "Surface."
-    ],
-    "solution": "Long projection [B1]\nGives large surface area for osmosis [B1]",
-    "year": "June 2019",
-    "paper": "AQA Combined Science Biology Paper 1F Q03",
-    "subtopic": "Plant tissues",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-organisati-m076-f",
     "marks": 1,
     "prompt": "A slide viewed with a ×10 objective gives a total magnification of ×50. What is the eyepiece power? (1)",
@@ -2980,21 +2860,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
    {
-    "id": "gcse-cb-aqa-organisati-m079-f",
-    "marks": 1,
-    "prompt": "How does bile help digestion? (1)",
-    "hints": [
-     "Fat droplets.",
-     "Surface area."
-    ],
-    "solution": "Emulsifies fats, increasing surface area for lipase [B1]",
-    "year": "June 2022",
-    "paper": "AQA Combined Science Biology Paper 1F Q01",
-    "subtopic": "Digestive system",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-organisati-m080-f",
     "marks": 3,
     "prompt": "Explain why leaves lost mass when air from a fan was blown over them. (3)",
@@ -3006,21 +2871,6 @@
     "year": "June 2024",
     "paper": "AQA Combined Science Biology Paper 1F Q02",
     "subtopic": "Transpiration",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-organisati-m081-f",
-    "marks": 1,
-    "prompt": "What is the function of mitochondria? (1)",
-    "hints": [
-     "Energy.",
-     "Respiration."
-    ],
-    "solution": "Site of aerobic respiration [B1]",
-    "year": "June 2024",
-    "paper": "AQA Combined Science Biology Paper 1F Q01",
-    "subtopic": "Cell structure",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
@@ -3275,21 +3125,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Fungal and protist diseases",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-n008-f",
-    "marks": 4,
-    "prompt": "Describe how the trachea and stomach help defend the body against pathogens. (4)",
-    "hints": [
-     "Mucus.",
-     "Acid."
-    ],
-    "solution": "Trachea / bronchi lined with cells that produce mucus [B1]\nMucus traps pathogens [B1]\nCilia move mucus up to the throat to be swallowed [B1]\nStomach produces hydrochloric acid that kills pathogens [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Human defences",
     "tier": "Foundation",
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
    },
@@ -3639,21 +3474,6 @@
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
    },
    {
-    "id": "gcse-cb-aqa-infectiona-n038-f",
-    "marks": 2,
-    "prompt": "Explain how the nose helps defend against pathogens. (2)",
-    "hints": [
-     "Hairs.",
-     "Mucus."
-    ],
-    "solution": "Hairs and mucus trap particles [B1]\nIncluding pathogens [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Human defences",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
-   },
-   {
     "id": "gcse-cb-aqa-infectiona-n039-f",
     "marks": 2,
     "prompt": "Explain why antibodies are specific. (2)",
@@ -3680,21 +3500,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Fungal diseases",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-n041-f",
-    "marks": 2,
-    "prompt": "Explain why malaria is described as having a vector. (2)",
-    "hints": [
-     "Mosquito.",
-     "Carrier."
-    ],
-    "solution": "Mosquito carries the protist [B1]\nTransfers it between people [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Malaria",
     "tier": "Foundation",
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
    },
@@ -3800,21 +3605,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Pathogens",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-m004-f",
-    "marks": 3,
-    "prompt": "Describe measles and how its spread is prevented. (3)",
-    "hints": [
-     "Symptoms.",
-     "Vaccination."
-    ],
-    "solution": "Fever and red skin rash [B1]\nSpread by droplets from sneezes/coughs [B1]\nPrevented by vaccinating young children [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Viral diseases",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
    },
@@ -4025,21 +3815,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Drug development",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-m019-f",
-    "marks": 3,
-    "prompt": "Describe how a gardener could identify a plant disease. (3)",
-    "hints": [
-     "Symptoms.",
-     "Testing."
-    ],
-    "solution": "Look for symptoms (spots, stunted growth, decay) [B1]\nCompare with a gardening manual / website [B1]\nSend to a lab / use testing kits with monoclonal antibodies [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Plant disease",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
    },
@@ -4479,21 +4254,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
    },
    {
-    "id": "gcse-cb-aqa-infectiona-m061-f",
-    "marks": 1,
-    "prompt": "What is a placebo? (1)",
-    "hints": [
-     "Dummy.",
-     "No drug."
-    ],
-    "solution": "A substance that looks like the drug but has no active ingredient [B1]",
-    "year": "June 2020",
-    "paper": "AQA Combined Science Biology Paper 1F Q02",
-    "subtopic": "Drug development",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-infectiona-m062-f",
     "marks": 2,
     "prompt": "Give two ways the body prevents pathogens entering. (2)",
@@ -4572,36 +4332,6 @@
      "Include the unit in your answer."
     ],
     "solution": "Use rate = amount / time. [B1]\nRate = 48 / 2. [B1]\nRate = 24 bubbles per minute. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Rate calculations",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Bioenergetics · family 2"
-   },
-   {
-    "id": "gcse-cb-aqa-p1-t04-f02b-f",
-    "marks": 3,
-    "prompt": "A pondweed releases 90 bubbles of oxygen in 3 minutes. Calculate the mean rate in bubbles per minute. (3)",
-    "hints": [
-     "Divide the amount produced by the time taken.",
-     "Include the unit in your answer."
-    ],
-    "solution": "Use rate = amount / time. [B1]\nRate = 90 / 3. [B1]\nRate = 30 bubbles per minute. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Rate calculations",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Bioenergetics · family 2"
-   },
-   {
-    "id": "gcse-cb-aqa-p1-t04-f02c-f",
-    "marks": 3,
-    "prompt": "A plant releases 126 bubbles of oxygen in 6 minutes. Calculate the mean rate in bubbles per minute. (3)",
-    "hints": [
-     "Divide the amount produced by the time taken.",
-     "Include the unit in your answer."
-    ],
-    "solution": "Use rate = amount / time. [B1]\nRate = 126 / 6. [B1]\nRate = 21 bubbles per minute. [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Rate calculations",
@@ -4804,21 +4534,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Respiration",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Bioenergetics"
-   },
-   {
-    "id": "gcse-cb-aqa-bioenerget-n018-f",
-    "marks": 2,
-    "prompt": "Explain why plants need nitrate ions. (2)",
-    "hints": [
-     "Proteins.",
-     "Amino acids."
-    ],
-    "solution": "Combined with glucose to make amino acids [B1]\nWhich form proteins for growth [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Photosynthesis",
     "tier": "Foundation",
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Bioenergetics"
    },
@@ -5247,21 +4962,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Rate calculations",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Bioenergetics · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-bioenerget-m010-f",
-    "marks": 3,
-    "prompt": "Compare respiration in yeast and in human muscle when oxygen is short. (3)",
-    "hints": [
-     "Products.",
-     "Energy."
-    ],
-    "solution": "Muscle: lactic acid [B1]\nYeast: ethanol and CO₂ [B1]\nBoth release less energy than aerobic respiration [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Respiration",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Bioenergetics · family 1"
    },
@@ -6879,21 +6579,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
    },
    {
-    "id": "gcse-cb-aqa-homeostasi-m046-f",
-    "marks": 2,
-    "prompt": "Define homeostasis. (2)",
-    "hints": [
-     "Internal.",
-     "Changes."
-    ],
-    "solution": "Regulating internal conditions of the body [B1]\nTo maintain optimum conditions despite internal and external changes [B1]",
-    "year": "June 2019",
-    "paper": "AQA Combined Science Biology Paper 2H Q06",
-    "subtopic": "Homeostasis",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-homeostasi-m047-f",
     "marks": 1,
     "prompt": "Name the hormone released when blood glucose falls too low. (1)",
@@ -6905,21 +6590,6 @@
     "year": "June 2019",
     "paper": "AQA Combined Science Biology Paper 2H Q06",
     "subtopic": "Blood glucose",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-homeostasi-m051-f",
-    "marks": 1,
-    "prompt": "How do hormones travel from glands to their target organs? (1)",
-    "hints": [
-     "Transport system.",
-     "Plasma."
-    ],
-    "solution": "In the bloodstream [B1]",
-    "year": "June 2021",
-    "paper": "AQA Combined Science Biology Paper 2H Q01",
-    "subtopic": "Endocrine system",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
    },
@@ -8003,21 +7673,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
    },
    {
-    "id": "gcse-cb-aqa-inheritanc-m012-f",
-    "marks": 2,
-    "prompt": "Explain why bacteria evolve faster than mammals. (2)",
-    "hints": [
-     "Reproduction.",
-     "Generations."
-    ],
-    "solution": "Bacteria reproduce very rapidly [B1]\nMany generations in a short time [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Evolution",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-inheritanc-m013-f",
     "marks": 3,
     "prompt": "Explain why Darwin's theory wasn't accepted at first. (3)",
@@ -8944,21 +8599,6 @@
     "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
    },
    {
-    "id": "gcse-cb-aqa-ecology-n015-f",
-    "marks": 3,
-    "prompt": "Explain the role of microorganisms in cycling materials. (3)",
-    "hints": [
-     "Decay.",
-     "Mineral ions."
-    ],
-    "solution": "Microorganisms decompose dead organisms and waste [B1]\nReleasing CO₂ by respiration [B1]\nReturning mineral ions to the soil [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Decomposition",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
-   },
-   {
     "id": "gcse-cb-aqa-ecology-n016-f",
     "marks": 2,
     "prompt": "Define biodiversity and explain why it is important. (2)",
@@ -9045,21 +8685,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 2",
     "subtopic": "Maintaining biodiversity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-n022-f",
-    "marks": 2,
-    "prompt": "Give two ways humans reduce the land available for other animals and plants. (2)",
-    "hints": [
-     "Building.",
-     "Farming."
-    ],
-    "solution": "Building / quarrying [B1]\nFarming / dumping waste [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Land use",
     "tier": "Foundation",
     "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
    },
@@ -9209,21 +8834,6 @@
      "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"160\"/><line x1=\"48\" y1=\"20\" x2=\"48\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"104\" y1=\"20\" x2=\"104\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"132\" y1=\"20\" x2=\"132\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"188\" y1=\"20\" x2=\"188\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"216\" y1=\"20\" x2=\"216\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"244\" y1=\"20\" x2=\"244\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"272\" y1=\"20\" x2=\"272\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"52\" x2=\"300\" y2=\"52\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"84\" x2=\"300\" y2=\"84\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"116\" x2=\"300\" y2=\"116\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"148\" x2=\"300\" y2=\"148\" stroke-width=\"0.5\"/><rect x=\"49\" y=\"53\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"161\" y=\"21\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"245\" y=\"117\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"77\" y=\"149\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"189\" y=\"85\" width=\"26\" height=\"26\" stroke-width=\"3\"/><text x=\"160\" y=\"196\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">quadrats placed at random coordinates on a grid</text></svg>",
      "alt": "A field marked with a grid, with quadrats placed at random coordinates."
     }
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-n033-f",
-    "marks": 2,
-    "prompt": "Explain why red squirrel numbers fell when grey squirrels were introduced. (2)",
-    "hints": [
-     "Food.",
-     "Disease."
-    ],
-    "solution": "Grey squirrels outcompete reds for food / habitat [B1]\nCarry squirrel pox, which kills reds [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Competition",
-    "tier": "Foundation",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
    },
    {
     "id": "gcse-cb-aqa-ecology-n034-f",
@@ -9423,21 +9033,6 @@
     "subtopic": "Trophic levels",
     "tier": "Foundation",
     "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-m001-f",
-    "marks": 3,
-    "prompt": "Explain what is meant by habitat, population and community. (3)",
-    "hints": [
-     "Place.",
-     "Groups."
-    ],
-    "solution": "Habitat: where an organism lives [B1]\nPopulation: all organisms of one species in a habitat [B1]\nCommunity: populations of different species in a habitat [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Communities",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Ecology · family 1"
    },
    {
     "id": "gcse-cb-aqa-ecology-m002-f",
@@ -10004,36 +9599,6 @@
     "year": "June 2019",
     "paper": "AQA Combined Science Biology Paper 2H Q02",
     "subtopic": "Global warming",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Ecology · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-m048-f",
-    "marks": 2,
-    "prompt": "Give two ways to increase biodiversity in the UK. (2)",
-    "hints": [
-     "Breeding.",
-     "Habitats."
-    ],
-    "solution": "Breeding programmes for endangered species [B1]\nReplant hedgerows / reintroduce field margins [B1]",
-    "year": "June 2021",
-    "paper": "AQA Combined Science Biology Paper 2H Q02",
-    "subtopic": "Biodiversity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Ecology · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-m058-f",
-    "marks": 1,
-    "prompt": "Define ecosystem. (1)",
-    "hints": [
-     "Living and non-living.",
-     "Community."
-    ],
-    "solution": "The interaction of a community of organisms with the abiotic parts of their environment [B1]",
-    "year": "June 2024",
-    "paper": "AQA Combined Science Biology Paper 2H Q05",
-    "subtopic": "Ecosystems",
     "tier": "Foundation",
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Ecology · family 1"
    },

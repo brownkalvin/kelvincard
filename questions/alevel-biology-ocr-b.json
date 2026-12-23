@@ -906,19 +906,6 @@
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q6(b)",
      "subtopic": "Xerophytes"
-    },
-    {
-     "id": "bio-ocrb-2022-p2-06b-c",
-     "marks": 4,
-     "prompt": "Compare the structure of xylem vessels and phloem sieve tubes. (4)",
-     "hints": [
-      "Dead vs living.",
-      "Companion cells."
-     ],
-     "solution": "Xylem: dead cells, no end walls [B1]\nLignified walls [B1]\nPhloem: living sieve tube elements with sieve plates [B1]\nCompanion cells supply ATP; no lignin [B1]",
-     "year": "June 2022",
-     "paper": "OCR B Paper 2 Q6(b)",
-     "subtopic": "Xylem and phloem"
     }
    ]
   },
@@ -2805,7 +2792,7 @@
     {
      "id": "bio-ocrb-2019-p2-07ciii-b",
      "marks": 6,
-     "prompt": "From the previous cross (152 SY, 148 wc, 48 Sc, 52 wY), calculate the recombination frequency and explain what it shows. (6)",
+     "prompt": "In maize, plants heterozygous for seed shape (smooth or wrinkled) and seed colour (yellow or colourless) were test-crossed. The offspring were 152 smooth yellow, 148 wrinkled colourless, 48 smooth colourless and 52 wrinkled yellow. Calculate the recombination frequency and explain what it shows. (6)",
      "hints": [
       "Recombinants ÷ total.",
       "Map distance."

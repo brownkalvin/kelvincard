@@ -1514,25 +1514,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
    },
    {
-    "id": "gcse-phys-aqa-p1-t02-n060-f",
-    "marks": 2,
-    "prompt": "Two resistors are moved from series to parallel. How does the total resistance change? Give a reason. (2)",
-    "hints": [
-     "Decreases.",
-     "Paths."
-    ],
-    "solution": "Total resistance decreases [B1]\nMore paths for current [B1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 1F Q03",
-    "subtopic": "Parallel circuits",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M40 30 H150 M170 30 H300 V170 H40 V30 M40 100 H300\"/><path d=\"M150 18 V42 M162 12 V48\" stroke-width=\"3\"/><rect x=\"145\" y=\"88\" width=\"50\" height=\"24\" fill=\"var(--bg,#fff)\"/><rect x=\"145\" y=\"158\" width=\"50\" height=\"24\" fill=\"var(--bg,#fff)\"/><circle cx=\"70\" cy=\"30\" r=\"13\" fill=\"var(--bg,#fff)\"/><text x=\"70\" y=\"35\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"170\" y=\"82\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R₁</text><text x=\"170\" y=\"196\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R₂</text><text x=\"156\" y=\"10\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">cell</text></svg>",
-     "alt": "Parallel circuit: two resistors on separate branches connected across a cell, with an ammeter in the main line."
-    }
-   },
-   {
     "id": "gcse-phys-aqa-p1-t02-n063-f",
     "marks": 1,
     "prompt": "An ammeter reads a value when not connected. What type of error is this? (1)",
@@ -4908,21 +4889,6 @@
     "year": "June 2019",
     "paper": "AQA Physics Paper 2F Q02",
     "subtopic": "Red-shift",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t08-n042-f",
-    "marks": 2,
-    "prompt": "What did the Sun form from, and which force caused it to form? (2)",
-    "hints": [
-     "Cloud.",
-     "Pull."
-    ],
-    "solution": "A cloud of dust and gas (nebula) [B1]\nGravity [B1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2F Q01",
-    "subtopic": "Life cycle of stars",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
    },

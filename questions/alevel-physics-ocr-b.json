@@ -3012,19 +3012,6 @@
      "subtopic": "Kinetic model"
     },
     {
-     "id": "phys-ocrb-matterverysi-005",
-     "marks": 2,
-     "prompt": "Calculate the rms speed of particles of mass 6.6 × 10⁻²⁶ kg at 430 K. (2)",
-     "hints": [
-      "3kT/m.",
-      "Root."
-     ],
-     "solution": "c² = 3 × 1.38 × 10⁻²³ × 430 ÷ 6.6 × 10⁻²⁶ [M1]\nc_rms = 520 m s⁻¹ [A1]",
-     "year": "June 2022",
-     "paper": "OCR H557 Paper 1 Q38",
-     "subtopic": "rms speed"
-    },
-    {
      "id": "phys-ocrb-matterverysi-006",
      "marks": 2,
      "prompt": "Calculate the Boltzmann factor for an energy of 0.50 eV at 300 K. (2)",

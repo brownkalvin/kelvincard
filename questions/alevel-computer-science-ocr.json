@@ -436,7 +436,7 @@
    {
     "id": "cs-ocr-2022-p1-02a-b",
     "marks": 9,
-    "prompt": "Using the same tables:\n(i) Write SQL to list all Premium members who joined after 01/01/2018. (3)\n(ii) Write SQL to change User002's package to Premium. (2)\n(iii) Write SQL to delete User003. (2)\n(iv) Write SQL to add a new package Student, £4.99, with adverts. (2)",
+    "prompt": "A streaming service uses these tables: Membership(Username, FirstName, StartDate, PackageType) and Package(PackageType, CostPerMonth, Adverts).\n(i) Write SQL to list all Premium members who joined after 01/01/2018. (3)\n(ii) Write SQL to change User002's package to Premium. (2)\n(iii) Write SQL to delete User003. (2)\n(iv) Write SQL to add a new package Student, £4.99, with adverts. (2)",
     "hints": [
      "AND conditions.",
      "UPDATE / DELETE / INSERT."

@@ -7118,21 +7118,6 @@
     "inspiredBy": "AQA 8464 Physics Paper 2 style · Magnetism and electromagnetism · family 1"
    },
    {
-    "id": "gcse-cp-aqa-magnetisma-m056-f",
-    "marks": 1,
-    "prompt": "Why does a compass point the same way when it is away from any magnet? (1)",
-    "hints": [
-     "Earth.",
-     "Field."
-    ],
-    "solution": "It aligns with the Earth's magnetic field [B1]",
-    "year": "June 2022",
-    "paper": "AQA Combined Science Physics Paper 2F Q04",
-    "subtopic": "Earth's magnetism",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8464 Physics Paper 2 style · Magnetism and electromagnetism · family 1"
-   },
-   {
     "id": "gcse-cp-aqa-magnetisma-m057-f",
     "marks": 1,
     "prompt": "Why do plotting compasses all point the same way when no current flows in a nearby wire? (1)",

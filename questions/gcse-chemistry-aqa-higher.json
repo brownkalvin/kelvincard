@@ -1214,21 +1214,6 @@
     "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Bonding, structure, and the properties of matter"
    },
    {
-    "id": "gcse-chem-aqa-p1-t02-n011",
-    "marks": 3,
-    "prompt": "Explain why graphite is soft and slippery. (3)",
-    "hints": [
-     "Layers.",
-     "Weak forces between."
-    ],
-    "solution": "Layers of hexagonal rings [B1]\nNo covalent bonds between layers [B1]\nLayers slide over each other [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Chemistry Paper 1",
-    "subtopic": "Giant covalent structures",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Bonding, structure, and the properties of matter"
-   },
-   {
     "id": "gcse-chem-aqa-p1-t02-n012",
     "marks": 3,
     "prompt": "Describe the structures and one use each of graphene and fullerenes. (3)",
@@ -4083,21 +4068,6 @@
     "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Chemical changes"
    },
    {
-    "id": "gcse-chem-aqa-p1-t04-n031",
-    "marks": 6,
-    "prompt": "Describe how to make pure, dry magnesium sulfate crystals from a metal oxide and dilute acid. (6)",
-    "hints": [
-     "MgO + H₂SO₄.",
-     "Excess and filter."
-    ],
-    "solution": "Warm dilute sulfuric acid [B1]\nAdd magnesium oxide until in excess [B1]\nFilter to remove excess oxide [B1]\nHeat filtrate to evaporate some water [B1]\nLeave to cool and crystallise [B1]\nPat crystals dry with filter paper [B1]",
-    "year": "June 2018",
-    "paper": "AQA Chemistry Paper 1H Q01",
-    "subtopic": "Salts",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Chemical changes"
-   },
-   {
     "id": "gcse-chem-aqa-p1-t04-n032",
     "marks": 4,
     "prompt": "Describe a valid method to place an unknown metal in the reactivity series using copper sulfate solution. (4)",
@@ -4320,21 +4290,6 @@
     "year": "June 2018",
     "paper": "AQA Chemistry Paper 1H Q03",
     "subtopic": "Fuel cells",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Chemical changes"
-   },
-   {
-    "id": "gcse-chem-aqa-p1-t04-n047",
-    "marks": 1,
-    "prompt": "Explain why alkaline batteries eventually stop working. (1)",
-    "hints": [
-     "Reactants.",
-     "Used up."
-    ],
-    "solution": "A reactant is used up [B1]",
-    "year": "June 2018",
-    "paper": "AQA Chemistry Paper 1H Q03",
-    "subtopic": "Chemical cells",
     "tier": "Higher",
     "inspiredBy": "AQA 8462 Chemistry Paper 1 style · Chemical changes"
    },
@@ -6388,21 +6343,6 @@
     }
    },
    {
-    "id": "gcse-chem-aqa-p2-t06-n049",
-    "marks": 3,
-    "prompt": "Explain how increasing pressure affects the rate of a reaction between gases. (3)",
-    "hints": [
-     "Particles closer.",
-     "Collisions."
-    ],
-    "solution": "Particles closer together [B1]\nMore frequent collisions [B1]\nFaster rate [B1]",
-    "year": "June 2021",
-    "paper": "AQA Chemistry Paper 2F Q04",
-    "subtopic": "Rates",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · The rate and extent of chemical change"
-   },
-   {
     "id": "gcse-chem-aqa-p2-t06-n050",
     "marks": 2,
     "prompt": "Describe an error in setting up a delivery tube for collecting hydrogen and the problem it causes. (2)",
@@ -6430,21 +6370,6 @@
      "Rate."
     ],
     "solution": "32 g/dm³ [B1]",
-    "year": "June 2024",
-    "paper": "AQA Chemistry Paper 2F Q05",
-    "subtopic": "Rates",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · The rate and extent of chemical change"
-   },
-   {
-    "id": "gcse-chem-aqa-p2-t06-n052",
-    "marks": 2,
-    "prompt": "Explain why a higher concentration of thiosulfate increases the rate. (2)",
-    "hints": [
-     "Particles.",
-     "Collisions."
-    ],
-    "solution": "More particles in the same volume [B1]\nMore frequent collisions [B1]",
     "year": "June 2024",
     "paper": "AQA Chemistry Paper 2F Q05",
     "subtopic": "Rates",
@@ -6744,21 +6669,6 @@
      "Ester."
     ],
     "solution": "With carbonate: salt, water and CO₂ (fizzes) [B1]\nWith ethanol and acid catalyst [B1]\nForms the ester ethyl ethanoate [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Chemistry Paper 2",
-    "subtopic": "Carboxylic acids",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Organic chemistry"
-   },
-   {
-    "id": "gcse-chem-aqa-p2-t07-n015",
-    "marks": 2,
-    "prompt": "Explain why ethanoic acid is a weak acid. (2)",
-    "hints": [
-     "Partially ionise.",
-     "pH."
-    ],
-    "solution": "It only partially ionises in water [B1]\nGives a higher pH than a strong acid of the same concentration [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Chemistry Paper 2",
     "subtopic": "Carboxylic acids",
@@ -8334,21 +8244,6 @@
     }
    },
    {
-    "id": "gcse-chem-aqa-p2-t08-n049",
-    "marks": 4,
-    "prompt": "Explain why ethanoic acid produces gas more slowly with a carbonate than nitric acid of the same concentration. (4)",
-    "hints": [
-     "Weak.",
-     "H⁺."
-    ],
-    "solution": "Ethanoic acid is weak, nitric acid is strong [B1]\nEthanoic acid only partially ionises [B1]\nLower H⁺ concentration [B1]\nFewer collisions with H⁺ per second [B1]",
-    "year": "June 2025",
-    "paper": "AQA Chemistry Paper 2H Q07",
-    "subtopic": "Strong and weak acids",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Chemical analysis"
-   },
-   {
     "id": "gcse-chem-aqa-p2-t08-n050",
     "marks": 2,
     "prompt": "Describe how to confirm aluminium ions in a solution that gives a white precipitate with NaOH. (2)",
@@ -9404,21 +9299,6 @@
     "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
    },
    {
-    "id": "gcse-chem-aqa-p2-t10-n006",
-    "marks": 3,
-    "prompt": "Describe how phytomining extracts copper. (3)",
-    "hints": [
-     "Plants.",
-     "Ash."
-    ],
-    "solution": "Plants absorb metal compounds from low-grade ores [B1]\nPlants harvested and burnt [B1]\nAsh contains metal compounds, extracted by electrolysis or displacement [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Chemistry Paper 2",
-    "subtopic": "Alternative metal extraction",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
-   },
-   {
     "id": "gcse-chem-aqa-p2-t10-n007",
     "marks": 2,
     "prompt": "Describe bioleaching. (2)",
@@ -9839,21 +9719,6 @@
     "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
    },
    {
-    "id": "gcse-chem-aqa-p2-t10-n035",
-    "marks": 2,
-    "prompt": "Explain how magnesium blocks attached to steel ships prevent rusting. (2)",
-    "hints": [
-     "Sacrificial.",
-     "Reactivity."
-    ],
-    "solution": "Magnesium is more reactive than iron [B1]\nIt corrodes instead of the steel [B1]",
-    "year": "June 2019",
-    "paper": "AQA Chemistry Paper 2H Q04",
-    "subtopic": "Corrosion",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
-   },
-   {
     "id": "gcse-chem-aqa-p2-t10-n036",
     "marks": 2,
     "prompt": "Explain why aluminium window frames do not corrode. (2)",
@@ -10150,21 +10015,6 @@
     "year": "June 2019",
     "paper": "AQA Chemistry Paper 2F Q05",
     "subtopic": "Polymers",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
-   },
-   {
-    "id": "gcse-chem-aqa-p2-t10-n057",
-    "marks": 2,
-    "prompt": "Give two reasons gold alloys are used in jewellery. (2)",
-    "hints": [
-     "Harder.",
-     "Cost."
-    ],
-    "solution": "Harder than pure gold / more durable [B1]\nCheaper [B1]",
-    "year": "June 2020",
-    "paper": "AQA Chemistry Paper 2F Q05",
-    "subtopic": "Alloys",
     "tier": "Higher",
     "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
    },

@@ -1641,19 +1641,6 @@
      "subtopic": "Oblique collisions"
     },
     {
-     "id": "phys-ocra-newtonslawsa-011",
-     "marks": 2,
-     "prompt": "A 2.0 kg trolley at 3.0 m s⁻¹ east collides and sticks with a 1.0 kg trolley at 4.0 m s⁻¹ north. Calculate the final speed. (2)",
-     "hints": [
-      "Add momentum vectors.",
-      "Total mass."
-     ],
-     "solution": "p = √(6.0² + 4.0²) = 7.2 kg m s⁻¹ [M1]\nv = 2.4 m s⁻¹ [A1]",
-     "year": "June 2024",
-     "paper": "OCR H556 Paper 1 MCQ",
-     "subtopic": "Inelastic collisions"
-    },
-    {
      "id": "phys-ocra-newtonslawsa-012",
      "marks": 3,
      "prompt": "Explain, using Newton's laws, how expelling gas backwards accelerates a rocket. (3)",

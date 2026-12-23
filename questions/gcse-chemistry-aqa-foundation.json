@@ -3711,21 +3711,6 @@
     }
    },
    {
-    "id": "gcse-chem-aqa-p2-t06-n049-f",
-    "marks": 3,
-    "prompt": "Explain how increasing pressure affects the rate of a reaction between gases. (3)",
-    "hints": [
-     "Particles closer.",
-     "Collisions."
-    ],
-    "solution": "Particles closer together [B1]\nMore frequent collisions [B1]\nFaster rate [B1]",
-    "year": "June 2021",
-    "paper": "AQA Chemistry Paper 2F Q04",
-    "subtopic": "Rates",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · The rate and extent of chemical change"
-   },
-   {
     "id": "gcse-chem-aqa-p2-t06-n050-f",
     "marks": 2,
     "prompt": "Describe an error in setting up a delivery tube for collecting hydrogen and the problem it causes. (2)",
@@ -3753,21 +3738,6 @@
      "Rate."
     ],
     "solution": "32 g/dm³ [B1]",
-    "year": "June 2024",
-    "paper": "AQA Chemistry Paper 2F Q05",
-    "subtopic": "Rates",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · The rate and extent of chemical change"
-   },
-   {
-    "id": "gcse-chem-aqa-p2-t06-n052-f",
-    "marks": 2,
-    "prompt": "Explain why a higher concentration of thiosulfate increases the rate. (2)",
-    "hints": [
-     "Particles.",
-     "Collisions."
-    ],
-    "solution": "More particles in the same volume [B1]\nMore frequent collisions [B1]",
     "year": "June 2024",
     "paper": "AQA Chemistry Paper 2F Q05",
     "subtopic": "Rates",
@@ -6317,21 +6287,6 @@
     "year": "June 2019",
     "paper": "AQA Chemistry Paper 2F Q05",
     "subtopic": "Glass",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
-   },
-   {
-    "id": "gcse-chem-aqa-p2-t10-n057-f",
-    "marks": 2,
-    "prompt": "Give two reasons gold alloys are used in jewellery. (2)",
-    "hints": [
-     "Harder.",
-     "Cost."
-    ],
-    "solution": "Harder than pure gold / more durable [B1]\nCheaper [B1]",
-    "year": "June 2020",
-    "paper": "AQA Chemistry Paper 2F Q05",
-    "subtopic": "Alloys",
     "tier": "Foundation",
     "inspiredBy": "AQA 8462 Chemistry Paper 2 style · Using resources"
    },

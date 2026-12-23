@@ -38,21 +38,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
    },
    {
-    "id": "gcse-bio-aqa-p1-t01-f02b",
-    "marks": 3,
-    "prompt": "A microscope image of a bacterium is 24 mm long. The actual bacterium is 4 micrometres long. Calculate the magnification. (3)",
-    "hints": [
-     "Make the units the same first.",
-     "Use magnification = image size ÷ actual size."
-    ],
-    "solution": "Convert 24 mm to 24 000 micrometres. [B1]\nUse magnification = image size / actual size. [B1]\nMagnification = 24 000 / 4 = 6000. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Microscopy",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t01-f03a",
     "marks": 4,
     "prompt": "Describe a method to investigate osmosis in cylinders of potato tissue and explain how the results would show the concentration at which there is no net movement of water. (4)",
@@ -364,21 +349,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Biology Paper 1",
     "subtopic": "Osmosis required practical",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t01-n019",
-    "marks": 4,
-    "prompt": "Describe how to prepare an uncontaminated culture of bacteria on an agar plate. (4)",
-    "hints": [
-     "Sterilise.",
-     "Lid and temperature."
-    ],
-    "solution": "Sterilise Petri dish and agar before use [B1]\nPass the inoculating loop through a flame [B1]\nTape the lid on and store upside down [B1]\nIncubate at no more than 25 °C to reduce growth of pathogens [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Culturing microorganisms",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
    },
@@ -1032,21 +1002,6 @@
     "year": "June 2020",
     "paper": "AQA Biology Paper 1F Q02",
     "subtopic": "Stem cells",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t01-n063",
-    "marks": 1,
-    "prompt": "How is a root hair cell adapted for absorption? (1)",
-    "hints": [
-     "Shape.",
-     "Area."
-    ],
-    "solution": "Long projection gives a large surface area [B1]",
-    "year": "June 2021",
-    "paper": "AQA Biology Paper 1F Q01",
-    "subtopic": "Specialised cells",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
    },
@@ -2459,21 +2414,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response · family 2"
    },
    {
-    "id": "gcse-bio-aqa-p1-t03-f03a",
-    "marks": 4,
-    "prompt": "Describe how the body prevents pathogens from entering and responds if they do enter. (4)",
-    "hints": [
-     "Start with barriers at body surfaces.",
-     "Then consider white blood cells."
-    ],
-    "solution": "Skin forms a physical barrier and produces antimicrobial secretions. [B1]\nMucus and cilia in the respiratory tract trap and move pathogens away. [B1]\nWhite blood cells can engulf pathogens by phagocytosis. [B1]\nLymphocytes produce antibodies and antitoxins. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Defence systems",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response · family 3"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t03-f04a",
     "marks": 4,
     "prompt": "Explain how monoclonal antibodies are produced and give one use. (4)",
@@ -2969,21 +2909,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
    },
    {
-    "id": "gcse-bio-aqa-p1-t03-n032",
-    "marks": 4,
-    "prompt": "Describe how a scientist could produce a monoclonal antibody against a virus protein. (4)",
-    "hints": [
-     "Mouse.",
-     "Hybridoma."
-    ],
-    "solution": "Inject the protein into a mouse to stimulate lymphocytes [B1]\nLymphocytes producing the antibody are collected [B1]\nFused with tumour cells to make hybridoma cells [B1]\nHybridoma cells cloned; antibody collected and purified [B1]",
-    "year": "June 2018",
-    "paper": "AQA Biology Paper 1H Q05",
-    "subtopic": "Monoclonal antibodies",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t03-n033",
     "marks": 5,
     "prompt": "Explain how magnesium deficiency causes yellow leaves and stunted growth. (5)",
@@ -3250,21 +3175,6 @@
     "year": "June 2023",
     "paper": "AQA Biology Paper 1H Q01",
     "subtopic": "Drug development",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t03-n052",
-    "marks": 1,
-    "prompt": "Why are drugs that destroy viruses hard to develop? (1)",
-    "hints": [
-     "Inside cells.",
-     "Damage."
-    ],
-    "solution": "Viruses live inside cells, so drugs could damage body cells [B1]",
-    "year": "June 2024",
-    "paper": "AQA Biology Paper 1H Q06",
-    "subtopic": "Viral diseases",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
    },
@@ -4105,21 +4015,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
    },
    {
-    "id": "gcse-bio-aqa-p1-t04-n033",
-    "marks": 1,
-    "prompt": "Explain why the rate of photosynthesis falls between 35 °C and 45 °C. (1)",
-    "hints": [
-     "Enzymes.",
-     "Shape."
-    ],
-    "solution": "Enzymes are denatured [B1]",
-    "year": "June 2020",
-    "paper": "AQA Biology Paper 1H Q01",
-    "subtopic": "Photosynthesis",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t04-n034",
     "marks": 3,
     "prompt": "A leaf kept in light then in the dark for two days had glucose but no starch. Explain why. (3)",
@@ -4501,25 +4396,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response"
    },
    {
-    "id": "gcse-bio-aqa-p2-t05-n003",
-    "marks": 4,
-    "prompt": "Describe the pathway of a reflex arc. (4)",
-    "hints": [
-     "Receptor to effector.",
-     "Neurones."
-    ],
-    "solution": "Stimulus detected by receptor [B1]\nSensory neurone carries impulse to the spinal cord [B1]\nRelay neurone passes impulse to motor neurone [B1]\nMotor neurone carries impulse to effector (muscle) [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 2",
-    "subtopic": "Nervous system",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"240\" y=\"40\" width=\"80\" height=\"90\" rx=\"30\"/><text x=\"280\" y=\"30\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">spinal cord</text><circle cx=\"30\" cy=\"40\" r=\"8\"/><text x=\"30\" y=\"25\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">receptor</text><path d=\"M38 40 H250\"/><line x1=\"150\" y1=\"40\" x2=\"170\" y2=\"40\"/><path d=\"M170 40L161.7 43.5L161.7 36.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"130\" y=\"32\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">sensory neurone</text><path d=\"M255 45 V115\"/><text x=\"300\" y=\"85\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">relay</text><path d=\"M250 120 H60\"/><line x1=\"150\" y1=\"120\" x2=\"130\" y2=\"120\"/><path d=\"M130 120L138.3 116.5L138.3 123.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"140\" y=\"140\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">motor neurone</text><rect x=\"25\" y=\"105\" width=\"35\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.1\"/><text x=\"42\" y=\"160\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">effector (muscle)</text></svg>",
-     "alt": "Reflex arc: receptor → sensory neurone → relay neurone in the spinal cord → motor neurone → effector."
-    }
-   },
-   {
     "id": "gcse-bio-aqa-p2-t05-n004",
     "marks": 3,
     "prompt": "Explain how impulses cross a synapse. (3)",
@@ -4787,21 +4663,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response"
    },
    {
-    "id": "gcse-bio-aqa-p2-t05-n021",
-    "marks": 3,
-    "prompt": "Explain why a shoot grows towards light. (3)",
-    "hints": [
-     "Auxin.",
-     "Unequal growth."
-    ],
-    "solution": "Auxin moves to the shaded side of the shoot [B1]\nAuxin stimulates cell elongation in shoots [B1]\nShaded side grows faster, so the shoot bends towards light [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 2",
-    "subtopic": "Plant hormones",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response"
-   },
-   {
     "id": "gcse-bio-aqa-p2-t05-n022",
     "marks": 3,
     "prompt": "Give three uses of plant hormones in agriculture or horticulture. (3)",
@@ -4952,21 +4813,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Biology Paper 2",
     "subtopic": "Hormones in reproduction",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response"
-   },
-   {
-    "id": "gcse-bio-aqa-p2-t05-n033",
-    "marks": 3,
-    "prompt": "Explain why roots grow downwards. (3)",
-    "hints": [
-     "Gravity.",
-     "Auxin inhibits root growth."
-    ],
-    "solution": "Auxin collects on the lower side of the root [B1]\nIn roots, auxin inhibits cell elongation [B1]\nUpper side grows faster, so root bends down [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 2",
-    "subtopic": "Plant hormones",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 2 style · Homeostasis and response"
    },
@@ -7231,21 +7077,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Biology Paper 2",
     "subtopic": "Deforestation",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 2 style · Ecology"
-   },
-   {
-    "id": "gcse-bio-aqa-p2-t07-n017",
-    "marks": 3,
-    "prompt": "Explain why destroying peat bogs contributes to climate change. (3)",
-    "hints": [
-     "Carbon store.",
-     "Decay."
-    ],
-    "solution": "Peat stores carbon [B1]\nBurning or draining peat releases CO₂ [B1]\nCO₂ is a greenhouse gas, increasing global warming [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 2",
-    "subtopic": "Peat bogs",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 2 style · Ecology"
    },

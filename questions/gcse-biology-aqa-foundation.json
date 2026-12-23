@@ -38,21 +38,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
    },
    {
-    "id": "gcse-bio-aqa-p1-t01-f02b-f",
-    "marks": 3,
-    "prompt": "A microscope image of a bacterium is 24 mm long. The actual bacterium is 4 micrometres long. Calculate the magnification. (3)",
-    "hints": [
-     "Make the units the same first.",
-     "Use magnification = image size ÷ actual size."
-    ],
-    "solution": "Convert 24 mm to 24 000 micrometres. [B1]\nUse magnification = image size / actual size. [B1]\nMagnification = 24 000 / 4 = 6000. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Microscopy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t01-f03a-f",
     "marks": 4,
     "prompt": "Describe a method to investigate osmosis in cylinders of potato tissue and explain how the results would show the concentration at which there is no net movement of water. (4)",
@@ -769,21 +754,6 @@
     "year": "June 2020",
     "paper": "AQA Biology Paper 1F Q02",
     "subtopic": "Cell division",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t01-n063-f",
-    "marks": 1,
-    "prompt": "How is a root hair cell adapted for absorption? (1)",
-    "hints": [
-     "Shape.",
-     "Area."
-    ],
-    "solution": "Long projection gives a large surface area [B1]",
-    "year": "June 2021",
-    "paper": "AQA Biology Paper 1F Q01",
-    "subtopic": "Specialised cells",
     "tier": "Foundation",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
    },
@@ -2267,21 +2237,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
    },
    {
-    "id": "gcse-bio-aqa-p1-t03-n052-f",
-    "marks": 1,
-    "prompt": "Why are drugs that destroy viruses hard to develop? (1)",
-    "hints": [
-     "Inside cells.",
-     "Damage."
-    ],
-    "solution": "Viruses live inside cells, so drugs could damage body cells [B1]",
-    "year": "June 2024",
-    "paper": "AQA Biology Paper 1H Q06",
-    "subtopic": "Viral diseases",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Infection and response"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t03-n053-f",
     "marks": 1,
     "prompt": "Why can't viruses be grown on agar? (1)",
@@ -2938,21 +2893,6 @@
      "÷ 3."
     ],
     "solution": "57.3 ÷ 3 [M1]\n= 19.1 cm³/hour [A1]",
-    "year": "June 2020",
-    "paper": "AQA Biology Paper 1H Q01",
-    "subtopic": "Photosynthesis",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t04-n033-f",
-    "marks": 1,
-    "prompt": "Explain why the rate of photosynthesis falls between 35 °C and 45 °C. (1)",
-    "hints": [
-     "Enzymes.",
-     "Shape."
-    ],
-    "solution": "Enzymes are denatured [B1]",
     "year": "June 2020",
     "paper": "AQA Biology Paper 1H Q01",
     "subtopic": "Photosynthesis",

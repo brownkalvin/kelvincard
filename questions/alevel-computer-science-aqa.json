@@ -780,7 +780,7 @@
    {
     "id": "cs-aqa-2019-p2-11-b",
     "marks": 10,
-    "prompt": "Same format (8-bit mantissa, 4-bit exponent, normalised).\n(i) Give the largest positive number in binary and denary. (2)\n(ii) Calculate the value of mantissa 01101000, exponent 0011. (2)\n(iii) Represent 12.5. (3)\n(iv) Represent −5.5. (3)",
+    "prompt": "A floating-point format uses an 8-bit two's complement mantissa and a 4-bit two's complement exponent, normalised.\n(i) Give the largest positive number in binary and denary. (2)\n(ii) Calculate the value of mantissa 01101000, exponent 0011. (2)\n(iii) Represent 12.5. (3)\n(iv) Represent −5.5. (3)",
     "hints": [
      "01111111, 0111.",
      "Normalise then negate."
@@ -1014,7 +1014,7 @@
    {
     "id": "cs-aqa-2023-p2-06-b",
     "marks": 8,
-    "prompt": "Same format.\n(i) Calculate the value of 10110000 0100. (2)\n(ii) Represent 0.375. (3)\n(iii) Normalise 00011000 0101. (3)",
+    "prompt": "A floating-point format uses an 8-bit two's complement mantissa followed by a 4-bit two's complement exponent.\n(i) Calculate the value of 10110000 0100. (2)\n(ii) Represent 0.375. (3)\n(iii) Normalise 00011000 0101. (3)",
     "hints": [
      "Negative mantissa.",
      "Shift left, reduce exponent."
@@ -1455,7 +1455,7 @@
    {
     "id": "cs-aqa-2022-p2-09-b",
     "marks": 10,
-    "prompt": "Using the same program, location 120 holds 6 and 121 holds 3.\n(i) Trace R0, R1 and R3. (4)\n(ii) State the final value in 122. (1)\n(iii) Explain the purpose of AND R2, R1, #1. (2)\n(iv) Explain what LSR R1, R1, #1 does to R1's value. (2)\n(v) Name the addressing mode in MOV R3, #0. (1)",
+    "prompt": "Program:\nLDR R0, 120 / LDR R1, 121 / MOV R3, #0\nloop: CMP R1, #0 / BEQ exit / AND R2, R1, #1 / CMP R2, #0 / BEQ skip / ADD R3, R3, R0\nskip: LSL R0, R0, #1 / LSR R1, R1, #1 / B loop\nexit: STR R3, 122 / HALT\nLocation 120 holds 6 and 121 holds 3.\n(i) Trace R0, R1 and R3. (4)\n(ii) State the final value in 122. (1)\n(iii) Explain the purpose of AND R2, R1, #1. (2)\n(iv) Explain what LSR R1, R1, #1 does to R1's value. (2)\n(v) Name the addressing mode in MOV R3, #0. (1)",
     "hints": [
      "Test the least significant bit.",
      "Divide by 2."

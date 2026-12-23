@@ -1521,7 +1521,7 @@
     {
      "id": "phys-aqa-mechanicsand-019",
      "marks": 2,
-     "prompt": "Explain, without calculation, how the motion afterwards would differ if the collision were perfectly elastic. (2)",
+     "prompt": "A moving truck collides with a stationary truck and they couple together. Explain, without calculation, how the motion after the collision would differ if the collision were perfectly elastic instead. (2)",
      "hints": [
       "Separate.",
       "KE conserved."
@@ -2664,7 +2664,7 @@
     {
      "id": "phys-aqa-furthermecha-031",
      "marks": 2,
-     "prompt": "The same mass is hung on a spring of stiffness 3k (spring above: 2.0 Hz). Find the frequency of maximum amplitude. (2)",
+     "prompt": "A mass on a spring of stiffness k has a natural frequency of 2.0 Hz. The same mass is moved to a spring of stiffness 3k and driven over a range of frequencies. Find the frequency of maximum amplitude. (2)",
      "hints": [
       "f ∝ √k.",
       "√3."
@@ -3034,7 +3034,7 @@
     {
      "id": "phys-aqa-fieldsandthe-017",
      "marks": 2,
-     "prompt": "The same coil (area 1.6 × 10⁻³ m², 0.40 T) rotates, giving a peak emf of 6.0 mV. Calculate its angular speed. (2)",
+     "prompt": "A single-turn coil of area 1.6 × 10⁻³ m² rotates at a steady rate in a uniform magnetic field of flux density 0.40 T, giving a peak emf of 6.0 mV. Calculate its angular speed. (2)",
      "hints": [
       "ε = BANω.",
       "N = 1."

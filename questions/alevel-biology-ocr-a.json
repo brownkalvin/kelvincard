@@ -6,19 +6,6 @@
    "category": "Module 1",
    "questions": [
     {
-     "id": "bio-ocra-2018-p1-20b-a",
-     "marks": 5,
-     "prompt": "(i) Give three common errors students make when plotting a graph of absorbance against ethanol concentration. (3)\n(ii) Explain how carrying out replicates improves the investigation. (2)",
-     "hints": [
-      "Axes, scales, plotting.",
-      "Means and anomalies."
-     ],
-     "solution": "(i) Axes not labelled / missing units [B1]\nNon-linear / uneven scale, or scale using less than half the grid [B1]\nPoints joined dot-to-dot with a smoothed curve / extrapolated beyond the data / plotted inaccurately [B1]\n(ii) Allow anomalies to be identified and excluded [B1]\nMeans can be calculated, increasing confidence / repeatability [B1]",
-     "year": "June 2018",
-     "paper": "OCR A Paper 1 Q20(b)",
-     "subtopic": "Graph skills"
-    },
-    {
      "id": "bio-ocra-2018-p1-20b-b",
      "marks": 5,
      "prompt": "Explain when a line of best fit should be straight, curved or replaced by joining points with straight lines. (5)",
@@ -1670,7 +1657,7 @@
     {
      "id": "bio-ocra-2023-p2-17c-a",
      "marks": 3,
-     "prompt": "At 20 a.u., the volume of oxygen rose rapidly for 90 s, then levelled off at 120 cm³.\n\nExplain these results. (3)",
+     "prompt": "Catalase was added to a solution of hydrogen peroxide and the oxygen given off was collected. The volume of oxygen rose rapidly for 90 s, then levelled off at 120 cm³.\n\nExplain these results. (3)",
      "hints": [
       "Substrate used up.",
       "Final volume."
@@ -5286,19 +5273,6 @@
      "year": "June 2019",
      "paper": "OCR A Paper 1 Q14",
      "subtopic": "Photosynthetic pigments"
-    },
-    {
-     "id": "bio-ocra-2019-p1-22a-a",
-     "marks": 4,
-     "prompt": "Describe the light-independent stage (Calvin cycle) of photosynthesis, naming the molecules involved. (4)",
-     "hints": [
-      "CO₂ + RuBP.",
-      "GP → TP."
-     ],
-     "solution": "CO₂ combines with RuBP (5C), catalysed by RuBisCO [B1]\nForms two molecules of GP (3C) [B1]\nGP is reduced to triose phosphate (TP) using ATP and reduced NADP [B1]\nSome TP used to make glucose, amino acids, lipids; most regenerates RuBP using ATP [B1]",
-     "year": "June 2019",
-     "paper": "OCR A Paper 1 Q22(a)",
-     "subtopic": "Light-independent stage"
     },
     {
      "id": "bio-ocra-2019-p1-22a-b",

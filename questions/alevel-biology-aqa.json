@@ -1184,19 +1184,6 @@
     "subtopic": "Amino acids"
    },
    {
-    "id": "bio-p3-2025-04.1-a",
-    "marks": 1,
-    "prompt": "Describe the general structure of an amino acid. (1)",
-    "hints": [
-     "Central carbon.",
-     "Four groups."
-    ],
-    "solution": "Central carbon with an amine group (NH₂), carboxyl group (COOH), hydrogen and a variable R group. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Amino acids"
-   },
-   {
     "id": "bio-p3-2025-04.1-c",
     "marks": 1,
     "prompt": "Describe a chemical test for proteins and the positive result. (1)",
@@ -1858,7 +1845,7 @@
    {
     "id": "bio-p1-2025-02.3-b",
     "marks": 1,
-    "prompt": "Using the same values (substrate 40 kJ; peak 120 kJ without enzyme, 80 kJ with; products 10 kJ), by how much does the enzyme lower the activation energy?\n\nChoose one answer.\n\nA  30 kJ\nB  40 kJ\nC  70 kJ\nD  80 kJ (1)",
+    "prompt": "On an energy diagram for a reaction, the substrate is at 40 kJ and the products are at 10 kJ. The peak is at 120 kJ without the enzyme and at 80 kJ with it. By how much does the enzyme lower the activation energy?\n\nChoose one answer.\n\nA  30 kJ\nB  40 kJ\nC  70 kJ\nD  80 kJ (1)",
     "hints": [
      "Find the activation energy with and without.",
      "Subtract."
@@ -1871,7 +1858,7 @@
    {
     "id": "bio-p1-2025-02.3-c",
     "marks": 1,
-    "prompt": "Using the same values (substrate 40 kJ; products 10 kJ), how much energy is released by the reaction?\n\nChoose one answer.\n\nA  10 kJ\nB  20 kJ\nC  30 kJ\nD  40 kJ (1)",
+    "prompt": "On an energy diagram for a reaction, the substrate is at 40 kJ and the products are at 10 kJ. How much energy is released by the reaction?\n\nChoose one answer.\n\nA  10 kJ\nB  20 kJ\nC  30 kJ\nD  40 kJ (1)",
     "hints": [
      "Compare substrate and product energy.",
      "Does the enzyme change this?"
@@ -2117,19 +2104,6 @@
     "subtopic": "Enzyme activation"
    },
    {
-    "id": "bio-p3-2017-05.2-b",
-    "marks": 2,
-    "prompt": "Explain how a non-competitive inhibitor reduces the rate of an enzyme-controlled reaction. (2)",
-    "hints": [
-     "Where does it bind?",
-     "What happens to the active site?"
-    ],
-    "solution": "Binds to a site other than the active site (allosteric site) [B1]\nChanges the shape of the active site, so substrate can't bind / fewer E–S complexes. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 3 Q05.2",
-    "subtopic": "Inhibition"
-   },
-   {
     "id": "bio-p3-2018-01.2-b",
     "marks": 2,
     "prompt": "Explain why an enzyme from the stomach works best at pH 2 but is inactive at pH 8. (2)",
@@ -2225,19 +2199,6 @@
     "year": "June 2021",
     "paper": "AQA Paper 1 Q10.1",
     "subtopic": "DNA structure"
-   },
-   {
-    "id": "bio-p1-2022-07.1-a",
-    "marks": 3,
-    "prompt": "Give three differences between DNA and mRNA. (3)",
-    "hints": [
-     "Count the strands.",
-     "Compare sugar and bases."
-    ],
-    "solution": "DNA double-stranded; mRNA single-stranded [B1]\nDNA has deoxyribose; mRNA ribose [B1]\nDNA has thymine; mRNA uracil [B1]\nDNA much longer / mRNA has no hydrogen bonds between bases. [B1]\nAny 3 of these points — max 3 marks.",
-    "year": "June 2022",
-    "paper": "AQA Paper 1 Q07.1",
-    "subtopic": "DNA and RNA"
    },
    {
     "id": "bio-p1-2022-07.1-b",
@@ -2558,32 +2519,6 @@
     "subtopic": "ATP"
    },
    {
-    "id": "bio-p2-spec-02.2-a",
-    "marks": 2,
-    "prompt": "Give two ways in which ATP is suitable as the immediate energy source for cells. (2)",
-    "hints": [
-     "How much energy per hydrolysis?",
-     "How fast?"
-    ],
-    "solution": "Releases a small, manageable amount of energy / little lost as heat [B1]\nRapidly hydrolysed in one step / easily resynthesised / can phosphorylate other molecules. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q02.2",
-    "subtopic": "ATP"
-   },
-   {
-    "id": "bio-p2-spec-02.2-b",
-    "marks": 2,
-    "prompt": "Describe how ATP is resynthesised from ADP. (2)",
-    "hints": [
-     "Which enzyme?",
-     "Where does the energy come from?"
-    ],
-    "solution": "ADP + Pi joined by ATP synthase (condensation reaction) [B1]\nEnergy from respiration / photosynthesis (light energy). [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q02.2",
-    "subtopic": "ATP"
-   },
-   {
     "id": "bio-p2-spec-02.2-c",
     "marks": 2,
     "prompt": "Explain why ATP cannot be stored in large amounts and how cells overcome this. (2)",
@@ -2605,19 +2540,6 @@
      "Activation energy."
     ],
     "solution": "Phosphorylated substrate is more reactive / lowers activation energy needed. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 3 Q05.3",
-    "subtopic": "Phosphorylation"
-   },
-   {
-    "id": "bio-p3-2017-05.3-b",
-    "marks": 1,
-    "prompt": "Explain why glucose is phosphorylated at the start of glycolysis. (1)",
-    "hints": [
-     "Energy.",
-     "Reactivity."
-    ],
-    "solution": "Makes glucose more reactive / lowers activation energy for the next reactions (and traps it in the cell). [B1]",
     "year": "June 2017",
     "paper": "AQA Paper 3 Q05.3",
     "subtopic": "Phosphorylation"
@@ -4009,19 +3931,6 @@
     "subtopic": "Staining"
    },
    {
-    "id": "bio-p3-2018-04.5-b",
-    "marks": 1,
-    "prompt": "Explain why specimens are stained before viewing with a light microscope. (1)",
-    "hints": [
-     "Contrast.",
-     "Colourless structures."
-    ],
-    "solution": "To increase contrast / make transparent structures visible. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 3 Q04.5",
-    "subtopic": "Staining"
-   },
-   {
     "id": "bio-p3-2018-04.5-c",
     "marks": 1,
     "prompt": "Explain why a light microscope can't be used to see ribosomes. (1)",
@@ -4043,19 +3952,6 @@
      "Which membranes?"
     ],
     "solution": "Detergent dissolves the phospholipids of the cell-surface membrane (and nuclear envelope) [B1]\nSo the cell breaks open and its contents, including the protein, are released. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Cell fractionation"
-   },
-   {
-    "id": "bio-p3-2018-05.1-b",
-    "marks": 2,
-    "prompt": "Explain why tissue is placed in a cold, isotonic buffer before cell fractionation. (2)",
-    "hints": [
-     "Three conditions.",
-     "Each prevents damage."
-    ],
-    "solution": "Cold reduces enzyme activity that could break down organelles; isotonic prevents osmosis bursting / shrinking organelles [B1]\nBuffer keeps pH constant so proteins don't denature. [B1]",
     "year": "June 2018",
     "paper": "AQA Paper 3 Q05.1",
     "subtopic": "Cell fractionation"
@@ -4231,19 +4127,6 @@
      "Does a bacterium have a nucleus or spindle?"
     ],
     "solution": "Binary fission involves circular DNA / no chromosomes or histones [B1]\nNo spindle (fibres) formed [B1]\nNo nucleus / nuclear envelope to break down [B1]\nPlasmids are also replicated. [B1]\nAny 2 of these points — max 2 marks.\n\nModel answer:\nAny 2 differences.",
-    "year": "June 2017",
-    "paper": "AQA Paper 1 Q04.1",
-    "subtopic": "Cell division in prokaryotes"
-   },
-   {
-    "id": "bio-p1-2017-04.1-c",
-    "marks": 2,
-    "prompt": "Describe what happens to a bacterium's DNA and cytoplasm during binary fission. (2)",
-    "hints": [
-     "There are two types of DNA in many bacteria.",
-     "How does the cell finally split?"
-    ],
-    "solution": "Circular DNA replicates (and plasmids replicate) [B1]\nDNA loops move to opposite poles of the cell [B1]\nCytoplasm divides, producing two daughter cells (each with one copy of circular DNA and a variable number of plasmids). [B1]\nAny 2 of these points — max 2 marks.\n\nModel answer:\nAny 2 points.",
     "year": "June 2017",
     "paper": "AQA Paper 1 Q04.1",
     "subtopic": "Cell division in prokaryotes"
@@ -4782,19 +4665,6 @@
      "Different plants."
     ],
     "solution": "Different regions of root tip used (further from tip, fewer dividing cells) [B1]\nRoots of different ages / plants / different times of day / only one field of view counted. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q03.5",
-    "subtopic": "Mitotic index"
-   },
-   {
-    "id": "bio-p3-2022-03.5-b",
-    "marks": 2,
-    "prompt": "Explain why counting several fields of view gives a more reliable mitotic index. (2)",
-    "hints": [
-     "Variation.",
-     "Representative."
-    ],
-    "solution": "Cells dividing aren't evenly spread [B1]\nLarger sample is more representative / reduces effect of anomalous fields. [B1]",
     "year": "June 2022",
     "paper": "AQA Paper 3 Q03.5",
     "subtopic": "Mitotic index"
@@ -5418,19 +5288,6 @@
     "subtopic": "Water potential"
    },
    {
-    "id": "bio-p1-2024-04.5-b",
-    "marks": 2,
-    "prompt": "A solution produced a pressure of 500 kPa in an osmometer. After changing the solution the pressure was 200 kPa. Suggest the change, using a calculation. (2)",
-    "hints": [
-     "200 ÷ 500 = ?",
-     "Pressure is proportional to solute concentration."
-    ],
-    "solution": "Concentration reduced to 0.4 times / diluted 2.5 times [B1]\nHigher water potential, so less osmosis. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 1 Q04.5",
-    "subtopic": "Water potential"
-   },
-   {
     "id": "bio-p1-2024-04.5-c",
     "marks": 2,
     "prompt": "Pressure in an osmometer doubled from 300 kPa to 600 kPa when the solution was changed. Suggest the change and explain. (2)",
@@ -5442,19 +5299,6 @@
     "year": "June 2024",
     "paper": "AQA Paper 1 Q04.5",
     "subtopic": "Water potential"
-   },
-   {
-    "id": "bio-p1-2025-01.2-a",
-    "marks": 2,
-    "prompt": "Explain why phospholipids form a bilayer, rather than a single layer, in the cell-surface membrane. (2)",
-    "hints": [
-     "Is there water on one side of the membrane or both?",
-     "Where do the tails go?"
-    ],
-    "solution": "There is water on both sides (cytoplasm and tissue fluid), so hydrophilic heads face outwards on both sides [B1]\nHydrophobic tails point inwards, away from water. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 1 Q01.2",
-    "subtopic": "Membrane structure"
    },
    {
     "id": "bio-p1-2025-01.2-b",
@@ -5879,19 +5723,6 @@
     "subtopic": "Passive immunity"
    },
    {
-    "id": "bio-p1-2018-07.1-b",
-    "marks": 2,
-    "prompt": "Give two differences between active immunity and passive immunity. (2)",
-    "hints": [
-     "Which one produces memory cells?",
-     "Which one works straight away?"
-    ],
-    "solution": "Active involves memory cells; passive does not [B1]\nActive is long-term; passive is short-term [B1]\nPassive is immediate; active takes time to develop [B1]\nActive: own antibodies made; passive: antibodies from outside. [B1]\nAny 2 of these points — max 2 marks.",
-    "year": "June 2018",
-    "paper": "AQA Paper 1 Q07.1",
-    "subtopic": "Active and passive immunity"
-   },
-   {
     "id": "bio-p1-2018-07.1-c",
     "marks": 2,
     "prompt": "Explain how a newborn baby gains passive immunity, and why this immunity does not last. (2)",
@@ -6177,19 +6008,6 @@
     "year": "June 2020",
     "paper": "AQA Paper 1 Q07.3",
     "subtopic": "Cross-reactivity"
-   },
-   {
-    "id": "bio-p1-2020-07.3-c",
-    "marks": 2,
-    "prompt": "Explain why an antibody normally binds to only one antigen. (2)",
-    "hints": [
-     "What determines the shape of the binding site?",
-     "What must the antigen be?"
-    ],
-    "solution": "Binding site has a specific shape due to the amino acid sequence / tertiary structure of the variable region [B1]\nOnly an antigen with a complementary shape can bind. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q07.3",
-    "subtopic": "Antibodies"
    },
    {
     "id": "bio-p1-2020-07.4-a",
@@ -7598,19 +7416,6 @@
     "subtopic": "Counter-current exchange"
    },
    {
-    "id": "bio-p1-2021-02.4-b",
-    "marks": 2,
-    "prompt": "Explain how the structure of gill filaments and lamellae increases the efficiency of gas exchange in fish. (2)",
-    "hints": [
-     "Think about surface area.",
-     "Think about diffusion distance."
-    ],
-    "solution": "Many filaments with many lamellae, giving a large surface area [B1]\nLamellae are thin with capillaries close to the surface, giving a short diffusion distance. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 1 Q02.4",
-    "subtopic": "Gill structure"
-   },
-   {
     "id": "bio-p1-2021-02.4-c",
     "marks": 2,
     "prompt": "Explain why blood leaving a fish's gills can contain a higher concentration of oxygen than the water leaving the gills. (2)",
@@ -7976,19 +7781,6 @@
     "subtopic": "Fish gills"
    },
    {
-    "id": "bio-p3-2024-03.4-c",
-    "marks": 1,
-    "prompt": "Name two features of the insect tracheal system that make gas exchange efficient. (1)",
-    "hints": [
-     "Tracheoles.",
-     "Fluid."
-    ],
-    "solution": "Many tracheoles reaching cells (short diffusion distance); thin walls / fluid at tracheole ends / spiracles. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 3 Q03.4",
-    "subtopic": "Insect gas exchange"
-   },
-   {
     "id": "bio-p3-2025-06.2-a",
     "marks": 2,
     "prompt": "Describe the roles of the diaphragm and external intercostal muscles in increasing the volume of the thoracic cavity. (2)",
@@ -8146,19 +7938,6 @@
      "Why does it matter that the products are small?"
     ],
     "solution": "Hydrolyse disaccharides (e.g. maltose / sucrose / lactose) into monosaccharides [B1]\nMonosaccharides can then be absorbed (by co-transport / facilitated diffusion). [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 1 Q04.4",
-    "subtopic": "Digestion and absorption"
-   },
-   {
-    "id": "bio-p1-2017-04.4-b",
-    "marks": 2,
-    "prompt": "Describe how endopeptidases and exopeptidases work together to digest proteins. (2)",
-    "hints": [
-     "The prefixes endo- and exo- tell you where on the chain they act.",
-     "How does one enzyme help the other?"
-    ],
-    "solution": "Endopeptidases hydrolyse peptide bonds within the polypeptide / between amino acids in the middle [B1]\nExopeptidases hydrolyse peptide bonds at the ends, removing single amino acids / dipeptides [B1]\nEndopeptidases create more ends for exopeptidases to act on. [B1]\nAny 2 of these points — max 2 marks.\n\nModel answer:\nAny 2 points.",
     "year": "June 2017",
     "paper": "AQA Paper 1 Q04.4",
     "subtopic": "Digestion and absorption"
@@ -8554,19 +8333,6 @@
     "year": "Specimen",
     "paper": "AQA Paper 3 Q03.1",
     "subtopic": "Reducing sugars"
-   },
-   {
-    "id": "bio-p3-spec-03.1-c",
-    "marks": 2,
-    "prompt": "Describe how to test for a non-reducing sugar. (2)",
-    "hints": [
-     "Negative Benedict's first.",
-     "Acid hydrolysis."
-    ],
-    "solution": "Negative Benedict's test, then boil with dilute hydrochloric acid and neutralise with sodium hydrogencarbonate [B1]\nRepeat Benedict's test — positive result shows a non-reducing sugar. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q03.1",
-    "subtopic": "Non-reducing sugars"
    },
    {
     "id": "bio-p3-spec-03.2-a",
@@ -9264,19 +9030,6 @@
     "subtopic": "Haemoglobin"
    },
    {
-    "id": "bio-p3-2018-04.1-c",
-    "marks": 2,
-    "prompt": "Explain the Bohr effect and its advantage during exercise. (2)",
-    "hints": [
-     "What does CO₂ do to affinity?",
-     "Where is oxygen needed?"
-    ],
-    "solution": "Higher CO₂ lowers blood pH, reducing haemoglobin's affinity for oxygen (curve shifts right) [B1]\nSo more oxygen unloads to respiring muscles. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Bohr effect"
-   },
-   {
     "id": "bio-p3-2019-03.1-a",
     "marks": 1,
     "prompt": "Name the valve between the left atrium and left ventricle, and the chamber that pumps blood into the aorta. (1)",
@@ -9379,19 +9132,6 @@
     "year": "June 2020",
     "paper": "AQA Paper 3 Q04.4",
     "subtopic": "Tissue fluid"
-   },
-   {
-    "id": "bio-p3-2020-06.1-b",
-    "marks": 2,
-    "prompt": "Explain why fetal haemoglobin has a higher affinity for oxygen than adult haemoglobin. (2)",
-    "hints": [
-     "Where does the fetus get oxygen?",
-     "Across the placenta."
-    ],
-    "solution": "Fetal haemoglobin must load oxygen from the mother's blood in the placenta [B1]\nWhere pO₂ is lower, so a higher affinity allows oxygen transfer. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 3 Q06.1",
-    "subtopic": "Haemoglobin"
    },
    {
     "id": "bio-p3-2020-06.1-c",
@@ -10037,19 +9777,6 @@
     "year": "June 2021",
     "paper": "AQA Paper 3 Q06.5",
     "subtopic": "Mass flow"
-   },
-   {
-    "id": "bio-p3-2021-06.5-c",
-    "marks": 4,
-    "prompt": "Describe how sucrose is loaded into phloem companion cells and sieve tubes. (4)",
-    "hints": [
-     "Proton pump.",
-     "Co-transport."
-    ],
-    "solution": "H⁺ ions actively pumped out of companion cells (ATP) [B1]\nH⁺ diffuse back in through co-transport proteins, carrying sucrose [B1]\nSucrose then diffuses through plasmodesmata into sieve tube elements [B1]\nLowers water potential in the sieve tube. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 3 Q06.5",
-    "subtopic": "Phloem loading"
    }
   ]
  },
@@ -10188,19 +9915,6 @@
     "subtopic": "DNA replication"
    },
    {
-    "id": "bio-p1-2018-09.1-c",
-    "marks": 3,
-    "prompt": "Give three differences between DNA replication and transcription. (3)",
-    "hints": [
-     "Compare templates, enzymes and nucleotides.",
-     "How much of the DNA is copied in each?"
-    ],
-    "solution": "Replication copies both strands; transcription uses one template strand [B1]\nDNA polymerase vs RNA polymerase [B1]\nDNA nucleotides (deoxyribose, thymine) vs RNA nucleotides (ribose, uracil) [B1]\nWhole molecule copied vs one gene. [B1]\nAny 3 of these points — max 3 marks.",
-    "year": "June 2018",
-    "paper": "AQA Paper 1 Q09.1",
-    "subtopic": "DNA replication"
-   },
-   {
     "id": "bio-p1-2019-06.2-a",
     "marks": 5,
     "prompt": "Radioactive thymidine (a DNA nucleotide containing thymine) was added to dividing cells. Describe how it becomes part of the DNA and explain why it is only taken up by cells that are replicating their DNA. (5)",
@@ -10224,19 +9938,6 @@
     "solution": "After the first replication each DNA molecule has one labelled and one unlabelled strand (semi-conservative) [B1]\nIn the second replication the strands separate and each acts as a template [B1]\nNew strands are made from unlabelled nucleotides [B1]\nOne molecule has a labelled strand + unlabelled strand; the other is completely unlabelled [B1]\nSo each chromosome has one labelled and one unlabelled chromatid. [B1]",
     "year": "June 2019",
     "paper": "AQA Paper 1 Q06.2",
-    "subtopic": "DNA replication"
-   },
-   {
-    "id": "bio-p1-2020-05.1-a",
-    "marks": 2,
-    "prompt": "Describe the role of DNA helicase in DNA replication. (2)",
-    "hints": [
-     "Which bonds does it break?",
-     "Why do the strands need to separate?"
-    ],
-    "solution": "Breaks hydrogen bonds between complementary bases [B1]\nUnwinds / separates the two strands so each can act as a template. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q05.1",
     "subtopic": "DNA replication"
    },
    {
@@ -10264,19 +9965,6 @@
     "year": "June 2020",
     "paper": "AQA Paper 1 Q08.1",
     "subtopic": "DNA in organelles"
-   },
-   {
-    "id": "bio-p1-2021-09.3-a",
-    "marks": 3,
-    "prompt": "Bacteria grown on ¹⁵N were moved to ¹⁴N. After one generation, all the DNA was of intermediate density. Explain why this rules out conservative replication, and describe the result after two generations that would distinguish semi-conservative from dispersive replication. (3)",
-    "hints": [
-     "What would conservative replication give after one generation?",
-     "Semi-conservative after two generations gives two bands; dispersive gives…?"
-    ],
-    "solution": "Conservative would give one heavy and one light band, not intermediate [B1]\nAfter two generations, semi-conservative gives two bands: intermediate and light [B1]\nDispersive would give a single band between intermediate and light. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 1 Q09.3",
-    "subtopic": "Meselson and Stahl"
    },
    {
     "id": "bio-p1-2021-09.3-b",
@@ -11296,19 +10984,6 @@
     "subtopic": "Meiosis"
    },
    {
-    "id": "bio-p1-2025-07.3-b",
-    "marks": 1,
-    "prompt": "A cell has a diploid number of 8. How many chromosomes and chromatids are in each cell at the end of meiosis I? (1)",
-    "hints": [
-     "Chromosome number halves.",
-     "Each chromosome still has two chromatids."
-    ],
-    "solution": "4 chromosomes, 8 chromatids. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 1 Q07.3",
-    "subtopic": "Meiosis"
-   },
-   {
     "id": "bio-p1-2025-07.3-c",
     "marks": 1,
     "prompt": "Explain why each cell at the end of meiosis I contains only one chromosome from each homologous pair. (1)",
@@ -11372,32 +11047,6 @@
     "year": "Specimen",
     "paper": "AQA Paper 1 Q10.4",
     "subtopic": "Fertilisation"
-   },
-   {
-    "id": "bio-p2-2020-06.1-a",
-    "marks": 2,
-    "prompt": "Name two events in meiosis that produce genetic variation. (2)",
-    "hints": [
-     "One involves chiasmata.",
-     "One involves how pairs line up."
-    ],
-    "solution": "Crossing over [B1]\nIndependent segregation of homologous chromosomes. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q06.1",
-    "subtopic": "Genetic variation"
-   },
-   {
-    "id": "bio-p2-2020-06.1-b",
-    "marks": 2,
-    "prompt": "Explain how random fertilisation increases genetic variation. (2)",
-    "hints": [
-     "Which gametes fuse?",
-     "How many combinations are possible?"
-    ],
-    "solution": "Any male gamete can fuse with any female gamete [B1]\nSo a huge number of different allele combinations are possible in offspring. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q06.1",
-    "subtopic": "Genetic variation"
    },
    {
     "id": "bio-p2-2024-10.1-b",
@@ -11811,7 +11460,7 @@
    {
     "id": "bio-p1-spec-06.3-c",
     "marks": 2,
-    "prompt": "For the same five genes, a rare breed of sheep had 6 alleles and a wild population had 20 alleles. Use calculations to compare their genetic diversity and suggest a reason. (2)",
+    "prompt": "Scientists counted the alleles of five genes in two groups of sheep. A rare breed of sheep had 6 alleles and a wild population had 20 alleles. Use calculations to compare their genetic diversity and suggest a reason. (2)",
     "hints": [
      "Alleles per gene for each.",
      "What happens in selective breeding?"
@@ -11908,19 +11557,6 @@
      "Can selection act on hidden alleles?"
     ],
     "solution": "Dominant allele is expressed in heterozygotes, so selection acts on it immediately [B1]\nRecessive allele is hidden in heterozygotes and only selected in homozygotes. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q09.2",
-    "subtopic": "Selection and dominance"
-   },
-   {
-    "id": "bio-p2-2018-09.2-b",
-    "marks": 2,
-    "prompt": "Explain why an advantageous recessive allele spreads slowly when it is rare. (2)",
-    "hints": [
-     "Where are most copies when it's rare?",
-     "Are they expressed?"
-    ],
-    "solution": "When rare, almost all copies are in heterozygotes [B1]\nNot expressed, so give no advantage — few homozygotes for selection to act on. [B1]",
     "year": "June 2018",
     "paper": "AQA Paper 2 Q09.2",
     "subtopic": "Selection and dominance"
@@ -12762,19 +12398,6 @@
     "year": "June 2025",
     "paper": "AQA Paper 3 Q03.1",
     "subtopic": "Binomial names"
-   },
-   {
-    "id": "bio-p3-2025-03.1-c",
-    "marks": 1,
-    "prompt": "List the taxonomic hierarchy from domain to species. (1)",
-    "hints": [
-     "Eight levels.",
-     "Domain first."
-    ],
-    "solution": "Domain, kingdom, phylum, class, order, family, genus, species. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q03.1",
-    "subtopic": "Hierarchy"
    }
   ]
  },
@@ -13247,19 +12870,6 @@
      "Σn(n − 1)."
     ],
     "solution": "Site A [B1]\nIndividuals evenly spread, so Σn(n − 1) is smaller and d is larger. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 3 Q05.2",
-    "subtopic": "Index of diversity"
-   },
-   {
-    "id": "bio-p3-2023-05.2-c",
-    "marks": 2,
-    "prompt": "Explain why an index of diversity is more useful than species richness for comparing communities. (2)",
-    "hints": [
-     "Numbers of each species.",
-     "Dominance."
-    ],
-    "solution": "Index takes into account the number of individuals of each species as well as number of species [B1]\nShows evenness / whether one species dominates. [B1]",
     "year": "June 2023",
     "paper": "AQA Paper 3 Q05.2",
     "subtopic": "Index of diversity"
@@ -14080,19 +13690,6 @@
     "subtopic": "Photosynthetic pigments"
    },
    {
-    "id": "bio-p2-2023-01.2-c",
-    "marks": 2,
-    "prompt": "A plant grown in the shade had more chlorophyll b relative to chlorophyll a than a plant grown in full sun. Suggest how this is an advantage to the shade plant. (2)",
-    "hints": [
-     "Does chlorophyll b absorb the same wavelengths as chlorophyll a?",
-     "What light reaches the shade plant?"
-    ],
-    "solution": "Chlorophyll b absorbs wavelengths that chlorophyll a absorbs less well [B1]\nSo the shade plant absorbs more of the limited light / more light energy for the light-dependent reaction. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q01.2",
-    "subtopic": "Photosynthetic pigments"
-   },
-   {
     "id": "bio-p2-2024-03.1-a",
     "marks": 2,
     "prompt": "The table shows the percentage of light absorbed by a leaf and its rate of photosynthesis in different colours of light. State one conclusion about (i) percentage absorbed and rate, and (ii) colour of light and rate. (2)",
@@ -14425,19 +14022,6 @@
     "subtopic": "Respiratory substrates"
    },
    {
-    "id": "bio-p2-2018-03.2-a",
-    "marks": 2,
-    "prompt": "In a respirometer containing germinating seeds and potassium hydroxide (which absorbs CO₂), the coloured liquid moved towards the seeds. Explain why. (2)",
-    "hints": [
-     "What gas is used?",
-     "What happens to the CO₂ produced?"
-    ],
-    "solution": "Oxygen is used in aerobic respiration and CO₂ produced is absorbed by the KOH [B1]\nSo gas volume / pressure in the tube decreases, pulling the liquid towards the seeds. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q03.2",
-    "subtopic": "Respirometers"
-   },
-   {
     "id": "bio-p2-2018-03.2-b",
     "marks": 2,
     "prompt": "Yeast respiring anaerobically was placed in a sealed tube attached to a capillary tube, with no CO₂ absorber. The coloured liquid moved away from the yeast. Explain why. (2)",
@@ -14446,19 +14030,6 @@
      "Which gas is produced?"
     ],
     "solution": "Anaerobic respiration produces CO₂ without using oxygen [B1]\nSo gas volume increases and pushes the liquid away. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q03.2",
-    "subtopic": "Respirometers"
-   },
-   {
-    "id": "bio-p2-2018-03.2-c",
-    "marks": 2,
-    "prompt": "Seeds respiring aerobically using glucose were placed in a respirometer without a CO₂ absorber. The liquid hardly moved. Explain why. (2)",
-    "hints": [
-     "Compare oxygen used with CO₂ produced.",
-     "What is the RQ of glucose?"
-    ],
-    "solution": "For glucose, the volume of CO₂ produced equals the volume of O₂ used (RQ = 1) [B1]\nSo there is no net change in gas volume. [B1]",
     "year": "June 2018",
     "paper": "AQA Paper 2 Q03.2",
     "subtopic": "Respirometers"
@@ -14631,19 +14202,6 @@
     "year": "June 2021",
     "paper": "AQA Paper 2 Q01.1",
     "subtopic": "Oxidative phosphorylation"
-   },
-   {
-    "id": "bio-p2-2021-01.2-a",
-    "marks": 2,
-    "prompt": "Cyanide inhibits the last carrier in the electron transfer chain. Explain why ATP production falls. (2)",
-    "hints": [
-     "Can electrons reach oxygen?",
-     "What happens to the proton gradient?"
-    ],
-    "solution": "Electrons cannot be passed to oxygen, so the electron transfer chain stops [B1]\nNo protons pumped / no proton gradient, so no ATP from oxidative phosphorylation. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 2 Q01.2",
-    "subtopic": "Respiratory inhibitors"
    },
    {
     "id": "bio-p2-2021-01.2-b",
@@ -15802,19 +15360,6 @@
     "subtopic": "Mutualism"
    },
    {
-    "id": "bio-p2-2017-05.2-b",
-    "marks": 1,
-    "prompt": "Explain how legumes benefit from nitrogen-fixing bacteria in their root nodules. (1)",
-    "hints": [
-     "What do the bacteria convert nitrogen gas into?",
-     "What does the plant use it for?"
-    ],
-    "solution": "Bacteria convert nitrogen gas into ammonium / nitrogen compounds that the plant uses to make amino acids. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q05.2",
-    "subtopic": "Mutualism"
-   },
-   {
     "id": "bio-p2-2017-05.2-c",
     "marks": 1,
     "prompt": "Explain how mycorrhizae (fungi associated with roots) benefit plants. (1)",
@@ -16285,19 +15830,6 @@
     "subtopic": "Nitrogen compounds"
    },
    {
-    "id": "bio-p3-spec-05.2-c",
-    "marks": 1,
-    "prompt": "Give one use of nitrate ions in plants. (1)",
-    "hints": [
-     "Proteins.",
-     "Nucleic acids."
-    ],
-    "solution": "Make amino acids / proteins / nucleotides / DNA / chlorophyll. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q05.2",
-    "subtopic": "Nitrogen compounds"
-   },
-   {
     "id": "bio-p3-spec-05.5-b",
     "marks": 4,
     "prompt": "Suggest how a fungus living in association with plant roots could increase plant growth. (4)",
@@ -16695,19 +16227,6 @@
     "subtopic": "Control of heart rate"
    },
    {
-    "id": "bio-p2-2020-10.2-b",
-    "marks": 4,
-    "prompt": "Describe how heart rate increases at the start of exercise. (4)",
-    "hints": [
-     "What detects the change?",
-     "Which division of the nervous system speeds the heart?"
-    ],
-    "solution": "Increased respiration raises CO₂ / lowers blood pH [B1]\nDetected by chemoreceptors (also pressure receptors) [B1]\nMore impulses from the medulla along sympathetic neurones to the SAN [B1]\nSAN fires more frequently, increasing heart rate. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q10.2",
-    "subtopic": "Control of heart rate"
-   },
-   {
     "id": "bio-p2-2020-10.2-c",
     "marks": 4,
     "prompt": "Explain the roles of the sympathetic and parasympathetic nervous systems in controlling heart rate. (4)",
@@ -16985,19 +16504,6 @@
     "table": "IAA / mol dm⁻³ | Plasticity / arbitrary units | Mean growth / mm\n10⁻⁸ | 1.0 | 2.0\n10⁻⁷ | 1.6 | 3.1\n10⁻⁶ | 2.4 | 4.4\n10⁻⁵ | 3.0 | 5.6"
    },
    {
-    "id": "bio-p2-2024-08.1-c",
-    "marks": 2,
-    "prompt": "Explain how IAA causes a root to grow downwards (positive gravitropism). (2)",
-    "hints": [
-     "Where does IAA collect?",
-     "What does IAA do in roots?"
-    ],
-    "solution": "IAA accumulates on the lower side of the root [B1]\nIn roots IAA inhibits cell elongation, so the upper side grows more and the root bends down. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Gravitropism"
-   },
-   {
     "id": "bio-p2-2025-06.3-a",
     "marks": 3,
     "prompt": "Atropine binds to acetylcholine receptors on the postsynaptic membrane but doesn't activate them. The parasympathetic nerves to the heart release acetylcholine. Explain how atropine increases heart rate in people with a very slow heart rate. (3)",
@@ -17189,19 +16695,6 @@
      "Channels opened by deformation."
     ],
     "solution": "Lamellae; stretch-mediated sodium ion channels; sensory neurone. [B2]\n3 correct = 2 marks; 2 correct = 1 mark.",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q02.1",
-    "subtopic": "Pacinian corpuscle"
-   },
-   {
-    "id": "bio-p3-2022-02.1-c",
-    "marks": 2,
-    "prompt": "Explain why a Pacinian corpuscle only responds to mechanical pressure. (2)",
-    "hints": [
-     "Specific receptors.",
-     "Type of channel."
-    ],
-    "solution": "Receptors are specific to one stimulus [B1]\nOnly mechanical deformation opens its stretch-mediated sodium channels. [B1]",
     "year": "June 2022",
     "paper": "AQA Paper 3 Q02.1",
     "subtopic": "Pacinian corpuscle"
@@ -17577,19 +17070,6 @@
     "subtopic": "Action potentials"
    },
    {
-    "id": "bio-p2-2022-07.1-a",
-    "marks": 2,
-    "prompt": "Give two reasons why transmission across a cholinergic synapse can only occur in one direction. (2)",
-    "hints": [
-     "Where are vesicles found?",
-     "Where are receptors found?"
-    ],
-    "solution": "Vesicles of acetylcholine are only in the presynaptic neurone [B1]\nACh receptors are only on the postsynaptic membrane. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q07.1",
-    "subtopic": "Synapses"
-   },
-   {
     "id": "bio-p2-2022-07.1-b",
     "marks": 2,
     "prompt": "Explain the importance of the refractory period in a neurone. (2)",
@@ -17663,19 +17143,6 @@
      "What happens to the muscle membrane?"
     ],
     "solution": "Fewer receptors for ACh to bind to, so fewer Na⁺ channels open [B1]\nLess depolarisation of the muscle membrane / fewer action potentials, so weaker contraction. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q07.3",
-    "subtopic": "Neuromuscular junction"
-   },
-   {
-    "id": "bio-p2-2022-07.3-c",
-    "marks": 2,
-    "prompt": "Curare blocks acetylcholine receptors at the neuromuscular junction. Explain why curare causes paralysis. (2)",
-    "hints": [
-     "Can ACh trigger depolarisation?",
-     "What happens to muscle contraction?"
-    ],
-    "solution": "ACh cannot bind to receptors, so Na⁺ channels don't open [B1]\nNo action potential in the muscle, so it cannot contract. [B1]",
     "year": "June 2022",
     "paper": "AQA Paper 2 Q07.3",
     "subtopic": "Neuromuscular junction"
@@ -17939,19 +17406,6 @@
     "year": "June 2025",
     "paper": "AQA Paper 2 Q06.3",
     "subtopic": "Drugs and synapses"
-   },
-   {
-    "id": "bio-p2-spec-04.1-a",
-    "marks": 2,
-    "prompt": "Explain how the resting potential of −70 mV is maintained in a sensory neurone. (2)",
-    "hints": [
-     "What does the sodium–potassium pump do?",
-     "Which ions leak more easily?"
-    ],
-    "solution": "Sodium–potassium pump actively transports 3 Na⁺ out for every 2 K⁺ in [B1]\nMembrane more permeable to K⁺ (more K⁺ channels open), so K⁺ diffuses out, inside negative. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q04.1",
-    "subtopic": "Resting potential"
    },
    {
     "id": "bio-p2-spec-04.1-b",
@@ -18877,32 +18331,6 @@
     "subtopic": "Blood pressure"
    },
    {
-    "id": "bio-p2-2018-05.4-a",
-    "marks": 3,
-    "prompt": "Explain how the loop of Henle produces a low water potential in the medulla of the kidney. (3)",
-    "hints": [
-     "What does the ascending limb pump out?",
-     "Is the ascending limb permeable to water?"
-    ],
-    "solution": "Cells of the ascending limb actively transport Na⁺ and Cl⁻ out into the medulla [B1]\nThe ascending limb is impermeable to water, so water cannot follow [B1]\nIons accumulate in the medulla, giving it a low water potential. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q05.4",
-    "subtopic": "Loop of Henle"
-   },
-   {
-    "id": "bio-p2-2018-05.4-b",
-    "marks": 3,
-    "prompt": "Explain how ADH reduces the volume of urine produced. (3)",
-    "hints": [
-     "Where does ADH act?",
-     "What does it insert into membranes?"
-    ],
-    "solution": "ADH binds to receptors on cells of the collecting duct [B1]\nMore aquaporins are inserted into the cell membranes [B1]\nMore water is reabsorbed by osmosis into the medulla / blood, so a smaller volume of concentrated urine. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q05.4",
-    "subtopic": "ADH"
-   },
-   {
     "id": "bio-p2-2018-05.4-c",
     "marks": 3,
     "prompt": "Explain why glucose appears in the urine of a person with untreated diabetes. (3)",
@@ -19359,19 +18787,6 @@
     "subtopic": "ADH"
    },
    {
-    "id": "bio-p2-2022-09.3-c",
-    "marks": 3,
-    "prompt": "Explain why drinking a large volume of water leads to production of dilute urine. (3)",
-    "hints": [
-     "What happens to blood water potential?",
-     "What happens to ADH release?"
-    ],
-    "solution": "Blood water potential rises [B1]\nLess ADH released [B1]\nFewer aquaporins, so less water reabsorbed — large volume of dilute urine. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q09.3",
-    "subtopic": "Osmoregulation"
-   },
-   {
     "id": "bio-p2-2023-06.1-a",
     "marks": 3,
     "prompt": "Describe and explain three features of the cells lining the proximal convoluted tubule that allow rapid reabsorption of glucose into the blood. (3)",
@@ -19398,19 +18813,6 @@
     "subtopic": "Kidney"
    },
    {
-    "id": "bio-p2-2023-06.1-c",
-    "marks": 3,
-    "prompt": "People with untreated diabetes often have glucose in their urine. Explain why. (3)",
-    "hints": [
-     "Is there a limit to reabsorption?",
-     "What about the co-transport proteins?"
-    ],
-    "solution": "Blood glucose concentration is high, so more glucose is filtered [B1]\nCo-transport proteins in the proximal tubule become saturated / all in use [B1]\nSo not all glucose is reabsorbed and some stays in the filtrate. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q06.1",
-    "subtopic": "Kidney"
-   },
-   {
     "id": "bio-p2-2023-06.2-a",
     "marks": 1,
     "prompt": "ADH binds to receptors on cells in two parts of the nephron. Name these two parts. (1)",
@@ -19422,19 +18824,6 @@
     "year": "June 2023",
     "paper": "AQA Paper 2 Q06.2",
     "subtopic": "ADH"
-   },
-   {
-    "id": "bio-p2-2023-06.2-b",
-    "marks": 1,
-    "prompt": "Name the part of the brain that detects a fall in the water potential of the blood. (1)",
-    "hints": [
-     "It contains osmoreceptors.",
-     "Not the pituitary."
-    ],
-    "solution": "Hypothalamus. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q06.2",
-    "subtopic": "Osmoregulation"
    },
    {
     "id": "bio-p2-2023-06.2-c",
@@ -19536,19 +18925,6 @@
      "What is linked to obesity?"
     ],
     "solution": "Type I: no insulin produced (β cells destroyed), so weight loss can't restore it [B1]\nType II: linked to obesity / weight loss makes cells more responsive to insulin (receptors). [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 2 Q09.1",
-    "subtopic": "Diabetes"
-   },
-   {
-    "id": "bio-p2-2024-09.1-b",
-    "marks": 2,
-    "prompt": "Explain the difference in the cause of type I and type II diabetes. (2)",
-    "hints": [
-     "Autoimmune?",
-     "Insulin resistance?"
-    ],
-    "solution": "Type I: autoimmune destruction of β cells, so insulin not produced [B1]\nType II: cells less responsive to insulin / receptors don't respond, or β cells produce less. [B1]",
     "year": "June 2024",
     "paper": "AQA Paper 2 Q09.1",
     "subtopic": "Diabetes"
@@ -19723,19 +19099,6 @@
     "subtopic": "Osmoregulation"
    },
    {
-    "id": "bio-p2-spec-07.1-b",
-    "marks": 1,
-    "prompt": "Name the part of the nephron where ultrafiltration occurs. (1)",
-    "hints": [
-     "Knot of capillaries.",
-     "And the cup around it."
-    ],
-    "solution": "Glomerulus / Bowman's capsule. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q07.1",
-    "subtopic": "Kidney"
-   },
-   {
     "id": "bio-p2-spec-07.1-c",
     "marks": 1,
     "prompt": "Name the part of the nephron that creates a low water potential in the medulla. (1)",
@@ -19822,19 +19185,6 @@
      "Think about diet and kidneys."
     ],
     "solution": "Two from: muscle mass; exercise; diet (meat / creatine supplements); kidney disease; ethnicity. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q07.5",
-    "subtopic": "Kidney function"
-   },
-   {
-    "id": "bio-p2-spec-07.5-b",
-    "marks": 1,
-    "prompt": "Explain why kidney failure leads to high blood urea concentration. (1)",
-    "hints": [
-     "Where is urea removed?",
-     "Filtration rate."
-    ],
-    "solution": "Lower glomerular filtration rate, so less urea filtered out of the blood. [B1]",
     "year": "Specimen",
     "paper": "AQA Paper 2 Q07.5",
     "subtopic": "Kidney function"
@@ -19929,19 +19279,6 @@
     "year": "June 2018",
     "paper": "AQA Paper 3 Q01.3",
     "subtopic": "Receptors"
-   },
-   {
-    "id": "bio-p3-2019-01.1-a",
-    "marks": 3,
-    "prompt": "Describe how ultrafiltration happens in a glomerulus. (3)",
-    "hints": [
-     "Why is the pressure high?",
-     "What layers does the filtrate pass through?"
-    ],
-    "solution": "Afferent arteriole is wider than the efferent arteriole, giving high hydrostatic pressure [B1]\nSmall molecules (water, glucose, urea, ions) forced out through pores in the capillary endothelium and the basement membrane [B1]\nThrough gaps between podocytes into the Bowman's capsule; large proteins and blood cells stay in the blood. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q01.1",
-    "subtopic": "Ultrafiltration"
    },
    {
     "id": "bio-p3-2019-01.1-b",
@@ -20100,19 +19437,6 @@
     "subtopic": "Nephron"
    },
    {
-    "id": "bio-p3-2025-02.2-a",
-    "marks": 2,
-    "prompt": "Explain why protein is normally absent from urine. (2)",
-    "hints": [
-     "Size.",
-     "Basement membrane."
-    ],
-    "solution": "Proteins are too large to pass through the basement membrane in the glomerulus [B1]\nSo they aren't filtered (and any small ones are reabsorbed). [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q02.2",
-    "subtopic": "Ultrafiltration"
-   },
-   {
     "id": "bio-p3-2025-02.2-b",
     "marks": 2,
     "prompt": "Suggest why protein in the urine is a sign of kidney damage. (2)",
@@ -20157,19 +19481,6 @@
   "topic": "Inheritance",
   "category": "Genetics, populations, evolution and ecosystems",
   "questions": [
-   {
-    "id": "bio-p2-2017-07.1-a",
-    "marks": 2,
-    "prompt": "Define the term genotype. (2)",
-    "hints": [
-     "It's about alleles.",
-     "Compare with phenotype."
-    ],
-    "solution": "The genetic constitution of an organism [B1]\nThe alleles it has (for a particular gene). [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q07.1",
-    "subtopic": "Genetic terms"
-   },
    {
     "id": "bio-p2-2017-07.1-b",
     "marks": 2,
@@ -20338,19 +19649,6 @@
     "year": "June 2017",
     "paper": "AQA Paper 2 Q10.6",
     "subtopic": "Allele counting"
-   },
-   {
-    "id": "bio-p2-2018-06.1-a",
-    "marks": 2,
-    "prompt": "Give two reasons why the numbers of offspring in a monohybrid cross may differ from the expected 3 : 1 ratio. (2)",
-    "hints": [
-     "Is fertilisation random?",
-     "What about sample size?"
-    ],
-    "solution": "Fertilisation of gametes is random (chance) [B1]\nSmall sample size / some offspring die before being counted / lethal genotypes. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q06.1",
-    "subtopic": "Genetic crosses"
    },
    {
     "id": "bio-p2-2018-06.1-b",
@@ -21083,7 +20381,7 @@
    {
     "id": "bio-p2-2023-04.2-b",
     "marks": 1,
-    "prompt": "Using the same alleles (Xᴳ ginger, Xᴮ black, codominant; F dominant, gives white), state the phenotype of a cat with genotype XᴮY Ff. (1)",
+    "prompt": "In cats, the X-linked alleles Xᴳ (ginger) and Xᴮ (black) are codominant. The dominant allele F of a second gene gives white fur, whatever the other alleles. State the phenotype of a cat with genotype XᴮY Ff. (1)",
     "hints": [
      "Is F present?",
      "F masks colour."
@@ -21122,7 +20420,7 @@
    {
     "id": "bio-p2-2023-04.3-c",
     "marks": 3,
-    "prompt": "Using the same alleles, give the phenotypes of the offspring of the cross XᴳXᴮFf × XᴮYff, and the expected phenotype ratio. (3)",
+    "prompt": "In cats, the X-linked alleles Xᴳ (ginger) and Xᴮ (black) are codominant. The dominant allele F of a second gene gives white fur, whatever the other alleles. Give the phenotypes of the offspring of the cross XᴳXᴮFf × XᴮYff, and the expected phenotype ratio. (3)",
     "hints": [
      "Mother makes four types of gamete; father makes two.",
      "Any offspring with F is white."
@@ -21213,7 +20511,7 @@
    {
     "id": "bio-p2-2024-04.4-b",
     "marks": 3,
-    "prompt": "Using the same alleles (RR lethal), give the phenotypes and ratio of the adult offspring from RrGg × rrGg. (3)",
+    "prompt": "In fruit flies, curly wings (R) are dominant to straight wings (r), and RR is lethal in the embryo. Grey body (G) is dominant to black body (g). Give the phenotypes and ratio of the adult offspring from RrGg × rrGg. (3)",
     "hints": [
      "Rr × rr gives no RR.",
      "Gg × Gg gives 3 : 1."
@@ -21232,19 +20530,6 @@
      "Probability of a son."
     ],
     "solution": "1/4 × 1/2 = 1/8 (0.125). [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q04.3",
-    "subtopic": "Probability"
-   },
-   {
-    "id": "bio-p2-2025-04.3-c",
-    "marks": 1,
-    "prompt": "Two parents are both heterozygous for an autosomal recessive condition. Calculate the probability that their first two children will both be affected. (1)",
-    "hints": [
-     "Each child is independent.",
-     "Multiply."
-    ],
-    "solution": "1/4 × 1/4 = 1/16 (0.0625). [B1]",
     "year": "June 2025",
     "paper": "AQA Paper 2 Q04.3",
     "subtopic": "Probability"
@@ -21271,19 +20556,6 @@
      "One is a version of a gene."
     ],
     "solution": "Genotype — the genetic constitution of an organism / alleles it has [B1]\nAllele — a different version of a gene. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q05.1",
-    "subtopic": "Genetic terms"
-   },
-   {
-    "id": "bio-p2-2025-05.1-c",
-    "marks": 2,
-    "prompt": "Explain the meanings of the terms homozygous and heterozygous. (2)",
-    "hints": [
-     "Same or different alleles?",
-     "At one locus."
-    ],
-    "solution": "Homozygous — two identical alleles of a gene [B1]\nHeterozygous — two different alleles of a gene. [B1]",
     "year": "June 2025",
     "paper": "AQA Paper 2 Q05.1",
     "subtopic": "Genetic terms"
@@ -21923,19 +21195,6 @@
     "subtopic": "Mark–release–recapture"
    },
    {
-    "id": "bio-p2-2022-05.3-c",
-    "marks": 1,
-    "prompt": "Explain why marks used in mark–release–recapture should not be visible to predators. (1)",
-    "hints": [
-     "Would marked animals be eaten more?",
-     "Effect on recaptures."
-    ],
-    "solution": "Marked animals would be eaten more, so fewer recaptured and population overestimated. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q05.3",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
     "id": "bio-p2-2022-06.4-a",
     "marks": 1,
     "prompt": "In a population, the frequency of allele Iᴬ is 0.25 and Iᴮ is 0.10. What is the frequency of Iᴼ? (1)",
@@ -21973,19 +21232,6 @@
     "year": "June 2022",
     "paper": "AQA Paper 2 Q06.4",
     "subtopic": "Allele frequencies"
-   },
-   {
-    "id": "bio-p2-2022-06.6-a",
-    "marks": 2,
-    "prompt": "Give two conditions that must be met for the Hardy–Weinberg principle to apply. (2)",
-    "hints": [
-     "What size of population?",
-     "What must not happen?"
-    ],
-    "solution": "Two from: large population; random mating; no mutation; no selection; no migration (immigration / emigration). [B2]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q06.6",
-    "subtopic": "Hardy–Weinberg"
    },
    {
     "id": "bio-p2-2022-06.6-b",
@@ -22107,7 +21353,7 @@
    {
     "id": "bio-p3-2021-01.1-c",
     "marks": 2,
-    "prompt": "Using the same alleles, a population of 80 squirrels contains 5 black squirrels. Estimate the number of brown-black squirrels. (2)",
+    "prompt": "In squirrels, fur colour is controlled by two codominant alleles: CᴳCᴳ is grey, CᴳCᴮ is brown-black and CᴮCᴮ is black. A population of 80 squirrels contains 5 black squirrels. Estimate the number of brown-black squirrels. (2)",
     "hints": [
      "q² = 5 ÷ 80.",
      "2pq × 80."
@@ -24870,19 +24116,6 @@
     "subtopic": "Epigenetics"
    },
    {
-    "id": "bio-p2-2019-10.6-b",
-    "marks": 2,
-    "prompt": "Explain how acetylation of histones can increase gene expression. (2)",
-    "hints": [
-     "What does acetylation do to how tightly DNA is wound?",
-     "What can then bind?"
-    ],
-    "solution": "Acetylation loosens the association of DNA with histones (chromatin less condensed) [B1]\nTranscription factors / RNA polymerase can bind, increasing transcription. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q10.6",
-    "subtopic": "Epigenetics"
-   },
-   {
     "id": "bio-p2-2019-10.6-c",
     "marks": 2,
     "prompt": "Explain how environmental factors can change gene expression without changing the DNA base sequence. (2)",
@@ -25573,19 +24806,6 @@
     "subtopic": "Post-transcriptional control"
    },
    {
-    "id": "bio-p3-2021-06.2-c",
-    "marks": 4,
-    "prompt": "Explain how oestrogen stimulates transcription of a target gene. (4)",
-    "hints": [
-     "Lipid-soluble.",
-     "Receptor on a transcription factor."
-    ],
-    "solution": "Oestrogen diffuses through the cell membrane (lipid-soluble) [B1]\nBinds to a receptor on a transcription factor, changing its shape [B1]\nTranscription factor can then bind to the promoter / DNA [B1]\nStimulates RNA polymerase to transcribe the gene. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 3 Q06.2",
-    "subtopic": "Transcription factors"
-   },
-   {
     "id": "bio-p3-2022-04.6-a",
     "marks": 2,
     "prompt": "An enhancer in a transferred DNA fragment only stimulates the gene in the milk-producing glands of goats. Suggest two reasons why this is important. (2)",
@@ -25774,19 +24994,6 @@
     "subtopic": "Genome sequencing"
    },
    {
-    "id": "bio-p2-2018-08.1-b",
-    "marks": 1,
-    "prompt": "Define the term genome. (1)",
-    "hints": [
-     "It's about DNA.",
-     "Complete set of…"
-    ],
-    "solution": "The complete set of genes / DNA in a cell. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Genome and proteome"
-   },
-   {
     "id": "bio-p2-2018-08.1-c",
     "marks": 1,
     "prompt": "Suggest why comparing whole genomes is useful for working out evolutionary relationships. (1)",
@@ -25834,19 +25041,6 @@
      "Can one gene make several proteins?"
     ],
     "solution": "Lots of non-coding DNA / introns and regulatory genes [B1]\nAlternative splicing means one gene can code for several proteins. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q08.2",
-    "subtopic": "Proteomes"
-   },
-   {
-    "id": "bio-p2-2025-08.2-c",
-    "marks": 2,
-    "prompt": "Define the terms genome and proteome. (2)",
-    "hints": [
-     "Genome: all the DNA.",
-     "Proteome: all the proteins."
-    ],
-    "solution": "Genome — the complete set of genes / DNA in a cell [B1]\nProteome — the full range of proteins a cell is able to produce. [B1]",
     "year": "June 2025",
     "paper": "AQA Paper 2 Q08.2",
     "subtopic": "Proteomes"
@@ -25930,19 +25124,6 @@
     "subtopic": "Proteomes"
    },
    {
-    "id": "bio-p3-2022-04.1-b",
-    "marks": 2,
-    "prompt": "Explain why the proteome of a human is larger than the number of genes. (2)",
-    "hints": [
-     "Alternative splicing.",
-     "Modification."
-    ],
-    "solution": "Alternative splicing of pre-mRNA produces different mRNAs from one gene [B1]\nProteins can be modified after translation. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Proteomes"
-   },
-   {
     "id": "bio-p3-2022-04.1-c",
     "marks": 2,
     "prompt": "Explain why different cells in the same body have the same genome but different proteomes. (2)",
@@ -25961,19 +25142,6 @@
   "topic": "Gene technologies",
   "category": "The control of gene expression",
   "questions": [
-   {
-    "id": "bio-p1-2020-08.2-c",
-    "marks": 2,
-    "prompt": "What are non-coding multiple repeats (VNTRs), and why are they useful in genetic fingerprinting? (2)",
-    "hints": [
-     "Where are they found and what do they code for?",
-     "Is the number of repeats the same in everyone?"
-    ],
-    "solution": "Short base sequences repeated many times, found between genes (non-coding) [B1]\nNumber of repeats varies between individuals, giving a unique pattern. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q08.2",
-    "subtopic": "Genetic fingerprinting"
-   },
    {
     "id": "bio-p1-2023-09.4-b",
     "marks": 1,
@@ -26025,19 +25193,6 @@
     "year": "June 2017",
     "paper": "AQA Paper 2 Q08.1",
     "subtopic": "Gene technology enzymes"
-   },
-   {
-    "id": "bio-p2-2017-08.2-a",
-    "marks": 1,
-    "prompt": "Explain the role of primers in PCR. (1)",
-    "hints": [
-     "Where do they bind?",
-     "What can't DNA polymerase do without them?"
-    ],
-    "solution": "Bind to the start of the target sequence so DNA polymerase can attach and begin copying. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q08.2",
-    "subtopic": "PCR"
    },
    {
     "id": "bio-p2-2017-08.2-b",
@@ -26170,19 +25325,6 @@
     "subtopic": "DNA probes"
    },
    {
-    "id": "bio-p2-2017-10.7-b",
-    "marks": 2,
-    "prompt": "Explain how a DNA probe can be used to detect a particular allele. (2)",
-    "hints": [
-     "What is a probe?",
-     "How do you see it?"
-    ],
-    "solution": "Single-stranded DNA complementary to part of the allele, labelled (fluorescent / radioactive) [B1]\nBinds (hybridises) to the allele by base pairing, so the label shows it is present. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q10.7",
-    "subtopic": "DNA probes"
-   },
-   {
     "id": "bio-p2-2017-10.7-c",
     "marks": 2,
     "prompt": "Explain why the DNA being tested must be made single-stranded before a DNA probe is used. (2)",
@@ -26194,19 +25336,6 @@
     "year": "June 2017",
     "paper": "AQA Paper 2 Q10.7",
     "subtopic": "DNA probes"
-   },
-   {
-    "id": "bio-p2-2018-08.5-a",
-    "marks": 2,
-    "prompt": "Describe how a gene is inserted into a plasmid. (2)",
-    "hints": [
-     "Which enzyme cuts both?",
-     "Which enzyme joins them?"
-    ],
-    "solution": "Same restriction enzyme cuts the plasmid and the gene, producing complementary sticky ends [B1]\nDNA ligase joins them, forming phosphodiester bonds. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q08.5",
-    "subtopic": "Recombinant DNA"
    },
    {
     "id": "bio-p2-2018-08.5-b",
@@ -26233,19 +25362,6 @@
     "year": "June 2018",
     "paper": "AQA Paper 2 Q08.5",
     "subtopic": "Marker genes"
-   },
-   {
-    "id": "bio-p2-2018-08.6-a",
-    "marks": 2,
-    "prompt": "Explain how DNA fragments are separated by gel electrophoresis. (2)",
-    "hints": [
-     "What charge does DNA have?",
-     "Which fragments travel furthest?"
-    ],
-    "solution": "DNA is negatively charged (phosphate groups), so moves towards the positive electrode [B1]\nSmaller fragments move further through the gel. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q08.6",
-    "subtopic": "Electrophoresis"
    },
    {
     "id": "bio-p2-2018-08.6-b",
@@ -26438,19 +25554,6 @@
      "Which bonds are broken?"
     ],
     "solution": "Cut at specific recognition sequences (often palindromic) [B1]\nHydrolyse phosphodiester bonds, leaving sticky or blunt ends. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q08.2",
-    "subtopic": "Restriction enzymes"
-   },
-   {
-    "id": "bio-p2-2019-08.2-b",
-    "marks": 2,
-    "prompt": "Explain why different restriction enzymes cut DNA at different sites. (2)",
-    "hints": [
-     "Enzymes are specific.",
-     "What must the active site match?"
-    ],
-    "solution": "Each enzyme has an active site with a specific shape [B1]\nComplementary only to one particular base sequence (recognition site). [B1]",
     "year": "June 2019",
     "paper": "AQA Paper 2 Q08.2",
     "subtopic": "Restriction enzymes"
@@ -30031,19 +29134,6 @@
     "subtopic": "Percentages"
    },
    {
-    "id": "bio-p2-2022-02.3-b",
-    "marks": 2,
-    "prompt": "A herd was 4.0 million cows (40% dairy) and later 4.2 million (45% dairy). Calculate the increase in the number of dairy cows. (2)",
-    "hints": [
-     "Dairy cows = herd × percentage.",
-     "Subtract."
-    ],
-    "solution": "1.60 million and 1.89 million [M1]\nIncrease of 290 000 cows. [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q02.3",
-    "subtopic": "Percentages"
-   },
-   {
     "id": "bio-p2-2022-02.3-c",
     "marks": 2,
     "prompt": "A herd fell from 1.5 million cows (70% dairy) to 1.4 million (75% dairy). Calculate the change in the number of dairy cows. (2)",
@@ -30474,19 +29564,6 @@
     "subtopic": "Haemocytometer"
    },
    {
-    "id": "bio-p3-2018-04.2-b",
-    "marks": 2,
-    "prompt": "A sample was diluted 100 times. The mean count was 9 cells per small square of 0.05 mm × 0.05 mm, depth 0.1 mm. Calculate the cells per mm³ in the original sample. (2)",
-    "hints": [
-     "Square volume 2.5 × 10⁻⁴ mm³.",
-     "× 100."
-    ],
-    "solution": "9 ÷ 2.5 × 10⁻⁴ = 36 000 per mm³ [M1]\n× 100 = 3.6 × 10⁶ per mm³. [A1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 3 Q04.2",
-    "subtopic": "Haemocytometer"
-   },
-   {
     "id": "bio-p3-2018-04.2-c",
     "marks": 2,
     "prompt": "White cells were counted after diluting blood 20 times. The mean count was 40 cells in a large square of 1 mm × 1 mm, depth 0.1 mm. Calculate the white cells per mm³ in the original blood. (2)",
@@ -30664,19 +29741,6 @@
      "Sodium per day."
     ],
     "solution": "P: 2 × 6 = 12 tablets × 0.1 = 1.2 g [M1]\nQ: 3 × 4 = 12 tablets × 0.25 = 3.0 g — only Q exceeds 2.4 g. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Using data"
-   },
-   {
-    "id": "bio-p3-2020-04.1-c",
-    "marks": 2,
-    "prompt": "Maximum sodium intake is 2.4 g per day. Drug M: 100 mg tablets, max 0.2 g every 3 hours, 0.16 g sodium per tablet. Drug N: 500 mg tablets, max 1.0 g every 12 hours, 0.55 g sodium per tablet. Which exceeds the limit? (2)",
-    "hints": [
-     "Doses per day = 24 ÷ interval.",
-     "Multiply."
-    ],
-    "solution": "M: 2 × 8 = 16 tablets × 0.16 = 2.56 g — exceeds [M1]\nN: 2 × 2 = 4 tablets × 0.55 = 2.2 g — doesn't exceed. [A1]",
     "year": "June 2020",
     "paper": "AQA Paper 3 Q04.1",
     "subtopic": "Using data"
@@ -31077,7 +30141,7 @@
    {
     "id": "bio-p3-2024-03.2-b",
     "marks": 3,
-    "prompt": "Using the same formulae, person C is 190 cm and 100 kg; person D is 155 cm and 50 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
+    "prompt": "Surface area (m²) = √(height in cm × mass in kg ÷ 3600) and volume (m³) = mass ÷ 1010. Person C is 190 cm and 100 kg; person D is 155 cm and 50 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
     "hints": [
      "SA, V, ratio.",
      "Compare."
@@ -31090,7 +30154,7 @@
    {
     "id": "bio-p3-2024-03.2-c",
     "marks": 3,
-    "prompt": "Using the same formulae, persons E and F are both 168 cm tall; E has a mass of 60.6 kg and F 90.9 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
+    "prompt": "Surface area (m²) = √(height in cm × mass in kg ÷ 3600) and volume (m³) = mass ÷ 1010. Persons E and F are both 168 cm tall; E has a mass of 60.6 kg and F 90.9 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
     "hints": [
      "Same height.",
      "Calculate both."
@@ -33777,7 +32841,7 @@
    {
     "id": "bio-p3-spec-04.2-b",
     "marks": 1,
-    "prompt": "In the same trial, the treatment group got the existing drug plus a new drug. Suggest why. (1)",
+    "prompt": "In a cancer trial, the control group got an existing drug. The treatment group got the existing drug plus a new drug. Suggest why. (1)",
     "hints": [
      "Comparison.",
      "Added effect."
@@ -34027,19 +33091,6 @@
      "Think about the pieces and conditions."
     ],
     "solution": "Any two from: temperature; size / surface area of beetroot pieces; volume of solution; time in solution; same beetroot. [B2]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q04.2",
-    "subtopic": "Controlling variables"
-   },
-   {
-    "id": "bio-p1-2020-04.2-c",
-    "marks": 2,
-    "prompt": "A student investigated the effect of temperature on pigment leakage from beetroot. Name two variables the student should keep the same. (2)",
-    "hints": [
-     "Not temperature — that's the independent variable.",
-     "What else affects leakage?"
-    ],
-    "solution": "Any two from: volume of water; size / surface area of pieces; time in water; same beetroot / rinsing method. [B2]",
     "year": "June 2020",
     "paper": "AQA Paper 1 Q04.2",
     "subtopic": "Controlling variables"
@@ -34851,19 +33902,6 @@
     "subtopic": "Chromatography"
    },
    {
-    "id": "bio-p2-2019-07.4-c",
-    "marks": 2,
-    "prompt": "Describe how Rf values can be used to identify pigments on a chromatogram. (2)",
-    "hints": [
-     "How is Rf calculated?",
-     "What do you compare it with?"
-    ],
-    "solution": "Rf = distance moved by pigment ÷ distance moved by solvent front [B1]\nCompare with known Rf values for each pigment (in the same solvent). [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q07.4",
-    "subtopic": "Chromatography"
-   },
-   {
     "id": "bio-p2-2020-04.2-a",
     "marks": 4,
     "prompt": "Describe how to make 10 cm³ of each of 0, 2, 4, 6 and 8 mmol dm⁻³ solutions from a 10 mmol dm⁻³ stock solution and distilled water. (4)",
@@ -35059,19 +34097,6 @@
     "subtopic": "Controlled variables"
    },
    {
-    "id": "bio-p2-2022-03.1-c",
-    "marks": 2,
-    "prompt": "Name two variables to control when measuring the rate of respiration of yeast at different temperatures. (2)",
-    "hints": [
-     "Not temperature.",
-     "Substrate and organism."
-    ],
-    "solution": "Two from: glucose concentration / volume; mass / concentration of yeast; pH; time allowed to acclimatise. [B2]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q03.1",
-    "subtopic": "Controlled variables"
-   },
-   {
     "id": "bio-p2-2022-04.3-c",
     "marks": 2,
     "prompt": "Give two things that must be the same to compare the respiration rate of seeds at two temperatures fairly. (2)",
@@ -35204,7 +34229,7 @@
    {
     "id": "bio-p2-2023-03.4-a",
     "marks": 2,
-    "prompt": "In the tomato experiment, the soil contained the recommended concentration of fertiliser. Suggest two reasons why this concentration was used. (2)",
+    "prompt": "In an experiment on how a root fungus affects the growth of tomato plants, the soil contained the recommended concentration of fertiliser. Suggest two reasons why this concentration was used. (2)",
     "hints": [
      "Would results apply to farms if no fertiliser was used?",
      "Could mineral ions be limiting?"
@@ -35431,19 +34456,6 @@
      "How does mass affect oxygen uptake?"
     ],
     "solution": "Different species may respire at different rates [B1]\nGreater mass means more cells / more respiration, so mass is a control variable (or calculate rate per gram). [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q01.2",
-    "subtopic": "Experimental design"
-   },
-   {
-    "id": "bio-p2-spec-01.2-c",
-    "marks": 2,
-    "prompt": "Suggest why dead (boiled) seeds could be used as a control in a respirometer experiment. (2)",
-    "hints": [
-     "Do dead seeds respire?",
-     "What else could change volume?"
-    ],
-    "solution": "Dead seeds don't respire [B1]\nSo any volume change shows the effect of other factors (temperature / pressure / microorganisms). [B1]",
     "year": "Specimen",
     "paper": "AQA Paper 2 Q01.2",
     "subtopic": "Experimental design"
@@ -35691,19 +34703,6 @@
      "How do you calibrate it?"
     ],
     "solution": "Use a colorimeter [B1]\nZero / calibrate it with distilled water (blank) [B1]\nMeasure absorbance / transmission of each sample with the same filter / wavelength, using a cuvette of the same size; higher absorbance = cloudier. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q02.2",
-    "subtopic": "Colorimetry"
-   },
-   {
-    "id": "bio-p3-2019-02.2-b",
-    "marks": 3,
-    "prompt": "Describe how a calibration curve can be used to find the concentration of a substance in an unknown solution using a colorimeter. (3)",
-    "hints": [
-     "Known concentrations first.",
-     "Read off the graph."
-    ],
-    "solution": "Make solutions of known concentration (serial dilution) and measure their absorbance [B1]\nPlot absorbance against concentration (calibration curve) [B1]\nMeasure the absorbance of the unknown and read off its concentration. [B1]",
     "year": "June 2019",
     "paper": "AQA Paper 3 Q02.2",
     "subtopic": "Colorimetry"
@@ -36380,19 +35379,6 @@
      "Saliva."
     ],
     "solution": "Wheat chopped in a blender with saliva added / boiled saliva [B1]\nSo the only difference is the chewing action (or the enzyme), isolating its effect. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q03.4",
-    "subtopic": "Control groups"
-   },
-   {
-    "id": "bio-p3-spec-03.4-b",
-    "marks": 2,
-    "prompt": "Suggest why boiled enzyme solution is used as a control in an enzyme investigation. (2)",
-    "hints": [
-     "Denatured.",
-     "Same composition."
-    ],
-    "solution": "Boiling denatures the enzyme [B1]\nShows any change is due to enzyme activity, with all other components present. [B1]",
     "year": "Specimen",
     "paper": "AQA Paper 3 Q03.4",
     "subtopic": "Control groups"

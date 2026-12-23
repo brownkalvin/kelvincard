@@ -292,19 +292,6 @@
      "subtopic": "Glycogen"
     },
     {
-     "id": "bio-edxb-2019-p2-07aiii-b",
-     "marks": 3,
-     "prompt": "Explain how the structure of cellulose makes it suitable for plant cell walls. (3)",
-     "hints": [
-      "β-glucose, straight chains.",
-      "Microfibrils."
-     ],
-     "solution": "β-glucose joined by 1,4 glycosidic bonds with alternate molecules inverted, giving straight chains [B1]\nMany hydrogen bonds between parallel chains form microfibrils [B1]\nGives high tensile strength to resist turgor pressure [B1]",
-     "year": "June 2019",
-     "paper": "Edexcel B Paper 2 Q7(a)(iii)",
-     "subtopic": "Cellulose"
-    },
-    {
      "id": "bio-edxb-2019-p2-07aiii-c",
      "marks": 3,
      "prompt": "Explain how the structure of starch makes it a suitable storage molecule in plants. (3)",
@@ -316,19 +303,6 @@
      "year": "June 2019",
      "paper": "Edexcel B Paper 2 Q7(a)(iii)",
      "subtopic": "Starch"
-    },
-    {
-     "id": "bio-edxb-2019-p2-09aii-a",
-     "marks": 1,
-     "prompt": "Name the three components of a phospholipid. (1)",
-     "hints": [
-      "Backbone.",
-      "Two chains and a head."
-     ],
-     "solution": "Glycerol, two fatty acids and a phosphate group [B1]",
-     "year": "June 2019",
-     "paper": "Edexcel B Paper 2 Q9(a)(ii)",
-     "subtopic": "Lipids"
     },
     {
      "id": "bio-edxb-2019-p2-09aii-b",

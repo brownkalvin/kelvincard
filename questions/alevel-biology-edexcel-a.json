@@ -4113,7 +4113,7 @@
     {
      "id": "bio-edxa-2022-p2-07aiii-b",
      "marks": 3,
-     "prompt": "Calculate the mean rate of fall in core temperature in each condition from the previous data (cool: 39.2 → 37.4 °C; warm: 39.8 → 38.6 °C, both in 30 minutes). (3)",
+     "prompt": "Calculate the mean rate of fall in core temperature in each condition (cool: 39.2 → 37.4 °C; warm: 39.8 → 38.6 °C, both in 30 minutes). (3)",
      "hints": [
       "Change ÷ time.",
       "Give units."
