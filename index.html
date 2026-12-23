@@ -879,22 +879,28 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   :root[data-theme="dark"] :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);}
   @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);} }
 }
-.home-next{display:flex;align-items:center;flex-wrap:wrap;gap:2px 14px;margin:-6px 0 18px;color:var(--sub);} .home-next .link-btn{padding:6px 0;}
-.heat{padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
-.heat-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top b{color:var(--ink);font-size:.88rem;padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--shade) 26%,var(--panel));}
-.heat-scroll{overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;}
-.heat-months,.heat-grid{display:grid;grid-template-columns:repeat(53,minmax(12px,1fr));gap:3px;} .heat-months{margin-left:34px;min-width:792px;height:18px;font-size:.72rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
-.heat-body{display:flex;min-width:826px;} .heat-days{flex:0 0 34px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.68rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
+.home-top{display:grid;gap:14px;} @media (min-width:760px){ .home-top{grid-template-columns:minmax(0,1fr) 310px;} }
+.jump{display:flex;flex-direction:column;gap:12px;padding:18px 20px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);} .jump>h2{margin:0;font-size:1.3rem;font-weight:800;} .jump>p{margin:0;color:var(--sub);}
+.jump-main{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;} .jump-main .stamp{width:60px;height:60px;border-radius:12px;font-size:1.6rem;background:var(--c);color:#fff;} .jump-main .stamp.m{font-size:1.15rem;} .jump-main .stamp.s{font-size:.82rem;}
+.jump-text{flex:1 1 170px;min-width:0;} .jump-text strong{display:block;font-size:1.12rem;line-height:1.25;} .jump-text span{display:block;font-size:.86rem;color:var(--sub);margin-top:2px;}
+.jump-main .btn-primary{width:auto;padding-inline:26px;}
+.jump-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;margin-top:auto;}
+.jump-more button{display:flex;align-items:center;gap:10px;min-height:56px;padding:7px 12px 7px 7px;border:1.5px solid var(--edge);border-radius:12px;background:var(--panel);color:var(--ink);text-align:left;font-weight:600;font-size:.88rem;line-height:1.25;} .jump-more button:hover{border-color:var(--c);background:var(--tint);}
+.jump-more .stamp{width:40px;height:40px;} .jump-more small{display:block;font-weight:500;font-size:.76rem;color:var(--sub);}
+@media (max-width:480px){ .jump-main .btn-primary{width:100%;} }
+.heat{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:15px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
+.heat-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top span{font-size:.82rem;color:var(--sub);white-space:nowrap;}
+.heat-months,.heat-grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px;} .heat-months{margin-left:30px;height:17px;font-size:.7rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
+.heat-body{display:flex;} .heat-days{flex:0 0 30px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.66rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
 .heat-grid{flex:1;grid-auto-flow:column;grid-template-rows:repeat(7,auto);}
 .nick-form{display:flex;gap:10px;} .nick-form input[type=text]{flex:1;min-width:0;margin:0;} .nick-form .btn-primary{width:auto;padding-inline:22px;}
 .heat-preview{display:flex;gap:4px;margin-top:16px;} .heat-preview i{width:18px;}
 :is(.heat,.heat-setting) i{display:block;aspect-ratio:1;border-radius:3px;background:var(--fill);} .heat-grid i:hover{outline:2px solid var(--ink);outline-offset:-1px;}
 :is(.heat,.heat-setting) i[data-l="1"]{background:color-mix(in srgb,var(--shade) 35%,var(--panel));} :is(.heat,.heat-setting) i[data-l="2"]{background:color-mix(in srgb,var(--shade) 58%,var(--panel));} :is(.heat,.heat-setting) i[data-l="3"]{background:color-mix(in srgb,var(--shade) 80%,var(--panel));} :is(.heat,.heat-setting) i[data-l="4"]{background:var(--shade);}
-.heat-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:.8rem;color:var(--sub);} .heat-note{flex:1 1 200px;}
-.heat-key{display:inline-flex;align-items:center;gap:3px;} .heat-key i{width:12px;} .heat-key i:first-of-type{margin-left:4px;} .heat-key i:last-of-type{margin-right:4px;}
+.heat-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:2.6em;font-size:.76rem;line-height:1.3;color:var(--sub);}
+.heat-key{flex:none;display:inline-flex;align-items:center;gap:3px;} .heat-key i{width:10px;} .heat-key i:first-of-type{margin-left:4px;} .heat-key i:last-of-type{margin-right:4px;}
 .heat-colours{display:flex;flex-wrap:wrap;align-items:center;gap:12px;} .heat-colours button{width:34px;height:34px;padding:0;border-radius:50%;} .heat-colours [aria-pressed="true"],.heat-any:has([data-on]){box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink);}
 .heat-any{position:relative;width:34px;height:34px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
-@media (max-width:640px){ .heat{padding:14px;} }
 /* Decks that fill themselves */
 .auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:start;margin-bottom:28px;}
 .auto-decks .auto-deck{grid-column:auto;} .auto-decks .auto-deck.open{grid-column:1/-1;}
@@ -2194,7 +2200,8 @@ function ago(ts){
   const d = Math.floor((Date.now()-ts)/DAY_MS);
   return d<=0 ? "today" : d===1 ? "yesterday" : d<7 ? `${d} days ago` : d<14 ? "last week" : `${Math.floor(d/7)} weeks ago`;
 }
-// ---- questions answered each day, over the last year ----
+// ---- questions answered each day, over the last 16 weeks ----
+const HEAT_WEEKS = 16;
 const HEAT_COLOURS = { Green:"#2da44e", Blue:"#2f6fed", Purple:"#8b46d6", Pink:"#d63384", Red:"#d9382b", Orange:"#e8710a", Gold:"#c99700", Teal:"#12908e" };
 // Nickname and heatmap colour, set on the Settings page and saved with the student's progress.
 const PREFS_KEY = "alevel_maths_prefs_v1";
@@ -2207,21 +2214,21 @@ function heatmapHtml(){
   const perDay = {}, today = new Date(dayStart(Date.now()));
   loadAttempts().forEach(a=>{ if(a.ts){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
   const back = n=>{ const d = new Date(today); d.setDate(d.getDate()-n); return d; };
-  const first = back(52*7 + (today.getDay()+6)%7);          // the Monday 52 weeks before this week
-  const cells = [], months = []; let total = 0, active = 0;
+  const first = back((HEAT_WEEKS-1)*7 + (today.getDay()+6)%7);          // a Monday, so each column is one week
+  const cells = [], months = []; let total = 0;
   for(let d = new Date(first), i = 0; d<=today; d.setDate(d.getDate()+1), i++){
     const n = perDay[dayKey(d)]||0, level = n===0 ? 0 : n<5 ? 1 : n<10 ? 2 : n<20 ? 3 : 4;
-    total += n; if(n) active++;
+    total += n;
     const col = Math.floor(i/7)+1, month = d.toLocaleDateString("en-GB", { month:"short" });
-    if(i%7===0 && d.getDate()<=7 && col<52) months.push(`<span style="grid-column:${col}">${month}</span>`);
+    if(i%7===0 && d.getDate()<=7 && col<HEAT_WEEKS) months.push(`<span style="grid-column:${col}">${month}</span>`);
     cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
   }
   let streak = 0; for(let n = perDay[dayKey(today)] ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
-  const summary = total ? `${plural(total, "question")} answered in the last year, on ${plural(active, "day")}` : "Answer a question and today's square fills in";
-  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>${summary}</h2>${streak>1 ? `<b>${streak}-day streak</b>` : ""}</div>
-    <div class="heat-scroll" tabindex="0" role="group" aria-label="Questions answered each day"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
+  const summary = `${plural(total, "question")} answered in the last ${HEAT_WEEKS} weeks`;
+  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>${streak>1 ? `${streak}-day streak` : "Your activity"}</h2><span>${plural(total, "question")}</span></div>
+    <div class="heat-wrap"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
       <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
-    <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Tap a square to see that day</span>
+    <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Last ${HEAT_WEEKS} weeks</span>
       <span class="heat-key" aria-hidden="true">Less ${[0,1,2,3,4].map(l=>`<i data-l="${l}"></i>`).join("")} More</span></div></section>`;
 }
 function yourSettingsHtml(){
@@ -2247,19 +2254,41 @@ function attachYourSettings(){
 }
 function attachHeatmap(){
   const box = document.querySelector(".heat"); if(!box) return;
-  const scroll = box.querySelector(".heat-scroll"), note = document.getElementById("heatNote");
-  scroll.scrollLeft = scroll.scrollWidth;                   // newest weeks first on narrow screens
+  const wrap = box.querySelector(".heat-wrap"), note = document.getElementById("heatNote");
   const show = e=>{ const t = e.target.dataset?.heat; if(t) note.textContent = t; };
-  scroll.onpointerover = show; scroll.onclick = show;
+  wrap.onpointerover = show; wrap.onclick = show;
+}
+// ---- jump back in: the topics practised most recently ----
+function recentTopics(max){
+  const last = new Map();
+  loadAttempts().forEach(a=>{ if(!a.topic) return; const sid = subjectOf(a), k = sid+"|"+a.topic; if(!SUBJECTS.some(s=>s.id===sid)) return;
+    if(!last.has(k) || (a.ts||0)>=last.get(k).ts) last.set(k, { sid, topic:a.topic, ts:a.ts||0 }); });
+  return [...last.values()].sort((a, b)=>b.ts-a.ts).slice(0, max);
+}
+function jumpHtml(recent){
+  if(!recent.length) return `<section class="jump"><h2>Ready to start?</h2><p>Pick a subject below and choose a topic. Next time you visit, you can jump straight back into it from here.</p><p>You earn a coin for every whole mark you score.</p></section>`;
+  const [now, ...others] = recent, pct = pctFor(getTopicStat(state.progress, topicKey(now.sid, now.topic))), g = gradeForPct(pct, now.sid);
+  const attrs = r=>`data-jump-sid="${esc(r.sid)}" data-jump-topic="${esc(r.topic)}"`, hue = c=>`style="--c:${c}"`;
+  const stop = (loadRoadmaps()[now.sid]?.sessions||[]).find(s=>!s.done);
+  const more = others.slice(0, stop ? 1 : 2).map(r=>`<button class="hue" ${hue(subjectLook(r.sid).c)} ${attrs(r)}>${stampHtml(topicSymbol(r.topic, r.sid))}<span>${esc(r.topic)}<small>${esc(subjectInfo(r.sid).name)}</small></span></button>`).join("")
+    + (stop ? `<button class="hue" ${hue("#0f7285")} data-open-subject="${now.sid}" data-open-tab="roadmap">${stampHtml("↗")}<span>Your roadmap<small>Next: ${esc(stop.kind==="learn" ? stop.topics.join(" + ") : stop.kind==="recap" ? "a recap" : "a practice paper")}</small></span></button>` : "");
+  return `<section class="jump"><h2>Jump back in?</h2>
+    <div class="jump-main hue" ${hue(subjectLook(now.sid).c)}>${stampHtml(topicSymbol(now.topic, now.sid))}<div class="jump-text"><strong>${esc(now.topic)}</strong><span>${esc(subjectInfo(now.sid).name)}</span><span>Last practised ${ago(now.ts)}${g ? `, ${pct}% so far (grade ${g.grade})` : ""}</span></div>
+      <button class="btn-primary" ${attrs(now)} aria-label="Continue ${esc(now.topic)}">Continue</button></div>
+    ${more ? `<div class="jump-more">${more}</div>` : ""}</section>`;
+}
+// Opens the subject with that topic ticked and starts practising it.
+async function jumpInto(sid, topic){
+  switchSubject(sid); window.scrollTo(0,0);
+  try{ await loadSubject(sid); }catch(e){ return; }                         // the subject page shows its own error
+  if(state.screen!=="select" || currentSubject()!==sid || !getAllTopics().some(t=>t.topic===topic && t.questions.length)) return;
+  state.selected = [topic]; state.topicCat = getAllTopics().find(t=>t.topic===topic).category || "General";
+  Object.assign(state, { queue:buildQueue(false), screen:"practice", lastAnswered:null, reviewing:null, practiceOrigin:null, session:{ possibleMarks:0, earnedPoints:0, answered:0 } });
+  nextQuestion(); render(); window.scrollTo(0,0);
 }
 function renderHome(){
   const name = greetingName();
-  const attempts = loadAttempts();
-  const lastA = attempts.reduce((b,a)=>(!b || (a.ts||0)>(b.ts||0)) ? a : b, null);
-  const lastSid = lastA ? subjectOf(lastA) : null;
-  const nextStop = lastSid ? (loadRoadmaps()[lastSid]?.sessions||[]).find(s=>!s.done) : null;
-  const cont = lastSid ? `<div class="home-next"><span>${nextStop ? `Next on your roadmap: ${esc(nextStop.kind==="learn" ? nextStop.topics.join(" + ") : nextStop.kind==="recap" ? "a recap" : "a practice paper")}` : `Last practised ${ago(lastA.ts)}`}</span><button class="link-btn" data-open-subject="${lastSid}" ${nextStop ? 'data-open-tab="roadmap"' : ""}>${nextStop ? "Open roadmap" : `Continue ${esc(subjectInfo(lastSid).name)}`} ›</button></div>`
-    : `<div class="home-next"><span>Pick a subject to start. You earn a coin for every whole mark you score.</span></div>`;
+  const recent = recentTopics(3), lastSid = recent.length ? recent[0].sid : null;
   // Every subject is on the page as one button, so nothing has to be opened first.
   const optionName = s=>{
     const science = s.name.match(/(Biology|Chemistry|Physics) \(AQA (?:Trilogy|Triple), (\w+)\)/);
@@ -2283,8 +2312,7 @@ function renderHome(){
   return `
     <div class="page-head"><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
       <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" data-go-account>Settings</button>${coinPillHtml()}</div></div>
-    ${cont}
-    ${heatmapHtml()}
+    <div class="home-top">${jumpHtml(recent)}${heatmapHtml()}</div>
     ${groups}
     <h3 class="about-head">About</h3>
     <details class="card about-card"><summary><h2 style="font-size:1rem;margin:0;">About kelvincard</h2><span class="about-arrow" aria-hidden="true">›</span></summary>
@@ -2294,6 +2322,7 @@ function renderHome(){
     ${supportLineHtml()}`;
 }
 function attachHomeHandlers(){
+  document.querySelectorAll("[data-jump-topic]").forEach(b=>{ b.onclick = ()=>jumpInto(b.dataset.jumpSid, b.dataset.jumpTopic); });
   document.querySelectorAll("[data-home-level]").forEach(b=>{ b.onclick = ()=>{ state.homeLevel = b.dataset.homeLevel; render(); }; });
   document.querySelectorAll("[data-open-subject]").forEach(b=>{ b.onclick = ()=>{ switchSubject(b.dataset.openSubject); if(b.dataset.openTab) openSubjectTab(b.dataset.openTab); window.scrollTo(0,0); }; });
   document.querySelectorAll("[data-subj-tab]").forEach(b=>{ b.onclick = ()=>{ openSubjectTab(b.dataset.subjTab); window.scrollTo(0,0); }; });
