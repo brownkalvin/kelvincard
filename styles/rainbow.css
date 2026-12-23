@@ -1,0 +1,63 @@
+/* "Full Rainbow" shop style: colour that keeps moving. The rb-flow animation is in index.html, because the shop preview uses it too.
+   Every gradient starts and ends on the same colour, so the loop has no visible join. */
+:root[data-style="rainbow"]{
+  --accent:#5446cf; --accent-ink:#fff; --bg:#f7f4fc;
+  --deep:#c4213f,#b34700,#7d6000,#1b7a3c,#0a6ea8,#5548d1,#a02ba8,#c4213f;      /* dark enough for white text on top */
+  --glow:var(--deep);
+  --haze:.34;
+}
+:root[data-style="rainbow"][data-dark]{
+  --accent:#b9a6ff; --accent-ink:#1a0f3d; --bg:#0b0912;
+  --glow:#ff7a85,#ffa53d,#ffe04d,#4fe07c,#45b6ff,#a596ff,#ec7bff,#ff7a85;
+  --haze:.3;
+}
+/* Slow coloured light behind the page: a square bigger than the screen, so its edges never show as it turns */
+[data-style="rainbow"] body:not(.printing-paper)::before{
+  content:"";position:fixed;left:calc(50% - 75vmax);top:calc(50vh - 75vmax);width:150vmax;height:150vmax;z-index:-1;pointer-events:none;opacity:var(--haze);will-change:transform;
+  background:radial-gradient(circle at 22% 28%,#ff5f7a,transparent 30%),radial-gradient(circle at 74% 24%,#ffb52e,transparent 24%),radial-gradient(circle at 80% 72%,#35c9ff,transparent 27%),radial-gradient(circle at 26% 76%,#8d6bff,transparent 27%),radial-gradient(circle at 50% 50%,#45dd86,transparent 22%);
+  animation:rb-drift 38s linear infinite;
+}
+[data-style="rainbow"] body.practising::before{opacity:calc(var(--haze)*.4);}      /* calmer while answering */
+@keyframes rb-drift{to{transform:rotate(1turn);}}
+/* Headings */
+[data-style="rainbow"] :is(h1,.shelf-name,.coin-big,.jump>h2,.heat h2,.jump-main b):not(.cover *,.hero *,.paper-doc *){
+  background:linear-gradient(90deg,var(--glow)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rb-flow 12s linear infinite;
+}
+[data-style="rainbow"] .shelf-name::after{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--glow)) 0 0/200% 100%;animation:rb-flow 12s linear infinite;}
+/* Buttons, toggles, ticks and progress */
+[data-style="rainbow"] :is(.btn-primary,.nav-link,.seg>.on,.auth-tabs>.on,.tab-bar>.on):not(.paper-doc *){color:#fff;}
+[data-style="rainbow"] :is(.btn-primary,.nav-link):not(.paper-doc *,:disabled),
+[data-style="rainbow"] :is(.seg,.auth-tabs,.tab-bar)>button.on::before,
+[data-style="rainbow"] :is(.road-bar,.tile-bar) i,
+[data-style="rainbow"] .theme-switch input:checked+.slider,
+[data-style="rainbow"] input[type=checkbox]:checked:not(.theme-switch input){
+  background:linear-gradient(100deg,var(--deep)) 0 0/300% 100%;animation:rb-flow-wide 16s linear infinite;
+}
+[data-style="rainbow"] .tile-bar{height:5px;}
+[data-style="rainbow"] .btn-primary:not(:disabled){box-shadow:0 4px 18px -4px rgba(160,43,168,.55);}
+[data-style="rainbow"] :is(.btn-primary,.nav-link,.book-option,.cat-chip,.browse-btn,.tab-btn):active:not(:disabled){transform:scale(.95);}
+/* The menu carries a moving stripe */
+[data-style="rainbow"] .tab-bar::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--glow)) 0 0/200% 100%;animation:rb-flow 9s linear infinite;pointer-events:none;}
+@media (min-width:1000px){ [data-style="rainbow"] .tab-bar::after{top:auto;bottom:0;} }
+/* Subject blocks keep their own colour and drift through its neighbours */
+@supports (color:oklch(from red l c h)){
+  [data-style="rainbow"] :is(.cover,.hero,.deck-tile,.book header,.pane-head,.stamp.l,.topic-tile:has(input:checked) .stamp):not(.auto-deck *){
+    background:linear-gradient(100deg,var(--c),oklch(from var(--c) min(l,.52) c calc(h + 45)),oklch(from var(--c) min(l,.52) c calc(h + 90)),oklch(from var(--c) min(l,.52) c calc(h + 45)),var(--c)) 0 0/300% 100%;
+    animation:rb-flow-wide 18s linear infinite;
+  }
+  [data-style="rainbow"] .cover{border-bottom-color:transparent;}
+}
+/* Panels get a rainbow edge */
+[data-style="rainbow"] :is(.jump,.heat,.work-side,.topic-pane,.card,.shop-card,.road-week,.coin-pill):not(.paper-doc *){
+  border:2px solid transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(120deg,var(--glow)) border-box;
+}
+/* Tiles light up when you reach for them */
+[data-style="rainbow"] .stamp{transition:transform .35s cubic-bezier(.3,1.7,.5,1);}
+@media (hover:hover){
+  [data-style="rainbow"] :is(.topic-tile,.book-option,.jump-more button):hover{border-color:transparent;background:linear-gradient(var(--panel),var(--panel)) padding-box,linear-gradient(100deg,var(--glow)) 0 0/200% 100% border-box;animation:rb-flow 3s linear infinite;}
+  [data-style="rainbow"] :is(.topic-tile,.book,.jump-main,.jump-more button):hover .stamp{transform:rotate(-8deg) scale(1.12);}
+}
+@media (max-width:999px){ [data-style="rainbow"] .work-side{border-width:2px 0 0;} }
+@media (prefers-reduced-motion:reduce){
+  [data-style="rainbow"] *,[data-style="rainbow"] *::before,[data-style="rainbow"] *::after{animation:none !important;}
+}
