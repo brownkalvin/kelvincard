@@ -94,6 +94,53 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q9",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-01",
+          "marks": 4,
+          "prompt": "Prove that the sum of the squares of any three consecutive odd numbers is always one less than a multiple of 12. (4)",
+          "hints": [
+            "Write the middle odd number as $2k + 1$, so the others are $2k - 1$ and $2k + 3$.",
+            "Expand and collect terms, then try to write the total as $12(\\ldots) - 1$."
+          ],
+          "solution": "Let the numbers be $2k - 1$, $2k + 1$ and $2k + 3$, where $k$ is an integer. [M1]\n$(2k - 1)^2 + (2k + 1)^2 + (2k + 3)^2 = 12k^2 + 12k + 11$ [M1 A1]\n$= 12(k^2 + k + 1) - 1$, and $k^2 + k + 1$ is an integer, so the sum is one less than a multiple of 12. [A1]",
+          "alt": [
+            {
+              "title": "Using the middle number",
+              "steps": "Let the middle odd number be $m$, so the numbers are $m - 2$, $m$ and $m + 2$.\nThe sum of squares is $3m^2 + 8$.\nAn odd number squared is one more than a multiple of 4 (in fact $m^2 = 4j + 1$), so $3m^2 + 8 = 12j + 11 = 12(j + 1) - 1$."
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-02",
+          "marks": 3,
+          "prompt": "Use proof by contradiction to show that there are no integers $a$ and $b$ for which $14a + 35b = 100$. (3)",
+          "hints": [
+            "Start by assuming that such integers do exist.",
+            "Look for a common factor of 14 and 35. What does it tell you about the left-hand side?"
+          ],
+          "solution": "Assume there are integers $a$ and $b$ with $14a + 35b = 100$. [B1]\nThen $7(2a + 5b) = 100$, so 7 would be a factor of 100. [M1]\nBut $100 = 7 \\times 14 + 2$, so 7 is not a factor of 100. This is a contradiction, so no such integers exist. [A1]"
+        },
+        {
+          "id": "edx-m-n26-03",
+          "marks": 5,
+          "prompt": "$p$ is a prime number greater than 3.\n(a) Explain why $p$ can be written as $3k + 1$ or $3k + 2$, where $k$ is a positive integer. (1)\n(b) Hence prove that $p^2 + 2$ is never prime. (4)",
+          "hints": [
+            "Every integer is $3k$, $3k + 1$ or $3k + 2$. Which of these can't be a prime greater than 3?",
+            "Take the two cases separately and look for a factor of 3 each time.",
+            "Finish by saying why having a factor of 3 means the number can't be prime here."
+          ],
+          "solution": "(a) Any integer is $3k$, $3k + 1$ or $3k + 2$. If $p = 3k$ with $p > 3$ then 3 is a factor of $p$, so $p$ is not prime. [B1]\n(b) If $p = 3k + 1$: $p^2 + 2 = 9k^2 + 6k + 3 = 3(3k^2 + 2k + 1)$ [M1]\nIf $p = 3k + 2$: $p^2 + 2 = 9k^2 + 12k + 6 = 3(3k^2 + 4k + 2)$ [M1]\nIn both cases 3 is a factor of $p^2 + 2$. [A1]\nSince $p^2 + 2 > 3$, it has a factor other than 1 and itself, so it is not prime. [A1]"
+        },
+        {
+          "id": "edx-m-n26-04",
+          "marks": 4,
+          "prompt": "Prove by contradiction that $\\log_6 10$ is irrational. (4)",
+          "hints": [
+            "Assume $\\log_6 10 = \\dfrac{m}{n}$ where $m$ and $n$ are positive integers, then write this without logs.",
+            "Compare the prime factors on each side."
+          ],
+          "solution": "Assume $\\log_6 10 = \\dfrac{m}{n}$, where $m$ and $n$ are positive integers (the value is positive because $10 > 1$). [M1]\nThen $6^{m/n} = 10$, so $6^m = 10^n$. [M1]\nThe left side has 3 as a factor because $m \\geq 1$, but the only prime factors of $10^n$ are 2 and 5. [M1]\nThis is a contradiction, so $\\log_6 10$ is irrational. [A1]"
         }
       ]
     },
@@ -125,34 +172,6 @@
             "For (b), the gull starts at $t = 0$. For (c), the model only works while $h \\geqslant 0$, so solve $A - Bt^{1.5} \\geqslant 0$."
           ],
           "solution": "(a) $A - 8B = 28$ and $A - 64B = 14$. Subtracting: $56B = 14$, so $B = 0.25$. [M1 A1]\nThen $A = 28 + 8(0.25) = 30$. So $h = 30 - 0.25t^{1.5}$. [M1 A1]\n(b) When $t = 0$, $h = 30$, so the rock stack is 30 m above the sea. [B1]\n(c) $h \\geqslant 0$ gives $30 - 0.25t^{1.5} \\geqslant 0$, so $t^{1.5} \\leqslant 120$. [M1]\n$t \\leqslant 120^{2/3} \\approx 24.3$. So $0 < T \\leqslant 24.3$ (3 s.f.). [A1]\n\nFinal answer: (a) $h = 30 - 0.25t^{1.5}$  (b) 30 m  (c) $0 < T \\leqslant 24.3$",
-          "year": "",
-          "paper": "Edexcel Paper 1 2025",
-          "subtopic": "Modelling with a fractional power (simultaneous equations, indices)"
-        },
-        {
-          "id": "edx-m-p1-shadow-022",
-          "marks": 7,
-          "prompt": "An engineer is testing the landing of a drone after it leaves a launch platform.\nThe height above the ground, $h$ metres, of the drone is modelled by the equation\n$$h = A - Bt^{1.5} \\qquad h \\geqslant 0 \\qquad 0 \\leqslant t \\leqslant T$$\nwhere $t$ seconds is the time after the drone leaves the platform and $A$, $B$ and $T$ are positive constants.\nGiven that\n• the drone was 11.7 m above the ground exactly 1 second after leaving the platform\n• the drone was 3.9 m above the ground exactly 9 seconds after leaving the platform\n(a) find a complete equation for the model. (4)\nFind, according to the model,\n(b) the height of the platform above the ground, (1)\n(c) the limitation on the value of $T$. (2)",
-          "hints": [
-            "Idea: put each time into $t^{1.5}$ to get two simultaneous equations.",
-            "$1^{1.5} = 1$ and $9^{1.5} = 27$. This gives $A - B = 11.7$ and $A - 27B = 3.9$.",
-            "For (c), rearrange $A - Bt^{1.5} \\geqslant 0$ for $t^{1.5}$, then raise both sides to the power $\\tfrac{2}{3}$."
-          ],
-          "solution": "(a) $A - B = 11.7$ and $A - 27B = 3.9$. Subtracting: $26B = 7.8$, so $B = 0.3$. [M1 A1]\nThen $A = 11.7 + 0.3 = 12$. So $h = 12 - 0.3t^{1.5}$. [M1 A1]\n(b) When $t = 0$, $h = 12$, so the platform is 12 m above the ground. [B1]\n(c) $12 - 0.3t^{1.5} \\geqslant 0$ gives $t^{1.5} \\leqslant 40$. [M1]\n$t \\leqslant 40^{2/3} \\approx 11.7$. So $0 < T \\leqslant 11.7$ (3 s.f.). [A1]\n\nFinal answer: (a) $h = 12 - 0.3t^{1.5}$  (b) 12 m  (c) $0 < T \\leqslant 11.7$",
-          "year": "",
-          "paper": "Edexcel Paper 1 2025",
-          "subtopic": "Modelling with a fractional power (simultaneous equations, indices)"
-        },
-        {
-          "id": "edx-m-p1-shadow-023",
-          "marks": 7,
-          "prompt": "A student is studying the motion of a cable car after it leaves the top station of a mountain.\nThe height above the valley floor, $h$ metres, of the cable car is modelled by the equation\n$$h = A - Bt^{1.5} \\qquad h \\geqslant 0 \\qquad 0 \\leqslant t \\leqslant T$$\nwhere $t$ seconds is the time after the cable car leaves the top station and $A$, $B$ and $T$ are positive constants.\nGiven that\n• the cable car was 46 m above the valley floor exactly 4 seconds after leaving the top station\n• the cable car was 18 m above the valley floor exactly 16 seconds after leaving the top station\n(a) find a complete equation for the model. (4)\nFind, according to the model,\n(b) the height of the top station above the valley floor, (1)\n(c) the limitation on the value of $T$. (2)",
-          "hints": [
-            "Idea: two data points give two equations, which you can solve simultaneously.",
-            "$4^{1.5} = 8$ and $16^{1.5} = 64$. This gives $A - 8B = 46$ and $A - 64B = 18$.",
-            "For (c), you should find $t^{1.5} \\leqslant 100$. Remember $100^{2/3} = \\left(\\sqrt[3]{100}\\right)^2$."
-          ],
-          "solution": "(a) $A - 8B = 46$ and $A - 64B = 18$. Subtracting: $56B = 28$, so $B = 0.5$. [M1 A1]\nThen $A = 46 + 8(0.5) = 50$. So $h = 50 - 0.5t^{1.5}$. [M1 A1]\n(b) When $t = 0$, $h = 50$, so the top station is 50 m above the valley floor. [B1]\n(c) $50 - 0.5t^{1.5} \\geqslant 0$ gives $t^{1.5} \\leqslant 100$. [M1]\n$t \\leqslant 100^{2/3} \\approx 21.5$. So $0 < T \\leqslant 21.5$ (3 s.f.). [A1]\n\nFinal answer: (a) $h = 50 - 0.5t^{1.5}$  (b) 50 m  (c) $0 < T \\leqslant 21.5$",
           "year": "",
           "paper": "Edexcel Paper 1 2025",
           "subtopic": "Modelling with a fractional power (simultaneous equations, indices)"
@@ -352,6 +371,33 @@
               "steps": "Write $x^3 + kx^2 - 4x - 24 = (x + 2)(x^2 + bx - 12)$, so that the constants match\n$x$ terms: $-12 + 2b = -4$, so $b = 4$\n$x^2$ terms: $k = b + 2 = 6$"
             }
           ]
+        },
+        {
+          "id": "edx-m-n26-05",
+          "marks": 8,
+          "prompt": "$f(x) = 2x^3 + ax^2 + bx - 12$, where $a$ and $b$ are constants. Both $(x + 3)$ and $(x - 4)$ are factors of $f(x)$.\n(a) Find the values of $a$ and $b$. (4)\n(b) Factorise $f(x)$ completely. (1)\n(c) Hence solve the inequality $f(x) > 0$. (3)",
+          "hints": [
+            "Use the factor theorem twice: $f(-3) = 0$ and $f(4) = 0$ give two equations in $a$ and $b$.",
+            "The third factor must multiply with the others to give $2x^3$ and $-12$.",
+            "Sketch the cubic, mark where it crosses the $x$-axis and read off where it is above the axis."
+          ],
+          "solution": "(a) $f(-3) = -54 + 9a - 3b - 12 = 0$, so $3a - b = 22$ [M1]\n$f(4) = 128 + 16a + 4b - 12 = 0$, so $4a + b = -29$ [M1]\nAdding gives $7a = -7$ [M1]\n$a = -1$, $b = -25$ [A1]\n(b) $f(x) = (x + 3)(x - 4)(2x + 1)$ [B1]\n(c) The roots are $-3$, $-\\frac{1}{2}$ and $4$. [B1]\nThe coefficient of $x^3$ is positive, so the curve is above the axis between the first two roots and after the third. [M1]\n$-3 < x < -\\frac{1}{2}$ or $x > 4$ [A1]",
+          "alt": [
+            {
+              "title": "Finding the third factor first",
+              "steps": "Let the third factor be $(2x + c)$, since the $x^3$ term is $2x^3$.\nThe constant term gives $3 \\times (-4) \\times c = -12$, so $c = 1$.\nExpanding $(x + 3)(x - 4)(2x + 1)$ gives $2x^3 - x^2 - 25x - 12$, so $a = -1$ and $b = -25$."
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-06",
+          "marks": 5,
+          "prompt": "The line $y = kx - 5$ does not meet the curve $y = x^2 - 3x + 4$. Find the set of possible values of $k$. (5)",
+          "hints": [
+            "Set the two expressions for $y$ equal and collect everything on one side.",
+            "No intersection means the quadratic has no real roots, so what must be true of the discriminant?"
+          ],
+          "solution": "$x^2 - 3x + 4 = kx - 5$, so $x^2 - (3 + k)x + 9 = 0$ [M1 A1]\nNo real roots: $(3 + k)^2 - 36 < 0$ [M1]\n$-6 < 3 + k < 6$ [M1]\n$-9 < k < 3$ [A1]"
         }
       ]
     },
@@ -452,6 +498,44 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q1",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-07",
+          "marks": 8,
+          "prompt": "$f(x) = \\dfrac{3x + 1}{x - 2}$, $x > 2$.\n(a) Find $f^{-1}(x)$ and state its domain. (4)\n(b) Solve $f(x) = x$, giving your answer in exact form. (3)\n(c) Explain why your answer to part (b) is also a solution of $f(x) = f^{-1}(x)$. (1)",
+          "hints": [
+            "Write $y = f(x)$, multiply up, and gather the $x$ terms on one side.",
+            "The domain of $f^{-1}$ is the range of $f$. What does $f(x)$ approach as $x$ gets large?",
+            "Remember $f$ is only defined for $x > 2$, so one root of the quadratic must be rejected."
+          ],
+          "solution": "(a) $y(x - 2) = 3x + 1$ [M1]\n$x(y - 3) = 2y + 1$ [M1]\n$f^{-1}(x) = \\dfrac{2x + 1}{x - 3}$ [A1]\nThe range of $f$ is $f(x) > 3$, so the domain is $x > 3$. [B1]\n(b) $3x + 1 = x^2 - 2x$, so $x^2 - 5x - 1 = 0$ [M1]\n$x = \\dfrac{5 \\pm \\sqrt{29}}{2}$ [A1]\n$x > 2$, so $x = \\dfrac{5 + \\sqrt{29}}{2}$ [A1]\n(c) The graphs of $f$ and $f^{-1}$ are reflections of each other in $y = x$, so any point of $f$ on $y = x$ is also on $f^{-1}$. [B1]"
+        },
+        {
+          "id": "edx-m-n26-08",
+          "marks": 7,
+          "prompt": "(a) Sketch the graph of $y = |2x - 7|$, showing where it meets the axes. (2)\n(b) Solve the inequality $|2x - 7| < x + 1$. (3)\n(c) Find the values of $k$ for which $|2x - 7| = k - x$ has exactly two solutions. (2)",
+          "hints": [
+            "The graph is a V shape with its point on the $x$-axis.",
+            "For (b), solve $2x - 7 = x + 1$ and $-(2x - 7) = x + 1$, then use your sketch.",
+            "For (c), think of the line $y = k - x$ sliding up. When does it first touch the V?"
+          ],
+          "solution": "(a) V shape with its vertex on the $x$-axis at $(3.5, 0)$ [B1]\nCrosses the $y$-axis at $(0, 7)$ [B1]\n(b) $2x - 7 = x + 1$ gives $x = 8$ [M1]\n$7 - 2x = x + 1$ gives $x = 2$ [M1]\n$2 < x < 8$ [A1]\n(c) The line has gradient $-1$, which is less steep than either arm of the V, so it first touches at the vertex: $0 = k - 3.5$. [M1]\nTwo solutions when $k > 3.5$ [A1]",
+          "alt": [
+            {
+              "title": "Squaring both sides for part (b)",
+              "steps": "When $|2x - 7| < x + 1$, the right side is positive, so we can square: $(2x - 7)^2 < (x + 1)^2$.\n$3x^2 - 30x + 48 < 0$, so $x^2 - 10x + 16 < 0$.\n$(x - 2)(x - 8) < 0$, giving $2 < x < 8$."
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-09",
+          "marks": 6,
+          "prompt": "The curve $y = f(x)$ has one stationary point, a maximum at $(3, 8)$, and crosses the $y$-axis at $(0, 2)$.\nWrite down the coordinates of the stationary point and the point where the curve crosses the $y$-axis for\n(a) $y = f(2x) - 5$ (2)\n(b) $y = 3f(-x)$ (2)\n(c) $y = |f(x) - 10|$, and state whether its stationary point is a maximum or a minimum. (2)",
+          "hints": [
+            "Changes inside the bracket affect $x$; changes outside affect $y$.",
+            "In (c), $f(x) - 10$ is always negative because the largest value of $f(x)$ is 8."
+          ],
+          "solution": "(a) Stationary point $(1.5, 3)$ [B1]\nCrosses the $y$-axis at $(0, -3)$ [B1]\n(b) Stationary point $(-3, 24)$ [B1]\nCrosses the $y$-axis at $(0, 6)$ [B1]\n(c) $f(x) - 10$ has a maximum at $(3, -2)$ and passes through $(0, -8)$. The modulus reflects the whole curve in the $x$-axis: it crosses the $y$-axis at $(0, 8)$. [B1]\nThe stationary point is $(3, 2)$, now a minimum. [B1]"
         }
       ]
     },
@@ -542,6 +626,28 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q8",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-10",
+          "marks": 8,
+          "prompt": "The points $A(-2, 5)$ and $B(6, -1)$ are the ends of a diameter of a circle.\n(a) Find an equation of the circle. (3)\n(b) Find an equation of the tangent to the circle at $B$, in the form $ax + by + c = 0$ where $a$, $b$ and $c$ are integers. (3)\n(c) The tangent at $B$ crosses the $x$-axis at $T$. Find the exact length of $BT$. (2)",
+          "hints": [
+            "The centre is the midpoint of the diameter.",
+            "A tangent is perpendicular to the radius at the point where it touches.",
+            "For $BT$, find $T$ by putting $y = 0$ and then use Pythagoras."
+          ],
+          "solution": "(a) Centre $(2, 2)$ [B1]\nRadius $= \\sqrt{(6 - 2)^2 + (-1 - 2)^2} = 5$ [M1]\n$(x - 2)^2 + (y - 2)^2 = 25$ [A1]\n(b) Gradient of the radius to $B$ is $\\dfrac{-1 - 2}{6 - 2} = -\\dfrac{3}{4}$, so the tangent has gradient $\\dfrac{4}{3}$. [M1]\n$y + 1 = \\frac{4}{3}(x - 6)$ [M1]\n$4x - 3y - 27 = 0$ [A1]\n(c) $T$ is $\\left(\\frac{27}{4}, 0\\right)$ [M1]\n$BT = \\sqrt{\\left(\\frac{3}{4}\\right)^2 + 1^2} = \\dfrac{5}{4}$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-11",
+          "marks": 6,
+          "prompt": "Circle $C_1$ has equation $(x - 1)^2 + (y - 3)^2 = 16$. Circle $C_2$ has equation $x^2 + y^2 - 20x - 30y + 204 = 0$.\n(a) Find the centre and radius of $C_2$. (2)\n(b) Show that the circles touch each other. (2)\n(c) Find the coordinates of the point where they touch. (2)",
+          "hints": [
+            "Complete the square in $x$ and in $y$.",
+            "Compare the distance between the centres with the two radii.",
+            "The point of contact lies on the line joining the centres, 4 units from the centre of $C_1$."
+          ],
+          "solution": "(a) $(x - 10)^2 + (y - 15)^2 = 100 + 225 - 204 = 121$ [M1]\nCentre $(10, 15)$, radius 11 [A1]\n(b) Distance between centres $= \\sqrt{9^2 + 12^2} = 15$ [M1]\nThis equals $4 + 11$, the sum of the radii, so the circles touch (externally). [A1]\n(c) The point is $\\frac{4}{15}$ of the way from $(1, 3)$ to $(10, 15)$. [M1]\n$\\left(1 + \\frac{4}{15} \\times 9,\\; 3 + \\frac{4}{15} \\times 12\\right) = (3.4, 6.2)$ [A1]"
         }
       ]
     },
@@ -605,6 +711,37 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q4",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-12",
+          "marks": 8,
+          "prompt": "A curve has parametric equations $x = 3\\cos t$, $y = 2\\sin 2t$, for $0 \\leq t \\leq \\dfrac{\\pi}{2}$.\n(a) Find the gradient of the curve at the point where $t = \\dfrac{\\pi}{6}$. (4)\n(b) Show that a Cartesian equation of the curve is $81y^2 = 16x^2(9 - x^2)$. (4)",
+          "hints": [
+            "Differentiate $x$ and $y$ with respect to $t$, then divide.",
+            "For (b), replace $\\sin 2t$ with $2\\sin t\\cos t$ and square, so that you can use $\\sin^2 t = 1 - \\cos^2 t$."
+          ],
+          "solution": "(a) $\\dfrac{dx}{dt} = -3\\sin t$, $\\dfrac{dy}{dt} = 4\\cos 2t$ [M1 A1]\n$\\dfrac{dy}{dx} = \\dfrac{4\\cos 2t}{-3\\sin t}$ [M1]\nAt $t = \\frac{\\pi}{6}$: $\\dfrac{4 \\times \\frac{1}{2}}{-3 \\times \\frac{1}{2}} = -\\dfrac{4}{3}$ [A1]\n(b) $y = 4\\sin t\\cos t$ [M1]\n$y^2 = 16\\sin^2 t\\cos^2 t = 16(1 - \\cos^2 t)\\cos^2 t$ [M1]\n$\\cos t = \\dfrac{x}{3}$, so $y^2 = 16\\left(1 - \\dfrac{x^2}{9}\\right)\\dfrac{x^2}{9}$ [M1]\n$= \\dfrac{16x^2(9 - x^2)}{81}$, so $81y^2 = 16x^2(9 - x^2)$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-13",
+          "marks": 7,
+          "prompt": "A curve is given by $x = t^2 + 1$, $y = t^3 - 3t$, where $t$ is any real number.\n(a) Find the coordinates of the two points where the curve meets the $x$-axis. (3)\n(b) The curve crosses itself at one of these points. Find the acute angle between the two tangents there. (4)",
+          "hints": [
+            "On the $x$-axis $y = 0$. Factorise to find every value of $t$.",
+            "A curve crosses itself where two different values of $t$ give the same point.",
+            "Gradient $= \\tan(\\text{angle with the } x\\text{-axis})$."
+          ],
+          "solution": "(a) $t(t^2 - 3) = 0$ [M1]\n$t = 0$ or $t = \\pm\\sqrt{3}$ [A1]\nPoints $(1, 0)$ and $(4, 0)$ [A1]\n(b) The curve crosses itself at $(4, 0)$, where $t = \\pm\\sqrt{3}$. $\\dfrac{dy}{dx} = \\dfrac{3t^2 - 3}{2t}$ [M1]\nGradients $\\dfrac{6}{2\\sqrt{3}} = \\sqrt{3}$ and $-\\sqrt{3}$ [A1]\nThese make angles of $60^\\circ$ and $-60^\\circ$ with the $x$-axis, so the angle between them is $120^\\circ$. [M1]\nThe acute angle is $60^\\circ$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-14",
+          "marks": 6,
+          "prompt": "A curve has parametric equations $x = \\ln(t + 1)$, $y = \\dfrac{6}{t + 2}$, for $t \\geq 0$. The region $R$ is bounded by the curve, the $x$-axis, the $y$-axis and the line $x = \\ln 3$.\nShow that the area of $R$ is $6\\ln\\left(\\dfrac{3}{2}\\right)$. (6)",
+          "hints": [
+            "Area $= \\displaystyle\\int y\\,\\dfrac{dx}{dt}\\,dt$. Change the limits from $x$ to $t$ first.",
+            "You will need partial fractions for $\\dfrac{1}{(t + 1)(t + 2)}$."
+          ],
+          "solution": "$\\dfrac{dx}{dt} = \\dfrac{1}{t + 1}$ [B1]\n$x = 0$ gives $t = 0$ and $x = \\ln 3$ gives $t = 2$ [B1]\nArea $= \\displaystyle\\int_0^2 \\dfrac{6}{(t + 2)(t + 1)}\\,dt$ [M1]\n$= \\displaystyle\\int_0^2 \\left(\\dfrac{6}{t + 1} - \\dfrac{6}{t + 2}\\right)dt$ [M1]\n$= \\Big[6\\ln(t + 1) - 6\\ln(t + 2)\\Big]_0^2 = 6\\ln\\dfrac{3}{4} - 6\\ln\\dfrac{1}{2}$ [A1]\n$= 6\\ln\\left(\\dfrac{3}{2}\\right)$ [A1]"
         }
       ]
     },
@@ -723,6 +860,46 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2019, Q11",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-15",
+          "marks": 6,
+          "prompt": "An outdoor cinema puts 18 chairs in the front row and 3 more chairs in each row than in the row in front.\n(a) Altogether there are 930 chairs. Find the number of rows. (4)\n(b) The first 5 rows are removed to make space for a stage. How many chairs are left? (2)",
+          "hints": [
+            "This is an arithmetic series with first term 18 and common difference 3.",
+            "Use $S_n = \\frac{n}{2}(2a + (n - 1)d)$ and solve the quadratic, keeping only the sensible root."
+          ],
+          "solution": "(a) $\\dfrac{n}{2}(36 + 3(n - 1)) = 930$ [M1]\n$3n^2 + 33n - 1860 = 0$, so $n^2 + 11n - 620 = 0$ [A1]\n$(n - 20)(n + 31) = 0$ [M1]\n$n = 20$ rows, as $n$ must be positive [A1]\n(b) $S_5 = \\frac{5}{2}(36 + 12) = 120$ [M1]\n$930 - 120 = 810$ chairs [A1]"
+        },
+        {
+          "id": "edx-m-n26-16",
+          "marks": 7,
+          "prompt": "A geometric series has second term 9 and sum to infinity 48.\n(a) Show that the common ratio $r$ satisfies $16r^2 - 16r + 3 = 0$. (3)\n(b) Find the two possible values of $r$ and the first term for each. (3)\n(c) For the larger value of $r$, find the smallest $n$ for which the $n$th term is less than 0.1. (1)",
+          "hints": [
+            "Write both facts in terms of $a$ and $r$, then eliminate $a$.",
+            "For (c), test values on your calculator or use logs. Remember the $n$th term has power $n - 1$."
+          ],
+          "solution": "(a) $ar = 9$ and $\\dfrac{a}{1 - r} = 48$ [B1]\n$a = 48(1 - r)$, so $48r(1 - r) = 9$ [M1]\n$48r - 48r^2 = 9$, so $16r^2 - 16r + 3 = 0$ [A1]\n(b) $(4r - 1)(4r - 3) = 0$ [M1]\n$r = \\frac{1}{4}$ or $r = \\frac{3}{4}$ [A1]\n$a = 36$ when $r = \\frac{1}{4}$, and $a = 12$ when $r = \\frac{3}{4}$ [A1]\n(c) $12\\left(\\frac{3}{4}\\right)^{n - 1} < 0.1$ gives $n - 1 > 16.6...$, so $n = 18$ [B1]"
+        },
+        {
+          "id": "edx-m-n26-17",
+          "marks": 8,
+          "prompt": "(a) Find the first three terms, in ascending powers of $x$, of the binomial expansion of $\\sqrt{4 + 3x}$. (4)\n(b) State the values of $x$ for which the expansion is valid. (1)\n(c) Use $x = 0.1$ in your expansion to estimate $\\sqrt{4.3}$, giving 5 decimal places, and find the percentage error in your estimate. (3)",
+          "hints": [
+            "Take out the 4 first: $\\sqrt{4 + 3x} = 2\\left(1 + \\frac{3x}{4}\\right)^{1/2}$.",
+            "The expansion of $(1 + X)^n$ is valid when $|X| < 1$."
+          ],
+          "solution": "(a) $(4 + 3x)^{1/2} = 2\\left(1 + \\dfrac{3x}{4}\\right)^{1/2}$ [B1]\n$= 2\\left(1 + \\dfrac{1}{2}\\left(\\dfrac{3x}{4}\\right) + \\dfrac{\\frac{1}{2} \\times -\\frac{1}{2}}{2}\\left(\\dfrac{3x}{4}\\right)^2 + \\ldots\\right)$ [M1 A1]\n$= 2 + \\dfrac{3}{4}x - \\dfrac{9}{64}x^2 + \\ldots$ [A1]\n(b) $|x| < \\dfrac{4}{3}$ [B1]\n(c) $2 + 0.075 - 0.00140625 = 2.07359$ [M1 A1]\nPercentage error $= \\dfrac{|2.07359 - 2.07364|}{2.07364} \\times 100 = 0.002\\%$ (1 s.f.) [A1]"
+        },
+        {
+          "id": "edx-m-n26-18",
+          "marks": 6,
+          "prompt": "A sequence is defined by $u_1 = 3$ and $u_{n+1} = \\dfrac{1}{1 - u_n}$.\n(a) Find $u_2$, $u_3$ and $u_4$. (2)\n(b) Describe the behaviour of the sequence. (1)\n(c) Find the exact value of $\\displaystyle\\sum_{n=1}^{50} u_n$. (3)",
+          "hints": [
+            "Work carefully with fractions, and watch what happens at $u_4$.",
+            "Split 50 terms into complete cycles plus the terms left over."
+          ],
+          "solution": "(a) $u_2 = -\\frac{1}{2}$, $u_3 = \\frac{2}{3}$ [B1]\n$u_4 = 3$ [B1]\n(b) It is periodic with order (period) 3. [B1]\n(c) Each cycle adds up to $3 - \\frac{1}{2} + \\frac{2}{3} = \\frac{19}{6}$ [M1]\n$50 = 16 \\times 3 + 2$, so the sum is $16 \\times \\frac{19}{6} + 3 - \\frac{1}{2}$ [M1]\n$= \\dfrac{319}{6}$ [A1]"
         }
       ]
     },
@@ -944,6 +1121,69 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q3",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-19",
+          "marks": 10,
+          "prompt": "The depth of water in a harbour, $d$ metres, $t$ hours after midnight is modelled by\n$$d = 6 + 1.5\\cos(30t)^\\circ + 2\\sin(30t)^\\circ, \\quad 0 \\leq t < 12$$\n(a) Write $1.5\\cos\\theta + 2\\sin\\theta$ in the form $R\\cos(\\theta - \\alpha)$, where $R > 0$ and $0 < \\alpha < 90^\\circ$. Give $\\alpha$ to 2 decimal places. (3)\n(b) Find the greatest depth and the time at which it first happens, to the nearest minute. (3)\n(c) A ferry can only stay in the harbour while the water is at least 7.25 m deep. It is in the harbour at 01:00. By what time must it leave? (4)",
+          "hints": [
+            "Expand $R\\cos(\\theta - \\alpha)$ and match the coefficients of $\\cos\\theta$ and $\\sin\\theta$.",
+            "The greatest value of $R\\cos(\\ldots)$ is $R$, when the bracket is $0^\\circ$.",
+            "For (c), solve $d = 7.25$. Which solution comes after 01:00?"
+          ],
+          "solution": "(a) $R\\cos\\alpha = 1.5$ and $R\\sin\\alpha = 2$ [M1]\n$R = \\sqrt{1.5^2 + 2^2} = 2.5$ [B1]\n$\\tan\\alpha = \\dfrac{2}{1.5}$, so $\\alpha = 53.13^\\circ$ [A1]\n(b) Greatest depth $= 6 + 2.5 = 8.5$ m [B1]\n$30t = 53.13$, so $t = 1.771$ hours [M1]\n01:46 [A1]\n(c) $6 + 2.5\\cos(30t - 53.13)^\\circ = 7.25$ [M1]\n$\\cos(30t - 53.13)^\\circ = 0.5$ [A1]\n$30t - 53.13 = 60$, so $t = 3.771$ [M1]\nIt must leave by 03:46 [A1]"
+        },
+        {
+          "id": "edx-m-n26-20",
+          "marks": 6,
+          "prompt": "(a) Show that $\\dfrac{1 - \\cos 2x}{\\sin 2x} \\equiv \\tan x$, where $\\sin 2x \\neq 0$. (3)\n(b) Hence find the exact value of $\\tan 15^\\circ$, simplifying your answer. (2)\n(c) State why the identity can't be used with $x = 90^\\circ$. (1)",
+          "hints": [
+            "Choose the version of $\\cos 2x$ that makes the 1 cancel.",
+            "Put $x = 15^\\circ$, so that $2x = 30^\\circ$ and you know the exact values."
+          ],
+          "solution": "(a) $1 - \\cos 2x = 1 - (1 - 2\\sin^2 x) = 2\\sin^2 x$ [M1]\n$\\dfrac{2\\sin^2 x}{2\\sin x\\cos x}$ [M1]\n$= \\dfrac{\\sin x}{\\cos x} = \\tan x$ [A1]\n(b) $\\tan 15^\\circ = \\dfrac{1 - \\cos 30^\\circ}{\\sin 30^\\circ} = \\dfrac{1 - \\frac{\\sqrt{3}}{2}}{\\frac{1}{2}}$ [M1]\n$= 2 - \\sqrt{3}$ [A1]\n(c) $\\sin 180^\\circ = 0$, so the left side would mean dividing by zero ($\\tan 90^\\circ$ is also undefined). [B1]",
+          "alt": [
+            {
+              "title": "Using the compound angle formula for part (b)",
+              "steps": "$\\tan 15^\\circ = \\tan(45^\\circ - 30^\\circ) = \\dfrac{1 - \\frac{1}{\\sqrt{3}}}{1 + \\frac{1}{\\sqrt{3}}} = \\dfrac{\\sqrt{3} - 1}{\\sqrt{3} + 1}$\nRationalising gives $\\dfrac{(\\sqrt{3} - 1)^2}{2} = 2 - \\sqrt{3}$. This is a good check, but the question says \"hence\"."
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-21",
+          "marks": 6,
+          "prompt": "Solve $2\\operatorname{cosec}^2\\theta = 5\\cot\\theta$ for $0 \\leq \\theta < 360^\\circ$, giving your answers to 1 decimal place. (6)",
+          "hints": [
+            "Use $\\operatorname{cosec}^2\\theta = 1 + \\cot^2\\theta$ to get an equation in $\\cot\\theta$ only.",
+            "Once you have $\\cot\\theta$, turn it into $\\tan\\theta$. Tan repeats every $180^\\circ$."
+          ],
+          "solution": "$2(1 + \\cot^2\\theta) = 5\\cot\\theta$ [M1]\n$2\\cot^2\\theta - 5\\cot\\theta + 2 = 0$ [A1]\n$(2\\cot\\theta - 1)(\\cot\\theta - 2) = 0$ [M1]\n$\\tan\\theta = 2$ or $\\tan\\theta = \\frac{1}{2}$ [A1]\n$\\theta = 63.4^\\circ, 243.4^\\circ$ [A1]\n$\\theta = 26.6^\\circ, 206.6^\\circ$ [A1]",
+          "alt": [
+            {
+              "title": "Turning it into $\\sin 2\\theta$",
+              "steps": "Multiply by $\\sin^2\\theta$: $2 = 5\\sin\\theta\\cos\\theta = \\frac{5}{2}\\sin 2\\theta$, so $\\sin 2\\theta = 0.8$.\n$2\\theta = 53.13^\\circ, 126.87^\\circ, 413.13^\\circ, 486.87^\\circ$\n$\\theta = 26.6^\\circ, 63.4^\\circ, 206.6^\\circ, 243.4^\\circ$"
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-22",
+          "marks": 3,
+          "prompt": "When $\\theta$ is small and measured in radians, find the constant that $\\dfrac{1 - \\cos 4\\theta}{\\theta\\sin 2\\theta}$ is approximately equal to. (3)",
+          "hints": [
+            "Use $\\cos X \\approx 1 - \\frac{X^2}{2}$ with $X = 4\\theta$, and $\\sin X \\approx X$ with $X = 2\\theta$.",
+            "Square the whole of $4\\theta$, not just $\\theta$."
+          ],
+          "solution": "$1 - \\cos 4\\theta \\approx \\dfrac{(4\\theta)^2}{2} = 8\\theta^2$ [M1]\n$\\theta\\sin 2\\theta \\approx \\theta \\times 2\\theta = 2\\theta^2$ [M1]\n$\\dfrac{8\\theta^2}{2\\theta^2} = 4$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-23",
+          "marks": 6,
+          "prompt": "A sector of a circle has perimeter 30 cm and area 50 cm². Its radius is $r$ cm and its angle is $\\theta$ radians.\n(a) Show that $r^2 - 15r + 50 = 0$. (3)\n(b) The sector is a minor sector, with $\\theta < \\pi$. Find $r$ and $\\theta$. (3)",
+          "hints": [
+            "The perimeter is two radii plus the arc $r\\theta$.",
+            "Make $r\\theta$ the subject of one equation and put it in the area formula."
+          ],
+          "solution": "(a) $2r + r\\theta = 30$ and $\\frac{1}{2}r^2\\theta = 50$ [B1]\n$r\\theta = 30 - 2r$, so $\\frac{1}{2}r(30 - 2r) = 50$ [M1]\n$15r - r^2 = 50$, so $r^2 - 15r + 50 = 0$ [A1]\n(b) $(r - 5)(r - 10) = 0$, so $r = 5$ or $r = 10$ [M1]\n$r = 5$ gives $\\theta = 4$, which is more than $\\pi$; $r = 10$ gives $\\theta = 1$ [M1]\n$r = 10$, $\\theta = 1$ [A1]"
         }
       ]
     },
@@ -970,27 +1210,6 @@
             "caption": "Figure 2",
             "alt": "Graph of speed v against time t: starts at the origin, rises to a maximum, then falls back to zero at t = T.",
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" role=\"img\" style=\"max-width:440px;width:100%;height:auto;font-family:serif;font-size:16px\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"1.5\"><line x1=\"30.0\" y1=\"280.0\" x2=\"415\" y2=\"280.0\"/><line x1=\"30.0\" y1=\"280.0\" x2=\"30.0\" y2=\"20\"/><polygon points=\"425,280.0 413,275.5 413,284.5\" stroke=\"none\"/><polygon points=\"30.0,10 25.5,22 34.5,22\" stroke=\"none\"/><line x1=\"338.3\" y1=\"276.0\" x2=\"338.3\" y2=\"284.0\"/></g><path d=\"M30.0,280.0 L30.8,278.7 L31.5,277.4 L32.3,276.1 L33.1,274.8 L33.9,273.5 L34.6,272.2 L35.4,270.9 L36.2,269.6 L36.9,268.3 L37.7,267.0 L38.5,265.7 L39.2,264.4 L40.0,263.1 L40.8,261.8 L41.6,260.5 L42.3,259.2 L43.1,257.9 L43.9,256.7 L44.6,255.4 L45.4,254.1 L46.2,252.8 L47.0,251.6 L47.7,250.3 L48.5,249.0 L49.3,247.7 L50.0,246.5 L50.8,245.2 L51.6,243.9 L52.4,242.7 L53.1,241.4 L53.9,240.2 L54.7,238.9 L55.4,237.6 L56.2,236.4 L57.0,235.1 L57.8,233.9 L58.5,232.6 L59.3,231.4 L60.1,230.2 L60.8,228.9 L61.6,227.7 L62.4,226.4 L63.1,225.2 L63.9,224.0 L64.7,222.8 L65.5,221.5 L66.2,220.3 L67.0,219.1 L67.8,217.9 L68.5,216.6 L69.3,215.4 L70.1,214.2 L70.9,213.0 L71.6,211.8 L72.4,210.6 L73.2,209.4 L73.9,208.2 L74.7,207.0 L75.5,205.8 L76.2,204.6 L77.0,203.4 L77.8,202.2 L78.6,201.0 L79.3,199.8 L80.1,198.7 L80.9,197.5 L81.6,196.3 L82.4,195.1 L83.2,194.0 L84.0,192.8 L84.7,191.6 L85.5,190.5 L86.3,189.3 L87.0,188.2 L87.8,187.0 L88.6,185.9 L89.4,184.7 L90.1,183.6 L90.9,182.4 L91.7,181.3 L92.4,180.2 L93.2,179.0 L94.0,177.9 L94.8,176.8 L95.5,175.6 L96.3,174.5 L97.1,173.4 L97.8,172.3 L98.6,171.2 L99.4,170.1 L100.1,169.0 L100.9,167.9 L101.7,166.8 L102.5,165.7 L103.2,164.6 L104.0,163.5 L104.8,162.4 L105.5,161.4 L106.3,160.3 L107.1,159.2 L107.9,158.1 L108.6,157.1 L109.4,156.0 L110.2,155.0 L110.9,153.9 L111.7,152.8 L112.5,151.8 L113.3,150.8 L114.0,149.7 L114.8,148.7 L115.6,147.7 L116.3,146.6 L117.1,145.6 L117.9,144.6 L118.6,143.6 L119.4,142.6 L120.2,141.6 L121.0,140.6 L121.7,139.6 L122.5,138.6 L123.3,137.6 L124.0,136.6 L124.8,135.6 L125.6,134.6 L126.4,133.7 L127.1,132.7 L127.9,131.7 L128.7,130.8 L129.4,129.8 L130.2,128.9 L131.0,127.9 L131.8,127.0 L132.5,126.1 L133.3,125.1 L134.1,124.2 L134.8,123.3 L135.6,122.4 L136.4,121.4 L137.1,120.5 L137.9,119.6 L138.7,118.7 L139.5,117.9 L140.2,117.0 L141.0,116.1 L141.8,115.2 L142.5,114.3 L143.3,113.5 L144.1,112.6 L144.9,111.8 L145.6,110.9 L146.4,110.1 L147.2,109.2 L147.9,108.4 L148.7,107.6 L149.5,106.8 L150.2,105.9 L151.0,105.1 L151.8,104.3 L152.6,103.5 L153.3,102.8 L154.1,102.0 L154.9,101.2 L155.6,100.4 L156.4,99.6 L157.2,98.9 L158.0,98.1 L158.7,97.4 L159.5,96.6 L160.3,95.9 L161.0,95.2 L161.8,94.5 L162.6,93.7 L163.4,93.0 L164.1,92.3 L164.9,91.6 L165.7,90.9 L166.4,90.3 L167.2,89.6 L168.0,88.9 L168.8,88.3 L169.5,87.6 L170.3,87.0 L171.1,86.3 L171.8,85.7 L172.6,85.1 L173.4,84.4 L174.1,83.8 L174.9,83.2 L175.7,82.6 L176.5,82.0 L177.2,81.5 L178.0,80.9 L178.8,80.3 L179.5,79.8 L180.3,79.2 L181.1,78.7 L181.9,78.2 L182.6,77.6 L183.4,77.1 L184.2,76.6 L184.9,76.1 L185.7,75.6 L186.5,75.1 L187.3,74.7 L188.0,74.2 L188.8,73.7 L189.6,73.3 L190.3,72.8 L191.1,72.4 L191.9,72.0 L192.6,71.6 L193.4,71.2 L194.2,70.8 L195.0,70.4 L195.7,70.0 L196.5,69.6 L197.3,69.3 L198.0,68.9 L198.8,68.6 L199.6,68.3 L200.4,68.0 L201.1,67.6 L201.9,67.3 L202.7,67.1 L203.4,66.8 L204.2,66.5 L205.0,66.3 L205.8,66.0 L206.5,65.8 L207.3,65.5 L208.1,65.3 L208.8,65.1 L209.6,64.9 L210.4,64.7 L211.1,64.6 L211.9,64.4 L212.7,64.2 L213.5,64.1 L214.2,64.0 L215.0,63.9 L215.8,63.8 L216.5,63.7 L217.3,63.6 L218.1,63.5 L218.9,63.4 L219.6,63.4 L220.4,63.4 L221.2,63.3 L221.9,63.3 L222.7,63.3 L223.5,63.3 L224.3,63.4 L225.0,63.4 L225.8,63.5 L226.6,63.5 L227.3,63.6 L228.1,63.7 L228.9,63.8 L229.6,63.9 L230.4,64.1 L231.2,64.2 L232.0,64.4 L232.7,64.5 L233.5,64.7 L234.3,64.9 L235.0,65.1 L235.8,65.3 L236.6,65.6 L237.4,65.8 L238.1,66.1 L238.9,66.4 L239.7,66.7 L240.4,67.0 L241.2,67.3 L242.0,67.7 L242.8,68.0 L243.5,68.4 L244.3,68.8 L245.1,69.2 L245.8,69.6 L246.6,70.1 L247.4,70.5 L248.1,71.0 L248.9,71.5 L249.7,72.0 L250.5,72.5 L251.2,73.0 L252.0,73.6 L252.8,74.1 L253.5,74.7 L254.3,75.3 L255.1,76.0 L255.9,76.6 L256.6,77.2 L257.4,77.9 L258.2,78.6 L258.9,79.3 L259.7,80.0 L260.5,80.8 L261.2,81.5 L262.0,82.3 L262.8,83.1 L263.6,83.9 L264.3,84.8 L265.1,85.6 L265.9,86.5 L266.6,87.4 L267.4,88.3 L268.2,89.2 L269.0,90.2 L269.7,91.2 L270.5,92.1 L271.3,93.2 L272.0,94.2 L272.8,95.2 L273.6,96.3 L274.4,97.4 L275.1,98.5 L275.9,99.7 L276.7,100.8 L277.4,102.0 L278.2,103.2 L279.0,104.4 L279.8,105.7 L280.5,106.9 L281.3,108.2 L282.1,109.5 L282.8,110.9 L283.6,112.2 L284.4,113.6 L285.1,115.0 L285.9,116.5 L286.7,117.9 L287.5,119.4 L288.2,120.9 L289.0,122.4 L289.8,124.0 L290.5,125.5 L291.3,127.1 L292.1,128.7 L292.9,130.4 L293.6,132.1 L294.4,133.8 L295.2,135.5 L295.9,137.2 L296.7,139.0 L297.5,140.8 L298.3,142.7 L299.0,144.5 L299.8,146.4 L300.6,148.3 L301.3,150.2 L302.1,152.2 L302.9,154.2 L303.6,156.2 L304.4,158.3 L305.2,160.3 L306.0,162.5 L306.7,164.6 L307.5,166.8 L308.3,168.9 L309.0,171.2 L309.8,173.4 L310.6,175.7 L311.4,178.0 L312.1,180.4 L312.9,182.7 L313.7,185.1 L314.4,187.6 L315.2,190.1 L316.0,192.6 L316.8,195.1 L317.5,197.7 L318.3,200.2 L319.1,202.9 L319.8,205.5 L320.6,208.2 L321.4,211.0 L322.1,213.7 L322.9,216.5 L323.7,219.4 L324.5,222.2 L325.2,225.1 L326.0,228.1 L326.8,231.0 L327.5,234.0 L328.3,237.1 L329.1,240.2 L329.9,243.3 L330.6,246.4 L331.4,249.6 L332.2,252.8 L332.9,256.1 L333.7,259.4 L334.5,262.7 L335.2,266.1 L336.0,269.5 L336.8,273.0 L337.6,276.5 L338.3,280.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"338.3\" y=\"302.0\" text-anchor=\"middle\" font-style=\"italic\">T</text><text x=\"20.0\" y=\"300.0\" text-anchor=\"end\" font-style=\"italic\">O</text><text x=\"422\" y=\"302.0\" font-style=\"italic\">t</text><text x=\"14.0\" y=\"26\" font-style=\"italic\">v</text></g></svg>"
-          }
-        },
-        {
-          "id": "edx-m-p1-shadow-031",
-          "marks": 9,
-          "prompt": "A remote-control boat travels across a straight stretch of a lake.\nFigure 2 shows a graph of the speed of the boat as it moves along a straight line.\nThe boat starts from rest and moves for $T$ seconds before stopping.\nThe speed of the boat is modelled by the equation\n$$v = 20t - te^{0.1t} \\qquad 0 \\leqslant t \\leqslant T$$\nwhere $t$ seconds is the time after the boat starts to move.\nAccording to the model,\n(a) find the value of $T$, giving your answer to one decimal place, (2)\n(b) show that the maximum speed of the boat occurs when\n$$t = 10\\ln\\left(\\frac{200}{t + 10}\\right)$$ (4)\nUsing the iteration formula\n$$t_{n+1} = 10\\ln\\left(\\frac{200}{t_n + 10}\\right) \\quad \\text{with} \\quad t_1 = 20$$\n(c) (i) find the value of $t_3$ to 3 decimal places,\n(ii) find, by repeated iteration, the time taken for the boat to reach maximum speed. (3)",
-          "hints": [
-            "(a) At $t = T$ the speed is 0. Solve $v = 0$ and remember $t = 0$ is the start, not $T$.",
-            "(a) Factorise: $v = t(20 - e^{0.1t})$. Then solve $e^{0.1t} = 20$ by taking natural logs.",
-            "(b) Maximum speed means $\\frac{dv}{dt} = 0$. Use the product rule on $te^{0.1t}$.",
-            "(b) You should reach $e^{0.1t}(1 + 0.1t) = 20$. Rearrange for $e^{0.1t}$ and multiply top and bottom by 10 to clear the decimal.",
-            "(c) Substitute $t_1 = 20$ to find $t_2$, then use $t_2$ to find $t_3$. Keep full calculator accuracy between steps."
-          ],
-          "solution": "(a) $v = 0$: $t(20 - e^{0.1t}) = 0$. Since $t > 0$, $e^{0.1t} = 20$, so $t = 10\\ln 20 = 29.9573...$, giving $T = 30.0$ (1 d.p.). [M1 A1]\n(b) $\\frac{dv}{dt} = 20 - e^{0.1t} - 0.1te^{0.1t} = 20 - (1 + 0.1t)e^{0.1t}$. [M1 A1]\nSet $\\frac{dv}{dt} = 0$: $e^{0.1t} = \\frac{20}{1 + 0.1t} = \\frac{200}{t + 10}$ (multiplying top and bottom by 10). [M1]\nTake natural logs: $0.1t = \\ln\\left(\\frac{200}{t + 10}\\right)$, so $t = 10\\ln\\left(\\frac{200}{t + 10}\\right)$. [A1]\n(c)(i) $t_3 = 19.320$ (3 d.p.). [M1 A1]\n(c)(ii) Repeated iteration converges to $t = 19.231$ (3 d.p.). [A1]\n\nFinal answer: (a) $T = 30.0$  (c)(i) $t_3 = 19.320$  (ii) $19.231$ seconds",
-          "year": "",
-          "paper": "Edexcel Paper 1 2025",
-          "subtopic": "Modelling with exponentials, stationary points and iteration",
-          "diagram": {
-            "caption": "Figure 2",
-            "alt": "Graph of speed v against time t: starts at the origin, rises to a maximum, then falls back to zero at t = T.",
-            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" role=\"img\" style=\"max-width:440px;width:100%;height:auto;font-family:serif;font-size:16px\"><g stroke=\"currentColor\" fill=\"currentColor\" stroke-width=\"1.5\"><line x1=\"30.0\" y1=\"280.0\" x2=\"415\" y2=\"280.0\"/><line x1=\"30.0\" y1=\"280.0\" x2=\"30.0\" y2=\"20\"/><polygon points=\"425,280.0 413,275.5 413,284.5\" stroke=\"none\"/><polygon points=\"30.0,10 25.5,22 34.5,22\" stroke=\"none\"/><line x1=\"338.3\" y1=\"276.0\" x2=\"338.3\" y2=\"284.0\"/></g><path d=\"M30.0,280.0 L30.8,278.8 L31.5,277.6 L32.3,276.3 L33.1,275.1 L33.9,273.9 L34.6,272.7 L35.4,271.5 L36.2,270.3 L36.9,269.1 L37.7,267.9 L38.5,266.7 L39.2,265.5 L40.0,264.2 L40.8,263.0 L41.6,261.8 L42.3,260.6 L43.1,259.4 L43.9,258.2 L44.6,257.0 L45.4,255.8 L46.2,254.6 L47.0,253.4 L47.7,252.3 L48.5,251.1 L49.3,249.9 L50.0,248.7 L50.8,247.5 L51.6,246.3 L52.4,245.1 L53.1,243.9 L53.9,242.7 L54.7,241.6 L55.4,240.4 L56.2,239.2 L57.0,238.0 L57.8,236.9 L58.5,235.7 L59.3,234.5 L60.1,233.3 L60.8,232.2 L61.6,231.0 L62.4,229.8 L63.1,228.7 L63.9,227.5 L64.7,226.3 L65.5,225.2 L66.2,224.0 L67.0,222.8 L67.8,221.7 L68.5,220.5 L69.3,219.4 L70.1,218.2 L70.9,217.1 L71.6,215.9 L72.4,214.8 L73.2,213.6 L73.9,212.5 L74.7,211.4 L75.5,210.2 L76.2,209.1 L77.0,207.9 L77.8,206.8 L78.6,205.7 L79.3,204.5 L80.1,203.4 L80.9,202.3 L81.6,201.2 L82.4,200.0 L83.2,198.9 L84.0,197.8 L84.7,196.7 L85.5,195.6 L86.3,194.5 L87.0,193.4 L87.8,192.2 L88.6,191.1 L89.4,190.0 L90.1,188.9 L90.9,187.8 L91.7,186.7 L92.4,185.6 L93.2,184.5 L94.0,183.5 L94.8,182.4 L95.5,181.3 L96.3,180.2 L97.1,179.1 L97.8,178.0 L98.6,177.0 L99.4,175.9 L100.1,174.8 L100.9,173.8 L101.7,172.7 L102.5,171.6 L103.2,170.6 L104.0,169.5 L104.8,168.5 L105.5,167.4 L106.3,166.4 L107.1,165.3 L107.9,164.3 L108.6,163.2 L109.4,162.2 L110.2,161.1 L110.9,160.1 L111.7,159.1 L112.5,158.1 L113.3,157.0 L114.0,156.0 L114.8,155.0 L115.6,154.0 L116.3,153.0 L117.1,152.0 L117.9,151.0 L118.6,150.0 L119.4,149.0 L120.2,148.0 L121.0,147.0 L121.7,146.0 L122.5,145.0 L123.3,144.0 L124.0,143.0 L124.8,142.1 L125.6,141.1 L126.4,140.1 L127.1,139.2 L127.9,138.2 L128.7,137.2 L129.4,136.3 L130.2,135.3 L131.0,134.4 L131.8,133.5 L132.5,132.5 L133.3,131.6 L134.1,130.6 L134.8,129.7 L135.6,128.8 L136.4,127.9 L137.1,127.0 L137.9,126.1 L138.7,125.2 L139.5,124.3 L140.2,123.4 L141.0,122.5 L141.8,121.6 L142.5,120.7 L143.3,119.8 L144.1,118.9 L144.9,118.1 L145.6,117.2 L146.4,116.3 L147.2,115.5 L147.9,114.6 L148.7,113.8 L149.5,112.9 L150.2,112.1 L151.0,111.3 L151.8,110.4 L152.6,109.6 L153.3,108.8 L154.1,108.0 L154.9,107.2 L155.6,106.4 L156.4,105.6 L157.2,104.8 L158.0,104.0 L158.7,103.2 L159.5,102.4 L160.3,101.7 L161.0,100.9 L161.8,100.1 L162.6,99.4 L163.4,98.6 L164.1,97.9 L164.9,97.2 L165.7,96.4 L166.4,95.7 L167.2,95.0 L168.0,94.3 L168.8,93.6 L169.5,92.9 L170.3,92.2 L171.1,91.5 L171.8,90.8 L172.6,90.1 L173.4,89.5 L174.1,88.8 L174.9,88.2 L175.7,87.5 L176.5,86.9 L177.2,86.2 L178.0,85.6 L178.8,85.0 L179.5,84.4 L180.3,83.8 L181.1,83.2 L181.9,82.6 L182.6,82.0 L183.4,81.4 L184.2,80.8 L184.9,80.3 L185.7,79.7 L186.5,79.2 L187.2,78.6 L188.0,78.1 L188.8,77.6 L189.6,77.1 L190.3,76.6 L191.1,76.1 L191.9,75.6 L192.6,75.1 L193.4,74.6 L194.2,74.1 L195.0,73.7 L195.7,73.2 L196.5,72.8 L197.3,72.4 L198.0,71.9 L198.8,71.5 L199.6,71.1 L200.4,70.7 L201.1,70.3 L201.9,70.0 L202.7,69.6 L203.4,69.2 L204.2,68.9 L205.0,68.5 L205.8,68.2 L206.5,67.9 L207.3,67.6 L208.1,67.3 L208.8,67.0 L209.6,66.7 L210.4,66.5 L211.1,66.2 L211.9,65.9 L212.7,65.7 L213.5,65.5 L214.2,65.3 L215.0,65.1 L215.8,64.9 L216.5,64.7 L217.3,64.5 L218.1,64.3 L218.9,64.2 L219.6,64.1 L220.4,63.9 L221.2,63.8 L221.9,63.7 L222.7,63.6 L223.5,63.5 L224.3,63.5 L225.0,63.4 L225.8,63.4 L226.6,63.4 L227.3,63.3 L228.1,63.3 L228.9,63.3 L229.6,63.4 L230.4,63.4 L231.2,63.4 L232.0,63.5 L232.7,63.6 L233.5,63.7 L234.3,63.8 L235.0,63.9 L235.8,64.0 L236.6,64.2 L237.4,64.3 L238.1,64.5 L238.9,64.7 L239.7,64.9 L240.4,65.1 L241.2,65.4 L242.0,65.6 L242.8,65.9 L243.5,66.1 L244.3,66.4 L245.1,66.7 L245.8,67.1 L246.6,67.4 L247.4,67.8 L248.1,68.2 L248.9,68.5 L249.7,69.0 L250.5,69.4 L251.2,69.8 L252.0,70.3 L252.8,70.8 L253.5,71.2 L254.3,71.8 L255.1,72.3 L255.9,72.8 L256.6,73.4 L257.4,74.0 L258.2,74.6 L258.9,75.2 L259.7,75.8 L260.5,76.5 L261.2,77.2 L262.0,77.9 L262.8,78.6 L263.6,79.3 L264.3,80.1 L265.1,80.9 L265.9,81.7 L266.6,82.5 L267.4,83.3 L268.2,84.2 L269.0,85.0 L269.7,85.9 L270.5,86.9 L271.3,87.8 L272.0,88.8 L272.8,89.8 L273.6,90.8 L274.4,91.8 L275.1,92.8 L275.9,93.9 L276.7,95.0 L277.4,96.1 L278.2,97.3 L279.0,98.5 L279.8,99.6 L280.5,100.9 L281.3,102.1 L282.1,103.4 L282.8,104.7 L283.6,106.0 L284.4,107.3 L285.1,108.7 L285.9,110.1 L286.7,111.5 L287.5,112.9 L288.2,114.4 L289.0,115.9 L289.8,117.4 L290.5,119.0 L291.3,120.6 L292.1,122.2 L292.9,123.8 L293.6,125.5 L294.4,127.1 L295.2,128.9 L295.9,130.6 L296.7,132.4 L297.5,134.2 L298.2,136.0 L299.0,137.9 L299.8,139.8 L300.6,141.7 L301.3,143.7 L302.1,145.7 L302.9,147.7 L303.6,149.7 L304.4,151.8 L305.2,153.9 L306.0,156.1 L306.7,158.3 L307.5,160.5 L308.3,162.7 L309.0,165.0 L309.8,167.3 L310.6,169.7 L311.4,172.1 L312.1,174.5 L312.9,176.9 L313.7,179.4 L314.4,181.9 L315.2,184.5 L316.0,187.1 L316.8,189.7 L317.5,192.4 L318.3,195.1 L319.1,197.9 L319.8,200.7 L320.6,203.5 L321.4,206.4 L322.1,209.3 L322.9,212.2 L323.7,215.2 L324.5,218.2 L325.2,221.3 L326.0,224.4 L326.8,227.5 L327.5,230.7 L328.3,234.0 L329.1,237.2 L329.9,240.5 L330.6,243.9 L331.4,247.3 L332.2,250.8 L332.9,254.3 L333.7,257.8 L334.5,261.4 L335.2,265.0 L336.0,268.7 L336.8,272.4 L337.6,276.2 L338.3,280.0\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.2\"/><g fill=\"currentColor\" stroke=\"none\"><text x=\"338.3\" y=\"302.0\" text-anchor=\"middle\" font-style=\"italic\">T</text><text x=\"20.0\" y=\"300.0\" text-anchor=\"end\" font-style=\"italic\">O</text><text x=\"422\" y=\"302.0\" font-style=\"italic\">t</text><text x=\"14.0\" y=\"26\" font-style=\"italic\">v</text></g></svg>"
           }
         },
         {
@@ -1117,6 +1336,37 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q12",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-24",
+          "marks": 6,
+          "prompt": "(a) Solve $2\\log_3(x - 1) - \\log_3(x + 5) = 1$. (5)\n(b) Explain why one of the values you found has to be rejected. (1)",
+          "hints": [
+            "Bring the 2 inside as a power, then combine the logs into one.",
+            "$\\log_3 A = 1$ means $A = 3$."
+          ],
+          "solution": "(a) $\\log_3(x - 1)^2 - \\log_3(x + 5) = 1$ [M1]\n$\\log_3\\dfrac{(x - 1)^2}{x + 5} = 1$, so $(x - 1)^2 = 3(x + 5)$ [M1 A1]\n$x^2 - 5x - 14 = 0$, so $(x - 7)(x + 2) = 0$ [M1]\n$x = 7$ [A1]\n(b) $x = -2$ would need $\\log_3(-3)$, and you can't take the log of a negative number. [B1]"
+        },
+        {
+          "id": "edx-m-n26-25",
+          "marks": 8,
+          "prompt": "Weed is spreading over a pond. The area covered, $A$ m², $t$ days after it was first noticed is modelled by $A = ab^t$. A graph of $\\log_{10}A$ against $t$ is a straight line through $(0, 1.2)$ and $(10, 1.7)$.\n(a) Find an equation for the line. (2)\n(b) Find the values of $a$ and $b$ to 3 significant figures. (3)\n(c) Find the number of days the model predicts until 100 m² is covered. (2)\n(d) Give one reason why the model can't be right for large values of $t$. (1)",
+          "hints": [
+            "Taking logs of $A = ab^t$ gives $\\log_{10}A = \\log_{10}a + t\\log_{10}b$. Compare this with $y = c + mx$.",
+            "The gradient tells you $\\log_{10}b$, not $b$ itself.",
+            "$\\log_{10}100 = 2$."
+          ],
+          "solution": "(a) Gradient $= \\dfrac{1.7 - 1.2}{10} = 0.05$ [M1]\n$\\log_{10}A = 0.05t + 1.2$ [A1]\n(b) $a = 10^{1.2}$ and $b = 10^{0.05}$ [M1]\n$a = 15.8$ [A1]\n$b = 1.12$ [A1]\n(c) $2 = 0.05t + 1.2$ [M1]\n$t = 16$ days [A1]\n(d) e.g. the area can't grow forever: it is limited by the size of the pond. [B1]"
+        },
+        {
+          "id": "edx-m-n26-26",
+          "marks": 4,
+          "prompt": "Find the exact solutions of $e^x + 10e^{-x} = 7$. (4)",
+          "hints": [
+            "Multiply every term by $e^x$ to get rid of the negative power.",
+            "You now have a quadratic in $e^x$."
+          ],
+          "solution": "$e^{2x} + 10 = 7e^x$ [M1]\n$e^{2x} - 7e^x + 10 = 0$, so $(e^x - 2)(e^x - 5) = 0$ [M1]\n$e^x = 2$ or $e^x = 5$ [A1]\n$x = \\ln 2$ or $x = \\ln 5$ [A1]"
         }
       ]
     },
@@ -1186,6 +1436,37 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q4",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-27",
+          "marks": 8,
+          "prompt": "$f(x) = \\ln(x + 4) - x$, $x > -4$.\n(a) Show that $f(x) = 0$ has a root $\\alpha$ between 1.7 and 1.8. (2)\n(b) Use the iteration $x_{n+1} = \\ln(x_n + 4)$ with $x_1 = 1.7$ to find $x_2$, $x_3$ and $x_4$, each to 4 decimal places. (3)\n(c) Show that $\\alpha = 1.749$ correct to 3 decimal places. (2)\n(d) By considering the gradient of $y = \\ln(x + 4)$ near $\\alpha$, explain why the iteration converges. (1)",
+          "hints": [
+            "Look for a change of sign, and remember to say that $f$ is continuous.",
+            "For (c), test the ends of the interval of numbers that round to 1.749.",
+            "An iteration $x_{n+1} = g(x_n)$ converges when the size of $g'(x)$ near the root is less than 1."
+          ],
+          "solution": "(a) $f(1.7) = 0.040...$ and $f(1.8) = -0.042...$ [M1]\nThere is a change of sign and $f$ is continuous on $[1.7, 1.8]$, so there is a root in this interval. [A1]\n(b) $x_2 = \\ln 5.7$ [M1]\n$x_2 = 1.7405$, $x_3 = 1.7475$ [A1]\n$x_4 = 1.7488$ [A1]\n(c) $f(1.7485) = 0.0004...$ and $f(1.7495) = -0.0003...$ [M1]\nThere is a change of sign, so $1.7485 < \\alpha < 1.7495$ and $\\alpha = 1.749$ to 3 d.p. [A1]\n(d) The gradient is $\\dfrac{1}{x + 4}$, which is about 0.17 near $\\alpha$. This is between $-1$ and 1, so the iteration converges. [B1]"
+        },
+        {
+          "id": "edx-m-n26-28",
+          "marks": 7,
+          "prompt": "$f(x) = x^3 - 4x - 2$. The equation $f(x) = 0$ has one positive root.\n(a) Starting with $x_1 = 2$, use the Newton–Raphson method twice to find $x_2$ and $x_3$, giving $x_3$ to 4 decimal places. (4)\n(b) A student decides to start with $x_1 = \\dfrac{2}{\\sqrt{3}}$. Show, with the help of a sketch or a calculation, why the method fails. (2)\n(c) What would happen if the starting value were very close to, but not equal to, $\\dfrac{2}{\\sqrt{3}}$? (1)",
+          "hints": [
+            "$x_{n+1} = x_n - \\dfrac{f(x_n)}{f'(x_n)}$. Work out $f(2)$ and $f'(2)$ separately.",
+            "Newton–Raphson follows the tangent to the $x$-axis. When does a tangent never reach the axis?"
+          ],
+          "solution": "(a) $f'(x) = 3x^2 - 4$ [B1]\n$x_2 = 2 - \\dfrac{-2}{8} = 2.25$ [M1 A1]\n$x_3 = 2.25 - \\dfrac{0.390625}{11.1875} = 2.2151$ [A1]\n(b) $f'\\left(\\dfrac{2}{\\sqrt{3}}\\right) = 3 \\times \\dfrac{4}{3} - 4 = 0$ [M1]\nThis is a stationary point, so the tangent is horizontal and never meets the $x$-axis (the formula divides by 0). [A1]\n(c) The tangent is nearly flat, so the next value is a very long way from the root. [B1]"
+        },
+        {
+          "id": "edx-m-n26-29",
+          "marks": 5,
+          "prompt": "(a) Use the trapezium rule with 4 strips to estimate $\\displaystyle\\int_0^2 \\sqrt{1 + x^3}\\,dx$, giving your answer to 3 decimal places. (4)\n(b) The curve $y = \\sqrt{1 + x^3}$ is convex for $0 \\leq x \\leq 2$. State, with a reason, whether your answer is too big or too small. (1)",
+          "hints": [
+            "Four strips from 0 to 2 means each strip is 0.5 wide and you need five $y$-values.",
+            "Think about where the straight tops of the trapezia lie compared with a curve that bends upwards."
+          ],
+          "solution": "(a) $h = 0.5$ [B1]\n$y$-values: 1, 1.06066, 1.41421, 2.09165, 3 [M1]\n$\\dfrac{0.5}{2}\\big(1 + 3 + 2(1.06066 + 1.41421 + 2.09165)\\big)$ [M1]\n$= 3.283$ [A1]\n(b) Too big, because the tops of the trapezia (chords) lie above a convex curve. [B1]"
         }
       ]
     },
@@ -1398,6 +1679,56 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q2",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-30",
+          "marks": 8,
+          "prompt": "A greenhouse is a cuboid with a square base of side $x$ metres and height $h$ metres. The four walls and the roof are glass; the floor is not. Its volume is 32 m³.\n(a) Show that the area of glass, $G$ m², is $G = x^2 + \\dfrac{128}{x}$. (3)\n(b) Use calculus to find the value of $x$ that makes $G$ as small as possible, and the area of glass needed. (4)\n(c) Show that this value of $x$ gives a minimum. (1)",
+          "hints": [
+            "Write $h$ in terms of $x$ using the volume, then add up the areas of the five pieces of glass.",
+            "Write $\\frac{128}{x}$ as $128x^{-1}$ before differentiating."
+          ],
+          "solution": "(a) $x^2h = 32$, so $h = \\dfrac{32}{x^2}$ [M1]\n$G = x^2 + 4xh$ [M1]\n$= x^2 + 4x \\times \\dfrac{32}{x^2} = x^2 + \\dfrac{128}{x}$ [A1]\n(b) $\\dfrac{dG}{dx} = 2x - \\dfrac{128}{x^2}$ [M1]\n$2x = \\dfrac{128}{x^2}$, so $x^3 = 64$ [M1]\n$x = 4$ [A1]\n$G = 16 + 32 = 48$ m² [A1]\n(c) $\\dfrac{d^2G}{dx^2} = 2 + \\dfrac{256}{x^3} = 6 > 0$ when $x = 4$, so it is a minimum. [B1]"
+        },
+        {
+          "id": "edx-m-n26-31",
+          "marks": 7,
+          "prompt": "A curve has equation $x^2 + xy + 2y^2 = 28$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $x$ and $y$. (4)\n(b) Find an equation of the normal to the curve at the point $(2, 3)$. (3)",
+          "hints": [
+            "Differentiate each term with respect to $x$. The term $xy$ needs the product rule.",
+            "The normal is perpendicular to the tangent, so use the negative reciprocal of the gradient."
+          ],
+          "solution": "(a) $2x + \\left(y + x\\dfrac{dy}{dx}\\right) + 4y\\dfrac{dy}{dx} = 0$ [M1 A1]\n$(x + 4y)\\dfrac{dy}{dx} = -(2x + y)$ [M1]\n$\\dfrac{dy}{dx} = -\\dfrac{2x + y}{x + 4y}$ [A1]\n(b) At $(2, 3)$ the gradient is $-\\dfrac{7}{14} = -\\dfrac{1}{2}$ [M1]\nThe normal has gradient 2: $y - 3 = 2(x - 2)$ [M1]\n$y = 2x - 1$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-32",
+          "marks": 6,
+          "prompt": "A paper cup is an upside-down cone with top radius 3 cm and height 9 cm. Water is poured in at a constant 4 cm³ per second. After $t$ seconds the water is $h$ cm deep.\n(a) Show that the volume of water in the cup is $V = \\dfrac{\\pi h^3}{27}$. (2)\n(b) Find the rate at which the depth is increasing when the water is 6 cm deep. (4)",
+          "hints": [
+            "The water makes a smaller cone that is similar to the cup, so its radius is always a third of its depth.",
+            "Link the rates with the chain rule: $\\dfrac{dh}{dt} = \\dfrac{dh}{dV} \\times \\dfrac{dV}{dt}$."
+          ],
+          "solution": "(a) By similar triangles the water's surface has radius $r = \\dfrac{h}{3}$ [M1]\n$V = \\dfrac{1}{3}\\pi\\left(\\dfrac{h}{3}\\right)^2h = \\dfrac{\\pi h^3}{27}$ [A1]\n(b) $\\dfrac{dV}{dh} = \\dfrac{\\pi h^2}{9}$ [B1]\n$\\dfrac{dh}{dt} = \\dfrac{dV}{dt} \\div \\dfrac{dV}{dh} = 4 \\times \\dfrac{9}{\\pi h^2}$ [M1]\nWhen $h = 6$: $\\dfrac{36}{36\\pi}$ [M1]\n$= \\dfrac{1}{\\pi} \\approx 0.318$ cm per second [A1]"
+        },
+        {
+          "id": "edx-m-n26-33",
+          "marks": 8,
+          "prompt": "A curve has equation $y = xe^{-2x}$.\n(a) Find the exact coordinates of its stationary point. (4)\n(b) Show that $\\dfrac{d^2y}{dx^2} = 4(x - 1)e^{-2x}$. (2)\n(c) Find the $x$-coordinate of the point of inflection, justifying your answer. (2)",
+          "hints": [
+            "Use the product rule, and take out $e^{-2x}$ as a factor. It is never zero.",
+            "At a point of inflection the second derivative is zero and changes sign."
+          ],
+          "solution": "(a) $\\dfrac{dy}{dx} = e^{-2x} - 2xe^{-2x}$ [M1 A1]\n$(1 - 2x)e^{-2x} = 0$, so $x = \\dfrac{1}{2}$ [M1]\n$\\left(\\dfrac{1}{2}, \\dfrac{1}{2e}\\right)$ [A1]\n(b) $\\dfrac{d^2y}{dx^2} = -2e^{-2x} - 2(1 - 2x)e^{-2x}$ [M1]\n$= (4x - 4)e^{-2x} = 4(x - 1)e^{-2x}$ [A1]\n(c) $4(x - 1)e^{-2x} = 0$ gives $x = 1$ [M1]\nThe second derivative is negative for $x < 1$ and positive for $x > 1$, so it changes sign and $x = 1$ is a point of inflection. [A1]"
+        },
+        {
+          "id": "edx-m-n26-34",
+          "marks": 4,
+          "prompt": "Prove, from first principles, that the derivative of $2x^2 - 5x$ is $4x - 5$. (4)",
+          "hints": [
+            "Write down $\\dfrac{f(x + h) - f(x)}{h}$ and expand the brackets carefully.",
+            "Simplify before you let $h$ tend to 0. Keep writing \"limit\" until the last step."
+          ],
+          "solution": "$f'(x) = \\displaystyle\\lim_{h \\to 0} \\dfrac{2(x + h)^2 - 5(x + h) - (2x^2 - 5x)}{h}$ [M1]\n$= \\displaystyle\\lim_{h \\to 0} \\dfrac{4xh + 2h^2 - 5h}{h}$ [M1]\n$= \\displaystyle\\lim_{h \\to 0} (4x + 2h - 5)$ [A1]\nAs $h \\to 0$ this tends to $4x - 5$, so $f'(x) = 4x - 5$. [A1]"
         }
       ]
     },
@@ -1602,6 +1933,53 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q7",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-35",
+          "marks": 5,
+          "prompt": "Find the exact value of $\\displaystyle\\int_1^3 x^2\\ln x\\,dx$. (5)",
+          "hints": [
+            "Use integration by parts. Make $\\ln x$ the part you differentiate.",
+            "$\\ln 1 = 0$, but the other term isn't zero at the lower limit."
+          ],
+          "solution": "$u = \\ln x$, $\\dfrac{dv}{dx} = x^2$, so $\\dfrac{du}{dx} = \\dfrac{1}{x}$, $v = \\dfrac{x^3}{3}$ [M1]\n$\\displaystyle\\int x^2\\ln x\\,dx = \\dfrac{x^3}{3}\\ln x - \\int \\dfrac{x^2}{3}\\,dx$ [A1]\n$= \\dfrac{x^3}{3}\\ln x - \\dfrac{x^3}{9}$ [A1]\nLimits: $(9\\ln 3 - 3) - \\left(0 - \\dfrac{1}{9}\\right)$ [M1]\n$= 9\\ln 3 - \\dfrac{26}{9}$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-36",
+          "marks": 7,
+          "prompt": "(a) Express $\\dfrac{5x + 7}{(x + 1)(x + 2)}$ in partial fractions. (3)\n(b) Hence show that $\\displaystyle\\int_0^2 \\dfrac{5x + 7}{(x + 1)(x + 2)}\\,dx = \\ln 72$. (4)",
+          "hints": [
+            "Write it as $\\dfrac{A}{x + 1} + \\dfrac{B}{x + 2}$ and choose values of $x$ that make one bracket zero.",
+            "Combine logs at the end with $a\\ln b = \\ln b^a$ and $\\ln p + \\ln q = \\ln pq$."
+          ],
+          "solution": "(a) $5x + 7 = A(x + 2) + B(x + 1)$ [M1]\n$x = -1$: $A = 2$ [A1]\n$x = -2$: $B = 3$ [A1]\n(b) $\\Big[2\\ln(x + 1) + 3\\ln(x + 2)\\Big]_0^2$ [M1 A1]\n$= 2\\ln 3 + 3\\ln 4 - 3\\ln 2 = 2\\ln 3 + 3\\ln 2$ [M1]\n$= \\ln(9 \\times 8) = \\ln 72$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-37",
+          "marks": 7,
+          "prompt": "Use the substitution $u = 1 + \\sqrt{x}$ to show that $\\displaystyle\\int_0^9 \\dfrac{1}{1 + \\sqrt{x}}\\,dx = p + q\\ln 2$, where $p$ and $q$ are integers to be found. (7)",
+          "hints": [
+            "Rearrange to $x = (u - 1)^2$ first. It makes finding $dx$ easier.",
+            "Change the limits as well: what is $u$ when $x = 0$ and when $x = 9$?",
+            "Divide each term of $2(u - 1)$ by $u$ before integrating."
+          ],
+          "solution": "$x = (u - 1)^2$, so $dx = 2(u - 1)\\,du$ [M1 A1]\n$x = 0$ gives $u = 1$; $x = 9$ gives $u = 4$ [B1]\n$\\displaystyle\\int_1^4 \\dfrac{2(u - 1)}{u}\\,du = \\int_1^4 \\left(2 - \\dfrac{2}{u}\\right)du$ [M1]\n$= \\Big[2u - 2\\ln u\\Big]_1^4$ [A1]\n$= (8 - 2\\ln 4) - 2$ [M1]\n$= 6 - 4\\ln 2$, so $p = 6$ and $q = -4$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-38",
+          "marks": 6,
+          "prompt": "Find the area of the finite region enclosed by the curve $y = 6x - x^2$ and the line $y = x + 4$. (6)",
+          "hints": [
+            "Find where they meet first. These are your limits.",
+            "Between those points the curve is above the line, so integrate (curve − line)."
+          ],
+          "solution": "$6x - x^2 = x + 4$, so $x^2 - 5x + 4 = 0$ [M1]\n$x = 1$ and $x = 4$ [A1]\nArea $= \\displaystyle\\int_1^4 (5x - x^2 - 4)\\,dx$ [M1]\n$= \\left[\\dfrac{5x^2}{2} - \\dfrac{x^3}{3} - 4x\\right]_1^4$ [A1]\n$= \\left(40 - \\dfrac{64}{3} - 16\\right) - \\left(\\dfrac{5}{2} - \\dfrac{1}{3} - 4\\right)$ [M1]\n$= \\dfrac{9}{2}$ [A1]",
+          "alt": [
+            {
+              "title": "Subtracting a trapezium",
+              "steps": "The area under the curve from 1 to 4 is $\\left[3x^2 - \\frac{x^3}{3}\\right]_1^4 = 45 - 21 = 24$.\nUnder the line is a trapezium with parallel sides 5 and 8 and width 3: $\\frac{1}{2}(5 + 8) \\times 3 = 19.5$.\n$24 - 19.5 = 4.5$"
+            }
+          ]
         }
       ]
     },
@@ -1715,6 +2093,38 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q10",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-39",
+          "marks": 9,
+          "prompt": "Water leaks from a hole in the bottom of a tank. The depth of water, $h$ cm, after $t$ minutes satisfies $\\dfrac{dh}{dt} = -k\\sqrt{h}$, where $k$ is a positive constant. The depth is 100 cm at the start and 81 cm after 5 minutes.\n(a) Solve the differential equation to show that $\\sqrt{h} = 10 - 0.2t$. (6)\n(b) Find how long the tank takes to empty. (1)\n(c) Find the rate at which the depth is falling when $t = 20$. (2)",
+          "hints": [
+            "Separate the variables, writing $\\frac{1}{\\sqrt{h}}$ as $h^{-1/2}$.",
+            "You have two unknowns, $k$ and the constant of integration, and two facts to find them with.",
+            "For (c), find $h$ at $t = 20$ first."
+          ],
+          "solution": "(a) $\\displaystyle\\int h^{-1/2}\\,dh = \\int -k\\,dt$ [M1]\n$2\\sqrt{h} = -kt + c$ [A1]\n$t = 0$, $h = 100$: $c = 20$ [M1]\n$t = 5$, $h = 81$: $18 = -5k + 20$ [M1]\n$k = 0.4$ [A1]\n$2\\sqrt{h} = 20 - 0.4t$, so $\\sqrt{h} = 10 - 0.2t$ [A1]\n(b) $h = 0$ when $t = 50$, so 50 minutes [B1]\n(c) $\\sqrt{h} = 10 - 4 = 6$ [M1]\n$\\dfrac{dh}{dt} = -0.4 \\times 6 = -2.4$, so it is falling at 2.4 cm per minute [A1]"
+        },
+        {
+          "id": "edx-m-n26-40",
+          "marks": 5,
+          "prompt": "Given that $y = 3$ when $x = 0$, solve $\\dfrac{dy}{dx} = 2x(y + 1)$, giving $y$ in terms of $x$. (5)",
+          "hints": [
+            "Divide by $(y + 1)$ so that all the $y$ terms are on one side.",
+            "Find the constant before you rearrange, or write it as a multiplier $Ae^{x^2}$."
+          ],
+          "solution": "$\\displaystyle\\int \\dfrac{1}{y + 1}\\,dy = \\int 2x\\,dx$ [M1]\n$\\ln|y + 1| = x^2 + c$ [A1]\n$x = 0$, $y = 3$: $c = \\ln 4$ [M1]\n$y + 1 = 4e^{x^2}$ [M1]\n$y = 4e^{x^2} - 1$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-41",
+          "marks": 9,
+          "prompt": "A rumour spreads through a village of 1000 people. After $t$ days, $P$ hundred people have heard it, and\n$$\\dfrac{dP}{dt} = \\dfrac{P(10 - P)}{50}$$\nAt the start 200 people have heard the rumour.\n(a) Express $\\dfrac{50}{P(10 - P)}$ in partial fractions. (2)\n(b) Show that $\\dfrac{P}{10 - P} = \\dfrac{1}{4}e^{t/5}$. (4)\n(c) Find how long it takes until 800 people have heard it. (2)\n(d) How many people have heard the rumour in the long term? (1)",
+          "hints": [
+            "$P$ is in hundreds, so the starting value is $P = 2$.",
+            "When you integrate $\\frac{1}{10 - P}$, watch the sign.",
+            "For (c), put $P = 8$ into the result from part (b)."
+          ],
+          "solution": "(a) $\\dfrac{50}{P(10 - P)} = \\dfrac{A}{P} + \\dfrac{B}{10 - P}$, so $50 = A(10 - P) + BP$ [M1]\n$= \\dfrac{5}{P} + \\dfrac{5}{10 - P}$ [A1]\n(b) $\\displaystyle\\int \\left(\\dfrac{5}{P} + \\dfrac{5}{10 - P}\\right)dP = \\int dt$ [M1]\n$5\\ln P - 5\\ln(10 - P) = t + c$ [A1]\n$t = 0$, $P = 2$: $c = 5\\ln\\dfrac{1}{4}$ [M1]\n$\\ln\\dfrac{4P}{10 - P} = \\dfrac{t}{5}$, so $\\dfrac{P}{10 - P} = \\dfrac{1}{4}e^{t/5}$ [A1]\n(c) $\\dfrac{8}{2} = \\dfrac{1}{4}e^{t/5}$, so $e^{t/5} = 16$ [M1]\n$t = 5\\ln 16 \\approx 13.9$ days [A1]\n(d) As $t \\to \\infty$, $P \\to 10$, so all 1000 people. [B1]"
         }
       ]
     },
@@ -1815,6 +2225,27 @@
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q14",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-42",
+          "marks": 8,
+          "prompt": "$ABCD$ is a parallelogram with $A(2, -1, 4)$, $B(5, 1, -2)$ and $C(7, 6, 0)$.\n(a) Find the coordinates of $D$. (2)\n(b) Show that $ABCD$ is not a rhombus. (2)\n(c) Find the size of angle $ABC$, to 1 decimal place. (4)",
+          "hints": [
+            "In a parallelogram $\\overrightarrow{AD} = \\overrightarrow{BC}$. A quick sketch helps you get the order right.",
+            "A rhombus has four equal sides, so compare two sides that meet.",
+            "Find the third side of triangle $ABC$ and use the cosine rule."
+          ],
+          "solution": "(a) $\\overrightarrow{BC} = \\begin{pmatrix} 2 \\\\ 5 \\\\ 2 \\end{pmatrix}$ [M1]\n$D = (4, 4, 6)$ [A1]\n(b) $|\\overrightarrow{AB}| = \\sqrt{3^2 + 2^2 + (-6)^2} = 7$ [M1]\n$|\\overrightarrow{BC}| = \\sqrt{2^2 + 5^2 + 2^2} = \\sqrt{33} \\neq 7$, so the sides are not all equal and it is not a rhombus. [A1]\n(c) $\\overrightarrow{AC} = \\begin{pmatrix} 5 \\\\ 7 \\\\ -4 \\end{pmatrix}$, so $AC^2 = 90$ [B1]\n$\\cos ABC = \\dfrac{49 + 33 - 90}{2 \\times 7 \\times \\sqrt{33}}$ [M1 A1]\nAngle $ABC = 95.7^\\circ$ [A1]"
+        },
+        {
+          "id": "edx-m-n26-43",
+          "marks": 6,
+          "prompt": "In triangle $OAB$, $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. The point $P$ lies on $OA$ with $OP : PA = 2 : 1$, and $Q$ is the midpoint of $OB$. The lines $AQ$ and $BP$ cross at $X$.\nFind $\\overrightarrow{OX}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$. (6)",
+          "hints": [
+            "Write $\\overrightarrow{OX}$ in two ways: going part of the way along $AQ$, and part of the way along $BP$.",
+            "Compare the amounts of $\\mathbf{a}$ and $\\mathbf{b}$ in your two answers. They must match."
+          ],
+          "solution": "$\\overrightarrow{AQ} = \\frac{1}{2}\\mathbf{b} - \\mathbf{a}$ and $\\overrightarrow{BP} = \\frac{2}{3}\\mathbf{a} - \\mathbf{b}$ [B1]\n$\\overrightarrow{OX} = \\mathbf{a} + \\lambda\\left(\\frac{1}{2}\\mathbf{b} - \\mathbf{a}\\right) = (1 - \\lambda)\\mathbf{a} + \\frac{1}{2}\\lambda\\mathbf{b}$ [M1]\n$\\overrightarrow{OX} = \\mathbf{b} + \\mu\\left(\\frac{2}{3}\\mathbf{a} - \\mathbf{b}\\right) = \\frac{2}{3}\\mu\\mathbf{a} + (1 - \\mu)\\mathbf{b}$ [M1]\nComparing: $1 - \\lambda = \\frac{2}{3}\\mu$ and $\\frac{1}{2}\\lambda = 1 - \\mu$ [M1]\n$\\mu = \\frac{3}{4}$, $\\lambda = \\frac{1}{2}$ [A1]\n$\\overrightarrow{OX} = \\frac{1}{2}\\mathbf{a} + \\frac{1}{4}\\mathbf{b}$ [A1]"
         }
       ]
     },
@@ -1943,6 +2374,33 @@
           "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), October 2020, Q1",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-44",
+          "marks": 7,
+          "prompt": "Events $A$ and $B$ are such that $P(A) = 0.4$, $P(B) = 0.35$ and $P(A \\cup B) = 0.61$.\n(a) Find $P(A \\cap B)$. (2)\n(b) Determine whether $A$ and $B$ are independent. (2)\n(c) Find $P(A \\mid B')$ and explain how your answer fits with part (b). (3)",
+          "hints": [
+            "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+            "Independent events satisfy $P(A \\cap B) = P(A) \\times P(B)$.",
+            "$A$ happening without $B$ has probability $P(A) - P(A \\cap B)$."
+          ],
+          "solution": "(a) $0.61 = 0.4 + 0.35 - P(A \\cap B)$ [M1]\n$P(A \\cap B) = 0.14$ [A1]\n(b) $P(A) \\times P(B) = 0.4 \\times 0.35 = 0.14$ [M1]\nThis equals $P(A \\cap B)$, so they are independent. [A1]\n(c) $P(A \\mid B') = \\dfrac{0.4 - 0.14}{1 - 0.35}$ [M1]\n$= 0.4$ [A1]\nThis is the same as $P(A)$: knowing that $B$ didn't happen doesn't change the chance of $A$, as you'd expect for independent events. [B1]"
+        },
+        {
+          "id": "edx-m-n26-45",
+          "marks": 7,
+          "prompt": "A garden centre buys 70% of its sunflower seeds from Alder and the rest from Birch. 90% of Alder's seeds germinate, but only 80% of Birch's do. A seed is chosen at random and planted.\n(a) Find the probability that it germinates. (2)\n(b) The seed does not germinate. Find the probability that it came from Birch. (3)\n(c) Two seeds are chosen at random from the large stock. Find the probability that exactly one of them germinates. (2)",
+          "hints": [
+            "A tree diagram with the supplier first and germination second makes this clearer.",
+            "\"Given that it doesn't germinate\" means you divide by the probability of not germinating."
+          ],
+          "solution": "(a) $0.7 \\times 0.9 + 0.3 \\times 0.8$ [M1]\n$= 0.87$ [A1]\n(b) $P(\\text{Birch and doesn't germinate}) = 0.3 \\times 0.2 = 0.06$ [B1]\n$\\dfrac{0.06}{1 - 0.87}$ [M1]\n$= \\dfrac{6}{13} \\approx 0.462$ [A1]\n(c) $2 \\times 0.87 \\times 0.13$ [M1]\n$= 0.226$ (3 s.f.) [A1]",
+          "alt": [
+            {
+              "title": "Using 1000 seeds",
+              "steps": "Out of 1000 seeds, 700 are Alder's (70 fail) and 300 are Birch's (60 fail).\n130 seeds fail altogether and 60 of them are Birch's, so the probability is $\\frac{60}{130} = \\frac{6}{13}$."
+            }
+          ]
         }
       ]
     },
@@ -2125,6 +2583,16 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q4",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-46",
+          "marks": 8,
+          "prompt": "A cyclist records the times, $x$ minutes, of 12 rides to work: $\\sum x = 156$ and $\\sum x^2 = 2460$.\n(a) Find the mean and standard deviation. (3)\n(b) One ride took 26 minutes because of a puncture. An outlier is any value more than 2 standard deviations from the mean. Show that this ride is an outlier. (2)\n(c) The cyclist removes the 26-minute ride. Find the new mean and standard deviation. (3)",
+          "hints": [
+            "Standard deviation $= \\sqrt{\\dfrac{\\sum x^2}{n} - \\bar{x}^2}$.",
+            "When you remove a value, change all three of $n$, $\\sum x$ and $\\sum x^2$."
+          ],
+          "solution": "(a) $\\bar{x} = \\dfrac{156}{12} = 13$ minutes [B1]\n$\\sigma = \\sqrt{\\dfrac{2460}{12} - 13^2}$ [M1]\n$= 6$ minutes [A1]\n(b) $13 + 2 \\times 6 = 25$ [M1]\n$26 > 25$, so it is an outlier. [A1]\n(c) New totals: $n = 11$, $\\sum x = 130$, $\\sum x^2 = 2460 - 676 = 1784$ [M1]\nMean $= \\dfrac{130}{11} = 11.8$ minutes [A1]\nStandard deviation $= \\sqrt{\\dfrac{1784}{11} - \\left(\\dfrac{130}{11}\\right)^2} = 4.74$ minutes [A1]"
         }
       ]
     },
@@ -2171,21 +2639,6 @@
             "(d) The total over all 600 spins is binomial; approximate it with a normal distribution and use a continuity correction."
           ],
           "solution": "(a) $X \\sim B(12, \\frac{1}{5})$ [B1]\n(i) $P(X = 2) = 0.2835$ [B1]\n(ii) $P(X < 2) = P(X \\leqslant 1) = 0.2749$ [B1]\n\n(b) $Y \\sim B(50, 0.2835)$ [M1]\n$P(Y \\geqslant 15) = 1 - P(Y \\leqslant 14)$ [M1]\n$= 0.4503$ [A1]\n\n(c) $50 \\times 12 \\times \\frac{1}{5} = 120$ [B1]\n\n(d) Total $T \\sim B(600, \\frac{1}{5})$, approximated by $N(120, 96)$ [M1 A1]\n$P(T > 130) \\approx P(W > 130.5)$ [M1]\n$= 0.1419$ [A1]",
-          "year": "",
-          "paper": "",
-          "subtopic": "Binomial distribution and normal approximation",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2024, Q1"
-        },
-        {
-          "id": "al-2024jun-s-q01b",
-          "marks": 11,
-          "prompt": "Xian tosses a biased coin, for which the probability of a head is 0.3, 8 times. The random variable $X$ represents the number of times it lands on heads.\n(a) Using a suitable distribution for $X$, find (i) $P(X = 3)$ (ii) $P(X < 3)$ (3)\nXian repeats this experiment each day for 40 days and records the number of days when $X = 3$\n(b) Find the probability that there were at least 12 days when $X = 3$ (3)\n(c) Find an estimate for the total number of times it lands on heads during these 40 days. (1)\n(d) Use a normal approximation to estimate the probability that it lands on heads a total of more than 100 times during these 40 days. (4)",
-          "hints": [
-            "(a) $X \\sim B(8, \\frac{3}{10})$",
-            "(b) The number of days is binomial too, with probability $P(X = 3)$ from part (a).",
-            "(d) The total over all 320 tosses is binomial; approximate it with a normal distribution and use a continuity correction."
-          ],
-          "solution": "(a) $X \\sim B(8, \\frac{3}{10})$ [B1]\n(i) $P(X = 3) = 0.2541$ [B1]\n(ii) $P(X < 3) = P(X \\leqslant 2) = 0.5518$ [B1]\n\n(b) $Y \\sim B(40, 0.2541)$ [M1]\n$P(Y \\geqslant 12) = 1 - P(Y \\leqslant 11)$ [M1]\n$= 0.3060$ [A1]\n\n(c) $40 \\times 8 \\times \\frac{3}{10} = 96$ [B1]\n\n(d) Total $T \\sim B(320, \\frac{3}{10})$, approximated by $N(96, 67.2)$ [M1 A1]\n$P(T > 100) \\approx P(W > 100.5)$ [M1]\n$= 0.2915$ [A1]",
           "year": "",
           "paper": "",
           "subtopic": "Binomial distribution and normal approximation",
@@ -2290,6 +2743,26 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q1",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-47",
+          "marks": 7,
+          "prompt": "A machine fills jars with honey. The mass in a jar is normally distributed with mean $\\mu$ grams and standard deviation 3 grams. The label says 250 g, and 2% of jars contain less than this.\n(a) Find $\\mu$ to 1 decimal place. (3)\n(b) A box holds 10 jars. Find the probability that at most one of them contains less than 250 g. (3)\n(c) The company wants fewer underweight jars without using more honey on average. What should it change about the machine? (1)",
+          "hints": [
+            "Find the $z$-value with 2% below it. It will be negative.",
+            "In (b) you are counting jars, so which distribution do you need now?"
+          ],
+          "solution": "(a) $P(Z < z) = 0.02$ gives $z = -2.0537$ [B1]\n$\\dfrac{250 - \\mu}{3} = -2.0537$ [M1]\n$\\mu = 256.2$ [A1]\n(b) $Y \\sim B(10, 0.02)$ [B1]\n$P(Y \\leq 1) = 0.98^{10} + 10 \\times 0.02 \\times 0.98^9$ [M1]\n$= 0.984$ [A1]\n(c) Make the masses less spread out (reduce the standard deviation), keeping the mean the same. [B1]"
+        },
+        {
+          "id": "edx-m-n26-48",
+          "marks": 7,
+          "prompt": "On one rail line 15% of trains are late. A commuter catches 20 trains in a month.\n(a) State a suitable distribution for the number of late trains, and find the probability that exactly 3 are late. (3)\n(b) Find the probability that at least 5 are late. (2)\n(c) Give two reasons, in context, why the distribution may not be suitable. (2)",
+          "hints": [
+            "There is a fixed number of trains and each one is either late or not.",
+            "\"At least 5\" is 1 − P(at most 4)."
+          ],
+          "solution": "(a) $X \\sim B(20, 0.15)$ [B1]\n$P(X = 3) = \\binom{20}{3} \\times 0.15^3 \\times 0.85^{17}$ [M1]\n$= 0.243$ [A1]\n(b) $1 - P(X \\leq 4) = 1 - 0.8298$ [M1]\n$= 0.170$ [A1]\n(c) Trains may not be late independently: one delay often causes others. [B1]\nThe chance of being late may not stay the same, e.g. it may be higher in bad weather or at rush hour. [B1]"
         }
       ]
     },
@@ -2306,20 +2779,6 @@
             "(b) A two-tailed test at 5% puts 2.5% in each tail. Work out the probability of a result at least as extreme as the one observed."
           ],
           "solution": "(a) $X \\sim B(40, 0.02)$ [B1]\n(i) $P(X = 1) = 0.3638$ [B1]\n(ii) $P(X > 2) = 1 - P(X \\leqslant 2) = 0.0457$ [B1]\n\n(b) $Y \\sim B(300, 0.02)$, and $P(Y \\geqslant 11) = 0.0410$ [M1]\n$0.0410 > 0.025$ [A1]\nDo not reject $H_0$: there is insufficient evidence that the proportion of defective light bulbs has changed. [A1]",
-          "year": "",
-          "paper": "",
-          "subtopic": "Binomial distribution and two-tailed hypothesis tests",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2025, Q3"
-        },
-        {
-          "id": "al-2025jun-s-q03b",
-          "marks": 6,
-          "prompt": "A manufacturer makes phone screens. On average 4% of the phone screens made are defective.\n(a) Using a suitable model, find the probability that in a random sample of 50 phone screens there are (i) exactly 3 defective, (ii) more than 4 defective. (3)\nThe manufacturer tests whether the proportion of defective phone screens has changed using hypotheses $H_0: p = 0.04$ and $H_1: p \\neq 0.04$\nA random sample of 200 phone screens is taken and 2 are found to be defective.\n(b) Using a 5% level of significance, complete the test. (3)",
-          "hints": [
-            "(a) Use $X \\sim B(n, p)$ and your calculator's binomial functions.",
-            "(b) A two-tailed test at 5% puts 2.5% in each tail. Work out the probability of a result at least as extreme as the one observed."
-          ],
-          "solution": "(a) $X \\sim B(50, 0.04)$ [B1]\n(i) $P(X = 3) = 0.1842$ [B1]\n(ii) $P(X > 4) = 1 - P(X \\leqslant 4) = 0.0490$ [B1]\n\n(b) $Y \\sim B(200, 0.04)$, and $P(Y \\leqslant 2) = 0.0125$ [M1]\n$0.0125 < 0.025$ [A1]\nReject $H_0$: there is sufficient evidence that the proportion of defective phone screens has changed. [A1]",
           "year": "",
           "paper": "",
           "subtopic": "Binomial distribution and two-tailed hypothesis tests",
@@ -2383,20 +2842,6 @@
           "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2022, Q4"
         },
         {
-          "id": "al-2022jun-s-q04b",
-          "marks": 6,
-          "prompt": "A business knows from past records that 20% of patients miss their appointment. A new receptionist believes that there has been a change in the proportion of patients who miss their appointment. A random sample of 30 patients is taken.\n(a) Write down • a null hypothesis corresponding to no change in the proportion • an alternative hypothesis corresponding to the receptionist's belief (1)\n(b) Using a 5% level of significance, find the critical region for a two-tailed test of the null hypothesis in (a). You should state the probability of rejection in each tail, which should be less than 0.025 (3)\n(c) Find the actual level of significance of the test based on your critical region from part (b). (1)\nThe receptionist observes that 2 of the 30 patients are missed their appointment.\n(d) With reference to part (b), comment on the receptionist's belief. (1)",
-          "hints": [
-            "(b) Use the cumulative binomial distribution $B(30, 0.2)$ for each tail.",
-            "(c) Add the two tail probabilities."
-          ],
-          "solution": "(a) $H_0: p = 0.2$, $H_1: p \\neq 0.2$ [B1]\n\n(b) $X \\sim B(30, 0.2)$ [M1]\n$P(X \\leqslant 1) = 0.0105$ and $P(X \\geqslant 12) = 0.0095$ [A1]\nCritical region: $X \\leqslant 1$ or $X \\geqslant 12$ [A1]\n\n(c) $0.0105 + 0.0095 = 0.0200$ [B1]\n\n(d) 2 is not in the critical region, so there is insufficient evidence to support the receptionist's belief. [B1]",
-          "year": "",
-          "paper": "",
-          "subtopic": "Critical regions for two-tailed binomial tests",
-          "inspiredBy": "Edexcel A Level Maths Paper 31 (Statistics), June 2022, Q4"
-        },
-        {
           "id": "al-2021oct-s-q05a",
           "marks": 11,
           "prompt": "The heights of females from a country are normally distributed with • a mean of 171.2 cm • a standard deviation of 7.3 cm. Given that 2% of females from this country are shorter than $k$ cm,\n(a) find the value of $k$ (2)\n(b) Find the proportion of females from this country with heights between 155 cm and 180 cm. (1)\nA female, from this country, is chosen at random from those with heights between 155 cm and 180 cm.\n(c) Find the probability that her height is more than 165 cm. (4)\nThe heights of females from a different country are normally distributed with a standard deviation of 8.1 cm. Mia believes that the mean height of females from this country is greater than 171.2 cm. Mia takes a random sample of 40 females from this country and finds the mean of her sample is 173.6 cm.\n(d) Carry out a suitable test to assess Mia's belief. You should • state your hypotheses clearly • use a 5% level of significance (4)",
@@ -2424,6 +2869,27 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q2",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-49",
+          "marks": 8,
+          "prompt": "A bakery says its loaves have a mean mass of 800 g. The masses are normally distributed with standard deviation 12 g. An inspector weighs a random sample of 36 loaves and finds a mean of 796.1 g.\n(a) Test, at the 5% level of significance, whether the mean mass is different from 800 g. (6)\n(b) Without doing more calculations, explain whether the conclusion would change if the inspector had tested for a mean mass lower than 800 g. (2)",
+          "hints": [
+            "\"Different from\" means a two-tailed test, so each tail gets 2.5%.",
+            "The sample mean has standard deviation $\\dfrac{12}{\\sqrt{36}}$.",
+            "In a one-tailed test all 5% is in one tail. What does that do to the critical value?"
+          ],
+          "solution": "(a) $H_0: \\mu = 800$, $H_1: \\mu \\neq 800$ [B1]\n$\\bar{X} \\sim N\\left(800, \\dfrac{12^2}{36}\\right)$, so the standard deviation is 2 g [M1]\n$z = \\dfrac{796.1 - 800}{2} = -1.95$ [M1 A1]\nThe critical values are $\\pm 1.96$, and $-1.95$ is not in the critical region. (Or $p = 2 \\times 0.0256 = 0.051 > 0.05$.) [M1]\nDo not reject $H_0$: there is not enough evidence that the mean mass is different from 800 g. [A1]\n(b) A one-tailed test at 5% has critical value $-1.645$. [B1]\n$-1.95 < -1.645$, so the result would be significant and the conclusion would change. [B1]"
+        },
+        {
+          "id": "edx-m-n26-50",
+          "marks": 6,
+          "prompt": "A café owner thinks that hot-drink sales go down as the temperature goes up. For a random sample of 20 days the product moment correlation coefficient between temperature and hot-drink sales is $r = -0.47$.\nThe critical values for $n = 20$ (one-tailed) are 0.3783 at the 5% level and 0.5155 at the 1% level.\n(a) State the hypotheses for a test of the owner's belief. (2)\n(b) Carry out the test at the 5% level. (2)\n(c) Would the conclusion be the same at the 1% level? (1)\n(d) The owner says this proves that warm weather makes people stop buying hot drinks. Comment on this. (1)",
+          "hints": [
+            "Use $\\rho$ for the population correlation coefficient. The owner expects negative correlation.",
+            "Compare the size of $r$ with the critical value, keeping track of the sign."
+          ],
+          "solution": "(a) $H_0: \\rho = 0$ [B1]\n$H_1: \\rho < 0$ [B1]\n(b) $-0.47 < -0.3783$, so $r$ is in the critical region and $H_0$ is rejected. [M1]\nThere is evidence of negative correlation between temperature and hot-drink sales. [A1]\n(c) No: $-0.47 > -0.5155$, so the result is not significant at the 1% level. [B1]\n(d) Correlation doesn't show that one thing causes the other, and a test gives evidence, not proof. [B1]"
         }
       ]
     },
@@ -2608,6 +3074,27 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q6",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-51",
+          "marks": 9,
+          "prompt": "A particle moves in a straight line. Its velocity, $v$ m s⁻¹, at time $t$ seconds is $v = 3t^2 - 14t + 8$, for $0 \\leq t \\leq 5$. It starts at the point $O$.\n(a) Find the times when the particle is at rest. (2)\n(b) Find its displacement from $O$ when $t = 5$. (3)\n(c) Find the total distance it travels in the 5 seconds. (4)",
+          "hints": [
+            "At rest means $v = 0$.",
+            "Integrate velocity to get displacement.",
+            "The particle turns round at the times in (a), so find the displacement at each turning point and add up the separate stages."
+          ],
+          "solution": "(a) $(3t - 2)(t - 4) = 0$ [M1]\n$t = \\frac{2}{3}$ and $t = 4$ [A1]\n(b) $s = t^3 - 7t^2 + 8t$ [M1 A1]\nAt $t = 5$: $125 - 175 + 40 = -10$ m [A1]\n(c) $s\\left(\\frac{2}{3}\\right) = 2.519$ and $s(4) = -16$ [M1 A1]\nDistance $= 2.519 + (2.519 + 16) + (16 - 10)$ [M1]\n$= 27.0$ m (3 s.f.) [A1]"
+        },
+        {
+          "id": "edx-m-n26-52",
+          "marks": 6,
+          "prompt": "At time $t$ seconds a remote-controlled boat has position vector $\\mathbf{r} = (t^2 - 4t)\\mathbf{i} + (2t + 1)\\mathbf{j}$ metres, where $\\mathbf{i}$ and $\\mathbf{j}$ point east and north.\n(a) Find the distance of the boat from the origin when $t = 3$. (2)\n(b) Find the time when the boat is travelling due north, and its speed at that moment. (4)",
+          "hints": [
+            "Put $t = 3$ into $\\mathbf{r}$, then use Pythagoras.",
+            "The direction of travel comes from the velocity, not the position. Due north means no $\\mathbf{i}$ component."
+          ],
+          "solution": "(a) $\\mathbf{r} = -3\\mathbf{i} + 7\\mathbf{j}$ [M1]\nDistance $= \\sqrt{58} = 7.62$ m [A1]\n(b) $\\mathbf{v} = (2t - 4)\\mathbf{i} + 2\\mathbf{j}$ [M1 A1]\n$2t - 4 = 0$, so $t = 2$ [A1]\n$\\mathbf{v} = 2\\mathbf{j}$, so the speed is 2 m s⁻¹ [A1]"
         }
       ]
     },
@@ -2781,6 +3268,33 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q7",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-53",
+          "marks": 9,
+          "prompt": "A car of mass 1200 kg pulls a trailer of mass 400 kg along a straight horizontal road with a light, inextensible tow rope that is parallel to the road. The driving force is 3000 N. The resistance to motion is 500 N on the car and 300 N on the trailer.\n(a) Find the acceleration of the car. (3)\n(b) Find the tension in the rope. (2)\n(c) The rope breaks when the speed is 12 m s⁻¹. Find how far the trailer travels after this before it stops, assuming that the resistance stays the same. (4)",
+          "hints": [
+            "Treat the car and trailer as one object to find the acceleration. The tension cancels out.",
+            "For the tension, look at the trailer on its own.",
+            "Once the rope breaks, resistance is the only horizontal force on the trailer."
+          ],
+          "solution": "(a) $3000 - 500 - 300 = 1600a$ [M1 A1]\n$a = 1.375$ m s⁻² [A1]\n(b) Trailer: $T - 300 = 400 \\times 1.375$ [M1]\n$T = 850$ N [A1]\n(c) $-300 = 400a$, so $a = -0.75$ m s⁻² [M1 A1]\n$0 = 12^2 - 2 \\times 0.75s$ [M1]\n$s = 96$ m [A1]",
+          "alt": [
+            {
+              "title": "Using energy for part (c)",
+              "steps": "All the trailer's kinetic energy is lost as work done against the resistance.\n$\\frac{1}{2} \\times 400 \\times 12^2 = 300s$\n$28\\,800 = 300s$, so $s = 96$ m"
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-54",
+          "marks": 9,
+          "prompt": "A box of mass 5 kg is on a rough plane inclined at $\\alpha$ to the horizontal, where $\\sin\\alpha = \\frac{3}{5}$. The coefficient of friction is 0.25. A rope parallel to the plane pulls the box up the slope with force $P$ newtons. Take $g = 9.8$ m s⁻².\n(a) Find the smallest value of $P$ that stops the box from sliding down. (5)\n(b) Find the value of $P$ that makes the box accelerate up the plane at 0.5 m s⁻². (4)",
+          "hints": [
+            "Resolve at right angles to the plane to get the reaction, then use friction $= \\mu R$ at its limit.",
+            "Friction always acts against the way the box moves or is about to move. Its direction is different in (a) and (b)."
+          ],
+          "solution": "(a) $\\cos\\alpha = \\frac{4}{5}$, so $R = 5 \\times 9.8 \\times 0.8 = 39.2$ N [M1]\nMaximum friction $= 0.25 \\times 39.2 = 9.8$ N [A1]\nThe box is about to slide down, so friction acts up the plane: $P + 9.8 = 5 \\times 9.8 \\times 0.6$ [M1 A1]\n$P = 19.6$ [A1]\n(b) The box moves up, so friction acts down the plane: $P - 29.4 - 9.8 = 5 \\times 0.5$ [M1 A1]\n$P = 29.4 + 9.8 + 2.5$ [M1]\n$P = 41.7$ [A1]"
         }
       ]
     },
@@ -2921,6 +3435,34 @@
               "steps": "Time to the top $= \\dfrac{20\\sin 45^\\circ}{9.8} = 1.443$ s. The path is symmetrical, so the time of flight is $2.886$ s\nThe height is the average vertical speed $\\times$ time: $\\frac12(14.14)(1.443) = 10.2$ m"
             }
           ]
+        },
+        {
+          "id": "edx-m-n26-55",
+          "marks": 8,
+          "prompt": "A ball is kicked from level ground at 20 m s⁻¹, at an angle $\\alpha$ above the horizontal where $\\tan\\alpha = \\frac{3}{4}$. A wall 3 m high stands 24 m away. Take $g = 9.8$ m s⁻².\n(a) Show that the ball passes over the wall. (5)\n(b) Find the speed of the ball as it passes over the wall. (3)",
+          "hints": [
+            "$\\tan\\alpha = \\frac{3}{4}$ comes from a 3-4-5 triangle, so $\\sin\\alpha = \\frac{3}{5}$ and $\\cos\\alpha = \\frac{4}{5}$.",
+            "Use the horizontal motion to find the time, then the vertical motion to find the height.",
+            "Speed combines both components of velocity."
+          ],
+          "solution": "(a) Horizontal component $20 \\times \\frac{4}{5} = 16$; vertical component $20 \\times \\frac{3}{5} = 12$ [B1]\nTime to reach the wall $= \\dfrac{24}{16} = 1.5$ s [M1]\nHeight $= 12 \\times 1.5 - 4.9 \\times 1.5^2$ [M1]\n$= 6.975$ m [A1]\n$6.975 > 3$, so the ball passes over the wall. [A1]\n(b) Vertical velocity $= 12 - 9.8 \\times 1.5 = -2.7$ m s⁻¹ [M1]\nSpeed $= \\sqrt{16^2 + 2.7^2}$ [M1]\n$= 16.2$ m s⁻¹ [A1]",
+          "alt": [
+            {
+              "title": "Using energy for part (b)",
+              "steps": "Only gravity does work, so $\\frac{1}{2}v^2 = \\frac{1}{2} \\times 20^2 - 9.8 \\times 6.975$.\n$v^2 = 400 - 136.71 = 263.29$\n$v = 16.2$ m s⁻¹"
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-56",
+          "marks": 7,
+          "prompt": "A stone is thrown horizontally from the top of a vertical cliff 44.1 m high and lands in the sea 36 m from the foot of the cliff. Take $g = 9.8$ m s⁻².\n(a) Find the time the stone is in the air. (2)\n(b) Find the speed at which it was thrown. (1)\n(c) Find the angle to the horizontal at which the stone is moving when it hits the sea. (3)\n(d) Air resistance has been ignored. How would including it change your answer to part (b)? (1)",
+          "hints": [
+            "Thrown horizontally means the starting vertical velocity is zero.",
+            "The angle comes from the vertical and horizontal velocities at impact.",
+            "For (d), the stone still has to land 36 m away."
+          ],
+          "solution": "(a) $44.1 = \\frac{1}{2} \\times 9.8t^2$ [M1]\n$t = 3$ s [A1]\n(b) $\\dfrac{36}{3} = 12$ m s⁻¹ [B1]\n(c) Vertical velocity $= 9.8 \\times 3 = 29.4$ m s⁻¹ [B1]\n$\\tan\\theta = \\dfrac{29.4}{12}$ [M1]\n$\\theta = 67.8^\\circ$ [A1]\n(d) It would be larger: air resistance slows the stone horizontally, so it would have to be thrown faster to travel 36 m. [B1]"
         }
       ]
     },
@@ -3043,6 +3585,34 @@
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q9",
           "year": "",
           "paper": ""
+        },
+        {
+          "id": "edx-m-n26-57",
+          "marks": 8,
+          "prompt": "A uniform plank $AB$ of length 6 m and mass 30 kg rests horizontally on two supports, one at $A$ and one at $C$, where $AC = 5$ m. A painter of mass 70 kg stands on the plank at a distance $x$ m from $A$.\n(a) Find $x$ when the forces from the two supports are equal. (4)\n(b) Find the greatest value of $x$ for which the plank stays horizontal. (3)\n(c) State how you have used the fact that the plank is uniform. (1)",
+          "hints": [
+            "Equal forces means each support carries half of the total weight.",
+            "Take moments about $A$, so the force at $A$ doesn't appear.",
+            "When the plank is about to tip about $C$, the force from the support at $A$ is zero."
+          ],
+          "solution": "(a) Each force is $\\dfrac{100g}{2} = 50g$ [B1]\nMoments about $A$: $30g \\times 3 + 70g \\times x = 50g \\times 5$ [M1 A1]\n$x = \\dfrac{160}{70} = 2.29$ [A1]\n(b) About to tip, so the force at $A$ is 0. Moments about $C$: $70g(x - 5) = 30g \\times 2$ [M1 A1]\n$x = 5.86$ [A1]\n(c) The weight of the plank acts at its midpoint, 3 m from $A$. [B1]",
+          "alt": [
+            {
+              "title": "Taking moments about $C$ for part (a)",
+              "steps": "$50g \\times 5 = 30g \\times 2 + 70g(5 - x)$\n$250 = 60 + 350 - 70x$, so $70x = 160$ and $x = 2.29$"
+            }
+          ]
+        },
+        {
+          "id": "edx-m-n26-58",
+          "marks": 8,
+          "prompt": "A uniform ladder of length 5 m and mass 20 kg rests with its top against a smooth vertical wall and its foot on rough horizontal ground, 3 m from the wall. Take $g = 9.8$ m s⁻².\n(a) Find the force that the wall exerts on the ladder. (4)\n(b) Find the smallest possible value of the coefficient of friction between the ladder and the ground. (3)\n(c) Explain how the answer to part (b) would be affected if a person stood near the top of the ladder. (1)",
+          "hints": [
+            "The ladder, wall and ground make a 3-4-5 triangle.",
+            "Take moments about the foot, so friction and the ground's normal reaction don't appear.",
+            "Then resolve horizontally and vertically."
+          ],
+          "solution": "(a) The top of the ladder is $\\sqrt{5^2 - 3^2} = 4$ m up the wall. [B1]\nMoments about the foot: $N \\times 4 = 20 \\times 9.8 \\times 1.5$ [M1 A1]\n$N = 73.5$ N [A1]\n(b) Horizontally, friction $= 73.5$ N; vertically, $R = 196$ N [B1]\n$73.5 \\leq \\mu \\times 196$ [M1]\nSmallest $\\mu = 0.375$ [A1]\n(c) It would be larger: a weight near the top has a big moment about the foot, so the wall pushes harder and more friction is needed compared with $R$. [B1]"
         }
       ]
     }

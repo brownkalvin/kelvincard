@@ -557,6 +557,48 @@
           "subtopic": "Error intervals",
           "answer": "2.05 ≤ x < 2.15",
           "id": "gcse-f-2017nov-p2-q12a"
+        },
+        {
+          "id": "gcse-f-n26-01",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "A bag of rice has a mass of 2.4 kg, correct to 1 decimal place. A shelf can safely hold 20 kg.\n(a) Write down the error interval for the mass, $m$ kg, of the bag. (2)\n(b) Eight of these bags are put on the shelf. Could the total be more than 20 kg? Give a reason. (1)",
+          "hints": [
+            "Half of 0.1 is 0.05. Go that far below and above 2.4.",
+            "For (b), use the heaviest each bag could be."
+          ],
+          "parts": [
+            {
+              "label": "a, lower limit",
+              "answer": "2.35"
+            },
+            {
+              "label": "a, upper limit",
+              "answer": "2.45"
+            }
+          ],
+          "solution": "(a) $2.35 \\leq m$ [B1]\n$m < 2.45$, so $2.35 \\leq m < 2.45$ [B1]\n(b) No: $8 \\times 2.45 = 19.6$ kg, which is still less than 20 kg [B1]"
+        },
+        {
+          "id": "gcse-f-n26-02",
+          "marks": 2,
+          "calculator": false,
+          "prompt": "A calculator shows a number that starts 7.38 and Ravi writes down only these digits. He has truncated the number, $n$, to 2 decimal places.\nWrite down the error interval for $n$. (2)",
+          "hints": [
+            "Truncating just cuts digits off. It never rounds up.",
+            "What is the first number that would give 7.39 instead?"
+          ],
+          "parts": [
+            {
+              "label": "lower limit",
+              "answer": "7.38"
+            },
+            {
+              "label": "upper limit",
+              "answer": "7.39"
+            }
+          ],
+          "solution": "The smallest possible value is 7.38 itself [B1]\nAnything up to, but not including, 7.39 is cut to 7.38: $7.38 \\leq n < 7.39$ [B1]"
         }
       ]
     },
@@ -1222,6 +1264,45 @@
           "subtopic": "Substitution",
           "answer": "16",
           "id": "gcse-f-2017jun-p1-q26a"
+        },
+        {
+          "id": "gcse-f-n26-03",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "A taxi firm works out the cost, $C$ pounds, of a journey of $d$ miles with the formula $C = 2.4d + 3.5$\n(a) Work out the cost of a 5-mile journey. (1)\n(b) A journey cost £27.50. How long was it? (2)",
+          "hints": [
+            "Put $d = 5$ into the formula. Multiply before you add.",
+            "For (b), put 27.5 in place of $C$ and undo the steps in reverse order."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "£15.50",
+                "15.5"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "10 miles",
+                "10"
+              ]
+            }
+          ],
+          "solution": "(a) $2.4 \\times 5 + 3.5 = £15.50$ [B1]\n(b) $27.5 - 3.5 = 24$ [M1]\n$24 \\div 2.4 = 10$ miles [A1]"
+        },
+        {
+          "id": "gcse-f-n26-04",
+          "marks": 2,
+          "calculator": false,
+          "prompt": "Work out the value of $3a^2 - 2b$ when $a = -4$ and $b = 5$. (2)",
+          "hints": [
+            "Square $-4$ first. A negative times a negative is positive.",
+            "$3a^2$ means square $a$, then multiply by 3."
+          ],
+          "answer": "38",
+          "solution": "$3 \\times 16 - 2 \\times 5$ [M1]\n$= 38$ [A1]"
         }
       ]
     },
@@ -1754,6 +1835,47 @@
           "subtopic": "Inverse operations",
           "answer": "3",
           "id": "gcse-f-2017jun-p2-q25a"
+        },
+        {
+          "id": "gcse-f-n26-05",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "A number machine multiplies its input by 4 and then subtracts 7.\n(a) Work out the output when the input is 6. (1)\n(b) For one input, the output is the same as the input. Find this input. (2)",
+          "hints": [
+            "Follow the machine from left to right.",
+            "For (b), call the input $x$. Then $4x - 7$ has to equal $x$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "17"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "7/3",
+                "2 1/3"
+              ]
+            }
+          ],
+          "solution": "(a) $6 \\times 4 - 7 = 17$ [B1]\n(b) $4x - 7 = x$, so $3x = 7$ [M1]\n$x = \\dfrac{7}{3}$ or $2\\dfrac{1}{3}$ [A1]"
+        },
+        {
+          "id": "gcse-f-n26-06",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Machine P adds 3 and then doubles. Machine Q doubles and then adds 3.\n(a) Both machines are given the input 5. Work out the difference between their outputs. (2)\n(b) Will this difference be the same for every input? Explain your answer. (1)",
+          "hints": [
+            "Work out each output separately, doing the steps in the right order.",
+            "Try the input $x$: one machine gives $2(x + 3)$. What does the other give?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "3"
+            }
+          ],
+          "solution": "(a) P gives $(5 + 3) \\times 2 = 16$ and Q gives $5 \\times 2 + 3 = 13$ [M1]\nDifference $= 3$ [A1]\n(b) Yes: P gives $2(x + 3) = 2x + 6$ and Q gives $2x + 3$, which is always 3 less [B1]"
         }
       ]
     },
@@ -1826,6 +1948,26 @@
               "steps": "$x^2 - 8x + 7 = (x - 4)^2 - 16 + 7 = (x - 4)^2 - 9$\n$(x - 4)^2 = 9$, so $x - 4 = \\pm 3$\n$x = 1$ or $x = 7$"
             }
           ]
+        },
+        {
+          "id": "gcse-f-n26-07",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "A rectangular rug is $(x + 3)$ metres long and $x$ metres wide. Its area is 10 m².\n(a) Show that $x^2 + 3x - 10 = 0$ (1)\n(b) Solve the equation to find the width of the rug. (2)",
+          "hints": [
+            "Area of a rectangle is length × width.",
+            "Find two numbers that multiply to $-10$ and add to $3$. A width can't be negative."
+          ],
+          "parts": [
+            {
+              "label": "width in metres",
+              "answers": [
+                "2 m",
+                "2"
+              ]
+            }
+          ],
+          "solution": "(a) $x(x + 3) = 10$, so $x^2 + 3x - 10 = 0$ [B1]\n(b) $(x + 5)(x - 2) = 0$ [M1]\n$x = 2$ ($x = -5$ is impossible for a length), so the width is 2 m [A1]"
         }
       ]
     },
@@ -2144,6 +2286,66 @@
           "subtopic": "Speed",
           "answer": "72 km/h",
           "id": "gcse-f-2017jun-p2-q26a"
+        },
+        {
+          "id": "gcse-f-n26-08",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A block of oak has a mass of 1.8 kg and a volume of 2400 cm³.\n(a) Work out its density in g/cm³. (2)\n(b) Water has a density of 1 g/cm³. Objects that are less dense than water float. Does the oak float? (1)\n(c) Work out the mass, in grams, of 500 cm³ of the same oak. (1)",
+          "hints": [
+            "The answer has to be in grams per cm³, so change the mass to grams first.",
+            "Density = mass ÷ volume, so mass = density × volume."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "0.75 g/cm³",
+                "0.75"
+              ]
+            },
+            {
+              "label": "c",
+              "answers": [
+                "375 g",
+                "375"
+              ]
+            }
+          ],
+          "solution": "(a) $1.8$ kg $= 1800$ g [M1]\n$1800 \\div 2400 = 0.75$ g/cm³ [A1]\n(b) Yes, because $0.75 < 1$ [B1]\n(c) $0.75 \\times 500 = 375$ g [B1]"
+        },
+        {
+          "id": "gcse-f-n26-09",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "Leah drives 45 miles in 50 minutes. She stops for 10 minutes and then drives another 27 miles in 40 minutes.\n(a) Work out her average speed for the first part of the journey, in mph. (2)\n(b) Work out her average speed for the whole journey, including the stop. Give your answer to 1 decimal place. (2)",
+          "hints": [
+            "Speed in mph needs the time in hours. Divide the minutes by 60.",
+            "Average speed is total distance ÷ total time. Don't average the two speeds."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "54 mph",
+                "54"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "43.2 mph",
+                "43.2"
+              ]
+            }
+          ],
+          "solution": "(a) $45 \\div \\dfrac{50}{60}$ [M1]\n$= 54$ mph [A1]\n(b) Total distance 72 miles, total time 100 minutes: $72 \\div \\dfrac{100}{60}$ [M1]\n$= 43.2$ mph [A1]",
+          "alt": [
+            {
+              "title": "Scaling up to an hour for part (a)",
+              "steps": "45 miles in 50 minutes is 9 miles in 10 minutes.\nThere are six lots of 10 minutes in an hour, so $9 \\times 6 = 54$ mph."
+            }
+          ]
         }
       ]
     },
@@ -2604,6 +2806,66 @@
             "alt": "A rectangle with labelled length and width."
           },
           "id": "gcse-f-2017jun-p1-q12a"
+        },
+        {
+          "id": "gcse-f-n26-10",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A path 1 m wide goes all the way round the outside of a rectangular pond that is 6 m long and 4 m wide.\n(a) Work out the area of the path. (3)\n(b) Paving costs £15 per square metre. Work out the cost of paving the path. (1)",
+          "hints": [
+            "Draw it. The path adds 1 m at both ends of each side, so the outside rectangle is 2 m longer and 2 m wider.",
+            "Path area = big rectangle − pond."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "24 m²",
+                "24"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "£360",
+                "360"
+              ]
+            }
+          ],
+          "solution": "(a) The outside rectangle is 8 m by 6 m [B1]\n$8 \\times 6 - 6 \\times 4$ [M1]\n$= 24$ m² [A1]\n(b) $24 \\times 15 = £360$ [B1]",
+          "alt": [
+            {
+              "title": "Splitting the path into strips",
+              "steps": "Two strips 8 m by 1 m: 16 m². Two strips 4 m by 1 m: 8 m².\n$16 + 8 = 24$ m²"
+            }
+          ]
+        },
+        {
+          "id": "gcse-f-n26-11",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A running track is made of two straight sides, each 80 m long, and two semicircles, each with diameter 50 m.\n(a) Work out the distance once around the track, to the nearest metre. (3)\n(b) How many complete laps must someone run to cover at least 5 km? (1)",
+          "hints": [
+            "Two semicircles with the same diameter make one whole circle.",
+            "For (b), change 5 km to metres and think about which way to round."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "317 m",
+                "317"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "16",
+                "16 laps"
+              ]
+            }
+          ],
+          "solution": "(a) Curved part $= \\pi \\times 50 = 157.08$ m [M1]\n$157.08 + 2 \\times 80$ [M1]\n$= 317$ m [A1]\n(b) $5000 \\div 317.08 = 15.8$, so 16 laps [B1]"
         }
       ]
     },
@@ -2668,6 +2930,21 @@
           "subtopic": "Volume of cuboids",
           "answer": "84 cm³",
           "id": "gcse-f-2017jun-p1-q04a"
+        },
+        {
+          "id": "gcse-f-n26-12",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A fish tank is a cuboid 60 cm long, 30 cm wide and 40 cm high. Water is poured in at 6 litres per minute until it is 5 cm from the top.\nHow long does this take, in minutes? (1 litre = 1000 cm³) (4)",
+          "hints": [
+            "The water is not as deep as the tank. How deep is it?",
+            "Find the volume of water in cm³, change it to litres, then divide by the rate."
+          ],
+          "answers": [
+            "10.5 minutes",
+            "10.5"
+          ],
+          "solution": "Depth of water $= 40 - 5 = 35$ cm [B1]\nVolume $= 60 \\times 30 \\times 35 = 63\\,000$ cm³ [M1]\n$= 63$ litres [M1]\n$63 \\div 6 = 10.5$ minutes [A1]"
         }
       ]
     },
@@ -2710,6 +2987,44 @@
             "alt": "A right-angled triangle with labelled sides."
           },
           "id": "gcse-f-2017nov-p1-q10a"
+        },
+        {
+          "id": "gcse-f-n26-13",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A 6.5 m ladder leans against a wall. Its foot is 2.5 m from the bottom of the wall.\n(a) How far up the wall does it reach? (2)\n(b) The foot is moved 1.4 m further from the wall. How far down the wall does the top slide? (2)",
+          "hints": [
+            "The ladder is the longest side of the right-angled triangle.",
+            "For (b), the ladder is still 6.5 m long but the foot is now 3.9 m from the wall."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "6 m",
+                "6"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "0.8 m",
+                "0.8"
+              ]
+            }
+          ],
+          "solution": "(a) $\\sqrt{6.5^2 - 2.5^2}$ [M1]\n$= 6$ m [A1]\n(b) $\\sqrt{6.5^2 - 3.9^2} = 5.2$ m [M1]\n$6 - 5.2 = 0.8$ m [A1]"
+        },
+        {
+          "id": "gcse-f-n26-14",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "A triangle has sides of 9 cm, 12 cm and 14 cm. Is it right-angled? Show how you decide. (3)",
+          "hints": [
+            "If it is right-angled, the longest side must be the hypotenuse.",
+            "Compare $9^2 + 12^2$ with $14^2$."
+          ],
+          "solution": "$9^2 + 12^2 = 81 + 144 = 225$ [M1]\n$14^2 = 196$ [M1]\n$225 \\neq 196$, so it is not right-angled (the longest side would have to be 15 cm) [A1]"
         }
       ]
     },
@@ -2758,6 +3073,35 @@
             "alt": "A right-angled triangle with labelled sides."
           },
           "id": "gcse-f-2017jun-p2-q27a"
+        },
+        {
+          "id": "gcse-f-n26-15",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A kite is flying on a straight string 40 m long. The string makes an angle of 52° with the horizontal ground. The end of the string is held 1.5 m above the ground.\nWork out the height of the kite above the ground, to 1 decimal place. (4)",
+          "hints": [
+            "Sketch the right-angled triangle. The string is the hypotenuse.",
+            "You know the hypotenuse and want the side opposite the angle. Which ratio is that?",
+            "Remember that the string starts above the ground."
+          ],
+          "answers": [
+            "33.0 m",
+            "33.0",
+            "33"
+          ],
+          "tolerance": 0.05,
+          "solution": "$\\sin 52^\\circ = \\dfrac{h}{40}$ [M1]\n$h = 40\\sin 52^\\circ = 31.52$ m [M1 A1]\n$31.52 + 1.5 = 33.0$ m [A1]"
+        },
+        {
+          "id": "gcse-f-n26-16",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "A wheelchair ramp rises 0.6 m over a horizontal distance of 7.5 m. The rules say the ramp must make an angle of less than 5° with the ground.\nDoes this ramp meet the rules? Show your working. (3)",
+          "hints": [
+            "The 0.6 m is opposite the angle and the 7.5 m is next to it.",
+            "Use the inverse tan button to get the angle."
+          ],
+          "solution": "$\\tan x = \\dfrac{0.6}{7.5}$ [M1]\n$x = 4.57...^\\circ$ [A1]\nThis is less than 5°, so yes, it meets the rules [B1]"
         }
       ]
     },
@@ -2794,6 +3138,39 @@
           "subtopic": "Translations",
           "answer": "(1, 2)",
           "id": "gcse-f-2017jun-p1-q21a"
+        },
+        {
+          "id": "gcse-f-n26-17",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Triangle T has vertices at $(1, 1)$, $(4, 1)$ and $(1, 3)$.\n(a) T is translated by the vector $\\begin{pmatrix} -5 \\\\ 2 \\end{pmatrix}$. Write down the new position of the vertex $(4, 1)$. (1)\n(b) T is reflected in the $x$-axis. Write down the new position of the vertex $(1, 3)$. (1)\n(c) T is enlarged by scale factor 3, centre $(0, 0)$. Write down the new position of the vertex $(4, 1)$ and say how many times bigger the area is. (2)",
+          "hints": [
+            "The top number of a vector moves left or right, the bottom number up or down.",
+            "When you enlarge from $(0, 0)$, both coordinates are multiplied by the scale factor.",
+            "Area grows in two directions, so think about what happens to both the base and the height."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "(-1, 3)"
+            },
+            {
+              "label": "b",
+              "answer": "(1, -3)"
+            },
+            {
+              "label": "c, vertex",
+              "answer": "(12, 3)"
+            },
+            {
+              "label": "c, area",
+              "answers": [
+                "9",
+                "9 times"
+              ]
+            }
+          ],
+          "solution": "(a) $(4 - 5, 1 + 2) = (-1, 3)$ [B1]\n(b) $(1, -3)$ [B1]\n(c) $(12, 3)$ [B1]\nBase and height are both 3 times as long, so the area is $3 \\times 3 = 9$ times bigger [B1]"
         }
       ]
     },
@@ -3077,6 +3454,62 @@
               "steps": "1 cm on the map is 50 000 cm $= 0.5$ km\n9 cm is $9 \\times 0.5 = 4.5$ km"
             }
           ]
+        },
+        {
+          "id": "gcse-f-n26-18",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "On a map with scale 1 : 25 000, two campsites are 8.4 cm apart.\n(a) Work out the real distance between them in kilometres. (2)\n(b) The bearing of campsite B from campsite A is 065°. Work out the bearing of A from B. (1)",
+          "hints": [
+            "Multiply by 25 000 to get the real distance in cm, then change to km.",
+            "The way back is in the opposite direction, which is a half turn."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "2.1 km",
+                "2.1"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "245°",
+                "245"
+              ]
+            }
+          ],
+          "solution": "(a) $8.4 \\times 25\\,000 = 210\\,000$ cm [M1]\n$= 2100$ m $= 2.1$ km [A1]\n(b) $65 + 180 = 245$, so 245° [B1]"
+        },
+        {
+          "id": "gcse-f-n26-19",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A boat sails 12 km due north from a harbour, H, to a buoy, B. It then sails 12 km due east to an island, I.\n(a) Write down the bearing of the island from the harbour. (2)\n(b) Work out the direct distance from the harbour to the island, to 1 decimal place. (2)",
+          "hints": [
+            "Sketch the journey. What kind of triangle do H, B and I make?",
+            "Bearings are measured clockwise from north and always have three figures."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "045°",
+                "045",
+                "45"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "17.0 km",
+                "17.0"
+              ],
+              "tolerance": 0.05
+            }
+          ],
+          "solution": "(a) HBI is a right-angled isosceles triangle, so the angle at H is 45° [M1]\nBearing 045° [A1]\n(b) $\\sqrt{12^2 + 12^2}$ [M1]\n$= 17.0$ km [A1]"
         }
       ]
     },
@@ -3270,6 +3703,33 @@
             "alt": "A two-stage probability tree."
           },
           "id": "gcse-f-2017jun-p2-q12a"
+        },
+        {
+          "id": "gcse-f-n26-20",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A box holds 3 mint chocolates and 7 caramel chocolates. Kai takes one at random and puts it back if it isn't mint. If it is mint, he eats it. Then he takes another one at random.\n(a) Work out the probability that both chocolates are mint. (2)\n(b) Work out the probability that both are caramel. (2)",
+          "hints": [
+            "What happens to the number of chocolates in the box if the first one is mint? What if it is caramel?",
+            "Multiply along the branches of the tree."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "1/15",
+                "6/90"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "49/100",
+                "0.49"
+              ]
+            }
+          ],
+          "solution": "(a) First mint $\\dfrac{3}{10}$, then 2 mints are left out of 9: $\\dfrac{3}{10} \\times \\dfrac{2}{9}$ [M1]\n$= \\dfrac{6}{90} = \\dfrac{1}{15}$ [A1]\n(b) The caramel goes back, so there are still 7 out of 10: $\\dfrac{7}{10} \\times \\dfrac{7}{10}$ [M1]\n$= \\dfrac{49}{100}$ [A1]"
         }
       ]
     },
@@ -3310,6 +3770,31 @@
             "alt": "Two overlapping sets A and B inside a universal set."
           },
           "id": "gcse-f-2017jun-p1-q06a"
+        },
+        {
+          "id": "gcse-f-n26-21",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "There are 30 students in a class. 17 play a sport, 12 play an instrument and 6 do neither.\n(a) Work out how many do both. (2)\n(b) A student is chosen at random. Work out the probability that they play a sport but not an instrument. (2)",
+          "hints": [
+            "Take away the students who do neither. How many are inside the circles?",
+            "$17 + 12$ counts the students who do both twice."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "5"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "12/30",
+                "2/5",
+                "0.4"
+              ]
+            }
+          ],
+          "solution": "(a) $30 - 6 = 24$ students do at least one [M1]\n$17 + 12 - 24 = 5$ [A1]\n(b) $17 - 5 = 12$ play a sport only [M1]\n$\\dfrac{12}{30} = \\dfrac{2}{5}$ [A1]"
         }
       ]
     },
@@ -3343,6 +3828,40 @@
           "subtopic": "Mean",
           "answer": "10.2",
           "id": "gcse-f-2017nov-p1-q12a"
+        },
+        {
+          "id": "gcse-f-n26-22",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Five whole numbers have a mode of 4, a median of 6, a mean of 7 and a range of 8.\nFind the five numbers. (4)",
+          "hints": [
+            "Write five boxes in order of size. The median goes in the middle.",
+            "The mode is 4, so there must be more 4s than anything else. Where can they go?",
+            "The mean tells you what all five add up to."
+          ],
+          "answer": "4, 4, 6, 9, 12",
+          "solution": "In order: the middle number is 6, and the two below it must both be 4 [B1]\nRange 8, so the largest is $4 + 8 = 12$ [B1]\nThe total is $5 \\times 7 = 35$ [M1]\n$35 - 4 - 4 - 6 - 12 = 9$, so the numbers are 4, 4, 6, 9, 12 [A1]"
+        },
+        {
+          "id": "gcse-f-n26-23",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "The mean height of 8 plants is 14.5 cm. When one more plant is measured, the mean becomes 15 cm.\nWork out the height of the ninth plant. (3)",
+          "hints": [
+            "You can't just look at the means. Use them to find the totals.",
+            "Total before = mean × number of plants."
+          ],
+          "answers": [
+            "19 cm",
+            "19"
+          ],
+          "solution": "Total before $= 8 \\times 14.5 = 116$ cm [M1]\nTotal after $= 9 \\times 15 = 135$ cm [M1]\n$135 - 116 = 19$ cm [A1]",
+          "alt": [
+            {
+              "title": "Thinking about how much extra is needed",
+              "steps": "All 9 plants must average 15 cm. The first 8 are each 0.5 cm short on average, which is $8 \\times 0.5 = 4$ cm in total.\nThe ninth plant must be 15 cm plus those 4 cm: 19 cm."
+            }
+          ]
         }
       ]
     },

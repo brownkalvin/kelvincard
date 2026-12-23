@@ -1472,6 +1472,35 @@
     "subtopic": "Ionic compounds",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 1 style · Atomic structure and the periodic table · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-group7",
+    "marks": 6,
+    "prompt": "The table shows some information about elements in Group 7.\nUse the table to describe the trend in boiling point, predict the state of bromine at 25 °C and explain the trend in reactivity down the group. (6)",
+    "hints": [
+     "Compare 25 °C with the melting and boiling points.",
+     "Group 7 atoms gain one electron. Think about how far away the outer shell is."
+    ],
+    "solution": "Boiling point increases down the group [B1]\nBromine is a liquid at 25 °C [B1]\n25 °C is between its melting point (−7 °C) and its boiling point (59 °C) [B1]\nReactivity decreases down the group [B1]\nAtoms get larger (more shells), so the outer shell is further from the nucleus (and more shielded) [B1]\nSo it is harder for the atom to attract and gain an electron [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Group 7 trends",
+    "tier": "Higher",
+    "table": "Element | Melting point / °C | Boiling point / °C\nFluorine | −220 | −188\nChlorine | −101 | −34\nBromine | −7 | 59\nIodine | 114 | 184"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-rocksalt",
+    "marks": 6,
+    "prompt": "Rock salt is a mixture of sand and salt (sodium chloride).\nDescribe how a student could obtain dry sand and pure, dry salt crystals from rock salt. Explain why each step works. (6)",
+    "hints": [
+     "One substance dissolves in water and the other does not.",
+     "Name the separation techniques you use."
+    ],
+    "solution": "Crush the rock salt, add water and stir (warm water speeds this up) [B1]\nThe salt dissolves but the sand does not [B1]\nFilter the mixture: the sand stays in the filter paper and the salt solution passes through [B1]\nRinse the sand with water and leave it to dry (or dry it in a warm oven) [B1]\nHeat the salt solution to evaporate some of the water [B1]\nLeave the solution to cool so that crystals form, then dry them [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Separating mixtures",
+    "tier": "Higher"
    }
   ]
  },
@@ -2885,6 +2914,35 @@
     "subtopic": "Metals",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 1 style · Bonding, structure, and the properties of matter · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-carbon",
+    "marks": 6,
+    "prompt": "Diamond and graphite are both made only of carbon atoms.\nExplain, in terms of structure and bonding, why diamond is very hard, why graphite is soft and slippery, and why graphite conducts electricity. (6)",
+    "hints": [
+     "How many covalent bonds does each carbon atom form in each substance?",
+     "Think about layers and about electrons that are free to move."
+    ],
+    "solution": "In diamond each carbon atom forms four covalent bonds [B1]\nThese strong bonds form a giant rigid structure, so diamond is very hard [B1]\nIn graphite each carbon atom forms three covalent bonds, making layers of hexagonal rings [B1]\nThere are no covalent bonds between the layers (only weak forces), so the layers slide over each other [B1]\nIn graphite one electron from each carbon atom is delocalised [B1]\nThe delocalised electrons can move through the structure, carrying charge [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Diamond and graphite",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-identify",
+    "marks": 6,
+    "prompt": "The table shows properties of three substances, A, B and C.\nIdentify the type of structure in each substance. Explain your choices using the data. (6)",
+    "hints": [
+     "Choose from ionic lattice, small molecules, giant covalent and metallic.",
+     "Melting point tells you about the strength of the forces. Conductivity tells you whether charged particles can move."
+    ],
+    "solution": "A is made of small molecules [B1]\nIt has a low melting point because the forces between molecules are weak (or it never conducts because molecules have no overall charge) [B1]\nB is an ionic compound (giant ionic lattice) [B1]\nIt conducts only when molten because the ions can then move, but are fixed in place in the solid [B1]\nC is a metal [B1]\nIt conducts when solid because it has delocalised electrons that can move [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Structure from properties",
+    "tier": "Higher",
+    "table": "Substance | Melting point / °C | Conducts when solid? | Conducts when molten?\nA | −78 | No | No\nB | 801 | No | Yes\nC | 1085 | Yes | Yes"
    }
   ]
  },
@@ -4361,6 +4419,35 @@
     "subtopic": "Conservation of mass",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 1 style · Quantitative chemistry · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-fert",
+    "marks": 6,
+    "prompt": "A farmer can use ammonium nitrate, NH₄NO₃, or urea, CO(NH₂)₂, as a source of nitrogen.\nCalculate the percentage by mass of nitrogen in each compound and state which provides more nitrogen per kilogram.\n(relative atomic masses: H = 1, C = 12, N = 14, O = 16) (6)",
+    "hints": [
+     "Work out the relative formula mass of each compound first.",
+     "Percentage by mass = (total Ar of nitrogen ÷ Mr) × 100. Each formula contains two nitrogen atoms."
+    ],
+    "solution": "Mr of NH₄NO₃ = 14 + 4 + 14 + 48 = 80 [B1]\nMass of nitrogen in each formula = 2 × 14 = 28 [B1]\n28 ÷ 80 × 100 = 35% [B1]\nMr of CO(NH₂)₂ = 12 + 16 + 2 × (14 + 2) = 60 [B1]\n28 ÷ 60 × 100 = 46.7% [B1]\nUrea provides more nitrogen per kilogram [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Percentage by mass",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-mgo",
+    "marks": 6,
+    "prompt": "A student heated magnesium ribbon in a crucible with a lid. The table shows the results.\n2Mg + O₂ → 2MgO\nCalculate the mass of magnesium used and the mass of oxygen that reacted. Explain the change in mass, and explain why the student lifted the lid from time to time but did not leave it off. (6)",
+    "hints": [
+     "Subtract the mass of the crucible first.",
+     "Where does the extra mass come from? What could escape as smoke?"
+    ],
+    "solution": "Mass of magnesium = 25.48 − 25.00 = 0.48 g [B1]\nMass of oxygen = 25.80 − 25.48 = 0.32 g [B1]\nThe mass increases because oxygen from the air combines with the magnesium [B1]\nNo atoms are made or destroyed, so the mass of magnesium oxide equals the mass of magnesium plus oxygen [B1]\nLifting the lid lets oxygen in so that all the magnesium reacts [B1]\nLeaving the lid off would let magnesium oxide smoke escape, making the final mass too low [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Mass changes in reactions",
+    "tier": "Higher",
+    "table": "Item | Mass / g\nCrucible and lid | 25.00\nCrucible, lid and magnesium | 25.48\nCrucible, lid and magnesium oxide | 25.80"
    }
   ]
  },
@@ -6934,6 +7021,38 @@
     "subtopic": "Exothermic",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 1 style · Energy changes · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-neutral",
+    "marks": 6,
+    "prompt": "Plan an investigation to find out how the volume of sodium hydroxide solution added to 25 cm³ of dilute hydrochloric acid affects the temperature of the mixture. (6)",
+    "hints": [
+     "Choose equipment that reduces energy transfer to the surroundings.",
+     "Say how you will measure each volume, and what you will do with the results."
+    ],
+    "solution": "Measure 25 cm³ of acid with a measuring cylinder (or pipette) into a polystyrene cup [B1]\nRecord the starting temperature of the acid with a thermometer [B1]\nAdd 5 cm³ of sodium hydroxide solution, stir, and record the highest temperature reached [B1]\nRepeat, adding 5 cm³ at a time up to about 40 cm³ [B1]\nUse a lid (or stand the cup in a beaker) to reduce energy transfer to the surroundings [B1]\nPlot temperature against volume added, or repeat the experiment and calculate means [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating temperature changes",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-profile",
+    "marks": 6,
+    "prompt": "The diagram shows the reaction profile for the burning of methane.\nExplain what the diagram shows about the reaction. In your answer, name the energy changes X and Y, and explain why methane does not burn until it is lit. (6)",
+    "hints": [
+     "Compare the energy of the products with the energy of the reactants.",
+     "What do particles need before they can react when they collide?"
+    ],
+    "solution": "The products have less energy than the reactants [B1]\nSo the reaction is exothermic (energy is transferred to the surroundings) [B1]\nX is the activation energy [B1]\nY is the overall energy change of the reaction [B1]\nActivation energy is the minimum energy particles need in order to react when they collide [B1]\nAt room temperature too few particles have this energy, and a flame or spark provides it [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Reaction profiles",
+    "tier": "Higher",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 380 250\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:475px\"><line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"215\" /><line x1=\"50\" y1=\"215\" x2=\"360\" y2=\"215\" /><line x1=\"60\" y1=\"100\" x2=\"120\" y2=\"100\" /><path d=\"M120 100 C150 100 160 35 195 35 C235 35 240 170 275 170\"/><line x1=\"275\" y1=\"170\" x2=\"345\" y2=\"170\" /><text x=\"90\" y=\"92\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">reactants</text><text x=\"312\" y=\"188\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">products</text><line x1=\"120\" y1=\"100\" x2=\"345\" y2=\"100\" stroke-dasharray=\"5 4\" stroke-width=\"1\"/><line x1=\"195\" y1=\"97\" x2=\"195\" y2=\"40\" stroke-width=\"1.5\"/><path d=\"M191 46 L195 38 L199 46 M191 91 L195 99 L199 91 M321 160 L325 168 L329 160 M321 110 L325 102 L329 110\" stroke-width=\"1.5\"/><line x1=\"325\" y1=\"103\" x2=\"325\" y2=\"167\" stroke-width=\"1.5\"/><text x=\"207\" y=\"74\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">X</text><text x=\"337\" y=\"139\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">Y</text><text x=\"205\" y=\"236\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Progress of reaction</text><text transform=\"translate(34 118) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Energy</text></svg>",
+     "alt": "Reaction profile. The products are lower than the reactants. X is the rise from reactants to the top of the curve and Y is the drop from reactants to products."
+    }
    }
   ]
  },
@@ -8280,6 +8399,38 @@
     "subtopic": "Collision theory",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 2 style · The rate and extent of chemical change · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-gasrate",
+    "marks": 6,
+    "prompt": "Plan an investigation to find out how the concentration of hydrochloric acid affects the rate of its reaction with magnesium. (6)",
+    "hints": [
+     "Hydrogen gas is produced. How could you measure it?",
+     "Include the variables you will control."
+    ],
+    "solution": "Measure a fixed volume of hydrochloric acid into a conical flask [B1]\nAdd a fixed length or mass of magnesium ribbon and quickly insert the bung [B1]\nCollect the hydrogen in a gas syringe (or an upturned measuring cylinder of water) [B1]\nRecord the volume of gas at regular times, e.g. every 10 seconds [B1]\nRepeat with different concentrations of acid [B1]\nControl a variable, e.g. temperature, volume of acid or mass of magnesium [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating rate of reaction",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-rategraph",
+    "marks": 6,
+    "prompt": "The graph shows the volume of carbon dioxide made when marble chips react with excess acid. In experiment 1 large chips were used. In experiment 2 the same mass of small chips was used. All other conditions were the same.\nCompare the two experiments and explain the differences and similarities using collision theory. (6)",
+    "hints": [
+     "Compare how steep the lines are, when they level off and their final heights.",
+     "Smaller chips have a larger surface area to volume ratio."
+    ],
+    "solution": "Experiment 2 is faster because its line is steeper at the start [B1]\nExperiment 2 finishes sooner: it levels off at about 60 s, compared with about 120 s [B1]\nSmall chips have a larger surface area (to volume ratio) [B1]\nSo there are more frequent collisions between acid particles and the marble [B1]\nBoth experiments produce the same final volume of gas, 80 cm³ [B1]\nBecause the same mass of marble reacted in both [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Interpreting rate graphs",
+    "tier": "Higher",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"78.5\" y1=\"16\" x2=\"78.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"99\" y1=\"16\" x2=\"99\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"99\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"119.5\" y1=\"16\" x2=\"119.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">40</text><line x1=\"160.5\" y1=\"16\" x2=\"160.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"181\" y1=\"16\" x2=\"181\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"181\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">60</text><line x1=\"201.5\" y1=\"16\" x2=\"201.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">80</text><line x1=\"242.5\" y1=\"16\" x2=\"242.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"263\" y1=\"16\" x2=\"263\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"263\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">100</text><line x1=\"283.5\" y1=\"16\" x2=\"283.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">120</text><line x1=\"324.5\" y1=\"16\" x2=\"324.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"345\" y1=\"16\" x2=\"345\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"345\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">140</text><line x1=\"365.5\" y1=\"16\" x2=\"365.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">160</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">80</text><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 62.1,227.9 66.2,214.4 70.3,201.6 74.4,189.4 78.5,177.9 82.6,167 86.7,156.8 90.8,147.1 94.9,138 99,129.5 103.1,121.6 107.2,114.3 111.3,107.5 115.4,101.2 119.5,95.5 123.6,90.2 127.7,85.5 131.8,81.3 135.9,77.5 140,74.1 144.1,71.3 148.2,68.8 152.3,66.7 156.4,65 160.5,63.7 164.6,62.6 168.7,61.9 172.8,61.5 176.9,61.3 181,61.2 185.1,61.2 189.2,61.2 193.3,61.2 197.4,61.2 201.5,61.2 205.6,61.2 209.7,61.2 213.8,61.2 217.9,61.2 222,61.2 226.1,61.2 230.2,61.2 234.3,61.2 238.4,61.2 242.5,61.2 246.6,61.2 250.7,61.2 254.8,61.2 258.9,61.2 263,61.2 267.1,61.2 271.2,61.2 275.3,61.2 279.4,61.2 283.5,61.2 287.6,61.2 291.7,61.2 295.8,61.2 299.9,61.2 304,61.2 308.1,61.2 312.2,61.2 316.3,61.2 320.4,61.2 324.5,61.2 328.6,61.2 332.7,61.2 336.8,61.2 340.9,61.2 345,61.2 349.1,61.2 353.2,61.2 357.3,61.2 361.4,61.2 365.5,61.2 369.6,61.2 373.7,61.2 377.8,61.2 381.9,61.2 386,61.2\" /><text x=\"127.7\" y=\"47.6\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2</text><polyline points=\"58,242 62.1,234.9 66.2,227.9 70.3,221.1 74.4,214.4 78.5,207.9 82.6,201.6 86.7,195.4 90.8,189.4 94.9,183.6 99,177.9 103.1,172.4 107.2,167 111.3,161.8 115.4,156.8 119.5,151.8 123.6,147.1 127.7,142.5 131.8,138 135.9,133.7 140,129.5 144.1,125.5 148.2,121.6 152.3,117.9 156.4,114.3 160.5,110.8 164.6,107.5 168.7,104.3 172.8,101.2 176.9,98.3 181,95.5 185.1,92.8 189.2,90.2 193.3,87.8 197.4,85.5 201.5,83.3 205.6,81.3 209.7,79.3 213.8,77.5 217.9,75.8 222,74.1 226.1,72.6 230.2,71.3 234.3,70 238.4,68.8 242.5,67.7 246.6,66.7 250.7,65.8 254.8,65 258.9,64.3 263,63.7 267.1,63.1 271.2,62.6 275.3,62.2 279.4,61.9 283.5,61.7 287.6,61.5 291.7,61.3 295.8,61.3 299.9,61.2 304,61.2 308.1,61.2 312.2,61.2 316.3,61.2 320.4,61.2 324.5,61.2 328.6,61.2 332.7,61.2 336.8,61.2 340.9,61.2 345,61.2 349.1,61.2 353.2,61.2 357.3,61.2 361.4,61.2 365.5,61.2 369.6,61.2 373.7,61.2 377.8,61.2 381.9,61.2 386,61.2\" stroke-dasharray=\"5 4\"/><text x=\"185.1\" y=\"110.9\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">1</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / s</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Volume of gas / cm³</text></svg>",
+     "alt": "Both curves level off at 80 cm³. Experiment 2 levels off at about 60 s and experiment 1 at about 120 s."
+    }
    }
   ]
  },
@@ -9487,6 +9638,35 @@
     "subtopic": "Cracking",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 2 style · Organic chemistry · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-fraction",
+    "marks": 6,
+    "prompt": "Explain how crude oil is separated into fractions in a fractionating column. (6)",
+    "hints": [
+     "Start with the heating of the crude oil.",
+     "The column is hotter at the bottom than at the top. Link boiling point to where a fraction is collected."
+    ],
+    "solution": "Crude oil is heated so that most of it evaporates [B1]\nThe vapours enter the column, which is hotter at the bottom and cooler at the top [B1]\nThe vapours rise and cool [B1]\nEach fraction condenses when it reaches a level cooler than its boiling point [B1]\nLarge molecules have high boiling points, so they condense near the bottom [B1]\nSmall molecules have low boiling points, so they condense near the top or leave as gases [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Fractional distillation",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-alkanes",
+    "marks": 6,
+    "prompt": "The table shows some properties of three alkanes.\nDescribe the trends shown in the table. Explain why some large alkanes are cracked, and describe the conditions used for cracking. (6)",
+    "hints": [
+     "Describe what happens to each property as the number of carbon atoms increases.",
+     "Cracking makes smaller molecules. Why are these more useful?"
+    ],
+    "solution": "As the number of carbon atoms increases, boiling point increases [B1]\nAs the number of carbon atoms increases, the alkane becomes less easy to ignite (less flammable) [B1]\nSmaller alkanes are more useful as fuels, so there is more demand for them than for large ones [B1]\nCracking breaks large alkanes into smaller alkanes and alkenes [B1]\nAlkenes are used to make polymers and other chemicals [B1]\nConditions: high temperature with a catalyst (or with steam) [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Properties and cracking of alkanes",
+    "tier": "Higher",
+    "table": "Alkane | Number of carbon atoms | Boiling point / °C | How easily it ignites\nPentane | 5 | 36 | Very easily\nDecane | 10 | 174 | Quite easily\nEicosane | 20 | 343 | With difficulty"
    }
   ]
  },
@@ -10662,6 +10842,34 @@
      "svg": "<svg viewBox=\"0 0 240 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M50 40 V200 H190 V40\"/><rect x=\"85\" y=\"15\" width=\"70\" height=\"165\"/><line x1=\"50\" y1=\"170\" x2=\"190\" y2=\"170\" stroke-width=\"1\"/><path d=\"M50 170 H190\" stroke-dasharray=\"2 2\"/><line x1=\"85\" y1=\"150\" x2=\"155\" y2=\"150\" stroke-dasharray=\"4 3\" stroke-width=\"1\"/><circle cx=\"120\" cy=\"150\" r=\"4\" fill=\"currentColor\"/><circle cx=\"120\" cy=\"100\" r=\"5\" fill=\"currentColor\"/><circle cx=\"120\" cy=\"70\" r=\"5\" fill=\"currentColor\"/><line x1=\"85\" y1=\"40\" x2=\"155\" y2=\"40\" stroke-dasharray=\"2 3\" stroke-width=\"1\"/><text x=\"160\" y=\"153\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">start line (pencil)</text><text x=\"160\" y=\"43\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">solvent front</text><text x=\"55\" y=\"192\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">solvent</text></svg>",
      "alt": "Paper chromatography: chromatography paper in a beaker of solvent, pencil start line above the solvent, separated spots."
     }
+   },
+   {
+    "id": "gcse-cc-aqa-lr-chroma",
+    "marks": 6,
+    "prompt": "Describe how a student could use paper chromatography to find out which of three known food colourings, A, B and C, are in an unknown colouring X. Include how to calculate an Rf value. (6)",
+    "hints": [
+     "Think about the start line: what is it drawn with, and where is the solvent level?",
+     "Rf compares two distances."
+    ],
+    "solution": "Draw a start line in pencil near the bottom of the chromatography paper [B1]\nPut small spots of A, B, C and X on the line [B1]\nStand the paper in a solvent (e.g. water) with the solvent level below the start line [B1]\nLet the solvent rise, then mark the solvent front and leave the paper to dry [B1]\nSpots in X at the same height (same Rf) as A, B or C show that colouring is in X [B1]\nRf = distance moved by the substance ÷ distance moved by the solvent [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Paper chromatography",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-gases",
+    "marks": 6,
+    "prompt": "Four unlabelled gas jars contain hydrogen, oxygen, carbon dioxide and chlorine.\nDescribe how a student could identify the gas in each jar. Include the results and one safety precaution. (6)",
+    "hints": [
+     "There is a different test for each gas.",
+     "One of the four gases is toxic."
+    ],
+    "solution": "Hydrogen burns with a squeaky pop when a burning splint is held at the open end [B1]\nOxygen relights a glowing splint [B1]\nCarbon dioxide is tested by shaking it with, or bubbling it through, limewater [B1]\nThe limewater turns cloudy (milky) [B1]\nChlorine bleaches damp litmus paper white [B1]\nA safety precaution, e.g. use a fume cupboard because chlorine is toxic, or wear eye protection [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Tests for gases",
+    "tier": "Higher"
    }
   ]
  },
@@ -11973,6 +12181,36 @@
     "subtopic": "Greenhouse effect",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 2 style · Chemistry of the atmosphere · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-early",
+    "marks": 6,
+    "prompt": "The table compares the Earth's early atmosphere with the atmosphere today.\nDescribe how the atmosphere has changed and explain how these changes happened. (6)",
+    "hints": [
+     "Look at carbon dioxide and oxygen separately.",
+     "Living things and the oceans both played a part."
+    ],
+    "solution": "The percentage of carbon dioxide has decreased (from about 95% to 0.04%) [B1]\nThe percentage of oxygen has increased (from almost none to about 20%) [B1]\nWater vapour condensed to form oceans, and carbon dioxide dissolved in them [B1]\nAlgae and plants used carbon dioxide in photosynthesis [B1]\nPhotosynthesis released oxygen [B1]\nCarbon became locked up in sedimentary rocks and fossil fuels [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "The early atmosphere",
+    "tier": "Higher",
+    "table": "Gas | Early atmosphere / % | Atmosphere today / %\nCarbon dioxide | 95 | 0.04\nNitrogen | 3 | 78\nOxygen | almost 0 | 21"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-greenhouse",
+    "marks": 6,
+    "prompt": "The table shows the mean concentration of carbon dioxide in the atmosphere at different times.\nExplain why the concentration has changed, how carbon dioxide helps to warm the Earth, and describe two possible effects of climate change. (6)",
+    "hints": [
+     "Give two human activities that affect carbon dioxide.",
+     "Think about the wavelength of radiation arriving from the Sun and leaving the Earth."
+    ],
+    "solution": "Burning more fossil fuels releases carbon dioxide [B1]\nDeforestation means less carbon dioxide is removed by photosynthesis [B1]\nShort wavelength radiation from the Sun passes through the atmosphere and warms the Earth's surface [B1]\nThe Earth gives out longer wavelength (infrared) radiation, which is absorbed by carbon dioxide so the atmosphere warms [B1]\nOne effect, e.g. sea level rise as ice melts, causing flooding [B1]\nA second effect, e.g. more extreme weather, or changes to food production or habitats [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Greenhouse gases and climate change",
+    "tier": "Higher",
+    "table": "Year | Carbon dioxide / parts per million\n1960 | 317\n1980 | 339\n2000 | 370\n2020 | 414"
    }
   ]
  },
@@ -13344,6 +13582,35 @@
     "subtopic": "Potable water",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Chemistry Paper 2 style · Using resources · family 1"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-potable",
+    "marks": 6,
+    "prompt": "Describe how potable water is produced from fresh water in the UK, and how it can be produced from sea water. Explain why sea water is not usually used in the UK. (6)",
+    "hints": [
+     "Fresh water needs solids and microbes removed.",
+     "Desalination removes dissolved salt. Think about its energy cost."
+    ],
+    "solution": "Choose a suitable source of fresh water, e.g. a river or reservoir [B1]\nPass the water through filter beds to remove solids [B1]\nSterilise it to kill microbes, using chlorine, ozone or ultraviolet light [B1]\nSea water is desalinated by distillation or reverse osmosis [B1]\nBoth desalination methods need a lot of energy, so they are expensive [B1]\nThe UK has enough fresh water from rain, so desalination is not usually needed [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Potable water",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cc-aqa-lr-lca",
+    "marks": 6,
+    "prompt": "The table shows part of a life cycle assessment for two types of shopping bag.\nEvaluate which bag has the smaller effect on the environment. Use the table and your own knowledge. (6)",
+    "hints": [
+     "Compare the figures for making each bag, then think about use and disposal.",
+     "Finish with a judgement. How many times each bag is reused may matter."
+    ],
+    "solution": "Making a plastic bag uses less energy than making a paper bag (1.5 MJ compared with 1.7 MJ) [B1]\nMaking a plastic bag uses much less water and produces less solid waste [B1]\nPlastic is made from crude oil, a finite resource, but paper comes from trees, which are renewable [B1]\nPaper biodegrades, but plastic stays in the environment for a very long time and can harm wildlife [B1]\nPlastic bags are stronger and can be reused more often than paper bags [B1]\nA justified conclusion, e.g. a plastic bag has less impact if it is reused many times and then recycled [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Life cycle assessment",
+    "tier": "Higher",
+    "table": "Per bag | Plastic | Paper\nRaw material | Crude oil | Wood\nEnergy used / MJ | 1.5 | 1.7\nSolid waste / g | 14 | 50\nFresh water used / dm³ | 0.6 | 4.0\nBiodegradable | No | Yes"
    }
   ]
  }

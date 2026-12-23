@@ -1910,6 +1910,26 @@
           "paper": "",
           "subtopic": "Further trigonometry",
           "inspiredBy": "Edexcel Further Maths option practice · half angle rewrite"
+        },
+        {
+          "id": "fm-n26-01",
+          "marks": 6,
+          "prompt": "(a) Using $t = \\tan\\dfrac{\\theta}{2}$, show that the equation $5\\sin\\theta + 2\\cos\\theta = 5$ can be written as $7t^2 - 10t + 3 = 0$. (3)\n(b) Hence solve $5\\sin\\theta + 2\\cos\\theta = 5$ for $0 < \\theta < 180^\\circ$, giving your answers to 1 decimal place. (3)",
+          "hints": [
+            "$\\sin\\theta = \\dfrac{2t}{1 + t^2}$ and $\\cos\\theta = \\dfrac{1 - t^2}{1 + t^2}$.",
+            "Each value of $t$ gives $\\frac{\\theta}{2}$, so remember to double."
+          ],
+          "solution": "(a) $\\dfrac{10t}{1 + t^2} + \\dfrac{2(1 - t^2)}{1 + t^2} = 5$ [M1]\n$10t + 2 - 2t^2 = 5 + 5t^2$ [M1]\n$7t^2 - 10t + 3 = 0$ [A1]\n(b) $(7t - 3)(t - 1) = 0$, so $t = \\frac{3}{7}$ or $t = 1$ [M1]\n$t = 1$: $\\theta = 90^\\circ$ [A1]\n$t = \\frac{3}{7}$: $\\frac{\\theta}{2} = 23.199^\\circ$, so $\\theta = 46.4^\\circ$ [A1]"
+        },
+        {
+          "id": "fm-n26-02",
+          "marks": 6,
+          "prompt": "Use the substitution $t = \\tan\\dfrac{x}{2}$ to show that $\\displaystyle\\int_0^{\\pi/2} \\dfrac{1}{2 + \\cos x}\\,dx = \\dfrac{\\pi}{3\\sqrt{3}}$. (6)",
+          "hints": [
+            "$dx = \\dfrac{2}{1 + t^2}\\,dt$. Change the limits too.",
+            "After simplifying you should have $\\dfrac{2}{3 + t^2}$, which is an arctan integral."
+          ],
+          "solution": "$dx = \\dfrac{2}{1 + t^2}\\,dt$ and $\\cos x = \\dfrac{1 - t^2}{1 + t^2}$ [B1]\nLimits: $x = 0 \\to t = 0$ and $x = \\frac{\\pi}{2} \\to t = 1$ [B1]\n$\\displaystyle\\int_0^1 \\dfrac{1}{2 + \\frac{1 - t^2}{1 + t^2}} \\times \\dfrac{2}{1 + t^2}\\,dt = \\int_0^1 \\dfrac{2}{3 + t^2}\\,dt$ [M1 A1]\n$= \\left[\\dfrac{2}{\\sqrt{3}}\\arctan\\dfrac{t}{\\sqrt{3}}\\right]_0^1$ [M1]\n$= \\dfrac{2}{\\sqrt{3}} \\times \\dfrac{\\pi}{6} = \\dfrac{\\pi}{3\\sqrt{3}}$ [A1]"
         }
       ]
     },
@@ -1929,6 +1949,32 @@
           "paper": "",
           "subtopic": "Further calculus",
           "inspiredBy": "Edexcel Further Maths option practice · moving point arc"
+        },
+        {
+          "id": "fm-n26-03",
+          "marks": 6,
+          "prompt": "Use l'Hospital's rule to find $\\displaystyle\\lim_{x \\to 0} \\dfrac{e^{2x} - 1 - 2x}{1 - \\cos 3x}$. (6)",
+          "hints": [
+            "Check first that both the top and bottom tend to 0.",
+            "If you still get $\\frac{0}{0}$ after differentiating once, use the rule again."
+          ],
+          "solution": "At $x = 0$ the top is $1 - 1 - 0 = 0$ and the bottom is $1 - 1 = 0$, so the rule applies. [B1]\n$\\displaystyle\\lim_{x \\to 0} \\dfrac{2e^{2x} - 2}{3\\sin 3x}$ [M1 A1]\nThis is still $\\frac{0}{0}$, so differentiate again: $\\displaystyle\\lim_{x \\to 0} \\dfrac{4e^{2x}}{9\\cos 3x}$ [M1 A1]\n$= \\dfrac{4}{9}$ [A1]",
+          "alt": [
+            {
+              "title": "Using Maclaurin series",
+              "steps": "$e^{2x} - 1 - 2x = 2x^2 + \\ldots$ and $1 - \\cos 3x = \\frac{9}{2}x^2 + \\ldots$\nThe limit is $2 \\div \\frac{9}{2} = \\frac{4}{9}$."
+            }
+          ]
+        },
+        {
+          "id": "fm-n26-04",
+          "marks": 7,
+          "prompt": "(a) Use Leibnitz's theorem to show that, for $y = x^2e^{3x}$, $\\dfrac{d^ny}{dx^n} = 3^{n-2}e^{3x}\\left(9x^2 + 6nx + n(n - 1)\\right)$ for $n \\geq 2$. (5)\n(b) Hence find the value of $\\dfrac{d^{10}y}{dx^{10}}$ when $x = 0$. (2)",
+          "hints": [
+            "Take $u = x^2$ and $v = e^{3x}$. Only the first three terms of the expansion are not zero.",
+            "Take out the smallest power of 3 as a factor."
+          ],
+          "solution": "(a) $u = x^2$ has derivatives $2x$, $2$, then $0$; $v = e^{3x}$ has $k$th derivative $3^ke^{3x}$ [B1]\n$\\dfrac{d^ny}{dx^n} = x^2 \\cdot 3^ne^{3x} + n \\cdot 2x \\cdot 3^{n-1}e^{3x} + \\dfrac{n(n - 1)}{2} \\cdot 2 \\cdot 3^{n-2}e^{3x}$ [M1 A1 A1]\n$= 3^{n-2}e^{3x}\\left(9x^2 + 6nx + n(n - 1)\\right)$ [A1]\n(b) $3^8 \\times 10 \\times 9$ [M1]\n$= 590\\,490$ [A1]"
         }
       ]
     },
@@ -1948,6 +1994,26 @@
           "paper": "",
           "subtopic": "Further differential equations",
           "inspiredBy": "Edexcel Further Maths option practice · separable via square"
+        },
+        {
+          "id": "fm-n26-05",
+          "marks": 7,
+          "prompt": "$\\dfrac{d^2y}{dx^2} + x\\dfrac{dy}{dx} - 2y = 0$, with $y = 1$ and $\\dfrac{dy}{dx} = 3$ when $x = 0$.\n(a) Show that $\\dfrac{d^3y}{dx^3} = \\dfrac{dy}{dx} - x\\dfrac{d^2y}{dx^2}$. (2)\n(b) Find the series solution for $y$ in ascending powers of $x$, up to and including the term in $x^3$. (4)\n(c) Use your series to estimate $y$ when $x = 0.1$, to 4 decimal places. (1)",
+          "hints": [
+            "Differentiate the whole equation, using the product rule on $x\\dfrac{dy}{dx}$.",
+            "Work out $y''$ and then $y'''$ at $x = 0$, then use the Maclaurin series."
+          ],
+          "solution": "(a) $y''' + y' + xy'' - 2y' = 0$ [M1]\n$y''' = y' - xy''$ [A1]\n(b) At $x = 0$: $y'' = 2y - 0 = 2$ [B1]\n$y''' = 3 - 0 = 3$ [B1]\n$y = 1 + 3x + \\dfrac{2}{2!}x^2 + \\dfrac{3}{3!}x^3 + \\ldots$ [M1]\n$y = 1 + 3x + x^2 + \\dfrac{1}{2}x^3 + \\ldots$ [A1]\n(c) $1 + 0.3 + 0.01 + 0.0005 = 1.3105$ [B1]"
+        },
+        {
+          "id": "fm-n26-06",
+          "marks": 8,
+          "prompt": "(a) Show that the substitution $y = vx$ transforms $x\\dfrac{dy}{dx} = y + \\dfrac{x^2}{y}$, $x > 0$, $y > 0$, into $xv\\dfrac{dv}{dx} = 1$. (3)\n(b) Hence find $y$ in terms of $x$, given that $y = 3$ when $x = 1$. (5)",
+          "hints": [
+            "$y = vx$ means $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$.",
+            "Solve for $v$ first, then put $v = \\dfrac{y}{x}$ back in."
+          ],
+          "solution": "(a) $\\dfrac{dy}{dx} = v + x\\dfrac{dv}{dx}$ [B1]\n$x\\left(v + x\\dfrac{dv}{dx}\\right) = vx + \\dfrac{x^2}{vx}$ [M1]\n$x^2\\dfrac{dv}{dx} = \\dfrac{x}{v}$, so $xv\\dfrac{dv}{dx} = 1$ [A1]\n(b) $\\displaystyle\\int v\\,dv = \\int \\dfrac{1}{x}\\,dx$ [M1]\n$\\frac{1}{2}v^2 = \\ln x + c$ [A1]\n$x = 1$, $v = 3$: $c = \\frac{9}{2}$ [M1]\n$\\dfrac{y^2}{x^2} = 2\\ln x + 9$ [M1]\n$y = x\\sqrt{2\\ln x + 9}$ [A1]"
         }
       ]
     },
@@ -1990,6 +2056,26 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 490 250\" width=\"490\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"16\" y1=\"123\" x2=\"475\" y2=\"123\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"245\" y1=\"232\" x2=\"245\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\" /><path d=\"M469 119l6 4 -6 4 M241 18l4 -6 4 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"462\" y=\"115\" >x</text><text x=\"254\" y=\"23\" >y</text><ellipse cx=\"245\" cy=\"123\" rx=\"150\" ry=\"90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"335\" cy=\"51\" r=\"3\" /><text x=\"343\" y=\"43\" >P (3, 12/5)</text><text x=\"79\" y=\"141\" text-anchor=\"middle\">−5</text><text x=\"412\" y=\"141\" text-anchor=\"middle\">5</text><text x=\"229\" y=\"28\" >3</text><text x=\"220\" y=\"229\" >−3</text></g></svg>",
             "alt": "Ellipse centred at the origin with horizontal and vertical semi-axes of lengths 5 and 3. P is marked on the ellipse in the first quadrant at (3, 12/5)."
           }
+        },
+        {
+          "id": "fm-n26-07",
+          "marks": 8,
+          "prompt": "The point $P\\left(ct, \\dfrac{c}{t}\\right)$, $t > 0$, lies on the rectangular hyperbola $xy = c^2$.\n(a) Show that the tangent at $P$ has equation $x + t^2y = 2ct$. (4)\n(b) The tangent meets the axes at $A$ and $B$. Show that $P$ is the midpoint of $AB$. (2)\n(c) Show that the area of triangle $OAB$ is the same for every position of $P$. (2)",
+          "hints": [
+            "Find the gradient from $y = c^2x^{-1}$ or from the parametric form.",
+            "For (b) and (c), start with the coordinates of $A$ and $B$."
+          ],
+          "solution": "(a) $\\dfrac{dy}{dx} = \\dfrac{-c/t^2}{c} = -\\dfrac{1}{t^2}$ [M1 A1]\n$y - \\dfrac{c}{t} = -\\dfrac{1}{t^2}(x - ct)$ [M1]\n$t^2y - ct = -x + ct$, so $x + t^2y = 2ct$ [A1]\n(b) $A(2ct, 0)$ and $B\\left(0, \\dfrac{2c}{t}\\right)$ [M1]\nThe midpoint is $\\left(ct, \\dfrac{c}{t}\\right) = P$ [A1]\n(c) Area $= \\dfrac{1}{2} \\times 2ct \\times \\dfrac{2c}{t}$ [M1]\n$= 2c^2$, which doesn't depend on $t$ [A1]"
+        },
+        {
+          "id": "fm-n26-08",
+          "marks": 7,
+          "prompt": "An ellipse has equation $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$.\n(a) Find its eccentricity, the coordinates of its foci $S$ and $S'$, and the equations of its directrices. (4)\n(b) $P$ is any point on the ellipse. Use the focus–directrix property to show that $PS + PS' = 10$. (3)",
+          "hints": [
+            "$b^2 = a^2(1 - e^2)$, the foci are $(\\pm ae, 0)$ and the directrices are $x = \\pm\\dfrac{a}{e}$.",
+            "$PS = e \\times (\\text{distance from } P \\text{ to the nearer directrix})$. Add the two distances."
+          ],
+          "solution": "(a) $9 = 25(1 - e^2)$ [M1]\n$e = \\frac{4}{5}$ [A1]\nFoci $(\\pm 4, 0)$ [B1]\nDirectrices $x = \\pm\\dfrac{25}{4}$ [B1]\n(b) $PS = e\\,PM$ and $PS' = e\\,PM'$, where $M$ and $M'$ are the feet of the perpendiculars to the directrices [M1]\n$PS + PS' = e(PM + PM') = e \\times MM'$, and $MM'$ is the distance between the directrices [M1]\n$= \\frac{4}{5} \\times \\frac{25}{2} = 10$ [A1]"
         }
       ]
     },
@@ -2009,6 +2095,17 @@
           "paper": "",
           "subtopic": "Further vectors",
           "inspiredBy": "Edexcel Further Maths option practice · intersection two planes"
+        },
+        {
+          "id": "fm-n26-09",
+          "marks": 8,
+          "prompt": "The points $A(1, 0, 2)$, $B(3, 1, 1)$, $C(2, 4, 3)$ and $D(0, 2, 7)$ are the vertices of a tetrahedron.\n(a) Find $\\overrightarrow{AB} \\times \\overrightarrow{AC}$. (3)\n(b) Find the area of triangle $ABC$, giving an exact answer. (2)\n(c) Find the volume of the tetrahedron. (3)",
+          "hints": [
+            "Find $\\overrightarrow{AB}$, $\\overrightarrow{AC}$ and $\\overrightarrow{AD}$ first.",
+            "Area of a triangle is half the magnitude of the vector product.",
+            "Volume of a tetrahedron is $\\frac{1}{6}\\left|\\overrightarrow{AD} \\cdot (\\overrightarrow{AB} \\times \\overrightarrow{AC})\\right|$."
+          ],
+          "solution": "(a) $\\overrightarrow{AB} = \\begin{pmatrix} 2 \\\\ 1 \\\\ -1 \\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix} 1 \\\\ 4 \\\\ 1 \\end{pmatrix}$ [B1]\n$\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix} 1 \\times 1 - (-1) \\times 4 \\\\ (-1) \\times 1 - 2 \\times 1 \\\\ 2 \\times 4 - 1 \\times 1 \\end{pmatrix}$ [M1]\n$= \\begin{pmatrix} 5 \\\\ -3 \\\\ 7 \\end{pmatrix}$ [A1]\n(b) $\\frac{1}{2}\\sqrt{25 + 9 + 49}$ [M1]\n$= \\dfrac{\\sqrt{83}}{2}$ [A1]\n(c) $\\overrightarrow{AD} = \\begin{pmatrix} -1 \\\\ 2 \\\\ 5 \\end{pmatrix}$ [B1]\n$\\frac{1}{6}\\left|(-1)(5) + (2)(-3) + (5)(7)\\right|$ [M1]\n$= \\frac{24}{6} = 4$ [A1]"
         }
       ]
     },
@@ -2028,6 +2125,27 @@
           "paper": "",
           "subtopic": "Inequalities",
           "inspiredBy": "Edexcel Further Maths option practice · sign chart rational"
+        },
+        {
+          "id": "fm-n26-10",
+          "marks": 6,
+          "prompt": "Use algebra to find the set of values of $x$ for which $\\dfrac{x}{x - 3} > \\dfrac{4}{x + 2}$. (6)",
+          "hints": [
+            "You can't multiply by $(x - 3)$ because it might be negative. Multiply by $(x - 3)^2(x + 2)^2$ or collect everything on one side.",
+            "Check whether the quadratic that appears has any real roots."
+          ],
+          "solution": "$\\dfrac{x(x + 2) - 4(x - 3)}{(x - 3)(x + 2)} > 0$ [M1]\n$\\dfrac{x^2 - 2x + 12}{(x - 3)(x + 2)} > 0$ [A1]\n$x^2 - 2x + 12 = (x - 1)^2 + 11$, which is always positive [M1 A1]\nSo $(x - 3)(x + 2) > 0$ [M1]\n$x < -2$ or $x > 3$ [A1]"
+        },
+        {
+          "id": "fm-n26-11",
+          "marks": 7,
+          "prompt": "(a) On the same axes, sketch $y = |x^2 - 4|$ and $y = 3x$, for $x \\geq 0$. (2)\n(b) Find the set of values of $x$ for which $|x^2 - 4| > 3x$. (5)",
+          "hints": [
+            "The modulus reflects the part of $y = x^2 - 4$ that is below the $x$-axis.",
+            "Solve $x^2 - 4 = 3x$ and $4 - x^2 = 3x$ separately, then use the sketch to choose the right roots.",
+            "Don't forget negative values of $x$ in (b). What is the sign of $3x$ there?"
+          ],
+          "solution": "(a) $y = |x^2 - 4|$: starts at $(0, 4)$, comes down to touch the axis at $(2, 0)$, then rises [B1]\n$y = 3x$: straight line through the origin, crossing the curve twice [B1]\n(b) $x^2 - 3x - 4 = 0$ gives $x = 4$ (or $x = -1$, which is rejected) [M1 A1]\n$x^2 + 3x - 4 = 0$ gives $x = 1$ (or $x = -4$, which is rejected) [M1 A1]\nFor $x < 0$ the line is negative and the modulus is not, so the inequality holds. $x < 1$ or $x > 4$ [A1]"
         }
       ]
     },
@@ -2060,6 +2178,26 @@
           "paper": "",
           "subtopic": "Numerical methods",
           "inspiredBy": "Edexcel Further Maths option practice · newton log equation"
+        },
+        {
+          "id": "fm-n26-12",
+          "marks": 6,
+          "prompt": "$\\dfrac{dy}{dx} = x + y^2$, with $y = 1$ when $x = 0$.\n(a) Use Euler's method, $\\left(\\dfrac{dy}{dx}\\right)_0 \\approx \\dfrac{y_1 - y_0}{h}$, with $h = 0.1$ to estimate $y$ at $x = 0.1$ and $x = 0.2$. (4)\n(b) By thinking about the shape of the solution curve, explain whether your estimates are too small or too large. (2)",
+          "hints": [
+            "$y_{n+1} = y_n + h(x_n + y_n^2)$.",
+            "Is the gradient getting bigger or smaller as $x$ increases? Euler's method uses the gradient at the start of each step."
+          ],
+          "solution": "(a) $y_1 = 1 + 0.1(0 + 1^2)$ [M1]\n$= 1.1$ [A1]\n$y_2 = 1.1 + 0.1(0.1 + 1.1^2)$ [M1]\n$= 1.231$ [A1]\n(b) $x$ and $y$ are both increasing, so the gradient $x + y^2$ keeps increasing and the curve bends upwards. [M1]\nEach step uses the gradient at the start, which is too low, so the estimates are too small. [A1]"
+        },
+        {
+          "id": "fm-n26-13",
+          "marks": 5,
+          "prompt": "Use Simpson's rule with 4 intervals to estimate $\\displaystyle\\int_0^2 e^{-x^2}\\,dx$, giving your answer to 4 decimal places. (5)",
+          "hints": [
+            "Four intervals means $h = 0.5$ and five ordinates.",
+            "$\\frac{h}{3}\\big(\\text{ends} + 4(\\text{odd}) + 2(\\text{even})\\big)$"
+          ],
+          "solution": "$h = 0.5$ [B1]\nOrdinates: 1, 0.77880, 0.36788, 0.10540, 0.01832 [M1 A1]\n$\\dfrac{0.5}{3}\\big(1 + 0.01832 + 4(0.77880 + 0.10540) + 2(0.36788)\\big)$ [M1]\n$= 0.8818$ [A1]"
         }
       ]
     },
@@ -2079,6 +2217,27 @@
           "paper": "",
           "subtopic": "Number theory",
           "inspiredBy": "Edexcel Further Maths option practice · consecutive sum parity"
+        },
+        {
+          "id": "fm-n26-14",
+          "marks": 7,
+          "prompt": "(a) Use the Euclidean algorithm to find the highest common factor of 154 and 69. (2)\n(b) Hence find integers $x$ and $y$ such that $154x + 69y = 1$. (3)\n(c) Solve $69n \\equiv 5 \\pmod{154}$, giving the smallest positive value of $n$. (2)",
+          "hints": [
+            "Keep dividing: $154 = 2 \\times 69 + \\ldots$, then divide 69 by the remainder, and so on.",
+            "For (b), start from the line with remainder 1 and substitute backwards.",
+            "Your answer to (b) tells you the multiplicative inverse of 69."
+          ],
+          "solution": "(a) $154 = 2 \\times 69 + 16$, $69 = 4 \\times 16 + 5$, $16 = 3 \\times 5 + 1$ [M1]\nHighest common factor 1 [A1]\n(b) $1 = 16 - 3 \\times 5 = 16 - 3(69 - 4 \\times 16)$ [M1]\n$= 13 \\times 16 - 3 \\times 69 = 13(154 - 2 \\times 69) - 3 \\times 69$ [M1]\n$= 13 \\times 154 - 29 \\times 69$, so $x = 13$, $y = -29$ [A1]\n(c) $-29$ is the inverse of 69, so $n \\equiv 5 \\times (-29) = -145 \\pmod{154}$ [M1]\n$n = 9$ [A1]"
+        },
+        {
+          "id": "fm-n26-15",
+          "marks": 6,
+          "prompt": "(a) Use Fermat's little theorem to find the remainder when $5^{100}$ is divided by 13. (3)\n(b) Prove that a number is divisible by 11 if and only if the alternating sum of its digits (units − tens + hundreds − …) is divisible by 11. (3)",
+          "hints": [
+            "13 is prime and doesn't divide 5, so $5^{12} \\equiv 1 \\pmod{13}$. How many twelves are in 100?",
+            "$10 \\equiv -1 \\pmod{11}$. What does that make the powers of 10?"
+          ],
+          "solution": "(a) $5^{12} \\equiv 1 \\pmod{13}$ [B1]\n$5^{100} = (5^{12})^8 \\times 5^4 \\equiv 5^4$ [M1]\n$5^2 = 25 \\equiv -1$, so $5^4 \\equiv 1$: the remainder is 1 [A1]\n(b) Write $N = a_0 + 10a_1 + 10^2a_2 + \\ldots$ with digits $a_i$ [M1]\n$10 \\equiv -1 \\pmod{11}$, so $10^k \\equiv (-1)^k$ [M1]\n$N \\equiv a_0 - a_1 + a_2 - \\ldots \\pmod{11}$, so $N \\equiv 0$ exactly when the alternating sum $\\equiv 0$ [A1]"
         }
       ]
     },
@@ -2098,6 +2257,17 @@
           "paper": "",
           "subtopic": "Groups",
           "inspiredBy": "Edexcel Further Maths option practice · rectangle symmetry group"
+        },
+        {
+          "id": "fm-n26-16",
+          "marks": 8,
+          "prompt": "The set $G = \\{1, 2, 4, 5, 7, 8\\}$ forms a group under multiplication modulo 9.\n(a) Find the inverse of 2 and the inverse of 4. (2)\n(b) Show that 2 generates $G$, and state what this tells you about the type of group. (3)\n(c) Write down the subgroup of order 3. (1)\n(d) Explain why $G$ has no subgroup of order 4. (2)",
+          "hints": [
+            "The inverse of $a$ is the element that multiplies with it to give 1 modulo 9.",
+            "Work out the powers of 2, reducing modulo 9 each time.",
+            "Lagrange's theorem links the order of a subgroup to the order of the group."
+          ],
+          "solution": "(a) $2 \\times 5 = 10 \\equiv 1$, so the inverse of 2 is 5 [B1]\n$4 \\times 7 = 28 \\equiv 1$, so the inverse of 4 is 7 [B1]\n(b) Powers of 2: $2, 4, 8, 7, 5, 1$ [M1]\nEvery element appears, so 2 generates $G$ [A1]\n$G$ is cyclic [B1]\n(c) $\\{1, 4, 7\\}$ [B1]\n(d) By Lagrange's theorem the order of a subgroup divides the order of the group. [M1]\n4 does not divide 6, so there is no such subgroup. [A1]"
         }
       ]
     },
@@ -2117,6 +2287,16 @@
           "paper": "",
           "subtopic": "Further complex numbers",
           "inspiredBy": "Edexcel Further Maths option practice · angle doubling preimages"
+        },
+        {
+          "id": "fm-n26-17",
+          "marks": 8,
+          "prompt": "A transformation from the $z$-plane to the $w$-plane is given by $w = \\dfrac{z + 2}{z - i}$, $z \\neq i$.\nThe circle $|z| = 1$ in the $z$-plane is mapped onto a line in the $w$-plane.\n(a) Show that $z = \\dfrac{iw + 2}{w - 1}$. (2)\n(b) Hence find a Cartesian equation of the line, writing $w = u + iv$. (6)",
+          "hints": [
+            "Multiply out and gather the $z$ terms to rearrange.",
+            "$|z| = 1$ becomes $|iw + 2| = |w - 1|$. Then put $w = u + iv$ and square both sides."
+          ],
+          "solution": "(a) $w(z - i) = z + 2$ [M1]\n$z(w - 1) = iw + 2$, so $z = \\dfrac{iw + 2}{w - 1}$ [A1]\n(b) $|z| = 1$ gives $|iw + 2| = |w - 1|$ [M1]\n$iw + 2 = (2 - v) + iu$ [B1]\n$(2 - v)^2 + u^2 = (u - 1)^2 + v^2$ [M1 A1]\n$4 - 4v = -2u + 1$ [M1]\n$2u - 4v + 3 = 0$ [A1]"
         }
       ]
     },
@@ -2136,6 +2316,26 @@
           "paper": "",
           "subtopic": "Recurrence relations",
           "inspiredBy": "Edexcel Further Maths option practice · two root recurrence"
+        },
+        {
+          "id": "fm-n26-18",
+          "marks": 7,
+          "prompt": "A sequence satisfies $u_{n+2} = 5u_{n+1} - 6u_n$, with $u_0 = 1$ and $u_1 = 4$.\n(a) Find $u_n$ in terms of $n$. (5)\n(b) Show that $\\dfrac{u_{n+1}}{u_n} \\to 3$ as $n \\to \\infty$. (2)",
+          "hints": [
+            "Solve the auxiliary equation $\\lambda^2 - 5\\lambda + 6 = 0$.",
+            "For (b), divide the top and bottom by the largest power, $3^n$."
+          ],
+          "solution": "(a) $\\lambda^2 - 5\\lambda + 6 = 0$, so $\\lambda = 2$ or $3$ [M1 A1]\n$u_n = A \\times 2^n + B \\times 3^n$ [M1]\n$A + B = 1$ and $2A + 3B = 4$ [M1]\n$B = 2$, $A = -1$: $u_n = 2 \\times 3^n - 2^n$ [A1]\n(b) $\\dfrac{2 \\times 3^{n+1} - 2^{n+1}}{2 \\times 3^n - 2^n} = \\dfrac{6 - 2\\left(\\frac{2}{3}\\right)^n}{2 - \\left(\\frac{2}{3}\\right)^n}$ [M1]\n$\\left(\\frac{2}{3}\\right)^n \\to 0$, so the ratio tends to $\\frac{6}{2} = 3$ [A1]"
+        },
+        {
+          "id": "fm-n26-19",
+          "marks": 7,
+          "prompt": "A lake holds 800 fish. Each year the number of fish grows by 20%, and then 100 fish are caught. $F_n$ is the number of fish after $n$ years.\n(a) Write down a recurrence relation for $F_{n+1}$ in terms of $F_n$, and state $F_0$. (2)\n(b) Solve it to find $F_n$ in terms of $n$. (4)\n(c) The number caught each year is changed so that the population stays at 800. How many should be caught? (1)",
+          "hints": [
+            "\"Grows by 20%\" is a multiplier. The catch happens after the growth.",
+            "Look for a constant solution first: what value of $F$ would stay the same?"
+          ],
+          "solution": "(a) $F_{n+1} = 1.2F_n - 100$ [B1]\n$F_0 = 800$ [B1]\n(b) Constant solution: $k = 1.2k - 100$, so $k = 500$ [M1 A1]\n$F_n = A \\times 1.2^n + 500$, and $F_0 = 800$ gives $A = 300$ [M1]\n$F_n = 300 \\times 1.2^n + 500$ [A1]\n(c) 20% of 800 = 160 fish [B1]"
         }
       ]
     },
@@ -2155,6 +2355,27 @@
           "paper": "",
           "subtopic": "Further matrix algebra",
           "inspiredBy": "Edexcel Further Maths option practice · diagonalise two by two"
+        },
+        {
+          "id": "fm-n26-20",
+          "marks": 9,
+          "prompt": "$\\mathbf{M} = \\begin{pmatrix} 4 & 1 \\\\ 2 & 3 \\end{pmatrix}$\n(a) Find the eigenvalues of $\\mathbf{M}$ and an eigenvector for each. (5)\n(b) Write down a matrix $\\mathbf{P}$ and a diagonal matrix $\\mathbf{D}$ such that $\\mathbf{M} = \\mathbf{PDP}^{-1}$. (2)\n(c) Use the Cayley–Hamilton theorem to write $\\mathbf{M}^2$ in the form $a\\mathbf{M} + b\\mathbf{I}$. (2)",
+          "hints": [
+            "Eigenvalues satisfy $\\det(\\mathbf{M} - \\lambda\\mathbf{I}) = 0$.",
+            "The columns of $\\mathbf{P}$ are the eigenvectors, in the same order as the eigenvalues in $\\mathbf{D}$.",
+            "Cayley–Hamilton: $\\mathbf{M}$ satisfies its own characteristic equation."
+          ],
+          "solution": "(a) $(4 - \\lambda)(3 - \\lambda) - 2 = 0$ [M1]\n$\\lambda^2 - 7\\lambda + 10 = 0$, so $\\lambda = 2$ or $5$ [A1]\n$\\lambda = 2$: $2x + y = 0$, eigenvector $\\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}$ [M1 A1]\n$\\lambda = 5$: $-x + y = 0$, eigenvector $\\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$ [A1]\n(b) $\\mathbf{P} = \\begin{pmatrix} 1 & 1 \\\\ -2 & 1 \\end{pmatrix}$ [B1]\n$\\mathbf{D} = \\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}$ [B1]\n(c) $\\mathbf{M}^2 - 7\\mathbf{M} + 10\\mathbf{I} = \\mathbf{0}$ [M1]\n$\\mathbf{M}^2 = 7\\mathbf{M} - 10\\mathbf{I}$ [A1]"
+        },
+        {
+          "id": "fm-n26-21",
+          "marks": 6,
+          "prompt": "$\\mathbf{A} = \\begin{pmatrix} 2 & 0 & 1 \\\\ 0 & 3 & 0 \\\\ 1 & 0 & 2 \\end{pmatrix}$\n(a) Show that 3 is a repeated eigenvalue of $\\mathbf{A}$ and find the other eigenvalue. (4)\n(b) Find an eigenvector for the other eigenvalue. (2)",
+          "hints": [
+            "Expand the determinant along the middle row, where two entries are zero.",
+            "To find the eigenvector solve $(\\mathbf{A} - \\lambda\\mathbf{I})\\mathbf{x} = \\mathbf{0}$ with your value of $\\lambda$."
+          ],
+          "solution": "(a) $\\det(\\mathbf{A} - \\lambda\\mathbf{I}) = (3 - \\lambda)\\big((2 - \\lambda)^2 - 1\\big)$ [M1 A1]\n$= (3 - \\lambda)(1 - \\lambda)(3 - \\lambda)$ [M1]\n$\\lambda = 3$ (repeated) and $\\lambda = 1$ [A1]\n(b) $x + z = 0$ and $2y = 0$ [M1]\n$\\begin{pmatrix} 1 \\\\ 0 \\\\ -1 \\end{pmatrix}$ (or any multiple) [A1]"
         }
       ]
     },
@@ -2174,6 +2395,26 @@
           "paper": "",
           "subtopic": "Momentum and impulse",
           "inspiredBy": "Edexcel Further Maths option practice · impulse force function"
+        },
+        {
+          "id": "fm-n26-22",
+          "marks": 7,
+          "prompt": "A ball of mass 0.4 kg is moving with velocity $(5\\mathbf{i} - 2\\mathbf{j})$ m s⁻¹ when it is hit by a bat. The impulse on the ball is $(-4\\mathbf{i} + 2.4\\mathbf{j})$ N s.\n(a) Find the velocity of the ball just after it is hit. (3)\n(b) Find the angle through which the ball's direction of motion is turned. (3)\n(c) The ball and bat are in contact for 0.05 s. Find the magnitude of the average force on the ball. (1)",
+          "hints": [
+            "Impulse = change in momentum, $\\mathbf{I} = m\\mathbf{v} - m\\mathbf{u}$.",
+            "Sketch both velocities. The angle turned through is the angle between them."
+          ],
+          "solution": "(a) $-4\\mathbf{i} + 2.4\\mathbf{j} = 0.4(\\mathbf{v} - 5\\mathbf{i} + 2\\mathbf{j})$ [M1]\n$\\mathbf{v} = 5\\mathbf{i} - 2\\mathbf{j} - 10\\mathbf{i} + 6\\mathbf{j}$ [M1]\n$= (-5\\mathbf{i} + 4\\mathbf{j})$ m s⁻¹ [A1]\n(b) $\\cos\\theta = \\dfrac{(5)(-5) + (-2)(4)}{\\sqrt{29}\\sqrt{41}}$ [M1]\n$= -0.957...$ [A1]\n$\\theta = 163^\\circ$ [A1]\n(c) $\\dfrac{\\sqrt{4^2 + 2.4^2}}{0.05} = 93.3$ N [B1]"
+        },
+        {
+          "id": "fm-n26-23",
+          "marks": 6,
+          "prompt": "Two trucks run on a straight smooth track. Truck $A$ has mass 3000 kg and moves at 4 m s⁻¹. Truck $B$ has mass 2000 kg and moves towards $A$ at 1 m s⁻¹. They collide and lock together.\n(a) Find their speed after the collision and state the direction. (3)\n(b) Find the magnitude of the impulse on $B$. (2)\n(c) Without calculating it, state the impulse on $A$. (1)",
+          "hints": [
+            "Choose a positive direction. The two trucks have velocities with opposite signs.",
+            "Use only truck $B$'s change in momentum in (b), and watch the sign."
+          ],
+          "solution": "(a) $3000 \\times 4 + 2000 \\times (-1) = 5000v$ [M1 A1]\n$v = 2$ m s⁻¹, in the direction in which $A$ was moving [A1]\n(b) $2000(2 - (-1))$ [M1]\n$= 6000$ N s [A1]\n(c) 6000 N s in the opposite direction, because the forces are equal and opposite and act for the same time. [B1]"
         }
       ]
     },
@@ -2193,6 +2434,33 @@
           "paper": "",
           "subtopic": "Work, energy and power",
           "inspiredBy": "Edexcel Further Maths option practice · lift power model"
+        },
+        {
+          "id": "fm-n26-24",
+          "marks": 8,
+          "prompt": "A cyclist and bike have total mass 80 kg. The resistance to motion is a constant 25 N. The cyclist works at a constant rate of 300 W. Take $g = 9.8$ m s⁻².\n(a) Find the greatest speed they can reach on a level road. (2)\n(b) They ride up a hill inclined at $\\theta$ to the horizontal, where $\\sin\\theta = \\frac{1}{40}$. Find their acceleration at the moment when the speed is 5 m s⁻¹. (4)\n(c) Give one reason why a constant resistance is not realistic. (1)\n(d) Find the greatest speed they can keep up on the hill. (1)",
+          "hints": [
+            "Power = driving force × speed, so driving force $= \\dfrac{300}{v}$.",
+            "At the greatest speed there is no acceleration, so the forces balance.",
+            "On the hill, part of the weight acts down the slope."
+          ],
+          "solution": "(a) $\\dfrac{300}{v} = 25$ [M1]\n$v = 12$ m s⁻¹ [A1]\n(b) Driving force $= \\dfrac{300}{5} = 60$ N [B1]\n$60 - 25 - 80 \\times 9.8 \\times \\frac{1}{40} = 80a$ [M1 A1]\n$a = \\dfrac{15.4}{80} = 0.193$ m s⁻² (3 s.f.) [A1]\n(c) Air resistance gets bigger as the speed increases. [B1]\n(d) $\\dfrac{300}{25 + 19.6} = 6.73$ m s⁻¹ [B1]"
+        },
+        {
+          "id": "fm-n26-25",
+          "marks": 7,
+          "prompt": "A parcel of mass 6 kg slides down a rough ramp 5 m long, inclined at 30° to the horizontal. It starts from rest and reaches the bottom at 4 m s⁻¹. Take $g = 9.8$ m s⁻².\n(a) Find the work done against friction. (4)\n(b) Hence find the coefficient of friction between the parcel and the ramp. (3)",
+          "hints": [
+            "Compare the potential energy lost with the kinetic energy gained. The difference is the work done against friction.",
+            "Work done = friction × distance, and friction $= \\mu R$."
+          ],
+          "solution": "(a) Potential energy lost $= 6 \\times 9.8 \\times 5\\sin 30^\\circ = 147$ J [M1 A1]\nKinetic energy gained $= \\frac{1}{2} \\times 6 \\times 4^2 = 48$ J [B1]\nWork done against friction $= 99$ J [A1]\n(b) Friction $= \\dfrac{99}{5} = 19.8$ N [B1]\n$R = 6 \\times 9.8\\cos 30^\\circ = 50.9$ N, so $\\mu = \\dfrac{19.8}{50.9}$ [M1]\n$= 0.389$ [A1]",
+          "alt": [
+            {
+              "title": "Using Newton's second law",
+              "steps": "$4^2 = 2a \\times 5$ gives $a = 1.6$ m s⁻².\n$6 \\times 9.8\\sin 30^\\circ - F = 6 \\times 1.6$, so $F = 29.4 - 9.6 = 19.8$ N.\nThis gives the same work done, $19.8 \\times 5 = 99$ J, and the same $\\mu$."
+            }
+          ]
         }
       ]
     },
@@ -2232,6 +2500,16 @@
             "alt": "Before the collision, trolley A has mass 2 kg and moves to the right at 5 m/s. Trolley B has mass 3 kg and moves to the left at 1 m/s.",
             "caption": "Velocities before impact."
           }
+        },
+        {
+          "id": "fm-n26-27",
+          "marks": 8,
+          "prompt": "Two smooth spheres $A$ and $B$, of equal radius, have masses 2 kg and 3 kg. They move towards each other along the same straight line with speeds 6 m s⁻¹ and 1 m s⁻¹. The coefficient of restitution is $\\frac{3}{7}$.\n(a) Find the velocity of each sphere after the collision. (5)\n(b) Find the kinetic energy lost. (3)",
+          "hints": [
+            "Take $A$'s direction as positive, so $B$'s velocity is $-1$.",
+            "You need two equations: conservation of momentum and Newton's law of restitution."
+          ],
+          "solution": "(a) $2 \\times 6 + 3 \\times (-1) = 2v_A + 3v_B$, so $2v_A + 3v_B = 9$ [M1 A1]\n$v_B - v_A = \\frac{3}{7}(6 + 1) = 3$ [M1]\n$5v_A = 0$, so $A$ stops: $v_A = 0$ [A1]\n$v_B = 3$ m s⁻¹, so $B$'s direction is reversed [A1]\n(b) Before: $\\frac{1}{2}(2)(36) + \\frac{1}{2}(3)(1) = 37.5$ J [B1]\nAfter: $\\frac{1}{2}(3)(9) = 13.5$ J [M1]\nLoss $= 24$ J [A1]"
         }
       ]
     },
@@ -2251,6 +2529,17 @@
           "paper": "",
           "subtopic": "Elastic strings and springs",
           "inspiredBy": "Edexcel Further Maths option practice · spring static and work"
+        },
+        {
+          "id": "fm-n26-26",
+          "marks": 8,
+          "prompt": "A light elastic string has natural length 2 m and modulus of elasticity 98 N. One end is fixed to a ceiling and a particle of mass 2.5 kg hangs from the other end. Take $g = 9.8$ m s⁻².\n(a) Find the extension when the particle hangs in equilibrium. (2)\n(b) The particle is held at the ceiling and dropped from rest. Find the greatest length the string reaches. (6)",
+          "hints": [
+            "Hooke's law: $T = \\dfrac{\\lambda x}{l}$.",
+            "Energy stored in the string is $\\dfrac{\\lambda x^2}{2l}$.",
+            "At the greatest length the particle is momentarily at rest, so all the potential energy lost is stored in the string."
+          ],
+          "solution": "(a) $\\dfrac{98x}{2} = 2.5 \\times 9.8$ [M1]\n$x = 0.5$ m [A1]\n(b) Let the greatest extension be $x$. Potential energy lost $= 2.5 \\times 9.8 \\times (2 + x)$ [M1]\nElastic energy $= \\dfrac{98x^2}{4}$ [B1]\n$24.5(2 + x) = 24.5x^2$ [M1 A1]\n$x^2 - x - 2 = 0$, so $x = 2$ (as $x > 0$) [M1]\nGreatest length $= 4$ m [A1]"
         }
       ]
     },
@@ -2274,6 +2563,16 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 440 127\" width=\"440\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><rect x=\"41\" y=\"63\" width=\"340\" height=\"12\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"64\" y=\"41\" width=\"39\" height=\"22\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"32\" width=\"48\" height=\"31\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"62\" y=\"33\" >2 kg</text><text x=\"353\" y=\"23\" >4 kg</text><line x1=\"41\" y1=\"91\" x2=\"381\" y2=\"91\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"41\" y1=\"86\" x2=\"41\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"83.5\" y1=\"86\" x2=\"83.5\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"381\" y1=\"86\" x2=\"381\" y2=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"37\" y=\"113\" >0</text><text x=\"70\" y=\"113\" >0.5</text><text x=\"365\" y=\"113\" >4 m</text></g></svg>",
             "alt": "Four-metre rod with a 2 kg mass at 0.5 metres from its left end and a 4 kg mass attached at its right end."
           }
+        },
+        {
+          "id": "fm-n26-28",
+          "marks": 8,
+          "prompt": "A uniform lamina is made from a square $ABCD$ of side 6 cm by removing a smaller square of side 2 cm from the corner at $C$. The point $A$ is opposite $C$.\n(a) Find the distance of the centre of mass of the lamina from $AB$. (4)\n(b) Explain, without more calculation, why it is the same distance from $AD$. (1)\n(c) The lamina hangs freely from $B$. Find the angle that $BA$ makes with the vertical. (3)",
+          "hints": [
+            "Treat the missing square as a negative area.",
+            "In (c), the centre of mass hangs vertically below $B$. Draw the triangle made by $B$, the centre of mass and side $AB$."
+          ],
+          "solution": "(a) Areas: 36, 4 and 32 cm² [B1]\n$36 \\times 3 - 4 \\times 5 = 32\\bar{y}$ [M1 A1]\n$\\bar{y} = \\dfrac{88}{32} = 2.75$ cm [A1]\n(b) The lamina is symmetrical about the diagonal $AC$. [B1]\n(c) The centre of mass is 2.75 cm from $AB$ and $6 - 2.75 = 3.25$ cm from $B$ measured along $BA$ [B1]\n$\\tan\\theta = \\dfrac{2.75}{3.25}$ [M1]\n$\\theta = 40.2^\\circ$ [A1]"
         }
       ]
     },
@@ -2293,6 +2592,16 @@
           "paper": "",
           "subtopic": "Further kinematics",
           "inspiredBy": "Edexcel Further Maths option practice · acceleration polynomial"
+        },
+        {
+          "id": "fm-n26-29",
+          "marks": 8,
+          "prompt": "A particle moves in a straight line. When its displacement from $O$ is $x$ metres its velocity is $v$ m s⁻¹ and its acceleration is $(6 - 2x)$ m s⁻². It is at rest when $x = 1$.\n(a) Show that $v^2 = 12x - 2x^2 - 10$. (4)\n(b) Find the greatest speed of the particle. (2)\n(c) Find the other point where it comes to rest. (2)",
+          "hints": [
+            "The acceleration depends on $x$, so use $a = v\\dfrac{dv}{dx}$.",
+            "The speed is greatest when the acceleration is zero."
+          ],
+          "solution": "(a) $v\\dfrac{dv}{dx} = 6 - 2x$ [M1]\n$\\frac{1}{2}v^2 = 6x - x^2 + c$ [A1]\n$v = 0$ at $x = 1$: $c = -5$ [M1]\n$v^2 = 12x - 2x^2 - 10$ [A1]\n(b) Greatest when $a = 0$, so $x = 3$ [M1]\n$v^2 = 36 - 18 - 10 = 8$, speed $2\\sqrt{2} = 2.83$ m s⁻¹ [A1]\n(c) $2x^2 - 12x + 10 = 0$, so $(x - 1)(x - 5) = 0$ [M1]\n$x = 5$ [A1]"
         }
       ]
     },
@@ -2316,6 +2625,16 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 371 157\" width=\"371\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M31 121H331 M57 121L320 35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><rect x=\"153\" y=\"62\" width=\"57\" height=\"25\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\" transform=\"rotate(-18 153 62)\"/><text x=\"110\" y=\"111\" >18°</text><text x=\"24\" y=\"145\" >Towards centre ←</text></g></svg>",
             "alt": "Cross-section of the banked track, sloping upwards to the right. The circle centre is to the left. The bank angle is 18 degrees."
           }
+        },
+        {
+          "id": "fm-n26-30",
+          "marks": 9,
+          "prompt": "A particle of mass 0.5 kg is attached to one end of a light inextensible string of length 0.8 m. The other end is fixed at $O$. The particle hangs at rest and is then given a horizontal speed $u$ m s⁻¹. Take $g = 9.8$ m s⁻².\n(a) Show that the particle makes complete circles if $u^2 \\geq 5 \\times 0.8g$, and find the smallest such $u$. (6)\n(b) For this value of $u$, find the tension in the string at the lowest point just after the particle starts to move. (2)\n(c) The string is replaced by a light rod. Explain why a smaller value of $u$ would now be enough. (1)",
+          "hints": [
+            "The hardest place to keep the string tight is the top. What must be true about the tension there?",
+            "Link the speeds at the top and bottom using energy. The particle rises $2 \\times 0.8$ m."
+          ],
+          "solution": "(a) At the top, with speed $v$: $T + mg = \\dfrac{mv^2}{0.8}$ [M1]\nThe string stays tight if $T \\geq 0$, so $v^2 \\geq 0.8g$ [A1]\nEnergy: $\\frac{1}{2}mu^2 = \\frac{1}{2}mv^2 + mg(1.6)$ [M1 A1]\n$u^2 = v^2 + 3.2g \\geq 4g = 5 \\times 0.8g$ [A1]\nSmallest $u = \\sqrt{39.2} = 6.26$ m s⁻¹ [A1]\n(b) $T - 0.5g = \\dfrac{0.5 \\times 39.2}{0.8}$ [M1]\n$T = 29.4$ N [A1]\n(c) A rod can push as well as pull, so the particle only has to reach the top with speed zero or more. [B1]"
         }
       ]
     },
@@ -2335,6 +2654,16 @@
           "paper": "",
           "subtopic": "Discrete distributions",
           "inspiredBy": "Edexcel Further Maths option practice · weighted spinner moments"
+        },
+        {
+          "id": "fm-n26-31",
+          "marks": 8,
+          "prompt": "A game at a school fair costs 50p. A player spins a spinner and wins $X$ pounds, with this distribution:\n\n$P(X = 0) = 0.6$, $P(X = 0.5) = 0.25$, $P(X = 1) = 0.1$, $P(X = 3) = 0.05$\n\n(a) Find $E(X)$. (2)\n(b) Find $\\text{Var}(X)$. (3)\n(c) The profit the school makes on one game is $Y = 0.5 - X$ pounds. Write down $E(Y)$ and $\\text{Var}(Y)$. (2)\n(d) Find the expected profit from 200 games. (1)",
+          "hints": [
+            "$\\text{Var}(X) = E(X^2) - (E(X))^2$.",
+            "$\\text{Var}(aX + b) = a^2\\text{Var}(X)$. What is $a$ here?"
+          ],
+          "solution": "(a) $0 + 0.125 + 0.1 + 0.15$ [M1]\n$= 0.375$ [A1]\n(b) $E(X^2) = 0.25 \\times 0.25 + 0.1 \\times 1 + 0.05 \\times 9 = 0.6125$ [M1 A1]\n$\\text{Var}(X) = 0.6125 - 0.375^2 = 0.472$ (3 s.f.) [A1]\n(c) $E(Y) = 0.5 - 0.375 = 0.125$ [B1]\n$\\text{Var}(Y) = (-1)^2 \\times \\text{Var}(X) = 0.472$ [B1]\n(d) $200 \\times 0.125 = £25$ [B1]"
         }
       ]
     },
@@ -2369,6 +2698,17 @@
           "subtopic": "Poisson rates and disjoint time intervals",
           "inspiredBy": "Edexcel Further Maths Further Statistics 1 (June 2023) style: Poisson rates and disjoint time intervals",
           "link": "https://pmt.physicsandmathstutor.com/download/Maths/A-level/Papers/Edexcel-Further/Statistics-1/QP/June%202023%20QP.pdf"
+        },
+        {
+          "id": "fm-n26-32",
+          "marks": 8,
+          "prompt": "Texts arrive on a phone at random at an average rate of 3 per hour.\n(a) Find the probability that exactly 4 texts arrive in an hour. (2)\n(b) Find the probability that at least 2 texts arrive in a 20-minute period. (3)\n(c) The phone's owner goes to a 2-hour film with the phone switched off. Find the smallest number $n$ for which the probability of more than $n$ texts arriving is less than 0.05. (3)",
+          "hints": [
+            "The mean changes with the length of time. What is it for 20 minutes, and for 2 hours?",
+            "\"At least 2\" is 1 − P(0 or 1).",
+            "For (c), use your calculator's cumulative Poisson values and look for the first one above 0.95."
+          ],
+          "solution": "(a) $\\dfrac{e^{-3} \\times 3^4}{4!}$ [M1]\n$= 0.168$ [A1]\n(b) $Y \\sim Po(1)$ [B1]\n$1 - P(Y \\leq 1) = 1 - 2e^{-1}$ [M1]\n$= 0.264$ [A1]\n(c) $W \\sim Po(6)$ [B1]\n$P(W \\leq 9) = 0.916$ and $P(W \\leq 10) = 0.957$ [M1]\n$n = 10$ [A1]"
         }
       ]
     },
@@ -2388,6 +2728,17 @@
           "paper": "",
           "subtopic": "Geometric and negative binomial",
           "inspiredBy": "Edexcel Further Maths option practice · second usable item"
+        },
+        {
+          "id": "fm-n26-33",
+          "marks": 8,
+          "prompt": "A cereal company puts a gold ticket in 8% of its boxes, at random. Maya buys boxes one at a time.\n(a) Find the probability that the first gold ticket is in the 5th box. (2)\n(b) Find the probability that she has to buy more than 10 boxes to get a gold ticket. (2)\n(c) Find the probability that the second gold ticket is in the 12th box. (3)\n(d) Find the expected number of boxes she must buy to get 3 gold tickets. (1)",
+          "hints": [
+            "\"First success on the 5th try\" is a geometric distribution.",
+            "Needing more than 10 boxes means the first 10 all fail.",
+            "For (c), exactly one ticket must be in the first 11 boxes, and then the 12th has one."
+          ],
+          "solution": "(a) $0.92^4 \\times 0.08$ [M1]\n$= 0.0573$ [A1]\n(b) $0.92^{10}$ [M1]\n$= 0.434$ [A1]\n(c) $\\binom{11}{1} \\times 0.08^2 \\times 0.92^{10}$ [M1 A1]\n$= 0.0306$ [A1]\n(d) $\\dfrac{3}{0.08} = 37.5$ [B1]"
         }
       ]
     },
@@ -2407,6 +2758,16 @@
           "paper": "",
           "subtopic": "Hypothesis testing",
           "inspiredBy": "Edexcel Further Maths option practice · binomial improvement"
+        },
+        {
+          "id": "fm-n26-34",
+          "marks": 7,
+          "prompt": "Potholes on a road used to appear at an average rate of 4 per km. After resurfacing, a council engineer checks a randomly chosen 2 km stretch and finds 3 potholes. The number of potholes can be modelled by a Poisson distribution.\n(a) Test, at the 5% level, whether the rate has gone down. (5)\n(b) Find the critical region for this test and its actual significance level. (2)",
+          "hints": [
+            "The mean must match the length checked: 2 km, not 1 km.",
+            "Find the probability of 3 or fewer, assuming that nothing has changed."
+          ],
+          "solution": "(a) $H_0: \\lambda = 8$, $H_1: \\lambda < 8$ (per 2 km) [B1]\n$X \\sim Po(8)$ [M1]\n$P(X \\leq 3) = 0.0424$ [A1]\n$0.0424 < 0.05$, so reject $H_0$ [M1]\nThere is evidence that the rate of potholes has gone down. [A1]\n(b) $P(X \\leq 4) = 0.0996 > 0.05$, so the critical region is $X \\leq 3$ [B1]\nActual significance level 4.24% [B1]"
         }
       ]
     },
@@ -2426,6 +2787,16 @@
           "paper": "",
           "subtopic": "Central limit theorem",
           "inspiredBy": "Edexcel Further Maths option practice · crate mean mass"
+        },
+        {
+          "id": "fm-n26-35",
+          "marks": 6,
+          "prompt": "The time a customer spends in a museum shop has mean 14 minutes and standard deviation 9 minutes. The times are not normally distributed.\n(a) Find the approximate probability that the mean time for a random sample of 50 customers is more than 16 minutes. (4)\n(b) Explain why your method would not work for a sample of 5 customers. (2)",
+          "hints": [
+            "For a large sample, the sample mean is approximately normal whatever the original distribution.",
+            "Use variance $\\dfrac{\\sigma^2}{n}$ for the sample mean."
+          ],
+          "solution": "(a) $\\bar{X} \\approx N\\left(14, \\dfrac{81}{50}\\right)$ [M1 A1]\n$P(\\bar{X} > 16) = P\\left(Z > \\dfrac{2}{1.2728}\\right) = P(Z > 1.571)$ [M1]\n$= 0.058$ [A1]\n(b) The central limit theorem only applies when the sample is large. [B1]\nThe original distribution isn't normal, so for 5 customers the mean may not be close to normal. [B1]"
         }
       ]
     },
@@ -2445,6 +2816,17 @@
           "paper": "",
           "subtopic": "Chi-squared tests",
           "inspiredBy": "Edexcel Further Maths option practice · even booking goodness"
+        },
+        {
+          "id": "fm-n26-36",
+          "marks": 9,
+          "prompt": "A park ranger records how many of 120 visitors use each of four paths.\n\nNorth 38, East 22, South 33, West 27\n\n(a) Test, at the 5% level of significance, whether visitors are equally likely to choose each path. (7)\n(b) The ranger repeats the study with 480 visitors and gets exactly the same proportions. State the new test statistic and explain what this shows about sample size. (2)",
+          "hints": [
+            "If each path is equally likely, how many of the 120 would you expect on each?",
+            "$\\chi^2 = \\sum\\dfrac{(O - E)^2}{E}$, with (number of groups − 1) degrees of freedom.",
+            "Multiplying every $O$ and $E$ by 4 changes the statistic in a simple way."
+          ],
+          "solution": "(a) $H_0$: each path is equally likely; $H_1$: they are not equally likely [B1]\nExpected frequencies are all 30 [B1]\n$\\chi^2 = \\dfrac{64 + 64 + 9 + 9}{30}$ [M1]\n$= 4.87$ [A1]\n3 degrees of freedom, critical value 7.815 [B1]\n$4.87 < 7.815$, so do not reject $H_0$ [M1]\nThere is not enough evidence that some paths are more popular than others. [A1]\n(b) $4 \\times 4.87 = 19.5$ [B1]\nThis is above 7.815, so the same pattern would now be significant: larger samples can detect smaller differences. [B1]"
         }
       ]
     },
@@ -2464,6 +2846,17 @@
           "paper": "",
           "subtopic": "Probability generating functions",
           "inspiredBy": "Edexcel Further Maths option practice · two orders pgf"
+        },
+        {
+          "id": "fm-n26-37",
+          "marks": 8,
+          "prompt": "The random variable $X$ has probability generating function $G(t) = k(1 + 2t + t^2)^2$.\n(a) Show that $k = \\frac{1}{16}$. (1)\n(b) Find $P(X = 1)$. (2)\n(c) Use $G(t)$ to find the mean and variance of $X$. (4)\n(d) Name the distribution of $X$, with its parameters. (1)",
+          "hints": [
+            "The probabilities add up to 1, so $G(1) = 1$.",
+            "Notice that $1 + 2t + t^2 = (1 + t)^2$. It makes everything else shorter.",
+            "$\\text{Var}(X) = G''(1) + G'(1) - (G'(1))^2$"
+          ],
+          "solution": "(a) $G(1) = k \\times 4^2 = 1$, so $k = \\frac{1}{16}$ [B1]\n(b) $G(t) = \\frac{1}{16}(1 + t)^4$, and the coefficient of $t$ is wanted [M1]\n$P(X = 1) = \\frac{4}{16} = \\frac{1}{4}$ [A1]\n(c) $G'(t) = \\frac{1}{4}(1 + t)^3$ [M1]\n$E(X) = G'(1) = 2$ [A1]\n$G''(t) = \\frac{3}{4}(1 + t)^2$, so $G''(1) = 3$ [M1]\n$\\text{Var}(X) = 3 + 2 - 4 = 1$ [A1]\n(d) $X \\sim B\\left(4, \\frac{1}{2}\\right)$ [B1]"
         }
       ]
     },
@@ -2483,6 +2876,16 @@
           "paper": "",
           "subtopic": "Algorithms",
           "inspiredBy": "Edexcel Further Maths option practice · mergesort two runs"
+        },
+        {
+          "id": "fm-n26-38",
+          "marks": 7,
+          "prompt": "(a) Use the quick sort algorithm to sort this list into ascending order, showing the pivots you use at each pass. Choose the middle item as the pivot (or the right-hand one of the middle two).\n$$17 \\quad 9 \\quad 24 \\quad 5 \\quad 13 \\quad 30 \\quad 11$$ (4)\n(b) A computer takes 0.4 seconds to sort 10 000 items with an algorithm whose run time is proportional to $n^2$. Estimate how long it takes to sort 250 000 items. (2)\n(c) State the maximum number of comparisons a bubble sort needs for a list of 7 items. (1)",
+          "hints": [
+            "Keep the items in their original order when you put them on each side of the pivot.",
+            "For (b), work out how many times bigger the list is, then square it."
+          ],
+          "solution": "(a) Pivot 5: $\\quad 5 \\mid 17 \\quad 9 \\quad 24 \\quad 13 \\quad 30 \\quad 11$ [M1]\nPivot 13: $\\quad 5 \\quad 9 \\quad 11 \\mid 13 \\mid 17 \\quad 24 \\quad 30$ [A1]\nPivots 11 and 24: $\\quad 5 \\quad 9 \\mid 11 \\mid 13 \\mid 17 \\mid 24 \\mid 30$ [A1]\nEvery sublist now has one item: $5, 9, 11, 13, 17, 24, 30$ [A1]\n(b) The list is 25 times longer, so the time is $25^2 = 625$ times longer [M1]\n$0.4 \\times 625 = 250$ seconds [A1]\n(c) $6 + 5 + 4 + 3 + 2 + 1 = 21$ [B1]"
         }
       ]
     },
@@ -2506,6 +2909,17 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 403 219\" width=\"403\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><line x1=\"61.63900242472829\" y1=\"105.75679466473704\" x2=\"176.3609975752717\" y2=\"53.24320533526295\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"112\" y=\"63\" text-anchor=\"middle\">3</text><line x1=\"61.711152050364404\" y1=\"118.08311675473914\" x2=\"176.2888479496356\" y2=\"168.91688324526086\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"108\" y=\"160\" text-anchor=\"middle\">2</text><line x1=\"190\" y1=\"62\" x2=\"190\" y2=\"160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"203\" y=\"116\" text-anchor=\"middle\">1</text><line x1=\"203.93303765234745\" y1=\"52.5561193092183\" x2=\"339.0669623476526\" y2=\"106.4438806907817\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"275\" y=\"61\" text-anchor=\"middle\">4</text><line x1=\"203.9913160852497\" y1=\"169.5923134149035\" x2=\"339.0086839147503\" y2=\"117.40768658509651\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"286\" y=\"164\" text-anchor=\"middle\">6</text><circle cx=\"48\" cy=\"112\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"48\" y=\"117\" text-anchor=\"middle\">A</text><circle cx=\"190\" cy=\"47\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"190\" y=\"52\" text-anchor=\"middle\">B</text><circle cx=\"190\" cy=\"175\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"190\" y=\"180\" text-anchor=\"middle\">C</text><circle cx=\"353\" cy=\"112\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"353\" y=\"117\" text-anchor=\"middle\">D</text></g></svg>",
             "alt": "Undirected network: A–B 3, A–C 2, B–C 1, B–D 4 and C–D 6."
           }
+        },
+        {
+          "id": "fm-n26-39",
+          "marks": 8,
+          "prompt": "Six villages $A$ to $F$ are to be joined by fibre cable. The possible routes and their lengths in km are:\n\nAB 7, AC 5, AD 9, BC 4, BE 8, CD 6, CE 10, DF 3, EF 7\n\n(a) Use Kruskal's algorithm to find a minimum spanning tree. List the arcs in the order you consider them, and say which you reject. (4)\n(b) State the total length of cable. (1)\n(c) Explain how Prim's algorithm, starting at $A$, would differ, and give the first three arcs it would choose. (3)",
+          "hints": [
+            "Put the arcs in order of length. Reject any that would make a cycle.",
+            "A spanning tree for 6 vertices has 5 arcs.",
+            "Prim's algorithm grows one connected tree from the starting vertex."
+          ],
+          "solution": "(a) Order: DF 3, BC 4, AC 5, CD 6, then AB 7 and EF 7 [M1]\nAccept DF, BC, AC, CD [A1]\nReject AB (it makes the cycle ABC) [B1]\nAccept EF, which completes the tree with 5 arcs [A1]\n(b) $3 + 4 + 5 + 6 + 7 = 25$ km [B1]\n(c) Prim's always adds the shortest arc joining a new vertex to the tree already built, so the tree is connected at every stage and cycles never need checking. [B1]\nFirst arcs: AC, BC [B1]\nthen CD [B1]"
         }
       ]
     },
@@ -2544,6 +2958,16 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 260\" width=\"470\" role=\"img\"><g fill=\"currentColor\" font-family=\"system-ui, sans-serif\" font-size=\"14\"><line x1=\"60.89345249525039\" y1=\"117.85966150827979\" x2=\"145.1065475047496\" y2=\"53.140338491720215\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"60.94669474524602\" y1=\"136.07063860287198\" x2=\"145.05330525475398\" y2=\"199.92936139712802\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"157\" y1=\"59\" x2=\"157\" y2=\"194\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"171.7395703589301\" y1=\"46.78299580203576\" x2=\"285.2604296410699\" y2=\"68.21700419796424\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"167.79362272572732\" y1=\"198.58377667027713\" x2=\"289.2063772742727\" y2=\"81.41622332972287\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"171.9232313298181\" y1=\"207.48435931806534\" x2=\"398.0767686701819\" y2=\"184.51564068193466\" stroke=\"currentColor\" stroke-width=\"1.8\" /><line x1=\"310.65363694929124\" y1=\"81.55935697628867\" x2=\"402.34636305070876\" y2=\"172.44064302371132\" stroke=\"currentColor\" stroke-width=\"1.8\" /><circle cx=\"49\" cy=\"127\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"49\" y=\"127\" text-anchor=\"middle\" dominant-baseline=\"central\">A</text><circle cx=\"157\" cy=\"44\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"44\" text-anchor=\"middle\" dominant-baseline=\"central\">B</text><circle cx=\"157\" cy=\"209\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"157\" y=\"209\" text-anchor=\"middle\" dominant-baseline=\"central\">C</text><circle cx=\"300\" cy=\"71\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"300\" y=\"71\" text-anchor=\"middle\" dominant-baseline=\"central\">D</text><circle cx=\"413\" cy=\"183\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"413\" y=\"183\" text-anchor=\"middle\" dominant-baseline=\"central\">E</text><text x=\"100\" y=\"71\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"96\" y=\"185\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"170\" y=\"128\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"232\" y=\"45\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"244\" y=\"148\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"286\" y=\"212\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"371\" y=\"112\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text></g></svg>",
             "alt": "Undirected canal network. Edge lengths in kilometres: A–B 3, A–C 5, B–C 2, B–D 4, C–D 3, C–E 4 and D–E 2."
           }
+        },
+        {
+          "id": "fm-n26-43",
+          "marks": 7,
+          "prompt": "A road sweeper must clean every road in a small estate at least once, starting and finishing at the depot $A$. The roads and their lengths in metres are:\n\nAB 200, AC 350, BC 180, BD 260, CD 240, CE 300, DE 190\n\n(a) List the vertices with odd order. (2)\n(b) Find the length of the shortest route, showing which roads must be repeated. (4)\n(c) A new road is planned so that no road has to be repeated. Between which two junctions should it go? (1)",
+          "hints": [
+            "Count how many roads meet at each junction.",
+            "With two odd vertices you repeat the shortest path between them."
+          ],
+          "solution": "(a) Orders: A 2, B 3, C 4, D 3, E 2 [M1]\nOdd vertices: $B$ and $D$ [A1]\n(b) Total length of roads $= 1720$ m [B1]\nShortest path from $B$ to $D$: BD 260 (BC then CD is 420) [M1]\nRepeat BD [A1]\n$1720 + 260 = 1980$ m [A1]\n(c) Between $B$ and $D$, which would make every vertex even. [B1]"
         }
       ]
     },
@@ -2563,6 +2987,16 @@
           "paper": "",
           "subtopic": "Travelling salesman",
           "inspiredBy": "Edexcel Further Maths option practice · four stop tour"
+        },
+        {
+          "id": "fm-n26-42",
+          "marks": 7,
+          "prompt": "A courier must visit depots $P$, $Q$, $R$, $S$ and $T$ and return to the start. The shortest distances in km are:\n\nPQ 12, PR 9, PS 15, PT 11, QR 8, QS 10, QT 16, RS 13, RT 14, ST 7\n\n(a) Use the nearest neighbour algorithm starting at $P$ to find an upper bound for the length of the tour. (3)\n(b) By deleting $P$, find a lower bound. (3)\n(c) Write down the best inequality you can for the length $L$ of the shortest tour. (1)",
+          "hints": [
+            "At each depot go to the nearest one not yet visited, and don't forget to return to $P$.",
+            "For the lower bound, find a minimum spanning tree for $Q$, $R$, $S$, $T$ and add the two shortest arcs from $P$."
+          ],
+          "solution": "(a) $P \\to R \\to Q \\to S \\to T \\to P$ [M1]\n$9 + 8 + 10 + 7 + 11$ [A1]\n$= 45$ km [A1]\n(b) Minimum spanning tree without $P$: ST 7, QR 8, QS 10, total 25 [B1]\nTwo shortest arcs from $P$: 9 and 11 [M1]\n$25 + 20 = 45$ km [A1]\n(c) The bounds are equal, so $L = 45$ (that is, $45 \\leq L \\leq 45$). [B1]"
         }
       ]
     },
@@ -2582,6 +3016,16 @@
           "paper": "",
           "subtopic": "Critical path analysis",
           "inspiredBy": "Edexcel Further Maths option practice · exhibition critical path"
+        },
+        {
+          "id": "fm-n26-40",
+          "marks": 8,
+          "prompt": "A band is planning a gig. The activities, times in days and the activities that must be finished first are:\n\nA (book venue) 4, none\nB (design poster) 3, none\nC (print posters) 5, after A and B\nD (rehearse) 9, after A\nE (sell tickets) 6, after C\nF (set up stage) 2, after D and E\n\n(a) Find the earliest finishing time for the whole project. (3)\n(b) List the critical activities. (2)\n(c) Find the total float of activity D. (2)\n(d) Activity C is held up by 2 days. State the effect on the project. (1)",
+          "hints": [
+            "Work forwards. An activity can't start until every activity before it has finished.",
+            "Critical activities have no spare time. Work backwards from the end to find the latest times."
+          ],
+          "solution": "(a) A finishes on day 4, so C can start on day 4 and finishes on day 9 [M1]\nE finishes on day 15; D finishes on day 13 [A1]\nF starts on day 15 and finishes on day 17: 17 days [A1]\n(b) A, C, E, F [B2]\n(c) D must finish by day 15 and can start on day 4 [M1]\nFloat $= 15 - 4 - 9 = 2$ days [A1]\n(d) C is critical, so the project finishes 2 days late (19 days). [B1]"
         }
       ]
     },
@@ -2601,6 +3045,16 @@
           "paper": "",
           "subtopic": "Linear programming",
           "inspiredBy": "Edexcel Further Maths option practice · poster batches"
+        },
+        {
+          "id": "fm-n26-41",
+          "marks": 9,
+          "prompt": "A baker makes trays of brownies ($x$) and flapjacks ($y$). Each tray of brownies needs 3 eggs and 30 minutes of oven time; each tray of flapjacks needs 1 egg and 40 minutes. There are 24 eggs and 6 hours of oven time. The profit is £9 on a tray of brownies and £7 on a tray of flapjacks.\n(a) Write this as a linear programming problem, simplifying the constraints. (4)\n(b) Find the coordinates of the vertices of the feasible region. (3)\n(c) Find the numbers of trays that give the greatest profit, and the profit. (2)",
+          "hints": [
+            "Change 6 hours to minutes, then divide through by a common factor.",
+            "The most profitable point is at a vertex. Test the profit at each one."
+          ],
+          "solution": "(a) Maximise $P = 9x + 7y$ [B1]\nEggs: $3x + y \\leq 24$ [B1]\nOven: $30x + 40y \\leq 360$, so $3x + 4y \\leq 36$ [B1]\n$x \\geq 0$, $y \\geq 0$ [B1]\n(b) $(0, 0)$, $(8, 0)$ and $(0, 9)$ [B1]\nSubtracting: $3y = 12$, so $y = 4$ [M1]\n$x = \\frac{20}{3}$: the fourth vertex is $\\left(\\frac{20}{3}, 4\\right)$ [A1]\n(c) Whole trays are needed, so test points with integer values near $\\left(\\frac{20}{3}, 4\\right)$: $(6, 4)$ gives £82, $(7, 3)$ gives £84 [M1]\n7 trays of brownies and 3 of flapjacks, profit £84 [A1]"
         }
       ]
     }

@@ -37,6 +37,33 @@
               "steps": "$20\\% = 0.2$\n$0.2 \\times 320 = 64$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-01",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A water tank is $\\dfrac{5}{8}$ full. After 18 litres are used it is 40% full.\nWork out how much the tank holds when it is full. (4)",
+          "hints": [
+            "Write both amounts as fractions with the same denominator (or both as percentages).",
+            "The 18 litres is the difference between the two fractions of the tank."
+          ],
+          "answers": [
+            "80 litres",
+            "80"
+          ],
+          "solution": "$40\\% = \\dfrac{2}{5}$ [B1]\n$\\dfrac{5}{8} - \\dfrac{2}{5} = \\dfrac{25}{40} - \\dfrac{16}{40} = \\dfrac{9}{40}$ [M1]\n$\\dfrac{9}{40}$ of the tank is 18 litres, so $\\dfrac{1}{40}$ is 2 litres [M1]\nFull tank $= 80$ litres [A1]"
+        },
+        {
+          "id": "gcse-h-n26-02",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Work out $\\left(2\\dfrac{1}{4} - 1\\dfrac{2}{3}\\right) \\div 1\\dfrac{1}{6}$. Give your answer in its simplest form. (3)",
+          "hints": [
+            "Change the mixed numbers to improper fractions first.",
+            "To divide by a fraction, multiply by its reciprocal."
+          ],
+          "answer": "1/2",
+          "solution": "$\\dfrac{9}{4} - \\dfrac{5}{3} = \\dfrac{27 - 20}{12} = \\dfrac{7}{12}$ [M1 A1]\n$\\dfrac{7}{12} \\times \\dfrac{6}{7} = \\dfrac{1}{2}$ [A1]"
         }
       ]
     },
@@ -243,6 +270,46 @@
           "solution": "(a) $\\sqrt{12+15}=\\sqrt{27}$ [M1]\n$=3\\sqrt3$ cm [A1]\n(b) $\\frac12\\times\\sqrt{12}\\times\\sqrt{15}=\\frac12\\sqrt{180}$ [M1]\n$=3\\sqrt5$ cm$^2$ [A1]",
           "calculator": false,
           "subtopic": "Surds"
+        },
+        {
+          "id": "gcse-h-n26-03",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A right-angled triangle has shorter sides of length $(3 + \\sqrt{2})$ cm and $(3 - \\sqrt{2})$ cm.\n(a) Show that its area is 3.5 cm². (2)\n(b) Find the length of its hypotenuse in the form $\\sqrt{k}$. (2)",
+          "hints": [
+            "$(3 + \\sqrt{2})(3 - \\sqrt{2})$ is a difference of two squares.",
+            "When you square each bracket for Pythagoras, the $\\sqrt{2}$ terms cancel when you add."
+          ],
+          "parts": [
+            {
+              "label": "k",
+              "answer": "22"
+            }
+          ],
+          "solution": "(a) $\\frac{1}{2}(3 + \\sqrt{2})(3 - \\sqrt{2}) = \\frac{1}{2}(9 - 2)$ [M1]\n$= 3.5$ cm² [A1]\n(b) $(11 + 6\\sqrt{2}) + (11 - 6\\sqrt{2})$ [M1]\n$= 22$, so the hypotenuse is $\\sqrt{22}$ cm [A1]"
+        },
+        {
+          "id": "gcse-h-n26-04",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Write $\\dfrac{10}{4 - \\sqrt{6}}$ in the form $a + \\sqrt{b}$, where $a$ and $b$ are integers. (3)",
+          "hints": [
+            "Multiply the top and bottom by $4 + \\sqrt{6}$.",
+            "The bottom becomes a whole number that divides into the top."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "prefix": "a =",
+              "answer": "4"
+            },
+            {
+              "label": "b",
+              "prefix": "b =",
+              "answer": "6"
+            }
+          ],
+          "solution": "$\\dfrac{10(4 + \\sqrt{6})}{(4 - \\sqrt{6})(4 + \\sqrt{6})}$ [M1]\n$= \\dfrac{10(4 + \\sqrt{6})}{16 - 6}$ [M1]\n$= 4 + \\sqrt{6}$ [A1]"
         }
       ]
     },
@@ -364,6 +431,34 @@
               "steps": "$1 \\div 9 = 0.111\\ldots$, so $0.\\overline{1} = \\dfrac19$\n$0.\\overline{3} = 3 \\times \\dfrac19 = \\dfrac13$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-05",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Prove algebraically that $0.4\\dot{0}\\dot{9}$ (which is $0.4090909...$) can be written as $\\dfrac{9}{22}$. (3)",
+          "hints": [
+            "Two digits repeat, so compare $10x$ with $1000x$.",
+            "The recurring parts must line up exactly so that they cancel when you subtract."
+          ],
+          "solution": "Let $x = 0.4090909...$, so $10x = 4.090909...$ and $1000x = 409.090909...$ [M1]\n$990x = 405$ [M1]\n$x = \\dfrac{405}{990} = \\dfrac{9}{22}$ [A1]"
+        },
+        {
+          "id": "gcse-h-n26-06",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "(a) Without dividing, explain how you can tell that $\\dfrac{7}{40}$ is a terminating decimal but $\\dfrac{7}{30}$ is not. (2)\n(b) Write $\\dfrac{7}{40}$ as a decimal. (1)",
+          "hints": [
+            "Write 40 and 30 as products of prime factors.",
+            "A terminating decimal can be written over 10, 100, 1000 and so on. What are the only prime factors of those numbers?"
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answer": "0.175"
+            }
+          ],
+          "solution": "(a) $40 = 2^3 \\times 5$ has only 2s and 5s as prime factors, so $\\dfrac{7}{40}$ can be written over a power of 10 and terminates [B1]\n$30 = 2 \\times 3 \\times 5$ has a factor of 3, which doesn't cancel with 7, so $\\dfrac{7}{30}$ recurs [B1]\n(b) $\\dfrac{7}{40} = \\dfrac{175}{1000} = 0.175$ [B1]"
         }
       ]
     },
@@ -421,6 +516,21 @@
           "subtopic": "Error intervals",
           "answer": "7.5 ≤ x < 8.5",
           "id": "gcse-h-2017jun-p1-q16a"
+        },
+        {
+          "id": "gcse-h-n26-07",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A lorry can carry a load of 3500 kg, correct to the nearest 100 kg. A crate has a mass of 62 kg, correct to the nearest kg.\nWork out the greatest number of these crates that can definitely be carried safely. (4)",
+          "hints": [
+            "\"Definitely safe\" means using the worst case for both numbers.",
+            "Should the lorry's limit be as low or as high as possible? What about the crates?"
+          ],
+          "answers": [
+            "55",
+            "55 crates"
+          ],
+          "solution": "Lower bound of the load limit $= 3450$ kg [B1]\nUpper bound of a crate $= 62.5$ kg [B1]\n$3450 \\div 62.5 = 55.2$ [M1]\n55 crates [A1]"
         }
       ]
     },
@@ -460,6 +570,27 @@
               "steps": "Split 781 into 700, 80 and 1, and 74 into 70 and 4\n$700 \\times 70 = 49\\,000$, $80 \\times 70 = 5600$, $1 \\times 70 = 70$\n$700 \\times 4 = 2800$, $80 \\times 4 = 320$, $1 \\times 4 = 4$\nAdd all six: $57\\,794$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-08",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Use the fact that $37 \\times 124 = 4588$ to work out\n(a) $3.7 \\times 0.124$ (1)\n(b) $458.8 \\div 0.37$ (2)",
+          "hints": [
+            "Compare each number with the one in the fact. How many times smaller or bigger is it?",
+            "For (b), multiply both numbers by 100 so that you divide by a whole number."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.4588"
+            },
+            {
+              "label": "b",
+              "answer": "1240"
+            }
+          ],
+          "solution": "(a) 37 is divided by 10 and 124 by 1000, so divide by 10 000: 0.4588 [B1]\n(b) $458.8 \\div 0.37 = 45\\,880 \\div 37$ [M1]\n$= 1240$ [A1]"
         }
       ]
     },
@@ -626,6 +757,45 @@
           "subtopic": "Expanding brackets",
           "answer": "x^2 + 12x + 36",
           "id": "gcse-h-2017nov-p2-q03a"
+        },
+        {
+          "id": "gcse-h-n26-09",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Expand and simplify $(x + 2)(x - 3)(2x + 1)$. (3)",
+          "hints": [
+            "Multiply two of the brackets first and simplify.",
+            "Then multiply every term of your answer by both terms of the last bracket."
+          ],
+          "answers": [
+            "2x^3 - x^2 - 13x - 6",
+            "2x³ - x² - 13x - 6"
+          ],
+          "solution": "$(x + 2)(x - 3) = x^2 - x - 6$ [M1]\n$(x^2 - x - 6)(2x + 1) = 2x^3 + x^2 - 2x^2 - x - 12x - 6$ [M1]\n$= 2x^3 - x^2 - 13x - 6$ [A1]"
+        },
+        {
+          "id": "gcse-h-n26-10",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "(a) Factorise fully $12x^2 - 27y^2$. (2)\n(b) Hence, without a calculator, work out $12 \\times 10.5^2 - 27 \\times 7^2$. (1)",
+          "hints": [
+            "Take out the common factor first. Look at what is left: is it one square take away another?",
+            "Put the numbers into your factorised answer to (a), not the original."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "3(2x - 3y)(2x + 3y)",
+                "3(2x + 3y)(2x - 3y)"
+              ]
+            },
+            {
+              "label": "b",
+              "answer": "0"
+            }
+          ],
+          "solution": "(a) $3(4x^2 - 9y^2)$ [M1]\n$= 3(2x - 3y)(2x + 3y)$ [A1]\n(b) $2 \\times 10.5 - 3 \\times 7 = 21 - 21 = 0$, so the answer is 0 [B1]"
         }
       ]
     },
@@ -840,6 +1010,41 @@
           "subtopic": "Solving quadratics",
           "answer": "1, 1",
           "id": "gcse-h-2017jun-p2-q06c"
+        },
+        {
+          "id": "gcse-h-n26-11",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "A gardener has 26 m of fencing. It goes around three sides of a rectangular vegetable patch; a wall makes the fourth side. The two sides at right angles to the wall are each $x$ metres long. The area of the patch is 80 m².\n(a) Show that $x^2 - 13x + 40 = 0$. (2)\n(b) Find the two possible sets of dimensions of the patch. (3)",
+          "hints": [
+            "Two sides use up $2x$ metres of fence. How much is left for the side opposite the wall?",
+            "Each value of $x$ gives a different length for the other side, so find both."
+          ],
+          "roots": [
+            "5",
+            "8"
+          ],
+          "solution": "(a) The side opposite the wall is $26 - 2x$, so $x(26 - 2x) = 80$ [M1]\n$26x - 2x^2 = 80$, so $x^2 - 13x + 40 = 0$ [A1]\n(b) $(x - 5)(x - 8) = 0$ [M1]\n$x = 5$ gives 5 m by 16 m [A1]\n$x = 8$ gives 8 m by 10 m [A1]"
+        },
+        {
+          "id": "gcse-h-n26-12",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "(a) Write $x^2 - 10x + 18$ in the form $(x - a)^2 - b$. (2)\n(b) Hence solve $x^2 - 10x + 18 = 0$, giving exact answers. (2)",
+          "hints": [
+            "Halve the coefficient of $x$ to get the number in the bracket.",
+            "Rearrange to (bracket)² = number, then square root both sides. There are two square roots."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "(x - 5)^2 - 7",
+                "(x-5)² - 7"
+              ]
+            }
+          ],
+          "solution": "(a) $(x - 5)^2 = x^2 - 10x + 25$ [M1]\n$(x - 5)^2 - 7$ [A1]\n(b) $(x - 5)^2 = 7$ [M1]\n$x = 5 + \\sqrt{7}$ or $x = 5 - \\sqrt{7}$ [A1]"
         }
       ]
     },
@@ -979,6 +1184,38 @@
           "subtopic": "Linear sequences",
           "answer": "5n + 4",
           "id": "gcse-h-2017nov-p1-q06a"
+        },
+        {
+          "id": "gcse-h-n26-13",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Here are the first four terms of a quadratic sequence.\n$$5 \\quad 12 \\quad 23 \\quad 38$$\n(a) Find an expression for the $n$th term. (3)\n(b) Is 400 a term of the sequence? Give a reason. (1)",
+          "hints": [
+            "Find the second differences. Half of the second difference is the number in front of $n^2$.",
+            "Subtract your $n^2$ part from each term. What is left is a linear sequence."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "2n^2 + n + 2",
+                "2n² + n + 2"
+              ]
+            }
+          ],
+          "solution": "(a) First differences 7, 11, 15; second difference 4, so it starts $2n^2$ [M1]\nTake away $2n^2$ (2, 8, 18, 32): this leaves 3, 4, 5, 6, which is $n + 2$ [M1]\n$2n^2 + n + 2$ [A1]\n(b) No: $n = 13$ gives 353 and $n = 14$ gives 408, so it jumps past 400 [B1]"
+        },
+        {
+          "id": "gcse-h-n26-14",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "The first three terms of a geometric sequence are $x$, $6$ and $x + 5$, where $x$ is positive.\nFind the value of $x$. (3)",
+          "hints": [
+            "In a geometric sequence you multiply by the same number each time, so the ratio between neighbouring terms is equal.",
+            "Your equation turns into a quadratic. Only one answer is positive."
+          ],
+          "answer": "4",
+          "solution": "$\\dfrac{6}{x} = \\dfrac{x + 5}{6}$ [M1]\n$x^2 + 5x - 36 = 0$, so $(x + 9)(x - 4) = 0$ [M1]\n$x = 4$ [A1]"
         }
       ]
     },
@@ -1048,6 +1285,34 @@
             "alt": "A straight-line graph on coordinate axes."
           },
           "id": "gcse-h-2018nov-p1-q05a"
+        },
+        {
+          "id": "gcse-h-n26-15",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "The line $L$ passes through $(2, 7)$ and $(6, -1)$.\n(a) Find the equation of $L$. (2)\n(b) Find the equation of the line perpendicular to $L$ that passes through the midpoint of these two points. (2)",
+          "hints": [
+            "Gradient = change in $y$ ÷ change in $x$.",
+            "Perpendicular gradients multiply to give $-1$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "y = -2x + 11",
+                "y = 11 - 2x"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "y = 1/2x + 1",
+                "y = 0.5x + 1",
+                "y = x/2 + 1"
+              ]
+            }
+          ],
+          "solution": "(a) Gradient $= \\dfrac{-1 - 7}{6 - 2} = -2$ [M1]\n$y = -2x + 11$ [A1]\n(b) Midpoint $(4, 3)$, gradient $\\frac{1}{2}$ [M1]\n$y = \\frac{1}{2}x + 1$ [A1]"
         }
       ]
     },
@@ -1257,6 +1522,37 @@
             {
               "title": "Using a fact about inverses, for part (b)",
               "steps": "The graphs of $f$ and $f^{-1}$ are reflections in $y = x$, so for this function they meet on that line\nSolve $2x - 3 = x$, giving $x = 3$"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-n26-16",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$f(x) = 2x - 3$ and $g(x) = x^2 + 1$\n(a) Find $gf(4)$. (1)\n(b) Solve $gf(x) = 10$. (3)",
+          "hints": [
+            "$gf(x)$ means do $f$ first and then put the result into $g$.",
+            "Write $gf(x) = (2x - 3)^2 + 1$. You can solve it by square rooting; you don't have to expand."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "26"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "0, 3",
+                "0 and 3",
+                "0 or 3"
+              ]
+            }
+          ],
+          "solution": "(a) $f(4) = 5$, $g(5) = 26$ [B1]\n(b) $(2x - 3)^2 + 1 = 10$ [M1]\n$2x - 3 = \\pm 3$ [M1]\n$x = 3$ or $x = 0$ [A1]",
+          "alt": [
+            {
+              "title": "Expanding the bracket",
+              "steps": "$4x^2 - 12x + 10 = 10$, so $4x^2 - 12x = 0$\n$4x(x - 3) = 0$, giving $x = 0$ or $x = 3$"
             }
           ]
         }
@@ -1617,6 +1913,36 @@
           "subtopic": "Simplifying algebraic fractions",
           "answer": "x + 8",
           "id": "gcse-h-2017jun-p1-q10a"
+        },
+        {
+          "id": "gcse-h-n26-17",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Solve $\\dfrac{4}{x - 1} + \\dfrac{5}{x + 2} = 3$. (4)",
+          "hints": [
+            "Multiply every term by $(x - 1)(x + 2)$, including the 3 on the right.",
+            "Expand, collect everything on one side and look for a common factor before you factorise."
+          ],
+          "roots": [
+            "3",
+            "-1"
+          ],
+          "solution": "$4(x + 2) + 5(x - 1) = 3(x - 1)(x + 2)$ [M1]\n$9x + 3 = 3x^2 + 3x - 6$ [A1]\n$3x^2 - 6x - 9 = 0$, so $x^2 - 2x - 3 = 0$ [M1]\n$(x - 3)(x + 1) = 0$, so $x = 3$ or $x = -1$ [A1]"
+        },
+        {
+          "id": "gcse-h-n26-18",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Simplify fully $\\dfrac{2x^2 + 5x - 3}{x^2 - 9}$. (3)",
+          "hints": [
+            "Factorise the top and the bottom before you cancel anything.",
+            "The bottom is a difference of two squares."
+          ],
+          "answers": [
+            "(2x - 1)/(x - 3)"
+          ],
+          "fraction": false,
+          "solution": "Top: $(2x - 1)(x + 3)$ [M1]\nBottom: $(x - 3)(x + 3)$ [M1]\n$\\dfrac{2x - 1}{x - 3}$ [A1]"
         }
       ]
     },
@@ -1669,6 +1995,24 @@
           "solution": "$xy-5y=3x+2$ [M1]\n$x(y-3)=5y+2$ [M1]\n$x=\\dfrac{5y+2}{y-3}$ [A1]",
           "calculator": false,
           "subtopic": "Rearranging formulae"
+        },
+        {
+          "id": "gcse-h-n26-19",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Make $x$ the subject of $\\dfrac{ax + 5}{x - 2} = b$. (4)",
+          "hints": [
+            "Get rid of the fraction first by multiplying both sides by $(x - 2)$.",
+            "$x$ appears twice. Put both $x$ terms on the same side and factorise."
+          ],
+          "answers": [
+            "x = (2b + 5)/(b - a)",
+            "(2b + 5)/(b - a)",
+            "(5 + 2b)/(b - a)",
+            "(-2b - 5)/(a - b)"
+          ],
+          "fraction": false,
+          "solution": "$ax + 5 = b(x - 2)$ [M1]\n$ax + 5 = bx - 2b$ [M1]\n$5 + 2b = bx - ax = x(b - a)$ [M1]\n$x = \\dfrac{5 + 2b}{b - a}$ [A1]"
         }
       ]
     },
@@ -1729,6 +2073,44 @@
               "answer": "45"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-20",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "In a school, the ratio of students to teachers is 15 : 1. The ratio of teachers to support staff is 5 : 3. There are 996 people altogether.\nWork out the number of support staff. (4)",
+          "hints": [
+            "Teachers appear in both ratios. Make the number of teachers the same in each.",
+            "Then write all three groups in one ratio and share out 996."
+          ],
+          "answers": [
+            "36",
+            "36 support staff"
+          ],
+          "solution": "Students : teachers $= 75 : 5$, so students : teachers : support $= 75 : 5 : 3$ [M1 A1]\n$75 + 5 + 3 = 83$ parts [M1]\n$996 \\div 83 = 12$, so there are $3 \\times 12 = 36$ support staff [A1]"
+        },
+        {
+          "id": "gcse-h-n26-21",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$x : y = 3 : 4$ and $(x + 6) : (y - 2) = 3 : 2$\nFind the values of $x$ and $y$. (4)",
+          "hints": [
+            "Write $x = 3k$ and $y = 4k$.",
+            "A ratio is a fraction in disguise: $\\dfrac{x + 6}{y - 2} = \\dfrac{3}{2}$."
+          ],
+          "parts": [
+            {
+              "label": "x",
+              "prefix": "x =",
+              "answer": "9"
+            },
+            {
+              "label": "y",
+              "prefix": "y =",
+              "answer": "12"
+            }
+          ],
+          "solution": "Let $x = 3k$ and $y = 4k$ [M1]\n$2(3k + 6) = 3(4k - 2)$ [M1]\n$6k + 12 = 12k - 6$, so $k = 3$ [A1]\n$x = 9$, $y = 12$ [A1]"
         }
       ]
     },
@@ -2035,6 +2417,34 @@
               "answer": "6"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-22",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A phone loses 24% of its value in the first year and then 15% of its value in each year after that. Zara bought hers for £750.\n(a) Work out its value after 3 years. (2)\n(b) After how many whole years will it first be worth less than £200? (2)",
+          "hints": [
+            "Losing 24% means multiplying by 0.76.",
+            "For (b), keep multiplying by 0.85 and count the years carefully."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "£411.83",
+                "411.83"
+              ],
+              "tolerance": 0.01
+            },
+            {
+              "label": "b",
+              "answers": [
+                "8",
+                "8 years"
+              ]
+            }
+          ],
+          "solution": "(a) $750 \\times 0.76 \\times 0.85^2$ [M1]\n$= £411.83$ [A1]\n(b) After 7 years: $570 \\times 0.85^6 = £214.98$ [M1]\nAfter 8 years: £182.73, so 8 years [A1]"
         }
       ]
     },
@@ -2168,6 +2578,34 @@
             "alt": "A rectangle with labelled length and width."
           },
           "id": "gcse-h-2017nov-p1-q09a"
+        },
+        {
+          "id": "gcse-h-n26-23",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "A solid is made from a cylinder with a hemisphere on top. Both have radius 4 cm. The total height of the solid is 13 cm.\n(a) Work out its volume, to 3 significant figures. (3)\n(b) Work out its total surface area in terms of $\\pi$. (2)\n(Volume of a sphere $= \\frac{4}{3}\\pi r^3$, surface area of a sphere $= 4\\pi r^2$)",
+          "hints": [
+            "The hemisphere is 4 cm tall. How tall is the cylinder?",
+            "The surface is made of a flat base, a curved side and half a sphere. The circle where they join is not on the outside."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "586 cm³",
+                "586"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "120π",
+                "120π cm²",
+                "120pi"
+              ]
+            }
+          ],
+          "solution": "(a) The cylinder is $13 - 4 = 9$ cm tall [B1]\n$\\pi \\times 4^2 \\times 9 + \\frac{2}{3}\\pi \\times 4^3$ [M1]\n$= 586$ cm³ [A1]\n(b) $\\pi \\times 4^2 + 2\\pi \\times 4 \\times 9 + 2\\pi \\times 4^2$ [M1]\n$= 16\\pi + 72\\pi + 32\\pi = 120\\pi$ cm² [A1]"
         }
       ]
     },
@@ -2209,6 +2647,34 @@
             "alt": "A right-angled triangle with labelled sides."
           },
           "id": "gcse-h-2018nov-p1-q08a"
+        },
+        {
+          "id": "gcse-h-n26-24",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A cuboid box measures 30 cm by 40 cm by 120 cm. Can a straight stick 1.28 m long fit inside it?\nYou must show how you decide. (4)",
+          "hints": [
+            "The longest straight line in a cuboid goes from one corner to the opposite corner, through the middle.",
+            "Use Pythagoras in 3D: square all three lengths and add."
+          ],
+          "solution": "$30^2 + 40^2 + 120^2 = 900 + 1600 + 14\\,400 = 16\\,900$ [M1 A1]\n$\\sqrt{16\\,900} = 130$ cm [A1]\n$1.28$ m $= 128$ cm, which is less than 130 cm, so it fits (if the stick is thin) [B1]"
+        },
+        {
+          "id": "gcse-h-n26-25",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$A$ is the point $(1, 2)$, $B$ is $(4, 6)$ and $C$ is $(8, 3)$.\n(a) Show that $AB = BC$. (2)\n(b) Show that angle $ABC$ is a right angle. (2)",
+          "hints": [
+            "Find each length from the differences in the coordinates.",
+            "Use the lengths of all three sides and the converse of Pythagoras, or compare gradients."
+          ],
+          "solution": "(a) $AB = \\sqrt{3^2 + 4^2} = 5$ [M1]\n$BC = \\sqrt{4^2 + (-3)^2} = 5$, so $AB = BC$ [A1]\n(b) $AC^2 = 7^2 + 1^2 = 50$ [M1]\n$AB^2 + BC^2 = 25 + 25 = 50 = AC^2$, so angle $ABC$ is a right angle [A1]",
+          "alt": [
+            {
+              "title": "Using gradients for part (b)",
+              "steps": "Gradient of $AB$ is $\\frac{4}{3}$ and gradient of $BC$ is $-\\frac{3}{4}$.\n$\\frac{4}{3} \\times -\\frac{3}{4} = -1$, so the lines are perpendicular."
+            }
+          ]
         }
       ]
     },
@@ -2275,6 +2741,33 @@
             "alt": "A right-angled triangle with labelled sides."
           },
           "id": "gcse-h-2017jun-p2-q19a"
+        },
+        {
+          "id": "gcse-h-n26-26",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "In triangle $ABC$, angle $ABC = 90°$, $AC = 12$ cm and angle $BAC = 30°$.\n(a) Work out the length of $BC$. (2)\n(b) Work out the exact length of $AB$, giving your answer in the form $a\\sqrt{3}$. (2)",
+          "hints": [
+            "You need the exact values of $\\sin 30°$ and $\\cos 30°$.",
+            "$AC$ is opposite the right angle, so it is the hypotenuse."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "6 cm",
+                "6"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "6√3",
+                "6√3 cm"
+              ]
+            }
+          ],
+          "solution": "(a) $BC = 12\\sin 30^\\circ$ [M1]\n$= 6$ cm [A1]\n(b) $AB = 12\\cos 30^\\circ = 12 \\times \\dfrac{\\sqrt{3}}{2}$ [M1]\n$= 6\\sqrt{3}$ cm [A1]"
         }
       ]
     },
@@ -2339,6 +2832,34 @@
               "steps": "Draw the height from the end of the 7 cm side to the 9 cm side\nHeight $= 7\\sin 60° = 6.06$ and base part $= 7\\cos 60° = 3.5$\nThe rest of the base is $9 - 3.5 = 5.5$\nThird side $= \\sqrt{6.06^2 + 5.5^2} = 8.2$ cm"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-27",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "Two ships leave a port at the same time. Ship A sails 24 km on a bearing of 040°. Ship B sails 31 km on a bearing of 115°.\n(a) Work out the distance between the ships, to 1 decimal place. (3)\n(b) Work out the area of the triangle made by the port and the two ships, to the nearest km². (2)",
+          "hints": [
+            "The angle between the two routes is the difference between the bearings.",
+            "You know two sides and the angle between them. Which rule finds the third side?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "33.9 km",
+                "33.9"
+              ],
+              "tolerance": 0.05
+            },
+            {
+              "label": "b",
+              "answers": [
+                "359 km²",
+                "359"
+              ]
+            }
+          ],
+          "solution": "(a) Angle at the port $= 115 - 40 = 75^\\circ$ [B1]\n$24^2 + 31^2 - 2 \\times 24 \\times 31 \\times \\cos 75^\\circ = 1151.9$ [M1]\n$33.9$ km [A1]\n(b) $\\frac{1}{2} \\times 24 \\times 31 \\times \\sin 75^\\circ$ [M1]\n$= 359$ km² [A1]"
         }
       ]
     },
@@ -2399,6 +2920,33 @@
               "answer": "62"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-28",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$A$, $B$, $C$ and $D$ are points on a circle, centre $O$, in that order. $B$ is on the shorter arc from $A$ to $C$, and $D$ is on the longer arc. Angle $AOC = 136°$.\n(a) Work out the size of angle $ADC$. Give a reason. (2)\n(b) Work out the size of angle $ABC$. Give a reason. (2)",
+          "hints": [
+            "The angle at the centre is twice the angle at the circumference from the same arc.",
+            "What do opposite angles in a cyclic quadrilateral add up to?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "68°",
+                "68"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "112°",
+                "112"
+              ]
+            }
+          ],
+          "solution": "(a) $136 \\div 2 = 68^\\circ$ [M1]\nThe angle at the centre is twice the angle at the circumference [A1]\n(b) $180 - 68 = 112^\\circ$ [M1]\nOpposite angles of a cyclic quadrilateral add up to 180° [A1]"
         }
       ]
     },
@@ -2435,6 +2983,30 @@
           "subtopic": "Translations",
           "answer": "(2, -2)",
           "id": "gcse-h-2017nov-p1-q10a"
+        },
+        {
+          "id": "gcse-h-n26-29",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Shape A is enlarged by scale factor $-2$, centre $(1, 0)$, to give shape B. One vertex of A is at $(3, 1)$.\n(a) Find the matching vertex of B. (2)\n(b) The area of A is 5 cm². Write down the area of B. (1)",
+          "hints": [
+            "How do you get from the centre to the vertex? Go twice as far in the opposite direction.",
+            "Lengths are doubled. What happens to the area?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "(-3, -2)"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "20 cm²",
+                "20"
+              ]
+            }
+          ],
+          "solution": "(a) From $(1, 0)$ to $(3, 1)$ is 2 right and 1 up, so go 4 left and 2 down from the centre [M1]\n$(-3, -2)$ [A1]\n(b) $5 \\times 2^2 = 20$ cm² [B1]"
         }
       ]
     },
@@ -2911,6 +3483,23 @@
             "alt": "A two-stage probability tree."
           },
           "id": "gcse-h-2017nov-p1-q02a"
+        },
+        {
+          "id": "gcse-h-n26-31",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A bag has $n$ counters. 5 of them are green and the rest are white. Two counters are taken at random without replacement. The probability that both are green is $\\dfrac{2}{9}$.\n(a) Show that $n^2 - n - 90 = 0$. (3)\n(b) Find the number of white counters. (1)",
+          "hints": [
+            "Write the probability of green then green in terms of $n$. Both the top and bottom go down by 1 for the second counter.",
+            "Set it equal to $\\frac{2}{9}$ and clear the fractions."
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answer": "5"
+            }
+          ],
+          "solution": "(a) $\\dfrac{5}{n} \\times \\dfrac{4}{n - 1} = \\dfrac{2}{9}$ [M1]\n$180 = 2n(n - 1)$ [M1]\n$n^2 - n = 90$, so $n^2 - n - 90 = 0$ [A1]\n(b) $(n - 10)(n + 9) = 0$, so $n = 10$ and there are 5 white counters [B1]"
         }
       ]
     },
@@ -2951,6 +3540,31 @@
             "alt": "Two overlapping sets A and B inside a universal set."
           },
           "id": "gcse-h-2018nov-p1-q10a"
+        },
+        {
+          "id": "gcse-h-n26-30",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$P(A) = 0.6$, $P(B) = 0.5$ and $P(A \\cap B) = 0.2$\n(a) Find $P(A \\cup B)$. (2)\n(b) Find $P(A' \\cap B)$. (1)\n(c) What is the probability that neither $A$ nor $B$ happens? (1)",
+          "hints": [
+            "Draw a Venn diagram and start with the overlap.",
+            "$A' \\cap B$ means in $B$ but not in $A$."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.9"
+            },
+            {
+              "label": "b",
+              "answer": "0.3"
+            },
+            {
+              "label": "c",
+              "answer": "0.1"
+            }
+          ],
+          "solution": "(a) $0.6 + 0.5 - 0.2$ [M1]\n$= 0.9$ [A1]\n(b) $0.5 - 0.2 = 0.3$ [B1]\n(c) $1 - 0.9 = 0.1$ [B1]"
         }
       ]
     },
@@ -3012,6 +3626,30 @@
               "steps": "(a) There are $\\dfrac{10 \\times 9}{2} = 45$ possible pairs and $\\dfrac{7 \\times 6}{2} = 21$ milk pairs: $\\dfrac{21}{45} = \\dfrac{7}{15}$\n(b) Dark–dark, dark–milk or milk–dark: $\\dfrac{3 \\times 2 + 3 \\times 7 + 7 \\times 3}{90} = \\dfrac{48}{90} = \\dfrac{8}{15}$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-n26-32",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "80 people were asked whether they had seen a film at the cinema and whether they had read the book. 30 had read the book, and 18 of these had also seen the film. 35 people had done neither.\n(a) Work out the number of people who had seen the film. (2)\n(b) Someone who has seen the film is chosen at random. Work out the probability that they have read the book. (2)",
+          "hints": [
+            "Put the numbers in a two-way table or a Venn diagram first.",
+            "For (b), you are only choosing from the people who have seen the film."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "33"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "18/33",
+                "6/11"
+              ]
+            }
+          ],
+          "solution": "(a) $80 - 35 = 45$ had done at least one, and $45 - 30 = 15$ had only seen the film [M1]\n$15 + 18 = 33$ [A1]\n(b) 18 of these 33 had read the book [M1]\n$\\dfrac{18}{33} = \\dfrac{6}{11}$ [A1]"
         }
       ]
     },
@@ -3045,6 +3683,23 @@
           "subtopic": "Mean",
           "answer": "10.8",
           "id": "gcse-h-2017jun-p1-q05a"
+        },
+        {
+          "id": "gcse-h-n26-33",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "Nadia has a mean score of 68 in her first 5 tests. Her mean for the first 4 tests was 71.\n(a) Work out her score in the 5th test. (2)\n(b) She has one more test, marked out of 100. Can she raise her mean to 74? Show how you decide. (2)",
+          "hints": [
+            "Turn each mean into a total by multiplying.",
+            "What total does she need after 6 tests?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "56"
+            }
+          ],
+          "solution": "(a) $5 \\times 68 - 4 \\times 71 = 340 - 284$ [M1]\n$= 56$ [A1]\n(b) She needs $6 \\times 74 = 444$, so $444 - 340 = 104$ marks [M1]\nThe test is out of 100, so no [A1]"
         }
       ]
     },

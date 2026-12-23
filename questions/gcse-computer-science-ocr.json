@@ -52,6 +52,32 @@
         "subtopic": "CPU and fetch-decode-execute",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.1 Systems architecture family 01",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-registers",
+        "marks": 7,
+        "prompt": "(a) State the purpose of each of these registers:\n   (i) Program Counter\n   (ii) MAR (Memory Address Register)\n   (iii) MDR (Memory Data Register)\n   (iv) Accumulator (4)\n(b) The Program Counter contains 7. Describe how the instruction at address 7 is fetched, naming the registers used. (3)",
+        "hints": [
+          "Two of these registers hold addresses and two hold data or instructions.",
+          "The address is copied from one register to another before memory is read."
+        ],
+        "solution": "(a)(i) Holds the address of the next instruction to be fetched [B1]\n(ii) Holds the address in memory that is about to be read from or written to [B1]\n(iii) Holds the data or instruction that has been fetched from memory or is about to be written to it [B1]\n(iv) Holds the results of calculations carried out by the ALU [B1]\n(b) The address 7 is copied from the Program Counter to the MAR [B1]\nThe Program Counter increases by 1, to 8 [B1]\nThe instruction stored at address 7 is copied into the MDR [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Von Neumann registers"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-embedded",
+        "marks": 5,
+        "prompt": "A washing machine contains an embedded system.\n(a) State what is meant by an embedded system. (1)\n(b) Give two reasons why the washing machine uses an embedded system rather than a general-purpose computer. (2)\n(c) Identify one input to the system and one output from it. (2)",
+        "hints": [
+          "Think about how many different jobs the computer has to do.",
+          "Inputs may come from sensors or buttons."
+        ],
+        "solution": "(a) A computer system built into a larger device to do a dedicated job [B1]\n(b) Any two from: cheaper to make, smaller, uses less power, more reliable because it has one job [B2]\n(c) Input, e.g. a temperature sensor, water-level sensor or program button [B1]\nOutput, e.g. the drum motor, heater, water valve or display [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Embedded systems"
       }
     ]
   },
@@ -283,6 +309,33 @@
         "subtopic": "Compression",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.2 Memory and storage family 05",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-sound",
+        "marks": 5,
+        "prompt": "A 30-second sound clip is recorded with a sample rate of 40 000 Hz and a bit depth of 16 bits.\n(a) Calculate the file size in megabytes. Assume 1 MB = 1000 KB and 1 KB = 1000 bytes. (3)\n(b) Explain the effect on quality and file size of halving the sample rate. (2)",
+        "hints": [
+          "File size in bits = sample rate × duration × bit depth.",
+          "Divide by 8 to get bytes."
+        ],
+        "solution": "(a) 40 000 × 30 × 16 = 19 200 000 bits [M1]\n÷ 8 = 2 400 000 bytes [M1]\n÷ 1 000 000 = 2.4 MB [A1]\n(b) Fewer samples are taken each second, so the recording is a less accurate copy of the original sound [B1]\nThe file size is halved, to 1.2 MB [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Sound file sizes"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-storage",
+        "marks": 8,
+        "prompt": "The table lists four users and what they need to store.\nFor each user, recommend optical, magnetic or solid state storage. Justify each choice with a different characteristic of the storage. (8)",
+        "hints": [
+          "Compare capacity, speed, portability, durability, reliability and cost.",
+          "Link each characteristic to what that user needs."
+        ],
+        "solution": "A: solid state [B1]\nIt has no moving parts, so it is durable when knocked or shaken [B1]\nB: magnetic [B1]\nIt gives a very high capacity at a low cost per gigabyte [B1]\nC: optical [B1]\nEach disc costs very little, so it is cheap to give away many copies [B1]\nD: solid state [B1]\nIt has fast read and write speeds, so large files load quickly [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Choosing secondary storage",
+        "table": "User | Need\nA | A cyclist filming with a helmet camera\nB | A company backing up 40 TB of records\nC | A band giving away 500 copies of an album\nD | A gamer who wants short loading times"
       }
     ]
   },
@@ -465,6 +518,32 @@
         "subtopic": "Topology and hardware",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.3 Computer networks, connections and protocols family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-dns",
+        "marks": 5,
+        "prompt": "A student types a web address into a browser.\n(a) Describe how the Domain Name System (DNS) is used to find the website. (3)\n(b) The student saves work using cloud storage. Give one advantage and one disadvantage of the cloud compared with a USB stick. (2)",
+        "hints": [
+          "Computers on the internet are found using IP addresses, not names.",
+          "What do you need in order to reach files in the cloud?"
+        ],
+        "solution": "(a) The browser sends the web address (URL) to a DNS server [B1]\nThe DNS server looks up the matching IP address, passing the request to another DNS server if it does not have it [B1]\nThe IP address is returned to the browser, which uses it to contact the web server [B1]\n(b) Advantage, e.g. files can be reached from any device with internet access, or are backed up by the provider [B1]\nDisadvantage, e.g. needs an internet connection, or the provider is relied on for security [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "DNS, hosting and the cloud"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-topology",
+        "marks": 4,
+        "prompt": "A hospital is choosing between a star network and a full mesh network.\n(a) Explain why one broken cable has less effect on a full mesh network than on a star network. (2)\n(b) State how many cables are needed to join 6 computers in a full mesh. (1)\n(c) Give one reason why the hospital might still choose a star network. (1)",
+        "hints": [
+          "In a full mesh every device connects directly to every other device.",
+          "Six computers each connect to five others, but do not count each cable twice."
+        ],
+        "solution": "(a) In a mesh there are other routes, so data can still reach every device [B1]\nIn a star each device has only one cable to the switch, so the device with the broken cable is cut off [B1]\n(b) 6 × 5 ÷ 2 = 15 [B1]\n(c) It needs fewer cables, so it is cheaper (or easier) to install and to add devices [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Star and mesh networks"
       }
     ]
   },
@@ -597,6 +676,19 @@
         "subtopic": "Encryption and authentication",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.4 Network security family 03",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-threats",
+        "marks": 6,
+        "prompt": "A dentist's surgery stores patient records on a network.\nFor each threat, describe what it is and give one way to reduce the risk:\n(a) SQL injection (2)\n(b) a brute-force attack (2)\n(c) a denial of service attack (2)",
+        "hints": [
+          "Each threat works differently: through a form, through guessing or through traffic.",
+          "Give a prevention method that matches the threat."
+        ],
+        "solution": "(a) SQL commands are typed into an input box to view or change data in the database [B1]\nReduced by validating or cleaning input before it is used [B1]\n(b) Software tries very many passwords until one works [B1]\nReduced by locking the account after a few failed attempts, or using strong passwords [B1]\n(c) A server is flooded with requests so that it cannot respond to real users [B1]\nReduced by using a firewall to block the suspicious traffic [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Threats and prevention"
       }
     ]
   },
@@ -687,6 +779,19 @@
         "subtopic": "Translators and languages",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.5 Systems software family 02",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-utility",
+        "marks": 6,
+        "prompt": "(a) Describe how defragmentation software improves the performance of a magnetic hard disk. (3)\n(b) Explain why a solid state drive should not be defragmented. (1)\n(c) Name two other types of utility software named in the OCR specification. (2)",
+        "hints": [
+          "Files may be stored in pieces across the disk.",
+          "A magnetic disk has a moving read/write head, but an SSD does not."
+        ],
+        "solution": "(a) It moves the separate parts of each file so that they are stored together [B1]\nIt groups the free space together [B1]\nThe read/write head moves less, so files are opened faster [B1]\n(b) An SSD has no moving parts, so there is no speed benefit and the extra writes shorten its life [B1]\n(c) Encryption software [B1]\nData compression software [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Utility software"
       }
     ]
   },
@@ -819,6 +924,19 @@
         "subtopic": "Environmental impacts",
         "inspiredBy": "OCR J277 Paper 1 – Computer systems – 1.6 Ethical, legal, cultural and environmental impacts family 03",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-licence",
+        "marks": 6,
+        "prompt": "A programmer has written a photo-editing app.\n(a) Describe two differences between releasing the app under an open source licence and a proprietary licence. (4)\n(b) Name the Act that is broken in each case:\n   (i) someone sells copies of the app without permission\n   (ii) someone guesses the programmer's password and reads their files (2)",
+        "hints": [
+          "Think about access to the source code and permission to change it.",
+          "One Act protects creative work. The other makes unauthorised access illegal."
+        ],
+        "solution": "(a) Open source: the source code is available to everyone [B1]\nProprietary: only the compiled program is supplied and the source code is kept private [B1]\nOpen source: users may modify the app and share their version [B1]\nProprietary: users may not modify or copy it, and usually have to pay for a licence [B1]\n(b)(i) Copyright, Designs and Patents Act 1988 [B1]\n(ii) Computer Misuse Act 1990 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Software licences and legislation"
       }
     ]
   },
@@ -1007,6 +1125,32 @@
         "subtopic": "Decomposition and abstraction",
         "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.1 Algorithms family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-insertion",
+        "marks": 5,
+        "prompt": "An insertion sort is used to put this list into ascending order:\n[6, 3, 8, 2, 5]\n(a) Show the list after each item has been inserted. (4)\n(b) State one advantage of an insertion sort over a merge sort. (1)",
+        "hints": [
+          "Treat the first item as a sorted list. Then take the next item and move it left into place.",
+          "One of the stages does not change the list, but you should still show it."
+        ],
+        "solution": "(a) After inserting 3: [3, 6, 8, 2, 5] [B1]\nAfter inserting 8: [3, 6, 8, 2, 5] (no change) [B1]\nAfter inserting 2: [2, 3, 6, 8, 5] [B1]\nAfter inserting 5: [2, 3, 5, 6, 8] [B1]\n(b) It uses less memory because it sorts in place, or it is simpler to program, or it is quick for short or nearly sorted lists [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Insertion sort"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-trace",
+        "marks": 7,
+        "prompt": "Study this algorithm.\n\n01 total = 0\n02 for x = 1 to 5\n03   if x MOD 2 == 0 then\n04     total = total + x * 2\n05   else\n06     total = total + 1\n07   endif\n08 next x\n09 print(total)\n\n(a) State the value of total at the end of each repetition of the loop. (5)\n(b) Give the line number of a line that uses selection and of a line that uses iteration. (2)",
+        "hints": [
+          "x MOD 2 == 0 is true when x is even.",
+          "The loop includes both 1 and 5."
+        ],
+        "solution": "(a) x = 1: total = 1 [B1]\nx = 2: total = 5 [B1]\nx = 3: total = 6 [B1]\nx = 4: total = 14 [B1]\nx = 5: total = 15 [B1]\n(b) Selection: line 03 (or 05) [B1]\nIteration: line 02 (or 08) [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Trace tables with OCR reference language"
       }
     ]
   },
@@ -1181,6 +1325,33 @@
         "subtopic": "Testing and debugging",
         "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.2 Programming fundamentals family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-strings",
+        "marks": 6,
+        "prompt": "A program creates a username from a first name, a surname and a year of birth. It uses the first letter of the first name, the first four letters of the surname and the last two digits of the year. The letters are all in lower case. For example, Maya, Thompson and 2009 give mthom09.\nWrite an algorithm in OCR Exam Reference Language or a high-level language to input the three values as strings and output the username. (6)",
+        "hints": [
+          "In OCR reference language, name.left(4) gives the first four characters and name.right(2) gives the last two.",
+          "Use + to join strings and .lower to change the case."
+        ],
+        "solution": "Inputs all three values into variables [B1]\nExtracts the first letter of the first name [B1]\nExtracts the first four letters of the surname [B1]\nExtracts the last two characters of the year [B1]\nConverts the letters to lower case [B1]\nJoins the parts in the right order and outputs the result [B1]\n\nExample:\nfirst = input(\"First name\")\nsurname = input(\"Surname\")\nyear = input(\"Year of birth\")\nusername = first.left(1) + surname.left(4) + year.right(2)\nprint(username.lower)",
+        "year": "",
+        "paper": "",
+        "subtopic": "String manipulation"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-sql",
+        "marks": 7,
+        "prompt": "A library stores its books in a table called Books.\n(a) Write an SQL statement to display the Title and Author of every book published after 2015. (3)\n(b) Write an SQL statement to display all the fields for Crime books that have more than 300 pages. (4)",
+        "hints": [
+          "Use SELECT, FROM and WHERE.",
+          "An asterisk (*) selects every field. Use AND to join two conditions."
+        ],
+        "solution": "(a) SELECT Title, Author [B1]\nFROM Books [B1]\nWHERE Year > 2015 [B1]\n(b) SELECT * [B1]\nFROM Books [B1]\nWHERE Genre = \"Crime\" [B1]\nAND Pages > 300 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "SQL searches",
+        "table": "Title | Author | Genre | Year | Pages\nCold Harbour | J Finch | Crime | 2018 | 352\nRiver Song | A Osei | Poetry | 2012 | 96\nThe Last Alibi | R Khan | Crime | 2009 | 288"
       }
     ]
   },
@@ -1286,6 +1457,19 @@
         "subtopic": "Test data",
         "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.3 Producing robust programs family 02",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-testplan",
+        "marks": 6,
+        "prompt": "A program accepts an age from 11 to 18 inclusive.\n(a) Give one example each of normal, boundary, invalid and erroneous test data. (4)\n(b) Describe two ways to make the program easier to maintain. (2)",
+        "hints": [
+          "Boundary data is at the very edge of what is allowed.",
+          "Invalid data is the right type but should be rejected. Erroneous data is the wrong type."
+        ],
+        "solution": "(a) Normal: any whole number from 12 to 17, e.g. 14 [B1]\nBoundary: 11 or 18 [B1]\nInvalid: a number outside the range, e.g. 25 [B1]\nErroneous: the wrong data type, e.g. \"twelve\" [B1]\n(b) Any two from: use comments, use sensible variable names, use indentation, use subprograms [B2]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Test data and maintainability"
       }
     ]
   },
@@ -1338,6 +1522,23 @@
         "subtopic": "Boolean logic",
         "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.4 Boolean logic family 01",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-circuit",
+        "marks": 6,
+        "prompt": "The logic diagram has inputs A, B and C, and output P.\n(a) Write the logic statement for the diagram. (3)\n(b) State the value of P when:\n   (i) A = 1, B = 0, C = 0\n   (ii) A = 1, B = 1, C = 0\n   (iii) A = 0, B = 0, C = 1 (3)",
+        "hints": [
+          "Find the output of the OR gate first.",
+          "C goes through a NOT gate before it reaches the AND gate."
+        ],
+        "solution": "(a) A OR B [B1]\nNOT C [B1]\nP = (A OR B) AND (NOT C) [B1]\n(b)(i) 1 [B1]\n(ii) 1 [B1]\n(iii) 0 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Logic diagrams",
+        "diagram": {
+          "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:425px\"><text x=\"22\" y=\"34\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"22\" y=\"64\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"22\" y=\"134\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">C</text><line x1=\"32\" y1=\"30\" x2=\"84\" y2=\"30\" /><line x1=\"32\" y1=\"60\" x2=\"84\" y2=\"60\" /><path d=\"M80 27 Q108 27 122 45 Q108 63 80 63 Q91 45 80 27 Z\"/><line x1=\"122\" y1=\"45\" x2=\"132\" y2=\"45\" /><line x1=\"132\" y1=\"45\" x2=\"170\" y2=\"45\" /><line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"78\" /><line x1=\"170\" y1=\"78\" x2=\"200\" y2=\"78\" /><line x1=\"32\" y1=\"130\" x2=\"90\" y2=\"130\" /><path d=\"M90 117 L116 130 L90 143 Z\"/><circle cx=\"120\" cy=\"130\" r=\"4\" /><line x1=\"124\" y1=\"130\" x2=\"136\" y2=\"130\" /><line x1=\"136\" y1=\"130\" x2=\"170\" y2=\"130\" /><line x1=\"170\" y1=\"130\" x2=\"170\" y2=\"98\" /><line x1=\"170\" y1=\"98\" x2=\"200\" y2=\"98\" /><path d=\"M200 70 H222 A18 18 0 0 1 222 106 H200 Z\"/><line x1=\"240\" y1=\"88\" x2=\"252\" y2=\"88\" /><line x1=\"252\" y1=\"88\" x2=\"290\" y2=\"88\" /><text x=\"302\" y=\"92\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">P</text></svg>",
+          "alt": "A and B go into an OR gate. C goes into a NOT gate. Both outputs go into an AND gate whose output is P."
+        }
       }
     ]
   },
@@ -1386,6 +1587,19 @@
         "subtopic": "IDE tools",
         "inspiredBy": "OCR J277 Paper 2 – Computational thinking, algorithms and programming – 2.5 Programming languages and IDEs family 02",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-ocr-bs-translators",
+        "marks": 5,
+        "prompt": "A team writes a game in a high-level language.\n(a) Explain why the program must be translated before it can run. (1)\n(b) Explain why the team might use an interpreter while developing the game, and a compiler for the finished version. (4)",
+        "hints": [
+          "What kind of instructions can a CPU execute?",
+          "Think about finding errors, then about speed and protecting the source code."
+        ],
+        "solution": "(a) The CPU can only execute machine code (binary) [B1]\n(b) An interpreter translates and runs one line at a time and stops when it reaches an error [B1]\nso errors are easier to find and fix during development [B1]\nA compiler produces an executable file that runs quickly without needing to be translated again [B1]\nPlayers do not get the source code, so it cannot easily be copied or changed [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Compilers and interpreters"
       }
     ]
   }

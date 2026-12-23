@@ -1094,6 +1094,35 @@
     "subtopic": "Diffusion",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology"
+   },
+   {
+    "id": "gcse-bio-aqa-lr-micro",
+    "marks": 6,
+    "prompt": "Describe how a student could prepare a slide of onion cells and view the cells clearly at high power using a light microscope. (6)",
+    "hints": [
+     "Split your answer into making the slide, then focusing the microscope.",
+     "Say why a stain is used and which objective lens to start with."
+    ],
+    "solution": "Peel a thin layer of onion tissue and place it flat on a slide [B1]\nAdd a drop of iodine solution to stain the cells so that structures can be seen [B1]\nLower a coverslip slowly at an angle to avoid trapping air bubbles [B1]\nPlace the slide on the stage and start with the lowest power objective lens [B1]\nTurn the coarse focus knob until the cells come into view, then the fine focus to make the image clear [B1]\nChange to a higher power objective lens and refocus using the fine focus [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Microscopy",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-bio-aqa-lr-osmosis",
+    "marks": 6,
+    "prompt": "A student left pieces of potato in sugar solutions of different concentrations for one hour. The table shows the results.\nDescribe the pattern in the results and explain it in terms of osmosis. Use data from the table. (6)",
+    "hints": [
+     "Compare the pieces that gained mass with the pieces that lost mass.",
+     "State which way water moves each time, and what happens when the concentrations are equal."
+    ],
+    "solution": "As the concentration of sugar solution increases, the change in mass goes from a gain to a loss [B1]\nIn 0.0 mol/dm³ the potato gained 12% (or another correct use of data) [B1]\nIn dilute solutions water moves into the potato cells by osmosis, so mass increases [B1]\nWater moves from a more dilute solution to a more concentrated solution through a partially permeable membrane [B1]\nIn concentrated solutions water moves out of the potato cells, so mass decreases [B1]\nAt 0.3 mol/dm³ there is no change because the concentrations inside and outside are the same [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Osmosis",
+    "tier": "Higher",
+    "table": "Concentration of sugar solution / mol/dm³ | Change in mass / %\n0.0 | +12\n0.15 | +6\n0.3 | 0\n0.45 | −5\n0.6 | −9"
    }
   ]
  },
@@ -4283,6 +4312,38 @@
     "subtopic": "Respiration",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
+   },
+   {
+    "id": "gcse-bio-aqa-lr-pondweed",
+    "marks": 6,
+    "prompt": "Plan an investigation to find out how light intensity affects the rate of photosynthesis in pondweed. (6)",
+    "hints": [
+     "State what you will change, what you will measure and what you will keep the same.",
+     "Think about how to change light intensity using a lamp and a ruler."
+    ],
+    "solution": "Place a piece of pondweed in a beaker or boiling tube of water [B1]\nPut a lamp at a measured distance from the pondweed (e.g. 10 cm) [B1]\nLeave it for a few minutes to adjust, then count the bubbles (or measure the gas volume) in one minute [B1]\nRepeat with the lamp at several other distances [B1]\nControl another variable, e.g. temperature using a beaker of water between lamp and plant, or the same piece of pondweed [B1]\nRepeat at each distance and calculate a mean [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating photosynthesis",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-bio-aqa-lr-exercise",
+    "marks": 6,
+    "prompt": "The graph shows a runner's heart rate before, during and after exercise.\nDescribe how the heart rate changes and explain why these changes happen. (6)",
+    "hints": [
+     "Split the graph into rest, exercise and recovery, and quote values.",
+     "Link heart rate to the oxygen and glucose needed by muscles."
+    ],
+    "solution": "Heart rate is steady at 70 beats per minute at rest [B1]\nIt rises during exercise to 150 beats per minute [B1]\nAfter exercise it falls gradually and returns to 70 beats per minute [B1]\nDuring exercise muscles contract more, so they need more energy from respiration [B1]\nA faster heart rate supplies more oxygen and glucose to the muscles and removes carbon dioxide faster [B1]\nHeart rate stays raised for a while after exercise because of the oxygen debt (extra oxygen is needed after anaerobic respiration, e.g. to deal with lactic acid) [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Response to exercise",
+    "tier": "Higher",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"78.5\" y1=\"16\" x2=\"78.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"99\" y1=\"16\" x2=\"99\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"99\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"119.5\" y1=\"16\" x2=\"119.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"160.5\" y1=\"16\" x2=\"160.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"181\" y1=\"16\" x2=\"181\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"181\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"201.5\" y1=\"16\" x2=\"201.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"242.5\" y1=\"16\" x2=\"242.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"263\" y1=\"16\" x2=\"263\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"263\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"283.5\" y1=\"16\" x2=\"283.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"324.5\" y1=\"16\" x2=\"324.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"345\" y1=\"16\" x2=\"345\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"345\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">14</text><line x1=\"365.5\" y1=\"16\" x2=\"365.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">16</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">80</text><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">120</text><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">140</text><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">160</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,219.4 119.5,219.4 140,129 160.5,72.5 181,45.4 201.5,38.6 222,38.6 242.5,101.9 263,147.1 283.5,176.5 304,196.8 324.5,210.4 345,219.4 386,219.4\" /><line x1=\"119.5\" y1=\"28\" x2=\"119.5\" y2=\"242\" stroke-dasharray=\"5 4\"/><text x=\"119.5\" y=\"24\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">start</text><line x1=\"222\" y1=\"28\" x2=\"222\" y2=\"242\" stroke-dasharray=\"5 4\"/><text x=\"222\" y=\"24\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">stop</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / minutes</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Heart rate / beats per minute</text></svg>",
+     "alt": "Heart rate is 70 until 3 minutes, rises to 150 by 7 minutes, and falls back to 70 between 8 and 14 minutes."
+    }
    }
   ]
  },

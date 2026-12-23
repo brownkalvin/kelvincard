@@ -80,6 +80,27 @@
     "year": "June 2022",
     "paper": "AQA Paper 1 Section C",
     "subtopic": "Programming concepts"
+   },
+   {
+    "id": "cs-aqa-n26-prog1",
+    "marks": 7,
+    "prompt": "A function is written in pseudocode:\n\nFUNCTION mystery(n)\n  IF n < 10 THEN\n    RETURN n\n  ELSE\n    RETURN (n MOD 10) + mystery(n DIV 10)\n  ENDIF\nENDFUNCTION\n\n(i) Trace the call mystery(472), showing each call and the value it returns. (4)\n(ii) State what the function works out. (1)\n(iii) Give one advantage and one disadvantage of writing this with recursion instead of a loop. (2)",
+    "hints": [
+     "MOD 10 gives the last digit; DIV 10 removes it.",
+     "Write down each call until you reach the base case, then work back up."
+    ],
+    "solution": "(i) mystery(472) = 2 + mystery(47) [B1]\nmystery(47) = 7 + mystery(4) [B1]\nmystery(4) returns 4 (base case) [B1]\nmystery(47) returns 11 and mystery(472) returns 13 [B1]\n(ii) The sum of the digits of n [B1]\n(iii) Advantage: the code is short and matches the way the problem is defined [B1]\nDisadvantage: each call uses a stack frame, so it needs more memory and could overflow the stack [B1]"
+   },
+   {
+    "id": "cs-aqa-n26-prog2",
+    "marks": 7,
+    "prompt": "A school wants a program to store details of the instruments that it lends out. Each instrument has a name, a serial number and a flag that shows whether it is on loan.\n(i) Describe a class that could be used. Give its attributes and two suitable methods. (3)\n(ii) Explain why the attributes should be private. (2)\n(iii) Some instruments are electric and must be safety-tested each year. Explain how inheritance could be used to deal with these. (2)",
+    "hints": [
+     "A class groups the data about an instrument with the things you can do to it.",
+     "If the attributes are private, how does other code change them?",
+     "An electric instrument is an instrument with something extra."
+    ],
+    "solution": "(i) A class Instrument with attributes name, serialNumber and onLoan [B1]\nA method such as lend(), which sets onLoan to true [B1]\nA second method such as returnItem() or isAvailable() [B1]\n(ii) Other code can only change them through the class's methods (encapsulation) [B1]\nSo checks can be made, e.g. an instrument that is already on loan can't be lent again [B1]\n(iii) Make a subclass ElectricInstrument that inherits everything from Instrument [B1]\nAdd a new attribute such as lastTestDate, and a method to record or check a test [B1]"
    }
   ]
  },
@@ -1678,6 +1699,17 @@
     "year": "June 2022",
     "paper": "AQA Paper 2 Q6",
     "subtopic": "Individual and corporate responsibility"
+   },
+   {
+    "id": "cs-aqa-n26-cons1",
+    "marks": 9,
+    "prompt": "A supermarket plans to use cameras with facial recognition to spot people who have been caught shoplifting before.\nDiscuss the legal, ethical and social issues that the supermarket should think about. (9)",
+    "hints": [
+     "Cover both sides. Who benefits, and who could be harmed?",
+     "Use the ideas in data protection law: a clear purpose, only what is needed, kept secure and not kept for too long.",
+     "What happens if the system gets it wrong? Is that equally likely for everyone?"
+    ],
+    "solution": "Any 9 – max 9 marks. Reach a conclusion that your points support.\nLegal: a face scan is biometric data, which data protection law treats as specially sensitive [B1]\nLegal: the shop needs a lawful reason and must tell customers clearly that it is being used [B1]\nLegal: data must be stored securely and deleted when it is no longer needed [B1]\nEthical: every shopper is scanned, though nearly all have done nothing wrong [B1]\nEthical: a false match could lead to an innocent person being accused in public [B1]\nEthical: accuracy can vary between groups if the training data was unbalanced, which is unfair [B1]\nSocial: less theft may keep prices lower and make staff safer [B1]\nSocial: people may feel watched and choose to shop elsewhere, and some have no other shop nearby [B1]\nConclusion: e.g. only justified if a person checks each match, data on non-matches is deleted at once and there is a way to appeal [B1]"
    }
   ]
  },
@@ -2374,6 +2406,26 @@
     "year": "June 2023",
     "paper": "AQA Paper 2 Q8",
     "subtopic": "Distributed processing"
+   },
+   {
+    "id": "cs-aqa-n26-big1",
+    "marks": 6,
+    "prompt": "A bike-hire company collects the position of each of its 8000 bikes every 10 seconds, along with messages typed by customers and photos of damaged bikes.\n(i) Explain how this data shows the three features of Big Data. (3)\n(ii) Calculate how many position readings are collected in one day. (2)\n(iii) Give one reason why a relational database may not be suitable. (1)",
+    "hints": [
+     "The three features all begin with V.",
+     "For (ii), work out the readings per bike in a day first."
+    ],
+    "solution": "(i) Volume: there is too much data to fit on one server [B1]\nVelocity: it arrives continuously and must be dealt with quickly [B1]\nVariety: it is a mixture of structured positions, text and images [B1]\n(ii) $24 \\times 60 \\times 6 = 8640$ readings per bike [M1]\n$8640 \\times 8000 = 69\\,120\\,000$ [A1]\n(iii) Text and photos have no fixed structure, so they don't fit well into tables (or: relational databases don't spread easily over many servers) [B1]"
+   },
+   {
+    "id": "cs-aqa-n26-big2",
+    "marks": 5,
+    "prompt": "A fact-based model is used to store data about library members.\n(i) State what is meant by a fact in this model. (1)\n(ii) A member changes address. Explain how this is recorded, and give one benefit of doing it this way. (3)\n(iii) State what the nodes and edges stand for in a graph schema. (1)",
+    "hints": [
+     "In a fact-based model nothing is ever overwritten.",
+     "How would you know which address is the current one?"
+    ],
+    "solution": "(i) A single piece of information that is stored once and never changed [B1]\n(ii) A new fact is added with the new address; the old fact is kept [B1]\nEach fact has a timestamp, so the newest one gives the current address [B1]\nBenefit: nothing is lost if a mistake is made, because the old data is still there (or: a full history is kept) [B1]\n(iii) Nodes are entities and edges are the relationships between them [B1]"
    }
   ]
  },
@@ -2497,6 +2549,16 @@
     "year": "June 2023",
     "paper": "AQA Paper 2 Q12",
     "subtopic": "Recursive functions"
+   },
+   {
+    "id": "cs-aqa-n26-func1",
+    "marks": 6,
+    "prompt": "In a functional programming language:\ndouble x = x * 2\nisBig x = x > 10\n(i) Give the result of map double [3, 8, 5]. (1)\n(ii) Give the result of filter isBig (map double [3, 8, 5]). (1)\n(iii) Give the result of foldl (+) 0 [6, 16, 10], and explain in words what fold does. (2)\n(iv) Explain why functions with no side effects are easier to run on many processors at once. (2)",
+    "hints": [
+     "Work from the inside out: do the map before the filter.",
+     "Fold turns a whole list into a single value."
+    ],
+    "solution": "(i) [6, 16, 10] [B1]\n(ii) [16], because 10 is not greater than 10 [B1]\n(iii) 32 [B1]\nIt combines the items of a list one at a time with a function, starting from a given value [B1]\n(iv) The result depends only on the inputs, and nothing outside the function is changed [B1]\nSo the parts can run in any order, or at the same time, without affecting each other [B1]"
    }
   ]
  },
@@ -2581,6 +2643,26 @@
     "year": "June 2022",
     "paper": "AQA Paper 1 Section B",
     "subtopic": "Testing and prototyping"
+   },
+   {
+    "id": "cs-aqa-n26-sys1",
+    "marks": 6,
+    "prompt": "A clinic wants a new appointment system to replace its paper diary.\n(i) Describe two methods the analyst could use to find out what is needed, with an advantage of each. (4)\n(ii) Explain why the developer might make a prototype before writing the full system. (2)",
+    "hints": [
+     "Think about who uses the diary now and how you could learn from them.",
+     "What might users only notice once they can see a screen?"
+    ],
+    "solution": "(i) Interview the receptionists and doctors [B1]\nfollow-up questions can be asked straight away [B1]\nWatch the current system being used (or study the paper diary) [B1]\nthis shows what really happens, including steps that staff forget to mention [B1]\n(ii) Users can try it and give feedback early [B1]\nso misunderstandings are fixed before a lot of time has been spent on the full system [B1]"
+   },
+   {
+    "id": "cs-aqa-n26-sys2",
+    "marks": 6,
+    "prompt": "A function returns the ticket price for an age from 0 to 120. Under 5s go free, ages 5 to 15 pay £4 and everyone else pays £9.\n(i) Give a suitable set of test data with the expected results, covering normal, boundary and erroneous data. (4)\n(ii) Explain the difference between black-box and white-box testing of this function. (2)",
+    "hints": [
+     "The boundaries are where the price changes. Test the values on each side.",
+     "What should happen for an age such as −3 or \"ten\"?"
+    ],
+    "solution": "(i) Normal data, e.g. 10 gives £4 [B1]\nBoundary data, e.g. 4 gives £0 and 5 gives £4 [B1]\nBoundary data, e.g. 15 gives £4 and 16 gives £9 [B1]\nErroneous data, e.g. −3 or \"ten\" is rejected with a message [B1]\n(ii) Black-box testing checks the outputs for given inputs without looking at the code [B1]\nWhite-box testing uses knowledge of the code to make sure every path through it is tested [B1]"
    }
   ]
  }

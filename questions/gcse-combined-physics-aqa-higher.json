@@ -2887,6 +2887,38 @@
     "subtopic": "Power",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Physics Paper 1 style · Electricity · family 1"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-iv",
+    "marks": 6,
+    "prompt": "The diagram shows a circuit used to investigate a filament lamp.\nDescribe how to use the circuit to obtain a current–potential difference graph for the lamp. Describe the shape of the graph and explain it. (6)",
+    "hints": [
+     "What does the variable resistor allow you to change?",
+     "What happens to the temperature and resistance of the filament as the current increases?"
+    ],
+    "solution": "Record the current and the potential difference from the ammeter and voltmeter [B1]\nAdjust the variable resistor to change the current, and record more pairs of readings [B1]\nReverse the connections to the supply to get negative values, then plot current against potential difference [B1]\nThe graph is a curve through the origin that gets less steep at higher potential differences [B1]\nAs the current increases, the filament gets hotter [B1]\nSo its resistance increases [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "I–V characteristics",
+    "tier": "Higher",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 320 215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:400px\"><line x1=\"40\" y1=\"40\" x2=\"125\" y2=\"40\" /><line x1=\"125\" y1=\"28\" x2=\"125\" y2=\"52\" /><line x1=\"135\" y1=\"32\" x2=\"135\" y2=\"48\" stroke-width=\"5\"/><line x1=\"135\" y1=\"40\" x2=\"280\" y2=\"40\" /><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"65\" /><rect x=\"271\" y=\"65\" width=\"18\" height=\"40\" /><line x1=\"262\" y1=\"100\" x2=\"300\" y2=\"72\" /><path d=\"M292 72 L300 72 L297 80\"/><line x1=\"280\" y1=\"105\" x2=\"280\" y2=\"130\" /><text x=\"255\" y=\"90\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">variable</text><text x=\"255\" y=\"103\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">resistor</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"70\" /><circle cx=\"40\" cy=\"85\" r=\"15\" /><text x=\"40\" y=\"90\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"130\" /><line x1=\"40\" y1=\"130\" x2=\"130\" y2=\"130\" /><circle cx=\"150\" cy=\"130\" r=\"20\" /><line x1=\"136\" y1=\"116\" x2=\"164\" y2=\"144\" /><line x1=\"164\" y1=\"116\" x2=\"136\" y2=\"144\" /><line x1=\"170\" y1=\"130\" x2=\"280\" y2=\"130\" /><line x1=\"100\" y1=\"130\" x2=\"100\" y2=\"185\" /><line x1=\"200\" y1=\"130\" x2=\"200\" y2=\"185\" /><line x1=\"100\" y1=\"185\" x2=\"135\" y2=\"185\" /><circle cx=\"150\" cy=\"185\" r=\"15\" /><line x1=\"165\" y1=\"185\" x2=\"200\" y2=\"185\" /><text x=\"150\" y=\"190\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">V</text><circle cx=\"100\" cy=\"130\" r=\"3\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"130\" r=\"3\" fill=\"currentColor\"/></svg>",
+     "alt": "Circuit with a battery, a variable resistor, an ammeter and a filament lamp in series, and a voltmeter across the lamp."
+    }
+   },
+   {
+    "id": "gcse-cp-aqa-lr-plug",
+    "marks": 6,
+    "prompt": "A metal kettle is connected to the mains with a three-core cable.\nDescribe the job of each of the three wires. Explain how the earth wire and the fuse protect the user if the live wire touches the metal case. (6)",
+    "hints": [
+     "Give the potential difference of the live wire.",
+     "What happens to the size of the current if the live wire touches the earthed case?"
+    ],
+    "solution": "The live wire carries the alternating potential difference from the supply (about 230 V) [B1]\nThe neutral wire completes the circuit and is at or close to 0 V [B1]\nThe earth wire is a safety wire at 0 V that only carries a current if there is a fault [B1]\nIf the live wire touches the case, a large current flows through the earth wire to the ground [B1]\nThe large current melts the fuse [B1]\nThis disconnects the live wire, so the case is not live and the user does not get a shock [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Mains electricity and safety",
+    "tier": "Higher"
    }
   ]
  },
@@ -5348,6 +5380,38 @@
     "subtopic": "Isotopes",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Physics Paper 1 style · Atomic structure · family 1"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-radiation",
+    "marks": 6,
+    "prompt": "A teacher has three radioactive sources. One emits alpha, one emits beta and one emits gamma radiation.\nDescribe how the teacher could use paper, aluminium, lead and a detector to work out which source is which. Include safety precautions. (6)",
+    "hints": [
+     "Which material stops each type of radiation?",
+     "Background radiation also gives a reading on the detector."
+    ],
+    "solution": "Measure the background count first (and subtract it from the readings) [B1]\nPlace each source at the same distance from the detector and put the materials in between one at a time [B1]\nThe source whose count falls to background with paper is alpha [B1]\nThe source that passes through paper but is stopped by a few millimetres of aluminium is beta [B1]\nThe source that passes through aluminium and is only reduced by thick lead is gamma [B1]\nA safety precaution, e.g. use long tongs, keep the sources away from people or keep the exposure time short [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Properties of nuclear radiation",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-halflife",
+    "marks": 6,
+    "prompt": "The graph shows how the activity of a radioactive source changes with time. The source is used in a hospital.\nUse the graph to find the half-life of the source. Compare the hazards of being irradiated by the source and being contaminated by it. (6)",
+    "hints": [
+     "Find the time taken for the activity to halve. Check with a second pair of values.",
+     "Contamination means that radioactive material is on or inside the body."
+    ],
+    "solution": "The activity falls from 800 Bq to 400 Bq [B1]\nSo the half-life is 6 hours [B1]\nIrradiation is being exposed to radiation from a source outside the body [B1]\nThe exposure stops when the person moves away or the source is shielded [B1]\nContamination is having radioactive atoms on or inside the body [B1]\nThe atoms keep emitting radiation until they decay or are removed, so cells are exposed for longer [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Half-life, irradiation and contamination",
+    "tier": "Higher",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"71.7\" y1=\"16\" x2=\"71.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"85.3\" y1=\"16\" x2=\"85.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"99\" y1=\"16\" x2=\"99\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"112.7\" y1=\"16\" x2=\"112.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"126.3\" y1=\"16\" x2=\"126.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"153.7\" y1=\"16\" x2=\"153.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"167.3\" y1=\"16\" x2=\"167.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"181\" y1=\"16\" x2=\"181\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"194.7\" y1=\"16\" x2=\"194.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"208.3\" y1=\"16\" x2=\"208.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"235.7\" y1=\"16\" x2=\"235.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"249.3\" y1=\"16\" x2=\"249.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"263\" y1=\"16\" x2=\"263\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"276.7\" y1=\"16\" x2=\"276.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"290.3\" y1=\"16\" x2=\"290.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">18</text><line x1=\"317.7\" y1=\"16\" x2=\"317.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"331.3\" y1=\"16\" x2=\"331.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"345\" y1=\"16\" x2=\"345\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"358.7\" y1=\"16\" x2=\"358.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"372.3\" y1=\"16\" x2=\"372.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">24</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"227.9\" x2=\"386\" y2=\"227.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"213.8\" x2=\"386\" y2=\"213.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"217.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"199.6\" x2=\"386\" y2=\"199.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"189.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">200</text><line x1=\"58\" y1=\"171.4\" x2=\"386\" y2=\"171.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"157.3\" x2=\"386\" y2=\"157.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"161.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">300</text><line x1=\"58\" y1=\"143.1\" x2=\"386\" y2=\"143.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">400</text><line x1=\"58\" y1=\"114.9\" x2=\"386\" y2=\"114.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"100.8\" x2=\"386\" y2=\"100.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"104.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">500</text><line x1=\"58\" y1=\"86.6\" x2=\"386\" y2=\"86.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"76.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">600</text><line x1=\"58\" y1=\"58.4\" x2=\"386\" y2=\"58.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"44.3\" x2=\"386\" y2=\"44.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"48.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">700</text><line x1=\"58\" y1=\"30.1\" x2=\"386\" y2=\"30.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">800</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,16 63.5,26.2 68.9,36 74.4,45.3 79.9,54.1 85.3,62.6 90.8,70.7 96.3,78.5 101.7,85.8 107.2,92.9 112.7,99.6 118.1,106.1 123.6,112.2 129.1,118.1 134.5,123.7 140,129 145.5,134.1 150.9,139 156.4,143.6 161.9,148.1 167.3,152.3 172.8,156.4 178.3,160.2 183.7,163.9 189.2,167.4 194.7,170.8 200.1,174 205.6,177.1 211.1,180 216.5,182.8 222,185.5 227.5,188.1 232.9,190.5 238.4,192.8 243.9,195 249.3,197.2 254.8,199.2 260.3,201.1 265.7,203 271.2,204.7 276.7,206.4 282.1,208 287.6,209.5 293.1,211 298.5,212.4 304,213.8 309.5,215 314.9,216.2 320.4,217.4 325.9,218.5 331.3,219.6 336.8,220.6 342.3,221.6 347.7,222.5 353.2,223.4 358.7,224.2 364.1,225 369.6,225.8 375.1,226.5 380.5,227.2 386,227.9\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / hours</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Activity / Bq</text></svg>",
+     "alt": "Activity falls from 800 Bq to 400 Bq at 6 hours, 200 Bq at 12 hours and 100 Bq at 18 hours."
+    }
    }
   ]
  },
@@ -8692,6 +8756,34 @@
     "subtopic": "Sound",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Physics Paper 2 style · Waves · family 1"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-ripple",
+    "marks": 6,
+    "prompt": "Describe how a student could use a ripple tank to find the speed of water waves. (6)",
+    "hints": [
+     "You need the frequency and the wavelength.",
+     "It is more accurate to measure across several waves than just one."
+    ],
+    "solution": "Use a vibrating bar (motor) to make waves in shallow water [B1]\nShine a lamp above the tank so that the waves show as shadows on a screen or paper below [B1]\nCount the number of waves passing a point in a set time, e.g. 10 seconds, and divide by the time to find the frequency [B1]\nMeasure the length of several waves with a ruler and divide by the number of waves to find the wavelength [B1]\nTake a photo or use a strobe light so that the waves appear still [B1]\nWave speed = frequency × wavelength [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Measuring waves in a ripple tank",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-em",
+    "marks": 6,
+    "prompt": "Microwaves, ultraviolet and X-rays are all electromagnetic waves.\nFor each type, describe one use and explain why it is suitable or describe one danger. Then compare the frequencies of the three types. (6)",
+    "hints": [
+     "Give a use for each type first.",
+     "High-frequency waves carry more energy and can be ionising."
+    ],
+    "solution": "Microwaves are used for satellite communications or cooking food [B1]\nThey pass through the atmosphere (or are absorbed by food, heating it; they can also heat body tissue) [B1]\nUltraviolet is used in sun beds, energy-efficient lamps or security marking, but it can cause skin ageing and skin cancer [B1]\nX-rays are used to make images of bones [B1]\nThey pass through soft tissue but are absorbed by bone (or they are ionising, so can cause mutations and cancer) [B1]\nX-rays have the highest frequency, then ultraviolet, and microwaves have the lowest [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Uses and dangers of electromagnetic waves",
+    "tier": "Higher"
    }
   ]
  },
@@ -9600,6 +9692,34 @@
     "subtopic": "Magnetic fields",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Physics Paper 2 style · Magnetism and electromagnetism · family 1"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-electromag",
+    "marks": 6,
+    "prompt": "Plan an investigation to find out how the number of turns on a coil affects the strength of an electromagnet. (6)",
+    "hints": [
+     "How can you measure the strength using small steel paper clips?",
+     "The current must be kept the same. How will you check it?"
+    ],
+    "solution": "Wrap insulated wire around an iron core and connect it to a d.c. power supply [B1]\nCount the number of turns, e.g. start with 10 [B1]\nSwitch on and measure the strength by counting how many paper clips the electromagnet holds [B1]\nRepeat with different numbers of turns, e.g. 20, 30, 40 and 50 [B1]\nKeep the current the same, using an ammeter and a variable resistor [B1]\nRepeat each test and calculate a mean [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating electromagnets",
+    "tier": "Higher"
+   },
+   {
+    "id": "gcse-cp-aqa-lr-plot",
+    "marks": 6,
+    "prompt": "Describe how to use a small plotting compass to draw the magnetic field pattern around a bar magnet. Describe the pattern you would expect to see. (6)",
+    "hints": [
+     "Describe marking dots and moving the compass on.",
+     "Mention the direction of the field lines and where they are closest together."
+    ],
+    "solution": "Place the magnet on paper, draw around it, and put the compass near one pole [B1]\nMark a dot at each end of the compass needle [B1]\nMove the compass so that one end of the needle is at the last dot, and repeat until you reach the other pole [B1]\nJoin the dots to make a field line, then repeat from other starting points [B1]\nThe field lines go from the north pole to the south pole [B1]\nThe lines are closest together at the poles, where the field is strongest [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Magnetic fields",
+    "tier": "Higher"
    }
   ]
  }
