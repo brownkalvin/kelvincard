@@ -1,0 +1,20 @@
+/* "Balloon Meadow" shop style: colours, the countryside picture and the floating balloons. The rest is in scenic.css, which loads first. */
+:root[data-world="balloons"]{
+  --bg:#cfe9f7; --panel:#fffdf6; --panel-2:#f3f4e4; --ink:#17301f; --sub:#2b4433; --line:rgba(40,80,50,.24); --accent:#8c2717; --accent-ink:#fff;
+  --glass:rgba(255,253,244,.92); --glass-border:rgba(40,80,50,.2); --scene:url("scenes/balloons-light.svg");
+  --b1:url("scenes/balloon-1-light.svg"); --b2:url("scenes/balloon-2-light.svg"); --b3:url("scenes/balloon-3-light.svg");
+}
+:root[data-world="balloons"][data-dark]{
+  --bg:#1a2547; --panel:#1c2a3f; --panel-2:#263750; --ink:#fdf8ea; --sub:#d6dde6; --line:rgba(200,220,240,.22); --accent:#ffd27a; --accent-ink:#2e1c00;
+  --glass:rgba(22,33,52,.93); --glass-border:rgba(200,220,240,.18); --scene:url("scenes/balloons-dark.svg");
+  --b1:url("scenes/balloon-1-dark.svg"); --b2:url("scenes/balloon-2-dark.svg"); --b3:url("scenes/balloon-3-dark.svg");
+}
+/* Near balloons keep to the margins on a wide screen. They sit in two groups so they do not move together. */
+:root[data-world="balloons"]:not(:has(.printing-paper))::after,[data-world="balloons"] body:not(.printing-paper)::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;will-change:transform;}
+:root[data-world="balloons"]:not(:has(.printing-paper))::after{background:var(--b1) 1.5% 34%/clamp(60px,8.5vw,150px) auto no-repeat,var(--b3) 91% 66%/clamp(34px,4vw,70px) auto no-repeat;animation:balloon-a 26s ease-in-out infinite alternate;}
+[data-world="balloons"] body:not(.printing-paper)::after{background:var(--b2) 98.5% 26%/clamp(48px,7vw,124px) auto no-repeat,var(--b1) 8% 72%/clamp(28px,3.2vw,56px) auto no-repeat;animation:balloon-b 34s ease-in-out infinite alternate;}
+:root[data-world="balloons"]:has(body.practising)::after,[data-world="balloons"] body.practising::after{animation-play-state:paused;}
+@keyframes balloon-a{from{transform:translate(0,3vh);}to{transform:translate(1.2vw,-7vh);}}
+@keyframes balloon-b{from{transform:translate(0,-5vh);}to{transform:translate(-1.4vw,6vh);}}
+/* On a phone there are no margins, so the balloons fade back behind the text */
+@media (max-width:999px){ :root[data-world="balloons"]::after,[data-world="balloons"] body::after{opacity:.35;} }
