@@ -734,10 +734,10 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 }
 @media (min-width:1000px){
   .work{grid-template-columns:minmax(0,1fr) 310px;gap:22px;}
-  .work-side{position:sticky;top:16px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;padding:14px 18px 18px;box-shadow:var(--shadow-sm);}
-  body.has-tabbar{padding-left:96px;}
-  .tab-bar{right:auto;top:0;width:96px;flex-direction:column;justify-content:flex-start;gap:8px;padding:22px 10px;border-top:none;border-right:.5px solid var(--glass-border);}
-  .tab-btn{flex:none;width:100%;padding:10px 4px;border-radius:16px;font-size:.72rem;}
+  .work-side{position:sticky;top:78px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;padding:14px 18px 18px;box-shadow:var(--shadow-sm);}
+  body.has-tabbar{padding-top:62px;} body.has-tabbar #mjNote{top:62px !important;}
+  .tab-bar{top:0;bottom:auto;height:62px;justify-content:center;gap:8px;padding:8px 18px;border-top:none;border-bottom:.5px solid var(--glass-border);}
+  .tab-btn{flex:0 1 132px;flex-direction:row;justify-content:center;gap:8px;height:100%;padding:0 14px;border-radius:14px;font-size:.92rem;}
   body.has-tabbar .wrap{padding-bottom:40px;} body.has-tabbar .toast{bottom:20px;}
 }
 /* Subject colours. --c is set on each block; --ct is the same colour made readable as text on the page. */
@@ -903,8 +903,17 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .heat-any{position:relative;width:34px;height:34px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
 html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 @media (max-width:420px){ .pane-head{flex-wrap:wrap;} .pane-head h2{flex:1 1 auto;} .pane-head .link-btn{max-width:none;} .topic-tools .btn-ghost{padding-inline:12px;} }
+/* Shop styles */
+.style-grid{display:grid;gap:12px;margin-bottom:28px;} .shop-card.style-card{flex-direction:row;flex-wrap:wrap;gap:16px;padding:14px;} .style-info{flex:1 1 230px;display:flex;flex-direction:column;gap:6px;} .style-info p{margin:0;font-size:.88rem;color:var(--sub);} .style-info .shop-btn{margin-top:auto;}
+.style-shot{position:relative;flex:1 1 230px;height:150px;overflow:hidden;border:2px solid #000;}
+.style-blocks{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='48' viewBox='0 0 16 12' shape-rendering='crispEdges'%3E%3Cpath fill='%2379553a' d='M0 0h16v12h-16z'/%3E%3Cpath fill='%23593d29' d='M2 10h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M3 8h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M7 10h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M8 7h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M8 9h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M6 4h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M1 10h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M4 4h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M13 5h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M0 5h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M6 7h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M0 5h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M0 5h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M15 7h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M2 10h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M2 6h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M1 4h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M4 8h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M1 5h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M12 7h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M1 9h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M2 9h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M11 11h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M12 7h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M0 10h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M10 4h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M3 7h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M14 8h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M2 8h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M9 5h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M1 4h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M13 11h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M7 5h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M7 5h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M11 9h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M9 6h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M8 4h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M5 8h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M3 6h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M1 4h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M6 10h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M0 9h1v1h-1z'/%3E%3Cpath fill='%236b4a31' d='M4 11h1v1h-1z'/%3E%3Cpath fill='%23593d29' d='M8 6h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M9 5h1v1h-1z'/%3E%3Cpath fill='%23866043' d='M13 11h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M0 0h1v2h-1zM1 0h1v3h-1zM2 0h1v2h-1zM3 0h1v4h-1zM4 0h1v4h-1zM5 0h1v2h-1zM6 0h1v2h-1zM7 0h1v2h-1zM8 0h1v2h-1zM9 0h1v4h-1zM10 0h1v3h-1zM11 0h1v3h-1zM12 0h1v2h-1zM13 0h1v2h-1zM14 0h1v3h-1zM15 0h1v3h-1z'/%3E%3Cpath fill='%235d9940' d='M0 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M0 1h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M1 0h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M1 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M2 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M2 1h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M3 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M3 1h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M4 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M4 1h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M5 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M5 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M6 0h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M6 1h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M7 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M7 1h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M8 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M8 1h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M9 0h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M9 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M10 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M10 1h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M11 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M11 1h1v1h-1z'/%3E%3Cpath fill='%235d9940' d='M12 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M12 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M13 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M13 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M14 0h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M14 1h1v1h-1z'/%3E%3Cpath fill='%236aa84a' d='M15 0h1v1h-1z'/%3E%3Cpath fill='%2379b957' d='M15 1h1v1h-1z'/%3E%3C/svg%3E") 0 100% repeat-x,linear-gradient(90deg,#a9cdf7 50%,#1d1915 50%);}
+.style-blocks i{position:absolute;bottom:44px;width:40px;height:40px;border:2px solid #000;box-shadow:inset 3px 3px 0 rgba(255,255,255,.4),inset -3px -3px 0 rgba(0,0,0,.35);background:#2456c7;} .style-blocks i:nth-child(1){left:12%;} .style-blocks i:nth-child(2){left:12%;bottom:84px;background:#b3265e;} .style-blocks i:nth-child(3){right:12%;background:#17784a;}
+.style-blocks b{position:absolute;left:50%;top:26px;transform:translateX(-50%);padding:7px 20px;border:2px solid #000;background:#3b7d29;color:#fff;box-shadow:inset 2px 2px 0 rgba(255,255,255,.4),inset -2px -3px 0 rgba(0,0,0,.35);}
+.world-nether{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='48' viewBox='0 0 16 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23dd5a14' d='M0 0h16v12h-16z'/%3E%3Cpath fill='%23c9410f' d='M4 5h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M10 5h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M10 5h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M1 11h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M11 7h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M6 5h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M4 5h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M13 7h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M11 9h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M12 7h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M13 6h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M14 11h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M10 8h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M10 8h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M5 7h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M8 5h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M10 10h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M4 6h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M8 8h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M5 10h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M9 7h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M14 5h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M8 6h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M14 6h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M2 4h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M10 10h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M0 9h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M3 5h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M12 10h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M2 9h2v1h-2z'/%3E%3Cpath fill='%23c9410f' d='M14 8h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M11 8h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M14 6h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M3 3h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M5 8h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M4 6h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M12 11h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M14 6h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M1 9h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M7 8h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M8 3h2v1h-2z'/%3E%3Cpath fill='%23ff9a2a' d='M4 4h2v1h-2z'/%3E%3Cpath fill='%23b5360c' d='M4 7h2v1h-2z'/%3E%3Cpath fill='%23f07a1c' d='M7 11h2v1h-2z'/%3E%3Cpath fill='%23ffb52e' d='M0 0h1v1h-1z'/%3E%3Cpath fill='%23ffd23f' d='M1 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M2 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M3 0h1v3h-1z'/%3E%3Cpath fill='%23ffd23f' d='M4 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M5 0h1v1h-1z'/%3E%3Cpath fill='%23ffb52e' d='M6 0h1v2h-1z'/%3E%3Cpath fill='%23ffe678' d='M7 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M8 0h1v3h-1z'/%3E%3Cpath fill='%23ffe678' d='M9 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M10 0h1v3h-1z'/%3E%3Cpath fill='%23ffe678' d='M11 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M12 0h1v2h-1z'/%3E%3Cpath fill='%23ffe678' d='M13 0h1v2h-1z'/%3E%3Cpath fill='%23ffb52e' d='M14 0h1v2h-1z'/%3E%3Cpath fill='%23ffe678' d='M15 0h1v2h-1z'/%3E%3C/svg%3E") 0 100% repeat-x,linear-gradient(90deg,#e88c69 50%,#2a0e0e 50%);} .world-nether b{background:#a8321a;}
+.world-end{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='48' viewBox='0 0 16 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23d9d9a0' d='M0 0h16v12h-16z'/%3E%3Cpath fill='%23cfcf96' d='M6 9h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M4 10h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M12 10h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M2 11h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M3 3h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M5 9h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M2 6h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M11 3h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M11 9h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M7 3h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M8 10h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M1 8h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M2 4h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M12 3h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M2 11h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M5 9h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M2 5h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M0 10h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M1 6h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M10 4h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M8 10h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M13 9h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M5 5h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M6 7h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M7 11h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M5 10h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M4 3h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M2 10h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M7 4h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M9 11h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M9 8h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M9 4h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M10 5h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M5 8h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M12 7h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M1 5h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M14 5h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M5 5h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M0 11h2v1h-2z'/%3E%3Cpath fill='%23bdbd84' d='M3 9h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M11 3h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M7 11h2v1h-2z'/%3E%3Cpath fill='%23e3e2ac' d='M10 6h2v1h-2z'/%3E%3Cpath fill='%23cfcf96' d='M2 11h2v1h-2z'/%3E%3Cpath fill='%23f3f2c4' d='M0 0h1v3h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M1 0h1v3h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M2 0h1v2h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M3 0h1v2h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M4 0h1v1h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M5 0h1v2h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M6 0h1v3h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M7 0h1v2h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M8 0h1v2h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M9 0h1v1h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M10 0h1v2h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M11 0h1v1h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M12 0h1v2h-1z'/%3E%3Cpath fill='%23f3f2c4' d='M13 0h1v2h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M14 0h1v3h-1z'/%3E%3Cpath fill='%23e9e8b4' d='M15 0h1v2h-1z'/%3E%3C/svg%3E") 0 100% repeat-x,linear-gradient(90deg,#d5c3ea 50%,#0b0713 50%);} .world-end b{background:#75429c;}
 /* Decks that fill themselves */
-.auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:start;margin-bottom:28px;}
+.auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-bottom:28px;} .auto-decks:not(:has(.open)){grid-auto-rows:1fr;}
+.auto-deck{display:flex;flex-direction:column;} .auto-deck:not(.open) .auto-actions{margin-block:auto;}
 .auto-decks .auto-deck{grid-column:auto;} .auto-decks .auto-deck.open{grid-column:1/-1;}
 .auto-deck header b{margin-left:auto;font-size:1.5rem;font-variant-numeric:tabular-nums;} .auto-deck p{margin:0;padding:13px 14px;font-size:.88rem;color:var(--sub);}
 .auto-actions{display:flex;gap:8px;padding:12px;} .auto-actions button{flex:1;width:auto;min-height:44px;padding:8px 10px;} .auto-deck .btn-primary{background:var(--c);color:#fff;box-shadow:none;} .auto-deck .btn-ghost{background:var(--tint);color:var(--ct);}
@@ -4201,8 +4210,19 @@ const THEMES = [
   { id:"violet",  name:"Violet",   price:700,
     light:{accent:"#af52de", ink:"#ffffff", bg:"#f8f2fc"}, dark:{accent:"#bf5af2", ink:"#ffffff", bg:"#0b070e"} },
   { id:"rainbow", name:"Full Rainbow", price:800, rainbow:true,
-    light:{accent:"#5856d6", ink:"#ffffff", bg:"#f7f5fb"}, dark:{accent:"#bf5af2", ink:"#ffffff", bg:"#0a080d"} }
+    light:{accent:"#5856d6", ink:"#ffffff", bg:"#f7f5fb"}, dark:{accent:"#bf5af2", ink:"#ffffff", bg:"#0a080d"} },
+  // Styles change the whole look, not just the colours. Each has a file, styles/<id>.css, loaded only while it is in use.
+  // "base" names another style to load first, so a new world only needs its own colours and textures.
+  { id:"blocks", name:"Block World", price:1500, style:true, text:"Pixel blocks, item slots and a hotbar menu. Blue skies in light mode, a dark cave in dark mode.",
+    light:{accent:"#24571a", ink:"#ffffff", bg:"#a9cdf7"}, dark:{accent:"#8fe06a", ink:"#0c2205", bg:"#1d1915"} },
+  { id:"nether", name:"Underworld", price:1500, style:true, base:"blocks", text:"Blocks deep underground. Red haze and pale quartz in light mode, a cavern over a lava lake in dark mode.",
+    light:{accent:"#5c0d06", ink:"#ffffff", bg:"#e88c69"}, dark:{accent:"#ffae42", ink:"#2a0e00", bg:"#2a0e0e"} },
+  { id:"end", name:"Outer Void", price:1500, style:true, base:"blocks", text:"Blocks out among the floating islands. A lilac sky in light mode, stars and obsidian in dark mode.",
+    light:{accent:"#5a2285", ink:"#ffffff", bg:"#d5c3ea"}, dark:{accent:"#dba2f5", ink:"#22082f", bg:"#0b0713"} }
 ];
+const STYLES_VERSION = "4";      // change this whenever a file in styles/ changes
+// TEMPORARY, REMOVE BEFORE PUSHING: everything in the shop is unlocked when the site is opened on this computer.
+const LOCAL_UNLOCK = ["localhost","127.0.0.1"].includes(location.hostname);
 const RAINBOW_LIGHT = "#ff3b30,#ff9500,#ffcc00,#34c759,#007aff,#5856d6,#af52de";
 const RAINBOW_DARK  = "#ff453a,#ff9f0a,#ffd60a,#30d158,#0a84ff,#5e5ce6,#bf5af2";
 
@@ -4213,7 +4233,7 @@ function walletCache(){
   return (w && user && w.uid===user.id) ? w : {earned:0, spent:0, owned:[], is_admin:false};
 }
 function coinBalance(){ const w = walletCache(); return Math.max(0, (w.earned||0) - (w.spent||0)); }
-function ownsTheme(id){ const w = walletCache(); return id==="classic" || w.is_admin || (w.owned||[]).includes(id); }
+function ownsTheme(id){ const w = walletCache(); return id==="classic" || LOCAL_UNLOCK || w.is_admin || (w.owned||[]).includes(id); }
 function activeTheme(){ const t = THEMES.find(x=>x.id===loadShop().active.id); return t && ownsTheme(t.id) ? t : THEMES[0]; }
 function carryCoinsBeforeReset(){} // coins live on the server, so resetting practice progress never touches them
 function coinsFor(attempt){ return Math.max(0, Math.floor(ratingDelta(attempt.rating, attempt.hints, attempt.marks||1) + 1e-9)); }
@@ -4271,10 +4291,18 @@ async function flushAwards(){
 
 function themeVars(v){ return `--accent:${v.accent};--accent-ink:${v.ink};--bg:${v.bg};`; }
 function applyShopTheme(){
-  const t = activeTheme();
+  const t = activeTheme(), root = document.documentElement;
+  const sheets = t.style ? [t.base, t.id].filter(Boolean).map(id=>`styles/${id}.css?v=${STYLES_VERSION}`) : [];
+  const old = [...document.querySelectorAll("link.shop-style")];
+  if(sheets.join()!==old.map(l=>l.getAttribute("href")).join()){
+    old.forEach(l=>l.remove());
+    sheets.forEach(href=>{ const l = document.createElement("link"); l.className = "shop-style"; l.rel = "stylesheet"; l.href = href; l.onload = ()=>slideBubbles(); document.head.appendChild(l); });
+  }
+  if(t.style){ root.dataset.style = t.base || t.id; root.dataset.world = t.id; } else { delete root.dataset.style; delete root.dataset.world; }
+  root.toggleAttribute("data-dark", isDarkActive());
   let el = document.getElementById("shopThemeStyle");
   if(!el){ el = document.createElement("style"); el.id = "shopThemeStyle"; document.head.appendChild(el); }
-  if(t.id==="classic"){ el.textContent = ""; return; }
+  if(t.id==="classic" || t.style){ el.textContent = ""; return; }
   let css = `:root{${themeVars(t.light)}}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){${themeVars(t.dark)}} }
 :root[data-theme="dark"]{${themeVars(t.dark)}}`;
@@ -4325,7 +4353,7 @@ function coinPillHtml(){
 }
 function renderShop(){
   const w = walletCache(), bal = coinBalance(), active = activeTheme().id;
-  const cards = THEMES.map(t=>{
+  const card = t=>{
     const owned = ownsTheme(t.id), isActive = active===t.id;
     const rb = t.rainbow ? `<div class="swatch-rainbow" style="background:linear-gradient(90deg,${RAINBOW_LIGHT});"></div>` : "";
     const rbD = t.rainbow ? `<div class="swatch-rainbow" style="background:linear-gradient(90deg,${RAINBOW_DARK});"></div>` : "";
@@ -4335,6 +4363,8 @@ function renderShop(){
     else if(!user) action = `<button class="btn-ghost shop-btn" disabled>🪙 ${t.price}</button>`;
     else if(bal >= t.price) action = `<button class="btn-primary shop-btn" data-theme-buy="${t.id}">Buy · 🪙 ${t.price}</button>`;
     else action = `<button class="btn-ghost shop-btn" disabled>🪙 ${t.price} · need ${t.price-bal} more</button>`;
+    if(t.style) return `<div class="shop-card style-card${isActive?" active":""}"><div class="style-shot style-${t.base||t.id} world-${t.id}" aria-hidden="true"><i></i><i></i><i></i><b>Start</b></div>
+      <div class="style-info"><div class="shop-name">${esc(t.name)}</div><p>${esc(t.text)}</p>${action}</div></div>`;
     return `<div class="shop-card${isActive?" active":""}">
       <div class="swatch" aria-hidden="true">
         <div class="swatch-half" style="background:${t.light.bg};">${rb}<span class="swatch-btn" style="background:${t.light.accent};color:${t.light.ink};">Aa</span></div>
@@ -4343,7 +4373,7 @@ function renderShop(){
       <div class="shop-name">${esc(t.name)}${t.price===0?` <span class="pill">Free</span>`:""}</div>
       ${action}
     </div>`;
-  }).join("");
+  };
   const top = !user
     ? `<div class="card shop-balance"><div class="coin-big">🪙</div><div class="sub" style="margin:4px 0 12px;">Coins are saved to your account. Log in or create an account to start earning them.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`
     : `<div class="card shop-balance">
@@ -4352,11 +4382,15 @@ function renderShop(){
       <div class="stat-nums" style="margin-top:8px;">${w.is_admin ? "Admin: every theme is unlocked" : `Earned ${w.earned||0} · Spent ${w.spent||0}`}</div>
     </div>`;
   return `
-    <div class="toprow"><h2>Shop</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
+    <div class="toprow"><h1>Shop</h1><button class="link-btn" id="backSelectBtn">Back</button></div>
     ${top}
-    <h3>Colour themes</h3>
+    ${LOCAL_UNLOCK ? `<div class="road-note"><span>Test mode: everything in the shop is unlocked on this computer only.</span></div>` : ""}
+    <h2 class="shelf-name">Website styles</h2>
+    <div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on.</div>
+    <div class="style-grid">${THEMES.filter(t=>t.style).map(card).join("")}</div>
+    <h2 class="shelf-name">Colour themes</h2>
     <div class="sub" style="margin-bottom:10px;">Each theme works in light and dark mode (left and right of each preview).</div>
-    <div class="shop-grid">${cards}</div>`;
+    <div class="shop-grid">${THEMES.filter(t=>!t.style).map(card).join("")}</div>`;
 }
 function attachShopHandlers(){
   const sbn = document.getElementById("shopBtn");
@@ -4392,7 +4426,9 @@ function applyTheme(){
   const t = localStorage.getItem(THEME_KEY);
   if(t==="dark" || t==="light") document.documentElement.setAttribute("data-theme", t);
   else document.documentElement.removeAttribute("data-theme");
+  document.documentElement.toggleAttribute("data-dark", isDarkActive());
 }
+window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", ()=>applyTheme());
 function isDarkActive(){
   const t = localStorage.getItem(THEME_KEY);
   if(t==="dark") return true;
