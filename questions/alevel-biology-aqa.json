@@ -342,19 +342,6 @@
     "subtopic": "Monosaccharides"
    },
    {
-    "id": "bio-p1-2024-04.1-c",
-    "marks": 1,
-    "prompt": "A mixture of maltose, lactose and sucrose is completely hydrolysed. How many different types of monosaccharide are produced? (1)",
-    "hints": [
-     "List the monosaccharides from each disaccharide.",
-     "Count each type once."
-    ],
-    "solution": "Three (glucose, galactose and fructose). [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 1 Q04.1",
-    "subtopic": "Monosaccharides"
-   },
-   {
     "id": "bio-p1-2024-04.2-a",
     "marks": 3,
     "prompt": "Honey contains glucose and fructose. Describe how to test honey for reducing sugar and give the expected result. (3)",
@@ -1208,19 +1195,6 @@
     "year": "June 2025",
     "paper": "AQA Paper 3 Q04.1",
     "subtopic": "Amino acids"
-   },
-   {
-    "id": "bio-p3-2025-04.1-b",
-    "marks": 1,
-    "prompt": "Name the reaction that joins two amino acids and the molecule released. (1)",
-    "hints": [
-     "Joining.",
-     "Small molecule."
-    ],
-    "solution": "Condensation, releasing water. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Peptide bonds"
    },
    {
     "id": "bio-p3-2025-04.1-c",
@@ -5983,19 +5957,6 @@
     "subtopic": "Animals in antibody production"
    },
    {
-    "id": "bio-p1-2018-07.4-b",
-    "marks": 1,
-    "prompt": "Suggest one ethical issue with using animals to produce antibodies. (1)",
-    "hints": [
-     "Think about the animal's experience.",
-     "Injections and blood collection are involved."
-    ],
-    "solution": "Animals may suffer pain / stress / harm from injections of antigen or repeated bleeding. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 1 Q07.4",
-    "subtopic": "Animals in antibody production"
-   },
-   {
     "id": "bio-p1-2018-07.4-c",
     "marks": 1,
     "prompt": "Antibodies made in mice are often modified to be more like human antibodies before being used as medicines. Suggest why. (1)",
@@ -7087,19 +7048,6 @@
      "Divide by 5000 cm³."
     ],
     "solution": "3000 × 2000 × 43 200 = 2.59 × 10¹¹ molecules [M1]\n÷ 5000 = 5.18 × 10⁷ per cm³. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q04.3",
-    "subtopic": "Antibodies"
-   },
-   {
-    "id": "bio-p3-2025-04.3-b",
-    "marks": 2,
-    "prompt": "5000 plasma cells each make 1500 antibody molecules per second. Blood volume is 6.0 dm³. Calculate the number of antibody molecules per cm³ of blood after 24 hours. (2)",
-    "hints": [
-     "86 400 s.",
-     "÷ 6000 cm³."
-    ],
-    "solution": "5000 × 1500 × 86 400 = 6.48 × 10¹¹ [M1]\n÷ 6000 = 1.08 × 10⁸ per cm³. [A1]",
     "year": "June 2025",
     "paper": "AQA Paper 3 Q04.3",
     "subtopic": "Antibodies"
@@ -8216,19 +8164,6 @@
     "subtopic": "Digestion and absorption"
    },
    {
-    "id": "bio-p1-2017-04.4-c",
-    "marks": 2,
-    "prompt": "Describe the roles of bile salts and lipase in the digestion of lipids. (2)",
-    "hints": [
-     "Bile salts don't digest anything — what do they do to fat droplets?",
-     "What bonds does lipase break?"
-    ],
-    "solution": "Bile salts emulsify lipids into small droplets, increasing surface area (for lipase) [B1]\nLipase hydrolyses (ester bonds in) triglycerides into monoglycerides / glycerol and fatty acids. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 1 Q04.4",
-    "subtopic": "Digestion and absorption"
-   },
-   {
     "id": "bio-p1-2020-02.1-a",
     "marks": 3,
     "prompt": "Amylase was mixed with starch solution at 37 °C. The table shows the composition of samples taken at 10 and 30 minutes. Explain the differences between the two samples. (3)",
@@ -8580,32 +8515,6 @@
     "year": "June 2019",
     "paper": "AQA Paper 2 Q10.5",
     "subtopic": "Drug delivery"
-   },
-   {
-    "id": "bio-p3-2021-05.1-a",
-    "marks": 2,
-    "prompt": "Describe how endopeptidases and exopeptidases together increase the rate of protein digestion. (2)",
-    "hints": [
-     "Where does each cut?",
-     "More ends."
-    ],
-    "solution": "Endopeptidases hydrolyse peptide bonds within the polypeptide, producing shorter chains [B1]\nThis creates more ends for exopeptidases, which remove amino acids from the ends. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Protein digestion"
-   },
-   {
-    "id": "bio-p3-2021-05.1-b",
-    "marks": 2,
-    "prompt": "Describe how amino acids are absorbed in the ileum. (2)",
-    "hints": [
-     "Co-transport.",
-     "Sodium ions."
-    ],
-    "solution": "Sodium ions actively transported out of epithelial cells into the blood, lowering their concentration in the cell [B1]\nAmino acids enter by co-transport with sodium ions, then diffuse into the blood. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Absorption"
    },
    {
     "id": "bio-p3-2021-05.1-c",
@@ -11132,19 +11041,6 @@
     "year": "Specimen",
     "paper": "AQA Paper 2 Q10.3",
     "subtopic": "tRNA"
-   },
-   {
-    "id": "bio-p2-spec-10.3-b",
-    "marks": 3,
-    "prompt": "Describe the role of tRNA in translation. (3)",
-    "hints": [
-     "What does it carry?",
-     "How does it find the codon?"
-    ],
-    "solution": "tRNA carries a specific amino acid [B1]\nAnticodon pairs with the complementary codon on mRNA at the ribosome [B1]\nBrings amino acids in the correct order; peptide bonds form (using ATP). [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q10.3",
-    "subtopic": "tRNA"
    }
   ]
  },
@@ -12900,32 +12796,6 @@
     "subtopic": "Genetic diversity: molecular evidence"
    },
    {
-    "id": "bio-p1-2017-08.4-b",
-    "marks": 3,
-    "prompt": "Describe how comparing the amino acid sequence of a protein can be used to find out how closely related two species are. (3)",
-    "hints": [
-     "The same protein must be compared.",
-     "What do fewer differences suggest?"
-    ],
-    "solution": "Use the same protein from both species [B1]\nDetermine / compare the sequence of amino acids [B1]\nCount the number of differences [B1]\nFewer differences = more closely related / more recent common ancestor. [B1]\nAny 3 of these points — max 3 marks.\n\nModel answer:\nAny 3 points.",
-    "year": "June 2017",
-    "paper": "AQA Paper 1 Q08.4",
-    "subtopic": "Genetic diversity: molecular evidence"
-   },
-   {
-    "id": "bio-p1-2017-08.4-c",
-    "marks": 3,
-    "prompt": "Describe how immunological comparisons can be used to find out how closely related two species are. (3)",
-    "hints": [
-     "Antibodies are made against a protein from one species.",
-     "What is measured when they are mixed with another species' protein?"
-    ],
-    "solution": "Protein from species A injected into an animal (e.g. rabbit), which makes antibodies against it [B1]\nSerum / antibodies mixed with the same protein from species B [B1]\nAmount of precipitate / antibody binding measured [B1]\nMore precipitate = more similar protein = more closely related. [B1]\nAny 3 of these points — max 3 marks.\n\nModel answer:\nAny 3 points.",
-    "year": "June 2017",
-    "paper": "AQA Paper 1 Q08.4",
-    "subtopic": "Genetic diversity: molecular evidence"
-   },
-   {
     "id": "bio-p1-2018-03.1-a",
     "marks": 1,
     "prompt": "What does an index of diversity measure? (1)",
@@ -13199,19 +13069,6 @@
     "subtopic": "Index of diversity"
    },
    {
-    "id": "bio-p1-spec-03.1-b",
-    "marks": 1,
-    "prompt": "Community A has 4 species with 25 individuals each. Community B has 4 species with 97, 1, 1 and 1 individuals. Which has the higher index of diversity? (1)",
-    "hints": [
-     "Same species richness.",
-     "Which is more even?"
-    ],
-    "solution": "Community A. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 1 Q03.1",
-    "subtopic": "Index of diversity"
-   },
-   {
     "id": "bio-p1-spec-03.1-c",
     "marks": 1,
     "prompt": "Define species richness. (1)",
@@ -13330,20 +13187,6 @@
     "table": "Species | Number\nA | 5\nB | 12\nC | 8\nD | 3\nE | 2"
    },
    {
-    "id": "bio-p3-2017-04.1-c",
-    "marks": 2,
-    "prompt": "Use d = N(N − 1) ÷ Σn(n − 1) to calculate the index of diversity for the counts in the table. (2)",
-    "hints": [
-     "N = 40.",
-     "Sum n(n − 1)."
-    ],
-    "solution": "Σn(n − 1) = 210 + 6 + 2 + 380 = 598 [M1]\nd = 40 × 39 ÷ 598 = 2.61. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 3 Q04.1",
-    "subtopic": "Index of diversity",
-    "table": "Species | Number\nA | 15\nB | 3\nC | 2\nD | 20"
-   },
-   {
     "id": "bio-p3-2017-04.2-b",
     "marks": 3,
     "prompt": "Explain why an index of diversity gives more information than species richness. (3)",
@@ -13378,19 +13221,6 @@
      "Divide."
     ],
     "solution": "250 × 249 ÷ 12 450 = 5.0. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Index of diversity"
-   },
-   {
-    "id": "bio-p3-2023-05.1-c",
-    "marks": 1,
-    "prompt": "N = 120 and Σn(n − 1) = 3570. Calculate d. (1)",
-    "hints": [
-     "120 × 119.",
-     "Divide."
-    ],
-    "solution": "120 × 119 ÷ 3570 = 4.0. [B1]",
     "year": "June 2023",
     "paper": "AQA Paper 3 Q05.1",
     "subtopic": "Index of diversity"
@@ -14686,19 +14516,6 @@
     "subtopic": "Anaerobic respiration"
    },
    {
-    "id": "bio-p2-2019-04.3-c",
-    "marks": 2,
-    "prompt": "Explain what happens to lactate after a period of intense exercise. (2)",
-    "hints": [
-     "Where is lactate taken?",
-     "What is it converted to?"
-    ],
-    "solution": "Lactate is carried to the liver [B1]\nConverted back to pyruvate / glucose (using oxygen — oxygen debt). [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q04.3",
-    "subtopic": "Anaerobic respiration"
-   },
-   {
     "id": "bio-p2-2020-10.1-a",
     "marks": 3,
     "prompt": "Explain how fat stores allow a hibernating animal to survive for months without eating. (3)",
@@ -15420,19 +15237,6 @@
   "category": "Energy transfers in and between organisms",
   "questions": [
    {
-    "id": "bio-p1-2022-01.3-c",
-    "marks": 1,
-    "prompt": "Explain why dry mass, rather than fresh mass, is used to measure biomass. (1)",
-    "hints": [
-     "What varies a lot between samples of fresh tissue?",
-     "Which part stores chemical energy?"
-    ],
-    "solution": "Water content varies (and contains no chemical energy), so dry mass is more reliable. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 1 Q01.3",
-    "subtopic": "Biomass"
-   },
-   {
     "id": "bio-p2-2017-05.3-a",
     "marks": 2,
     "prompt": "Define net primary productivity (NPP). (2)",
@@ -15810,19 +15614,6 @@
     "subtopic": "Productivity"
    },
    {
-    "id": "bio-p2-2025-03.3-b",
-    "marks": 2,
-    "prompt": "Explain why net primary production is always less than gross primary production. (2)",
-    "hints": [
-     "What does the plant use some of its sugar for?",
-     "NPP = GPP − R."
-    ],
-    "solution": "Some of the chemical energy is used / lost in respiration [B1]\nNPP = GPP − R, so only what remains is available for growth / consumers. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q03.3",
-    "subtopic": "Productivity"
-   },
-   {
     "id": "bio-p3-2021-04.1-a",
     "marks": 2,
     "prompt": "Marsh plants have a high carbon use efficiency (CUE = NPP ÷ GPP). Explain what a high CUE means and the advantage. Do not refer to abiotic factors. (2)",
@@ -16190,19 +15981,6 @@
      "Subtract."
     ],
     "solution": "Rock: 400 × 0.02 = 8 Tg; organic matter: 150 × 0.08 = 12 Tg [M1]\nDifference = 4 Tg. [A1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q03.1",
-    "subtopic": "Phosphorus cycle"
-   },
-   {
-    "id": "bio-p2-2023-03.1-b",
-    "marks": 2,
-    "prompt": "Each year a rock store of 2000 Tg of phosphorus releases 0.5% of its phosphorus to the soil, and a soil organic store of 300 Tg releases 5%. Calculate the difference in phosphorus supplied each year. (2)",
-    "hints": [
-     "Percentage of each store.",
-     "Find the difference."
-    ],
-    "solution": "Rock: 2000 × 0.005 = 10 Tg; organic: 300 × 0.05 = 15 Tg [M1]\nDifference = 5 Tg. [A1]",
     "year": "June 2023",
     "paper": "AQA Paper 2 Q03.1",
     "subtopic": "Phosphorus cycle"
@@ -17207,19 +16985,6 @@
     "table": "IAA / mol dm⁻³ | Plasticity / arbitrary units | Mean growth / mm\n10⁻⁸ | 1.0 | 2.0\n10⁻⁷ | 1.6 | 3.1\n10⁻⁶ | 2.4 | 4.4\n10⁻⁵ | 3.0 | 5.6"
    },
    {
-    "id": "bio-p2-2024-08.1-b",
-    "marks": 2,
-    "prompt": "Explain how IAA causes a shoot to bend towards light. (2)",
-    "hints": [
-     "Where does IAA move to?",
-     "Which cells elongate?"
-    ],
-    "solution": "IAA moves to the shaded side of the shoot [B1]\nCells on the shaded side elongate more, so the shoot bends towards light. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Phototropism"
-   },
-   {
     "id": "bio-p2-2024-08.1-c",
     "marks": 2,
     "prompt": "Explain how IAA causes a root to grow downwards (positive gravitropism). (2)",
@@ -17231,19 +16996,6 @@
     "year": "June 2024",
     "paper": "AQA Paper 2 Q08.1",
     "subtopic": "Gravitropism"
-   },
-   {
-    "id": "bio-p2-2025-02.5-c",
-    "marks": 2,
-    "prompt": "Explain how an increase in blood carbon dioxide concentration leads to an increase in heart rate. (2)",
-    "hints": [
-     "Where are the chemoreceptors?",
-     "Which nerves?"
-    ],
-    "solution": "Chemoreceptors detect fall in pH and send more impulses to the medulla [B1]\nMore impulses along sympathetic nerves to the SAN, increasing heart rate. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q02.5",
-    "subtopic": "Control of heart rate"
    },
    {
     "id": "bio-p2-2025-06.3-a",
@@ -17442,19 +17194,6 @@
     "subtopic": "Pacinian corpuscle"
    },
    {
-    "id": "bio-p3-2022-02.1-b",
-    "marks": 2,
-    "prompt": "Describe how a Pacinian corpuscle produces a generator potential when pressure is applied. (2)",
-    "hints": [
-     "Lamellae deform.",
-     "Ions enter."
-    ],
-    "solution": "Pressure deforms lamellae and stretch-mediated sodium channels open [B1]\nSodium ions diffuse in, producing a generator potential. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q02.1",
-    "subtopic": "Pacinian corpuscle"
-   },
-   {
     "id": "bio-p3-2022-02.1-c",
     "marks": 2,
     "prompt": "Explain why a Pacinian corpuscle only responds to mechanical pressure. (2)",
@@ -17512,19 +17251,6 @@
   "topic": "Nervous coordination",
   "category": "Organisms respond to changes in their environments",
   "questions": [
-   {
-    "id": "bio-p2-2017-10.2-a",
-    "marks": 3,
-    "prompt": "A drug inhibits acetylcholinesterase. Explain how this affects transmission at cholinergic synapses. (3)",
-    "hints": [
-     "What does acetylcholinesterase normally do?",
-     "What happens if ACh stays in the cleft?"
-    ],
-    "solution": "ACh is not broken down, so it stays in the synaptic cleft longer [B1]\nMore ACh binds to receptors on the postsynaptic membrane [B1]\nMore Na⁺ channels open, so depolarisation / action potentials are more likely. [B1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q10.2",
-    "subtopic": "Synapses and drugs"
-   },
    {
     "id": "bio-p2-2017-10.2-b",
     "marks": 3,
@@ -17693,19 +17419,6 @@
     "year": "June 2019",
     "paper": "AQA Paper 2 Q10.1",
     "subtopic": "Myelination"
-   },
-   {
-    "id": "bio-p2-2019-10.1-c",
-    "marks": 3,
-    "prompt": "Explain how the diameter of an axon affects the speed of conduction. (3)",
-    "hints": [
-     "How easily do ions move along a wide axon?",
-     "What about leakage?"
-    ],
-    "solution": "Wider axons have less resistance to the flow of ions along the axon [B1]\nLess leakage of ions [B1]\nSo depolarisation spreads further / faster — faster conduction. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q10.1",
-    "subtopic": "Speed of conduction"
    },
    {
     "id": "bio-p2-2020-05-a",
@@ -18343,19 +18056,6 @@
     "year": "Specimen",
     "paper": "AQA Paper 2 Q06.3",
     "subtopic": "Drugs and neurones"
-   },
-   {
-    "id": "bio-p2-spec-06.3-b",
-    "marks": 2,
-    "prompt": "Some insecticides inhibit acetylcholinesterase. Explain how this kills insects. (2)",
-    "hints": [
-     "What happens to acetylcholine?",
-     "Effect on muscles?"
-    ],
-    "solution": "Acetylcholine isn't broken down, so stays bound to receptors [B1]\nContinuous stimulation / depolarisation of muscles, causing spasms / paralysis. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q06.3",
-    "subtopic": "Drugs and synapses"
    },
    {
     "id": "bio-p2-spec-06.3-c",
@@ -20075,19 +19775,6 @@
     "subtopic": "Osmoregulation"
    },
    {
-    "id": "bio-p2-spec-07.2-c",
-    "marks": 2,
-    "prompt": "Explain how the loop of Henle creates a low water potential in the medulla. (2)",
-    "hints": [
-     "Which limb pumps ions?",
-     "Which is permeable to water?"
-    ],
-    "solution": "Sodium (and chloride) ions actively transported out of the ascending limb into the medulla [B1]\nAscending limb impermeable to water, so medulla has a low water potential. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q07.2",
-    "subtopic": "Loop of Henle"
-   },
-   {
     "id": "bio-p2-spec-07.3-a",
     "marks": 4,
     "prompt": "Describe and explain how increased ADH secretion affects the urine produced. (4)",
@@ -21498,19 +21185,6 @@
     "subtopic": "Sex linkage"
    },
    {
-    "id": "bio-p2-2024-04.2-b",
-    "marks": 1,
-    "prompt": "Explain why X-linked recessive conditions are more common in males than females. (1)",
-    "hints": [
-     "How many X chromosomes do males have?",
-     "Is there a Y allele?"
-    ],
-    "solution": "Males have one X chromosome (no allele on Y), so a single recessive allele is expressed. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 2 Q04.2",
-    "subtopic": "Sex linkage"
-   },
-   {
     "id": "bio-p2-2024-04.2-c",
     "marks": 1,
     "prompt": "In fruit flies, white eye is X-linked recessive. A white-eyed female is crossed with a red-eyed male. Predict the eye colour of their sons. (1)",
@@ -21558,19 +21232,6 @@
      "Probability of a son."
     ],
     "solution": "1/4 × 1/2 = 1/8 (0.125). [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q04.3",
-    "subtopic": "Probability"
-   },
-   {
-    "id": "bio-p2-2025-04.3-b",
-    "marks": 1,
-    "prompt": "One parent is heterozygous for an autosomal recessive condition and the other is homozygous recessive. Calculate the probability that their next child is a son with the condition. (1)",
-    "hints": [
-     "Aa × aa gives 1/2 affected.",
-     "× 1/2 for son."
-    ],
-    "solution": "1/2 × 1/2 = 1/4 (0.25). [B1]",
     "year": "June 2025",
     "paper": "AQA Paper 2 Q04.3",
     "subtopic": "Probability"
@@ -21950,19 +21611,6 @@
     "subtopic": "Mark–release–recapture"
    },
    {
-    "id": "bio-p2-2017-02.2-b",
-    "marks": 3,
-    "prompt": "In a mark–release–recapture study, 60 beetles were marked and released. Later, 50 beetles were caught, of which 12 were marked. Estimate the population size. (3)",
-    "hints": [
-     "Population = (n₁ × n₂) ÷ m.",
-     "60 × 50 = 3000."
-    ],
-    "solution": "Use (60 × 50) ÷ 12 [M1]\n3000 ÷ 12 [M1]\n250 beetles. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q02.2",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
     "id": "bio-p2-2017-02.3-a",
     "marks": 1,
     "prompt": "Suggest why insects sterilised using radiation may be less successful at mating than wild males. (1)",
@@ -22013,45 +21661,6 @@
     "year": "June 2017",
     "paper": "AQA Paper 2 Q02.4",
     "subtopic": "Pest control"
-   },
-   {
-    "id": "bio-p2-2017-07.5-a",
-    "marks": 2,
-    "prompt": "In a population, 25% of plants show a recessive phenotype. Use the Hardy–Weinberg equations to calculate the percentage of plants that are heterozygous. (2)",
-    "hints": [
-     "q² = 0.25.",
-     "p = 1 − q; heterozygotes = 2pq."
-    ],
-    "solution": "q = 0.5, p = 0.5 [M1]\n2pq = 0.5 = 50%. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q07.5",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
-    "id": "bio-p2-2017-07.5-b",
-    "marks": 2,
-    "prompt": "In a population, 4% show a recessive phenotype. Calculate the percentage that are heterozygous. (2)",
-    "hints": [
-     "q = √0.04.",
-     "2pq."
-    ],
-    "solution": "q = 0.2, p = 0.8 [M1]\n2pq = 0.32 = 32%. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q07.5",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
-    "id": "bio-p2-2017-07.5-c",
-    "marks": 2,
-    "prompt": "In a population, 64% show the dominant phenotype. Calculate the percentage that are heterozygous. (2)",
-    "hints": [
-     "Recessive phenotype = 36%, so q² = 0.36.",
-     "Then find p and 2pq."
-    ],
-    "solution": "q = 0.6, p = 0.4 [M1]\n2pq = 0.48 = 48%. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q07.5",
-    "subtopic": "Hardy–Weinberg"
    },
    {
     "id": "bio-p2-2017-10.6-c",
@@ -22158,19 +21767,6 @@
     "subtopic": "Hardy–Weinberg"
    },
    {
-    "id": "bio-p2-2018-10.2-b",
-    "marks": 2,
-    "prompt": "9% of a population has a recessive condition. Calculate the percentage who are carriers. (2)",
-    "hints": [
-     "q = √0.09.",
-     "p = 1 − q."
-    ],
-    "solution": "q = 0.3, p = 0.7 [M1]\n2pq = 0.42 = 42%. [A1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q10.2",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
     "id": "bio-p2-2018-10.2-c",
     "marks": 2,
     "prompt": "1 in 2500 people has a recessive condition. Calculate the percentage who are carriers. (2)",
@@ -22192,19 +21788,6 @@
      "2pq."
     ],
     "solution": "q = 0.3, p = 0.7 [M1]\n2pq = 0.42 = 42%. [A1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 2 Q06.5",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
-    "id": "bio-p2-2019-06.5-b",
-    "marks": 2,
-    "prompt": "75% of a population shows the dominant phenotype. Calculate the percentage that are heterozygous. (2)",
-    "hints": [
-     "Recessive phenotype = 25%.",
-     "q = 0.5."
-    ],
-    "solution": "q = 0.5, p = 0.5 [M1]\n2pq = 0.50 = 50%. [A1]",
     "year": "June 2019",
     "paper": "AQA Paper 2 Q06.5",
     "subtopic": "Hardy–Weinberg"
@@ -22244,19 +21827,6 @@
      "Pink = 2pq."
     ],
     "solution": "p = 0.4, q = 0.6 [M1]\n2pq = 0.48 = 48%. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q06.4",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
-    "id": "bio-p2-2020-06.4-b",
-    "marks": 2,
-    "prompt": "In a population with codominant red and white alleles, 25% of plants are white. Calculate the percentage that are pink. (2)",
-    "hints": [
-     "q² = 0.25.",
-     "Then p and 2pq."
-    ],
-    "solution": "q = 0.5, p = 0.5 [M1]\n2pq = 0.50 = 50%. [A1]",
     "year": "June 2020",
     "paper": "AQA Paper 2 Q06.4",
     "subtopic": "Hardy–Weinberg"
@@ -22309,19 +21879,6 @@
      "How many will be recaptured?"
     ],
     "solution": "Marked fish may not mix randomly through the whole population / very few are recaptured. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 2 Q10.5",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
-    "id": "bio-p2-2021-10.5-b",
-    "marks": 1,
-    "prompt": "Suggest why mark–release–recapture is not used to estimate the population of a plant species. (1)",
-    "hints": [
-     "Do plants move?",
-     "What method is easier?"
-    ],
-    "solution": "Plants don't move / can be counted directly using quadrats. [B1]",
     "year": "June 2021",
     "paper": "AQA Paper 2 Q10.5",
     "subtopic": "Mark–release–recapture"
@@ -22478,19 +22035,6 @@
      "Square root."
     ],
     "solution": "q² = 0.81 [M1]\nq = 0.9. [A1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q04.4",
-    "subtopic": "Hardy–Weinberg"
-   },
-   {
-    "id": "bio-p2-2023-04.4-c",
-    "marks": 2,
-    "prompt": "In a population, 75% of cats had white fur due to the dominant allele F. Calculate the frequency of the F allele. (2)",
-    "hints": [
-     "Find q first.",
-     "p = 1 − q."
-    ],
-    "solution": "q² = 0.25, so q = 0.5 [M1]\np = 1 − 0.5 = 0.5. [A1]",
     "year": "June 2023",
     "paper": "AQA Paper 2 Q04.4",
     "subtopic": "Hardy–Weinberg"
@@ -23105,19 +22649,6 @@
   "topic": "Populations in ecosystems",
   "category": "Genetics, populations, evolution and ecosystems",
   "questions": [
-   {
-    "id": "bio-p1-2018-03.1-b",
-    "marks": 1,
-    "prompt": "Define the term community. (1)",
-    "hints": [
-     "How is it different from a population?",
-     "It includes more than one species."
-    ],
-    "solution": "All the populations of different species living in the same place at the same time. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 1 Q03.1",
-    "subtopic": "Ecological terms"
-   },
    {
     "id": "bio-p1-2018-03.3-b",
     "marks": 2,
@@ -24057,32 +23588,6 @@
     "subtopic": "Sampling methods"
    },
    {
-    "id": "bio-p3-2025-03.3-a",
-    "marks": 2,
-    "prompt": "300 beetles were marked and released. In the second sample, 180 were unmarked and 60 were marked. Estimate the population size. (2)",
-    "hints": [
-     "Total in second sample = 240.",
-     "N = M × C ÷ R."
-    ],
-    "solution": "Second sample = 240 [M1]\n300 × 240 ÷ 60 = 1200. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q03.3",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
-    "id": "bio-p3-2025-03.3-b",
-    "marks": 2,
-    "prompt": "150 beetles were marked. In the second sample, 270 were unmarked and 30 marked. Estimate the population. (2)",
-    "hints": [
-     "Total = 300.",
-     "Formula."
-    ],
-    "solution": "Second sample = 300 [M1]\n150 × 300 ÷ 30 = 1500. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q03.3",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
     "id": "bio-p3-spec-01.1-a",
     "marks": 2,
     "prompt": "Ecologists captured insects from several sites on an island for a mark-release-recapture study. Explain how they should choose the sites. (2)",
@@ -24195,19 +23700,6 @@
      "Substitute."
     ],
     "solution": "1200 × 450 ÷ 60 [M1]\n= 9000. [A1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q01.4",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
-    "id": "bio-p3-spec-01.4-c",
-    "marks": 2,
-    "prompt": "2000 marked insects were released. Of 640 later captured, 160 were marked. Estimate the population. (2)",
-    "hints": [
-     "N = M × C ÷ R.",
-     "Substitute."
-    ],
-    "solution": "2000 × 640 ÷ 160 [M1]\n= 8000. [A1]",
     "year": "Specimen",
     "paper": "AQA Paper 3 Q01.4",
     "subtopic": "Mark–release–recapture"
@@ -24824,19 +24316,6 @@
     "subtopic": "Mutations"
    },
    {
-    "id": "bio-p3-2021-01.4-a",
-    "marks": 2,
-    "prompt": "A protein of 250 amino acids is produced from an allele formed by a deletion of 15 base pairs from the original allele. Calculate the percentage reduction in protein length, to 3 significant figures. (2)",
-    "hints": [
-     "15 bases = how many codons?",
-     "Original length = 250 + that."
-    ],
-    "solution": "5 amino acids lost; original = 255 [M1]\n5 ÷ 255 × 100 = 1.96%. [A1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 3 Q01.4",
-    "subtopic": "Mutations"
-   },
-   {
     "id": "bio-p3-2021-01.4-b",
     "marks": 2,
     "prompt": "A protein of 412 amino acids is produced from an allele with a 36 base-pair deletion. Calculate the percentage reduction in protein length, to 3 significant figures. (2)",
@@ -24972,19 +24451,6 @@
     "year": "June 2020",
     "paper": "AQA Paper 1 Q05.4",
     "subtopic": "Cancer"
-   },
-   {
-    "id": "bio-p1-2020-05.4-c",
-    "marks": 2,
-    "prompt": "Increased methylation of a tumour suppressor gene can lead to cancer. Explain how. (2)",
-    "hints": [
-     "What does methylation do to transcription?",
-     "What does the tumour suppressor protein normally do?"
-    ],
-    "solution": "Methylation prevents transcription of the gene, so no tumour suppressor protein is made [B1]\nSo cell division is not slowed / cells divide uncontrollably. [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q05.4",
-    "subtopic": "Epigenetics and cancer"
    },
    {
     "id": "bio-p1-2021-07.2-a",
@@ -25521,19 +24987,6 @@
     "subtopic": "Epigenetics and cancer"
    },
    {
-    "id": "bio-p2-2021-06.2-b",
-    "marks": 3,
-    "prompt": "Explain how increased methylation can silence a tumour suppressor gene. (3)",
-    "hints": [
-     "Where are methyl groups added?",
-     "What can no longer bind?"
-    ],
-    "solution": "Methyl groups added to cytosine bases in the gene's promoter [B1]\nTranscription factors / RNA polymerase cannot bind [B1]\nGene not transcribed, so no tumour suppressor protein. [B1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 2 Q06.2",
-    "subtopic": "Epigenetics and cancer"
-   },
-   {
     "id": "bio-p2-2021-06.2-c",
     "marks": 3,
     "prompt": "A drug that removes methyl groups from DNA helps only some patients with a type of cancer. Suggest why. (3)",
@@ -25832,19 +25285,6 @@
     "year": "Specimen",
     "paper": "AQA Paper 2 Q05.4",
     "subtopic": "Tissue-specific expression"
-   },
-   {
-    "id": "bio-p2-spec-09.1-a",
-    "marks": 3,
-    "prompt": "Explain how increased methylation of tumour suppressor genes can lead to cancer. (3)",
-    "hints": [
-     "What does methylation do to transcription?",
-     "What does the protein do normally?"
-    ],
-    "solution": "Methylation of DNA prevents transcription factors binding / prevents transcription [B1]\nTumour suppressor protein not made [B1]\nSo cell division is not slowed / uncontrolled cell division, forming a tumour. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q09.1",
-    "subtopic": "Epigenetics and cancer"
    },
    {
     "id": "bio-p3-2017-05.4-a",
@@ -26332,19 +25772,6 @@
     "year": "June 2023",
     "paper": "AQA Paper 1 Q06.1",
     "subtopic": "Genome sequencing"
-   },
-   {
-    "id": "bio-p2-2018-08.1-a",
-    "marks": 1,
-    "prompt": "Define the term proteome. (1)",
-    "hints": [
-     "It's about proteins.",
-     "All the proteins a cell can make."
-    ],
-    "solution": "The full range of proteins a cell is able to produce. [B1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Genome and proteome"
    },
    {
     "id": "bio-p2-2018-08.1-b",
@@ -27563,19 +26990,6 @@
     "subtopic": "PCR calculations"
    },
    {
-    "id": "bio-p2-2023-09.3-c",
-    "marks": 2,
-    "prompt": "One double-stranded DNA molecule 8 base pairs long is copied by PCR for 40 cycles. Calculate the total number of base pairs at the end. (2)",
-    "hints": [
-     "2⁴⁰ molecules.",
-     "Use standard form."
-    ],
-    "solution": "2⁴⁰ = 1.10 × 10¹² molecules [M1]\n× 8 = 8.80 × 10¹² base pairs. [A1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q09.3",
-    "subtopic": "PCR calculations"
-   },
-   {
     "id": "bio-p2-2023-09.4-a",
     "marks": 2,
     "prompt": "The number of repeats in an STR varies between people. Give two features of STR fragments that allow them to be separated by gel electrophoresis. (2)",
@@ -27769,19 +27183,6 @@
     "year": "June 2025",
     "paper": "AQA Paper 2 Q04.2",
     "subtopic": "Gene therapy"
-   },
-   {
-    "id": "bio-p2-2025-09.2-b",
-    "marks": 2,
-    "prompt": "Explain how a DNA probe can be used to find out whether a person carries a specific mutated allele. (2)",
-    "hints": [
-     "Is the DNA separated into single strands?",
-     "What does binding show?"
-    ],
-    "solution": "DNA is heated to separate strands, probe added and binds (hybridises) to the complementary mutated allele [B1]\nDetected by fluorescence / autoradiography — signal shows the allele is present. [B1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q09.2",
-    "subtopic": "DNA probes"
    },
    {
     "id": "bio-p2-2025-09.2-c",
@@ -28875,19 +28276,6 @@
     "subtopic": "Ratios"
    },
    {
-    "id": "bio-p1-2020-04.1-c",
-    "marks": 1,
-    "prompt": "A buffer and water are mixed in the ratio 9 : 1. Which volumes make 150 cm³?\n\nChoose one answer.\n\nA  135 cm³ buffer, 15 cm³ water\nB  140 cm³ buffer, 10 cm³ water\nC  90 cm³ buffer, 60 cm³ water\nD  141 cm³ buffer, 9 cm³ water (1)",
-    "hints": [
-     "Total parts = 10.",
-     "One part = 15 cm³."
-    ],
-    "solution": "A [B1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q04.1",
-    "subtopic": "Ratios"
-   },
-   {
     "id": "bio-p1-2020-05.2-a",
     "marks": 2,
     "prompt": "Without protein X, cells take 18 hours to reach the point where 25% are replicating DNA. With protein X they take 12 hours. Calculate the percentage decrease in time. (2)",
@@ -29031,19 +28419,6 @@
     "subtopic": "Rate of change"
    },
    {
-    "id": "bio-p1-2020-09.3-c",
-    "marks": 2,
-    "prompt": "Stomatal density in a species fell by 15% from 300 per mm² over 75 years. Calculate the mean rate of decrease per 10 years. (2)",
-    "hints": [
-     "15% of 300 = ?",
-     "75 years = 7.5 decades."
-    ],
-    "solution": "Decrease = 45 per mm² [M1]\n45 ÷ 7.5 = 6 per mm² per 10 years. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 1 Q09.3",
-    "subtopic": "Rate of change"
-   },
-   {
     "id": "bio-p1-2021-02.5-a",
     "marks": 3,
     "prompt": "A bird has a mass of 0.040 kg and a lung volume of 3.2 cm³. A mouse has a mass of 0.020 kg and a lung volume of 0.30 cm³.\n\nCalculate how many times greater the bird's lung volume per kg of body mass is, to an appropriate number of significant figures. Suggest one explanation for the difference. (3)",
@@ -29091,19 +28466,6 @@
      "8 × 0.5 : 1 × 0.2."
     ],
     "solution": "20 : 1. [B1]\n\nModel answer:\n8 × 0.5 = 4; 1 × 0.2 = 0.2; 4 : 0.2 = 20 : 1",
-    "year": "June 2021",
-    "paper": "AQA Paper 1 Q05.3",
-    "subtopic": "Ratios"
-   },
-   {
-    "id": "bio-p1-2021-05.3-b",
-    "marks": 1,
-    "prompt": "The protein : chlorophyll ratio in control plants is 6 : 1. Treated plants have 30% of the control protein and 60% of the control chlorophyll. Calculate the ratio in treated plants. (1)",
-    "hints": [
-     "6 × 0.3 and 1 × 0.6.",
-     "Simplify."
-    ],
-    "solution": "3 : 1. [B1]\n\nModel answer:\n1.8 : 0.6 = 3 : 1",
     "year": "June 2021",
     "paper": "AQA Paper 1 Q05.3",
     "subtopic": "Ratios"
@@ -29169,19 +28531,6 @@
      "Volume = mass ÷ concentration; 1 dm³ = 1000 cm³."
     ],
     "solution": "0.125 mg ÷ 2 mg cm⁻³ = 0.0625 cm³ [M1]\n6.25 × 10⁻⁵ dm³. [A1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 1 Q07.3",
-    "subtopic": "Dose calculations"
-   },
-   {
-    "id": "bio-p1-2021-07.3-b",
-    "marks": 2,
-    "prompt": "A rat of mass 300 g is given 1.5 mg kg⁻¹ of an antibody. The solution contains 250 mg dm⁻³. Calculate the volume injected in dm³, in standard form. (2)",
-    "hints": [
-     "Mass of antibody = 0.3 × 1.5.",
-     "Volume = mass ÷ concentration."
-    ],
-    "solution": "0.45 mg needed [M1]\n0.45 ÷ 250 = 1.8 × 10⁻³ dm³. [A1]",
     "year": "June 2021",
     "paper": "AQA Paper 1 Q07.3",
     "subtopic": "Dose calculations"
@@ -29260,19 +28609,6 @@
      "Radius = half the diameter."
     ],
     "solution": "r = 1.2 nm; 3.14 × 1.2² [M1]\n4.5 nm². [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 1 Q03.4",
-    "subtopic": "Area calculations"
-   },
-   {
-    "id": "bio-p1-2022-03.4-b",
-    "marks": 2,
-    "prompt": "A channel protein has a pore of diameter 0.80 nm. Calculate the cross-sectional area of the pore in nm² to 1 decimal place. Use π = 3.14. (2)",
-    "hints": [
-     "r = 0.40 nm.",
-     "Area = πr²."
-    ],
-    "solution": "3.14 × 0.40² [M1]\n0.5 nm². [A1]",
     "year": "June 2022",
     "paper": "AQA Paper 1 Q03.4",
     "subtopic": "Area calculations"
@@ -29876,19 +29212,6 @@
     "subtopic": "Cell division calculations"
    },
    {
-    "id": "bio-p1-2025-07.1-c",
-    "marks": 2,
-    "prompt": "Each stem cell divides by mitosis three times, then every cell undergoes meiosis to make four gametes. Calculate the number of stem cells needed for 8.0 × 10⁶ gametes, in standard form. (2)",
-    "hints": [
-     "Gametes per stem cell = 2³ × 4.",
-     "Divide."
-    ],
-    "solution": "32 gametes per stem cell [M1]\n8.0 × 10⁶ ÷ 32 = 2.5 × 10⁵. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 1 Q07.1",
-    "subtopic": "Cell division calculations"
-   },
-   {
     "id": "bio-p1-2025-08.2-a",
     "marks": 2,
     "prompt": "For five pairs of values, Σd² = 6. Calculate Spearman's rank correlation coefficient using rₛ = 1 − 6Σd² ÷ n(n² − 1). (2)",
@@ -29897,19 +29220,6 @@
      "6 × 6 = 36."
     ],
     "solution": "36 ÷ 120 = 0.30 [M1]\nrₛ = 0.70. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 1 Q08.2",
-    "subtopic": "Spearman's rank"
-   },
-   {
-    "id": "bio-p1-2025-08.2-b",
-    "marks": 2,
-    "prompt": "For six pairs of values, Σd² = 64. Calculate Spearman's rank correlation coefficient using rₛ = 1 − 6Σd² ÷ n(n² − 1). (2)",
-    "hints": [
-     "n(n² − 1) = 6 × 35 = 210.",
-     "6 × 64 = 384."
-    ],
-    "solution": "384 ÷ 210 = 1.83 [M1]\nrₛ = −0.83. [A1]",
     "year": "June 2025",
     "paper": "AQA Paper 1 Q08.2",
     "subtopic": "Spearman's rank"
@@ -29936,19 +29246,6 @@
      "Multiply."
     ],
     "solution": "4600 × 1.20 [M1]\n5520 kbp. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 1 Q08.4",
-    "subtopic": "Percentage calculations"
-   },
-   {
-    "id": "bio-p1-2025-08.4-b",
-    "marks": 2,
-    "prompt": "A bacterium's chromosome is 6000 kbp. Its total plasmid DNA is 35% less than this. Calculate the total plasmid DNA in kbp. (2)",
-    "hints": [
-     "35% less = × 0.65.",
-     "Multiply."
-    ],
-    "solution": "6000 × 0.65 [M1]\n3900 kbp. [A1]",
     "year": "June 2025",
     "paper": "AQA Paper 1 Q08.4",
     "subtopic": "Percentage calculations"
@@ -30097,19 +29394,6 @@
     "subtopic": "Ratios"
    },
    {
-    "id": "bio-p1-spec-05.2-b",
-    "marks": 2,
-    "prompt": "Ion uptake rose from 0 to 30 units in the first hour and to 40 units by the end of the second hour. Calculate the ratio of the rates. (2)",
-    "hints": [
-     "Rate in hour 2 = 10.",
-     "30 : 10."
-    ],
-    "solution": "Rates 30 and 10 units h⁻¹ [M1]\n3 : 1. [A1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 1 Q05.2",
-    "subtopic": "Ratios"
-   },
-   {
     "id": "bio-p1-spec-05.2-c",
     "marks": 2,
     "prompt": "Uptake rose from 0 to 8 units in the first 30 minutes and to 14 units after 60 minutes. Calculate the ratio of the rate in the first 30 minutes to the rate in the second 30 minutes. (2)",
@@ -30170,32 +29454,6 @@
      "Diameter = 2r; convert to µm; divide by 20."
     ],
     "solution": "Field diameter = 2 × √(0.80 ÷ π) = 1.01 mm = 1009 µm [M1]\n1009 ÷ 20 = 50 µm. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q03.3",
-    "subtopic": "Measuring cells"
-   },
-   {
-    "id": "bio-p2-2017-03.3-b",
-    "marks": 2,
-    "prompt": "A microscope field of view has a diameter of 0.40 mm. Sixteen cells fit across it. Calculate the mean diameter of one cell in µm. (2)",
-    "hints": [
-     "Convert 0.40 mm to µm.",
-     "Divide by 16."
-    ],
-    "solution": "0.40 mm = 400 µm [M1]\n400 ÷ 16 = 25 µm. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 2 Q03.3",
-    "subtopic": "Measuring cells"
-   },
-   {
-    "id": "bio-p2-2017-03.3-c",
-    "marks": 2,
-    "prompt": "A circular field of view has an area of 2.0 mm². Twenty-five muscle fibres fit across its diameter. Calculate the mean fibre diameter in µm. (2)",
-    "hints": [
-     "r = √(2.0 ÷ π).",
-     "Diameter in µm ÷ 25."
-    ],
-    "solution": "Field diameter = 2 × √(2.0 ÷ π) = 1.60 mm = 1596 µm [M1]\n1596 ÷ 25 = 64 µm. [A1]",
     "year": "June 2017",
     "paper": "AQA Paper 2 Q03.3",
     "subtopic": "Measuring cells"
@@ -30316,45 +29574,6 @@
     "year": "June 2017",
     "paper": "AQA Paper 2 Q10.1",
     "subtopic": "Percentage change"
-   },
-   {
-    "id": "bio-p2-2018-02.3-a",
-    "marks": 2,
-    "prompt": "A cell divides every 12 hours. Starting with one cell, and with no cell death, calculate the number of cells after 2 weeks. Give your answer in standard form. (2)",
-    "hints": [
-     "How many hours in 2 weeks?",
-     "Number of cells = 2ⁿ."
-    ],
-    "solution": "336 ÷ 12 = 28 divisions [M1]\n2²⁸ = 2.7 × 10⁸ cells. [A1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q02.3",
-    "subtopic": "Exponential growth"
-   },
-   {
-    "id": "bio-p2-2018-02.3-b",
-    "marks": 2,
-    "prompt": "A cell divides once every 24 hours. Starting with one cell, calculate the number of cells after 30 days, in standard form. (2)",
-    "hints": [
-     "30 divisions.",
-     "2³⁰ = ?"
-    ],
-    "solution": "30 divisions [M1]\n2³⁰ = 1.1 × 10⁹ cells. [A1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q02.3",
-    "subtopic": "Exponential growth"
-   },
-   {
-    "id": "bio-p2-2018-02.3-c",
-    "marks": 2,
-    "prompt": "A culture starts with 10 cells. Each cell divides every 6 hours. Calculate the number of cells after 5 days, in standard form. (2)",
-    "hints": [
-     "5 days = 120 hours.",
-     "Number = 10 × 2ⁿ."
-    ],
-    "solution": "120 ÷ 6 = 20 divisions [M1]\n10 × 2²⁰ = 1.0 × 10⁷ cells. [A1]",
-    "year": "June 2018",
-    "paper": "AQA Paper 2 Q02.3",
-    "subtopic": "Exponential growth"
    },
    {
     "id": "bio-p2-2018-03.3-a",
@@ -30578,19 +29797,6 @@
     "subtopic": "Calorimetry"
    },
    {
-    "id": "bio-p2-2020-03.5-a",
-    "marks": 2,
-    "prompt": "A culture starts with 500 algal cells. Each cell divides every 2 hours. Calculate the number of cells after 24 hours, in standard form. (2)",
-    "hints": [
-     "How many divisions in 24 hours?",
-     "500 × 2ⁿ."
-    ],
-    "solution": "12 divisions [M1]\n500 × 2¹² = 2.05 × 10⁶ cells. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q03.5",
-    "subtopic": "Population growth"
-   },
-   {
     "id": "bio-p2-2020-03.5-b",
     "marks": 2,
     "prompt": "A culture starts with 1000 cells, which divide every 45 minutes. Calculate the number of cells after 6 hours, in standard form. (2)",
@@ -30599,19 +29805,6 @@
      "1000 × 2ⁿ."
     ],
     "solution": "8 divisions [M1]\n1000 × 2⁸ = 2.56 × 10⁵ cells. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 2 Q03.5",
-    "subtopic": "Population growth"
-   },
-   {
-    "id": "bio-p2-2020-03.5-c",
-    "marks": 2,
-    "prompt": "A culture starts with 3000 bacteria, which divide every 30 minutes. Calculate the number after 5 hours, in standard form. (2)",
-    "hints": [
-     "10 divisions.",
-     "3000 × 2¹⁰."
-    ],
-    "solution": "10 divisions [M1]\n3000 × 1024 = 3.07 × 10⁶ cells. [A1]",
     "year": "June 2020",
     "paper": "AQA Paper 2 Q03.5",
     "subtopic": "Population growth"
@@ -30677,32 +29870,6 @@
      "Multiply by 50 four times."
     ],
     "solution": "Each generation multiplies females by 50 [M1]\n20 × 50⁴ [M1]\n1.25 × 10⁸ females. [A1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 2 Q04.4",
-    "subtopic": "Population growth"
-   },
-   {
-    "id": "bio-p2-2021-04.4-b",
-    "marks": 3,
-    "prompt": "A population starts with 10 females. Each female produces 300 offspring per generation, one third of which are female. Calculate the number of females after 3 generations, in standard form. (3)",
-    "hints": [
-     "Females produced per female = 100.",
-     "10 × 100³."
-    ],
-    "solution": "Each female produces 100 females [M1]\n10 × 100³ [M1]\n1.0 × 10⁷ females. [A1]",
-    "year": "June 2021",
-    "paper": "AQA Paper 2 Q04.4",
-    "subtopic": "Population growth"
-   },
-   {
-    "id": "bio-p2-2021-04.4-c",
-    "marks": 3,
-    "prompt": "A population starts with 100 females. Each female produces 60 offspring per generation, half female. Calculate the number of females after 3 generations, in standard form. (3)",
-    "hints": [
-     "Each female produces 30 females.",
-     "100 × 30³."
-    ],
-    "solution": "Each female produces 30 females [M1]\n100 × 30³ = 100 × 27 000 [M1]\n2.7 × 10⁶ females. [A1]",
     "year": "June 2021",
     "paper": "AQA Paper 2 Q04.4",
     "subtopic": "Population growth"
@@ -30929,38 +30096,12 @@
     "subtopic": "Rates"
    },
    {
-    "id": "bio-p2-2022-04.5-b",
-    "marks": 1,
-    "prompt": "15 g of seeds absorbed 0.36 cm³ of oxygen in 2 hours. Calculate the oxygen uptake in cm³ g⁻¹ h⁻¹. (1)",
-    "hints": [
-     "0.36 ÷ 15 ÷ 2.",
-     "Keep the units."
-    ],
-    "solution": "0.012 cm³ g⁻¹ h⁻¹. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q04.5",
-    "subtopic": "Rates"
-   },
-   {
     "id": "bio-p2-2022-05.4-a",
     "marks": 1,
     "prompt": "In a mark–release–recapture study, 40 animals were marked and 50 caught in the second sample. The population was estimated as 500. How many animals in the second sample were marked? (1)",
     "hints": [
      "m = (n₁ × n₂) ÷ N.",
      "40 × 50 = 2000."
-    ],
-    "solution": "4. [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q05.4",
-    "subtopic": "Mark–release–recapture"
-   },
-   {
-    "id": "bio-p2-2022-05.4-b",
-    "marks": 1,
-    "prompt": "80 animals were marked and 60 caught later. The population was estimated as 1200. How many in the second sample were marked? (1)",
-    "hints": [
-     "m = (80 × 60) ÷ 1200.",
-     "Divide."
     ],
     "solution": "4. [B1]",
     "year": "June 2022",
@@ -30981,32 +30122,6 @@
     "subtopic": "Dose calculations"
    },
    {
-    "id": "bio-p2-2022-08.1-b",
-    "marks": 2,
-    "prompt": "A mouse with a mass of 24.5 g is given 20 mg kg⁻¹ of a drug. Calculate the mass of drug in grams, in standard form. (2)",
-    "hints": [
-     "0.0245 kg × 20.",
-     "mg to g."
-    ],
-    "solution": "0.49 mg [M1]\n4.9 × 10⁻⁴ g. [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Dose calculations"
-   },
-   {
-    "id": "bio-p2-2022-08.1-c",
-    "marks": 2,
-    "prompt": "A rabbit with a mass of 3.2 kg is given 2.5 mg kg⁻¹ of a drug. Calculate the mass of drug in grams, in standard form. (2)",
-    "hints": [
-     "3.2 × 2.5.",
-     "Convert to g."
-    ],
-    "solution": "8.0 mg [M1]\n8.0 × 10⁻³ g. [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Dose calculations"
-   },
-   {
     "id": "bio-p2-2023-02.3-a",
     "marks": 2,
     "prompt": "A patient of mass 75 kg receives a drug continuously at 2 ng per kg of body mass per hour for 10 days. Calculate the total mass of drug, in grams, given. 1 ng = 1 × 10⁻⁹ g. (2)",
@@ -31020,19 +30135,6 @@
     "subtopic": "Dosage calculations"
    },
    {
-    "id": "bio-p2-2023-02.3-c",
-    "marks": 2,
-    "prompt": "A patient of mass 90 kg receives a drug at 1.5 ng per kg of body mass per hour for 14 days. Calculate the total mass of drug, in grams. 1 ng = 1 × 10⁻⁹ g. (2)",
-    "hints": [
-     "14 days is how many hours?",
-     "Give your answer in standard form."
-    ],
-    "solution": "14 days = 336 h; 1.5 × 90 × 336 = 45 360 ng [M1]\n= 4.536 × 10⁻⁵ g (4.54 × 10⁻⁵ g). [A1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q02.3",
-    "subtopic": "Dosage calculations"
-   },
-   {
     "id": "bio-p2-2023-10.2-a",
     "marks": 1,
     "prompt": "Muscle contains 6 × 10⁻³ mmol of ATP per gram. During maximum exercise, ATP is used at 4.0 mmol per kg per second. Calculate how long the ATP would last if none were resynthesised. (1)",
@@ -31041,19 +30143,6 @@
      "Divide."
     ],
     "solution": "6 mmol kg⁻¹ ÷ 4.0 = 1.5 s. [B1]",
-    "year": "June 2023",
-    "paper": "AQA Paper 2 Q10.2",
-    "subtopic": "Rates"
-   },
-   {
-    "id": "bio-p2-2023-10.2-b",
-    "marks": 1,
-    "prompt": "Muscle contains 7.5 × 10⁻³ mmol of ATP per gram. ATP is used at 3.0 mmol per kg per second. Calculate how long the ATP would last. (1)",
-    "hints": [
-     "× 1000 to get per kg.",
-     "Divide by the rate."
-    ],
-    "solution": "7.5 ÷ 3.0 = 2.5 s. [B1]",
     "year": "June 2023",
     "paper": "AQA Paper 2 Q10.2",
     "subtopic": "Rates"
@@ -31150,19 +30239,6 @@
     "subtopic": "Calorimetry"
    },
    {
-    "id": "bio-p2-2025-03.2-c",
-    "marks": 2,
-    "prompt": "A 0.80 g dry sample was burned under 120 cm³ of water, raising its temperature by 12.4 °C. 4.18 J raises 1 cm³ of water by 1 °C. Calculate the energy released per gram in kJ g⁻¹. (2)",
-    "hints": [
-     "Find total energy in J.",
-     "Per gram, in kJ."
-    ],
-    "solution": "120 × 4.18 × 12.4 = 6219.8 J [M1]\n÷ 0.80 = 7775 J g⁻¹ = 7.77 kJ g⁻¹. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q03.2",
-    "subtopic": "Calorimetry"
-   },
-   {
     "id": "bio-p2-2025-06.4-c",
     "marks": 2,
     "prompt": "Dose = 0.015 mg per kg of lean body weight. LBW = 9.27 × 10³ × TBW ÷ (6.68 × 10³ + 216 × BMI). Calculate the dose for TBW = 130 kg and BMI = 45, to 3 significant figures. (2)",
@@ -31189,19 +30265,6 @@
     "subtopic": "Standard form"
    },
    {
-    "id": "bio-p2-2025-08.1-c",
-    "marks": 2,
-    "prompt": "4.50 × 10⁻⁷ % of a genome of 3 × 10⁹ nucleotides had changed. The mutation rate is 1.5 per cell cycle and each cycle lasts 18 hours. Calculate the age in days. (2)",
-    "hints": [
-     "Find the number of cycles.",
-     "Convert hours to days."
-    ],
-    "solution": "4.50 × 10⁻⁹ × 3 × 10⁹ = 13.5 mutations; ÷ 1.5 = 9 cycles [M1]\n9 × 18 = 162 h = 6.75 days. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q08.1",
-    "subtopic": "Standard form"
-   },
-   {
     "id": "bio-p2-2025-09.1-a",
     "marks": 2,
     "prompt": "In one year, 8500 people in a population of 60.0 million had a genetic condition. Later the population was 61.2 million and 8900 people had it. Assuming the relative frequency stayed the same, calculate how many more people had the condition than expected. (2)",
@@ -31215,19 +30278,6 @@
     "subtopic": "Proportions"
    },
    {
-    "id": "bio-p2-2025-09.1-b",
-    "marks": 2,
-    "prompt": "5200 people in a population of 40.0 million had a condition. Later the population was 40.8 million and 5350 had it. How many more people had it than expected if the relative frequency was unchanged? (2)",
-    "hints": [
-     "Scale up the original number.",
-     "Subtract."
-    ],
-    "solution": "Expected = 5200 ÷ 40.0 × 40.8 = 5304 [M1]\n5350 − 5304 = 46 more. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 2 Q09.1",
-    "subtopic": "Proportions"
-   },
-   {
     "id": "bio-p2-spec-01.4-a",
     "marks": 2,
     "prompt": "Germinating seeds with mass 1.6 g used 0.48 cm³ of oxygen in 30 minutes. Calculate the rate of oxygen consumption in cm³ g⁻¹ h⁻¹. (2)",
@@ -31236,19 +30286,6 @@
      "Convert to per hour."
     ],
     "solution": "0.48 ÷ 1.6 = 0.30 cm³ g⁻¹ in 30 min [M1]\n× 2 = 0.60 cm³ g⁻¹ h⁻¹. [A1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 2 Q01.4",
-    "subtopic": "Rates"
-   },
-   {
-    "id": "bio-p2-spec-01.4-c",
-    "marks": 2,
-    "prompt": "Seeds of mass 1.25 g used 0.25 cm³ of oxygen in 15 minutes. Calculate the rate in cm³ g⁻¹ h⁻¹. (2)",
-    "hints": [
-     "Per gram.",
-     "× 4 for an hour."
-    ],
-    "solution": "0.25 ÷ 1.25 = 0.20 cm³ g⁻¹ in 15 min [M1]\n× 4 = 0.80 cm³ g⁻¹ h⁻¹. [A1]",
     "year": "Specimen",
     "paper": "AQA Paper 2 Q01.4",
     "subtopic": "Rates"
@@ -31359,19 +30396,6 @@
     "subtopic": "Using data"
    },
    {
-    "id": "bio-p3-2017-03.2-b",
-    "marks": 2,
-    "prompt": "Farmers used 30 kg of fertiliser per hectare with a response of 12 kg grain per kg, and later 120 kg per hectare with a response of 4 kg grain per kg. Calculate the difference in extra grain yield per hectare. (2)",
-    "hints": [
-     "Multiply each pair.",
-     "Subtract."
-    ],
-    "solution": "30 × 12 = 360 kg ha⁻¹; 120 × 4 = 480 kg ha⁻¹ [M1]\nDifference = 120 kg ha⁻¹. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 3 Q03.2",
-    "subtopic": "Using data"
-   },
-   {
     "id": "bio-p3-2017-03.2-c",
     "marks": 2,
     "prompt": "Fertiliser use rose from 10 to 80 kg per hectare while the response fell from 20 to 6 kg grain per kg of fertiliser. Calculate the change in extra grain yield per hectare. (2)",
@@ -31393,19 +30417,6 @@
      "Convert to per hour."
     ],
     "solution": "π × 0.4² × 12 = 6.03 mm³ [M1]\n× 3 = 18.1 mm³ h⁻¹. [A1]",
-    "year": "June 2017",
-    "paper": "AQA Paper 3 Q06.1",
-    "subtopic": "Potometers"
-   },
-   {
-    "id": "bio-p3-2017-06.1-c",
-    "marks": 2,
-    "prompt": "A bubble moved 25 mm in 30 minutes along a capillary of diameter 0.5 mm. Calculate the rate of water uptake in mm³ per hour. (2)",
-    "hints": [
-     "r = 0.25 mm.",
-     "× 2."
-    ],
-    "solution": "π × 0.25² × 25 = 4.91 mm³ [M1]\n× 2 = 9.82 mm³ h⁻¹. [A1]",
     "year": "June 2017",
     "paper": "AQA Paper 3 Q06.1",
     "subtopic": "Potometers"
@@ -31554,19 +30565,6 @@
     "subtopic": "Using equations"
    },
    {
-    "id": "bio-p3-2019-03.5-c",
-    "marks": 1,
-    "prompt": "Stroke volume was 75 cm³ and heart rate was 72 beats per minute. Calculate the cardiac output in dm³ per minute. (1)",
-    "hints": [
-     "Multiply.",
-     "1 dm³ = 1000 cm³."
-    ],
-    "solution": "75 × 72 = 5400 cm³ = 5.4 dm³ per minute. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q03.5",
-    "subtopic": "Cardiac output"
-   },
-   {
     "id": "bio-p3-2019-05.4-a",
     "marks": 2,
     "prompt": "A starfish moves at a maximum speed of 250 mm per minute. Calculate the shortest time, in hours, for it to travel up a reef from 80 m to 20 m below the surface. (2)",
@@ -31606,19 +30604,6 @@
     "subtopic": "Standard form"
    },
    {
-    "id": "bio-p3-2019-06.1-b",
-    "marks": 1,
-    "prompt": "A tumour is detected at 10⁹·⁵ cells and its maximum size is 10¹³ cells. Calculate the percentage of maximum size at detection. (1)",
-    "hints": [
-     "Use 10ˣ.",
-     "Divide."
-    ],
-    "solution": "10⁹·⁵ ÷ 10¹³ × 100 = 0.032%. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q06.1",
-    "subtopic": "Logarithms"
-   },
-   {
     "id": "bio-p3-2019-06.2-a",
     "marks": 1,
     "prompt": "During early growth, log₁₀(number of tumour cells) = 0.2 × time in months. Calculate the age of a tumour containing 3.98 × 10¹¹ cells. (1)",
@@ -31627,19 +30612,6 @@
      "Divide by 0.2."
     ],
     "solution": "log₁₀(3.98 × 10¹¹) = 11.6; ÷ 0.2 = 58 months. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q06.2",
-    "subtopic": "Logarithms"
-   },
-   {
-    "id": "bio-p3-2019-06.2-c",
-    "marks": 1,
-    "prompt": "log₁₀(number of cells) = 0.25 × time in months. Calculate the age of a tumour of 6.31 × 10⁸ cells. (1)",
-    "hints": [
-     "log₁₀ = 8.8.",
-     "÷ 0.25."
-    ],
-    "solution": "8.8 ÷ 0.25 = 35.2 months. [B1]",
     "year": "June 2019",
     "paper": "AQA Paper 3 Q06.2",
     "subtopic": "Logarithms"
@@ -31723,19 +30695,6 @@
     "subtopic": "Percentages"
    },
    {
-    "id": "bio-p3-2020-04.3-c",
-    "marks": 2,
-    "prompt": "640 000 patients took a medicine and 6.25% developed a condition. The control group had 2.5 times fewer cases. Calculate the number of control cases. (2)",
-    "hints": [
-     "6.25% of 640 000.",
-     "÷ 2.5."
-    ],
-    "solution": "640 000 × 0.0625 = 40 000 [M1]\n÷ 2.5 = 16 000. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 3 Q04.3",
-    "subtopic": "Percentages"
-   },
-   {
     "id": "bio-p3-2020-05.1-a",
     "marks": 2,
     "prompt": "In one year, 600 000 people died in a country. Cancer caused 28% of deaths and one type of cancer caused 4% of cancer deaths. Calculate the mean number of deaths per month from this cancer. (2)",
@@ -31744,19 +30703,6 @@
      "÷ 12."
     ],
     "solution": "600 000 × 0.28 × 0.04 = 6720 [M1]\n÷ 12 = 560 per month. [A1]",
-    "year": "June 2020",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Percentages"
-   },
-   {
-    "id": "bio-p3-2020-05.1-c",
-    "marks": 2,
-    "prompt": "550 000 people died in a year. 25% were from cancer and 6% of these were from one type. Calculate the mean deaths per month from this cancer. (2)",
-    "hints": [
-     "Two percentages.",
-     "÷ 12."
-    ],
-    "solution": "550 000 × 0.25 × 0.06 = 8250 [M1]\n÷ 12 = 687.5 (688) per month. [A1]",
     "year": "June 2020",
     "paper": "AQA Paper 3 Q05.1",
     "subtopic": "Percentages"
@@ -31906,19 +30852,6 @@
     "subtopic": "Speed"
    },
    {
-    "id": "bio-p3-2022-02.4-b",
-    "marks": 2,
-    "prompt": "Reaction times were 120, 140 and 130 ms and the nerve pathway was 1.95 m long. Calculate the mean speed of nerve impulse transmission. (2)",
-    "hints": [
-     "Mean time.",
-     "Distance ÷ time."
-    ],
-    "solution": "Mean = 130 ms = 0.13 s [M1]\n1.95 ÷ 0.13 = 15 m s⁻¹. [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q02.4",
-    "subtopic": "Speed"
-   },
-   {
     "id": "bio-p3-2022-02.4-c",
     "marks": 2,
     "prompt": "Reaction times were 180, 40, 200 and 190 ms. 40 ms is anomalous. The pathway was 1.71 m long. Calculate the mean speed, excluding the anomaly. (2)",
@@ -31940,19 +30873,6 @@
      "Rate × time × area."
     ],
     "solution": "1.75 h = 6300 s [M1]\n8 × 6300 = 50 400 µmol m⁻² [M1]\n× 12 000 = 6.05 × 10⁸ µmol. [A1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q05.1",
-    "subtopic": "Standard form"
-   },
-   {
-    "id": "bio-p3-2022-05.1-c",
-    "marks": 3,
-    "prompt": "A 20 000 m² area took up CO₂ at 5 µmol m⁻² s⁻¹ for 1.5 hours. Calculate the total uptake in µmol, in standard form. (3)",
-    "hints": [
-     "1.5 h = ? s.",
-     "Multiply."
-    ],
-    "solution": "1.5 h = 5400 s [M1]\n5 × 5400 = 27 000 µmol m⁻² [M1]\n× 20 000 = 5.4 × 10⁸ µmol. [A1]",
     "year": "June 2022",
     "paper": "AQA Paper 3 Q05.1",
     "subtopic": "Standard form"
@@ -32142,19 +31062,6 @@
     "subtopic": "Respirometers"
    },
    {
-    "id": "bio-p3-2024-02.4-b",
-    "marks": 3,
-    "prompt": "The drop moved 45 mm in 600 s along a capillary of radius 0.4 mm. The organisms had a mass of 0.25 g. Calculate the rate of oxygen uptake in mm³ s⁻¹ g⁻¹ to 2 d.p. (π = 3.14). (3)",
-    "hints": [
-     "πr²l.",
-     "Divide by time and mass."
-    ],
-    "solution": "3.14 × 0.16 × 45 = 22.61 mm³ [M1]\n÷ 600 = 0.0377 mm³ s⁻¹ [M1]\n÷ 0.25 = 0.15 mm³ s⁻¹ g⁻¹. [A1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 3 Q02.4",
-    "subtopic": "Respirometers"
-   },
-   {
     "id": "bio-p3-2024-03.2-a",
     "marks": 3,
     "prompt": "Surface area (m²) = √(height in cm × mass in kg ÷ 3600) and volume (m³) = mass ÷ 1010. Person A is 175 cm and 70 kg; person B is 160 cm and 80 kg. Use calculations to find which person has the smaller SA : V ratio, to 3 s.f. (3)",
@@ -32207,19 +31114,6 @@
     "subtopic": "Percentages"
    },
    {
-    "id": "bio-p3-2024-05.2-b",
-    "marks": 3,
-    "prompt": "A population of 85 000 has a disease frequency of 1 in 2500. 80% of cases are nuclear and 25% of those are in one gene. Estimate the number of people with a mutation in that gene. (3)",
-    "hints": [
-     "Cases.",
-     "× 0.8 × 0.25."
-    ],
-    "solution": "85 000 ÷ 2500 = 34 [M1]\n34 × 0.8 = 27.2 [M1]\n27.2 × 0.25 = 6.8, so 7 people. [A1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 3 Q05.2",
-    "subtopic": "Percentages"
-   },
-   {
     "id": "bio-p3-2025-01.2-a",
     "marks": 2,
     "prompt": "After 8 hours, the log₁₀ of the bacterial population was 6.2 at 20 °C and 6.6 at 24 °C. Calculate the percentage increase in population at 24 °C compared with 20 °C, to the nearest whole number. (2)",
@@ -32241,19 +31135,6 @@
      "Subtract 1, × 100."
     ],
     "solution": "10⁶·⁰ ÷ 10⁵·⁸ = 1.585 [M1]\nIncrease = 58%. [A1]",
-    "year": "June 2025",
-    "paper": "AQA Paper 3 Q01.2",
-    "subtopic": "Logarithms"
-   },
-   {
-    "id": "bio-p3-2025-01.2-c",
-    "marks": 2,
-    "prompt": "log₁₀ population was 7.1 in one culture and 7.6 in another. Calculate the percentage increase, to the nearest whole number. (2)",
-    "hints": [
-     "10⁰·⁵.",
-     "Percentage."
-    ],
-    "solution": "10⁷·⁶ ÷ 10⁷·¹ = 3.162 [M1]\nIncrease = 216%. [A1]",
     "year": "June 2025",
     "paper": "AQA Paper 3 Q01.2",
     "subtopic": "Logarithms"
@@ -33314,7 +32195,7 @@
      "Is the difference significant?",
      "Why might grazing increase richness?"
     ],
-    "solution": "Grazed plots had more species; P < 0.05, so significant [B1]\nPlausible: grazing stops dominant grasses outcompeting other species [B1]\nBut species richness ignores abundance — need an index of diversity [B1]\nFencing may change other factors (trampling, other animals) / only 3 years / number of plots unknown. [B1]",
+    "solution": "Grazed plots had more species; P < 0.05, so significant [B1]\nPlausible: grazing stops dominant grasses outcompeting other species [B1]\nBut species richness ignores abundance — need an index of diversity [B1]\nFencing may also change other factors, such as trampling or other animals [B1]\nStudy lasted only 3 years / number of plots unknown, so results may not be representative. [B1]",
     "year": "June 2021",
     "paper": "AQA Paper 2 Q09.3",
     "subtopic": "Evaluating data"
@@ -34907,19 +33788,6 @@
     "subtopic": "Clinical trials"
    },
    {
-    "id": "bio-p3-spec-04.2-c",
-    "marks": 1,
-    "prompt": "Suggest why patients in a cancer trial are randomly allocated to groups. (1)",
-    "hints": [
-     "Bias.",
-     "Similar groups."
-    ],
-    "solution": "To avoid bias, so groups have similar characteristics. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q04.2",
-    "subtopic": "Clinical trials"
-   },
-   {
     "id": "bio-p3-spec-04.3-a",
     "marks": 4,
     "prompt": "A journalist claimed a new drug improves skin cancer treatment. Use the table to decide whether this is supported. (4)",
@@ -36438,19 +35306,6 @@
     "subtopic": "Investigation design"
    },
    {
-    "id": "bio-p2-2024-08.4-b",
-    "marks": 5,
-    "prompt": "Describe how you would investigate the effect of IAA concentration on the growth of root segments. (5)",
-    "hints": [
-     "Independent and dependent variables?",
-     "How do you make it fair?"
-    ],
-    "solution": "Make a range of IAA concentrations by serial dilution, plus distilled water control [B1]\nCut root segments of the same length from the same region of the root [B1]\nSame number of segments and same volume of solution in each dish [B1]\nSame temperature, in the dark, same time [B1]\nMeasure final length and calculate mean change / percentage change; repeat. [B1]",
-    "year": "June 2024",
-    "paper": "AQA Paper 2 Q08.4",
-    "subtopic": "Investigation design"
-   },
-   {
     "id": "bio-p2-2024-08.4-c",
     "marks": 5,
     "prompt": "Describe how you would investigate the effect of temperature on the germination of seeds. (5)",
@@ -36867,19 +35722,6 @@
     "subtopic": "Colorimetry"
    },
    {
-    "id": "bio-p3-2019-03.2-a",
-    "marks": 1,
-    "prompt": "Give two safety precautions when dissecting a heart. (1)",
-    "hints": [
-     "Sharp tools.",
-     "Hygiene."
-    ],
-    "solution": "Two from: cut away from body / on a board; handle scalpel carefully; wear gloves / wash hands; disinfect surfaces. [B1]",
-    "year": "June 2019",
-    "paper": "AQA Paper 3 Q03.2",
-    "subtopic": "Dissection"
-   },
-   {
     "id": "bio-p3-2019-03.2-b",
     "marks": 1,
     "prompt": "Give two ethical considerations when dissecting animal organs in schools. (1)",
@@ -37148,19 +35990,6 @@
      "× 100."
     ],
     "solution": "A [B1]",
-    "year": "June 2022",
-    "paper": "AQA Paper 3 Q02.2",
-    "subtopic": "Uncertainty"
-   },
-   {
-    "id": "bio-p3-2022-02.2-c",
-    "marks": 1,
-    "prompt": "A distance of 40 mm was measured with an uncertainty of ±1 mm. What is the percentage uncertainty?\n\nChoose one answer.\n\nA  0.25%\nB  1.25%\nC  2.5%\nD  4% (1)",
-    "hints": [
-     "1 ÷ 40.",
-     "× 100."
-    ],
-    "solution": "C [B1]",
     "year": "June 2022",
     "paper": "AQA Paper 3 Q02.2",
     "subtopic": "Uncertainty"
@@ -37686,19 +36515,6 @@
     "subtopic": "Repeats"
    },
    {
-    "id": "bio-p3-spec-05.4-a",
-    "marks": 2,
-    "prompt": "Plants were dried in an oven at 90 °C for 3 days. Suggest what should have been done to make sure all water was removed. (2)",
-    "hints": [
-     "Constant mass.",
-     "Reweigh."
-    ],
-    "solution": "Weigh, return to oven, and reweigh at intervals [B1]\nUntil the mass stays constant. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q05.4",
-    "subtopic": "Dry mass"
-   },
-   {
     "id": "bio-p3-spec-05.4-b",
     "marks": 2,
     "prompt": "Explain why plant material is dried at about 90 °C rather than 200 °C. (2)",
@@ -37707,19 +36523,6 @@
      "Organic matter."
     ],
     "solution": "At high temperature, organic material would burn / decompose [B1]\nSo mass lost would include more than water. [B1]",
-    "year": "Specimen",
-    "paper": "AQA Paper 3 Q05.4",
-    "subtopic": "Dry mass"
-   },
-   {
-    "id": "bio-p3-spec-05.4-c",
-    "marks": 2,
-    "prompt": "Suggest why dried samples should be cooled in a desiccator before weighing. (2)",
-    "hints": [
-     "Water vapour.",
-     "Absorption."
-    ],
-    "solution": "Prevents the sample absorbing water vapour from the air as it cools [B1]\nSo the mass recorded is the true dry mass. [B1]",
     "year": "Specimen",
     "paper": "AQA Paper 3 Q05.4",
     "subtopic": "Dry mass"

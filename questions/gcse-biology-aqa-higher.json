@@ -53,21 +53,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
    },
    {
-    "id": "gcse-bio-aqa-p1-t01-f02c",
-    "marks": 3,
-    "prompt": "A microscope image of a cell nucleus is 18 mm wide. The actual nucleus is 6 micrometres wide. Calculate the magnification. (3)",
-    "hints": [
-     "Make the units the same first.",
-     "Use magnification = image size ÷ actual size."
-    ],
-    "solution": "Convert 18 mm to 18 000 micrometres. [B1]\nUse magnification = image size / actual size. [B1]\nMagnification = 18 000 / 6 = 3000. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Microscopy",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Cell biology · family 2"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t01-f03a",
     "marks": 4,
     "prompt": "Describe a method to investigate osmosis in cylinders of potato tissue and explain how the results would show the concentration at which there is no net movement of water. (4)",
@@ -3579,36 +3564,6 @@
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics · family 2"
    },
    {
-    "id": "gcse-bio-aqa-p1-t04-f02b",
-    "marks": 3,
-    "prompt": "A pondweed releases 90 bubbles of oxygen in 3 minutes. Calculate the mean rate in bubbles per minute. (3)",
-    "hints": [
-     "Divide the amount produced by the time taken.",
-     "Include the unit in your answer."
-    ],
-    "solution": "Use rate = amount / time. [B1]\nRate = 90 / 3. [B1]\nRate = 30 bubbles per minute. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Rate calculations",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics · family 2"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t04-f02c",
-    "marks": 3,
-    "prompt": "A plant releases 126 bubbles of oxygen in 6 minutes. Calculate the mean rate in bubbles per minute. (3)",
-    "hints": [
-     "Divide the amount produced by the time taken.",
-     "Include the unit in your answer."
-    ],
-    "solution": "Use rate = amount / time. [B1]\nRate = 126 / 6. [B1]\nRate = 21 bubbles per minute. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Biology Paper 1",
-    "subtopic": "Rate calculations",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics · family 2"
-   },
-   {
     "id": "gcse-bio-aqa-p1-t04-f03a",
     "marks": 4,
     "prompt": "Compare aerobic and anaerobic respiration in human muscle cells. (4)",
@@ -4326,21 +4281,6 @@
     "year": "June 2025",
     "paper": "AQA Biology Paper 1H Q06",
     "subtopic": "Metabolism",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
-   },
-   {
-    "id": "gcse-bio-aqa-p1-t04-n045",
-    "marks": 2,
-    "prompt": "Explain why plants need nitrate ions. (2)",
-    "hints": [
-     "Amino acids.",
-     "Growth."
-    ],
-    "solution": "To make amino acids / proteins [B1]\nFor growth [B1]",
-    "year": "June 2020",
-    "paper": "AQA Biology Paper 1F Q05",
-    "subtopic": "Plant minerals",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 1 style · Bioenergetics"
    },
@@ -6650,21 +6590,6 @@
     "year": "June 2023",
     "paper": "AQA Biology Paper 2H Q03",
     "subtopic": "Selective breeding",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8461 Biology Paper 2 style · Inheritance, variation and evolution"
-   },
-   {
-    "id": "gcse-bio-aqa-p2-t06-n054",
-    "marks": 3,
-    "prompt": "Describe natural selection. (3)",
-    "hints": [
-     "Variation.",
-     "Survival."
-    ],
-    "solution": "Variation in a population [B1]\nBest-adapted individuals survive and reproduce [B1]\nPass on their alleles [B1]",
-    "year": "June 2024",
-    "paper": "AQA Biology Paper 2H Q01",
-    "subtopic": "Evolution",
     "tier": "Higher",
     "inspiredBy": "AQA 8461 Biology Paper 2 style · Inheritance, variation and evolution"
    },

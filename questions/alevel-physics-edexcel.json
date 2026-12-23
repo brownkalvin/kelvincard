@@ -740,7 +740,7 @@
       "A = πd²/4.",
       "R = ρL/A."
      ],
-     "solution": "A = 1.26 × 10⁻⁷ m² [M1]\nR = 1.10 × 10⁻⁶ × 1.00 ÷ 1.26 × 10⁻⁷ [M1]\n= 8.8 Ω [A1]",
+     "solution": "A = π × (0.20 × 10⁻³)² = 1.257 × 10⁻⁷ m² [M1]\nR = 1.10 × 10⁻⁶ × 1.00 ÷ (1.257 × 10⁻⁷) [M1]\n= 8.8 Ω [A1]",
      "year": "June 2018",
      "paper": "Pearson Edexcel 9PH0 Paper 1 Q11",
      "subtopic": "Resistivity"
@@ -2123,7 +2123,7 @@
       "ω = 2πf.",
       "a = ω²r."
      ],
-     "solution": "(i) f = 1.0 Hz [M1]\nω = 6.3 rad s⁻¹ [A1]\n(ii) a = 6.3² × 8.0 = 316 m s⁻² [M1]\n≈ 32g [A1]",
+     "solution": "(i) f = 1.0 Hz [M1]\nω = 6.3 rad s⁻¹ [A1]\n(ii) a = (2π)² × 8.0 = 316 m s⁻² [M1]\n≈ 32g [A1]",
      "year": "June 2018",
      "paper": "Pearson Edexcel 9PH0 Paper 1 Q17",
      "subtopic": "Centripetal acceleration"
@@ -2999,19 +2999,6 @@
      "subtopic": "Relativistic momentum"
     },
     {
-     "id": "phys-edx-nuclearandpa-008",
-     "marks": 2,
-     "prompt": "Calculate the closest approach of an 8.0 × 10⁻¹³ J alpha particle to a gold nucleus (Z = 79). (2)",
-     "hints": [
-      "Ek = kQq/r.",
-      "Q = 79e, q = 2e."
-     ],
-     "solution": "r = 8.99 × 10⁹ × 79 × 2 × (1.6 × 10⁻¹⁹)² ÷ 8.0 × 10⁻¹³ [M1]\n= 4.5 × 10⁻¹⁴ m [A1]",
-     "year": "June 2022",
-     "paper": "Pearson Edexcel 9PH0 Paper 1 MCQ",
-     "subtopic": "Alpha scattering"
-    },
-    {
      "id": "phys-edx-nuclearandpa-009",
      "marks": 2,
      "prompt": "Describe thermionic emission. (2)",
@@ -3205,19 +3192,6 @@
      "year": "June 2024",
      "paper": "Pearson Edexcel 9PH0 Paper 2 MCQ",
      "subtopic": "Decay series"
-    },
-    {
-     "id": "phys-edx-nuclearandpa-024",
-     "marks": 2,
-     "prompt": "Use the binding energy per nucleon curve to explain why both fission of heavy nuclei and fusion of light nuclei release energy. (2)",
-     "hints": [
-      "Peak at Fe.",
-      "Move towards peak."
-     ],
-     "solution": "Binding energy per nucleon peaks near Fe-56 [B1]\nBoth processes produce nuclei closer to the peak, releasing energy [B1]",
-     "year": "June 2024",
-     "paper": "Pearson Edexcel 9PH0 Paper 2 MCQ",
-     "subtopic": "Binding energy"
     },
     {
      "id": "phys-edx-nuclearandpa-025",
@@ -3510,19 +3484,6 @@
      "year": "June 2023",
      "paper": "Pearson Edexcel 9PH0 Paper 2 Q14",
      "subtopic": "Ideal gas"
-    },
-    {
-     "id": "phys-edx-thermodynami-013",
-     "marks": 2,
-     "prompt": "Calculate the rms speed of butane molecules (mass 9.6 × 10⁻²⁶ kg) at 293 K. (2)",
-     "hints": [
-      "3kT/m.",
-      "Root."
-     ],
-     "solution": "c² = 3 × 1.38 × 10⁻²³ × 293 ÷ 9.6 × 10⁻²⁶ [M1]\nc_rms = 355 m s⁻¹ [A1]",
-     "year": "June 2023",
-     "paper": "Pearson Edexcel 9PH0 Paper 2 Q14",
-     "subtopic": "rms speed"
     },
     {
      "id": "phys-edx-thermodynami-014",
@@ -4129,7 +4090,7 @@
       "λ in s⁻¹.",
       "N = A/λ."
      ],
-     "solution": "λ = 0.693 ÷ (1600 × 3.15 × 10⁷) = 1.4 × 10⁻¹¹ s⁻¹ [M1]\nN = 2.0 ÷ 1.4 × 10⁻¹¹ [M1]\n= 1.5 × 10¹¹ [A1]",
+     "solution": "λ = 0.693 ÷ (1600 × 3.15 × 10⁷) = 1.375 × 10⁻¹¹ s⁻¹ [M1]\nN = 2.0 ÷ (1.375 × 10⁻¹¹) [M1]\n= 1.5 × 10¹¹ [A1]",
      "year": "June 2018",
      "paper": "Pearson Edexcel 9PH0 Paper 2 Q18",
      "subtopic": "Activity"
@@ -4337,7 +4298,7 @@
       "Correct for background.",
       "Per second."
      ],
-     "solution": "Corrected = 176 − 150 = 26 counts in 600 s [M1]\nEfficiency = 0.043 ÷ 5.1 = 0.85% [M1]\nBelow 7.5%, so not efficient [A1]",
+     "solution": "Corrected = 176 − 150 = 26 counts in 600 s [M1]\nEfficiency = (26 ÷ 600) ÷ 5.1 × 100 = 0.85% [M1]\nBelow 7.5%, so not efficient [A1]",
      "year": "June 2017",
      "paper": "Pearson Edexcel 9PH0 Paper 2 Q19",
      "subtopic": "Detector efficiency"
@@ -4468,12 +4429,12 @@
     {
      "id": "phys-edx-gravitationa-003",
      "marks": 4,
-     "prompt": "An object is released from rest 15 000 km above Mercury's surface. Calculate its speed on reaching the surface. (4)",
+     "prompt": "Mercury has radius 2.44 × 10⁶ m and mass 3.30 × 10²³ kg. An object is released from rest 15 000 km above its surface. Calculate its speed on reaching the surface. (4)",
      "hints": [
       "½mv² = GMm(1/R − 1/r).",
       "No atmosphere."
      ],
-     "solution": "r = 1.744 × 10⁷ m [M1]\n1/R − 1/r = 3.53 × 10⁻⁷ m⁻¹ [M1]\nv² = 2 × 2.20 × 10¹³ × 3.53 × 10⁻⁷ [M1]\nv = 3.9 × 10³ m s⁻¹ [A1]",
+     "solution": "GM = 2.20 × 10¹³ m³ s⁻² and r = 1.744 × 10⁷ m [M1]\n1/R − 1/r = 3.53 × 10⁻⁷ m⁻¹ [M1]\nv² = 2 × 2.20 × 10¹³ × 3.53 × 10⁻⁷ [M1]\nv = 3.9 × 10³ m s⁻¹ [A1]",
      "year": "June 2018",
      "paper": "Pearson Edexcel 9PH0 Paper 2 Q15",
      "subtopic": "Energy in fields"
@@ -4616,7 +4577,7 @@
       "4/3 πr³ρ.",
       "GMm/r²."
      ],
-     "solution": "(i) V = 6.2 × 10⁷ m³ [M1]\nm = 7.8 × 10¹⁰ kg [A1]\n(ii) F = 6.67 × 10⁻¹¹ × 7.8 × 10¹⁰ × 5.98 × 10²⁴ ÷ (7.49 × 10⁸)² [M1]\n= 55 N [A1]",
+     "solution": "(i) V = 6.2 × 10⁷ m³ [M1]\nm = 7.8 × 10¹⁰ kg [A1]\n(ii) F = 6.67 × 10⁻¹¹ × 7.8 × 10¹⁰ × 5.98 × 10²⁴ ÷ (7.49 × 10⁸)² [M1]\n= 5.5 × 10⁷ N [A1]",
      "year": "June 2025",
      "paper": "Pearson Edexcel 9PH0 Paper 2 Q17",
      "subtopic": "Asteroids"
@@ -4773,7 +4734,7 @@
     {
      "id": "phys-edx-oscillations-011",
      "marks": 3,
-     "prompt": "The mass above (83 kg) oscillates at 0.35 Hz with peak-to-peak displacement 0.30 m. Calculate its maximum acceleration. (3)",
+     "prompt": "An 83 kg mass oscillates with simple harmonic motion at 0.35 Hz with peak-to-peak displacement 0.30 m. Calculate its maximum acceleration. (3)",
      "hints": [
       "A = half.",
       "ω²A."
@@ -4860,19 +4821,6 @@
      "year": "June 2018",
      "paper": "Pearson Edexcel 9PH0 Paper 3 Q11",
      "subtopic": "SHM definition"
-    },
-    {
-     "id": "phys-edx-oscillations-018",
-     "marks": 2,
-     "prompt": "The amplitude of an oscillator doubles at the same frequency. Explain how its maximum kinetic energy changes. (2)",
-     "hints": [
-      "v_max = ωA.",
-      "Square."
-     ],
-     "solution": "Maximum speed doubles [B1]\nMaximum kinetic energy quadruples [B1]",
-     "year": "June 2018",
-     "paper": "Pearson Edexcel 9PH0 Paper 3 Q11",
-     "subtopic": "Kinetic energy"
     },
     {
      "id": "phys-edx-oscillations-019",

@@ -222,7 +222,7 @@
    {
     "id": "cs-ocr-2022-p1-05a-a",
     "marks": 9,
-    "prompt": "function mystery(x, y): total = x + y; while x >= 10: x = x − 10; y = y − 10; total = total + x + y; return total.\n(i) Give mystery(10, 20), mystery(0, 70) and mystery(45, 55). (3)\n(ii) Explain two differences between a compiler and an interpreter. (4)\n(iii) Describe code optimisation. (2)",
+    "prompt": "function mystery(x, y)\n    total = x + y\n    while x >= 10\n        x = x − 10\n        y = y − 10\n        total = total + x + y\n    endwhile\n    return total\nendfunction\n\n(i) Give mystery(10, 20), mystery(0, 70) and mystery(45, 55). (3)\n(ii) Explain two differences between a compiler and an interpreter. (4)\n(iii) Describe code optimisation. (2)",
     "hints": [
      "Trace the loop.",
      "Whole program vs line by line."
@@ -248,12 +248,12 @@
    {
     "id": "cs-ocr-2022-p1-05a-c",
     "marks": 9,
-    "prompt": "count = 0; num = int(input()); while count * num <= 100: count = count + 1; count = count − 1; print(str(count)).\n(i) Give the output when 30 is entered. (1)\n(ii) Give the data type of count * num <= 100. (1)\n(iii) Explain what happens in lexical analysis, with examples from the code. (3)\n(iv) Name the stage after lexical analysis and describe it. (2)\n(v) Explain why libraries are used. (2)",
+    "prompt": "count = 0\nnum = int(input())\nwhile count * num <= 100\n    count = count + 1\nendwhile\ncount = count − 1\nprint(str(count))\n\n(i) Give the output when 30 is entered. (1)\n(ii) Give the data type of count * num <= 100. (1)\n(iii) Explain what happens in lexical analysis, with examples from the code. (3)\n(iv) Name the stage after lexical analysis and describe it. (2)\n(v) Explain why libraries are used. (2)",
     "hints": [
      "30 goes into 100 three times.",
      "Tokens."
     ],
-    "solution": "(i) 3 [B1]\n(ii) Boolean [B1]\n(iii) Whitespace / comments removed [B1]\nKeywords like while and print replaced by tokens [B1]\nIdentifiers like count and num added to the symbol table [B1]\n(iv) Syntax analysis [B1]\nTokens checked against grammar rules; abstract syntax tree built [B1]\n(v) Pre-written, tested code saves time [B1]\nReliable, may be written by experts [B1]",
+    "solution": "(i) 3 [B1]\n(ii) Boolean [B1]\n(iii) Whitespace / comments removed [B1]\nKeywords like while, and function names like print, replaced by tokens [B1]\nIdentifiers like count and num added to the symbol table [B1]\n(iv) Syntax analysis [B1]\nTokens checked against grammar rules; abstract syntax tree built [B1]\n(v) Pre-written, tested code saves time [B1]\nReliable, may be written by experts [B1]",
     "year": "June 2022",
     "paper": "OCR Paper 1 Q5(a)–(d)",
     "subtopic": "Lexical analysis"
@@ -761,7 +761,7 @@
      "AND asc(c) <= 90.",
      "Bits per character."
     ],
-    "solution": "(i) AND asc(c) <= 90 then [B1]\ncapCount = capCount + 1 [B1]\nreturn capCount [B1]\n(ii) Both map characters to binary codes / Unicode includes ASCII [B1]\nASCII uses 7 / 8 bits; Unicode up to 32 bits [B1]\nUnicode represents many more characters (other languages, emoji) [B1]",
+    "solution": "(i) AND asc(c) <= 90 then [B1]\ncapCount = capCount + 1 [B1]\nreturn capCount [B1]\n(ii) Both map characters to binary codes / Unicode includes ASCII [B1]\nStandard ASCII uses 7 bits per character (usually stored in a byte); Unicode encodings use more, e.g. 8 to 32 bits per character in UTF-8 [B1]\nUnicode represents many more characters (other languages, emoji) [B1]",
     "year": "June 2022",
     "paper": "OCR Paper 1 Q5(e)",
     "subtopic": "Characters"

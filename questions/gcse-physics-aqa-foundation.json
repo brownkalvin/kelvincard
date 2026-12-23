@@ -34,36 +34,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy · family 2"
    },
    {
-    "id": "gcse-phys-aqa-p1-t01-f02b-f",
-    "marks": 3,
-    "prompt": "A 1.5 kW heater is used for 8 minutes. Calculate the energy transferred in joules. (3)",
-    "hints": [
-     "Use time in seconds and power in watts.",
-     "E = Pt."
-    ],
-    "solution": "Convert 1.5 kW to 1500 W and 8 min to 480 s. [B1]\nUse E = P x t. [B1]\nE = 1500 x 480 = 720 000 J. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Power and energy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy · family 2"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t01-f02c-f",
-    "marks": 3,
-    "prompt": "A 900 W microwave operates for 2.0 minutes. Calculate the energy transferred. (3)",
-    "hints": [
-     "Use time in seconds and power in watts.",
-     "E = Pt."
-    ],
-    "solution": "Convert 2.0 min to 120 s. [B1]\nUse E = P x t. [B1]\nE = 900 x 120 = 108 000 J. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Power and energy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy · family 2"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t01-f03a-f",
     "marks": 4,
     "prompt": "Explain two ways the rate of energy transfer from a house can be reduced. (4)",
@@ -597,21 +567,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
    },
    {
-    "id": "gcse-phys-aqa-p1-t01-n036-f",
-    "marks": 3,
-    "prompt": "A bulb has input power 9.0 W and efficiency 0.30. Calculate its useful power output. (3)",
-    "hints": [
-     "Rearrange.",
-     "Multiply."
-    ],
-    "solution": "Useful = efficiency × input [M1]\n0.30 × 9.0 [M1]\n= 2.7 W [A1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1H Q01",
-    "subtopic": "Efficiency",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t01-n039-f",
     "marks": 3,
     "prompt": "A mower's useful output is 1.5 kW. How long does it take to transfer 450 000 J of useful energy? (3)",
@@ -736,21 +691,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
    },
    {
-    "id": "gcse-phys-aqa-p1-t01-n057-f",
-    "marks": 2,
-    "prompt": "An 80 kg cyclist travels at 12 m/s. Calculate the kinetic energy. (2)",
-    "hints": [
-     "½mv².",
-     "Square v."
-    ],
-    "solution": "0.5 × 80 × 12² [M1]\n= 5760 J [A1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 1F Q01",
-    "subtopic": "Kinetic energy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t01-n058-f",
     "marks": 2,
     "prompt": "A 0.040 kg brake pad (c = 480 J/kg °C) warms by 50 °C. Calculate the change in thermal energy. (2)",
@@ -762,21 +702,6 @@
     "year": "June 2018",
     "paper": "AQA Physics Paper 1F Q01",
     "subtopic": "Specific heat capacity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t01-n059-f",
-    "marks": 2,
-    "prompt": "A 45 kg person rises 2.0 m. Calculate the change in gravitational potential energy. (g = 9.8 N/kg) (2)",
-    "hints": [
-     "mgh.",
-     "Joules."
-    ],
-    "solution": "45 × 9.8 × 2.0 [M1]\n= 882 J [A1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1F Q03",
-    "subtopic": "GPE",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
    },
@@ -856,36 +781,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
    },
    {
-    "id": "gcse-phys-aqa-p1-t01-n066-f",
-    "marks": 2,
-    "prompt": "A bungee cord (k = 800 N/m) stretches 7.5 m. Calculate the elastic potential energy. (2)",
-    "hints": [
-     "½ke².",
-     "Joules."
-    ],
-    "solution": "0.5 × 800 × 7.5² [M1]\n= 22 500 J [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 1F Q03",
-    "subtopic": "Elastic potential energy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t01-n067-f",
-    "marks": 2,
-    "prompt": "A 240 kg pod moves at 15 m/s. Calculate its kinetic energy. (2)",
-    "hints": [
-     "½mv².",
-     "Joules."
-    ],
-    "solution": "0.5 × 240 × 15² [M1]\n= 27 000 J [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 1F Q03",
-    "subtopic": "Kinetic energy",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t01-n068-f",
     "marks": 3,
     "prompt": "A 240 kg pod gains 24 000 J of gravitational potential energy. Calculate the height. (g = 9.8 N/kg) (3)",
@@ -912,21 +807,6 @@
     "year": "June 2025",
     "paper": "AQA Physics Paper 1F Q02",
     "subtopic": "Specific heat capacity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t01-n070-f",
-    "marks": 3,
-    "prompt": "132 J is transferred at 0.33 W. Calculate the time. (3)",
-    "hints": [
-     "t = E ÷ P.",
-     "Seconds."
-    ],
-    "solution": "t = E ÷ P [M1]\n132 ÷ 0.33 [M1]\n= 400 s [A1]",
-    "year": "June 2025",
-    "paper": "AQA Physics Paper 1F Q02",
-    "subtopic": "Power",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
    },
@@ -979,21 +859,6 @@
      "Rearrange for resistance."
     ],
     "solution": "Use R = V / I. [B1]\nR = 12 / 3.0. [B1]\nR = 4.0 Ω. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Resistance",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity · family 2"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-f02b-f",
-    "marks": 3,
-    "prompt": "A component has a potential difference of 9.0 V and a current of 0.50 A. Calculate its resistance. (3)",
-    "hints": [
-     "Use V = IR.",
-     "Rearrange for resistance."
-    ],
-    "solution": "Use R = V / I. [B1]\nR = 9.0 / 0.50. [B1]\nR = 18 Ω. [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 1",
     "subtopic": "Resistance",
@@ -1589,36 +1454,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
    },
    {
-    "id": "gcse-phys-aqa-p1-t02-n038-f",
-    "marks": 3,
-    "prompt": "A 40 W bulb runs on 230 V. Calculate the current. (3)",
-    "hints": [
-     "I = P ÷ V.",
-     "Amps."
-    ],
-    "solution": "I = P ÷ V [M1]\n40 ÷ 230 [M1]\n= 0.17 A [A1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1H Q01",
-    "subtopic": "Power",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-n042-f",
-    "marks": 2,
-    "prompt": "State the frequency of UK mains electricity with its unit. (2)",
-    "hints": [
-     "Number.",
-     "Unit."
-    ],
-    "solution": "50 [B1]\nHz [B1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1H Q06",
-    "subtopic": "Mains electricity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t02-n043-f",
     "marks": 2,
     "prompt": "A student touching a charged dome has hair standing on end. Describe the force on the hairs. (2)",
@@ -1645,21 +1480,6 @@
     "year": "June 2024",
     "paper": "AQA Physics Paper 1H Q04",
     "subtopic": "Electric fields",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-n057-f",
-    "marks": 2,
-    "prompt": "A lamp draws 1.5 A from a 24 V supply. Calculate its power. (2)",
-    "hints": [
-     "P = VI.",
-     "Watts."
-    ],
-    "solution": "24 × 1.5 [M1]\n= 36 W [A1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 1F Q02",
-    "subtopic": "Power",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
    },
@@ -1713,36 +1533,6 @@
     }
    },
    {
-    "id": "gcse-phys-aqa-p1-t02-n061-f",
-    "marks": 2,
-    "prompt": "15 C of charge flows in 60 s. Calculate the current. (2)",
-    "hints": [
-     "I = Q ÷ t.",
-     "Amps."
-    ],
-    "solution": "15 ÷ 60 [M1]\n= 0.25 A [A1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 1F Q01",
-    "subtopic": "Charge",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-n062-f",
-    "marks": 2,
-    "prompt": "A lamp draws 0.12 A at 6.0 V. Calculate its resistance. (2)",
-    "hints": [
-     "R = V ÷ I.",
-     "Ohms."
-    ],
-    "solution": "6.0 ÷ 0.12 [M1]\n= 50 Ω [A1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 1F Q01",
-    "subtopic": "Resistance",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t02-n063-f",
     "marks": 1,
     "prompt": "An ammeter reads a value when not connected. What type of error is this? (1)",
@@ -1792,21 +1582,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
    },
    {
-    "id": "gcse-phys-aqa-p1-t02-n066-f",
-    "marks": 2,
-    "prompt": "A coin has 0.45 V across it with 0.75 A flowing. Calculate its resistance. (2)",
-    "hints": [
-     "R = V ÷ I.",
-     "Ohms."
-    ],
-    "solution": "0.45 ÷ 0.75 [M1]\n= 0.6 Ω [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 1F Q02",
-    "subtopic": "Resistance",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t02-n067-f",
     "marks": 2,
     "prompt": "A 2420 W kettle draws 11.0 A. Calculate the potential difference. (2)",
@@ -1818,21 +1593,6 @@
     "year": "June 2025",
     "paper": "AQA Physics Paper 1F Q05",
     "subtopic": "Power",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-n069-f",
-    "marks": 3,
-    "prompt": "Give the insulation colours of the earth, live and neutral wires. (3)",
-    "hints": [
-     "Striped.",
-     "Brown and blue."
-    ],
-    "solution": "Earth: green and yellow [B1]\nLive: brown [B1]\nNeutral: blue [B1]",
-    "year": "June 2025",
-    "paper": "AQA Physics Paper 1F Q05",
-    "subtopic": "Mains electricity",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
    }
@@ -1873,21 +1633,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter · family 1"
    },
    {
-    "id": "gcse-phys-aqa-p1-t03-f01c-f",
-    "marks": 3,
-    "prompt": "A plastic sample has mass 126 g and volume 140 cm³. Calculate its density. (3)",
-    "hints": [
-     "Use rho = m/V.",
-     "Keep units consistent."
-    ],
-    "solution": "Use density = mass / volume. [B1]\nDensity = 126 / 140. [B1]\nDensity = 0.90 g/cm³. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Density",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter · family 1"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t03-f02a-f",
     "marks": 4,
     "prompt": "Explain what happens to particles and internal energy when a solid is heated until it melts. (4)",
@@ -1911,36 +1656,6 @@
      "Use mass in kg."
     ],
     "solution": "Use E = mc Δθ. [B1]\nE = 2.0 x 4200 x 5.0. [B1]\nE = 42 000 J. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Specific heat capacity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter · family 3"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t03-f03b-f",
-    "marks": 3,
-    "prompt": "Calculate the energy needed to raise 0.50 kg of aluminium by 20 °C. Specific heat capacity = 900 J/kg °C. (3)",
-    "hints": [
-     "Use E = mcΔθ.",
-     "Use mass in kg."
-    ],
-    "solution": "Use E = mc Δθ. [B1]\nE = 0.50 x 900 x 20. [B1]\nE = 9000 J. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Specific heat capacity",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter · family 3"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t03-f03c-f",
-    "marks": 3,
-    "prompt": "Calculate the energy needed to heat 1.2 kg of a liquid by 15 °C. Specific heat capacity = 2000 J/kg °C. (3)",
-    "hints": [
-     "Use E = mcΔθ.",
-     "Use mass in kg."
-    ],
-    "solution": "Use E = mc Δθ. [B1]\nE = 1.2 x 2000 x 15. [B1]\nE = 36 000 J. [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 1",
     "subtopic": "Specific heat capacity",
@@ -2218,36 +1933,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
    },
    {
-    "id": "gcse-phys-aqa-p1-t03-n017-f",
-    "marks": 3,
-    "prompt": "Calculate the energy to melt 0.40 kg of lead (L = 23 000 J/kg). (3)",
-    "hints": [
-     "E = mL.",
-     "J."
-    ],
-    "solution": "E = mL [B1]\n= 0.40 × 23 000 [B1]\n= 9200 J [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Specific latent heat",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t03-n018-f",
-    "marks": 2,
-    "prompt": "Explain why pressure in a sealed can increases when it's heated. (2)",
-    "hints": [
-     "Collisions.",
-     "Force."
-    ],
-    "solution": "Particles move faster [B1]\nMore frequent, harder collisions with walls [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Gas pressure",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t03-n019-f",
     "marks": 2,
     "prompt": "Convert 2.7 g/cm³ to kg/m³. (2)",
@@ -2398,21 +2083,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
    },
    {
-    "id": "gcse-phys-aqa-p1-t03-n044-f",
-    "marks": 2,
-    "prompt": "Calculate the energy to turn 0.063 kg of water into steam (L = 2 260 000 J/kg). (2)",
-    "hints": [
-     "E = mL.",
-     "Joules."
-    ],
-    "solution": "0.063 × 2 260 000 [M1]\n= 142 380 J [A1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1F Q01",
-    "subtopic": "Latent heat",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t03-n045-f",
     "marks": 3,
     "prompt": "0.063 kg of steam occupies 0.105 m³. Calculate its density with unit. (3)",
@@ -2454,21 +2124,6 @@
     "year": "June 2024",
     "paper": "AQA Physics Paper 1F Q04",
     "subtopic": "Density",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t03-n049-f",
-    "marks": 2,
-    "prompt": "A syringe plunger is pushed in slowly at constant temperature. How do particle collisions and pressure change? (2)",
-    "hints": [
-     "Frequency.",
-     "Pressure."
-    ],
-    "solution": "Collisions with walls more frequent [B1]\nPressure increases [B1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 1F Q05",
-    "subtopic": "Gas pressure",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
    }
@@ -2525,25 +2180,6 @@
      "Halve the quantity once for each half-life."
     ],
     "solution": "18 hours is 3 half-lives. [B1]\n800 -> 400 -> 200 -> 100. [B1]\nCount rate = 100 counts per minute. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 1",
-    "subtopic": "Half-life",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure · family 3",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 195\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"45\" y1=\"160\" x2=\"320\" y2=\"160\"/><path d=\"M320 160L311.7 163.5L311.7 156.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"160\" x2=\"45\" y2=\"20\"/><path d=\"M45 20L48.5 28.3L41.5 28.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"182.5\" y=\"184\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">time</text><text x=\"14\" y=\"90.0\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" transform=\"rotate(-90 14 90.0)\">activity / Bq</text><path d=\"M50 30 C90 90 130 115 180 135 S280 152 315 155\" stroke-width=\"3\"/><path d=\"M45 95 H112 V160\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><text x=\"50\" y=\"26\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">A₀</text><text x=\"50\" y=\"90\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">A₀/2</text><text x=\"112\" y=\"176\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">t½</text></svg>",
-     "alt": "Radioactive decay curve showing activity halving after one half-life."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t04-f03b-f",
-    "marks": 3,
-    "prompt": "A source has activity 640 Bq and a half-life of 4 days. What is its activity after 12 days? (3)",
-    "hints": [
-     "Work out the number of half-lives first.",
-     "Halve the quantity once for each half-life."
-    ],
-    "solution": "12 days is 3 half-lives. [B1]\n640 -> 320 -> 160 -> 80. [B1]\nActivity = 80 Bq. [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 1",
     "subtopic": "Half-life",
@@ -2984,21 +2620,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure"
    },
    {
-    "id": "gcse-phys-aqa-p1-t04-n041-f",
-    "marks": 2,
-    "prompt": "Describe the difference between irradiation and contamination. (2)",
-    "hints": [
-     "Exposed.",
-     "Atoms on/in."
-    ],
-    "solution": "Irradiation: exposure to radiation from an outside source [B1]\nContamination: radioactive atoms get onto or into an object [B1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 1H Q05",
-    "subtopic": "Contamination",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure"
-   },
-   {
     "id": "gcse-phys-aqa-p1-t04-n047-f",
     "marks": 2,
     "prompt": "Which of A (mass 243, atomic number 95), B (243, 94) and C (242, 95) is not an isotope of americium? Give a reason. (2)",
@@ -3010,21 +2631,6 @@
     "year": "June 2018",
     "paper": "AQA Physics Paper 1F Q05",
     "subtopic": "Isotopes",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t04-n048-f",
-    "marks": 1,
-    "prompt": "Why is alpha radiation dangerous inside the body? (1)",
-    "hints": [
-     "Ionising.",
-     "Cells."
-    ],
-    "solution": "It is highly ionising and damages cells [B1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 1F Q02",
-    "subtopic": "Radiation",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure"
    },
@@ -3107,11 +2713,7 @@
     "paper": "AQA Physics Paper 2",
     "subtopic": "Acceleration",
     "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"125\" y=\"70\" width=\"90\" height=\"55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 20l-7 12h14z\" fill=\"currentColor\"/><line x1=\"170\" y1=\"125\" x2=\"170\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 160l-7-12h14z\" fill=\"currentColor\"/><text x=\"180\" y=\"28\" font-size=\"13\">normal</text><text x=\"180\" y=\"158\" font-size=\"13\">weight</text></svg>",
-     "alt": "Schematic diagram for Forces."
-    }
+    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 1"
    },
    {
     "id": "gcse-phys-aqa-p2-t05-f01b-f",
@@ -3126,30 +2728,7 @@
     "paper": "AQA Physics Paper 2",
     "subtopic": "Acceleration",
     "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"125\" y=\"70\" width=\"90\" height=\"55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 20l-7 12h14z\" fill=\"currentColor\"/><line x1=\"170\" y1=\"125\" x2=\"170\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 160l-7-12h14z\" fill=\"currentColor\"/><text x=\"180\" y=\"28\" font-size=\"13\">normal</text><text x=\"180\" y=\"158\" font-size=\"13\">weight</text></svg>",
-     "alt": "Schematic diagram for Forces."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f01c-f",
-    "marks": 3,
-    "prompt": "A train increases speed from 10 m/s to 25 m/s in 5.0 s. Calculate its acceleration. (3)",
-    "hints": [
-     "Acceleration is change in velocity divided by time.",
-     "A negative value means deceleration."
-    ],
-    "solution": "Use a = (v-u)/t. [B1]\na = (25-10)/5.0. [B1]\na = 3.0 m/s². [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Acceleration",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"125\" y=\"70\" width=\"90\" height=\"55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 20l-7 12h14z\" fill=\"currentColor\"/><line x1=\"170\" y1=\"125\" x2=\"170\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"3\"/><path d=\"M170 160l-7-12h14z\" fill=\"currentColor\"/><text x=\"180\" y=\"28\" font-size=\"13\">normal</text><text x=\"180\" y=\"158\" font-size=\"13\">weight</text></svg>",
-     "alt": "Schematic diagram for Forces."
-    }
+    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 1"
    },
    {
     "id": "gcse-phys-aqa-p2-t05-f02a-f",
@@ -3203,89 +2782,6 @@
      "svg": "<svg viewBox=\"0 0 340 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"30\" y1=\"80\" x2=\"310\" y2=\"80\" stroke-width=\"5\"/><path d=\"M170 80 l-18 30 h36z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"78\"/><path d=\"M60 78L56.5 69.7L63.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"78\"/><path d=\"M260 78L256.5 69.7L263.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"60\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₁</text><text x=\"260\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₂</text><line x1=\"170\" y1=\"130\" x2=\"60\" y2=\"130\"/><path d=\"M60 130L68.3 126.5L68.3 133.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"170\" y1=\"130\" x2=\"260\" y2=\"130\"/><path d=\"M260 130L251.7 133.5L251.7 126.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"115\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₁</text><text x=\"215\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₂</text><text x=\"170\" y=\"125\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">pivot</text></svg>",
      "alt": "Balanced beam on a pivot with forces F₁ and F₂ at distances d₁ and d₂."
     }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f04b-f",
-    "marks": 3,
-    "prompt": "A force of 60 N acts 0.25 m from a pivot. Calculate the moment. (3)",
-    "hints": [
-     "Use moment = force × perpendicular distance.",
-     "Use distance in metres."
-    ],
-    "solution": "Moment = force x perpendicular distance. [B1]\n60 x 0.25 = 15. [B1]\nMoment = 15 N m. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Moments",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 4",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"30\" y1=\"80\" x2=\"310\" y2=\"80\" stroke-width=\"5\"/><path d=\"M170 80 l-18 30 h36z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"78\"/><path d=\"M60 78L56.5 69.7L63.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"78\"/><path d=\"M260 78L256.5 69.7L263.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"60\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₁</text><text x=\"260\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₂</text><line x1=\"170\" y1=\"130\" x2=\"60\" y2=\"130\"/><path d=\"M60 130L68.3 126.5L68.3 133.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"170\" y1=\"130\" x2=\"260\" y2=\"130\"/><path d=\"M260 130L251.7 133.5L251.7 126.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"115\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₁</text><text x=\"215\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₂</text><text x=\"170\" y=\"125\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">pivot</text></svg>",
-     "alt": "Balanced beam on a pivot with forces F₁ and F₂ at distances d₁ and d₂."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f04c-f",
-    "marks": 3,
-    "prompt": "A force of 18 N acts 0.75 m from a pivot. Calculate the moment. (3)",
-    "hints": [
-     "Use moment = force × perpendicular distance.",
-     "Use distance in metres."
-    ],
-    "solution": "Moment = force x perpendicular distance. [B1]\n18 x 0.75 = 13.5. [B1]\nMoment = 13.5 N m. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Moments",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 4",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"30\" y1=\"80\" x2=\"310\" y2=\"80\" stroke-width=\"5\"/><path d=\"M170 80 l-18 30 h36z\" fill=\"currentColor\" fill-opacity=\"0.15\"/><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"78\"/><path d=\"M60 78L56.5 69.7L63.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"260\" y1=\"40\" x2=\"260\" y2=\"78\"/><path d=\"M260 78L256.5 69.7L263.5 69.7Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"60\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₁</text><text x=\"260\" y=\"34\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">F₂</text><line x1=\"170\" y1=\"130\" x2=\"60\" y2=\"130\"/><path d=\"M60 130L68.3 126.5L68.3 133.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"170\" y1=\"130\" x2=\"260\" y2=\"130\"/><path d=\"M260 130L251.7 133.5L251.7 126.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"115\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₁</text><text x=\"215\" y=\"145\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">d₂</text><text x=\"170\" y=\"125\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">pivot</text></svg>",
-     "alt": "Balanced beam on a pivot with forces F₁ and F₂ at distances d₁ and d₂."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f05a-f",
-    "marks": 3,
-    "prompt": "A 1200 kg car travels at 15 m/s. Calculate its momentum. (3)",
-    "hints": [
-     "Momentum = mass × velocity.",
-     "Use SI units."
-    ],
-    "solution": "Use p = mv. [B1]\np = 1200 x 15. [B1]\np = 18 000 kg m/s. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Momentum",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 5"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f05b-f",
-    "marks": 3,
-    "prompt": "A 75 kg runner travels at 8.0 m/s. Calculate the runner's momentum. (3)",
-    "hints": [
-     "Momentum = mass × velocity.",
-     "Use SI units."
-    ],
-    "solution": "Use p = mv. [B1]\np = 75 x 8.0. [B1]\np = 600 kg m/s. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Momentum",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 5"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-f05c-f",
-    "marks": 3,
-    "prompt": "A 0.20 kg ball moves at 30 m/s. Calculate its momentum. (3)",
-    "hints": [
-     "Momentum = mass × velocity.",
-     "Use SI units."
-    ],
-    "solution": "Use p = mv. [B1]\np = 0.20 x 30. [B1]\np = 6.0 kg m/s. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Momentum",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces · family 5"
    },
    {
     "id": "gcse-phys-aqa-p2-t05-n001-f",
@@ -3634,21 +3130,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
    },
    {
-    "id": "gcse-phys-aqa-p2-t05-n027-f",
-    "marks": 3,
-    "prompt": "Explain why stopping distance increases on icy roads. (3)",
-    "hints": [
-     "Friction.",
-     "Braking distance."
-    ],
-    "solution": "Less friction between tyres and road [B1]\nSmaller braking force [B1]\nBraking distance increases [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Stopping distances",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t05-n030-f",
     "marks": 3,
     "prompt": "A 200 N weight is 0.50 m from a pivot. Calculate the force needed 2.0 m from the pivot on the other side to balance it. (3)",
@@ -3747,36 +3228,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
    },
    {
-    "id": "gcse-phys-aqa-p2-t05-n050-f",
-    "marks": 2,
-    "prompt": "A bumper car's momentum changes by 700 kg m/s in 0.28 s. Calculate the force. (2)",
-    "hints": [
-     "F = Δp ÷ t.",
-     "Newtons."
-    ],
-    "solution": "700 ÷ 0.28 [M1]\n= 2500 N [A1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 2H Q05",
-    "subtopic": "Momentum",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-n053-f",
-    "marks": 1,
-    "prompt": "Define a closed system. (1)",
-    "hints": [
-     "No external.",
-     "Isolated."
-    ],
-    "solution": "A system with no external forces / energy transfers in or out [B1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 2H Q05",
-    "subtopic": "Momentum",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t05-n054-f",
     "marks": 1,
     "prompt": "How can the moment of a handbrake lever be increased without increasing the force? (1)",
@@ -3826,25 +3277,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
    },
    {
-    "id": "gcse-phys-aqa-p2-t05-n061-f",
-    "marks": 3,
-    "prompt": "A 4.0 N force extends a spring by 0.064 m. Calculate the spring constant. (3)",
-    "hints": [
-     "k = F ÷ e.",
-     "N/m."
-    ],
-    "solution": "k = F ÷ e [M1]\n4.0 ÷ 0.064 [M1]\n= 62.5 N/m [A1]",
-    "year": "June 2025",
-    "paper": "AQA Physics Paper 2H Q02",
-    "subtopic": "Hooke's law",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 300 210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"40\" y1=\"20\" x2=\"260\" y2=\"20\" stroke-width=\"4\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"200\" stroke-width=\"3\"/><path d=\"M150 20 V40 l15 6 l-30 12 l30 12 l-30 12 l30 12 l-30 12 l15 6 V130\"/><rect x=\"132\" y=\"130\" width=\"36\" height=\"34\"/><text x=\"150\" y=\"152\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">mass</text><rect x=\"210\" y=\"30\" width=\"22\" height=\"170\"/><line x1=\"210\" y1=\"40\" x2=\"220\" y2=\"40\" stroke-width=\"1\"/><line x1=\"210\" y1=\"56\" x2=\"220\" y2=\"56\" stroke-width=\"1\"/><line x1=\"210\" y1=\"72\" x2=\"220\" y2=\"72\" stroke-width=\"1\"/><line x1=\"210\" y1=\"88\" x2=\"220\" y2=\"88\" stroke-width=\"1\"/><line x1=\"210\" y1=\"104\" x2=\"220\" y2=\"104\" stroke-width=\"1\"/><line x1=\"210\" y1=\"120\" x2=\"220\" y2=\"120\" stroke-width=\"1\"/><line x1=\"210\" y1=\"136\" x2=\"220\" y2=\"136\" stroke-width=\"1\"/><line x1=\"210\" y1=\"152\" x2=\"220\" y2=\"152\" stroke-width=\"1\"/><line x1=\"210\" y1=\"168\" x2=\"220\" y2=\"168\" stroke-width=\"1\"/><line x1=\"210\" y1=\"184\" x2=\"220\" y2=\"184\" stroke-width=\"1\"/><line x1=\"168\" y1=\"130\" x2=\"210\" y2=\"130\" stroke-dasharray=\"3 3\" stroke-width=\"1\"/><text x=\"240\" y=\"120\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">ruler</text><text x=\"180\" y=\"15\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">clamp stand</text></svg>",
-     "alt": "Spring hanging from a clamp stand with a mass, next to a vertical ruler with a pointer."
-    }
-   },
-   {
     "id": "gcse-phys-aqa-p2-t05-n069-f",
     "marks": 2,
     "prompt": "Drop times were 0.49, 0.51, 0.58, 0.56 and 0.61 s. Give the uncertainty. (2)",
@@ -3860,21 +3292,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
    },
    {
-    "id": "gcse-phys-aqa-p2-t05-n070-f",
-    "marks": 2,
-    "prompt": "Calculate the weight of a 0.050 kg mass. (g = 9.8 N/kg) (2)",
-    "hints": [
-     "W = mg.",
-     "Newtons."
-    ],
-    "solution": "0.050 × 9.8 [M1]\n= 0.49 N [A1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 2F Q01",
-    "subtopic": "Weight",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t05-n072-f",
     "marks": 3,
     "prompt": "A car decelerates at 0.25 m/s² from 12.5 m/s to 5.0 m/s. Calculate the time. (3)",
@@ -3886,36 +3303,6 @@
     "year": "June 2023",
     "paper": "AQA Physics Paper 2F Q02",
     "subtopic": "Acceleration",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-n073-f",
-    "marks": 2,
-    "prompt": "A 1600 kg car decelerates at 0.25 m/s². Calculate the resultant force. (2)",
-    "hints": [
-     "F = ma.",
-     "Newtons."
-    ],
-    "solution": "1600 × 0.25 [M1]\n= 400 N [A1]",
-    "year": "June 2023",
-    "paper": "AQA Physics Paper 2F Q02",
-    "subtopic": "Newton's second law",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t05-n074-f",
-    "marks": 2,
-    "prompt": "Acceleration values were 1.58, 1.53 and 1.54 m/s². Calculate the mean. (2)",
-    "hints": [
-     "Add.",
-     "÷ 3."
-    ],
-    "solution": "4.65 ÷ 3 [M1]\n= 1.55 m/s² [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2F Q03",
-    "subtopic": "Measurement",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
    },
@@ -4356,36 +3743,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
    {
-    "id": "gcse-phys-aqa-p2-t06-n018-f",
-    "marks": 3,
-    "prompt": "Explain how ultrasound is used for medical imaging. (3)",
-    "hints": [
-     "Reflection.",
-     "Boundaries."
-    ],
-    "solution": "Ultrasound partly reflects at tissue boundaries [B1]\nTime for echoes gives distance [B1]\nBuilds up an image without ionising radiation [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Ultrasound",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n019-f",
-    "marks": 3,
-    "prompt": "Explain how seismic waves provide evidence for Earth's liquid outer core. (3)",
-    "hints": [
-     "S waves.",
-     "Shadow zone."
-    ],
-    "solution": "S-waves are transverse and can't travel through liquids [B1]\nThey aren't detected on the opposite side of Earth [B1]\nShadow zone shows a liquid outer core [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Seismic waves",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t06-n020-f",
     "marks": 2,
     "prompt": "Explain why sound can't travel through space. (2)",
@@ -4431,36 +3788,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 2",
     "subtopic": "Sound waves",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n023-f",
-    "marks": 3,
-    "prompt": "An ultrasound pulse reflects from an organ and returns after 0.0001 s. Speed in tissue is 1500 m/s. Calculate the depth. (3)",
-    "hints": [
-     "Return trip.",
-     "Halve."
-    ],
-    "solution": "Distance = 1500 × 0.0001 = 0.15 m [B1]\nHalve for one way [B1]\n= 0.075 m [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Ultrasound",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n024-f",
-    "marks": 2,
-    "prompt": "Compare P-waves and S-waves. (2)",
-    "hints": [
-     "Longitudinal/transverse.",
-     "Media."
-    ],
-    "solution": "P-waves longitudinal, travel through solids and liquids [B1]\nS-waves transverse, solids only [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Seismic waves",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
@@ -4597,40 +3924,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
    {
-    "id": "gcse-phys-aqa-p2-t06-n037-f",
-    "marks": 2,
-    "prompt": "Give one similarity and one difference between images from a convex and a concave lens. (2)",
-    "hints": [
-     "Upright.",
-     "Real/virtual."
-    ],
-    "solution": "Similarity: both can be upright / virtual [B1]\nDifference: concave always virtual and diminished; convex can be real / magnified [B1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 2H Q01",
-    "subtopic": "Lenses",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n038-f",
-    "marks": 3,
-    "prompt": "A wave on a string has wavelength 80 cm and frequency 55 Hz. Calculate the wave speed. (3)",
-    "hints": [
-     "cm → m.",
-     "v = fλ."
-    ],
-    "solution": "λ = 0.80 m [B1]\nv = 55 × 0.80 [M1]\n= 44 m/s [A1]",
-    "year": "June 2019",
-    "paper": "AQA Physics Paper 2H Q02",
-    "subtopic": "Wave equation",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 85 C45 25 70 25 95 85 S145 145 170 85 S220 25 245 85 S295 145 320 85\" stroke-width=\"3\"/><line x1=\"15\" y1=\"85\" x2=\"330\" y2=\"85\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"57\" y1=\"85\" x2=\"57\" y2=\"42\"/><path d=\"M57 42L60.5 50.3L53.5 50.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"62\" y=\"66\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">amplitude</text><line x1=\"57\" y1=\"155\" x2=\"207\" y2=\"155\"/><path d=\"M207 155L198.7 158.5L198.7 151.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"207\" y1=\"155\" x2=\"57\" y2=\"155\"/><path d=\"M57 155L65.3 151.5L65.3 158.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"132\" y=\"150\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">wavelength</text><line x1=\"57\" y1=\"40\" x2=\"57\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/></svg>",
-     "alt": "Transverse wave showing the amplitude and one wavelength."
-    }
-   },
-   {
     "id": "gcse-phys-aqa-p2-t06-n045-f",
     "marks": 1,
     "prompt": "Name reflection from a smooth surface. (1)",
@@ -4646,25 +3939,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
    {
-    "id": "gcse-phys-aqa-p2-t06-n047-f",
-    "marks": 3,
-    "prompt": "An S-wave has frequency 3.6 Hz and speed 4.5 km/s. Calculate its wavelength. (3)",
-    "hints": [
-     "km/s → m/s.",
-     "λ = v ÷ f."
-    ],
-    "solution": "v = 4500 m/s [B1]\nλ = 4500 ÷ 3.6 [M1]\n= 1250 m [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2H Q04",
-    "subtopic": "Seismic waves",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 85 C45 25 70 25 95 85 S145 145 170 85 S220 25 245 85 S295 145 320 85\" stroke-width=\"3\"/><line x1=\"15\" y1=\"85\" x2=\"330\" y2=\"85\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"57\" y1=\"85\" x2=\"57\" y2=\"42\"/><path d=\"M57 42L60.5 50.3L53.5 50.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"62\" y=\"66\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">amplitude</text><line x1=\"57\" y1=\"155\" x2=\"207\" y2=\"155\"/><path d=\"M207 155L198.7 158.5L198.7 151.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"207\" y1=\"155\" x2=\"57\" y2=\"155\"/><path d=\"M57 155L65.3 151.5L65.3 158.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"132\" y=\"150\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">wavelength</text><line x1=\"57\" y1=\"40\" x2=\"57\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/></svg>",
-     "alt": "Transverse wave showing the amplitude and one wavelength."
-    }
-   },
-   {
     "id": "gcse-phys-aqa-p2-t06-n051-f",
     "marks": 3,
     "prompt": "Lightning strikes 13 200 m away. Sound travels at 330 m/s. Calculate the time for the sound to arrive. (3)",
@@ -4676,36 +3950,6 @@
     "year": "June 2025",
     "paper": "AQA Physics Paper 2H Q01",
     "subtopic": "Sound",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n054-f",
-    "marks": 3,
-    "prompt": "Water waves have a frequency of 5 Hz. Calculate the period and give the unit. (3)",
-    "hints": [
-     "T = 1 ÷ f.",
-     "Seconds."
-    ],
-    "solution": "1 ÷ 5 [M1]\n= 0.2 [A1]\nseconds [B1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 2F Q03",
-    "subtopic": "Wave properties",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n055-f",
-    "marks": 2,
-    "prompt": "A red cap is viewed under blue light. Explain how its colour appears to change. (2)",
-    "hints": [
-     "Reflects red only.",
-     "Absorbs blue."
-    ],
-    "solution": "The cap only reflects red light [B1]\nBlue light is absorbed so it looks black [B1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 2F Q05",
-    "subtopic": "Colour",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
@@ -4819,74 +4063,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
    },
    {
-    "id": "gcse-phys-aqa-p2-t06-n063-f",
-    "marks": 2,
-    "prompt": "A 750 Hz sound wave travels at 330 m/s. Calculate its wavelength. (2)",
-    "hints": [
-     "λ = v ÷ f.",
-     "Metres."
-    ],
-    "solution": "330 ÷ 750 [M1]\n= 0.44 m [A1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2F Q04",
-    "subtopic": "Wave equation",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 85 C45 25 70 25 95 85 S145 145 170 85 S220 25 245 85 S295 145 320 85\" stroke-width=\"3\"/><line x1=\"15\" y1=\"85\" x2=\"330\" y2=\"85\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"57\" y1=\"85\" x2=\"57\" y2=\"42\"/><path d=\"M57 42L60.5 50.3L53.5 50.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"62\" y=\"66\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">amplitude</text><line x1=\"57\" y1=\"155\" x2=\"207\" y2=\"155\"/><path d=\"M207 155L198.7 158.5L198.7 151.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"207\" y1=\"155\" x2=\"57\" y2=\"155\"/><path d=\"M57 155L65.3 151.5L65.3 158.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"132\" y=\"150\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">wavelength</text><line x1=\"57\" y1=\"40\" x2=\"57\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/></svg>",
-     "alt": "Transverse wave showing the amplitude and one wavelength."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n064-f",
-    "marks": 4,
-    "prompt": "Describe a method to measure the speed of sound in air. (4)",
-    "hints": [
-     "Distance.",
-     "Time."
-    ],
-    "solution": "Stand a measured distance (e.g. 100 m) from a person making a loud sound [B1]\nStart a stopwatch when the action is seen [B1]\nStop when the sound is heard [B1]\nSpeed = distance ÷ time; repeat and average [B1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2F Q04",
-    "subtopic": "Sound",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n065-f",
-    "marks": 3,
-    "prompt": "A water wave has speed 0.125 m/s and frequency 2.5 Hz. Calculate its wavelength. (3)",
-    "hints": [
-     "λ = v ÷ f.",
-     "Metres."
-    ],
-    "solution": "λ = v ÷ f [M1]\n0.125 ÷ 2.5 [M1]\n= 0.05 m [A1]",
-    "year": "June 2025",
-    "paper": "AQA Physics Paper 2F Q01",
-    "subtopic": "Wave equation",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 85 C45 25 70 25 95 85 S145 145 170 85 S220 25 245 85 S295 145 320 85\" stroke-width=\"3\"/><line x1=\"15\" y1=\"85\" x2=\"330\" y2=\"85\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"57\" y1=\"85\" x2=\"57\" y2=\"42\"/><path d=\"M57 42L60.5 50.3L53.5 50.3Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"62\" y=\"66\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">amplitude</text><line x1=\"57\" y1=\"155\" x2=\"207\" y2=\"155\"/><path d=\"M207 155L198.7 158.5L198.7 151.5Z\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"207\" y1=\"155\" x2=\"57\" y2=\"155\"/><path d=\"M57 155L65.3 151.5L65.3 158.5Z\" fill=\"currentColor\" stroke=\"none\"/><text x=\"132\" y=\"150\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">wavelength</text><line x1=\"57\" y1=\"40\" x2=\"57\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><line x1=\"207\" y1=\"40\" x2=\"207\" y2=\"160\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/></svg>",
-     "alt": "Transverse wave showing the amplitude and one wavelength."
-    }
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t06-n066-f",
-    "marks": 2,
-    "prompt": "Calculate the period of a wave with frequency 2.5 Hz. (2)",
-    "hints": [
-     "T = 1 ÷ f.",
-     "Seconds."
-    ],
-    "solution": "1 ÷ 2.5 [M1]\n= 0.4 s [A1]",
-    "year": "June 2025",
-    "paper": "AQA Physics Paper 2F Q01",
-    "subtopic": "Wave properties",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t06-n068-f",
     "marks": 1,
     "prompt": "Why does magnification have no unit? (1)",
@@ -4940,36 +4116,6 @@
     "subtopic": "Electromagnets",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism · family 2"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t07-f03a-f",
-    "marks": 4,
-    "prompt": "Explain the motor effect on a current-carrying wire placed in a magnetic field. (4)",
-    "hints": [
-     "Two magnetic fields interact.",
-     "Direction depends on both current and field."
-    ],
-    "solution": "The magnetic field around the current interacts with the external magnetic field. [B1]\nA force acts on the wire when current is not parallel to the field. [B1]\nThe force direction depends on current direction and magnetic field direction. [B1]\nIncreasing current or magnetic field strength increases the force. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Motor effect",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism · family 3"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t07-f04a-f",
-    "marks": 4,
-    "prompt": "Explain how a generator produces an alternating potential difference. (4)",
-    "hints": [
-     "Induction needs a changing magnetic field through a conductor.",
-     "Rotation reverses the direction every half-turn."
-    ],
-    "solution": "A coil or magnet is moved so that magnetic field lines are cut / the magnetic flux through a coil changes. [B1]\nThis induces a potential difference across the coil. [B1]\nReversing the direction of motion or field reverses the induced potential difference. [B1]\nContinuous rotation therefore produces an alternating potential difference. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Generator effect",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism · family 4"
    },
    {
     "id": "gcse-phys-aqa-p2-t07-f05a-f",
@@ -5156,21 +4302,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism"
    },
    {
-    "id": "gcse-phys-aqa-p2-t07-n039-f",
-    "marks": 1,
-    "prompt": "A wire moving up gives +0.4 mA. What is the reading if the magnetic field is reversed? (1)",
-    "hints": [
-     "Direction.",
-     "Reversed."
-    ],
-    "solution": "−0.4 mA [B1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2H Q08",
-    "subtopic": "Generator effect",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t07-n044-f",
     "marks": 3,
     "prompt": "Describe how to change an electromagnet investigation to test whether more current makes it stronger. (3)",
@@ -5290,21 +4421,6 @@
      "Use standard form carefully."
     ],
     "solution": "Use speed = distance / time. [B1]\n2.4 × 10⁹ / 1.2 × 10⁶. [B1]\nSpeed = 2.0 × 10³ m/s. [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Orbital motion",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics · family 3"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t08-f03c-f",
-    "marks": 3,
-    "prompt": "A satellite travels 4.2 × 10⁷ m in 7.0 × 10³ s. Calculate its mean orbital speed. (3)",
-    "hints": [
-     "Use mean speed = distance ÷ time.",
-     "Use standard form carefully."
-    ],
-    "solution": "Use speed = distance / time. [B1]\n4.2 × 10⁷ / 7.0 × 10³. [B1]\nSpeed = 6.0 × 10³ m/s. [B1]",
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 2",
     "subtopic": "Orbital motion",
@@ -5447,21 +4563,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
    },
    {
-    "id": "gcse-phys-aqa-p2-t08-n009-f",
-    "marks": 3,
-    "prompt": "Explain how red-shift provides evidence for the Big Bang. (3)",
-    "hints": [
-     "Distance.",
-     "Expansion."
-    ],
-    "solution": "More distant galaxies have greater red-shift [B1]\nSo they move away faster [B1]\nUniverse is expanding from a single point [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Red-shift",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t08-n010-f",
     "marks": 2,
     "prompt": "Describe the Big Bang theory. (2)",
@@ -5518,21 +4619,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Physics Paper 2",
     "subtopic": "Solar system",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
-   },
-   {
-    "id": "gcse-phys-aqa-p2-t08-n014-f",
-    "marks": 3,
-    "prompt": "Describe the life cycle of a star after its main sequence, for a star like the Sun. (3)",
-    "hints": [
-     "Red giant.",
-     "White dwarf."
-    ],
-    "solution": "Becomes a red giant [B1]\nThen a white dwarf [B1]\nEventually cools to a black dwarf [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Physics Paper 2",
-    "subtopic": "Stellar evolution",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
    },

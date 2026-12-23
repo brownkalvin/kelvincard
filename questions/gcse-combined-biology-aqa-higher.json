@@ -473,21 +473,6 @@
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Cell biology"
    },
    {
-    "id": "gcse-cb-aqa-cellbiolog-n027",
-    "marks": 2,
-    "prompt": "Explain how a xylem cell is adapted. (2)",
-    "hints": [
-     "Hollow.",
-     "Lignin."
-    ],
-    "solution": "Hollow, no end walls, so water flows [B1]\nLignin strengthens walls [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Cell specialisation",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Cell biology"
-   },
-   {
     "id": "gcse-cb-aqa-cellbiolog-n028",
     "marks": 2,
     "prompt": "Explain why most animal cells differentiate at an early stage while many plant cells keep the ability throughout life. (2)",
@@ -1097,25 +1082,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
    },
    {
-    "id": "gcse-cb-aqa-cellbiolog-m024",
-    "marks": 2,
-    "prompt": "Explain why most animal cells differentiate early but many plant cells can differentiate throughout life. (2)",
-    "hints": [
-     "Timing.",
-     "Meristems."
-    ],
-    "solution": "Animal cells mostly differentiate at an early stage [B1]\nPlants keep meristem cells that can differentiate throughout life [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Differentiation",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><ellipse cx=\"85\" cy=\"85\" rx=\"65\" ry=\"55\"/><circle cx=\"85\" cy=\"80\" r=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\"/><ellipse cx=\"60\" cy=\"110\" rx=\"9\" ry=\"5\"/><text x=\"85\" y=\"160\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">animal cell</text><rect x=\"190\" y=\"25\" width=\"130\" height=\"120\" rx=\"6\"/><rect x=\"198\" y=\"33\" width=\"114\" height=\"104\" rx=\"4\"/><rect x=\"230\" y=\"55\" width=\"55\" height=\"60\" rx=\"8\" fill=\"currentColor\" fill-opacity=\"0.06\"/><circle cx=\"212\" cy=\"50\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.15\"/><ellipse cx=\"212\" cy=\"125\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.3\"/><ellipse cx=\"298\" cy=\"50\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.3\"/><ellipse cx=\"300\" cy=\"120\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.3\"/><text x=\"255\" y=\"160\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">plant cell</text><text x=\"257\" y=\"88\" font-size=\"9\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">vacuole</text></svg>",
-     "alt": "An animal cell (membrane, cytoplasm, nucleus, mitochondria) and a plant cell (also with cell wall, chloroplasts and a permanent vacuole)."
-    }
-   },
-   {
     "id": "gcse-cb-aqa-cellbiolog-m025",
     "marks": 3,
     "prompt": "A root tip slide shows 400 cells, 30 of them in mitosis. Calculate the percentage in mitosis. (3)",
@@ -1649,21 +1615,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
    },
    {
-    "id": "gcse-cb-aqa-cellbiolog-m062",
-    "marks": 4,
-    "prompt": "Describe what happens during the cell cycle. (4)",
-    "hints": [
-     "Three stages.",
-     "End with two cells."
-    ],
-    "solution": "Cell grows and makes more ribosomes and mitochondria [B1]\nDNA replicates [B1]\nOne set of chromosomes pulled to each end and nucleus divides [B1]\nCytoplasm and membrane divide to form two identical cells [B1]",
-    "year": "June 2024",
-    "paper": "AQA Combined Science Biology Paper 1H Q06",
-    "subtopic": "Cell cycle",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-cellbiolog-m063",
     "marks": 5,
     "prompt": "An image of cilia is 6 mm long at a magnification of 1.5 × 10³. Calculate the real length in µm. (5)",
@@ -1748,21 +1699,6 @@
     ],
     "solution": "Many mitochondria [B1]\nRelease energy by respiration for contraction [B1]",
     "year": "June 2021",
-    "paper": "AQA Combined Science Biology Paper 1F Q01",
-    "subtopic": "Specialised cells",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Cell biology · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-cellbiolog-m069",
-    "marks": 2,
-    "prompt": "Explain one adaptation of a sperm cell for its function. (2)",
-    "hints": [
-     "Swimming.",
-     "Getting into the egg."
-    ],
-    "solution": "Tail / many mitochondria [B1]\nTo swim to the egg / release energy for swimming [B1]",
-    "year": "June 2023",
     "paper": "AQA Combined Science Biology Paper 1F Q01",
     "subtopic": "Specialised cells",
     "tier": "Higher",
@@ -2642,21 +2578,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
    {
-    "id": "gcse-cb-aqa-organisati-m004",
-    "marks": 2,
-    "prompt": "Explain why stomach protease works best at low pH. (2)",
-    "hints": [
-     "Hydrochloric acid.",
-     "Optimum."
-    ],
-    "solution": "The stomach contains hydrochloric acid [B1]\nSo the protease has a low optimum pH [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Enzymes",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-organisati-m006",
     "marks": 2,
     "prompt": "Describe how amino acids are used after absorption. (2)",
@@ -2698,40 +2619,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Lungs",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-organisati-m010",
-    "marks": 2,
-    "prompt": "Explain why the left ventricle wall is thicker than the right. (2)",
-    "hints": [
-     "Pressure.",
-     "Distance."
-    ],
-    "solution": "It pumps blood all around the body [B1]\nNeeds higher pressure [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Heart",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 320 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M60 70 Q60 40 95 40 H150 V200 Q90 200 70 150 Z\"/><path d=\"M170 40 H225 Q260 40 260 70 L250 150 Q230 200 170 200 V40\"/><line x1=\"60\" y1=\"110\" x2=\"150\" y2=\"110\"/><line x1=\"170\" y1=\"110\" x2=\"257\" y2=\"110\"/><text x=\"105\" y=\"85\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">right atrium</text><text x=\"105\" y=\"160\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">right ventricle</text><text x=\"215\" y=\"85\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">left atrium</text><text x=\"215\" y=\"160\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">left ventricle</text><text x=\"160\" y=\"225\" font-size=\"9\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">(viewed from the front: left side of the heart is on the right)</text></svg>",
-     "alt": "Simplified heart showing the right and left atria and ventricles; the left ventricle wall is thicker."
-    }
-   },
-   {
-    "id": "gcse-cb-aqa-organisati-m011",
-    "marks": 3,
-    "prompt": "Cardiac output = stroke volume × heart rate. Stroke volume is 70 cm³ and heart rate 75 beats/min. Calculate cardiac output in dm³/min. (3)",
-    "hints": [
-     "Multiply.",
-     "Convert."
-    ],
-    "solution": "70 × 75 = 5250 cm³/min [B1]\n÷ 1000 [B1]\n= 5.25 dm³/min [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Heart",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
@@ -3119,21 +3006,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Translocation",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-organisati-m040",
-    "marks": 3,
-    "prompt": "Explain how coronary heart disease can cause a heart attack. (3)",
-    "hints": [
-     "Fatty material.",
-     "Oxygen supply to the muscle."
-    ],
-    "solution": "Fatty material builds up in the coronary arteries, narrowing them [B1]\nLess blood flows to the heart muscle [B1]\nSo the muscle lacks oxygen for respiration and cells die [B1]",
-    "year": "June 2018",
-    "paper": "AQA Combined Science Biology Paper 1H Q02",
-    "subtopic": "Heart disease",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
    },
@@ -3534,25 +3406,6 @@
     "subtopic": "Heart",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-organisati-m071",
-    "marks": 1,
-    "prompt": "Suggest why the left ventricle has a thicker wall than the right ventricle. (1)",
-    "hints": [
-     "Distance.",
-     "Pressure."
-    ],
-    "solution": "It pumps blood all round the body at higher pressure [B1]",
-    "year": "June 2018",
-    "paper": "AQA Combined Science Biology Paper 1F Q04",
-    "subtopic": "Heart",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Organisation · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 320 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M60 70 Q60 40 95 40 H150 V200 Q90 200 70 150 Z\"/><path d=\"M170 40 H225 Q260 40 260 70 L250 150 Q230 200 170 200 V40\"/><line x1=\"60\" y1=\"110\" x2=\"150\" y2=\"110\"/><line x1=\"170\" y1=\"110\" x2=\"257\" y2=\"110\"/><text x=\"105\" y=\"85\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">right atrium</text><text x=\"105\" y=\"160\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">right ventricle</text><text x=\"215\" y=\"85\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">left atrium</text><text x=\"215\" y=\"160\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">left ventricle</text><text x=\"160\" y=\"225\" font-size=\"9\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">(viewed from the front: left side of the heart is on the right)</text></svg>",
-     "alt": "Simplified heart showing the right and left atria and ventricles; the left ventricle wall is thicker."
-    }
    },
    {
     "id": "gcse-cb-aqa-organisati-m072",
@@ -4233,21 +4086,6 @@
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
    },
    {
-    "id": "gcse-cb-aqa-infectiona-n024",
-    "marks": 2,
-    "prompt": "Explain why drugs are tested on cells and animals before humans. (2)",
-    "hints": [
-     "Toxicity.",
-     "Safety."
-    ],
-    "solution": "To check the drug isn't toxic [B1]\nTo find whether it works before risking human volunteers [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Drug development",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
-   },
-   {
     "id": "gcse-cb-aqa-infectiona-n025",
     "marks": 3,
     "prompt": "Describe physical and chemical defences of plants. (3)",
@@ -4289,21 +4127,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Pathogens",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-n028",
-    "marks": 2,
-    "prompt": "Explain what herd immunity is. (2)",
-    "hints": [
-     "Proportion.",
-     "Protection."
-    ],
-    "solution": "When a large proportion of a population is immune [B1]\nThe spread of disease is reduced, protecting unvaccinated people [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Vaccination",
     "tier": "Higher",
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Infection and response"
    },
@@ -4604,21 +4427,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Pathogens",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-infectiona-m003",
-    "marks": 3,
-    "prompt": "Give three ways the spread of disease can be reduced. (3)",
-    "hints": [
-     "Hygiene.",
-     "Isolation, vectors."
-    ],
-    "solution": "Hygiene (hand-washing) [B1]\nIsolating infected individuals [B1]\nDestroying vectors / vaccination [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Prevention",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Biology Paper 1 style · Infection and response · family 1"
    },
@@ -5882,21 +5690,6 @@
     "year": "Specification-aligned practice",
     "paper": "AQA Combined Biology Paper 1",
     "subtopic": "Respiration",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Bioenergetics"
-   },
-   {
-    "id": "gcse-cb-aqa-bioenerget-n020",
-    "marks": 2,
-    "prompt": "Describe how to test a leaf for starch. (2)",
-    "hints": [
-     "Boil in ethanol.",
-     "Iodine."
-    ],
-    "solution": "Boil leaf in water then ethanol to remove chlorophyll [B1]\nAdd iodine; blue-black shows starch [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 1",
-    "subtopic": "Photosynthesis",
     "tier": "Higher",
     "inspiredBy": "AQA AQA Combined Biology Paper 1 style · Bioenergetics"
    },
@@ -7183,21 +6976,6 @@
      "svg": "<svg viewBox=\"0 0 320 150\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 40 H170 Q195 40 195 75 Q195 110 170 110 H20\"/><path d=\"M230 30 Q215 75 230 120 H300\"/><path d=\"M230 30 H300\"/><circle cx=\"160\" cy=\"60\" r=\"5\"/><circle cx=\"170\" cy=\"80\" r=\"5\"/><circle cx=\"158\" cy=\"95\" r=\"5\"/><circle cx=\"180\" cy=\"62\" r=\"5\"/><circle cx=\"205\" cy=\"60\" r=\"2\" fill=\"currentColor\"/><circle cx=\"212\" cy=\"75\" r=\"2\" fill=\"currentColor\"/><circle cx=\"207\" cy=\"90\" r=\"2\" fill=\"currentColor\"/><circle cx=\"215\" cy=\"100\" r=\"2\" fill=\"currentColor\"/><text x=\"100\" y=\"80\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">neurone 1</text><text x=\"265\" y=\"80\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">neurone 2</text><text x=\"212\" y=\"142\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">synapse (gap)</text></svg>",
      "alt": "A synapse: neurotransmitter released from one neurone diffuses across the gap to receptors on the next neurone."
     }
-   },
-   {
-    "id": "gcse-cb-aqa-homeostasi-n005",
-    "marks": 2,
-    "prompt": "Give two reasons reflexes are important. (2)",
-    "hints": [
-     "Damage.",
-     "Automatic."
-    ],
-    "solution": "Protect the body from harm [B1]\nRapid and automatic, no thinking needed [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Nervous system",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Homeostasis and response"
    },
    {
     "id": "gcse-cb-aqa-homeostasi-n006",
@@ -8818,21 +8596,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
    },
    {
-    "id": "gcse-cb-aqa-homeostasi-m071",
-    "marks": 2,
-    "prompt": "Give two ways insulin lowers blood glucose. (2)",
-    "hints": [
-     "Cells.",
-     "Storage."
-    ],
-    "solution": "Glucose moves into cells [B1]\nLiver and muscles store glucose as glycogen [B1]",
-    "year": "June 2022",
-    "paper": "AQA Combined Science Biology Paper 2F Q04",
-    "subtopic": "Blood glucose",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Homeostasis and response · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-homeostasi-m072",
     "marks": 2,
     "prompt": "Explain how low blood glucose causes weakness. (2)",
@@ -9672,21 +9435,6 @@
     "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Inheritance, variation and evolution"
    },
    {
-    "id": "gcse-cb-aqa-inheritanc-n044",
-    "marks": 2,
-    "prompt": "Explain why Lamarck's theory was rejected. (2)",
-    "hints": [
-     "Acquired.",
-     "Not inherited."
-    ],
-    "solution": "Suggested acquired characteristics are inherited [B1]\nEvidence shows they are not [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Theories",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Inheritance, variation and evolution"
-   },
-   {
     "id": "gcse-cb-aqa-inheritanc-n045",
     "marks": 2,
     "prompt": "Explain why classification systems have changed. (2)",
@@ -10471,21 +10219,6 @@
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
    },
    {
-    "id": "gcse-cb-aqa-inheritanc-m051",
-    "marks": 1,
-    "prompt": "Define heterozygous. (1)",
-    "hints": [
-     "Two alleles.",
-     "Different."
-    ],
-    "solution": "Two different alleles of a gene [B1]",
-    "year": "June 2021",
-    "paper": "AQA Combined Science Biology Paper 2H Q06",
-    "subtopic": "Inheritance",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
-   },
-   {
     "id": "gcse-cb-aqa-inheritanc-m052",
     "marks": 4,
     "prompt": "Explain how polydactyly could suddenly appear in a child when neither parent carries the allele in their body cells. (4)",
@@ -10745,21 +10478,6 @@
     "year": "June 2018",
     "paper": "AQA Combined Science Biology Paper 2F Q02",
     "subtopic": "Meiosis",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
-   },
-   {
-    "id": "gcse-cb-aqa-inheritanc-m069",
-    "marks": 2,
-    "prompt": "Give two features of DNA structure. (2)",
-    "hints": [
-     "Shape.",
-     "Made of monomers."
-    ],
-    "solution": "Double helix [B1]\nPolymer [B1]",
-    "year": "June 2018",
-    "paper": "AQA Combined Science Biology Paper 2F Q02",
-    "subtopic": "DNA",
     "tier": "Higher",
     "inspiredBy": "AQA 8464 Biology Paper 2 style · Inheritance, variation and evolution · family 1"
    },
@@ -11614,21 +11332,6 @@
      "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"160\"/><line x1=\"48\" y1=\"20\" x2=\"48\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"104\" y1=\"20\" x2=\"104\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"132\" y1=\"20\" x2=\"132\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"188\" y1=\"20\" x2=\"188\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"216\" y1=\"20\" x2=\"216\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"244\" y1=\"20\" x2=\"244\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"272\" y1=\"20\" x2=\"272\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"52\" x2=\"300\" y2=\"52\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"84\" x2=\"300\" y2=\"84\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"116\" x2=\"300\" y2=\"116\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"148\" x2=\"300\" y2=\"148\" stroke-width=\"0.5\"/><rect x=\"49\" y=\"53\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"161\" y=\"21\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"245\" y=\"117\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"77\" y=\"149\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"189\" y=\"85\" width=\"26\" height=\"26\" stroke-width=\"3\"/><text x=\"160\" y=\"196\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">quadrats placed at random coordinates on a grid</text></svg>",
      "alt": "A field marked with a grid, with quadrats placed at random coordinates."
     }
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-n039",
-    "marks": 2,
-    "prompt": "Explain the role of decomposers in the carbon cycle. (2)",
-    "hints": [
-     "Respire.",
-     "CO₂."
-    ],
-    "solution": "Break down dead material [B1]\nRelease CO₂ by respiration [B1]",
-    "year": "Specification-aligned practice",
-    "paper": "AQA Combined Biology Paper 2",
-    "subtopic": "Carbon cycle",
-    "tier": "Higher",
-    "inspiredBy": "AQA AQA Combined Biology Paper 2 style · Ecology"
    },
    {
     "id": "gcse-cb-aqa-ecology-n040",
@@ -12787,25 +12490,6 @@
     ],
     "solution": "8 ÷ 0.25 [M1]\n= 32 per m² [A1]",
     "year": "June 2022",
-    "paper": "AQA Combined Science Biology Paper 2F Q02",
-    "subtopic": "Sampling",
-    "tier": "Higher",
-    "inspiredBy": "AQA 8464 Biology Paper 2 style · Ecology · family 1",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 320 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"20\" y=\"20\" width=\"280\" height=\"160\"/><line x1=\"48\" y1=\"20\" x2=\"48\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"76\" y1=\"20\" x2=\"76\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"104\" y1=\"20\" x2=\"104\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"132\" y1=\"20\" x2=\"132\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"188\" y1=\"20\" x2=\"188\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"216\" y1=\"20\" x2=\"216\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"244\" y1=\"20\" x2=\"244\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"272\" y1=\"20\" x2=\"272\" y2=\"180\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"52\" x2=\"300\" y2=\"52\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"84\" x2=\"300\" y2=\"84\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"116\" x2=\"300\" y2=\"116\" stroke-width=\"0.5\"/><line x1=\"20\" y1=\"148\" x2=\"300\" y2=\"148\" stroke-width=\"0.5\"/><rect x=\"49\" y=\"53\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"161\" y=\"21\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"245\" y=\"117\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"77\" y=\"149\" width=\"26\" height=\"26\" stroke-width=\"3\"/><rect x=\"189\" y=\"85\" width=\"26\" height=\"26\" stroke-width=\"3\"/><text x=\"160\" y=\"196\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">quadrats placed at random coordinates on a grid</text></svg>",
-     "alt": "A field marked with a grid, with quadrats placed at random coordinates."
-    }
-   },
-   {
-    "id": "gcse-cb-aqa-ecology-m072",
-    "marks": 3,
-    "prompt": "A field is 100 m by 150 m. The mean number of daisies in a 1.0 m² quadrat is 9. Estimate the daisy population. (3)",
-    "hints": [
-     "Field area.",
-     "× mean."
-    ],
-    "solution": "Area = 15 000 m² [B1]\n15 000 × 9 [M1]\n= 135 000 [A1]",
-    "year": "June 2019",
     "paper": "AQA Combined Science Biology Paper 2F Q02",
     "subtopic": "Sampling",
     "tier": "Higher",

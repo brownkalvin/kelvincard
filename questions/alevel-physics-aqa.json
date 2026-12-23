@@ -1456,7 +1456,7 @@
     {
      "id": "phys-aqa-mechanicsand-014",
      "marks": 3,
-     "prompt": "Deduce whether a 100 m escape lane is long enough to stop the lorry above. (3)",
+     "prompt": "A lorry with failed brakes enters an escape lane at 25 m s⁻¹ and decelerates uniformly to rest in 10 s. Deduce whether a 100 m escape lane is long enough to stop it. (3)",
      "hints": [
       "s = (u + v)t/2.",
       "Compare."
@@ -1508,7 +1508,7 @@
     {
      "id": "phys-aqa-mechanicsand-018",
      "marks": 2,
-     "prompt": "Calculate the impulse on truck A in the collision above and state its unit. (2)",
+     "prompt": "Truck A has mass 15 000 kg. In a collision its velocity changes from 0.52 m s⁻¹ to 3.0 m s⁻¹ in the same direction. Calculate the impulse on truck A and state its unit. (2)",
      "hints": [
       "Δp.",
       "N s."
@@ -1820,12 +1820,12 @@
     {
      "id": "phys-aqa-mechanicsand-042",
      "marks": 2,
-     "prompt": "The ball above is kicked from 38 m. Deduce whether it clears the 3.00 m crossbar. (2)",
+     "prompt": "A ball is kicked from ground level, 38 m from a goal. Its initial velocity has a horizontal component of 15.3 m s⁻¹ and a vertical component of 12.9 m s⁻¹. Ignore air resistance. Deduce whether it clears the 3.00 m crossbar. (2)",
      "hints": [
       "Time to 38 m.",
       "Height then."
      ],
-     "solution": "t = 38 ÷ 15.3 = 2.48 s, height = 12.9 × 2.48 − 4.91 × 2.48² = 1.7 m [M1]\nBelow 3.00 m: doesn't clear [A1]",
+     "solution": "t = 38 ÷ 15.3 = 2.48 s, height = 12.9 × 2.48 − 4.91 × 2.48² = 1.8 m [M1]\nBelow 3.00 m: doesn't clear [A1]",
      "year": "June 2021",
      "paper": "AQA 7408 Paper 1 Q5",
      "subtopic": "Clearing the crossbar"
@@ -2461,7 +2461,7 @@
       "Substitute.",
       "a = ω²A."
      ],
-     "solution": "(i) T = 2π√(0.090/9.81) [M1]\n= 0.60 s [A1]\n(ii) ω = 10.4 rad s⁻¹ [M1]\na = 10.4² × 0.0040 = 0.44 m s⁻² [A1]",
+     "solution": "(i) T = 2π√(0.090/9.81) [M1]\n= 0.60 s [A1]\n(ii) ω² = g/l = 9.81 ÷ 0.090 = 109 s⁻² [M1]\na = (9.81 ÷ 0.090) × 0.0040 = 0.44 m s⁻² [A1]",
      "year": "June 2023",
      "paper": "AQA 7408 Paper 1 Q6",
      "subtopic": "SHM"
@@ -3372,7 +3372,7 @@
     {
      "id": "phys-aqa-fieldsandthe-043",
      "marks": 1,
-     "prompt": "Calculate the work done on an electron moving 0.10 m along a 2.0 kN C⁻¹ field. (1)",
+     "prompt": "An electron moves 0.10 m parallel to a uniform electric field of strength 2.0 kN C⁻¹. Calculate the magnitude of the work done by the field. (1)",
      "hints": [
       "W = eEd.",
       "J."
@@ -3476,7 +3476,7 @@
     {
      "id": "phys-aqa-fieldsandthe-051",
      "marks": 2,
-     "prompt": "Calculate the acceleration of the ion above in an electric field of 371 μV m⁻¹. (2)",
+     "prompt": "An ion has mass 5.31 × 10⁻²⁶ kg and charge 3.20 × 10⁻¹⁹ C. Calculate its acceleration in an electric field of 371 μV m⁻¹. (2)",
      "hints": [
       "a = qE/m.",
       "Substitute."
@@ -3816,19 +3816,6 @@
      "year": "June 2018",
      "paper": "AQA 7408 Paper 2 MCQ",
      "subtopic": "Reactor power"
-    },
-    {
-     "id": "phys-aqa-nuclearphysi-022",
-     "marks": 2,
-     "prompt": "A reactor's fuel loses mass at 1.0 × 10⁻⁵ kg s⁻¹. Calculate the power released. (2)",
-     "hints": [
-      "E = mc².",
-      "Per second."
-     ],
-     "solution": "1.0 × 10⁻⁵ × 9.0 × 10¹⁶ [M1]\n9.0 × 10¹¹ W [A1]",
-     "year": "June 2023",
-     "paper": "AQA 7408 Paper 2 MCQ",
-     "subtopic": "Mass-energy"
     },
     {
      "id": "phys-aqa-nuclearphysi-023",
@@ -5143,7 +5130,7 @@
       "Converging.",
       "1/u + 1/v = 1/f."
      ],
-     "solution": "(i) Hypermetropia [B1]\n(ii) 1/v = 4.0 − 1/0.60 = 2.33 [M1]\nv = 0.43 m [M1]\nm = 0.43 ÷ 0.60 = 0.71 [A1]",
+     "solution": "(i) Hypermetropia [B1]\n(ii) 1/v = 4.0 − 1/0.60 = 2.33 [M1]\nv = 0.4286 m [M1]\nm = 0.4286 ÷ 0.60 = 0.71 [A1]",
      "year": "June 2022",
      "paper": "AQA 7408 Paper 3B Q1",
      "subtopic": "Lenses"
@@ -5468,7 +5455,7 @@
       "Angle.",
       "Image separation."
      ],
-     "solution": "θ = 0.012 ÷ 61 = 2.0 × 10⁻⁴ rad [M1]\nImage separation = 0.021 × 2.0 × 10⁻⁴ = 4.1 × 10⁻⁶ m [M1]\nMore than two cone widths (an unstimulated cone between), so resolved [A1]",
+     "solution": "θ = 0.012 ÷ 61 = 1.97 × 10⁻⁴ rad [M1]\nImage separation = 0.021 × 1.97 × 10⁻⁴ = 4.1 × 10⁻⁶ m [M1]\nMore than two cone widths (an unstimulated cone between), so resolved [A1]",
      "year": "June 2018",
      "paper": "AQA 7408 Paper 3B Q2",
      "subtopic": "Retinal resolution"
@@ -6099,7 +6086,7 @@
     {
      "id": "phys-aqa-turningpoint-013",
      "marks": 2,
-     "prompt": "The drop above is held stationary by a field of 20.8 kV m⁻¹. Show its charge is consistent with the electronic charge. (2)",
+     "prompt": "A charged oil drop of weight 1.0 × 10⁻¹⁴ N is held stationary by a field of 20.8 kV m⁻¹. Show its charge is consistent with the electronic charge. (2)",
      "hints": [
       "q = W/E.",
       "Multiple of e."
@@ -6595,19 +6582,6 @@
      "year": "June 2024",
      "paper": "AQA 7408 Paper 3B Q3",
      "subtopic": "FM bandwidth"
-    },
-    {
-     "id": "phys-aqa-electronics-022",
-     "marks": 2,
-     "prompt": "Choose resistors for a non-inverting amplifier with gain +10. (2)",
-     "hints": [
-      "1 + Rf/R1.",
-      "Ratio 9."
-     ],
-     "solution": "Rf/R1 = 9 [M1]\ne.g. Rf = 90 kΩ, R1 = 10 kΩ [A1]",
-     "year": "June 2024",
-     "paper": "AQA 7408 Paper 3B Q4",
-     "subtopic": "Non-inverting amplifiers"
     },
     {
      "id": "phys-aqa-electronics-023",

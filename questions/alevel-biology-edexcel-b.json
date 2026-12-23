@@ -1422,19 +1422,6 @@
      "subtopic": "Classification"
     },
     {
-     "id": "bio-edxb-2022-p2-09bi-a",
-     "marks": 1,
-     "prompt": "Explain why an index of diversity is a better measure of biodiversity than counting the number of species. (1)",
-     "hints": [
-      "Includes abundance.",
-      "Evenness."
-     ],
-     "solution": "It takes into account the number of individuals of each species as well as the number of species [B1]",
-     "year": "June 2022",
-     "paper": "Edexcel B Paper 2 Q9(b)(i)",
-     "subtopic": "Measuring biodiversity"
-    },
-    {
      "id": "bio-edxb-2022-p2-09bi-b",
      "marks": 1,
      "prompt": "Give one reason why it is hard to measure biodiversity accurately. (1)",

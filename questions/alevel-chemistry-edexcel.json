@@ -384,7 +384,7 @@
     {
      "id": "chem-edx-2022-p3-09-c",
      "marks": 14,
-     "prompt": "(i) Give oxidation states of I in IO₃⁻, I⁻ and I₂. (3)\n(ii) Use them to explain IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O as a redox reaction. (3)\n(iii) Calculate the moles of I₂ from 20.0 cm³ of 0.0100 mol dm⁻³ KIO₃ with excess I⁻. (2)\n(iv) Calculate the volume of 0.100 mol dm⁻³ thiosulfate to react with it. (3)\n(v) Give the half-equation for ascorbic acid being oxidised. (2)\n(vi) Name this type of reaction where I is both oxidised and reduced to I₂ (comproportionation). (1)",
+     "prompt": "(i) Give oxidation states of I in IO₃⁻, I⁻ and I₂. (3)\n(ii) Use them to explain IO₃⁻ + 5I⁻ + 6H⁺ → 3I₂ + 3H₂O as a redox reaction. (3)\n(iii) Calculate the moles of I₂ from 20.0 cm³ of 0.0100 mol dm⁻³ KIO₃ with excess I⁻. (2)\n(iv) Calculate the volume of 0.100 mol dm⁻³ thiosulfate to react with it. (3)\n(v) Give the half-equation for ascorbic acid being oxidised. (2)\n(vi) Name the type of redox reaction in which one element in two different oxidation states forms a single product with an intermediate oxidation state. (1)",
      "hints": [
       "+5, −1, 0.",
       "1 IO₃⁻ → 3 I₂ → 6 S₂O₃²⁻."
@@ -1275,7 +1275,7 @@
       "[A⁻] = Ka[HA]/[H⁺].",
       "Half-equivalence."
      ],
-     "solution": "(i) Resists pH change when small amounts of acid or base are added [B1]\n(ii) [H⁺] = 10⁻³·⁹ = 1.26 × 10⁻⁴ [M1]\n[CH₃COO⁻] = 1.74 × 10⁻⁵ × 0.800 / 1.26 × 10⁻⁴ = 0.111 [M1]\nn = 0.111 × 0.0500 = 5.53 × 10⁻³ [M1]\nMass = 5.53 × 10⁻³ × 82.0 [M1]\n= 0.453 g [A1]\n(iii) CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ [B1]\nExtra H⁺ reacts with HCO₃⁻ to form H₂CO₃ [B1]\nLarge reservoir of HCO₃⁻ so [H₂CO₃]/[HCO₃⁻] changes little [B1]\n(iv) Starts at pH 3.0 [B1]\nGradual rise — buffer region [B1]\nVertical section pH 7–11 at 40.0 cm³ [B1]\nLevels off near pH 12.8 [B1]\n(v) Read pH at 20.0 cm³ (half-equivalence) [B1]\npH = pKa, so Ka = 10⁻ᵖᴴ [B1]",
+     "solution": "(i) Resists pH change when small amounts of acid or base are added [B1]\n(ii) [H⁺] = 10⁻³·⁹⁰ = 1.259 × 10⁻⁴ [M1]\n[CH₃COO⁻] = 1.74 × 10⁻⁵ × 0.800 / 1.259 × 10⁻⁴ = 0.1106 [M1]\nn = 0.1106 × 0.0500 = 5.53 × 10⁻³ [M1]\nMass = 5.53 × 10⁻³ × 82.0 [M1]\n= 0.453 g [A1]\n(iii) CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ [B1]\nExtra H⁺ reacts with HCO₃⁻ to form H₂CO₃ [B1]\nLarge reservoir of HCO₃⁻ so [H₂CO₃]/[HCO₃⁻] changes little [B1]\n(iv) Starts at pH 3.0 [B1]\nGradual rise — buffer region [B1]\nVertical section pH 7–11 at 40.0 cm³ [B1]\nLevels off near pH 12.8 [B1]\n(v) Read pH at 20.0 cm³ (half-equivalence) [B1]\npH = pKa, so Ka = 10⁻ᵖᴴ [B1]",
      "year": "June 2019",
      "paper": "Edexcel Paper 1 Q9",
      "subtopic": "Buffers"

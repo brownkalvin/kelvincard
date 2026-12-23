@@ -177,7 +177,7 @@
     {
      "id": "phys-ocra-developmento-013",
      "marks": 2,
-     "prompt": "In the experiment above, the sixth \"1000 μF\" capacitor is actually two 470 μF capacitors in parallel. State the type of error and its effect on the N = 6 result. (2)",
+     "prompt": "A student measures the time T for N identical \"1000 μF\" capacitors in parallel to discharge to half their initial p.d. through a fixed resistor, for N = 1 to 6. The sixth \"capacitor\" is actually two 470 μF capacitors in parallel. State the type of error and its effect on the N = 6 result. (2)",
      "hints": [
       "940 μF.",
       "Smaller T."
@@ -321,19 +321,6 @@
      "solution": "h = eVλ/c: J × m ÷ m s⁻¹ = J s [M1]\n= kg m² s⁻¹ [A1]",
      "year": "June 2022",
      "paper": "OCR H556 Paper 2 Q17",
-     "subtopic": "Homogeneity"
-    },
-    {
-     "id": "phys-ocra-foundationsi-003",
-     "marks": 2,
-     "prompt": "Show that a = −ω²x is homogeneous. (2)",
-     "hints": [
-      "ω in s⁻¹.",
-      "x in m."
-     ],
-     "solution": "Left: m s⁻² [B1]\nRight: s⁻² × m = m s⁻² [B1]",
-     "year": "June 2022",
-     "paper": "OCR H556 Paper 1 Q20",
      "subtopic": "Homogeneity"
     },
     {
@@ -504,19 +491,6 @@
      "year": "June 2023",
      "paper": "OCR H556 Paper 1 MCQ",
      "subtopic": "Scalars and vectors"
-    },
-    {
-     "id": "phys-ocra-foundationsi-017",
-     "marks": 2,
-     "prompt": "Show that s = ½gt² is homogeneous. (2)",
-     "hints": [
-      "m s⁻² × s².",
-      "Compare."
-     ],
-     "solution": "RHS: m s⁻² × s² [M1]\n= m, matching the LHS [A1]",
-     "year": "November 2020",
-     "paper": "OCR H556 Paper 1 Q16",
-     "subtopic": "Homogeneity"
     },
     {
      "id": "phys-ocra-foundationsi-018",
@@ -949,12 +923,12 @@
     {
      "id": "phys-ocra-forcesinacti-009",
      "marks": 4,
-     "prompt": "(i) The car above (k = 0.90 kg m⁻¹) has engine power 75 kW. Calculate its maximum speed on level ground. (2)\n(ii) Explain why doubling the power doesn't double the maximum speed. (2)",
+     "prompt": "The total resistive force on a car is F = kv², where k = 0.90 kg m⁻¹. Its maximum useful engine power is 75 kW.\n(i) Calculate its maximum speed on level ground. (2)\n(ii) Explain why doubling the power doesn't double the maximum speed. (2)",
      "hints": [
       "P = Fv = kv³.",
       "Cube root."
      ],
-     "solution": "(i) v³ = 75 000 ÷ 0.90 [M1]\nv = 44 m s⁻¹ [A1]\n(ii) P = kv³, so v ∝ P^(1/3) [B1]\nDoubling P increases v by only a factor of 1.26 [B1]",
+     "solution": "(i) P = Fv = kv³, so v³ = 75 000 ÷ 0.90 [M1]\nv = 44 m s⁻¹ [A1]\n(ii) P = kv³, so v ∝ P^(1/3) [B1]\nDoubling P increases v by only a factor of 1.26 [B1]",
      "year": "June 2024",
      "paper": "OCR H556 Paper 1 Q16",
      "subtopic": "Power and drag"
@@ -1948,12 +1922,12 @@
     {
      "id": "phys-ocra-chargeandcur-013",
      "marks": 3,
-     "prompt": "A semiconductor slice (5.0 mm × 0.20 mm, n = 1.2 × 10²³ m⁻³) carries 60 mA in 0.080 T. Calculate the drift velocity and Hall voltage (V = Bva). (3)",
+     "prompt": "A semiconductor slice (5.0 mm × 0.20 mm, n = 1.2 × 10²³ m⁻³) carries 60 mA in 0.080 T. Calculate the drift velocity and the Hall voltage V = Bva, where a = 5.0 mm is the width across which the voltage is measured. (3)",
      "hints": [
       "v = I/nAe.",
       "a = 5.0 mm."
      ],
-     "solution": "v = 0.060 ÷ (1.2 × 10²³ × 1.0 × 10⁻⁶ × 1.6 × 10⁻¹⁹) [M1]\n= 3.1 m s⁻¹ [A1]\nV = 0.080 × 3.1 × 5.0 × 10⁻³ = 1.3 × 10⁻³ V [B1]",
+     "solution": "v = 0.060 ÷ (1.2 × 10²³ × 1.0 × 10⁻⁶ × 1.6 × 10⁻¹⁹) [M1]\n= 3.1 m s⁻¹ [A1]\nV = 0.080 × 3.125 × 5.0 × 10⁻³ = 1.3 × 10⁻³ V [B1]",
      "year": "June 2017",
      "paper": "OCR H556 Paper 3 Q2",
      "subtopic": "Hall effect"
@@ -1970,19 +1944,6 @@
      "year": "June 2017",
      "paper": "OCR H556 Paper 2 MCQ",
      "subtopic": "Potential difference"
-    },
-    {
-     "id": "phys-ocra-chargeandcur-015",
-     "marks": 2,
-     "prompt": "A wire of diameter 4.6 × 10⁻⁴ m (n = 4.2 × 10²⁸ m⁻³) carries 0.84 A. Calculate the drift velocity. (2)",
-     "hints": [
-      "I = nAve.",
-      "A = πr²."
-     ],
-     "solution": "A = 1.66 × 10⁻⁷ m² [M1]\nv = 7.5 × 10⁻⁴ m s⁻¹ [A1]",
-     "year": "November 2021",
-     "paper": "OCR H556 Paper 2 Q18",
-     "subtopic": "Drift velocity"
     },
     {
      "id": "phys-ocra-chargeandcur-016",
@@ -2063,7 +2024,7 @@
       "Proportional.",
       "Temperature."
      ],
-     "solution": "Current is directly proportional to p.d. [B1]\nFor a metallic conductor at constant temperature [B1]",
+     "solution": "Current is directly proportional to potential difference [B1]\nFor a metallic conductor at constant temperature [B1]",
      "year": "June 2022",
      "paper": "OCR H556 Paper 2 MCQ",
      "subtopic": "Ohm's law"
@@ -3518,7 +3479,7 @@
     {
      "id": "phys-ocra-circularmoti-008",
      "marks": 2,
-     "prompt": "For the seat above (r = 10.3 m, 35°), show ω ≈ 0.8 rad s⁻¹. (2)",
+     "prompt": "A fairground seat hangs from a cable and moves in a horizontal circle of radius 10.3 m. The cable makes an angle of 35° with the vertical. Show ω ≈ 0.8 rad s⁻¹. (2)",
      "hints": [
       "tan θ = rω²/g.",
       "Rearrange."
@@ -4556,7 +4517,7 @@
     {
      "id": "phys-ocra-capacitors-009",
      "marks": 5,
-     "prompt": "The capacitor above (1.0 μF, 10 kΩ) discharges from 6.0 V.\n(i) Calculate the time to reach 4.12 V. (2)\n(ii) Calculate the average rate of energy loss. (3)",
+     "prompt": "A 1.0 μF capacitor discharges from 6.0 V through a 10 kΩ resistor.\n(i) Calculate the time to reach 4.12 V. (2)\n(ii) Calculate the average rate of energy loss. (3)",
      "hints": [
       "t = RC ln(V₀/V).",
       "½CV²."

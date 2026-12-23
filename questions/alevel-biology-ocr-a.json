@@ -4326,19 +4326,6 @@
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q19(d)",
      "subtopic": "Urine tests"
-    },
-    {
-     "id": "bio-ocra-2023-p1-19d-c",
-     "marks": 2,
-     "prompt": "Explain how urine tests can detect anabolic steroids. (2)",
-     "hints": [
-      "Small molecules filtered.",
-      "GC-MS."
-     ],
-     "solution": "Steroids are small enough to be filtered into the urine [B1]\nDetected by gas chromatography / mass spectrometry [B1]",
-     "year": "June 2023",
-     "paper": "OCR A Paper 1 Q19(d)",
-     "subtopic": "Urine tests"
     }
    ]
   },
@@ -6551,19 +6538,6 @@
      "year": "June 2019",
      "paper": "OCR A Paper 2 Q19(b)",
      "subtopic": "Evaluating evidence"
-    },
-    {
-     "id": "bio-ocra-2019-p2-19b-b",
-     "marks": 5,
-     "prompt": "Discuss the arguments for and against animal cloning. (5)",
-     "hints": [
-      "Benefits for farming and medicine.",
-      "Welfare and diversity."
-     ],
-     "solution": "For: produces many animals with desirable traits quickly [B1]\nFor: conserving endangered species / producing GM animals for medicines [B1]\nAgainst: low success rate; many embryos die [B1]\nAgainst: clones may have health problems / shorter lives [B1]\nAgainst: reduces genetic diversity — vulnerable to disease [B1]",
-     "year": "June 2019",
-     "paper": "OCR A Paper 2 Q19(b)",
-     "subtopic": "Cloning ethics"
     },
     {
      "id": "bio-ocra-2019-p2-19b-c",

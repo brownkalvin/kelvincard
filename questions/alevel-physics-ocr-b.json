@@ -675,19 +675,6 @@
      "subtopic": "Bits"
     },
     {
-     "id": "phys-ocrb-fundamentald-027",
-     "marks": 1,
-     "prompt": "Calculate the data in an 1136 × 640 pixel image at 3 bytes per pixel. (1)",
-     "hints": [
-      "Pixels × 24.",
-      "Mbit."
-     ],
-     "solution": "17.4 Mbit [B1]",
-     "year": "November 2021",
-     "paper": "OCR H557 Paper 1 MCQ",
-     "subtopic": "Image data"
-    },
-    {
      "id": "phys-ocrb-fundamentald-028",
      "marks": 3,
      "prompt": "(i) Show CD audio (44 kHz, 16-bit, stereo) exceeds 1 Mbit s⁻¹. (1)\n(ii) Show 840 MB plays for about 80 minutes. (2)",
@@ -1383,7 +1370,7 @@
       "I = V₁/R₁.",
       "R₂ = V₂/I."
      ],
-     "solution": "I = 0.4 ÷ 30 = 0.013 A [M1]\nR₂ = 1.1 ÷ 0.013 = 83 Ω [A1]",
+     "solution": "I = 0.4 ÷ 30 = 0.0133 A [M1]\nR₂ = 1.1 ÷ 0.0133 = 83 Ω [A1]",
      "year": "June 2025",
      "paper": "OCR H557 Paper 2 Q4",
      "subtopic": "Potential dividers"
@@ -1766,7 +1753,7 @@
       "Magnification v/u.",
       "P = 1/u + 1/v."
      ],
-     "solution": "(i) m = 2.0 ÷ 25 [M1]\n= 0.32 mm [A1]\n(ii) Lens makes a virtual image at 50 cm of an object at 25 cm: P = 1/0.25 − 1/0.50 [M1]\n= +2.0 D [A1]",
+     "solution": "(i) m = 2.0 ÷ 25 = 0.080 [M1]\nImage height = 0.080 × 4.0 = 0.32 mm [A1]\n(ii) Lens makes a virtual image at 50 cm of an object at 25 cm: P = 1/0.25 − 1/0.50 [M1]\n= +2.0 D [A1]",
      "year": "June 2023",
      "paper": "OCR H557 Paper 2 Q6",
      "subtopic": "The eye"
@@ -1993,7 +1980,7 @@
       "γ = total/rest.",
       "d = vγτ."
      ],
-     "solution": "(i) Total energy = 210 MeV [M1]\nγ = 210/140 = 1.5 [A1]\n(ii) v = c√(1 − 1/1.5²) [M1]\n= 0.75c [A1]\n(iii) Lifetime = 3.9 × 10⁻⁸ s [M1]\nd = 0.75 × 3.0 × 10⁸ × 3.9 × 10⁻⁸ = 8.7 m [A1]",
+     "solution": "(i) Total energy = 210 MeV [M1]\nγ = 210/140 = 1.5 [A1]\n(ii) v = c√(1 − 1/1.5²) [M1]\n= 0.745c ≈ 0.75c [A1]\n(iii) Lifetime = 3.9 × 10⁻⁸ s [M1]\nd = 0.745 × 3.0 × 10⁸ × 3.9 × 10⁻⁸ = 8.7 m [A1]",
      "year": "June 2019",
      "paper": "OCR H557 Paper 1 Q34",
      "subtopic": "Time dilation"
@@ -2218,19 +2205,6 @@
      "year": "June 2023",
      "paper": "OCR H557 Paper 1 MCQ",
      "subtopic": "Time dilation"
-    },
-    {
-     "id": "phys-ocrb-spacetimeand-020",
-     "marks": 2,
-     "prompt": "Muons have rest half-life 2.2 μs and observed half-life 8.8 μs. Calculate their speed. (2)",
-     "hints": [
-      "γ = 4.",
-      "√(15/16)."
-     ],
-     "solution": "γ = 4 [M1]\nv = 0.97c [A1]",
-     "year": "June 2024",
-     "paper": "OCR H557 Paper 1 MCQ",
-     "subtopic": "Muons"
     },
     {
      "id": "phys-ocrb-spacetimeand-021",
@@ -2487,7 +2461,7 @@
       "Area ratio.",
       "F = (m/t)Δv."
      ],
-     "solution": "(i) Area ratio (75/25)² = 9 [B1]\n(ii) v₁ = 0.020 ÷ (π × 0.0375²) = 4.5 m s⁻¹ [B1]\n(iii) Δv = 40.8 − 4.5 = 36 m s⁻¹ [M1]\nF = 20 × 36 = 730 N [A1]",
+     "solution": "(i) Area ratio (75/25)² = 9 [B1]\n(ii) v₁ = 0.020 ÷ (π × 0.0375²) = 4.5 m s⁻¹ [B1]\n(iii) Δv = 40.7 − 4.53 = 36.2 m s⁻¹ [M1]\nF = 20 × 36.2 = 720 N ≈ 700 N [A1]",
      "year": "November 2021",
      "paper": "OCR H557 Paper 1 Q37",
      "subtopic": "Fluid momentum"
@@ -2640,19 +2614,6 @@
      "year": "June 2023",
      "paper": "OCR H557 Paper 1 MCQ",
      "subtopic": "Capacitor discharge"
-    },
-    {
-     "id": "phys-ocrb-creatingmode-011",
-     "marks": 2,
-     "prompt": "A 4700 μF capacitor discharges through 6.0 kΩ. Calculate the time for its stored energy to halve. (2)",
-     "hints": [
-      "E ∝ e^(−2t/RC).",
-      "RC ln 2 ÷ 2."
-     ],
-     "solution": "RC = 28.2 s [M1]\nt = 28.2 × 0.693 ÷ 2 = 9.8 s [A1]",
-     "year": "June 2023",
-     "paper": "OCR H557 Paper 1 MCQ",
-     "subtopic": "Energy halving"
     },
     {
      "id": "phys-ocrb-creatingmode-012",
@@ -3714,7 +3675,7 @@
       "Vertical component.",
       "ε = Blv."
      ],
-     "solution": "B_vertical = 58 sin 70° = 55 μT [M1]\nε = 55 × 10⁻⁶ × 60 × 200 = 0.65 V [A1]",
+     "solution": "B_vertical = 58 sin 70° = 54.5 μT [M1]\nε = 54.5 × 10⁻⁶ × 60 × 200 = 0.65 V [A1]",
      "year": "November 2020",
      "paper": "OCR H557 Paper 1 MCQ",
      "subtopic": "Aircraft e.m.f."
@@ -3980,7 +3941,7 @@
       "eV = ½mv².",
       "r = mv/Be."
      ],
-     "solution": "(i) v = √(2 × 1.6 × 10⁻¹⁹ × 1000 ÷ 9.11 × 10⁻³¹) [M1]\n= 1.9 × 10⁷ m s⁻¹ [A1]\n(ii) r = 9.11 × 10⁻³¹ × 1.9 × 10⁷ ÷ (0.020 × 1.6 × 10⁻¹⁹) [M1]\n= 5.3 × 10⁻³ m [A1]",
+     "solution": "(i) v = √(2 × 1.6 × 10⁻¹⁹ × 1000 ÷ 9.11 × 10⁻³¹) [M1]\n= 1.87 × 10⁷ m s⁻¹ ≈ 1.9 × 10⁷ m s⁻¹ [A1]\n(ii) r = 9.11 × 10⁻³¹ × 1.87 × 10⁷ ÷ (0.020 × 1.6 × 10⁻¹⁹) [M1]\n= 5.3 × 10⁻³ m [A1]",
      "year": "June 2024",
      "paper": "OCR H557 Paper 1 Q40",
      "subtopic": "Electron beams"
@@ -4175,7 +4136,7 @@
       "C = ε₀A/d.",
       "½CV²."
      ],
-     "solution": "(i) A = 2.5 × 10⁻⁶ m² [M1]\nC = 8.85 × 10⁻¹² × 2.5 × 10⁻⁶ ÷ 9.5 × 10⁻⁶ = 2.4 pF [A1]\n(ii) E = 1.7 × 10⁻¹⁰ J [B1]",
+     "solution": "(i) A = π × (0.90 × 10⁻³)² = 2.54 × 10⁻⁶ m² [M1]\nC = 8.85 × 10⁻¹² × 2.54 × 10⁻⁶ ÷ (9.5 × 10⁻⁶) = 2.4 pF [A1]\n(ii) E = 1.7 × 10⁻¹⁰ J [B1]",
      "year": "June 2025",
      "paper": "OCR H557 Paper 2 Q9",
      "subtopic": "Microphone capacitance"
@@ -5402,7 +5363,7 @@
       "A × s.",
       "÷ eN_A."
      ],
-     "solution": "(i) A × h = A × s × 3600 = C [B1]\n(ii) Q = 32 400 C; ions = 2.0 × 10²³ [M1]\n= 0.34 mol [A1]\n(iii) It causes lost volts and heating at high current [B1]",
+     "solution": "(i) A × h = A × s × 3600 = C [B1]\n(ii) Q = 32 400 C; ions = 32 400 ÷ (1.60 × 10⁻¹⁹) = 2.0 × 10²³ [M1]\nMoles = 2.0 × 10²³ ÷ (6.02 × 10²³) = 0.34 mol [A1]\n(iii) It causes lost volts and heating at high current [B1]",
      "year": "November 2021",
      "paper": "OCR H557 Paper 1 Q36",
      "subtopic": "Battery charge"

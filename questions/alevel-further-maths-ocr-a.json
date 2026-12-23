@@ -1915,7 +1915,7 @@
             "Most negative is $-5$ (column $y$). Ratios: $8/2 = 4$ and $9/1 = 9$, so pivot on $2$ in row $1$.",
             "Eliminate $y$ from row $2$ and the objective row."
           ],
-          "solution": "Pivot column $y$; ratios $8/2 = 4 < 9/1 = 9 \\implies$ pivot on $2$ in row $1$. [M1 A1]\nNew $R_1$: $\\frac{1}{2}x + y + \\frac{1}{2}s_1 = 4$. [M1]\nNew $R_2 = R_2 - R_1'$: $\\frac{5}{2}x - \\frac{1}{2}s_1 + s_2 = 5$. [M1]\nNew Obj $= P + 5R_1'$: $P + \\frac{1}{2}x + \\frac{5}{2}s_1 = 20$. [A1]\nAll obj coefficients $\\ge 0$: optimal! Basic variables $y = 4, s_2 = 5$ ($x = 0, s_1 = 0$), $P_{\\max} = 20$. [A1]",
+          "solution": "Pivot column $y$; ratios $8/2 = 4 < 9/1 = 9 \\implies$ pivot on $2$ in row $1$. [M1 A1]\nNew $R_1$: $\\frac{1}{2}x + y + \\frac{1}{2}s_1 = 4$. [M1]\nNew $R_2 = R_2 - R_1'$: $\\frac{5}{2}x - \\frac{1}{2}s_1 + s_2 = 5$. [M1]\nNew Obj $= P + 5R_1'$: $P + \\frac{1}{2}x + \\frac{5}{2}s_1 = 20$. [A1]\nAll obj coefficients $\\ge 0$: optimal. Basic variables $y = 4, s_2 = 5$ ($x = 0, s_1 = 0$), $P_{\\max} = 20$. [A1]",
           "year": "2022",
           "paper": "OCR Y544/01",
           "subtopic": "Simplex algorithm"

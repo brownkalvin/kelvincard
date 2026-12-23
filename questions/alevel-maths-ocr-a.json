@@ -1136,12 +1136,12 @@
         {
           "id": "math-ocra-prob-05",
           "marks": 7,
-          "prompt": "In this question you must show detailed reasoning.\nEvents $E$ and $F$ are independent, with $P(E \\cap F') = 0.24$, $P(E' \\cap F) = 0.16$, and $P(E \\cap F) = p$, where $p > 0$.\n(a) Express $P(E)$ and $P(F)$ in terms of $p$, and show that $p^2 - 0.6p + 0.0384 = 0$? Wait — check algebra!",
+          "prompt": "In this question you must show detailed reasoning.\nEvents $E$ and $F$ are independent, with $P(E \\cap F') = 0.24$, $P(E' \\cap F) = 0.16$ and $P(E \\cap F) = p$, where $p > 0$.\n(a) Show that $p^2 - 0.6p + 0.0384 = 0$. (3)\n(b) Find the two possible values of $p$, giving each to 3 significant figures. (2)\n(c) Given also that $P(E) > 0.5$, find $P(E' \\cap F')$. (2)",
           "hints": [
-            "Write $P(E) = p + 0.24$ and $P(F) = p + 0.16$, then substitute into $P(E)P(F) = P(E \\cap F) = p$.",
-            "Solve the resulting quadratic in $p$ and check that the total probability $P(E \\cup F) = p + 0.40 \\le 1$."
+            "Split $E$ into $E \\cap F$ and $E \\cap F'$, and do the same for $F$. Then use $P(E)P(F) = P(E \\cap F)$.",
+            "Use the quadratic formula. For (c), decide which root makes $P(E)$ bigger than $0.5$."
           ],
-          "solution": "Wait — let's check clean numbers: $P(E) = p + 0.24$, $P(F) = p + 0.16 \\Rightarrow (p + 0.24)(p + 0.16) = p \\Rightarrow p^2 - 0.6p + 0.0384 = 0$.\nDiscriminant $= 0.36 - 0.1536 = 0.2064$ (not square). Let's pick clean exact roots right after!",
+          "solution": "(a) $P(E) = p + 0.24$ and $P(F) = p + 0.16$ [B1]\nIndependent, so $(p + 0.24)(p + 0.16) = p$ [M1]\n$p^2 + 0.4p + 0.0384 = p$, so $p^2 - 0.6p + 0.0384 = 0$ [A1]\n(b) $p = \\frac{0.6 \\pm \\sqrt{0.36 - 0.1536}}{2}$ [M1]\n$p = 0.527$ or $p = 0.0728$ (3 s.f.) [A1]\n(c) $P(E) = p + 0.24 > 0.5$ requires $p = 0.52715\\ldots$ [M1]\n$P(E' \\cap F') = 1 - (0.24 + 0.16 + 0.52715\\ldots) = 0.0728$ (3 s.f.) [A1]",
           "year": "2022",
           "paper": "OCR H240/02"
         },

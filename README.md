@@ -9,6 +9,8 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 - Practice questions across GCSE and A-Level subjects and exam boards
 - Hints and worked solutions
 - Printable practice papers with mark schemes
+- One-hour lesson plans for tutors, with a student sheet and a tutor copy
+- Drawing on questions, with pen colours and an eraser
 - Mobile-friendly pages and rendered maths
 - No account required to practise
 
@@ -25,6 +27,7 @@ Then open [http://localhost:8000](http://localhost:8000).
 ## Repository layout
 
 - `index.html` — application and home page
+- `question-ink.js` — drawing on questions; change its `?v=` number in `index.html` when you edit it
 - `questions/` — subject question banks, loaded by subject ID
 - `privacy.html` and `terms.html` — legal pages
 - `CNAME` — custom domain for GitHub Pages

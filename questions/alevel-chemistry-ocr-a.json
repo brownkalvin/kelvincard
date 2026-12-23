@@ -1099,7 +1099,7 @@
       "ln k = ln A − Ea/RT.",
       "ln 4."
      ],
-     "solution": "(i) ln k = −Ea/RT + ln A [B1]\n(ii) Plot ln k against 1/T [B1]\nGradient = −Ea/R [B1]\nIntercept = ln A [B1]\n(iii) ln 4 = 1.386 [M1]\n1/300 − 1/320 = 2.08 × 10⁻⁴ [M1]\nEa = 1.386 × 8.314 / 2.08 × 10⁻⁴ [M1]\n= 55.3 kJ mol⁻¹ [A1]\n(iv) Lower Ea [B1]\nSo k increases [B1]",
+     "solution": "(i) ln k = −Ea/RT + ln A [B1]\n(ii) Plot ln k against 1/T [B1]\nGradient = −Ea/R [B1]\nIntercept = ln A [B1]\n(iii) ln 4 = 1.386 [M1]\n1/300 − 1/320 = 2.083 × 10⁻⁴ [M1]\nEa = (1.386 × 8.314) / (2.083 × 10⁻⁴) [M1]\n= 55.3 kJ mol⁻¹ [A1]\n(iv) Lower Ea [B1]\nSo k increases [B1]",
      "year": "June 2022",
      "paper": "OCR A Paper 1 Q16",
      "subtopic": "Arrhenius"
