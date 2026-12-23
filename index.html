@@ -871,6 +871,21 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .road-stop .browse-btn{flex:none;min-width:70px;border-radius:10px;background:var(--tint);color:var(--ct);} .road-stop.next .browse-btn,.road-stop .browse-btn:hover{background:var(--c);color:#fff;}
 .road-stop input:checked{background:var(--c);border-color:var(--c);} .road-stop input:checked::after{background:#fff;}
 .deck-q{max-height:3.2em;overflow:hidden;line-height:1.6;}
+/* Home welcome and daily heatmap */
+.home-next{display:flex;align-items:center;flex-wrap:wrap;gap:2px 14px;margin:-6px 0 18px;color:var(--sub);} .home-next .link-btn{padding:6px 0;}
+.heat{padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
+.heat-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top b{color:var(--ink);font-size:.88rem;padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--heat) 26%,var(--panel));}
+.heat-scroll{overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;}
+.heat-months,.heat-grid{display:grid;grid-template-columns:repeat(53,minmax(12px,1fr));gap:3px;} .heat-months{margin-left:34px;min-width:792px;height:18px;font-size:.72rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
+.heat-body{display:flex;min-width:826px;} .heat-days{flex:0 0 34px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.68rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
+.heat-grid{flex:1;grid-auto-flow:column;grid-template-rows:repeat(7,auto);}
+.heat i{display:block;aspect-ratio:1;border-radius:3px;background:var(--fill);} .heat-grid i:hover{outline:2px solid var(--ink);outline-offset:-1px;}
+.heat i[data-l="1"]{background:color-mix(in srgb,var(--heat) 35%,var(--panel));} .heat i[data-l="2"]{background:color-mix(in srgb,var(--heat) 58%,var(--panel));} .heat i[data-l="3"]{background:color-mix(in srgb,var(--heat) 80%,var(--panel));} .heat i[data-l="4"]{background:var(--heat);}
+.heat-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:.8rem;color:var(--sub);} .heat-note{flex:1 1 200px;}
+.heat-key{display:inline-flex;align-items:center;gap:3px;} .heat-key i{width:12px;} .heat-key i:first-of-type{margin-left:4px;} .heat-key i:last-of-type{margin-right:4px;}
+.heat-colours{display:inline-flex;align-items:center;gap:7px;} .heat-colours button{width:24px;height:24px;padding:0;border-radius:50%;} .heat-colours [aria-pressed="true"],.heat-any:has([data-on]){box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink);}
+.heat-any{position:relative;width:24px;height:24px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
+@media (max-width:640px){ .heat{padding:14px;} .heat-colours{width:100%;justify-content:space-between;} .heat-colours button,.heat-any{width:30px;height:30px;} }
 /* Decks that fill themselves */
 .auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:start;margin-bottom:28px;}
 .auto-decks .auto-deck{grid-column:auto;} .auto-decks .auto-deck.open{grid-column:1/-1;}
@@ -2169,18 +2184,54 @@ function ago(ts){
   const d = Math.floor((Date.now()-ts)/DAY_MS);
   return d<=0 ? "today" : d===1 ? "yesterday" : d<7 ? `${d} days ago` : d<14 ? "last week" : `${Math.floor(d/7)} weeks ago`;
 }
+// ---- questions answered each day, over the last year ----
+const HEAT_COLOURS = { Green:"#2da44e", Blue:"#2f6fed", Purple:"#8b46d6", Pink:"#d63384", Red:"#d9382b", Orange:"#e8710a", Gold:"#c99700", Teal:"#12908e" };
+const HEAT_KEY = "alevel_maths_heat_colour_v1";
+function heatColour(){ let c = ""; try{ c = localStorage.getItem(HEAT_KEY)||""; }catch(e){} return /^#[0-9a-f]{6}$/i.test(c) ? c : HEAT_COLOURS.Green; }
+function dayKey(d){ return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; }
+function heatmapHtml(){
+  const perDay = {}, today = new Date(dayStart(Date.now()));
+  loadAttempts().forEach(a=>{ if(a.ts){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
+  const back = n=>{ const d = new Date(today); d.setDate(d.getDate()-n); return d; };
+  const first = back(52*7 + (today.getDay()+6)%7);          // the Monday 52 weeks before this week
+  const cells = [], months = []; let total = 0, active = 0;
+  for(let d = new Date(first), i = 0; d<=today; d.setDate(d.getDate()+1), i++){
+    const n = perDay[dayKey(d)]||0, level = n===0 ? 0 : n<5 ? 1 : n<10 ? 2 : n<20 ? 3 : 4;
+    total += n; if(n) active++;
+    const col = Math.floor(i/7)+1, month = d.toLocaleDateString("en-GB", { month:"short" });
+    if(i%7===0 && d.getDate()<=7 && col<52) months.push(`<span style="grid-column:${col}">${month}</span>`);
+    cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
+  }
+  let streak = 0; for(let n = perDay[dayKey(today)] ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
+  const c = heatColour(), preset = Object.values(HEAT_COLOURS).includes(c);
+  const summary = total ? `${plural(total, "question")} answered in the last year, on ${plural(active, "day")}` : "Answer a question and today's square fills in";
+  return `<section class="heat" style="--heat:${c}"><div class="heat-top"><h2>${summary}</h2>${streak>1 ? `<b>${streak}-day streak</b>` : ""}</div>
+    <div class="heat-scroll" tabindex="0" role="group" aria-label="Questions answered each day"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
+      <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
+    <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Tap a square to see that day</span>
+      <span class="heat-key" aria-hidden="true">Less ${[0,1,2,3,4].map(l=>`<i data-l="${l}"></i>`).join("")} More</span>
+      <span class="heat-colours" role="group" aria-label="Heatmap colour">${Object.entries(HEAT_COLOURS).map(([n, v])=>`<button type="button" data-heat-colour="${v}" style="background:${v}" aria-label="${n}" title="${n}" aria-pressed="${v===c}"></button>`).join("")}<label class="heat-any" title="Any colour"><input type="color" id="heatAny" value="${c}" aria-label="Pick any colour" ${preset?"":'data-on="1"'}></label></span></div></section>`;
+}
+function attachHeatmap(){
+  const box = document.querySelector(".heat"); if(!box) return;
+  const scroll = box.querySelector(".heat-scroll"), note = document.getElementById("heatNote"), any = document.getElementById("heatAny");
+  scroll.scrollLeft = scroll.scrollWidth;                   // newest weeks first on narrow screens
+  const show = e=>{ const t = e.target.dataset?.heat; if(t) note.textContent = t; };
+  scroll.onpointerover = show; scroll.onclick = show;
+  const pick = c=>{ try{ localStorage.setItem(HEAT_KEY, c); }catch(e){} box.style.setProperty("--heat", c); any.value = c;
+    let preset = false; box.querySelectorAll("[data-heat-colour]").forEach(b=>{ const on = b.dataset.heatColour===c; preset ||= on; b.setAttribute("aria-pressed", String(on)); });
+    any.toggleAttribute("data-on", !preset); };
+  box.querySelectorAll("[data-heat-colour]").forEach(b=>{ b.onclick = ()=>{ pick(b.dataset.heatColour); animateIn(b, [{ transform:"scale(1)" }, { transform:"scale(1.3)" }, { transform:"scale(1)" }], 260, "ease-out"); }; });
+  any.oninput = ()=>pick(any.value);
+}
 function renderHome(){
   const name = user && user.username ? user.username : "";
   const attempts = loadAttempts();
   const lastA = attempts.reduce((b,a)=>(!b || (a.ts||0)>(b.ts||0)) ? a : b, null);
   const lastSid = lastA ? subjectOf(lastA) : null;
   const nextStop = lastSid ? (loadRoadmaps()[lastSid]?.sessions||[]).find(s=>!s.done) : null;
-  const cont = lastSid ? `<section class="hero hue" style="--c:${subjectLook(lastSid).c}">
-      <div class="hero-text"><p>Carry on from ${ago(lastA.ts)}</p><h2>${esc(subjectInfo(lastSid).name)}</h2>${nextStop ? `<p>Next on your roadmap: ${esc(nextStop.kind==="learn" ? nextStop.topics.join(" + ") : nextStop.kind==="recap" ? "a recap" : "a practice paper")}</p>` : ""}</div>
-      <div class="hero-actions"><button class="hero-main" data-open-subject="${lastSid}">Continue</button><button data-open-subject="${lastSid}" data-open-tab="paperSetup">Make a paper</button><button data-open-subject="${lastSid}" data-open-tab="lessonSetup">Plan a lesson</button><button data-open-subject="${lastSid}" data-open-tab="roadmap">${nextStop ? "Open roadmap" : "Make a roadmap"}</button></div>
-    </section>` : `<section class="hero hue" style="--c:#2456c7">
-      <div class="hero-text"><h2>What are you revising today?</h2><p>Pick your subject and exam board below. You earn a coin for every whole mark you score.</p></div>
-    </section>`;
+  const cont = lastSid ? `<div class="home-next"><span>${nextStop ? `Next on your roadmap: ${esc(nextStop.kind==="learn" ? nextStop.topics.join(" + ") : nextStop.kind==="recap" ? "a recap" : "a practice paper")}` : `Last practised ${ago(lastA.ts)}`}</span><button class="link-btn" data-open-subject="${lastSid}" ${nextStop ? 'data-open-tab="roadmap"' : ""}>${nextStop ? "Open roadmap" : `Continue ${esc(subjectInfo(lastSid).name)}`} ›</button></div>`
+    : `<div class="home-next"><span>Pick a subject to start. You earn a coin for every whole mark you score.</span></div>`;
   // Every subject is on the page as one button, so nothing has to be opened first.
   const optionName = s=>{
     const science = s.name.match(/(Biology|Chemistry|Physics) \(AQA (?:Trilogy|Triple), (\w+)\)/);
@@ -2202,9 +2253,10 @@ function renderHome(){
     }).join("")}</div></section>`;
   }).join("");
   return `
-    <div class="page-head"><h1>${name ? `Hi, ${esc(name)}` : "Your revision"}</h1>
+    <div class="page-head"><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
       <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}${coinPillHtml()}</div></div>
     ${cont}
+    ${heatmapHtml()}
     ${groups}
     <h3 class="about-head">About</h3>
     <details class="card about-card"><summary><h2 style="font-size:1rem;margin:0;">About kelvincard</h2><span class="about-arrow" aria-hidden="true">›</span></summary>
@@ -4795,6 +4847,7 @@ function render(){
   attachPaperHandlers();
   attachRoadmap();
   attachAutoDecks();
+  attachHeatmap();
   updateTabBar();
   slideBubbles();
   animatePractice();
