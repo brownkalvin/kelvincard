@@ -165,6 +165,7 @@ const questionInk = (() => {
     const pen = event.pointerType === "pen";
     if (pen && !penSeen) { penSeen = true; updatePenMode(); renderToolbar(layer.closest("[data-ink-group]")); }
     if (event.pointerType === "touch" && penSeen && !fingerDraws) return;     // a resting palm or a scrolling finger
+    if (matchesPointer(event)) finish();                                      // its lift was never reported
     if (inProgress) {
       if (!pen || inProgress.pointerType !== "touch") return;
       abandon();                                                              // the palm landed before the pen
@@ -210,13 +211,21 @@ const questionInk = (() => {
     return inProgress?.pointerId === event.pointerId;
   }
 
+  // Move and up are heard on the window, so a stroke carries on even if the browser drops the
+  // layer's pointer capture part-way through (Chrome sometimes does this just after pointerdown).
   window.addEventListener("pointermove", event => {
-    if (matchesPointer(event)) extend(event);
+    if (!matchesPointer(event)) return;
+    if (event.buttons) extend(event);
+    else finish();                                    // lifted somewhere we could not see, such as outside the window
   });
 
   window.addEventListener("pointerup", event => {
     if (!matchesPointer(event)) return;
     extend(event);
+    finish();
+  });
+
+  function finish() {
     const {group, stroke} = inProgress;
     inProgress = null;
     if (stroke) {
@@ -224,7 +233,7 @@ const questionInk = (() => {
       commit(drawing, [...drawing.strokes, stroke]);
     }
     renderGroup(group);
-  });
+  }
 
   function abandon() {
     const {group, element} = inProgress;
@@ -233,9 +242,6 @@ const questionInk = (() => {
     renderToolbar(group);
   }
   window.addEventListener("pointercancel", event => { if (matchesPointer(event)) abandon(); });
-  app.addEventListener("lostpointercapture", event => {
-    if (event.target === inProgress?.layer && matchesPointer(event)) abandon();
-  });
 
   // In pen-only mode the layer lets fingers scroll, so stop the pen itself from scrolling the page.
   app.addEventListener("touchstart", event => {

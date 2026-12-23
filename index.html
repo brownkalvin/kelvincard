@@ -77,8 +77,7 @@ body{
 }
 a{color:var(--accent);text-decoration:none;transition:opacity .15s var(--ease);}
 a:hover{opacity:.78;}
-.wrap{max-width:var(--wrap,760px);margin:0 auto;padding:12px 18px 96px;}
-body.wide{--wrap:1080px;}
+.wrap{max-width:720px;margin:0 auto;padding:18px 18px 96px;}
 h1{
   font-size:clamp(1.75rem,4.5vw,2.15rem);font-weight:800;
   letter-spacing:-.03em;line-height:1.15;margin:4px 0 6px;
@@ -117,6 +116,12 @@ h3{
   transition:transform .22s var(--spring);
 }
 .folder[open]>summary::after{transform:rotate(90deg);}
+.folder-n{white-space:nowrap;margin-left:auto;margin-right:12px;font-size:.8rem;font-weight:500;color:var(--sub);}
+.start-bar{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:10;margin:0 0 14px;padding:9px 9px 9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;box-shadow:var(--shadow-float);}
+@media (min-width:640px){ .start-bar{bottom:96px;} }
+.start-note{flex:1;min-width:0;font-size:.86rem;line-height:1.35;color:var(--sub);}
+.start-bar .btn-primary{width:auto;padding:10px 22px;}
+.start-bar .auth-msg{flex:1 0 100%;margin:0;}
 .folder-body{padding:0 18px 6px;border-top:.5px solid var(--line);}
 
 .topic-row{
@@ -367,7 +372,7 @@ mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;m
 
 /* Account Utility Bar */
 .acct-bar{
-  max-width:var(--wrap,760px);margin:0 auto;padding:10px 18px 0;
+  max-width:720px;margin:0 auto;padding:12px 18px 2px;
   display:flex;justify-content:space-between;align-items:center;gap:8px 14px;
   flex-wrap:wrap;font-size:.82rem;color:var(--sub);
 }
@@ -524,6 +529,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   border-top:.5px solid var(--glass-border);
   padding:7px 8px calc(7px + env(safe-area-inset-bottom,0px));
 }
+@media (min-width:640px){
+  .tab-bar{
+    left:50%;right:auto;transform:translateX(-50%);bottom:16px;
+    width:min(480px,calc(100% - 32px));border-radius:28px;
+    border:.5px solid var(--glass-border);box-shadow:var(--shadow-float);
+    padding:6px 8px;
+  }
+}
 .tab-btn{
   flex:1;max-width:110px;display:flex;flex-direction:column;align-items:center;gap:3px;
   background:none;border:none;padding:6px 4px;color:var(--sub);
@@ -665,6 +678,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .paper-folder{margin:12px 0 4px;}
 .paper-difficulty{border:0;padding:0;margin:0;min-width:0;}
 .paper-difficulty legend{padding:0;color:var(--sub);font-size:.78rem;font-weight:600;}
+#paperAllBtn{margin-right:14px;}
 .paper-doc{background:#fff;color:#111;border:.5px solid var(--line);border-radius:16px;padding:28px 26px;margin-top:16px;font-family:Georgia,"Times New Roman",serif;line-height:1.5;box-shadow:var(--shadow-md);}
 .paper-doc .qprompt,.paper-doc .qline .qmark,.paper-doc .diagram{color:#111;}
 .paper-doc .qline .qmark{font-weight:700;}
@@ -710,7 +724,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .al-page .pd-total{margin-top:6px;}
 @page{ margin:14mm 13mm; }
 @media print{
-  body.printing-paper{background:#fff !important;padding:0 !important;}
+  body.printing-paper{background:#fff !important;}
   mjx-container svg [stroke-width="0"]{stroke:none;}   /* PDF viewers draw zero-width outlines, which makes maths look bold */
   body.printing-paper .ls-page{break-before:page;page-break-before:always;margin-top:0;}
   body.printing-paper #acctBar, body.printing-paper #tabBar, body.printing-paper #authScreen, body.printing-paper .no-print,
@@ -725,11 +739,8 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   body.printing-paper mjx-container[display="true"]{overflow:visible;}
 }
 
-/* Ads, Sponsor & Support */
-.ad-host{max-width:var(--wrap,760px);margin:0 auto;padding:4px 18px calc(108px + env(safe-area-inset-bottom,0px));}
-body.ads-on .wrap{padding-bottom:14px !important;}
+/* Sponsor & Support */
 .ad-label{font:700 .68rem var(--font);letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin-bottom:5px;}
-.ad-host ins{min-height:90px;background:var(--panel);border:.5px solid var(--line);border-radius:16px;}
 .sponsor-card{
   display:block;margin:18px 0 6px;padding:14px 18px;background:var(--panel);
   border:.5px solid var(--line);border-radius:18px;color:var(--ink);text-decoration:none;
@@ -741,98 +752,8 @@ body.ads-on .wrap{padding-bottom:14px !important;}
 .sponsor-logo{width:46px;height:46px;object-fit:contain;border-radius:11px;flex-shrink:0;}
 .sponsor-msg{font-size:.86rem;color:var(--sub);}
 .support-line{font-size:.86rem;color:var(--sub);text-align:center;margin:20px 0 0;}
-@media print{ .ad-host,.sponsor-card,.support-line{display:none !important;} }
+@media print{ .sponsor-card,.support-line{display:none !important;} }
 
-/* Page layout: side navigation on wide screens, and setup pages whose main button never scrolls away */
-[hidden]{display:none !important;}
-.page-head{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;margin-bottom:12px;}
-.page-head h1{font-size:clamp(1.25rem,3.4vw,1.7rem);margin:0;flex:1 1 200px;min-width:0;}
-.page-head .home-link{padding:6px 8px 6px 0;}
-.page-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
-.subj-tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:14px;}
-.subj-tabs::-webkit-scrollbar{display:none;}
-.subj-tabs button{flex:1 0 auto;padding:7px 12px;white-space:nowrap;}
-.work{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start;}
-.cat-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px;}
-.cat-chip{min-height:38px;padding:7px 13px;border-radius:999px;border:.5px solid var(--line);background:var(--panel);color:var(--ink);font-size:.86rem;font-weight:600;}
-.cat-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
-.cat-n{display:inline-block;min-width:18px;margin-left:6px;padding:0 5px;border-radius:999px;background:color-mix(in srgb,currentColor 20%,transparent);font-size:.74rem;text-align:center;}
-.cat-n:empty{display:none;}
-.topic-tools{display:flex;gap:10px;align-items:center;margin-bottom:10px;}
-.topic-tools input{margin:0;flex:1;min-width:0;}
-.topic-tools button{white-space:nowrap;min-height:44px;}
-.pane-head{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:36px;margin-bottom:6px;font-weight:700;font-size:.92rem;}
-.pane-head .link-btn{font-size:.84rem;white-space:nowrap;}
-.topic-pane{margin-bottom:12px;}
-.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:8px;}
-.topic-tile{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 13px;border:.5px solid var(--line);border-radius:14px;background:var(--panel);min-height:58px;}
-.topic-tile:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--panel));}
-.topic-tile label.chk{flex:1;min-width:0;}
-.topic-tile .topic-name{display:block;line-height:1.3;font-size:.92rem;}
-.topic-tile .mastery{display:block;text-align:left;font-size:.75rem;margin-top:1px;}
-.topic-tile .browse-btn{min-width:0;padding:7px 10px;font-size:.8rem;}
-.topic-tile.soon,.topic-tile:has(input:disabled){opacity:.55;}
-.side-options>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none;font-weight:700;font-size:.92rem;min-height:36px;}
-.side-options>summary::-webkit-details-marker{display:none;}
-.side-options>summary::after{content:"›";font-size:1.3rem;color:var(--sub);transform:rotate(-90deg);transition:transform .2s var(--spring);}
-.side-options[open]>summary::after{transform:rotate(90deg);}
-.side-options .seg{display:flex;} .side-options .seg{flex-wrap:nowrap;} .side-options .seg button{flex:1 1 auto;padding:7px 4px;font-size:.77rem;white-space:nowrap;}
-.side-options .diff-row{gap:2px 16px;}
-.side-count{font-size:.86rem;color:var(--sub);margin:4px 0 8px;}
-.work-side .auth-msg{margin:4px 0 8px;}
-.plan-list{list-style:none;margin:4px 0 6px;padding:0;font-size:.86rem;}
-.plan-list li{display:flex;gap:10px;padding:5px 0;border-bottom:.5px solid var(--line);}
-.plan-list li:last-child{border:none;}
-.plan-list b{min-width:74px;font-variant-numeric:tabular-nums;color:var(--accent);}
-@media (max-width:999px){
-  .work-side{position:fixed;left:0;right:0;bottom:calc(62px + env(safe-area-inset-bottom,0px));z-index:25;padding:8px 18px 10px;background:var(--panel);border-top:.5px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -6px 22px rgba(0,0,0,.12);max-height:70vh;overflow-y:auto;}
-  body.has-tabbar.has-sheet .wrap{padding-bottom:calc(230px + env(safe-area-inset-bottom,0px));}
-  body.has-tabbar.has-sheet.ads-on .wrap{padding-bottom:14px;}
-  body.has-sheet .ad-host{padding-bottom:calc(230px + env(safe-area-inset-bottom,0px));}
-  body.has-sheet .toast{bottom:calc(230px + env(safe-area-inset-bottom,0px)) !important;}
-}
-@media (min-width:1000px){
-  .work{grid-template-columns:minmax(0,1fr) 310px;gap:22px;}
-  .work-side{position:sticky;top:16px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;padding:14px 18px 18px;box-shadow:var(--shadow-sm);}
-  body.has-tabbar{padding-left:96px;}
-  .tab-bar{right:auto;top:0;width:96px;flex-direction:column;justify-content:flex-start;gap:8px;padding:22px 10px;border-top:none;border-right:.5px solid var(--glass-border);}
-  .tab-btn{flex:none;width:100%;padding:10px 4px;border-radius:16px;font-size:.72rem;}
-  body.has-tabbar .wrap{padding-bottom:40px;} body.has-tabbar .toast{bottom:20px;}
-  .ad-host{padding-bottom:30px;}
-}
-/* Home */
-.home-now{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;padding:14px 18px;}
-.home-now-text{flex:1 1 220px;min-width:0;}
-.home-now .home-continue-name{font-size:1.08rem;}
-.home-now-actions{display:flex;gap:8px;flex:0 1 auto;}
-.home-now-actions button{width:auto;min-height:42px;padding:8px 15px;font-size:.88rem;}
-.home-pick{display:grid;gap:12px;}
-.home-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:start;}
-.home-groups button{min-height:46px;padding:9px 13px;border:.5px solid var(--line);border-radius:13px;background:var(--panel);color:var(--ink);font-weight:600;font-size:.9rem;line-height:1.25;text-align:left;}
-.home-groups button[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,var(--panel));color:var(--accent);}
-.home-pick .subject-card{min-height:58px;padding:9px 15px;background:var(--panel);}
-.home-pick .subject-grid{align-content:start;}
-@media (min-width:760px){ .home-pick{grid-template-columns:250px minmax(0,1fr);gap:18px;} .home-groups{grid-template-columns:1fr;} }
-/* Practice: question beside the answer on wide screens, actions pinned to the bottom */
-.prac-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;}
-.prac-grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);align-items:start;}
-.prac-grid .card{margin:0;}
-.prac-side>:first-child{margin-top:0;}
-.prac-links{display:flex;gap:4px;margin-top:10px;} .prac-links .skip-link{margin:0;padding:8px 4px;}
-.prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);}
-.prac-bar:empty{display:none;}
-.prac-bar p{margin:0 0 7px;font-size:.86rem;font-weight:600;color:var(--sub);text-align:center;}
-.prac-bar .btn-row{margin:0;flex-wrap:nowrap;} .prac-bar .btn-row button{min-width:0;padding:9px 10px;line-height:1.25;font-size:.9rem;}
-.hintbox,.solbox{scroll-margin:70px 0 110px;}
-body.practising .wrap{padding-bottom:0;}
-@media (max-width:480px){
-  .prac-bar{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px;}
-  .acct-bar{flex-wrap:nowrap;padding:8px 14px 0;font-size:.76rem;} .acct-bar .link-btn{font-size:.76rem;text-align:right;}
-  .subj-tabs button{padding:7px 8px;font-size:.8rem;}
-  .cat-chip{min-height:36px;padding:6px 11px;font-size:.8rem;}
-  .page-head h1{flex-basis:140px;}
-}
-@media (min-width:1000px){ .prac-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);} }
 /* Session Setup, Coins & Theme Shop */
 .session-card{padding:16px 18px;}
 .diff-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:6px;}
@@ -915,10 +836,6 @@ const mathReady = new Promise(resolve=>{
   loadNext();
 });
 </script>
-<!-- Google AdSense. The first line must stay before the AdSense script: it makes every ad non-personalised. -->
-<script>(window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;</script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6414724621294713"
-     crossorigin="anonymous"></script>
 </head>
 <body>
 <div id="mjNote" hidden role="status" style="position:sticky;top:0;z-index:6;background:var(--warn);color:#fff;padding:8px 14px;font-size:.82rem;text-align:center;">Equations couldn't load. Check your connection and reload to display them.</div>
@@ -1921,7 +1838,7 @@ function attachAdminHandlers(){
 </script>
 
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
-<script src="question-ink.js?v=2"></script>
+<script src="question-ink.js?v=3"></script>
 <script>
 
 // ======================= SUBJECTS =======================
@@ -2069,36 +1986,35 @@ function renderHome(){
   const attempts = loadAttempts();
   const lastA = attempts.reduce((b,a)=>(!b || (a.ts||0)>(b.ts||0)) ? a : b, null);
   const lastSid = lastA ? subjectOf(lastA) : null;
-  const cont = lastSid ? `<div class="card home-continue home-now">
-      <div class="home-now-text"><div class="qlist-topic">Last practised ${ago(lastA.ts)}</div>
-        <div class="home-continue-name">${esc(subjectInfo(lastSid).name)}</div></div>
-      <div class="home-now-actions"><button class="btn-primary" data-open-subject="${lastSid}">Continue</button><button class="btn-ghost" data-open-subject="${lastSid}" data-open-tab="paperSetup">Paper</button><button class="btn-ghost" data-open-subject="${lastSid}" data-open-tab="lessonSetup">Lesson</button></div>
-    </div>` : `<div class="card home-continue home-now"><div class="home-now-text">
+  const cont = lastSid ? `<div class="card home-continue">
+      <div class="qlist-topic">Pick up where you left off</div>
+      <div class="home-continue-name">${esc(subjectInfo(lastSid).name)}</div>
+      <div class="sub" style="margin:2px 0 12px;">Last practised ${ago(lastA.ts)}</div>
+      <button class="btn-primary" data-open-subject="${lastSid}">Continue</button>
+    </div>` : `<div class="card home-continue">
       <div class="home-continue-name">Where do you want to start?</div>
-      <div class="sub" style="margin:2px 0 0;">Pick a subject. You earn a coin for every whole mark you score.</div></div>
+      <div class="sub" style="margin:4px 0 0;">Pick a subject below. You'll earn a coin for every whole mark you score, to spend on colour themes in the shop.</div>
     </div>`;
-  // One level and one group are shown at a time, so every subject is two taps away without scrolling.
-  const levelOf = g=>g.startsWith("GCSE") ? "GCSE" : g.startsWith("A-Level") ? "A-Level" : "Other";
-  const allGroups = [...new Set(SUBJECTS.map(s=>s.group))];
-  const levels = [...new Set(allGroups.map(levelOf))];
-  if(!allGroups.includes(state.homeGroup)) state.homeGroup = lastSid ? subjectInfo(lastSid).group : allGroups[0];
-  const level = levelOf(state.homeGroup);
-  const cards = SUBJECTS.filter(s=>s.group===state.homeGroup).map(s=>{
-    const sm = subjectSummary(s.id);
-    const detail = sm.count ? `${sm.count} question${sm.count===1?"":"s"} answered` : "Not started yet";
-    return `<button class="subject-card" data-open-subject="${s.id}">
-      <span class="subject-card-text"><span class="subject-card-name">${esc(s.name)}</span><span class="subject-card-detail">${detail}</span></span>
-      ${sm.count ? gradeBadge(sm.pct, true, s.id) : `<span class="subject-card-go" aria-hidden="true">›</span>`}
-    </button>`;
+  let homeLvl = null;
+  const groups = [...new Set(SUBJECTS.map(s=>s.group))].map(g=>{
+    const cards = SUBJECTS.filter(s=>s.group===g).map(s=>{
+      const sm = subjectSummary(s.id);
+      const detail = sm.count ? `${sm.count} question${sm.count===1?"":"s"} answered` : "Not started yet";
+      return `<button class="subject-card" data-open-subject="${s.id}">
+        <span class="subject-card-text"><span class="subject-card-name">${esc(s.name)}</span><span class="subject-card-detail">${detail}</span></span>
+        ${sm.count ? gradeBadge(sm.pct, true, s.id) : `<span class="subject-card-go" aria-hidden="true">›</span>`}
+      </button>`;
+    }).join("");
+    const subs = SUBJECTS.filter(s=>s.group===g);
+    const open = subs.some(s=>s.id===lastSid) || homeOpenGroups().includes(g);
+    const lvl = g.startsWith("GCSE") ? "GCSE" : g.startsWith("A-Level") ? "A-Level" : "Other";
+    const head = lvl!==homeLvl ? `<div class="home-level"><span>${lvl}</span></div>` : ""; homeLvl = lvl;
+    return head + `<details class="home-group" data-home-group="${esc(g)}" ${open?"open":""}><summary><span>${esc(g)}</span><span class="home-group-count">${subs.length} option${subs.length===1?"":"s"}</span></summary><div class="subject-grid">${cards}</div></details>`;
   }).join("");
-  const groups = `<div class="seg subj-tabs" role="group" aria-label="Level">${levels.map(l=>`<button type="button" data-home-group="${esc(allGroups.find(g=>levelOf(g)===l))}" class="${l===level?"on":""}" aria-pressed="${l===level}">${l}</button>`).join("")}</div>
-    <div class="home-pick">
-      <div class="home-groups" role="group" aria-label="Subject">${allGroups.filter(g=>levelOf(g)===level).map(g=>`<button type="button" data-home-group="${esc(g)}" aria-pressed="${g===state.homeGroup}">${esc(g.replace(/^(GCSE|A-Level) /,""))}</button>`).join("")}</div>
-      <div class="subject-grid">${cards}</div>
-    </div>`;
   return `
-    <div class="page-head"><h1>${name ? `Hi, ${esc(name)}` : "Your revision"}</h1>
-      <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}${coinPillHtml()}</div></div>
+    <div class="subject-bar"><div class="home-hello">${name ? `Hi, ${esc(name)}` : "Welcome"}</div>${coinPillHtml()}</div>
+    <div class="toprow"><h1>Your revision</h1>
+      <div class="toprow-links">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div></div>
     ${cont}
     ${groups}
     <h3 class="about-head">About</h3>
@@ -2108,10 +2024,13 @@ function renderHome(){
     ${sponsorHtml()}
     ${supportLineHtml()}`;
 }
+function homeOpenGroups(){ try{ return JSON.parse(localStorage.getItem("home_open_groups_v1")||"[]")||[]; }catch(e){ return []; } }
 function attachHomeHandlers(){
-  document.querySelectorAll("[data-home-group]").forEach(b=>{ b.onclick = ()=>{ state.homeGroup = b.dataset.homeGroup; render(); }; });
-  document.querySelectorAll("[data-open-subject]").forEach(b=>{ b.onclick = ()=>{ switchSubject(b.dataset.openSubject); if(b.dataset.openTab) openSubjectTab(b.dataset.openTab); window.scrollTo(0,0); }; });
-  document.querySelectorAll("[data-subj-tab]").forEach(b=>{ b.onclick = ()=>{ openSubjectTab(b.dataset.subjTab); window.scrollTo(0,0); }; });
+  document.querySelectorAll("details[data-home-group]").forEach(d=>{ d.addEventListener("toggle", ()=>{
+    let o = homeOpenGroups().filter(x=>x!==d.dataset.homeGroup); if(d.open) o.push(d.dataset.homeGroup);
+    try{ localStorage.setItem("home_open_groups_v1", JSON.stringify(o)); }catch(e){}
+  }); });
+  document.querySelectorAll("[data-open-subject]").forEach(b=>{ b.onclick = ()=>{ switchSubject(b.dataset.openSubject); window.scrollTo(0,0); }; });
   const hb = document.getElementById("homeBtn");
   if(hb) hb.onclick = ()=>{ state.screen = "home"; state.editForm = null; document.title = SITE_NAME; render(); window.scrollTo(0,0); };
 }
@@ -2581,7 +2500,7 @@ function updateTabBar(){
   const show = appShown && state.screen!=="practice";
   bar.style.display = show ? "" : "none";
   document.body.classList.toggle("has-tabbar", show);
-  if(!show){ updateAdHost(); return; }
+  if(!show) return;
   const active = TAB_FOR_SCREEN[state.screen] || "home";
   const friendAlerts = user ? (social.invites.length + social.friends.filter(f=>f.status==="incoming").length) : 0;
   const badge = { inbox: inboxBadge(), friends: friendAlerts };
@@ -2591,7 +2510,6 @@ function updateTabBar(){
       <span class="tab-label">${l}</span>
     </button>`).join("");
   bar.querySelectorAll("[data-tab]").forEach(b=>{ b.onclick = ()=>goTab(b.dataset.tab); });
-  updateAdHost();
 }
 
 // ======================= PRIVACY, RULES & SAFETY =======================
@@ -2612,7 +2530,7 @@ function termsAccepted(){ return !!(user && user.user_metadata && user.user_meta
 function contactHtml(){ return CONTACT_EMAIL ? `<a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>` : "the site owner"; }
 function footerHtml(){
   if(state.screen==="practice") return "";
-  return `<footer class="site-footer"><a href="privacy.html" target="_blank" rel="noopener">Privacy</a><span>·</span><a href="terms.html" target="_blank" rel="noopener">Rules</a>${user ? `<span>·</span><button class="link-btn" data-go-account>Account</button>` : ""}${CONTACT_EMAIL ? `<span>·</span><a href="mailto:${esc(CONTACT_EMAIL)}">Contact</a>` : ""}${safeUrl(SUPPORT_URL) ? `<span>·</span><a href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">Support the site</a>` : ""}${adsClientSet() ? `<span>·</span><button class="link-btn" data-cookie-choices>Cookie choices</button>` : ""}</footer>`;
+  return `<footer class="site-footer"><a href="privacy.html" target="_blank" rel="noopener">Privacy</a><span>·</span><a href="terms.html" target="_blank" rel="noopener">Rules</a>${user ? `<span>·</span><button class="link-btn" data-go-account>Account</button>` : ""}${CONTACT_EMAIL ? `<span>·</span><a href="mailto:${esc(CONTACT_EMAIL)}">Contact</a>` : ""}${safeUrl(SUPPORT_URL) ? `<span>·</span><a href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">Support the site</a>` : ""}</footer>`;
 }
 
 // ---------- reporting ----------
@@ -2748,8 +2666,6 @@ document.addEventListener("click", (e)=>{
   if(blk){ e.preventDefault(); blockUser(blk.dataset.blockUser, blk.dataset.blockName||""); return; }
   const shr = e.target.closest("[data-deck-share]");
   if(shr){ e.preventDefault(); openShareDeck(shr.dataset.deckShare); return; }
-  const ck = e.target.closest("[data-cookie-choices]");
-  if(ck){ e.preventDefault(); openCookieChoices(); return; }
   const acc = e.target.closest("[data-go-account]");
   if(acc){ e.preventDefault(); goAccount(); }
 });
@@ -3264,6 +3180,7 @@ function questionFamily(q){
   if(/^gcse-(?:cb|cc|cp|bio|chem|phys)-aqa-.*-[mn]\d+(?:-f)?$/.test(q.id)) return "d:" + q.id;
   return q.inspiredBy ? "i:" + q.inspiredBy : "d:" + String(q.id).replace(/[a-z]$/,"");
 }
+
 // The wording with the numbers taken out, so "Simplify √12" and "Simplify √18" count as the same question.
 function questionShape(q){ return "s:" + String(q.prompt).toLowerCase().replace(/\d+(?:[.,]\d+)*/g,"#").replace(/[\s+\-−–$]/g,""); }
 
@@ -3298,31 +3215,40 @@ function renderPaperSetup(){
     const picked = state.selected.filter(n=>topics.some(t=>t.topic===n));
     paper.topics = picked.length ? picked : topics.map(t=>t.topic);
   }
+  const folders = {};
+  topics.forEach(t=>{ (folders[t.category] = folders[t.category] || []).push(t); });
   // A paper uses at most one version of each original question, so count the best mark total per original.
   const families = groupPaperFamilies(paperPool(eligible));
   const avail = [...families.values()].reduce((n, variants)=>n + Math.max(...variants.keys()), 0);
-  if(!topics.length) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subj.name)} questions yet.</div>`;
-  const row = t=>{
+  const chk = t=>{
     const pool = t.questions.filter(eligible);
-    return topicTileHtml(t, "data-paper-topic", paper.topics.includes(t.topic), false, `${pool.length} question${pool.length===1?"":"s"} · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks`);
+    return `<label class="chk paper-topic"><input type="checkbox" data-paper-topic="${esc(t.topic)}" ${paper.topics.includes(t.topic)?"checked":""}> <span>${esc(t.topic)} <span class="paper-count">${pool.length} q · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks</span></span></label>`;
   };
-  const main = topicPickerHtml(topics, { row, isOn:t=>paper.topics.includes(t.topic),
-    tools:`<button class="btn-ghost" id="paperAllBtn">Select all</button><button class="btn-ghost" id="paperNoneBtn">Clear</button>` });
-  const options = `${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat">Paper</label>
+  return `<div class="toprow"><h2>Generate a paper</h2><button class="link-btn" id="paperBackBtn">Back</button></div>
+    <div class="sub">Pick the topics, difficulty and total marks. The question paper and worked mark scheme can each be saved as a PDF.</div>
+    ${!topics.length ? `<div class="card">There aren't any ${esc(subj.name)} questions yet.</div>` : `
+    <div class="card paper-controls">
+      ${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat" style="margin-top:0;">Paper</label>
       <select id="paperCat" class="paper-select">${paperCategories().map(c=>`<option value="${esc(c)}" ${c===paperCategory()?"selected":""}>${esc(paperCategoryName(c))}</option>`).join("")}</select>` : ""}
-      <label class="field" for="paperMarks">Total marks</label>
+      <label class="field" for="paperMarks" ${!isGcseMaths() && paperCategories().length>1 ? "" : 'style="margin-top:0;"'}>Total marks</label>
       <div class="paper-chips">${[20,40,60,80,100].map(n=>`<button type="button" class="icon-btn${paper.marks===n?" accent":""}" data-paper-marks="${n}">${n}</button>`).join("")}</div>
-      <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}" aria-label="Total marks">
+      <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}">
       <fieldset class="paper-difficulty">
         <legend>Difficulty</legend>
         <div class="diff-row">
           ${bands.map(([key, label])=>`<label class="chk"><input type="checkbox" data-paper-difficulty="${key}" ${paper.difficulties.has(key)?"checked":""}> <span>${esc(label)}</span></label>`).join("")}
         </div>
       </fieldset>
-      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}`;
-  return subjectHeadHtml() + workHtml(main, options, `<div class="side-count">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks</div>
-    ${paper.error ? `<div class="auth-msg err" role="alert">${esc(paper.error)}</div>` : ""}
-    <button class="btn-primary" id="paperGoBtn">Generate paper</button>`);
+      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}
+    </div>
+    <div class="card">
+      <div class="q-card-head" style="margin-bottom:6px;"><h2 style="font-size:1rem;margin:0;">Topics</h2>
+        <div><button class="link-btn" id="paperAllBtn">Select all</button><button class="link-btn" id="paperNoneBtn">Clear</button></div></div>
+      ${Object.entries(folders).map(([f, ts])=>`<div class="paper-folder"><div class="qlist-topic"><strong>${esc(f)}</strong></div>${ts.map(chk).join("")}</div>`).join("")}
+    </div>
+    <div class="start-bar"><div class="start-note">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks available for one paper</div>
+    ${paper.error ? `<div class="auth-msg err">${esc(paper.error)}</div>` : ""}
+    <button class="btn-primary" id="paperGoBtn">Generate paper</button></div>`}`;
 }
 function paperPool(eligible = paperQuestionFilter()){
   const chosen = new Set(paper.topics||[]);
@@ -3510,6 +3436,7 @@ function printPaper(){
 }
 function attachPaperHandlers(){
   if(state.screen==="paperSetup"){
+    const back = document.getElementById("paperBackBtn"); if(back) back.onclick = ()=>{ state.screen = "select"; render(); };
     document.querySelectorAll("[data-paper-difficulty]").forEach(b=>{ b.onchange = ()=>{
       const key = b.dataset.paperDifficulty;
       if(b.checked) paper.difficulties.add(key);
@@ -3557,6 +3484,10 @@ function attachPaperHandlers(){
   const pc = document.getElementById("paperCat");
   if(pc) pc.onchange = ()=>{ paper.category = pc.value; try{ localStorage.setItem("paperCategory", pc.value); }catch(e){} paper.topics = null; paper.error = ""; render(); };
   document.querySelectorAll("[data-extra-pages]").forEach(b=>{ b.onchange = ()=>{ setExtraPages(b.checked); render(); }; });
+  const openLessonBtn = document.getElementById("openLessonBtn");
+  if(openLessonBtn) openLessonBtn.onclick = ()=>{ syncSelectionFromDOM(); openLesson(); state.screen = "lessonSetup"; render(); window.scrollTo(0,0); };
+  const open = document.getElementById("openPaperBtn");
+  if(open) open.onclick = ()=>{ paper.topics = null; paper.difficulties = null; paper.error = ""; state.screen = "paperSetup"; render(); window.scrollTo(0,0); };
 }
 
 // ======================= LESSON PLANNER =======================
@@ -3646,19 +3577,22 @@ function buildLesson(){
 function renderLessonSetup(){
   if(lesson.subject!==currentSubject()) openLesson();
   const topics = getAllTopics().filter(t=>t.questions.length>0), n = lesson.topics.length;
-  if(!topics.length) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} questions yet.</div>`;
-  const main = topicPickerHtml(topics, { isOn:t=>lesson.topics.includes(t.topic),
-    tools: n ? `<button class="btn-ghost" id="lessonClearBtn">Clear</button>` : "",
-    row:t=>{ const on = lesson.topics.includes(t.topic); return topicTileHtml(t, "data-lesson-topic", on, !on && n>=LESSON.maxTopics, `${t.questions.length} questions`); } });
-  const options = `<label class="field">Starter questions from</label>
+  const cats = [...new Set(topics.map(t=>t.category||"General"))];
+  const row = t=>{ const on = lesson.topics.includes(t.topic);
+    return `<label class="chk paper-topic"><input type="checkbox" data-lesson-topic="${esc(t.topic)}" ${on?"checked":""} ${!on && n>=LESSON.maxTopics ? "disabled" : ""}> <span>${esc(t.topic)} <span class="paper-count">${t.questions.length} questions</span></span></label>`; };
+  return `<div class="toprow"><h2>Plan a 1-hour lesson</h2><button class="link-btn" id="lessonBackBtn">Back</button></div>
+    <div class="sub">Pick 2 or 3 topics. You get 5 random starter questions, then each topic from easier to harder, then a short review. Save a student sheet and a tutor copy as PDFs.</div>
+    <div class="card">
+      <label class="field" style="margin-top:0;">Starter questions from</label>
       <div class="seg" role="group" aria-label="Starter questions from">${[["other","Other topics"],["same","These topics"]].map(([v,l])=>`<button type="button" data-lesson-starter="${v}" class="${lesson.starter===v?"on":""}" aria-pressed="${lesson.starter===v}">${l}</button>`).join("")}</div>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
-      <label class="field">What's in the hour</label>
-      <ul class="plan-list"><li><b>Starter</b><span>5 random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
-  const status = n===0 ? "Pick 2 or 3 topics" : n===1 ? "1 topic picked. Pick 1 or 2 more" : `${n} topics picked${n===LESSON.maxTopics ? "" : ". You can add 1 more"}`;
-  return subjectHeadHtml() + workHtml(main, options, `<div class="side-count" aria-live="polite">${status}</div>
-    ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
-    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan 1-hour lesson</button>`);
+    </div>
+    ${cats.map(c=>{ const ts = topics.filter(t=>(t.category||"General")===c), k = ts.filter(t=>lesson.topics.includes(t.topic)).length; return folderHtml("lesson", c, k ? `${k} picked` : `${ts.length} topic${ts.length===1?"":"s"}`, ts.map(row).join(""), cats.length===1); }).join("")}
+    <div class="start-bar">
+      ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
+      <div class="start-note" aria-live="polite">${n ? `<strong>${lesson.topics.map(esc).join(" · ")}</strong>${n<2 ? ": pick 1 or 2 more" : ""}` : "Pick 2 or 3 topics"}</div>
+      <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan lesson</button>
+    </div>`;
 }
 function lessonHeaderHtml(doc, kind){
   const rows = [...doc.lesson.plan.map((s,i)=>[`${s.from}–${s.to}`, i ? `Topic ${i}: ${s.title}` : "Starter: 5 quick questions", s.count===1 ? `Q${s.start+1}` : `Q${s.start+1}–${s.start+s.count}`, s.marks]),
@@ -3691,7 +3625,7 @@ function attachLessonHandlers(){
     document.querySelector(`[data-lesson-topic="${CSS.escape(n)}"]`)?.focus({preventScroll:true});
   }; });
   document.querySelectorAll("[data-lesson-starter]").forEach(b=>{ b.onclick = ()=>{ lesson.starter = b.dataset.lessonStarter; render(); }; });
-  const clear = document.getElementById("lessonClearBtn"); if(clear) clear.onclick = ()=>{ lesson.topics = []; lesson.error = ""; render(); };
+  const back = document.getElementById("lessonBackBtn"); if(back) back.onclick = ()=>{ state.screen = "select"; render(); window.scrollTo(0,0); };
   const go = document.getElementById("lessonGoBtn");
   if(go) go.onclick = ()=>{
     const r = buildLesson();
@@ -3700,53 +3634,13 @@ function attachLessonHandlers(){
   };
 }
 
-// ======================= ADVERTS, SPONSOR & SUPPORT =======================
-// Everything here is off until you fill it in.
-// AdSense: your publisher ID ("ca-pub-" + numbers) and the ID of one display ad unit.
-// Ads appear only at the bottom of the home page and subject pages (never during practice,
-// on answers or in papers), are always non-personalised, and are hidden for admin accounts.
-// Google's own consent message (AdSense > Privacy & messaging) asks visitors about cookies.
-const ADS = { client: "ca-pub-6414724621294713", slot: "3962194608" };            // e.g. { client: "ca-pub-1234567890123456", slot: "1234567890" }
+// ======================= SPONSOR & SUPPORT =======================
+// Both are off until you fill them in.
 // One sponsor you arrange yourself, shown as a clearly labelled card on the home page. No tracking.
 const SPONSOR = null;                             // e.g. { name: "Example Tutoring", message: "1-to-1 GCSE and A-Level maths tutoring", url: "https://example.com", logo: "" }
 // A page where parents and teachers can chip in (Ko-fi, Buy Me a Coffee...). Payments happen on their site.
 const SUPPORT_URL = "https://ko-fi.com/kelvincard";                           // e.g. "https://ko-fi.com/yourname"
-const AD_SCREENS = ["home", "select"];
-let adsLoaded = false, adPushed = false;
-
-function adsEnabled(){ return /^ca-pub-\d{10,20}$/.test(ADS.client) && /^\d{6,20}$/.test(ADS.slot); }
 function safeUrl(u){ return /^https:\/\/[^\s"'<>]+$/.test(String(u||"")) ? u : ""; }
-function adsClientSet(){ return /^ca-pub-\d{10,20}$/.test(ADS.client); }
-function loadAdsScript(){
-  if(!adsEnabled() || adsLoaded) return;
-  adsLoaded = true;
-  if(document.querySelector('script[src*="adsbygoogle.js"]')) return;   // already in the page head
-  (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;   // never personalised
-  const s = document.createElement("script");
-  s.async = true; s.crossOrigin = "anonymous";
-  s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(ADS.client);
-  document.head.appendChild(s);
-}
-// The ad lives outside the redrawn page, so redrawing never reloads or refreshes it.
-function updateAdHost(){
-  if(!adsEnabled()) return;
-  let host = document.getElementById("adHost");
-  if(!host){
-    host = document.createElement("aside");
-    host.id = "adHost"; host.className = "ad-host"; host.setAttribute("aria-label", "Advertisement");
-    host.innerHTML = `<div class="ad-label">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="${ADS.client}" data-ad-slot="${ADS.slot}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
-    document.getElementById("app").after(host);
-  }
-  const show = AD_SCREENS.includes(state.screen) && document.getElementById("app").style.display!=="none" && !isAdmin;
-  host.style.display = show ? "" : "none";
-  document.body.classList.toggle("ads-on", show);
-  if(show && !adPushed){ adPushed = true; try{ (window.adsbygoogle = window.adsbygoogle || []).push({}); }catch(e){} }
-}
-function openCookieChoices(){
-  window.googlefc = window.googlefc || {};
-  window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-  window.googlefc.callbackQueue.push(()=>{ if(window.googlefc.showRevocationMessage) window.googlefc.showRevocationMessage(); });
-}
 function sponsorHtml(){
   if(!SPONSOR || !safeUrl(SPONSOR.url) || !SPONSOR.name) return "";
   const logo = safeUrl(SPONSOR.logo);
@@ -4500,12 +4394,7 @@ function render(){
   app.innerHTML = html;
   questionInk.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
-  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","practice"].includes(state.screen));
-  document.body.classList.toggle("practising", state.screen==="practice");
-  document.body.classList.toggle("has-sheet", !!app.querySelector(".work-side"));
   attachHandlers();
-  attachTopicPicker();
-  attachLessonHandlers();
   attachAdminHandlers();
   attachShopHandlers();
   attachHomeHandlers();
@@ -4514,6 +4403,8 @@ function render(){
   attachSafetyHandlers();
   attachShareDeckHandlers();
   attachPaperHandlers();
+  attachLessonHandlers();
+  attachFolders();
   updateTabBar();
   const retry = document.getElementById("bankRetryBtn");
   if(retry) retry.onclick = ()=>{ delete bankErrors[currentSubject()]; render(); };
@@ -4522,7 +4413,7 @@ function render(){
 
 function switchSubject(id){
   try{ localStorage.setItem(SUBJECT_KEY, id); }catch(e){}
-  state.selected = []; state.browseTopic = null; state.editForm = null; state.topicCat = null; state.topicSearch = "";
+  state.selected = []; state.browseTopic = null; state.editForm = null;
   state.screen = "select";
   document.title = subjectInfo().name + " Practice";
   render();
@@ -4534,8 +4425,7 @@ function renderToast(){
 }
 
 // "Select all Pure / Stats / Mechanics" buttons, shown when a subject's topics are split into several folders.
-const CATEGORY_SHORT = { "Ratio, proportion and rates of change":"Ratio & proportion", "Geometry and measures":"Geometry",
-  "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":"Mechanics",
+const CATEGORY_SHORT = { "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":"Mechanics",
   "Biological molecules":"Molecules", "Cells":"Cells", "Organisms exchange substances with their environment":"Exchange",
   "Genetic information, variation and relationships between organisms":"Genetics & variation",
   "Energy transfers in and between organisms":"Energy", "Organisms respond to changes in their environments":"Responses",
@@ -4546,92 +4436,79 @@ function categorySelectLabel(cat, names){
   const all = names.every(n=>state.selected.includes(n));
   return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
 }
-// Every page for a subject has the same header and tabs, so any of them is one tap away.
-const SUBJECT_TABS = [["select","Practise"],["paperSetup","Paper"],["lessonSetup","Lesson"],["stats","Stats"],["manage","My questions"]];
-function subjectHeadHtml(){
-  return `<div class="page-head"><button class="link-btn home-link" id="homeBtn">‹ Home</button><h1>${esc(subjectInfo().name)}</h1>
-      <div class="page-tools">${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div></div>
-    <div class="seg subj-tabs" role="navigation" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" class="${state.screen===k?"on":""}" ${state.screen===k?'aria-current="page"':""}>${l}</button>`).join("")}</div>`;
+function categorySelectButtons(topics){
+  const cats = [...new Set(topics.filter(t=>t.questions.length>0).map(t=>t.category||"General"))];
+  if(cats.length<2) return "";
+  return cats.map(cat=>`<button class="btn-ghost" data-select-cat="${esc(cat)}">${esc(categorySelectLabel(cat, categoryTopicNames(cat)))}</button>`).join("");
 }
-function openSubjectTab(tab){
-  if(state.screen==="select") syncSelectionFromDOM();
-  if(tab==="paperSetup"){ paper.topics = null; paper.difficulties = null; paper.error = ""; }
-  if(tab==="lessonSetup") openLesson();
-  if(tab==="manage"){ state.formHints = [""]; state.formDiagramImage = null; state.formDiagramRemoved = false; }
-  state.editForm = null; state.screen = tab;
-  render();
+// A folder of topics. Folders start closed so the page stays short, and remember being opened.
+function folderHtml(page, cat, note, rows, alwaysOpen){
+  const key = page + "|" + currentSubject() + "|" + cat;
+  return `<details class="folder" data-folder="${esc(key)}" ${alwaysOpen || state.openFolders?.has(key) ? "open" : ""}><summary><span>📁 ${esc(cat)}</span><span class="folder-n" data-folder-n="${esc(cat)}">${note}</span></summary><div class="folder-body">${rows}</div></details>`;
 }
-// Topics, one category at a time, with a search box. row(t) returns the inside of a topic's tile.
-function topicPickerHtml(topics, { row, isOn, tools = "", paneTools = ()=>"" }){
-  const cats = [...new Set(topics.map(t=>t.category||"General"))];
-  const count = cat=>topics.filter(t=>(t.category||"General")===cat && isOn(t)).length || "";
-  return `${cats.length>1 ? `<div class="cat-row" role="group" aria-label="Topic areas">${cats.map(c=>`<button type="button" class="cat-chip" data-cat="${esc(c)}" aria-pressed="false">${esc(CATEGORY_SHORT[c] || c)}<span class="cat-n">${count(c)}</span></button>`).join("")}</div>` : ""}
-    <div class="topic-tools"><input type="text" id="topicSearch" placeholder="Find a topic…" aria-label="Find a topic" value="${esc(state.topicSearch||"")}">${tools}</div>
-    ${cats.map(c=>`<section class="topic-pane" data-pane="${esc(c)}"><div class="pane-head"><span>${esc(c)}</span>${paneTools(c)}</div>
-      <div class="topic-grid">${topics.filter(t=>(t.category||"General")===c).map(t=>`<div class="topic-tile${t.questions.length ? "" : " soon"}" data-topic-name="${esc(t.topic.toLowerCase())}">${row(t)}</div>`).join("")}</div></section>`).join("")}
-    <div class="sub" id="topicNone" hidden>No topics match.</div>`;
+function attachFolders(){
+  document.querySelectorAll("[data-folder]").forEach(d=>d.addEventListener("toggle", ()=>{
+    state.openFolders ??= new Set();
+    if(d.open) state.openFolders.add(d.dataset.folder); else state.openFolders.delete(d.dataset.folder);
+  }));
 }
-function topicTileHtml(t, attr, checked, disabled, detail){
-  return `<label class="chk"><input type="checkbox" ${attr}="${esc(t.topic)}" ${checked?"checked":""} ${disabled?"disabled":""}><span><span class="topic-name">${esc(t.topic)}</span><span class="mastery">${detail}</span></span></label>`;
+function folderNote(cat){
+  const names = categoryTopicNames(cat), n = names.filter(x=>state.selected.includes(x)).length;
+  return n ? `${n} of ${names.length} selected` : `${names.length} topic${names.length===1?"":"s"}`;
 }
-function attachTopicPicker(){
-  const panes = [...document.querySelectorAll("[data-pane]")]; if(!panes.length) return;
-  const search = document.getElementById("topicSearch"), chips = [...document.querySelectorAll("[data-cat]")];
-  const show = ()=>{
-    const term = (state.topicSearch||"").trim().toLowerCase();
-    if(!panes.some(p=>p.dataset.pane===state.topicCat)) state.topicCat = panes[0].dataset.pane;
-    let any = false;
-    panes.forEach(p=>{
-      let hits = 0;
-      p.querySelectorAll(".topic-tile").forEach(t=>{ t.hidden = !!term && !t.dataset.topicName.includes(term); if(!t.hidden) hits++; });
-      p.hidden = term ? !hits : p.dataset.pane!==state.topicCat;
-      if(!p.hidden) any = true;
-    });
-    chips.forEach(c=>c.setAttribute("aria-pressed", String(!term && c.dataset.cat===state.topicCat)));
-    document.getElementById("topicNone").hidden = any;
-  };
-  chips.forEach(c=>{ c.onclick = ()=>{ state.topicCat = c.dataset.cat; state.topicSearch = search.value = ""; show(); }; });
-  search.oninput = ()=>{ state.topicSearch = search.value; show(); };
-  const opts = document.getElementById("sideOptions");
-  if(opts) opts.addEventListener("toggle", ()=>{ state.optionsOpen = opts.open; });
-  show();
-}
-// Topics on the left; options and the main button on the right, or pinned to the bottom on small screens.
-function workHtml(main, options, action){
-  const open = state.optionsOpen ?? window.matchMedia("(min-width:1000px)").matches;
-  return `<div class="work"><div class="work-main">${main}</div>
-    <aside class="work-side" aria-label="Options"><details class="side-options" id="sideOptions" ${open?"open":""}><summary>Options</summary>${options}</details>${action}</aside></div>`;
-}
-function selectedCountText(n){ return n ? `${n} topic${n===1?"":"s"} selected` : "Pick at least one topic"; }
+function selectedText(){ const n = state.selected.length; return n ? `${n} topic${n===1?"":"s"} selected` : "Open a folder and tick the topics you want"; }
 function renderSelect(){
   const topics = getAllTopics();
   const answeredIds = new Set(loadAttempts().map(a=>a.qid));
-  const row = t=>{
-    if(!t.questions.length) return `<div><span class="topic-name">${esc(t.topic)}</span><span class="mastery">Coming soon</span></div>`;
-    const pct = pctFor(getTopicStat(state.progress, topicKey(t.subject, t.topic)));
-    const g = gradeForPct(pct);
-    const grade = pct===null ? "" : ` · <span style="color:${g.color};font-weight:700;">${g.grade}</span> (${pct}%)`;
-    return topicTileHtml(t, "data-topic", state.selected.includes(t.topic), false, `${t.questions.filter(q=>answeredIds.has(q.id)).length}/${t.questions.length} answered${grade}`)
-      + `<button class="browse-btn" data-browse="${esc(t.topic)}" aria-label="Browse ${esc(t.topic)} questions">Browse</button>`;
-  };
-  const names = topics.filter(t=>t.questions.length>0).map(t=>t.topic);
-  if(!names.length) return `${subjectHeadHtml()}<div class="card"><strong>Questions for ${esc(subjectInfo().name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Each topic opens up as soon as it has questions.</div></div>`;
-  const multi = new Set(topics.map(t=>t.category||"General")).size > 1;
-  const main = topicPickerHtml(topics, { row, isOn:t=>state.selected.includes(t.topic),
-    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all topics"}</button>`,
-    paneTools:c=>multi && categoryTopicNames(c).length ? `<button class="link-btn" data-select-cat="${esc(c)}">${esc(categorySelectLabel(c, categoryTopicNames(c)))}</button>` : "" });
-  const bands = difficultyBands();
-  const options = `${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
-      <label class="field">Difficulty</label>
+  const byCat = {};
+  topics.forEach(t=>{ (byCat[t.category||"General"] = byCat[t.category||"General"]||[]).push(t); });
+  const folders = Object.entries(byCat).map(([cat, ts])=>{
+    const rows = ts.map(t=>{
+      if(t.questions.length===0) return `<div class="topic-row soon">
+        <div><span class="topic-name">${esc(t.topic)}</span><div class="mastery" style="text-align:left;margin:3px 0 0;">Coming soon</div></div><span></span>
+      </div>`;
+      const checked = state.selected.includes(t.topic) ? "checked" : "";
+      const stat = getTopicStat(state.progress, topicKey(t.subject, t.topic));
+      const pct = pctFor(stat);
+      const g = gradeForPct(pct);
+      const pctHtml = pct===null ? "" : ` · <span style="color:${g.color};font-weight:700;">${g.grade}</span> <span style="color:var(--sub);">(${pct}%)</span>`;
+      return `<div class="topic-row">
+        <div>
+          <label class="chk"><input type="checkbox" data-topic="${esc(t.topic)}" ${checked}>
+            <span class="topic-name">${esc(t.topic)}</span></label>
+          <div class="mastery" style="text-align:left;margin:3px 0 0 29px;">${t.questions.length} question${t.questions.length===1?"":"s"} · ${t.questions.filter(q=>answeredIds.has(q.id)).length} answered${pctHtml}</div>
+        </div>
+        <button class="browse-btn" data-browse="${esc(t.topic)}">Browse ›</button>
+      </div>`;
+    }).join("");
+    return folderHtml("select", cat, folderNote(cat), rows, Object.keys(byCat).length===1);
+  }).join("");
+  const allTopicNames = topics.filter(t=>t.questions.length>0).map(t=>t.topic);
+  const subj = subjectInfo();
+  const noneYet = allTopicNames.length===0;
+  const allSelected = allTopicNames.length>0 && allTopicNames.every(n=>state.selected.includes(n));
+  return `
+    <div class="subject-bar"><button class="link-btn home-link" id="homeBtn">‹ Home</button>${coinPillHtml()}</div>
+    <div class="toprow"><h1>${esc(subj.name)} Practice</h1>
+      <div class="toprow-links">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" id="statsBtn">Stats</button><button class="nav-link" id="manageBtn">Manage</button></div></div>
+    <div class="sub">Pick topics, then work through questions. Each hint costs 1 point. Questions get spaced further apart the better you know them.</div>
+    ${isGcseMaths() ? `<div class="calc-bar"><span class="calc-bar-label">Paper type</span>${calcToggleHtml()}</div>` : ""}
+    <div class="card session-card">
+      <label class="field" style="margin-top:0;">Difficulty</label>
       <div class="diff-row">
-        <label class="chk"><input type="checkbox" id="includeEasyCheck" ${state.includeEasy?"checked":""}> <span>${bands.easy}</span></label>
-        ${bands.medium ? `<label class="chk"><input type="checkbox" id="includeMediumCheck" ${state.includeMedium?"checked":""}> <span>${bands.medium}</span></label>` : ""}
-        <label class="chk"><input type="checkbox" id="includeHardCheck" ${state.includeHard?"checked":""}> <span>${bands.hard}</span></label>
+        <label class="chk"><input type="checkbox" id="includeEasyCheck" ${state.includeEasy?"checked":""}> <span>${difficultyBands().easy}</span></label>
+        ${difficultyBands().medium ? `<label class="chk"><input type="checkbox" id="includeMediumCheck" ${state.includeMedium?"checked":""}> <span>${difficultyBands().medium}</span></label>` : ""}
+        <label class="chk"><input type="checkbox" id="includeHardCheck" ${state.includeHard?"checked":""}> <span>${difficultyBands().hard}</span></label>
       </div>
       <label class="field" for="targetMarksInput">Target marks (optional)</label>
-      <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${esc(state.targetMarks||"")}">`;
-  return subjectHeadHtml() + workHtml(main, options,
-    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start practice</button>`);
+      <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${state.targetMarks||""}">
+    </div>
+    ${noneYet ? "" : `<div class="btn-row" style="margin:0 0 6px;"><button class="btn-ghost" id="openPaperBtn">📄 Practice paper (PDF)</button><button class="btn-ghost" id="openLessonBtn">🎓 Lesson plan (PDF)</button></div>`}
+    ${noneYet ? `<div class="card"><strong>Questions for ${esc(subj.name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Here are the topics that will be covered. Each one opens up as soon as it has questions.</div></div>` : `<div class="select-row"><button class="btn-ghost" id="selectAllBtn">${allSelected ? "Clear all" : "Select all topics"}</button>${categorySelectButtons(topics)}</div>`}
+    ${folders}
+    ${noneYet ? "" : `<div class="start-bar"><div class="start-note" id="selCount" aria-live="polite">${selectedText()}</div><button class="btn-primary" id="startBtn">Start practice</button></div>`}
+    <div style="margin-top:10px;"><a class="reset" id="resetBtn">Reset all progress</a></div>
+  `;
 }
 
 function renderStats(){
@@ -4651,13 +4528,12 @@ function renderStats(){
     </div>`;
   }).join("");
   return `
-    ${subjectHeadHtml()}
+    <div class="toprow"><h2>Your stats: ${esc(subjectInfo().name)}</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
     <div class="btn-row" style="margin-top:0;">
       <button class="${state.statsRange!=='month' ? 'btn-primary' : 'btn-ghost'}" id="rangeAllBtn">All time</button>
       <button class="${state.statsRange==='month' ? 'btn-primary' : 'btn-ghost'}" id="rangeMonthBtn">Past 30 days</button>
     </div>
     <div class="card">${rows || '<div class="sub">No practice recorded yet.</div>'}</div>
-    <a class="reset" id="resetBtn">Reset all progress</a>
   `;
 }
 
@@ -4842,7 +4718,7 @@ function renderPractice(){
       <button class="btn-ghost" id="backBtn">Back to topics</button></div>`;
   }
   const q = state.current;
-  const prevLink = state.lastAnswered && !(state.ans && state.ans.result) ? `<button class="link-btn" id="prevBtn">◀ Previous question</button>` : "";
+  const prevLink = state.lastAnswered && !(state.ans && state.ans.result) ? `<button class="link-btn" id="prevBtn" style="margin-bottom:8px;">◀ Back to previous question</button>` : "";
   const hintsHtml = state.hintIndex > 0
     ? q.hints.slice(0, state.hintIndex).map((h,i)=>`<div class="hintbox"><strong>Hint ${i+1}:</strong> ${esc(h)}</div>`).join("")
     : "";
@@ -4853,8 +4729,8 @@ function renderPractice(){
   const solBtn = !state.solutionShown && !typed ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
   const answerBox = typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
-  const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
-    <div>
+  const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn" style="margin-top:12px;">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
+    <div class="assess">
       <p>How did it go?</p>
       <div class="btn-row">
         <button class="correct" data-r="correct">Got it right</button>
@@ -4877,27 +4753,26 @@ function renderPractice(){
         <button class="btn-ghost" id="cancelReportBtn">Cancel</button>
       </div>
     </div>` : "";
-  const actions = typed ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
-    : state.solutionShown ? assess : `<div class="btn-row">${hintBtn}${solBtn}</div>`;
   return `
-    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
-    <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
-    <div class="prac-grid">
-      <div class="card">${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
-      <div class="card prac-side">
-        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
-        ${hintsHtml}
-        ${solHtml}
-        ${reportHtml}
-        ${deckPickerHtml(q.id)}
-        <div class="prac-links">
-          <button class="skip-link" id="suspendBtn">Don't ask again</button>
-          <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
-          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
-        </div>
+    ${prevLink}
+    <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} marks</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span></div>
+    ${q.inspiredBy ? `<div class="sub" style="margin-top:-10px;font-style:italic;">${esc(q.inspiredBy)}</div>` : ""}
+    <div class="card">
+      ${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}
+      ${hintsHtml}
+      ${typed ? answerBox : ""}
+      ${solHtml}
+      <div class="btn-row">${hintBtn}${solBtn}</div>
+      ${assess}
+      ${reportHtml}
+      ${deckPickerHtml(q.id)}
+      <div class="btn-row" style="margin-top:4px;">
+        <button class="skip-link" id="suspendBtn">Don't ask again</button>
+        <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
+        ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
       </div>
     </div>
-    <div class="prac-bar">${actions}</div>
+    <a class="reset" id="quitBtn">End session</a>
   `;
 }
 
@@ -5018,8 +4893,7 @@ function renderManage(){
   if(!reportsHtml) reportsHtml = `<div class="sub">No reports.</div>`;
 
   return `
-    ${subjectHeadHtml()}
-    <h2>${ef ? "Edit question" : "Add a question"}</h2>
+    <div class="toprow"><h2>${ef ? "Edit question" : "Add a question"}</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
     <div class="card">
       <label class="field">Topic</label>
       <select id="topicSelect">${options}</select>
@@ -5180,8 +5054,8 @@ function attachHandlers(){
       categoryButtons.forEach(({button, category, names})=>{
         button.textContent = categorySelectLabel(category, names);
       });
-      document.querySelectorAll("[data-cat]").forEach(c=>{ c.querySelector(".cat-n").textContent = categoryTopicNames(c.dataset.cat).filter(n=>state.selected.includes(n)).length || ""; });
-      document.getElementById("selCount").textContent = selectedCountText(state.selected.length);
+      document.querySelectorAll("[data-folder-n]").forEach(el=>{ el.textContent = folderNote(el.dataset.folderN); });
+      document.getElementById("selCount").textContent = selectedText();
     };
     const toggleTopics = boxes=>{
       const checked = !boxes.every(box=>box.checked);
@@ -5199,6 +5073,8 @@ function attachHandlers(){
   if(resetBtn) resetBtn.onclick = ()=>{
     if(confirm("Reset all saved progress and scheduling? Your coins and themes are kept.")){ markReset(); state.progress = {}; saveProgress(state.progress); saveQStates({}); saveAttempts([]); render(); }
   };
+  const statsBtn = document.getElementById("statsBtn");
+  if(statsBtn) statsBtn.onclick = ()=>{ state.screen="stats"; render(); };
   const decksBtn = document.getElementById("decksBtn");
   if(decksBtn) decksBtn.onclick = ()=>{ state.backTo = state.screen; state.viewDeckId=null; state.screen="decks"; render(); };
   const themeSwitch = document.getElementById("themeSwitch");
@@ -5206,6 +5082,8 @@ function attachHandlers(){
     localStorage.setItem(THEME_KEY, themeSwitch.checked ? "dark" : "light");
     applyTheme();
   };
+  const manageBtn = document.getElementById("manageBtn");
+  if(manageBtn) manageBtn.onclick = ()=>{ state.formHints=[""]; state.editForm=null; state.formDiagramImage=null; state.formDiagramRemoved=false; state.screen="manage"; render(); };
   const backSelectBtn = document.getElementById("backSelectBtn");
   if(backSelectBtn) backSelectBtn.onclick = ()=>{ state.editForm=null; state.screen = (["decks","shop","admin","friends"].includes(state.screen) && ["home","select","inbox","decks","friends","shop"].includes(state.backTo) && state.backTo!==state.screen) ? state.backTo : "select"; if(state.screen==="home") document.title = SITE_NAME; if(state.screen==="inbox") loadInbox(); render(); };
   const rangeAllBtn = document.getElementById("rangeAllBtn");
@@ -5214,9 +5092,9 @@ function attachHandlers(){
   if(rangeMonthBtn) rangeMonthBtn.onclick = ()=>{ state.statsRange="month"; render(); };
 
   const hintBtn = document.getElementById("hintBtn");
-  if(hintBtn) hintBtn.onclick = ()=>{ state.hintIndex++; render(); [...document.querySelectorAll(".hintbox")].pop()?.scrollIntoView({block:"nearest"}); };
+  if(hintBtn) hintBtn.onclick = ()=>{ state.hintIndex++; render(); };
   const solBtn = document.getElementById("solBtn");
-  if(solBtn) solBtn.onclick = ()=>{ state.solutionShown = true; render(); document.querySelector(".solbox")?.scrollIntoView({block:"nearest"}); };
+  if(solBtn) solBtn.onclick = ()=>{ state.solutionShown = true; render(); };
   const quitBtn = document.getElementById("quitBtn");
   if(quitBtn) quitBtn.onclick = leavePractice;
   const backBtn = document.getElementById("backBtn");
@@ -5299,7 +5177,6 @@ function attachHandlers(){
       recordRating(btn.dataset.r, state.hintIndex);
       nextQuestion();
       render();
-      window.scrollTo(0,0);
     };
   });
   attachAnswerHandlers();
@@ -5562,7 +5439,6 @@ function syncFormHintsFromDOM(){
 migrateLocalData();
 applyShopTheme();
 document.title = SITE_NAME;
-loadAdsScript();
 initAccounts();
 loadSubject(currentSubject()).catch(()=>{});
 render();
