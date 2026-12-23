@@ -903,6 +903,15 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .heat-any{position:relative;width:34px;height:34px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
 html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 @media (max-width:420px){ .pane-head{flex-wrap:wrap;} .pane-head h2{flex:1 1 auto;} .pane-head .link-btn{max-width:none;} .topic-tools .btn-ghost{padding-inline:12px;} }
+/* Avatars */
+.avatar{display:inline-grid;flex:none;width:34px;height:34px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1.5px var(--line);vertical-align:middle;} .avatar svg{display:block;width:100%;height:100%;} .avatar.px{border-radius:22%;}
+.avatar.s{width:30px;height:30px;margin-right:9px;} .avatar.m{width:52px;height:52px;} .avatar.l{width:84px;height:84px;margin:4px auto 0;} .avatar.initial{place-items:center;color:#fff;font-size:.9rem;font-weight:800;}
+.avatar-btn{flex:none;display:grid;padding:0;border:0;border-radius:50%;background:none;transition:transform .25s var(--spring);} .avatar-btn:hover{transform:rotate(-8deg) scale(1.08);} .avatar-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.avatar-setting{display:flex;align-items:center;gap:14px;} .avatar-setting>div{flex:1;min-width:0;} .avatar-setting h2{margin:0 0 2px;} .avatar-setting .btn-ghost{flex:none;width:auto;padding-inline:18px;}
+.shop-tabs{display:flex;max-width:440px;margin:18px 0 16px;} .shop-tabs button{flex:1;min-height:44px;}
+.avatar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:12px;margin-bottom:28px;} .avatar-card{text-align:center;} .avatar-card .shop-btn{margin-top:auto;}
+.avatar-card.lucky{grid-column:1/-1;flex-flow:row wrap;align-items:center;gap:12px 18px;padding:14px 18px;text-align:left;} .lucky .avatar.l{margin:0;} .lucky-text{flex:1 1 190px;} .lucky-text p{margin:2px 0 0;font-size:.88rem;color:var(--sub);} .lucky-acts{display:flex;gap:8px;flex:1 1 230px;} .lucky-acts .shop-btn{flex:1;margin:0;}
+[data-style="blocks"] .avatar:not(.px,.initial){box-shadow:none;}
 /* Shop styles */
 .style-grid{display:grid;gap:12px;margin-bottom:28px;} .shop-card.style-card{flex-direction:row;flex-wrap:wrap;gap:16px;padding:14px;} .style-info{flex:1 1 230px;display:flex;flex-direction:column;gap:6px;} .style-info p{margin:0;font-size:.88rem;color:var(--sub);} .style-info .shop-btn{margin-top:auto;}
 .style-shot{position:relative;flex:1 1 230px;height:150px;overflow:hidden;border:2px solid #000;}
@@ -1257,6 +1266,8 @@ function mergeBlobs(L, R){
   const la = ls.active||{t:0}, ra = rs.active||{t:0};
   const shop = { active:(la.t||0)>=(ra.t||0) ? la : ra };
   if(!shop.active.id) shop.active = {id:"classic", t:0};
+  const face = [ls.avatar, rs.avatar].filter(a=>a && typeof a.id==="string").sort((a,b)=>(b.t||0)-(a.t||0))[0];
+  if(face) shop.avatar = face;
 
   const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), prefs:((R.prefs||{}).t||0)>((L.prefs||{}).t||0) ? R.prefs : (L.prefs||{}), shop, meta };
   migrateBlob(merged);
@@ -2266,7 +2277,8 @@ function heatmapHtml(){
 }
 function yourSettingsHtml(){
   const c = heatColour(), preset = Object.values(HEAT_COLOURS).includes(c);
-  return `<div class="card"><h2 style="font-size:1rem;">Nickname</h2>
+  return `<div class="card avatar-setting">${avatarHtml(myAvatar(), "m")}<div><h2 style="font-size:1rem;">Avatar</h2><div class="sub" style="margin:0;">Your picture on the home page and next to your username.</div></div><button class="btn-ghost" data-pick-avatar>Change</button></div>
+    <div class="card"><h2 style="font-size:1rem;">Nickname</h2>
       <div class="sub" style="margin:0 0 10px;">Your home page greets you with this. Only you can see it. Leave it empty to use ${user ? "your username" : "no name"}.</div>
       <form class="nick-form" id="nickForm"><input type="text" id="nickInput" maxlength="30" autocomplete="nickname" aria-label="Nickname" placeholder="${esc((user && user.username) || "e.g. Sam")}" value="${esc(state.nickDraft ?? loadPrefs().nickname ?? "")}"><button class="btn-primary">Save</button></form></div>
     <div class="card heat-setting" style="--heat:${c}"><h2 style="font-size:1rem;">Heatmap colour</h2>
@@ -2343,7 +2355,7 @@ function renderHome(){
     }).join("")}</div></section>`;
   }).join("");
   return `
-    <div class="page-head"><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
+    <div class="page-head"><button class="avatar-btn" data-pick-avatar aria-label="Change your avatar" title="Change your avatar">${avatarHtml(myAvatar(), "m")}</button><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
       <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" data-go-account>Settings</button>${coinPillHtml()}</div></div>
     <div class="home-top">${jumpHtml(recent)}${heatmapHtml()}</div>
     ${groups}
@@ -2416,7 +2428,7 @@ function searchResultsHtml(){
   if(social.query.trim().length<3) return `<div class="sub" style="margin:6px 0 0;">Type your friend's full username. For privacy, people only show up when you type their exact username.</div>`;
   if(social.searching && !social.results) return `<div class="sub" style="margin:6px 0 0;">Searching…</div>`;
   if(!social.results || !social.results.length) return `<div class="sub" style="margin:6px 0 0;">No one has the username “${esc(social.query.trim())}”. Check the spelling with your friend.</div>`;
-  return social.results.map(u=>`<div class="qlist-row"><div class="social-name">@${esc(u.username)}</div><div class="qlist-actions">${relationButton(u)}</div></div>`).join("");
+  return social.results.map(u=>`<div class="qlist-row"><div class="social-name">${faceFor(u.user_id, u.username)}@${esc(u.username)}</div><div class="qlist-actions">${relationButton(u)}</div></div>`).join("");
 }
 function updateSearchResults(){
   const el = document.getElementById("friendResults");
@@ -2430,7 +2442,7 @@ function renderFriendsPage(){
   if(!social.loaded) return `${head}${tabs}<div class="sub">Loading…</div>`;
   if(social.tab==="friends"){
     const incoming = social.friends.filter(f=>f.status==="incoming"), outgoing = social.friends.filter(f=>f.status==="outgoing"), friends = social.friends.filter(f=>f.status==="friend");
-    const row = (f, actions)=>`<div class="qlist-row"><div class="social-name">@${esc(f.username||"unknown")}</div><div class="qlist-actions">${actions}</div></div>`;
+    const row = (f, actions)=>`<div class="qlist-row"><div class="social-name">${faceFor(f.user_id, f.username)}@${esc(f.username||"unknown")}</div><div class="qlist-actions">${actions}</div></div>`;
     return `${head}${tabs}${err}
       <div class="card">
         <label class="field" for="friendSearch" style="margin-top:0;">Add a friend by their username</label>
@@ -2529,7 +2541,7 @@ function renderGroupPage(){
   let body = "";
   if(social.gtab==="leaderboard"){
     const rows = social.board.map((r,i)=>`<div class="lb-row${user && r.user_id===user.id?" me":""}">
-      <div class="lb-rank">${i+1}</div><div class="lb-name">@${esc(r.username||"unknown")}${user && r.user_id===user.id?" (you)":""}</div>
+      <div class="lb-rank">${i+1}</div><div class="lb-name">${faceFor(r.user_id, r.username)}@${esc(r.username||"unknown")}${user && r.user_id===user.id?" (you)":""}</div>
       <div class="lb-num"><strong>${r.week_coins}</strong><span>this week</span></div><div class="lb-num"><strong>${r.total_coins}</strong><span>all time</span></div></div>`).join("");
     body = `<div class="card"><div class="sub" style="margin:0 0 8px;">Coins earned from practice. Ranked by the last 7 days.</div>${rows || `<div class="sub">Loading…</div>`}</div>`;
   }else if(social.gtab==="shared"){
@@ -2551,7 +2563,7 @@ function renderGroupPage(){
   }else{
     const inGroup = new Set(social.members.map(m=>m.user_id));
     const invitable = social.friends.filter(f=>f.status==="friend" && !inGroup.has(f.user_id));
-    const rows = social.members.map(m=>`<div class="qlist-row"><div><div class="social-name">@${esc(m.username||"unknown")}${user && m.user_id===user.id?" (you)":""}</div><div class="qlist-topic">${m.role==="owner" ? "Owner" : m.invited ? "Invited" : "Member"}</div></div>
+    const rows = social.members.map(m=>`<div class="qlist-row"><div><div class="social-name">${faceFor(m.user_id, m.username)}@${esc(m.username||"unknown")}${user && m.user_id===user.id?" (you)":""}</div><div class="qlist-topic">${m.role==="owner" ? "Owner" : m.invited ? "Invited" : "Member"}</div></div>
       <div class="qlist-actions">${g.role==="owner" && user && m.user_id!==user.id ? `<button class="icon-btn" data-member-remove="${esc(m.user_id)}">${m.invited?"Cancel invite":"Remove"}</button>` : ""}${user && m.user_id!==user.id && !m.invited ? `<button class="icon-btn" data-report-kind="user" data-report-target="${esc(m.user_id)}" data-report-label="@${esc(m.username||"")}">Report</button><button class="icon-btn" data-block-user="${esc(m.user_id)}" data-block-name="${esc(m.username||"")}">Block</button>` : ""}</div></div>`).join("");
     body = `<div class="card"><h2 style="font-size:1rem;">Members</h2>${rows || `<div class="sub">Loading…</div>`}</div>
       <div class="card"><h2 style="font-size:1rem;">Invite friends</h2>
@@ -4242,9 +4254,67 @@ const THEMES = [
   { id:"end", name:"Outer Void", price:1500, style:true, base:"blocks", text:"Blocks out among the floating islands. A lilac sky in light mode, stars and obsidian in dark mode.",
     light:{accent:"#5a2285", ink:"#ffffff", bg:"#d5c3ea"}, dark:{accent:"#dba2f5", ink:"#22082f", bg:"#0b0713"} }
 ];
-const STYLES_VERSION = "6";      // change this whenever a file in styles/ changes
+const STYLES_VERSION = "7";      // change this whenever a file in styles/ changes
 // TEMPORARY, REMOVE BEFORE PUSHING: everything in the shop is unlocked when the site is opened on this computer.
 const LOCAL_UNLOCK = ["localhost","127.0.0.1"].includes(location.hostname);
+
+// ---------- avatars: drawn here as small pictures, so there are no image files to load ----------
+// Smileys are [id, name, face colour, smile colour, expression]. Every pair has a contrast of at least 4.5 to 1.
+const SMILEYS = [["sunny","Sunny","#ffd60a","#1f1800",0],["tango","Tango","#ff8a1f","#4b1d8f",1],["bubblegum","Bubblegum","#ffa3cf","#1b2a78",2],["minty","Minty","#8ff0c0","#7a1fa0",3],
+  ["skydiver","Skydiver","#7cc8ff","#7d1414",1],["grape","Grape","#5b2a9e","#ffd60a",0],["midnight","Midnight","#17306b","#ff9f5a",4],["cherry","Cherry","#b51a37","#fff3c4",3],
+  ["clover","Clover","#14633a","#ffc2e0",2],["limeade","Limeade","#c6f135","#1f3fb0",4],["lagoon","Lagoon","#0b6673","#ffd98a",1],["neon","Neon","#1c1c1c","#4fe3ff",0]];
+// Pixel faces are 12 rows of 6 letters. The right half mirrors the left, and each letter is a colour in the palette.
+const PIXEL_FACES = [
+  ["turf","Turf","Block World",{g:"#5d9940",h:"#79b957",d:"#79553a",D:"#593d29",w:"#ffffff",k:"#1c120b"},"gghggg gggghg hggggg gdggdg dddddd ddwkdd ddwkdd dddddD Ddkddd dddkkk dDdddd ddddDd"],
+  ["truffle","Truffle","Block World",{b:"#a9cdf7",p:"#f2a0ac",n:"#d9707f",m:"#7a2b38",w:"#ffffff",k:"#1c120b"},"bbbbbb bpbbbb bppppp pppppp pppppp pwkppp pwkppp pppnnn pppnmn pppnnn bppppp bbbbbb"],
+  ["russet","Russet","Block World",{b:"#2f6b3a",o:"#e8792b",w:"#fff4e6",k:"#24130a"},"bbbbbb oobbbb okoobb oooooo oooooo okkooo wkkooo wwwwoo bwwwwk bbwwww bbbwww bbbbbb"],
+  ["digger","Digger","Block World",{b:"#33302c",y:"#f0b429",l:"#fffbe0",s:"#c98a5e",n:"#a86c43",h:"#5a3219",m:"#2a1509",w:"#ffffff",k:"#1c120b"},"bbbyyy byyyyl byyyyl yyyyyy ssssss swksss swksss sssssn hsssss hhhhhh bhhmmm bbhhhh"],
+  ["magma","Magma","Underworld",{b:"#3a0f0f",o:"#e8641c",y:"#ffd23f",r:"#a8321a",k:"#2a0a05"},"bbbbbb bbbooo bboyyo booooo boyooo okkooo okkooo oooooo ookooo oookkk oooooo royroy"],
+  ["ember","Ember","Underworld",{b:"#2a0e0e",r:"#d8431a",o:"#ff8a1c",y:"#ffe067",k:"#3a0d04"},"bbbbbr bbrbbr bbrbro brrrro brrooo rroooo rrkkoy rokkyy rooyyy rooykk bryyyy bbrryy"],
+  ["toadstool","Toadstool","Underworld",{b:"#6f2a2a",c:"#e0342f",w:"#fff0e0",t:"#f0cfae",k:"#2d100c"},"bbbccc bcccww cccccw cwwccc cwwccc cccccc bbtttt bbtktt bbtktt bbtttt bbttkk bbtttt"],
+  ["quartz","Quartz","Underworld",{b:"#7a201b",q:"#eee5da",Q:"#c5b5a5",o:"#d8431a",O:"#ffb52e",k:"#4a2f28"},"bqqqqq qqqqqq qQQQqq qoOqqq qooqqq qqqqqQ qQqqqq qqkkkk qqkqkq qqqqqq bQQQQQ bbbbbb"],
+  ["drake","Drake","Outer Void",{b:"#d5c3ea",h:"#4a3a61",p:"#6b2fa0",P:"#8d54c4",y:"#f4e04d",k:"#160a22",n:"#2b0f45",w:"#ffffff"},"hbbbbb hhbbbb bhhppp bppppp pppppp pyyppp pykypp pppppp bppPPP bbpnPP bbppPP bbbwpw"],
+  ["cosmo","Cosmo","Outer Void",{b:"#0b0713",s:"#ffffff",u:"#a9e07a",k:"#1a1030",w:"#ffffff"},"bsbbbb bbbuuu bbuuuu buuuuu ukkkuu ukwkuu uukkuu uuuuuu buuuuu buuukk bbuuuu bsbbuu"],
+  ["prism","Prism","Outer Void",{b:"#2a2138",i:"#ffd9ff",p:"#e27cf0",P:"#c04fd6",k:"#33083d"},"bbbbbi bbbbip bbbipp bbippp bipppp ipkppP ipkppP bipppP bbippk bbbipp bbbbip bbbbbi"],
+  ["nimbus","Nimbus","Outer Void",{b:"#b48ad8",v:"#221833",g:"#e9f27a",k:"#0b0713",n:"#ff9ec4"},"bbbbbb vbbbbb vvbbbb vnvvvv vvvvvv vgkvvv vgkvvv vvvvvv vvvvvn vvvvnv bvvvvv bbvvvv"]];
+const AVATARS = [...SMILEYS.map(([id, name, face, ink, mood])=>({ id:"av-"+id, name, price:id==="sunny" ? 0 : 100, avatar:true, set:"Smileys", face, ink, mood })),
+  { id:"av-lucky", name:"Lucky smiley", price:250, avatar:true, set:"Lucky" },
+  ...PIXEL_FACES.map(([id, name, set, colours, rows])=>({ id:"av-"+id, name, price:300, avatar:true, set, colours, rows:rows.split(" ") }))];
+const SHOP_ITEMS = [...THEMES, ...AVATARS];
+
+function luminance(hex){ const [r, g, b] = [1, 3, 5].map(i=>{ const v = parseInt(hex.slice(i, i+2), 16)/255; return v<=.04045 ? v/12.92 : ((v+.055)/1.055)**2.4; }); return .2126*r + .7152*g + .0722*b; }
+function contrast(a, b){ const [x, y] = [luminance(a), luminance(b)]; return (Math.max(x, y)+.05)/(Math.min(x, y)+.05); }
+function hslHex(h, s, l){ const f = n=>{ const k = (n + h/30)%12, a = s*Math.min(l, 1-l); return Math.round(255*(l - a*Math.max(-1, Math.min(k-3, 9-k, 1)))).toString(16).padStart(2, "0"); }; return "#"+f(0)+f(8)+f(4); }
+// A lucky smiley is kept as one piece of text, e.g. "av-lucky:ff8a1f-4b1d8f-1". The two colours must be clearly different hues that stand out from each other.
+function rollSmiley(){
+  for(;;){
+    const h = Math.random()*360, h2 = h + 80 + Math.random()*200, bright = Math.random()<.6;
+    const face = hslHex(h, .75+Math.random()*.25, bright ? .6+Math.random()*.15 : .24+Math.random()*.12), ink = hslHex(h2%360, .7+Math.random()*.3, bright ? .16+Math.random()*.16 : .7+Math.random()*.15);
+    if(contrast(face, ink)>=4.5) return `av-lucky:${face.slice(1)}-${ink.slice(1)}-${Math.floor(Math.random()*5)}`;
+  }
+}
+function smileySvg(face, ink, mood){
+  const eye = x=>`<ellipse cx="${x}" cy="40" rx="6" ry="8.5"/>`, line = d=>`<path d="${d}" fill="none" stroke="${ink}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const looks = [eye(35)+eye(65)+line("M27 60Q50 84 73 60"), eye(35)+eye(65)+'<path d="M25 56H75Q72 82 50 82T25 56z"/>', eye(35)+line("M57 41Q65 33 73 41")+line("M28 60Q52 82 72 57"),
+    line("M27 42Q35 32 43 42")+line("M57 42Q65 32 73 42")+line("M28 60Q39 74 50 62Q61 74 72 60"), `<path d="M18 32H82V38Q80 53 66 53T51 38H49Q48 53 34 53T18 38z"/>`+line("M32 66Q50 80 68 66")];
+  return `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="${face}"/><g fill="${ink}">${looks[mood]||looks[0]}</g></svg>`;
+}
+function avatarSvg(ref){
+  const lucky = /^av-lucky:([0-9a-f]{6})-([0-9a-f]{6})-([0-4])$/.exec(ref||"");
+  if(lucky) return smileySvg("#"+lucky[1], "#"+lucky[2], +lucky[3]);
+  const a = AVATARS.find(x=>x.id===ref) || AVATARS[0];
+  if(!a.rows) return smileySvg(a.face||AVATARS[0].face, a.ink||AVATARS[0].ink, a.mood||0);
+  const paths = {};
+  a.rows.forEach((row, y)=>{ const full = row + [...row].reverse().join(""); for(let x = 0; x<12;){ let n = 1; while(full[x+n]===full[x]) n++; (paths[full[x]] ||= []).push(`M${x} ${y}h${n}v1h-${n}z`); x += n; } });
+  return `<svg viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">${Object.entries(paths).map(([c, p])=>`<path fill="${a.colours[c]}" d="${p.join("")}"/>`).join("")}</svg>`;
+}
+function myAvatar(){ const ref = (loadShop().avatar||{}).id || "av-sunny"; return ownsTheme(ref.split(":")[0]) ? ref : "av-sunny"; }
+function avatarHtml(ref, cls=""){ return `<span class="avatar ${cls}${/^av-lucky/.test(ref) || AVATARS.find(a=>a.id===ref && !a.rows) ? "" : " px"}">${avatarSvg(ref)}</span>`; }
+// The picture beside someone's username. Other people's avatars aren't on the server yet, so they get their initial.
+function faceFor(userId, username){
+  if(user && userId===user.id) return avatarHtml(myAvatar(), "s");
+  return `<span class="avatar s initial" style="background:${deckColour({ id:username||"?" })}" aria-hidden="true">${esc(String(username||"?").charAt(0).toUpperCase())}</span>`;
+}
 
 function loadShop(){ const s = loadJSON(SHOP_KEY, {}); s.active = s.active || {id:"classic", t:0}; return s; }
 function saveShop(s){ saveJSON(SHOP_KEY, s); }
@@ -4253,7 +4323,7 @@ function walletCache(){
   return (w && user && w.uid===user.id) ? w : {earned:0, spent:0, owned:[], is_admin:false};
 }
 function coinBalance(){ const w = walletCache(); return Math.max(0, (w.earned||0) - (w.spent||0)); }
-function ownsTheme(id){ const w = walletCache(); return id==="classic" || LOCAL_UNLOCK || w.is_admin || (w.owned||[]).includes(id); }
+function ownsTheme(id){ const w = walletCache(); return id==="classic" || id==="av-sunny" || LOCAL_UNLOCK || w.is_admin || (w.owned||[]).includes(id); }
 function activeTheme(){ const t = THEMES.find(x=>x.id===loadShop().active.id); return t && ownsTheme(t.id) ? t : THEMES[0]; }
 function carryCoinsBeforeReset(){} // coins live on the server, so resetting practice progress never touches them
 function coinsFor(attempt){ return Math.max(0, Math.floor(ratingDelta(attempt.rating, attempt.hints, attempt.marks||1) + 1e-9)); }
@@ -4330,19 +4400,18 @@ function applyShopTheme(){
 }
 let buying = false;
 async function buyTheme(id){
-  const t = THEMES.find(x=>x.id===id); if(!t || buying) return;
+  const t = SHOP_ITEMS.find(x=>x.id===id); if(!t || buying) return;
   if(ownsTheme(id)) return useTheme(id);
-  if(!user){ showAuth("login", "Log in to buy themes. Coins are saved to your account."); return; }
+  if(!user){ showAuth("login", "Log in to buy from the shop. Coins are saved to your account."); return; }
   const bal = coinBalance();
   if(bal < t.price){ alert(`You need ${t.price - bal} more coins for ${t.name}.`); return; }
-  if(!confirm(`Buy the ${t.name} theme for ${t.price} coins?`)) return;
+  if(!confirm(`Buy ${t.name}${t.avatar || t.style ? "" : " theme"} for ${t.price} coins?`)) return;
   buying = true;
   try{
     const { data, error } = await sb.rpc("buy_item", { p_item:id });
     if(error) throw error;
     storeWallet(data);
-    const s = loadShop(); s.active = { id, t:Date.now() }; saveShop(s);
-    applyShopTheme();
+    switchOn(t);
     state.toast = { message:`${t.name} unlocked and switched on.`, showUndo:false };
   }catch(e){
     const msg = /not enough/i.test(e.message||"") ? "You don't have enough coins for that yet." : "That didn't go through. Check your connection and try again.";
@@ -4353,10 +4422,15 @@ async function buyTheme(id){
   render();
   setTimeout(()=>{ state.toast = null; if(state.screen==="shop") render(); }, 3000);
 }
+function switchOn(item){
+  const s = loadShop();
+  if(item.avatar) s.avatar = { id:item.id==="av-lucky" ? (state.lucky ||= rollSmiley()) : item.id, t:Date.now() };
+  else s.active = { id:item.id, t:Date.now() };
+  saveShop(s); if(!item.avatar) applyShopTheme();
+}
 function useTheme(id){
   if(!ownsTheme(id)) return;
-  const s = loadShop(); s.active = { id, t:Date.now() }; saveShop(s);
-  applyShopTheme();
+  switchOn(SHOP_ITEMS.find(x=>x.id===id));
   render();
 }
 function coinPillHtml(){
@@ -4365,14 +4439,19 @@ function coinPillHtml(){
 }
 function renderShop(){
   const w = walletCache(), bal = coinBalance(), active = activeTheme().id;
+  const face = myAvatar(), tab = state.shopTab||"styles";
   const card = t=>{
-    const owned = ownsTheme(t.id), isActive = active===t.id;
+    const lucky = t.id==="av-lucky"; if(lucky) state.lucky ||= face.startsWith("av-lucky:") ? face : rollSmiley();
+    const owned = ownsTheme(t.id), isActive = t.avatar ? face===(lucky ? state.lucky : t.id) : active===t.id;
     let action;
     if(isActive) action = `<button class="btn-ghost shop-btn" disabled>✓ In use</button>`;
     else if(owned) action = `<button class="btn-ghost shop-btn" data-theme-use="${t.id}">Use</button>`;
     else if(!user) action = `<button class="btn-ghost shop-btn" disabled>🪙 ${t.price}</button>`;
     else if(bal >= t.price) action = `<button class="btn-primary shop-btn" data-theme-buy="${t.id}">Buy · 🪙 ${t.price}</button>`;
     else action = `<button class="btn-ghost shop-btn" disabled>🪙 ${t.price} · need ${t.price-bal} more</button>`;
+    if(lucky) return `<div class="shop-card avatar-card lucky${isActive?" active":""}">${avatarHtml(state.lucky, "l")}<div class="lucky-text"><div class="shop-name">${esc(t.name)}</div><p>Shuffle for a new mix of colours and smiles as often as you like, then use the one you want.</p></div>
+      <div class="lucky-acts"><button class="btn-ghost shop-btn" id="luckyBtn">Shuffle</button>${action}</div></div>`;
+    if(t.avatar) return `<div class="shop-card avatar-card${isActive?" active":""}">${avatarHtml(t.id, "l")}<div class="shop-name">${esc(t.name)}${t.price===0?` <span class="pill">Free</span>`:""}</div>${action}</div>`;
     if(t.style) return `<div class="shop-card style-card${isActive?" active":""}"><div class="style-shot style-${t.base||t.id} world-${t.id}" aria-hidden="true"><i></i><i></i><i></i><b>Start</b></div>
       <div class="style-info"><div class="shop-name">${esc(t.name)}</div><p>${esc(t.text)}</p>${action}</div></div>`;
     return `<div class="shop-card${isActive?" active":""}">
@@ -4389,24 +4468,28 @@ function renderShop(){
     : `<div class="card shop-balance">
       <div class="coin-big">🪙 ${bal}</div>
       <div class="sub" style="margin:4px 0 0;">You earn a coin for every whole mark you score on a question, so 2.5 marks earns 2 coins. Hints cost marks, so they cost coins too. Each question pays out once every 20 hours, and questions you add yourself don't earn coins.</div>
-      <div class="stat-nums" style="margin-top:8px;">${w.is_admin ? "Admin: every theme is unlocked" : `Earned ${w.earned||0} · Spent ${w.spent||0}`}</div>
+      <div class="stat-nums" style="margin-top:8px;">${w.is_admin ? "Admin: everything is unlocked" : `Earned ${w.earned||0} · Spent ${w.spent||0}`}</div>
     </div>`;
   return `
     <div class="toprow"><h1>Shop</h1><button class="link-btn" id="backSelectBtn">Back</button></div>
     ${top}
     ${LOCAL_UNLOCK ? `<div class="road-note"><span>Test mode: everything in the shop is unlocked on this computer only.</span></div>` : ""}
-    <h2 class="shelf-name">Website styles</h2>
-    <div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on.</div>
-    <div class="style-grid">${THEMES.filter(t=>t.style).map(card).join("")}</div>
-    <h2 class="shelf-name">Colour themes</h2>
-    <div class="sub" style="margin-bottom:10px;">Each theme works in light and dark mode (left and right of each preview).</div>
-    <div class="shop-grid">${THEMES.filter(t=>!t.style).map(card).join("")}</div>`;
+    <div class="seg shop-tabs" role="group" aria-label="Shop sections">${[["styles","Styles"],["avatars","Avatars"],["colours","Colours"]].map(([k, l])=>`<button class="${tab===k?"on":""}" data-shop-tab="${k}" aria-pressed="${tab===k}">${l}</button>`).join("")}</div>
+    ${tab==="styles" ? `<div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on.</div>
+      <div class="style-grid">${THEMES.filter(t=>t.style).map(card).join("")}</div>`
+    : tab==="colours" ? `<div class="sub" style="margin-bottom:10px;">Each theme works in light and dark mode (left and right of each preview).</div>
+      <div class="shop-grid">${THEMES.filter(t=>!t.style).map(card).join("")}</div>`
+    : ["Smileys","Block World","Underworld","Outer Void"].map(set=>`<h2 class="shelf-name">${set}</h2><div class="avatar-grid">${AVATARS.filter(a=>a.set===set || (set==="Smileys" && a.set==="Lucky")).map(card).join("")}</div>`).join("")}`;
 }
 function attachShopHandlers(){
   const sbn = document.getElementById("shopBtn");
   if(sbn) sbn.onclick = ()=>{ state.backTo = state.screen; state.screen = "shop"; render(); window.scrollTo(0,0); refreshWallet(); };
+  document.querySelectorAll("[data-pick-avatar]").forEach(b=>{ b.onclick = ()=>{ state.backTo = state.screen; state.shopTab = "avatars"; state.screen = "shop"; render(); window.scrollTo(0,0); refreshWallet(); }; });
   if(state.screen!=="shop") return;
   const lb = document.getElementById("shopLoginBtn"); if(lb) lb.onclick = ()=>showAuth("login");
+  document.querySelectorAll("[data-shop-tab]").forEach(b=>{ b.onclick = ()=>{ state.shopTab = b.dataset.shopTab; render(); }; });
+  const lucky = document.getElementById("luckyBtn");
+  if(lucky) lucky.onclick = ()=>{ state.lucky = rollSmiley(); render(); animateIn(document.querySelector(".avatar-card.lucky .avatar"), [{ transform:"rotate(-200deg) scale(.5)" }, { transform:"none" }], 450, "cubic-bezier(.3,1.5,.5,1)"); document.getElementById("luckyBtn")?.focus(); };
   document.querySelectorAll("[data-theme-buy]").forEach(b=>{ b.onclick = ()=>buyTheme(b.dataset.themeBuy); });
   document.querySelectorAll("[data-theme-use]").forEach(b=>{ b.onclick = ()=>useTheme(b.dataset.themeUse); });
 }
