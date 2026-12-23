@@ -4445,7 +4445,7 @@ const AVATARS = [...SMILEYS.map(([id, name, face, ink, mood])=>({ id:"av-"+id, n
   ...PIXEL_FACES.map(([id, name, set, colours, rows])=>({ id:"av-"+id, name, price:300, avatar:true, set, colours, rows:rows.split(" ") }))];
 const SHOP_ITEMS = [...THEMES, ...AVATARS];
 // A bundle sells several items for less. Items you already own aren't charged for again. The server has its own copy (shop_bundles) and sets the real price.
-const BUNDLES = [{ id:"worlds", name:"Three Worlds bundle", off:40, items:[...THEMES.filter(t=>t.style && t.id!=="rainbow").map(t=>t.id), ...AVATARS.filter(a=>a.rows).map(a=>a.id)] }];
+const BUNDLES = [{ id:"worlds", name:"Three Worlds bundle", off:40, items:["blocks", "nether", "end", ...AVATARS.filter(a=>a.rows).map(a=>a.id)] }];
 function bundlePrice(b){
   const left = b.items.filter(id=>!ownsTheme(id)).map(id=>SHOP_ITEMS.find(x=>x.id===id));
   return { left:left.length, full:left.reduce((n,t)=>n+t.price, 0), price:left.reduce((n,t)=>n+Math.round(t.price*(100-b.off)/100), 0) };
