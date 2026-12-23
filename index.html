@@ -77,7 +77,8 @@ body{
 }
 a{color:var(--accent);text-decoration:none;transition:opacity .15s var(--ease);}
 a:hover{opacity:.78;}
-.wrap{max-width:720px;margin:0 auto;padding:18px 18px 96px;}
+.wrap{max-width:var(--wrap,760px);margin:0 auto;padding:12px 18px 96px;}
+body.wide{--wrap:1080px;}
 h1{
   font-size:clamp(1.75rem,4.5vw,2.15rem);font-weight:800;
   letter-spacing:-.03em;line-height:1.15;margin:4px 0 6px;
@@ -95,11 +96,6 @@ h3{
   padding:18px 20px;margin-bottom:14px;box-shadow:var(--shadow-sm);
   transition:background-color .2s var(--ease),border-color .2s var(--ease);
 }
-.home-continue{
-  background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 7%,var(--panel)) 0%,var(--panel) 60%);
-  border:1px solid color-mix(in srgb,var(--accent) 18%,var(--line));
-  padding:20px 22px;box-shadow:var(--shadow-md);
-}
 .folder{
   background:var(--panel);border:.5px solid var(--line);border-radius:18px;
   margin-bottom:14px;overflow:hidden;box-shadow:var(--shadow-sm);
@@ -116,12 +112,6 @@ h3{
   transition:transform .22s var(--spring);
 }
 .folder[open]>summary::after{transform:rotate(90deg);}
-.folder-n{white-space:nowrap;margin-left:auto;margin-right:12px;font-size:.8rem;font-weight:500;color:var(--sub);}
-.start-bar{position:sticky;bottom:calc(74px + env(safe-area-inset-bottom,0px));z-index:10;margin:0 0 14px;padding:9px 9px 9px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;box-shadow:var(--shadow-float);}
-@media (min-width:640px){ .start-bar{bottom:96px;} }
-.start-note{flex:1;min-width:0;font-size:.86rem;line-height:1.35;color:var(--sub);}
-.start-bar .btn-primary{width:auto;padding:10px 22px;}
-.start-bar .auth-msg{flex:1 0 100%;margin:0;}
 .folder-body{padding:0 18px 6px;border-top:.5px solid var(--line);}
 
 .topic-row{
@@ -372,7 +362,7 @@ mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;m
 
 /* Account Utility Bar */
 .acct-bar{
-  max-width:720px;margin:0 auto;padding:12px 18px 2px;
+  max-width:var(--wrap,760px);margin:0 auto;padding:10px 18px 0;
   display:flex;justify-content:space-between;align-items:center;gap:8px 14px;
   flex-wrap:wrap;font-size:.82rem;color:var(--sub);
 }
@@ -436,34 +426,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .bank-secsum span{font-size:.74rem;color:var(--sub);}
 
 /* Home Page Sections & Subject Cards */
-.home-level{
-  display:flex;align-items:center;gap:10px;
-  margin:28px 0 10px 4px;font-size:.8rem;font-weight:700;
-  text-transform:uppercase;letter-spacing:.065em;color:var(--sub);
-}
-.home-level::after{content:"";flex:1;height:.5px;background:var(--line);}
-.home-group{
-  background:var(--panel);border:.5px solid var(--line);border-radius:18px;
-  margin:10px 0;padding:0 16px;box-shadow:var(--shadow-sm);
-  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
-}
-.home-group > summary{
-  list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;
-  padding:16px 2px;font-weight:700;font-size:1.02rem;letter-spacing:-.015em;color:var(--ink);
-  min-height:54px;
-}
-.home-group > summary::-webkit-details-marker{display:none;}
-.home-group > summary::after{
-  content:"›";display:inline-block;font-size:1.35rem;font-weight:600;line-height:1;
-  color:var(--sub);transition:transform .22s var(--spring);margin-left:10px;
-}
-.home-group[open] > summary::after{transform:rotate(90deg);}
-.home-group-count{
-  margin-left:auto;font-weight:600;font-size:.76rem;color:var(--sub);
-  background:var(--fill);padding:3px 9px;border-radius:999px;font-variant-numeric:tabular-nums;
-}
-.home-group[open] > .subject-grid{padding:4px 0 16px;}
-
 .uname-status{font-size:.8rem;min-height:1.1em;margin:-4px 0 4px;color:var(--sub);font-weight:500;}
 .uname-status.ok{color:var(--good);} .uname-status.err{color:var(--bad);}
 .uname-help{font-size:.78rem;color:var(--sub);margin-bottom:6px;}
@@ -473,7 +435,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   font-size:.95rem;font-weight:600;text-decoration:none;padding:6px 10px 6px 4px;
   display:inline-flex;align-items:center;gap:2px;
 }
-.home-continue-name{font-size:1.25rem;font-weight:800;letter-spacing:-.025em;margin-top:3px;line-height:1.25;}
 
 .subject-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:4px;}
 .subject-card{
@@ -528,14 +489,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);
   border-top:.5px solid var(--glass-border);
   padding:7px 8px calc(7px + env(safe-area-inset-bottom,0px));
-}
-@media (min-width:640px){
-  .tab-bar{
-    left:50%;right:auto;transform:translateX(-50%);bottom:16px;
-    width:min(480px,calc(100% - 32px));border-radius:28px;
-    border:.5px solid var(--glass-border);box-shadow:var(--shadow-float);
-    padding:6px 8px;
-  }
 }
 .tab-btn{
   flex:1;max-width:110px;display:flex;flex-direction:column;align-items:center;gap:3px;
@@ -678,7 +631,6 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .paper-folder{margin:12px 0 4px;}
 .paper-difficulty{border:0;padding:0;margin:0;min-width:0;}
 .paper-difficulty legend{padding:0;color:var(--sub);font-size:.78rem;font-weight:600;}
-#paperAllBtn{margin-right:14px;}
 .paper-doc{background:#fff;color:#111;border:.5px solid var(--line);border-radius:16px;padding:28px 26px;margin-top:16px;font-family:Georgia,"Times New Roman",serif;line-height:1.5;box-shadow:var(--shadow-md);}
 .paper-doc .qprompt,.paper-doc .qline .qmark,.paper-doc .diagram{color:#111;}
 .paper-doc .qline .qmark{font-weight:700;}
@@ -724,7 +676,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .al-page .pd-total{margin-top:6px;}
 @page{ margin:14mm 13mm; }
 @media print{
-  body.printing-paper{background:#fff !important;}
+  body.printing-paper{background:#fff !important;padding:0 !important;}
   mjx-container svg [stroke-width="0"]{stroke:none;}   /* PDF viewers draw zero-width outlines, which makes maths look bold */
   body.printing-paper .ls-page{break-before:page;page-break-before:always;margin-top:0;}
   body.printing-paper #acctBar, body.printing-paper #tabBar, body.printing-paper #authScreen, body.printing-paper .no-print,
@@ -754,6 +706,198 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .support-line{font-size:.86rem;color:var(--sub);text-align:center;margin:20px 0 0;}
 @media print{ .sponsor-card,.support-line{display:none !important;} }
 
+/* Page layout: side navigation on wide screens, and setup pages whose main button never scrolls away */
+[hidden]{display:none !important;}
+.page-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.work{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start;}
+.cat-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px;}
+.topic-tools{display:flex;gap:10px;align-items:center;margin-bottom:10px;}
+.topic-tools input{margin:0;flex:1;min-width:0;}
+.topic-tools button{white-space:nowrap;min-height:44px;}
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:8px;}
+.side-options>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;cursor:pointer;list-style:none;font-weight:700;font-size:.92rem;min-height:36px;}
+.side-options>summary::-webkit-details-marker{display:none;}
+.side-options>summary::after{content:"›";font-size:1.3rem;color:var(--sub);transform:rotate(-90deg);transition:transform .2s var(--spring);}
+.side-options[open]>summary::after{transform:rotate(90deg);}
+.side-options .seg{display:flex;} .side-options .seg{flex-wrap:nowrap;} .side-options .seg button{flex:1 1 auto;padding:7px 4px;font-size:.77rem;white-space:nowrap;}
+.side-options .diff-row{gap:2px 16px;}
+.side-count{font-size:.86rem;color:var(--sub);margin:4px 0 8px;}
+.work-side .auth-msg{margin:4px 0 8px;}
+.plan-list{list-style:none;margin:4px 0 6px;padding:0;font-size:.86rem;}
+.plan-list li{display:flex;gap:10px;padding:5px 0;border-bottom:.5px solid var(--line);}
+.plan-list li:last-child{border:none;}
+.plan-list b{min-width:74px;font-variant-numeric:tabular-nums;color:var(--accent);}
+@media (max-width:999px){
+  .work-side{position:fixed;left:0;right:0;bottom:calc(62px + env(safe-area-inset-bottom,0px));z-index:25;padding:8px 18px 10px;background:var(--panel);border-top:.5px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -6px 22px rgba(0,0,0,.12);max-height:70vh;overflow-y:auto;}
+  body.has-tabbar.has-sheet .wrap{padding-bottom:calc(230px + env(safe-area-inset-bottom,0px));}
+  body.has-sheet .toast{bottom:calc(230px + env(safe-area-inset-bottom,0px)) !important;}
+}
+@media (min-width:1000px){
+  .work{grid-template-columns:minmax(0,1fr) 310px;gap:22px;}
+  .work-side{position:sticky;top:16px;background:var(--panel);border:.5px solid var(--line);border-radius:18px;padding:14px 18px 18px;box-shadow:var(--shadow-sm);}
+  body.has-tabbar{padding-left:96px;}
+  .tab-bar{right:auto;top:0;width:96px;flex-direction:column;justify-content:flex-start;gap:8px;padding:22px 10px;border-top:none;border-right:.5px solid var(--glass-border);}
+  .tab-btn{flex:none;width:100%;padding:10px 4px;border-radius:16px;font-size:.72rem;}
+  body.has-tabbar .wrap{padding-bottom:40px;} body.has-tabbar .toast{bottom:20px;}
+}
+/* Subject colours. --c is set on each block; --ct is the same colour made readable as text on the page. */
+.hue{--ct:var(--c);--tint:color-mix(in srgb,var(--c) 10%,var(--panel));--edge:color-mix(in srgb,var(--c) 34%,var(--panel));}
+:root[data-theme="dark"] .hue{--ct:color-mix(in srgb,var(--c) 42%,#fff);--tint:color-mix(in srgb,var(--c) 26%,var(--panel));--edge:color-mix(in srgb,var(--c) 62%,var(--panel));}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .hue{--ct:color-mix(in srgb,var(--c) 42%,#fff);--tint:color-mix(in srgb,var(--c) 26%,var(--panel));--edge:color-mix(in srgb,var(--c) 62%,var(--panel));} }
+.stamp{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:9px;background:var(--tint);color:var(--ct);font:italic 700 1.3rem/1 Cambria,"Cambria Math",Georgia,"Times New Roman",serif;white-space:nowrap;overflow:hidden;}
+.stamp.m{font-size:.98rem;} .stamp.s{font-size:.7rem;letter-spacing:-.02em;}
+.page-head{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;margin-bottom:12px;}
+.page-head h1{margin:0;flex:1 1 180px;min-width:0;}
+/* Subject cover, with the page tabs along its bottom edge */
+.cover{position:relative;overflow:hidden;margin-bottom:18px;padding:14px 22px 0;border-radius:20px 20px 0 0;background:var(--c);color:#fff;border-bottom:4px solid var(--c);}
+.cover h1,.hero h2{background:none !important;color:#fff !important;margin:2px 0 0;}
+.cover p{margin:4px 0 16px;font-size:.92rem;color:rgba(255,255,255,.88);}
+.cover-top{display:flex;gap:8px;margin-left:-8px;}
+.cover-home{position:relative;z-index:1;padding:5px 9px;border-radius:9px;background:none;color:#fff;font-weight:600;font-size:.9rem;}
+.cover-home:hover{background:rgba(255,255,255,.16);}
+.cover-mark{position:absolute;right:26px;top:8px;font:italic 700 6.4rem/1 Cambria,Georgia,serif;color:rgba(255,255,255,.17);pointer-events:none;}
+.subj-tabs{position:relative;display:flex;gap:4px;margin:0 -10px;overflow-x:auto;scrollbar-width:none;}
+.subj-tabs::-webkit-scrollbar{display:none;}
+.subj-tabs button{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 17px;border-radius:12px 12px 0 0;background:rgba(0,0,0,.2);color:#fff;font-weight:600;font-size:.92rem;white-space:nowrap;}
+.subj-tabs button:hover{background:rgba(0,0,0,.34);}
+.subj-tabs button.on{background:var(--bg);color:var(--ink);}
+.cover button:focus-visible,.hero button:focus-visible,.pane-head button:focus-visible{outline-color:#fff;outline-offset:-4px;}
+.cover .subj-tabs .on:focus-visible,.hero .hero-main:focus-visible{outline-color:var(--c);}
+/* Topic areas */
+.cat-chip{min-height:42px;padding:8px 15px;border-radius:11px;border:1.5px solid var(--edge);background:var(--tint);color:var(--ct);font-size:.9rem;font-weight:700;}
+.cat-chip:hover{border-color:var(--c);}
+.cat-chip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff;}
+.cat-n{display:inline-block;min-width:20px;margin-left:7px;padding:0 6px;border-radius:7px;background:color-mix(in srgb,currentColor 22%,transparent);font-size:.78rem;text-align:center;}
+.cat-n:empty{display:none;}
+.topic-tools input[type=search]{min-height:46px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:.96rem;width:100%;}
+.topic-tools input[type=search]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3.5px color-mix(in srgb,var(--accent) 22%,transparent);}
+.topic-pane{border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel-2);}
+.pane-head{display:flex;align-items:center;gap:4px 12px;min-height:52px;padding:7px 10px 7px 16px;background:var(--c);color:#fff;}
+.pane-head h2{margin:0;font-size:1.08rem;min-width:0;}
+.pane-head>span{font-size:.84rem;white-space:nowrap;color:rgba(255,255,255,.88);margin-right:auto;}
+.pane-head .link-btn{flex:none;color:#fff;background:rgba(0,0,0,.22);padding:8px 13px;font-size:.84rem;max-width:46%;}
+.pane-head .link-btn:hover{background:rgba(0,0,0,.36);}
+.topic-pane .topic-grid{padding:12px;}
+.topic-tile{position:relative;display:flex;align-items:center;gap:8px;padding:9px 10px 9px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);min-height:68px;overflow:hidden;transition:border-color .15s var(--ease),background-color .15s var(--ease);}
+.topic-tile:hover{border-color:var(--c);}
+.topic-tile:has(input:checked){border-color:var(--c);background:var(--tint);}
+.topic-tile:has(input:checked) .stamp{background:var(--c);color:#fff;}
+.topic-tile input:checked{background:var(--c);border-color:var(--c);} .topic-tile input:checked::after{background:#fff;}
+.topic-tile label.chk{flex:1;min-width:0;gap:10px;}
+.topic-tile label.chk::after{content:"";position:absolute;inset:0;}
+.tile-text{min-width:0;}
+.topic-tile .topic-name{display:block;line-height:1.28;font-size:.93rem;}
+.topic-tile .mastery{display:block;text-align:left;font-size:.78rem;margin-top:2px;}
+.tile-grade{display:inline-block;margin-left:7px;padding:0 6px;border-radius:5px;color:var(--ink);}
+.tile-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--tint);pointer-events:none;} .tile-bar i{display:block;height:100%;background:var(--c);}
+.topic-tile .browse-btn{position:relative;z-index:1;flex:none;min-width:0;padding:7px 11px;border-radius:9px;font-size:.8rem;background:var(--tint);color:var(--ct);}
+.topic-tile .browse-btn:hover{background:var(--c);color:#fff;}
+.topic-tile.soon,.topic-tile:has(input:disabled){opacity:.55;}
+.topic-none{padding:18px;border:1.5px dashed var(--line);border-radius:14px;color:var(--sub);}
+/* Home: a shelf of subjects for each level */
+.hero{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;padding:22px 24px;border-radius:20px;background:var(--c);color:#fff;}
+.hero-text{flex:1 1 280px;min-width:0;}
+.hero h2{font-size:clamp(1.35rem,3.6vw,1.8rem);font-weight:800;}
+.hero p{margin:0;color:rgba(255,255,255,.9);font-size:.95rem;} .hero h2+p{margin-top:5px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:8px;}
+.hero-actions button{min-height:46px;padding:10px 17px;background:rgba(0,0,0,.22);color:#fff;font-weight:600;}
+.hero-actions button:hover{background:rgba(0,0,0,.36);}
+.hero-actions .hero-main{background:#fff;color:var(--c);font-weight:700;padding-inline:26px;} .hero-actions .hero-main:hover{background:#fff;opacity:.92;}
+.shelf{margin-top:28px;}
+.shelf-name{display:flex;align-items:center;gap:14px;margin:0 0 12px;font-size:1.5rem;font-weight:800;letter-spacing:-.03em;}
+.shelf-name::after{content:"";flex:1;height:2px;background:var(--line);}
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;}
+.book{display:flex;flex-direction:column;border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel);}
+.book header{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--c);color:#fff;}
+.book header .stamp{width:auto;min-width:46px;padding:0 9px;background:rgba(255,255,255,.18);color:#fff;} .book header .stamp.s{font-size:.95rem;}
+.book h3{margin:0;color:#fff;font-size:1.1rem;font-weight:700;letter-spacing:-.015em;text-transform:none;line-height:1.25;}
+.book-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px;}
+.book-option{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:8px 11px;border:1.5px solid var(--edge);border-radius:10px;background:var(--tint);color:var(--ct);font-weight:700;font-size:.9rem;line-height:1.2;text-align:left;}
+.book-option:hover{background:var(--c);border-color:var(--c);color:#fff;}
+.book-option span{min-width:0;} .book-option small{display:block;font-weight:500;font-size:.8rem;} .book-option i{font-style:normal;font-size:1.2rem;line-height:1;}
+.book-grade{padding:2px 8px;border-radius:6px;color:var(--ink);} .book-option:hover .book-grade{color:#fff;}
+@media (min-width:700px){
+  .books{grid-template-columns:repeat(6,minmax(0,1fr));} .book{grid-column:span 2;}
+  .shelf-gcse .book{grid-column:span 3;}
+  .book-sci .book-options{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (max-width:640px){
+  .cover{padding:10px 16px 0;border-radius:16px 16px 0 0;} .cover-mark{font-size:4rem;right:14px;top:12px;} .cover p{margin-bottom:12px;}
+  .subj-tabs svg{display:none;} .subj-tabs button{flex:1 0 auto;justify-content:center;padding:9px 9px;font-size:.82rem;}
+  .hero{padding:18px;} .hero-actions{width:100%;} .hero-actions button{flex:1 1 40%;padding-inline:10px;} .hero-actions .hero-main{flex-basis:100%;}
+  .cat-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-14px;padding-inline:14px;} .cat-chip{flex:none;}
+  .topic-pane .topic-grid{padding:9px;}
+}
+/* The chosen toggle is a bubble that slides from the old choice to the new one (see slideBubbles) */
+:is(.seg,.auth-tabs,.subj-tabs,.tab-bar)>button{position:relative;z-index:1;}
+:is(.seg,.auth-tabs,.subj-tabs,.tab-bar)>button.on{z-index:0;isolation:isolate;background:none;box-shadow:none;}
+:is(.seg,.auth-tabs,.subj-tabs,.tab-bar)>button.on::before{content:"";position:absolute;z-index:-1;top:0;left:0;width:100%;height:100%;border-radius:inherit;background:var(--bubble,var(--accent));}
+:is(.seg,.auth-tabs)>button.on{color:var(--accent-ink);}
+.subj-tabs{--bubble:var(--bg);} .tab-bar{--bubble:color-mix(in srgb,var(--accent) 16%,transparent);}
+.book header .stamp{transition:transform .25s var(--spring);} .book:hover header .stamp{transform:rotate(-7deg) scale(1.06);}
+.book-option i{transition:transform .2s var(--spring);} .book-option:hover i{transform:translateX(3px);}
+.book-sci .book-option i{display:none;}
+.work-side .paper-chips{gap:6px;} .work-side .paper-chips .icon-btn{padding:8px 11px;}
+.level-seg{display:none;}
+/* Roadmap */
+.road-own{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;padding:20px 22px;margin-bottom:26px;border:2px solid var(--accent);border-radius:18px;background:var(--panel);}
+.road-own>div{flex:1 1 300px;} .road-own h2{margin:0 0 4px;font-size:1.3rem;} .road-own p,.road-rec>p{margin:0;color:var(--sub);} .road-own .btn-primary{width:auto;padding-inline:24px;}
+.road-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;}
+.road-preset{display:flex;padding:0;border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel);color:var(--ink);text-align:left;}
+.road-preset:hover:not(:disabled){border-color:var(--c);background:var(--tint);} .road-preset:disabled{opacity:.6;cursor:default;}
+.road-weeks{flex:0 0 82px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--c);color:#fff;font-size:.84rem;font-weight:600;} .road-weeks b{font-size:2.1rem;line-height:1;}
+.road-preset-text{display:flex;flex-direction:column;gap:3px;padding:14px 15px;font-size:.88rem;line-height:1.4;} .road-preset-text strong{font-size:1.04rem;} .road-preset-text small{color:var(--ct);font-weight:600;font-size:.82rem;margin-top:3px;}
+.road-q{max-width:640px;margin-inline:auto;padding:22px 24px;} .road-q h2,.road-rec h2{font-size:1.4rem;margin:0 0 8px;}
+.road-q .seg{display:flex;} .road-q .seg button{flex:1;min-height:46px;padding:8px 4px;font-size:1rem;}
+.road-q input[type=date]{width:100%;min-height:46px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);font:inherit;}
+.road-sum{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--fill-2);font-size:.92rem;}
+.road-steps{display:flex;gap:6px;margin-bottom:16px;} .road-steps i{flex:1;height:6px;border-radius:3px;background:var(--fill);} .road-steps i.on{background:var(--accent);}
+.road-nav{display:flex;gap:10px;margin-top:18px;} .road-nav .btn-primary{flex:1;} .work-side .road-nav{margin-top:0;}
+.road-rec h3{margin:18px 0 8px;font-size:.95rem;text-transform:none;letter-spacing:0;color:var(--ink);} .road-rec .btn-ghost{margin-top:14px;}
+.road-chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:8px;}
+.road-chip{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1.5px solid var(--edge);border-radius:11px;background:var(--tint);cursor:pointer;font-weight:600;font-size:.9rem;line-height:1.3;} .road-chip small{display:block;font-weight:500;font-size:.78rem;color:var(--sub);}
+.road-chip input:checked{background:var(--c);border-color:var(--c);} .road-chip input:checked::after{background:#fff;}
+.road-hero{margin-bottom:16px;} .road-bar{height:10px;margin:12px 0 7px;border-radius:5px;background:rgba(0,0,0,.28);overflow:hidden;} .road-bar i{display:block;height:100%;background:#fff;border-radius:5px;}
+.road-note{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-bottom:12px;padding:11px 15px;border:1.5px solid color-mix(in srgb,var(--warn) 45%,var(--panel));border-radius:12px;background:color-mix(in srgb,var(--warn) 9%,var(--panel));font-size:.9rem;} .road-note span{flex:1 1 260px;}
+.road-week{margin-bottom:12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;}
+.road-week>summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;min-height:54px;padding:10px 16px;cursor:pointer;list-style:none;background:var(--fill-2);} .road-week>summary::-webkit-details-marker{display:none;}
+.road-week h3{margin:0;font-size:1.05rem;text-transform:none;letter-spacing:0;color:var(--ink);} .road-week>summary>span{color:var(--sub);font-size:.88rem;} .road-week>summary b{margin-left:auto;font-size:.88rem;} .road-week em{font-style:normal;font-weight:700;font-size:.78rem;padding:2px 9px;border-radius:7px;background:var(--accent);color:var(--accent-ink);}
+.road-week ol{list-style:none;margin:0;padding:6px 14px 10px;}
+.road-stop{position:relative;display:flex;align-items:center;gap:12px;padding:9px 0;}
+.road-stop:not(:last-child)::after,.road-stop:not(:first-child)::before{content:"";position:absolute;left:54px;width:4px;background:var(--edge);}   /* the road between stops */
+.road-stop::after{top:50%;bottom:0;} .road-stop::before{top:0;bottom:50%;}
+.road-stop .stamp{position:relative;z-index:1;border-radius:50%;} .road-stop.next .stamp,.road-stop.done .stamp{background:var(--c);color:#fff;} .road-stop.next .stamp{box-shadow:0 0 0 4px var(--tint);}
+.road-stop .tile-text{flex:1;} .road-stop .topic-name{display:block;line-height:1.3;} .road-stop .mastery{display:block;text-align:left;font-size:.82rem;margin-top:1px;} .road-stop.done .topic-name{color:var(--sub);text-decoration:line-through;}
+.road-stop .browse-btn{flex:none;min-width:70px;border-radius:10px;background:var(--tint);color:var(--ct);} .road-stop.next .browse-btn,.road-stop .browse-btn:hover{background:var(--c);color:#fff;}
+.road-stop input:checked{background:var(--c);border-color:var(--c);} .road-stop input:checked::after{background:#fff;}
+.deck-q{max-height:3.2em;overflow:hidden;line-height:1.6;}
+/* Decks that fill themselves */
+.auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:start;margin-bottom:28px;}
+.auto-decks .auto-deck{grid-column:auto;} .auto-decks .auto-deck.open{grid-column:1/-1;}
+.auto-deck header b{margin-left:auto;font-size:1.5rem;font-variant-numeric:tabular-nums;} .auto-deck p{margin:0;padding:13px 14px;font-size:.88rem;color:var(--sub);}
+.auto-actions{display:flex;gap:8px;padding:12px;} .auto-actions button{flex:1;width:auto;min-height:44px;padding:8px 10px;} .auto-deck .btn-primary{background:var(--c);color:#fff;box-shadow:none;} .auto-deck .btn-ghost{background:var(--tint);color:var(--ct);}
+.auto-list{padding:0 14px 8px;max-height:340px;overflow-y:auto;border-top:1.5px solid var(--edge);}
+@media (max-width:699px){
+  .level-seg{display:flex;margin:20px 0 0;} .level-seg button{flex:1;min-height:44px;font-size:1rem;} .shelf.off{display:none;} .shelf{margin-top:16px;} .shelf-home .shelf-name{display:none;}
+  .road-q{padding:18px 16px;}
+}
+/* Practice: question beside the answer on wide screens, actions pinned to the bottom */
+.prac-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;}
+.prac-grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);align-items:start;}
+.prac-grid .card{margin:0;}
+.prac-side>:first-child{margin-top:0;}
+.prac-links{display:flex;gap:4px;margin-top:10px;} .prac-links .skip-link{margin:0;padding:8px 4px;}
+.prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);}
+.prac-bar:empty{display:none;}
+.prac-bar p{margin:0 0 7px;font-size:.86rem;font-weight:600;color:var(--sub);text-align:center;}
+.prac-bar .btn-row{margin:0;flex-wrap:nowrap;} .prac-bar .btn-row button{min-width:0;padding:9px 10px;line-height:1.25;font-size:.9rem;}
+.hintbox,.solbox{scroll-margin:70px 0 110px;}
+body.practising .wrap{padding-bottom:0;}
+@media (max-width:480px){
+  .prac-bar{margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px;}
+  .acct-bar{flex-wrap:nowrap;padding:8px 14px 0;font-size:.76rem;} .acct-bar .link-btn{font-size:.76rem;text-align:right;}
+}
+@media (min-width:1000px){ .prac-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);} }
 /* Session Setup, Coins & Theme Shop */
 .session-card{padding:16px 18px;}
 .diff-row{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:6px;}
@@ -924,13 +1068,13 @@ function markReset(){ const m = metaLoad(); m.resetAt = Date.now(); m.stamp.atte
 // ---- merging ----
 function localBlob(){
   return { progress:loadJSON(PROGRESS_KEY,{}), qstate:loadJSON(QSTATE_KEY,{}), attempts:loadJSON(ATTEMPTS_KEY,[]),
-           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), shop:loadJSON(SHOP_KEY,{}), meta:metaLoad() };
+           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), roadmaps:loadJSON(ROADMAP_KEY,{}), shop:loadJSON(SHOP_KEY,{}), meta:metaLoad() };
 }
 function localHasData(){
   const b = localBlob();
-  return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
+  return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
 }
-function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
+function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
 function maxMap(a, b){ const o = {...(a||{})}; for(const k in (b||{})) o[k] = Math.max(o[k]||0, b[k]||0); return o; }
 function deriveProgress(attempts){
   const by = {};
@@ -1051,7 +1195,7 @@ function mergeBlobs(L, R){
   const shop = { active:(la.t||0)>=(ra.t||0) ? la : ra };
   if(!shop.active.id) shop.active = {id:"classic", t:0};
 
-  const merged = { progress, qstate, attempts, custom, reports, decks, shop, meta };
+  const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), shop, meta };
   migrateBlob(merged);
   return merged;
 }
@@ -1064,6 +1208,7 @@ function writeLocal(b){
     localStorage.setItem(CUSTOM_KEY, JSON.stringify(b.custom));
     localStorage.setItem(REPORTS_KEY, JSON.stringify(b.reports));
     localStorage.setItem(DECKS_KEY, JSON.stringify(b.decks||[]));
+    localStorage.setItem(ROADMAP_KEY, JSON.stringify(b.roadmaps||{}));
     localStorage.setItem(SHOP_KEY, JSON.stringify(b.shop||{}));
     metaSave(b.meta);
   }catch(e){} finally{ applyingRemote = false; }
@@ -1967,6 +2112,49 @@ function subjectInfo(id){ const sid = id || currentSubject(); return SUBJECTS.fi
 // A-Level Maths keeps plain topic names (so existing progress is untouched); other subjects are namespaced.
 function topicKey(subject, topic){ subject = subject || "alevel-maths"; return subject==="alevel-maths" ? topic : subject + "|" + topic; }
 
+// ======================= SUBJECT COLOURS & TOPIC SYMBOLS =======================
+// Colours are dark enough for white text. Topic areas take theirs in order, so an area keeps its colour on every page.
+const AREA_COLOURS = ["#2456c7","#b3265e","#17784a","#b8420f","#7a2fa8","#0f7285","#8a5a00","#4a3bb5","#a61b1b"];
+const SUBJECT_LOOKS = {
+  further:{ c:"#4a3bb5", g:"Σ" }, combined:{ c:"#17784a", g:"2×" }, triple:{ c:"#b3265e", g:"3×" },
+  maths:{ c:"#2456c7", g:"√x" }, biology:{ c:"#17784a", g:"DNA" }, chemistry:{ c:"#b8420f", g:"H₂O" },
+  physics:{ c:"#7a2fa8", g:"E=mc²" }, computer:{ c:"#0f7285", g:"</>" }
+};
+function subjectFamily(sid){ return ["further","biology","chemistry","physics","computer","maths"].find(k=>sid.includes(k)) || "maths"; }
+function subjectLook(sid){ return SUBJECT_LOOKS[subjectFamily(sid)]; }
+function groupLook(g){ const k = g.toLowerCase(); return SUBJECT_LOOKS[["further","combined","triple","biology","chemistry","physics","computer"].find(x=>k.includes(x)) || "maths"]; }
+// Each topic gets a small symbol from its own subject, so it can be spotted before its name is read. The first match wins.
+const TOPIC_SYMBOLS = {
+  maths:[[/surd/,"√2"],[/order of op/,"( )"],[/place value/,"−3"],[/number types/,"π"],[/recurring/,"0.3…"],[/fractions, dec/,"½"],[/powers|indices/,"2ⁿ"],[/factors|number theory/,"2×3"],[/error interval|bounds/,"≤"],
+    [/rounding|^errors|numerical m|approximating|solving equations num/,"≈"],[/written calc/,"÷"],[/money/,"£"],[/using a calc/,"AC"],[/percent|interest/,"%"],[/expanding/,"(x+1)"],[/algebraic frac/,"x⁄2"],[/expressions/,"3x"],
+    [/formulae/,"v=u+at"],[/quadratic ineq|inequalit/,"x>2"],[/simultaneous/,"x, y"],[/proof|induction/,"∴"],[/exponential dist/,"e⁻ˣ"],[/growth|exponential|logar/,"eˣ"],[/hyperbolic/,"sinh"],[/polar/,"r, θ"],[/parametric/,"x(t)"],
+    [/roots of poly/,"αβ"],[/maclaurin/,"f″(0)"],[/differential eq|differentiation|gradients and/,"dy⁄dx"],[/multivar/,"∂x"],[/integration|calculus/,"∫"],[/volumes of rev/,"∫πy²"],[/pythag/,"a²+b²"],[/3d trig/,"3D"],[/trig|sine and/,"sin θ"],
+    [/number machines|functions/,"f(x)"],[/recurrence|iteration/,"xₙ₊₁"],[/sequences|series/,"Σ"],[/straight|parallel|gradient, mid/,"y=mx"],[/quadratic/,"x²"],[/conics/,"y²=4ax"],[/coordinate/,"(x, y)"],[/graphs and trans|^graphs of/,"y=f(x)"],
+    [/direct and/,"∝"],[/ratio/,"2:3"],[/proportion/,"∝"],[/kinematic|compound|rates/,"m⁄s"],[/dimension/,"MLT"],[/units/,"cm"],[/eigen/,"λ"],[/matri/,"M⁻¹"],[/transformation/,"↻"],[/argand|complex/,"a+bi"],
+    [/circle|arcs/,"πr²"],[/volume/,"cm³"],[/angles/,"60°"],[/area/,"cm²"],[/similar/,"≅"],[/construct/,"△"],[/bearings/,"045°"],[/vector/,"→"],
+    [/conditional/,"A|B"],[/venn/,"A∩B"],[/tree/,"P(A)"],[/generating/,"G(t)"],[/geometric/,"Geo(p)"],[/poisson/,"Po(λ)"],[/random var|discrete/,"E(X)"],[/distribution/,"N(μ,σ²)"],[/probab/,"⅙"],[/hypothesis/,"H₀"],[/chi/,"χ²"],[/central limit/,"x̄"],
+    [/type i/,"α, β"],[/confidence/,"95%"],[/non-param/,"±"],[/correl|bivariate|scatter/,"r"],[/average/,"mean"],[/sampl|inference/,"n"],[/two-way/,"⊞"],[/charts|histogram|cumulative|presentation/,"▂▅▇"],[/counting/,"n!"],[/simulation/,"rand"],
+    [/momentum|impulse/,"mv"],[/work, energy/,"½mv²"],[/elastic coll/,"e"],[/spring/,"kx"],[/moment|centres/,"F×d"],[/circular/,"rω²"],[/projectile/,"↗"],[/force/,"F=ma"],
+    [/route|travelling|network|^graphs/,"A–B"],[/critical/,"days"],[/linear prog/,"max"],[/linear eq/,"2x=6"],[/algorithm/,"if"],[/game/,"+1"],[/group/,"a∘b"],[/^algebra/,"ax²"],[/modelling/,"P=2x"],[/numerical/,"≈"]],
+  biology:[[/practical|microscopy/,"×400"],[/maths|statistics|data/,"x̄"],[/genome|genes and health/,"ATCG"],[/protein syn/,"mRNA"],[/gene tech|manipul|cloning|genetics and gene/,"PCR"],[/expression|cellular control|modern gen/,"on/off"],[/mutation|origins/,"A→G"],[/meiosis/,"n"],[/division|cells, vir/,"2n"],
+    [/chromo|dna|nucleo|nucleic/,"DNA"],[/inherit/,"Aa"],[/evolution|genetic div|species|classif/,"genus"],[/carbohy/,"C₆H₁₂O₆"],[/lipid/,"fat"],[/enzyme/,"E+S"],[/protein/,"–CO–NH–"],[/atp/,"ATP"],[/water/,"H₂O"],[/molecule|chemicals/,"C H O"],
+    [/membrane/,"in/out"],[/surface area/,"SA:V"],[/exchange/,"O₂"],[/digest/,"pH 2"],[/plants?$/,"xylem"],[/animals$|lifestyle|run for|transport/,"♥"],[/bioenerg|photosyn/,"6CO₂"],[/respiration/,"6O₂"],[/nutrient/,"N₂"],[/energy|ecosystem|ecolog|wild side|sustain/,"kJ"],[/biodiv/,"D"],
+    [/nerv|neuron|grey|stimuli/,"−70 mV"],[/response/,"37 °C"],[/homeo|hormon/,"37 °C"],[/muscle/,"actin"],[/excret/,"urea"],[/immun|infect|disease|pathog/,"IgG"],[/reprod/,"n+n"],[/popul/,"p+q=1"],[/cell/,"µm"],[/organisation/,"organ"],[/literacy/,"why?"]],
+  chemistry:[[/practical/,"25 cm³"],[/equilib.*(acid|base)|acid|ph and/,"pH"],[/equilib/,"⇌"],[/rate|kinetic/,"k"],[/free energy|thermodyn/,"ΔG"],[/energ|enthalp/,"ΔH"],[/redox|electrode/,"e⁻"],[/amount|quantit|formulae/,"mol"],[/bonding/,"Na⁺Cl⁻"],[/atomic|periodic t|elements of life|atoms/,"¹²C"],
+    [/periodicity|period 3/,"Na→Ar"],[/group 2/,"Mg"],[/group 7|from the sea/,"Cl₂"],[/transition|developing metals/,"Cu²⁺"],[/aqueous|inorganic/,"Fe³⁺"],[/fuel/,"C₈H₁₈"],[/hydrocarbon|alkane/,"C–C"],[/alkene/,"C=C"],[/alcohol/,"–OH"],[/analy|nmr|chromat|spectro/,"m⁄z"],[/isomer/,"R / S"],
+    [/aldehyde|carbonyl/,"C=O"],[/carboxylic/,"–COOH"],[/aromatic|colour/,"C₆H₆"],[/amine|nitrogen/,"–NH₂"],[/amino|polymers and life/,"DNA"],[/polymer/,"( )ₙ"],[/synth/,"A→B"],[/organic/,"CH₄"],[/ozone/,"O₃"],[/atmosphere/,"CO₂"],[/ocean|resources/,"H₂O"],[/medicine/,"C₉H₈O₄"],[/industry/,"NH₃"],[/chemical change/,"→"],[/literacy/,"why?"]],
+  physics:[[/practical|data analysis|measure/,"±1"],[/working as|foundation/,"SI"],[/astro|space, time|cosmo/,"★"],[/space/,"★"],[/magnet/,"N  S"],[/medical/,"X-ray"],[/nuclear|radiation/,"α β γ"],[/atomic/,"²³⁵U"],[/quantum|turning/,"hf"],[/capacit/,"µF"],[/gravit/,"g"],[/electric field|fields|charge and field/,"E"],[/electronic/,"0 1"],
+    [/electric|circuit|resistance/,"Ω"],[/charge/,"I=Q⁄t"],[/wave/,"λ"],[/oscill/,"2πf"],[/circular/,"rω²"],[/thermal|thermo|engineering/,"pV"],[/momentum/,"mv"],[/work, energy|^energy/,"½mv²"],[/material|mechanical/,"E=σ⁄ε"],[/motion|further mech/,"v=u+at"],[/force|mechanic/,"F=ma"],[/matter/,"ρ"],[/model/,"dN⁄dt"],[/literacy/,"why?"]],
+  computer:[[/boolean|logic/,"A∧B"],[/functional/,"map"],[/sql|database/,"SQL"],[/data rep|topic 2/,"1010"],[/data struct|data types/,"[ ]"],[/big data/,"TB"],[/security/,"••••"],[/network|communic|exchang/,"IP"],[/ethic|legal|impact|issues|consequences/,"law"],[/memory/,"RAM"],[/architecture|organisation|processor/,"CPU"],[/software/,"OS"],[/theory/,"{ }"],
+    [/robust/,"try:"],[/languages/,"IDE"],[/program/,"</>"],[/algorithm/,"if"],[/thinking|problem|systematic/,"1→2"],[/system|computers/,"CPU"]]
+};
+TOPIC_SYMBOLS.further = TOPIC_SYMBOLS.maths;
+function topicSymbol(topic, sid){
+  const name = topic.toLowerCase(), hit = TOPIC_SYMBOLS[subjectFamily(sid || currentSubject())].find(([re])=>re.test(name));
+  return hit ? hit[1] : topic.replace(/^[\d.\s]+/,"").slice(0,2);
+}
+function stampHtml(text){ const n = [...text].length; return `<span class="stamp${n>4 ? " s" : n>2 ? " m" : ""}" aria-hidden="true">${esc(text)}</span>`; }
+
 // ======================= HOME PAGE =======================
 const SITE_NAME = "kelvincard";
 function subjectSummary(sid){
@@ -1986,35 +2174,36 @@ function renderHome(){
   const attempts = loadAttempts();
   const lastA = attempts.reduce((b,a)=>(!b || (a.ts||0)>(b.ts||0)) ? a : b, null);
   const lastSid = lastA ? subjectOf(lastA) : null;
-  const cont = lastSid ? `<div class="card home-continue">
-      <div class="qlist-topic">Pick up where you left off</div>
-      <div class="home-continue-name">${esc(subjectInfo(lastSid).name)}</div>
-      <div class="sub" style="margin:2px 0 12px;">Last practised ${ago(lastA.ts)}</div>
-      <button class="btn-primary" data-open-subject="${lastSid}">Continue</button>
-    </div>` : `<div class="card home-continue">
-      <div class="home-continue-name">Where do you want to start?</div>
-      <div class="sub" style="margin:4px 0 0;">Pick a subject below. You'll earn a coin for every whole mark you score, to spend on colour themes in the shop.</div>
-    </div>`;
-  let homeLvl = null;
-  const groups = [...new Set(SUBJECTS.map(s=>s.group))].map(g=>{
-    const cards = SUBJECTS.filter(s=>s.group===g).map(s=>{
-      const sm = subjectSummary(s.id);
-      const detail = sm.count ? `${sm.count} question${sm.count===1?"":"s"} answered` : "Not started yet";
-      return `<button class="subject-card" data-open-subject="${s.id}">
-        <span class="subject-card-text"><span class="subject-card-name">${esc(s.name)}</span><span class="subject-card-detail">${detail}</span></span>
-        ${sm.count ? gradeBadge(sm.pct, true, s.id) : `<span class="subject-card-go" aria-hidden="true">›</span>`}
-      </button>`;
-    }).join("");
-    const subs = SUBJECTS.filter(s=>s.group===g);
-    const open = subs.some(s=>s.id===lastSid) || homeOpenGroups().includes(g);
-    const lvl = g.startsWith("GCSE") ? "GCSE" : g.startsWith("A-Level") ? "A-Level" : "Other";
-    const head = lvl!==homeLvl ? `<div class="home-level"><span>${lvl}</span></div>` : ""; homeLvl = lvl;
-    return head + `<details class="home-group" data-home-group="${esc(g)}" ${open?"open":""}><summary><span>${esc(g)}</span><span class="home-group-count">${subs.length} option${subs.length===1?"":"s"}</span></summary><div class="subject-grid">${cards}</div></details>`;
+  const nextStop = lastSid ? (loadRoadmaps()[lastSid]?.sessions||[]).find(s=>!s.done) : null;
+  const cont = lastSid ? `<section class="hero hue" style="--c:${subjectLook(lastSid).c}">
+      <div class="hero-text"><p>Carry on from ${ago(lastA.ts)}</p><h2>${esc(subjectInfo(lastSid).name)}</h2>${nextStop ? `<p>Next on your roadmap: ${esc(nextStop.kind==="learn" ? nextStop.topics.join(" + ") : nextStop.kind==="recap" ? "a recap" : "a practice paper")}</p>` : ""}</div>
+      <div class="hero-actions"><button class="hero-main" data-open-subject="${lastSid}">Continue</button><button data-open-subject="${lastSid}" data-open-tab="paperSetup">Make a paper</button><button data-open-subject="${lastSid}" data-open-tab="lessonSetup">Plan a lesson</button><button data-open-subject="${lastSid}" data-open-tab="roadmap">${nextStop ? "Open roadmap" : "Make a roadmap"}</button></div>
+    </section>` : `<section class="hero hue" style="--c:#2456c7">
+      <div class="hero-text"><h2>What are you revising today?</h2><p>Pick your subject and exam board below. You earn a coin for every whole mark you score.</p></div>
+    </section>`;
+  // Every subject is on the page as one button, so nothing has to be opened first.
+  const optionName = s=>{
+    const science = s.name.match(/(Biology|Chemistry|Physics) \(AQA (?:Trilogy|Triple), (\w+)\)/);
+    if(science) return `${science[1]} <small>${science[2]}</small>`;
+    const [, letter, board] = s.name.match(/ ?([AB])? \((.+)\)$/) || [];
+    return esc(board ? board + (letter ? " " + letter : "") : s.name);
+  };
+  const option = s=>{
+    const sm = subjectSummary(s.id), g = sm.count ? gradeForPct(sm.pct, s.id) : null;
+    return `<button class="book-option hue" style="--c:${subjectLook(s.id).c}" data-open-subject="${s.id}" aria-label="${esc(s.name)}"><span>${optionName(s)}</span>${g ? `<b class="book-grade" style="background:${g.color}26;" title="${sm.pct}% from ${sm.count} answered">${g.grade}</b>` : `<i aria-hidden="true">›</i>`}</button>`;
+  };
+  // Phones show one level at a time, so the page stays short.
+  state.homeLevel ??= lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
+  const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level"].map(level=>{
+    const books = [...new Set(SUBJECTS.filter(s=>s.group.startsWith(level)).map(s=>s.group))];
+    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2><div class="books">${books.map(g=>{
+      const look = groupLook(g), subs = SUBJECTS.filter(s=>s.group===g);
+      return `<article class="book hue${/Science \(/.test(g) ? " book-sci" : ""}" style="--c:${look.c}"><header>${stampHtml(look.g)}<h3>${esc(g.replace(/^(GCSE|A-Level) /,"").replace(" (AQA)"," AQA"))}</h3></header><div class="book-options">${subs.map(option).join("")}</div></article>`;
+    }).join("")}</div></section>`;
   }).join("");
   return `
-    <div class="subject-bar"><div class="home-hello">${name ? `Hi, ${esc(name)}` : "Welcome"}</div>${coinPillHtml()}</div>
-    <div class="toprow"><h1>Your revision</h1>
-      <div class="toprow-links">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div></div>
+    <div class="page-head"><h1>${name ? `Hi, ${esc(name)}` : "Your revision"}</h1>
+      <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}${coinPillHtml()}</div></div>
     ${cont}
     ${groups}
     <h3 class="about-head">About</h3>
@@ -2024,13 +2213,10 @@ function renderHome(){
     ${sponsorHtml()}
     ${supportLineHtml()}`;
 }
-function homeOpenGroups(){ try{ return JSON.parse(localStorage.getItem("home_open_groups_v1")||"[]")||[]; }catch(e){ return []; } }
 function attachHomeHandlers(){
-  document.querySelectorAll("details[data-home-group]").forEach(d=>{ d.addEventListener("toggle", ()=>{
-    let o = homeOpenGroups().filter(x=>x!==d.dataset.homeGroup); if(d.open) o.push(d.dataset.homeGroup);
-    try{ localStorage.setItem("home_open_groups_v1", JSON.stringify(o)); }catch(e){}
-  }); });
-  document.querySelectorAll("[data-open-subject]").forEach(b=>{ b.onclick = ()=>{ switchSubject(b.dataset.openSubject); window.scrollTo(0,0); }; });
+  document.querySelectorAll("[data-home-level]").forEach(b=>{ b.onclick = ()=>{ state.homeLevel = b.dataset.homeLevel; render(); }; });
+  document.querySelectorAll("[data-open-subject]").forEach(b=>{ b.onclick = ()=>{ switchSubject(b.dataset.openSubject); if(b.dataset.openTab) openSubjectTab(b.dataset.openTab); window.scrollTo(0,0); }; });
+  document.querySelectorAll("[data-subj-tab]").forEach(b=>{ b.onclick = ()=>{ openSubjectTab(b.dataset.subjTab); window.scrollTo(0,0); }; });
   const hb = document.getElementById("homeBtn");
   if(hb) hb.onclick = ()=>{ state.screen = "home"; state.editForm = null; document.title = SITE_NAME; render(); window.scrollTo(0,0); };
 }
@@ -3180,7 +3366,6 @@ function questionFamily(q){
   if(/^gcse-(?:cb|cc|cp|bio|chem|phys)-aqa-.*-[mn]\d+(?:-f)?$/.test(q.id)) return "d:" + q.id;
   return q.inspiredBy ? "i:" + q.inspiredBy : "d:" + String(q.id).replace(/[a-z]$/,"");
 }
-
 // The wording with the numbers taken out, so "Simplify √12" and "Simplify √18" count as the same question.
 function questionShape(q){ return "s:" + String(q.prompt).toLowerCase().replace(/\d+(?:[.,]\d+)*/g,"#").replace(/[\s+\-−–$]/g,""); }
 
@@ -3215,40 +3400,31 @@ function renderPaperSetup(){
     const picked = state.selected.filter(n=>topics.some(t=>t.topic===n));
     paper.topics = picked.length ? picked : topics.map(t=>t.topic);
   }
-  const folders = {};
-  topics.forEach(t=>{ (folders[t.category] = folders[t.category] || []).push(t); });
   // A paper uses at most one version of each original question, so count the best mark total per original.
   const families = groupPaperFamilies(paperPool(eligible));
   const avail = [...families.values()].reduce((n, variants)=>n + Math.max(...variants.keys()), 0);
-  const chk = t=>{
+  if(!topics.length) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subj.name)} questions yet.</div>`;
+  const row = t=>{
     const pool = t.questions.filter(eligible);
-    return `<label class="chk paper-topic"><input type="checkbox" data-paper-topic="${esc(t.topic)}" ${paper.topics.includes(t.topic)?"checked":""}> <span>${esc(t.topic)} <span class="paper-count">${pool.length} q · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks</span></span></label>`;
+    return topicTileHtml(t, "data-paper-topic", paper.topics.includes(t.topic), false, `${pool.length} question${pool.length===1?"":"s"} · ${pool.reduce((n,q)=>n+(q.marks||1),0)} marks`);
   };
-  return `<div class="toprow"><h2>Generate a paper</h2><button class="link-btn" id="paperBackBtn">Back</button></div>
-    <div class="sub">Pick the topics, difficulty and total marks. The question paper and worked mark scheme can each be saved as a PDF.</div>
-    ${!topics.length ? `<div class="card">There aren't any ${esc(subj.name)} questions yet.</div>` : `
-    <div class="card paper-controls">
-      ${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat" style="margin-top:0;">Paper</label>
+  const main = topicPickerHtml(topics, { row, isOn:t=>paper.topics.includes(t.topic),
+    tools:`<button class="btn-ghost" id="paperAllBtn">Select all</button><button class="btn-ghost" id="paperNoneBtn">Clear</button>` });
+  const options = `${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat">Paper</label>
       <select id="paperCat" class="paper-select">${paperCategories().map(c=>`<option value="${esc(c)}" ${c===paperCategory()?"selected":""}>${esc(paperCategoryName(c))}</option>`).join("")}</select>` : ""}
-      <label class="field" for="paperMarks" ${!isGcseMaths() && paperCategories().length>1 ? "" : 'style="margin-top:0;"'}>Total marks</label>
+      <label class="field" for="paperMarks">Total marks</label>
       <div class="paper-chips">${[20,40,60,80,100].map(n=>`<button type="button" class="icon-btn${paper.marks===n?" accent":""}" data-paper-marks="${n}">${n}</button>`).join("")}</div>
-      <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}">
+      <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}" aria-label="Total marks">
       <fieldset class="paper-difficulty">
         <legend>Difficulty</legend>
         <div class="diff-row">
           ${bands.map(([key, label])=>`<label class="chk"><input type="checkbox" data-paper-difficulty="${key}" ${paper.difficulties.has(key)?"checked":""}> <span>${esc(label)}</span></label>`).join("")}
         </div>
       </fieldset>
-      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}
-    </div>
-    <div class="card">
-      <div class="q-card-head" style="margin-bottom:6px;"><h2 style="font-size:1rem;margin:0;">Topics</h2>
-        <div><button class="link-btn" id="paperAllBtn">Select all</button><button class="link-btn" id="paperNoneBtn">Clear</button></div></div>
-      ${Object.entries(folders).map(([f, ts])=>`<div class="paper-folder"><div class="qlist-topic"><strong>${esc(f)}</strong></div>${ts.map(chk).join("")}</div>`).join("")}
-    </div>
-    <div class="start-bar"><div class="start-note">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks available for one paper</div>
-    ${paper.error ? `<div class="auth-msg err">${esc(paper.error)}</div>` : ""}
-    <button class="btn-primary" id="paperGoBtn">Generate paper</button></div>`}`;
+      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}`;
+  return subjectHeadHtml() + workHtml(main, options, `<div class="side-count">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks</div>
+    ${paper.error ? `<div class="auth-msg err" role="alert">${esc(paper.error)}</div>` : ""}
+    <button class="btn-primary" id="paperGoBtn">Generate paper</button>`);
 }
 function paperPool(eligible = paperQuestionFilter()){
   const chosen = new Set(paper.topics||[]);
@@ -3436,7 +3612,6 @@ function printPaper(){
 }
 function attachPaperHandlers(){
   if(state.screen==="paperSetup"){
-    const back = document.getElementById("paperBackBtn"); if(back) back.onclick = ()=>{ state.screen = "select"; render(); };
     document.querySelectorAll("[data-paper-difficulty]").forEach(b=>{ b.onchange = ()=>{
       const key = b.dataset.paperDifficulty;
       if(b.checked) paper.difficulties.add(key);
@@ -3484,10 +3659,6 @@ function attachPaperHandlers(){
   const pc = document.getElementById("paperCat");
   if(pc) pc.onchange = ()=>{ paper.category = pc.value; try{ localStorage.setItem("paperCategory", pc.value); }catch(e){} paper.topics = null; paper.error = ""; render(); };
   document.querySelectorAll("[data-extra-pages]").forEach(b=>{ b.onchange = ()=>{ setExtraPages(b.checked); render(); }; });
-  const openLessonBtn = document.getElementById("openLessonBtn");
-  if(openLessonBtn) openLessonBtn.onclick = ()=>{ syncSelectionFromDOM(); openLesson(); state.screen = "lessonSetup"; render(); window.scrollTo(0,0); };
-  const open = document.getElementById("openPaperBtn");
-  if(open) open.onclick = ()=>{ paper.topics = null; paper.difficulties = null; paper.error = ""; state.screen = "paperSetup"; render(); window.scrollTo(0,0); };
 }
 
 // ======================= LESSON PLANNER =======================
@@ -3577,22 +3748,19 @@ function buildLesson(){
 function renderLessonSetup(){
   if(lesson.subject!==currentSubject()) openLesson();
   const topics = getAllTopics().filter(t=>t.questions.length>0), n = lesson.topics.length;
-  const cats = [...new Set(topics.map(t=>t.category||"General"))];
-  const row = t=>{ const on = lesson.topics.includes(t.topic);
-    return `<label class="chk paper-topic"><input type="checkbox" data-lesson-topic="${esc(t.topic)}" ${on?"checked":""} ${!on && n>=LESSON.maxTopics ? "disabled" : ""}> <span>${esc(t.topic)} <span class="paper-count">${t.questions.length} questions</span></span></label>`; };
-  return `<div class="toprow"><h2>Plan a 1-hour lesson</h2><button class="link-btn" id="lessonBackBtn">Back</button></div>
-    <div class="sub">Pick 2 or 3 topics. You get 5 random starter questions, then each topic from easier to harder, then a short review. Save a student sheet and a tutor copy as PDFs.</div>
-    <div class="card">
-      <label class="field" style="margin-top:0;">Starter questions from</label>
+  if(!topics.length) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} questions yet.</div>`;
+  const main = topicPickerHtml(topics, { isOn:t=>lesson.topics.includes(t.topic),
+    tools: n ? `<button class="btn-ghost" id="lessonClearBtn">Clear</button>` : "",
+    row:t=>{ const on = lesson.topics.includes(t.topic); return topicTileHtml(t, "data-lesson-topic", on, !on && n>=LESSON.maxTopics, `${t.questions.length} questions`); } });
+  const options = `<label class="field">Starter questions from</label>
       <div class="seg" role="group" aria-label="Starter questions from">${[["other","Other topics"],["same","These topics"]].map(([v,l])=>`<button type="button" data-lesson-starter="${v}" class="${lesson.starter===v?"on":""}" aria-pressed="${lesson.starter===v}">${l}</button>`).join("")}</div>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
-    </div>
-    ${cats.map(c=>{ const ts = topics.filter(t=>(t.category||"General")===c), k = ts.filter(t=>lesson.topics.includes(t.topic)).length; return folderHtml("lesson", c, k ? `${k} picked` : `${ts.length} topic${ts.length===1?"":"s"}`, ts.map(row).join(""), cats.length===1); }).join("")}
-    <div class="start-bar">
-      ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
-      <div class="start-note" aria-live="polite">${n ? `<strong>${lesson.topics.map(esc).join(" · ")}</strong>${n<2 ? ": pick 1 or 2 more" : ""}` : "Pick 2 or 3 topics"}</div>
-      <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan lesson</button>
-    </div>`;
+      <label class="field">What's in the hour</label>
+      <ul class="plan-list"><li><b>Starter</b><span>5 random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
+  const status = n===0 ? "Pick 2 or 3 topics" : n===1 ? "1 topic picked. Pick 1 or 2 more" : `${n} topics picked${n===LESSON.maxTopics ? "" : ". You can add 1 more"}`;
+  return subjectHeadHtml() + workHtml(main, options, `<div class="side-count" aria-live="polite">${status}</div>
+    ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
+    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan 1-hour lesson</button>`);
 }
 function lessonHeaderHtml(doc, kind){
   const rows = [...doc.lesson.plan.map((s,i)=>[`${s.from}–${s.to}`, i ? `Topic ${i}: ${s.title}` : "Starter: 5 quick questions", s.count===1 ? `Q${s.start+1}` : `Q${s.start+1}–${s.start+s.count}`, s.marks]),
@@ -3625,13 +3793,229 @@ function attachLessonHandlers(){
     document.querySelector(`[data-lesson-topic="${CSS.escape(n)}"]`)?.focus({preventScroll:true});
   }; });
   document.querySelectorAll("[data-lesson-starter]").forEach(b=>{ b.onclick = ()=>{ lesson.starter = b.dataset.lessonStarter; render(); }; });
-  const back = document.getElementById("lessonBackBtn"); if(back) back.onclick = ()=>{ state.screen = "select"; render(); window.scrollTo(0,0); };
+  const clear = document.getElementById("lessonClearBtn"); if(clear) clear.onclick = ()=>{ lesson.topics = []; lesson.error = ""; render(); };
   const go = document.getElementById("lessonGoBtn");
   if(go) go.onclick = ()=>{
     const r = buildLesson();
     if(r.error){ lesson.error = r.error; render(); return; }
     lesson.error = ""; paper.doc = r; paper.view = "paper"; state.screen = "paperView"; render(); window.scrollTo(0,0);
   };
+}
+
+// ======================= ROADMAP PLANNER =======================
+// A roadmap spreads topics over weeks of sessions: first looks, second goes with harder questions, recaps and papers.
+// One roadmap per subject, saved with the rest of the student's progress: { subject: { t, start, sessions, ... } }.
+const ROADMAP_KEY = "alevel_maths_roadmaps_v1";
+const ROAD_WEEKS = [1,2,4,6,8,12], ROAD_PER_WEEK = [2,3,4,5,6], ROAD_MINUTES = [20,30,45,60];
+const ROAD_PRESETS = [
+  { id:"rescue", name:"One-week rescue", text:"Exam nearly here. Covers the topics most worth fixing, then a practice paper.", weeks:1, perWeek:6, minutes:30, perSession:2 },
+  { id:"sprint", name:"Two-week sprint", text:"A session most days, with recaps so early topics don't fade.", weeks:2, perWeek:5, minutes:45, perSession:2 },
+  { id:"weak", name:"Fix my weak spots", text:"Only topics where your stats are below your target grade.", weeks:3, perWeek:4, minutes:30, weakOnly:true },
+  { id:"steady", name:"Six-week steady", text:"Three sessions a week that fit around school.", weeks:6, perWeek:3, minutes:45, perSession:2 },
+  { id:"top", name:"Aim for the top", text:"More time on the hardest questions, set for the highest grade.", weeks:8, perWeek:4, minutes:60, perSession:3, top:true },
+  { id:"full", name:"Whole course", text:"Twelve weeks through every topic, then back over them with harder questions.", weeks:12, perWeek:4, minutes:45, perSession:3 }
+];
+let road = null;          // the survey being filled in: { subject, step, weeks, perWeek, minutes, target, topics }
+
+function loadRoadmaps(){ return loadJSON(ROADMAP_KEY, {}) || {}; }
+function currentRoadmap(){ const r = loadRoadmaps()[currentSubject()]; return r && Array.isArray(r.sessions) && r.sessions.length ? r : null; }
+function saveRoadmap(r, sid = currentSubject()){ saveJSON(ROADMAP_KEY, mergeRoadmaps({ ...loadRoadmaps(), [sid]:{ ...r, t:Date.now() } }, {})); }
+function mergeRoadmaps(a, b){      // the newer copy of each subject's roadmap wins; sorted so equal data always compares equal
+  a = a || {}; b = b || {}; const out = {};
+  [...new Set([...Object.keys(a), ...Object.keys(b)])].sort().forEach(k=>{ out[k] = !a[k] || (b[k] && (b[k].t||0)>(a[k].t||0)) ? b[k] : a[k]; });
+  return out;
+}
+function targetGrades(){ return (GRADE_SCALES[subjectInfo().grades] || GRADE_BOUNDARIES).filter(g=>g.grade!=="U"); }
+function plural(n, word){ return `${n} ${word}${n===1?"":"s"}`; }
+
+// Every topic, most useful first: below the target grade (weakest first), then untried (taking areas in turn), then secure.
+function recommendTopics(target){
+  const goal = targetGrades().find(g=>g.grade===target) || targetGrades()[0], stats = statsForRange(null);
+  const all = getAllTopics().filter(t=>t.questions.length).map(t=>{
+    const s = stats[topicKey(t.subject, t.topic)], pct = pctFor(s), area = t.category || "General";
+    if(pct===null) return { name:t.topic, area, kind:"untried", why:"Not tried yet" };
+    const from = `${pct}% from ${plural(s.seen, "question")}`;
+    return pct<goal.min ? { name:t.topic, area, pct, kind:"weak", why:`${from}, below ${goal.grade}` } : { name:t.topic, area, pct, kind:"secure", why:`${from}, on target` };
+  });
+  const byPct = (a, b)=>a.pct-b.pct, lanes = {};
+  all.filter(t=>t.kind==="untried").forEach(t=>{ (lanes[t.area] = lanes[t.area] || []).push(t); });
+  const untried = [];
+  while(Object.values(lanes).some(l=>l.length)) Object.values(lanes).forEach(l=>{ if(l.length) untried.push(l.shift()); });
+  return [...all.filter(t=>t.kind==="weak").sort(byPct), ...untried, ...all.filter(t=>t.kind==="secure").sort(byPct)];
+}
+function roadSlots(d){
+  const total = d.weeks*d.perWeek, papers = total>=4 ? Math.max(1, Math.round(total*.15)) : 0, recaps = Math.floor((total-papers)/5);
+  return { total, papers, recaps, learn:total-papers-recaps };
+}
+function suggestedTopics(d, perSession = 2){
+  return recommendTopics(d.target).filter(t=>t.kind!=="secure").slice(0, roadSlots(d).learn*perSession).map(t=>t.name);
+}
+// Which question sizes suit this go at a topic, for this target grade.
+function roadLevels(target, pass, passes){
+  const grades = targetGrades(), rank = Math.max(0, grades.findIndex(g=>g.grade===target))/Math.max(1, grades.length-1);   // 0 is the top grade
+  if(rank>.7) return ["easy","medium"];
+  if(pass>0) return ["medium","hard"];
+  return passes===1 && rank<=.35 ? ["easy","medium","hard"] : ["easy","medium"];
+}
+function planRoadmap(d){
+  const slots = roadSlots(d), order = recommendTopics(d.target).map(t=>t.name).filter(n=>d.topics.includes(n));
+  const used = order.slice(0, slots.learn*3), learn = [];
+  if(used.length>=slots.learn){            // share the topics out evenly, 1 to 3 in a session
+    for(let i=0, at=0; i<slots.learn; i++){ const size = Math.ceil((used.length-at)/(slots.learn-i)); learn.push({ kind:"learn", pass:0, topics:used.slice(at, at+size) }); at += size; }
+  } else for(let i=0; i<slots.learn; i++) learn.push({ kind:"learn", pass:Math.floor(i/used.length), topics:[used[i%used.length]] });
+  const passes = learn[learn.length-1].pass + 1;
+  learn.forEach(s=>{ s.levels = roadLevels(d.target, s.pass, passes); });
+  const list = [], gap = learn.length/(slots.recaps+1);
+  let made = 0, since = [];
+  learn.forEach((s, i)=>{
+    list.push(s); since.push(...s.topics);
+    if(made<slots.recaps && i+1>=Math.round(gap*(made+1))){ list.push({ kind:"recap", topics:[...new Set(since)].slice(-5), levels:roadLevels(d.target, 0, 1) }); since = []; made++; }
+  });
+  for(let i=0; i<slots.papers; i++) list.splice(Math.round((list.length-i)*(.5+.5*(i+1)/slots.papers))+i, 0, { kind:"paper" });
+  list.forEach((s, i)=>{ if(s.kind==="paper") s.topics = [...new Set(list.slice(0, i).flatMap(x=>x.kind==="learn" ? x.topics : []))]; });
+  return { name:d.name || "My roadmap", weeks:d.weeks, perWeek:d.perWeek, minutes:d.minutes, target:d.target, topics:order, left:order.slice(used.length), start:dayStart(Date.now()),
+    sessions:list.map((s, i)=>({ ...s, week:Math.floor(i/d.perWeek), done:false })) };
+}
+function dayStart(ts){ const d = new Date(ts); d.setHours(0,0,0,0); return d.getTime(); }
+function weekStart(r, w){ const d = new Date(r.start); d.setDate(d.getDate()+7*w); return d; }
+function weekDates(r, w){ const f = d=>d.toLocaleDateString("en-GB", { day:"numeric", month:"short" }), end = weekStart(r, w+1); end.setDate(end.getDate()-1); return `${f(weekStart(r, w))} to ${f(end)}`; }
+function weekNow(r){ return Math.max(0, Math.floor(Math.round((dayStart(Date.now())-r.start)/DAY_MS)/7)); }
+
+function newRoadDraft(){ const g = targetGrades(); return { subject:currentSubject(), step:0, weeks:6, perWeek:3, minutes:45, target:g[Math.min(2, Math.floor(g.length/2))].grade, topics:null, date:"" }; }
+function openRoad(){ road = newRoadDraft(); }
+function usePreset(id){
+  const p = ROAD_PRESETS.find(x=>x.id===id), d = { ...newRoadDraft(), ...p };
+  if(p.top) d.target = targetGrades()[0].grade;
+  d.topics = p.weakOnly ? recommendTopics(d.target).filter(t=>t.kind==="weak").map(t=>t.name) : suggestedTopics(d, p.perSession);
+  if(!d.topics.length) d.topics = recommendTopics(d.target).slice(0, roadSlots(d).learn).map(t=>t.name);     // everything is already on target
+  saveRoadmap(planRoadmap(d)); openRoad();
+}
+
+function segHtml(label, attr, options, value){
+  return `<div class="seg" role="group" aria-label="${esc(label)}">${options.map(([v, l])=>`<button type="button" ${attr}="${esc(v)}" class="${String(v)===String(value)?"on":""}" aria-pressed="${String(v)===String(value)}">${esc(l)}</button>`).join("")}</div>`;
+}
+function areaColours(){ const cats = [...new Set(getAllTopics().map(t=>t.category||"General"))]; return Object.fromEntries(getAllTopics().map(t=>[t.topic, AREA_COLOURS[cats.indexOf(t.category||"General") % AREA_COLOURS.length]])); }
+
+function renderRoadmap(){
+  if(!road || road.subject!==currentSubject()) openRoad();
+  if(!getAllTopics().some(t=>t.questions.length)) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} questions yet.</div>`;
+  const saved = currentRoadmap();
+  return subjectHeadHtml() + (road.step ? roadSurveyHtml() : saved ? roadPlanHtml(saved) : roadStartHtml());
+}
+function roadStartHtml(){
+  const weak = recommendTopics(road.target).filter(t=>t.kind==="weak").length;
+  return `<section class="road-own"><div><h2>Build your own roadmap</h2><p>Three quick questions: your time, your target grade and your topics. We'll suggest topics from your stats.</p></div><button class="btn-primary" id="roadStartBtn">Start the survey</button></section>
+    <h2 class="shelf-name">Ready-made roadmaps</h2>
+    <div class="road-presets">${ROAD_PRESETS.map((p, i)=>{
+      const off = p.weakOnly && !weak;
+      return `<button class="road-preset hue" style="--c:${AREA_COLOURS[i]}" data-road-preset="${p.id}" ${off?"disabled":""}><span class="road-weeks"><b>${p.weeks}</b> week${p.weeks===1?"":"s"}</span>
+        <span class="road-preset-text"><strong>${p.name}</strong><span>${off ? "Answer some questions first, so there are stats to work from." : p.text}</span><small>${p.perWeek} sessions a week, ${p.minutes} minutes each</small></span></button>`; }).join("")}</div>`;
+}
+function roadSurveyHtml(){
+  const d = road, slots = roadSlots(d), hours = Math.round(slots.total*d.minutes/6)/10;
+  const head = `<div class="road-steps" role="img" aria-label="Question ${d.step} of 3">${[1,2,3].map(i=>`<i class="${i<=d.step?"on":""}"></i>`).join("")}</div>`;
+  const nav = next=>`<div class="road-nav"><button class="btn-ghost" id="roadBackBtn">Back</button>${next}</div>`;
+  if(d.step===1) return `<section class="card road-q">${head}<h2>How much time do you have?</h2>
+      <label class="field">Weeks until your exam</label>${segHtml("Weeks", "data-road-weeks", ROAD_WEEKS.map(n=>[n, n]), d.date ? "" : d.weeks)}
+      <label class="field" for="roadDate">Or pick the exam date</label><input type="date" id="roadDate" value="${esc(d.date)}" min="${new Date(Date.now()+DAY_MS).toLocaleDateString("en-CA")}">
+      <label class="field">Sessions a week</label>${segHtml("Sessions a week", "data-road-perweek", ROAD_PER_WEEK.map(n=>[n, n]), d.perWeek)}
+      <label class="field">Minutes in a session</label>${segHtml("Minutes in a session", "data-road-minutes", ROAD_MINUTES.map(n=>[n, n]), d.minutes)}
+      <p class="road-sum">That's ${plural(slots.total, "session")} over ${plural(d.weeks, "week")}, about ${plural(hours, "hour")} in all.</p>
+      ${nav(`<button class="btn-primary" id="roadNextBtn">Next: target grade</button>`)}</section>`;
+  if(d.step===2){
+    const sm = subjectSummary(currentSubject()), now = sm.count ? gradeForPct(sm.pct) : null;
+    return `<section class="card road-q">${head}<h2>What grade are you aiming for?</h2>
+      ${segHtml("Target grade", "data-road-target", targetGrades().map(g=>[g.grade, g.grade]), d.target)}
+      <p class="road-sum">${now ? `Your answers so far work out at about grade <b>${now.grade}</b> (${sm.pct}% from ${plural(sm.count, "question")}).` : "You haven't answered any questions in this subject yet, so there's no estimate of your grade to compare."} A higher target gives you more of the harder questions.</p>
+      ${nav(`<button class="btn-primary" id="roadNextBtn">Next: topics</button>`)}</section>`;
+  }
+  const rec = recommendTopics(d.target), info = Object.fromEntries(rec.map(t=>[t.name, t]));
+  if(!d.topics) d.topics = suggestedTopics(d);
+  const weak = rec.filter(t=>t.kind==="weak"), untried = rec.filter(t=>t.kind==="untried"), colours = areaColours(), n = d.topics.length;
+  const chip = t=>`<label class="road-chip hue" style="--c:${colours[t.name]}"><input type="checkbox" data-road-topic="${esc(t.name)}" ${d.topics.includes(t.name)?"checked":""}><span>${esc(t.name)}<small>${t.why}</small></span></label>`;
+  const group = (title, list, max)=>list.length ? `<h3>${title}</h3><div class="road-chips">${list.slice(0, max).map(chip).join("")}</div>` : "";
+  const topics = getAllTopics().filter(t=>t.questions.length);
+  const main = `<section class="card road-rec">${head}<h2>Which topics should it cover?</h2>
+      <p>${weak.length ? `From your stats, ${weak.length===1 ? "this topic is" : "these topics are"} below grade ${esc(d.target)}, so we've put ${weak.length===1 ? "it" : "them"} first.` : untried.length===rec.length ? "You haven't answered anything here yet, so we've picked a mix from every area. Once you have, we'll recommend from your stats." : "Everything you've tried is on target, so we've picked topics you haven't tried."}</p>
+      ${group("Below your target", weak, 8)}${group("Not tried yet", untried, weak.length ? 4 : 8)}
+      <button class="btn-ghost" id="roadPicksBtn">Use our suggestions</button></section>
+    <h2 class="shelf-name">All topics</h2>
+    ${topicPickerHtml(topics, { isOn:t=>d.topics.includes(t.topic), tools:`<button class="btn-ghost" id="roadAllBtn">${n===topics.length ? "Clear all" : "Select all"}</button>`,
+      row:t=>topicTileHtml(t, "data-road-topic", d.topics.includes(t.topic), false, info[t.topic].why) })}`;
+  const spare = n - slots.learn*3;
+  return workHtml(main, `<ul class="plan-list"><li><b>Time</b><span>${plural(d.weeks, "week")}, ${plural(d.perWeek, "session")} a week, ${d.minutes} minutes each</span></li><li><b>Target</b><span>Grade ${esc(d.target)}</span></li><li><b>Sessions</b><span>${slots.learn} on topics${slots.recaps ? `, ${plural(slots.recaps, "recap")}` : ""}${slots.papers ? `, ${plural(slots.papers, "practice paper")}` : ""}</span></li></ul>`,
+    `<div class="side-count" aria-live="polite">${n ? `${plural(n, "topic")} picked` : "Pick at least one topic"}${spare>0 ? `. That's ${spare} more than your time allows, so the most secure ones will be left out.` : ""}</div>
+     <div class="road-nav"><button class="btn-ghost" id="roadBackBtn">Back</button><button class="btn-primary" id="roadMakeBtn" ${n?"":"disabled"}>Make my roadmap</button></div>`, "Your answers");
+}
+const ROAD_KIND = { learn:s=>s.pass ? "Second go, harder questions" : "Learn and practise", recap:()=>"Recap of recent topics", paper:()=>"Practice paper" };
+function roadPlanHtml(r){
+  const done = r.sessions.filter(s=>s.done).length, next = r.sessions.findIndex(s=>!s.done), now = weekNow(r), colours = areaColours();
+  const title = s=>s.kind==="paper" ? "Practice paper" : s.kind==="recap" ? "Recap" : s.topics.join(" + ");
+  const detail = s=>s.kind==="learn" ? ROAD_KIND.learn(s) : s.kind==="recap" ? s.topics.join(" + ") : `About ${r.minutes} marks on what you've covered so far`;
+  const weeks = [...new Set(r.sessions.map(s=>s.week))], openWeek = next>=0 ? r.sessions[next].week : -1, late = next>=0 && openWeek<now;
+  const row = (s, i)=>`<li class="road-stop hue${s.done ? " done" : ""}${i===next ? " next" : ""}" style="--c:${s.kind==="learn" ? colours[s.topics[0]] || "#2456c7" : s.kind==="recap" ? "#0f7285" : "#8a5a00"}">
+      <input type="checkbox" data-road-done="${i}" ${s.done?"checked":""} aria-label="Session ${i+1} done: ${esc(title(s))}">
+      ${stampHtml(s.kind==="learn" ? topicSymbol(s.topics[0]) : s.kind==="recap" ? "↻" : "A4")}
+      <div class="tile-text"><span class="topic-name">${esc(title(s))}</span><span class="mastery">${esc(detail(s))}</span></div>
+      <button class="browse-btn" data-road-go="${i}" aria-label="${s.done ? "Repeat" : "Start"} session ${i+1}: ${esc(title(s))}">${s.done ? "Repeat" : "Start"}</button></li>`;
+  return `<section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c}">
+      <div class="hero-text"><p>${esc(r.name)}, aiming for grade ${esc(r.target)}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
+        <div class="road-bar" role="img" aria-label="${done} of ${r.sessions.length} sessions done"><i style="width:${100*done/r.sessions.length}%"></i></div><p>${done} of ${plural(r.sessions.length, "session")} done</p></div>
+      <div class="hero-actions">${next<0 ? "" : `<button class="hero-main" data-road-go="${next}">Start, ${r.minutes} minutes</button>`}<button id="roadNewBtn">New roadmap</button></div></section>
+    ${late ? `<div class="road-note"><span>You're a little behind the dates. That's fine: carry on from the next session, or move the dates.</span><button class="btn-ghost" id="roadShiftBtn">Move dates to today</button></div>` : ""}
+    ${r.left && r.left.length ? `<div class="road-note"><span>There wasn't time for ${plural(r.left.length, "topic")}: ${esc(r.left.join("; "))}.</span></div>` : ""}
+    ${weeks.map(w=>{ const list = r.sessions.map((s, i)=>[s, i]).filter(([s])=>s.week===w), k = list.filter(([s])=>s.done).length, open = state.roadOpen?.[w] ?? (w===openWeek || w===now);
+      return `<details class="road-week" data-road-week="${w}" ${open?"open":""}><summary><h3>Week ${w+1}</h3><span>${weekDates(r, w)}</span>${w===now ? `<em>This week</em>` : ""}<b>${k===list.length ? "Done" : `${k} of ${list.length}`}</b></summary><ol>${list.map(([s, i])=>row(s, i)).join("")}</ol></details>`; }).join("")}`;
+}
+function startRoadSession(i){
+  const r = currentRoadmap(), s = r && r.sessions[i]; if(!s) return;
+  const names = s.topics.filter(n=>getAllTopics().some(t=>t.topic===n && t.questions.length));
+  if(s.kind==="paper"){ openSubjectTab("paperSetup"); if(names.length) paper.topics = names; paper.marks = Math.max(20, r.minutes); render(); window.scrollTo(0,0); return; }
+  // Borrow the practice page's settings to build the queue, then put the student's own choices back.
+  const keep = ["selected","includeEasy","includeMedium","includeHard","targetMarks"].map(k=>[k, state[k]]);
+  Object.assign(state, { selected:names, includeEasy:s.levels.includes("easy"), includeMedium:s.levels.includes("medium"), includeHard:s.levels.includes("hard"), targetMarks:Math.round(r.minutes*.8) });
+  let queue = buildQueue(false);
+  if(!queue.length){ Object.assign(state, { includeEasy:true, includeMedium:true, includeHard:true }); queue = buildQueue(true); }
+  keep.forEach(([k, v])=>{ state[k] = v; });
+  if(!queue.length){ alert("There are no questions left for this session. Check that the paper type on the Practise page isn't leaving them out."); return; }
+  queue.sort((a, b)=>(a.marks||1)-(b.marks||1));
+  Object.assign(state, { queue, screen:"practice", lastAnswered:null, reviewing:null, practiceOrigin:"roadmap", roadSession:{ sid:currentSubject(), i, start:r.start }, session:{ possibleMarks:0, earnedPoints:0, answered:0 } });
+  nextQuestion(); render(); window.scrollTo(0,0);
+}
+function finishRoadSession(){
+  const at = state.roadSession, r = at && loadRoadmaps()[at.sid]; state.roadSession = null;
+  if(r && r.start===at.start && r.sessions[at.i]){ r.sessions[at.i].done = true; saveRoadmap(r, at.sid); }
+}
+function attachRoadmap(){
+  if(state.screen!=="roadmap") return;
+  const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; };
+  const each = (attr, fn)=>document.querySelectorAll(`[${attr}]`).forEach(el=>{ el.onclick = ()=>fn(el.getAttribute(attr)); });
+  const go = step=>{ const dir = step>road.step ? 40 : -40; road.step = step; render(); window.scrollTo(0,0);
+    animateIn(document.querySelector(".road-q,.road-rec,.road-own,.road-hero"), [{ opacity:0, transform:`translateX(${dir}px)` }, { opacity:1, transform:"none" }], 320); };
+  on("roadStartBtn", ()=>go(1)); on("roadNextBtn", ()=>go(road.step+1)); on("roadBackBtn", ()=>go(road.step-1));
+  const set = (k, v)=>{ road[k] = v; road.topics = null; render(); };          // new answers change what we suggest
+  each("data-road-weeks", v=>{ road.date = ""; set("weeks", +v); }); each("data-road-perweek", v=>set("perWeek", +v)); each("data-road-minutes", v=>set("minutes", +v)); each("data-road-target", v=>set("target", v));
+  const date = document.getElementById("roadDate");
+  if(date) date.onchange = ()=>{ const days = Math.round((new Date(date.value+"T00:00")-dayStart(Date.now()))/DAY_MS); if(!(days>0)) return; road.date = date.value; set("weeks", Math.min(30, Math.max(1, Math.ceil(days/7)))); };
+  document.querySelectorAll("[data-road-topic]").forEach(b=>{ b.onchange = ()=>{ const n = b.dataset.roadTopic;
+    road.topics = b.checked ? [...road.topics, n] : road.topics.filter(x=>x!==n); const inTile = !!b.closest(".topic-tile"); render();
+    document.querySelector(`${inTile ? ".topic-tile" : ".road-chip"} [data-road-topic="${CSS.escape(n)}"]`)?.focus({preventScroll:true}); }; });
+  on("roadPicksBtn", ()=>{ road.topics = suggestedTopics(road); render(); });
+  on("roadAllBtn", ()=>{ const all = getAllTopics().filter(t=>t.questions.length).map(t=>t.topic); road.topics = road.topics.length===all.length ? [] : all; render(); });
+  const finish = ()=>{ state.roadOpen = {}; render(); window.scrollTo(0,0);
+    document.querySelectorAll(".road-week[open] .road-stop").forEach((el, i)=>animateIn(el, [{ opacity:0, transform:"translateY(14px)" }, { opacity:1, transform:"none" }], 340, undefined, { delay:i*60, fill:"backwards" })); };
+  on("roadMakeBtn", ()=>{ saveRoadmap(planRoadmap(road)); openRoad(); finish(); });
+  each("data-road-preset", id=>{ usePreset(id); finish(); });
+  each("data-road-go", i=>startRoadSession(+i));
+  on("roadNewBtn", ()=>{ const r = currentRoadmap(); if(r.sessions.some(s=>s.done && !r.sessions.every(x=>x.done)) && !confirm("Start a new roadmap? This one and its ticks will be removed. Your answers and stats are kept.")) return;
+    saveRoadmap({ sessions:[] }); openRoad(); render(); window.scrollTo(0,0); });
+  on("roadShiftBtn", ()=>{ const r = currentRoadmap(), w = r.sessions.find(s=>!s.done).week; const d = new Date(dayStart(Date.now())); d.setDate(d.getDate()-7*w); r.start = d.getTime(); saveRoadmap(r); render(); });
+  document.querySelectorAll("[data-road-done]").forEach(b=>{ b.onchange = ()=>{ const r = currentRoadmap(), i = +b.dataset.roadDone, before = 100*r.sessions.filter(s=>s.done).length/r.sessions.length;
+    r.sessions[i].done = b.checked; saveRoadmap(r);
+    document.querySelectorAll("[data-road-week]").forEach(w=>{ (state.roadOpen ??= {})[w.dataset.roadWeek] = w.open; });
+    render();
+    const bar = document.querySelector(".road-bar i"); animateIn(bar, [{ width:before+"%" }, { width:bar.style.width }], 500);
+    const box = document.querySelector(`[data-road-done="${i}"]`); box?.focus({preventScroll:true}); if(b.checked) animateIn(box?.parentElement.querySelector(".stamp"), [{ transform:"scale(1)" }, { transform:"scale(1.25) rotate(-8deg)" }, { transform:"scale(1)" }], 340, "ease-out"); }; });
 }
 
 // ======================= SPONSOR & SUPPORT =======================
@@ -3657,7 +4041,7 @@ function supportLineHtml(){
 // ======================= LOADING SUBJECT FILES =======================
 function bankScreenBlocked(){
   const sid = currentSubject();
-  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup"].includes(state.screen) && !bankLoaded(sid)){
+  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap"].includes(state.screen) && !bankLoaded(sid)){
     if(!bankErrors[sid]) loadSubject(sid).then(render, render);
     return bankLoadingHtml(sid);
   }
@@ -4267,7 +4651,7 @@ function leavePractice(){
   const origin = state.practiceOrigin;
   state.session = null;
   state.practiceOrigin = null;
-  state.screen = origin==="browse" ? "browse" : origin==="decks" ? "decks" : "select";
+  state.screen = origin==="browse" ? "browse" : origin==="decks" ? "decks" : origin==="roadmap" ? "roadmap" : "select";
   render();
   if(origin==="browse" || origin==="decks") window.scrollTo(0,0);
 }
@@ -4388,13 +4772,19 @@ function render(){
   else if(state.screen === "paperSetup") html = renderPaperSetup();
   else if(state.screen === "paperView") html = renderPaperView();
   else if(state.screen === "lessonSetup") html = renderLessonSetup();
+  else if(state.screen === "roadmap") html = renderRoadmap();
   html += footerHtml();
   html += renderToast();
   clearTypesetMath(app);
   app.innerHTML = html;
   questionInk.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
+  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice"].includes(state.screen));
+  document.body.classList.toggle("practising", state.screen==="practice");
+  document.body.classList.toggle("has-sheet", !!app.querySelector(".work-side"));
   attachHandlers();
+  attachTopicPicker();
+  attachLessonHandlers();
   attachAdminHandlers();
   attachShopHandlers();
   attachHomeHandlers();
@@ -4403,17 +4793,56 @@ function render(){
   attachSafetyHandlers();
   attachShareDeckHandlers();
   attachPaperHandlers();
-  attachLessonHandlers();
-  attachFolders();
+  attachRoadmap();
+  attachAutoDecks();
   updateTabBar();
+  slideBubbles();
+  animatePractice();
   const retry = document.getElementById("bankRetryBtn");
   if(retry) retry.onclick = ()=>{ delete bankErrors[currentSubject()]; render(); };
   typesetMath();
 }
 
+// ======================= MOVEMENT =======================
+// Everything moves only in answer to a tap, and not at all for people who ask their device for less motion.
+function animateIn(el, frames, ms, easing = "cubic-bezier(.32,.72,0,1)", extra = {}){
+  if(!el || !el.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  el.animate(frames, { duration:ms, easing, ...extra });
+}
+// Pages are redrawn on every change, so remember where each toggle's bubble was and slide it from there.
+let bubbleSpots = {}, shownQuestion = null, shownHelp = 0;
+function slideBubbles(){
+  const now = {};
+  document.querySelectorAll(".seg,.auth-tabs,.subj-tabs,.tab-bar").forEach(group=>{
+    const on = group.querySelector(":scope > .on"); if(!on || !on.offsetWidth) return;
+    const key = group.getAttribute("aria-label") || group.firstElementChild.textContent;
+    if(group.scrollWidth>group.clientWidth) group.scrollLeft = on.offsetLeft - (group.clientWidth-on.offsetWidth)/2;      // keep the chosen tab in view
+    const a = group.getBoundingClientRect(), b = on.getBoundingClientRect(), from = bubbleSpots[key];      // measured inside its own toggle
+    const to = now[key] = { x:b.left-a.left+group.scrollLeft, y:b.top-a.top, w:b.width, h:b.height };
+    if(!from || (Math.abs(from.x-to.x)<1 && Math.abs(from.y-to.y)<1)) return;
+    animateIn(on, [{ left:from.x-to.x+"px", top:from.y-to.y+"px", width:from.w+"px", height:from.h+"px" }, { left:"0px", top:"0px", width:to.w+"px", height:to.h+"px" }],
+      420, "cubic-bezier(.3,1.35,.5,1)", { pseudoElement:"::before" });
+  });
+  bubbleSpots = now;
+}
+function animatePractice(){
+  const id = state.screen==="practice" && !state.reviewing && state.current ? state.current.id : null;
+  const help = id ? state.hintIndex + (state.solutionShown ? 100 : 0) : 0;
+  if(id && id!==shownQuestion) animateIn(document.querySelector(".prac-grid"), [{ opacity:0, transform:"translateX(36px)" }, { opacity:1, transform:"none" }], 320);
+  else if(id && help>shownHelp) animateIn([...document.querySelectorAll(state.solutionShown ? ".solbox" : ".hintbox")].pop(), [{ opacity:0, transform:"translateY(-10px)" }, { opacity:1, transform:"none" }], 280);
+  shownQuestion = id; shownHelp = help;
+}
+// A ticked topic's symbol gives a small bounce.
+document.addEventListener("change", e=>{
+  const box = e.target; if(!box.matches?.(".topic-tile input") || !box.checked) return;
+  const attr = ["data-topic","data-lesson-topic","data-paper-topic","data-road-topic"].find(a=>box.hasAttribute(a));
+  const live = document.querySelector(`[${attr}="${CSS.escape(box.getAttribute(attr))}"]`);   // the page may have been redrawn
+  animateIn(live?.closest(".topic-tile").querySelector(".stamp"), [{ transform:"scale(1)" }, { transform:"scale(1.22) rotate(-8deg)" }, { transform:"scale(.95)" }, { transform:"scale(1)" }], 360, "ease-out");
+});
+
 function switchSubject(id){
   try{ localStorage.setItem(SUBJECT_KEY, id); }catch(e){}
-  state.selected = []; state.browseTopic = null; state.editForm = null;
+  state.selected = []; state.browseTopic = null; state.editForm = null; state.topicCat = null; state.topicSearch = "";
   state.screen = "select";
   document.title = subjectInfo().name + " Practice";
   render();
@@ -4425,7 +4854,8 @@ function renderToast(){
 }
 
 // "Select all Pure / Stats / Mechanics" buttons, shown when a subject's topics are split into several folders.
-const CATEGORY_SHORT = { "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":"Mechanics",
+const CATEGORY_SHORT = { "Ratio, proportion and rates of change":"Ratio & proportion", "Geometry and measures":"Geometry",
+  "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":"Mechanics",
   "Biological molecules":"Molecules", "Cells":"Cells", "Organisms exchange substances with their environment":"Exchange",
   "Genetic information, variation and relationships between organisms":"Genetics & variation",
   "Energy transfers in and between organisms":"Energy", "Organisms respond to changes in their environments":"Responses",
@@ -4436,79 +4866,117 @@ function categorySelectLabel(cat, names){
   const all = names.every(n=>state.selected.includes(n));
   return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
 }
-function categorySelectButtons(topics){
-  const cats = [...new Set(topics.filter(t=>t.questions.length>0).map(t=>t.category||"General"))];
-  if(cats.length<2) return "";
-  return cats.map(cat=>`<button class="btn-ghost" data-select-cat="${esc(cat)}">${esc(categorySelectLabel(cat, categoryTopicNames(cat)))}</button>`).join("");
+// Every page for a subject has the same header and tabs, so any of them is one tap away.
+const SUBJECT_TABS = [["select","Practise"],["paperSetup","Paper"],["lessonSetup","Lesson"],["roadmap","Roadmap"],["stats","Stats"],["manage","My questions"]];
+const SUBJECT_TAB_ICONS = {
+  select:`<path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/>`,
+  paperSetup:`<path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/>`,
+  lessonSetup:`<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>`,
+  roadmap:`<path d="M6 20c9 0 3-8 12-8M6 20V9"/><circle cx="6" cy="6" r="3"/><path d="M18 12V4"/>`,
+  stats:`<path d="M5 20v-7M12 20V5M19 20v-10"/>`,
+  manage:`<path d="M12 5v14M5 12h14"/>`
+};
+function subjectHeadHtml(){
+  const s = subjectInfo(), look = subjectLook(s.id), topics = getAllTopics();
+  const total = topics.reduce((n,t)=>n + t.questions.length, 0), done = subjectSummary(s.id).count;
+  return `<header class="cover hue" style="--c:${look.c}">
+      <div class="cover-top"><button class="cover-home" id="homeBtn">‹ Home</button>${isAdmin ? `<button class="cover-home" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div>
+      <h1>${esc(s.name)}</h1>
+      <p>${topics.length} topics, ${total.toLocaleString("en-GB")} questions${done ? `, ${done.toLocaleString("en-GB")} answered` : ""}</p>
+      <span class="cover-mark" aria-hidden="true">${esc(look.g)}</span>
+      <nav class="subj-tabs" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" ${state.screen===k?'class="on" aria-current="page"':""}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SUBJECT_TAB_ICONS[k]}</svg>${l}</button>`).join("")}</nav>
+    </header>`;
 }
-// A folder of topics. Folders start closed so the page stays short, and remember being opened.
-function folderHtml(page, cat, note, rows, alwaysOpen){
-  const key = page + "|" + currentSubject() + "|" + cat;
-  return `<details class="folder" data-folder="${esc(key)}" ${alwaysOpen || state.openFolders?.has(key) ? "open" : ""}><summary><span>📁 ${esc(cat)}</span><span class="folder-n" data-folder-n="${esc(cat)}">${note}</span></summary><div class="folder-body">${rows}</div></details>`;
+function openSubjectTab(tab){
+  if(state.screen==="select") syncSelectionFromDOM();
+  if(tab==="paperSetup"){ paper.topics = null; paper.difficulties = null; paper.error = ""; }
+  if(tab==="lessonSetup") openLesson();
+  if(tab==="roadmap") openRoad();
+  if(tab==="manage"){ state.formHints = [""]; state.formDiagramImage = null; state.formDiagramRemoved = false; }
+  state.editForm = null; state.screen = tab;
+  render();
 }
-function attachFolders(){
-  document.querySelectorAll("[data-folder]").forEach(d=>d.addEventListener("toggle", ()=>{
-    state.openFolders ??= new Set();
-    if(d.open) state.openFolders.add(d.dataset.folder); else state.openFolders.delete(d.dataset.folder);
-  }));
+// Topics, one category at a time, with a search box. row(t) returns the inside of a topic's tile.
+function topicPickerHtml(topics, { row, isOn, tools = "", paneTools = ()=>"" }){
+  const cats = [...new Set(topics.map(t=>t.category||"General"))];
+  const count = cat=>topics.filter(t=>(t.category||"General")===cat && isOn(t)).length || "";
+  const colour = c=>`style="--c:${AREA_COLOURS[cats.indexOf(c) % AREA_COLOURS.length]}"`;
+  return `${cats.length>1 ? `<div class="cat-row" role="group" aria-label="Topic areas">${cats.map(c=>`<button type="button" class="cat-chip hue" ${colour(c)} data-cat="${esc(c)}" aria-pressed="false">${esc(CATEGORY_SHORT[c] || c)}<span class="cat-n">${count(c)}</span></button>`).join("")}</div>` : ""}
+    <div class="topic-tools"><input type="search" id="topicSearch" placeholder="Search all ${topics.length} topics" aria-label="Search topics" value="${esc(state.topicSearch||"")}">${tools}</div>
+    ${cats.map(c=>{ const ts = topics.filter(t=>(t.category||"General")===c);
+      return `<section class="topic-pane hue" ${colour(c)} data-pane="${esc(c)}"><div class="pane-head"><h2>${esc(cats.length>1 ? c : "All topics")}</h2><span>${ts.length} topic${ts.length===1?"":"s"}</span>${paneTools(c)}</div>
+      <div class="topic-grid">${ts.map(t=>`<div class="topic-tile${t.questions.length ? "" : " soon"}" data-topic-name="${esc(t.topic.toLowerCase())}">${row(t)}</div>`).join("")}</div></section>`; }).join("")}
+    <div class="topic-none" id="topicNone" hidden>No topic has that in its name. Try a shorter word, or pick an area above.</div>`;
 }
-function folderNote(cat){
-  const names = categoryTopicNames(cat), n = names.filter(x=>state.selected.includes(x)).length;
-  return n ? `${n} of ${names.length} selected` : `${names.length} topic${names.length===1?"":"s"}`;
+function topicTileHtml(t, attr, checked, disabled, detail, progress = 0){
+  return `<label class="chk"><input type="checkbox" ${attr}="${esc(t.topic)}" ${checked?"checked":""} ${disabled?"disabled":""}>${stampHtml(topicSymbol(t.topic))}<span class="tile-text"><span class="topic-name">${esc(t.topic)}</span><span class="mastery">${detail}</span></span></label>${progress ? `<span class="tile-bar" aria-hidden="true"><i style="width:${Math.max(3, Math.round(100*progress))}%"></i></span>` : ""}`;
 }
-function selectedText(){ const n = state.selected.length; return n ? `${n} topic${n===1?"":"s"} selected` : "Open a folder and tick the topics you want"; }
+function attachTopicPicker(){
+  const panes = [...document.querySelectorAll("[data-pane]")]; if(!panes.length) return;
+  const search = document.getElementById("topicSearch"), chips = [...document.querySelectorAll("[data-cat]")];
+  const show = ()=>{
+    const term = (state.topicSearch||"").trim().toLowerCase();
+    if(!panes.some(p=>p.dataset.pane===state.topicCat)) state.topicCat = panes[0].dataset.pane;
+    let any = false;
+    panes.forEach(p=>{
+      let hits = 0;
+      p.querySelectorAll(".topic-tile").forEach(t=>{ t.hidden = !!term && !t.dataset.topicName.includes(term); if(!t.hidden) hits++; });
+      p.hidden = term ? !hits : p.dataset.pane!==state.topicCat;
+      if(!p.hidden) any = true;
+    });
+    chips.forEach(c=>c.setAttribute("aria-pressed", String(!term && c.dataset.cat===state.topicCat)));
+    document.getElementById("topicNone").hidden = any;
+  };
+  chips.forEach((c, i)=>{ c.onclick = ()=>{
+    const from = chips.findIndex(x=>x.dataset.cat===state.topicCat);
+    state.topicCat = c.dataset.cat; state.topicSearch = search.value = ""; show();
+    if(i!==from) animateIn(panes[i], [{ opacity:0, transform:`translateX(${i>from ? 32 : -32}px)` }, { opacity:1, transform:"none" }], 300);
+    c.scrollIntoView({ block:"nearest", inline:"nearest" });
+  }; });
+  search.oninput = ()=>{ state.topicSearch = search.value; show(); };
+  const opts = document.getElementById("sideOptions");
+  if(opts) opts.addEventListener("toggle", ()=>{ state.optionsOpen = opts.open; });
+  show();
+  const chosen = chips.find(c=>c.dataset.cat===state.topicCat);
+  if(chosen) chosen.parentElement.scrollLeft = chosen.offsetLeft - chosen.parentElement.offsetLeft - 14;
+}
+// Topics on the left; options and the main button on the right, or pinned to the bottom on small screens.
+function workHtml(main, options, action, title = "Options"){
+  const open = state.optionsOpen ?? window.matchMedia("(min-width:1000px)").matches;
+  return `<div class="work"><div class="work-main">${main}</div>
+    <aside class="work-side" aria-label="${title}"><details class="side-options" id="sideOptions" ${open?"open":""}><summary>${title}</summary>${options}</details>${action}</aside></div>`;
+}
+function selectedCountText(n){ return n ? `${n} topic${n===1?"":"s"} selected` : "Pick at least one topic"; }
 function renderSelect(){
   const topics = getAllTopics();
   const answeredIds = new Set(loadAttempts().map(a=>a.qid));
-  const byCat = {};
-  topics.forEach(t=>{ (byCat[t.category||"General"] = byCat[t.category||"General"]||[]).push(t); });
-  const folders = Object.entries(byCat).map(([cat, ts])=>{
-    const rows = ts.map(t=>{
-      if(t.questions.length===0) return `<div class="topic-row soon">
-        <div><span class="topic-name">${esc(t.topic)}</span><div class="mastery" style="text-align:left;margin:3px 0 0;">Coming soon</div></div><span></span>
-      </div>`;
-      const checked = state.selected.includes(t.topic) ? "checked" : "";
-      const stat = getTopicStat(state.progress, topicKey(t.subject, t.topic));
-      const pct = pctFor(stat);
-      const g = gradeForPct(pct);
-      const pctHtml = pct===null ? "" : ` · <span style="color:${g.color};font-weight:700;">${g.grade}</span> <span style="color:var(--sub);">(${pct}%)</span>`;
-      return `<div class="topic-row">
-        <div>
-          <label class="chk"><input type="checkbox" data-topic="${esc(t.topic)}" ${checked}>
-            <span class="topic-name">${esc(t.topic)}</span></label>
-          <div class="mastery" style="text-align:left;margin:3px 0 0 29px;">${t.questions.length} question${t.questions.length===1?"":"s"} · ${t.questions.filter(q=>answeredIds.has(q.id)).length} answered${pctHtml}</div>
-        </div>
-        <button class="browse-btn" data-browse="${esc(t.topic)}">Browse ›</button>
-      </div>`;
-    }).join("");
-    return folderHtml("select", cat, folderNote(cat), rows, Object.keys(byCat).length===1);
-  }).join("");
-  const allTopicNames = topics.filter(t=>t.questions.length>0).map(t=>t.topic);
-  const subj = subjectInfo();
-  const noneYet = allTopicNames.length===0;
-  const allSelected = allTopicNames.length>0 && allTopicNames.every(n=>state.selected.includes(n));
-  return `
-    <div class="subject-bar"><button class="link-btn home-link" id="homeBtn">‹ Home</button>${coinPillHtml()}</div>
-    <div class="toprow"><h1>${esc(subj.name)} Practice</h1>
-      <div class="toprow-links">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" id="statsBtn">Stats</button><button class="nav-link" id="manageBtn">Manage</button></div></div>
-    <div class="sub">Pick topics, then work through questions. Each hint costs 1 point. Questions get spaced further apart the better you know them.</div>
-    ${isGcseMaths() ? `<div class="calc-bar"><span class="calc-bar-label">Paper type</span>${calcToggleHtml()}</div>` : ""}
-    <div class="card session-card">
-      <label class="field" style="margin-top:0;">Difficulty</label>
+  const row = t=>{
+    if(!t.questions.length) return `<div><span class="topic-name">${esc(t.topic)}</span><span class="mastery">Coming soon</span></div>`;
+    const pct = pctFor(getTopicStat(state.progress, topicKey(t.subject, t.topic)));
+    const g = gradeForPct(pct);
+    const grade = pct===null ? "" : `<span class="tile-grade" style="background:${g.color}26;"><b>${g.grade}</b> ${pct}%</span>`;
+    const n = t.questions.filter(q=>answeredIds.has(q.id)).length;
+    return topicTileHtml(t, "data-topic", state.selected.includes(t.topic), false, n ? `${n} of ${t.questions.length} answered${grade}` : `${t.questions.length} question${t.questions.length===1?"":"s"}`, n/t.questions.length)
+      + `<button class="browse-btn" data-browse="${esc(t.topic)}" aria-label="Browse ${esc(t.topic)} questions">Browse</button>`;
+  };
+  const names = topics.filter(t=>t.questions.length>0).map(t=>t.topic);
+  if(!names.length) return `${subjectHeadHtml()}<div class="card"><strong>Questions for ${esc(subjectInfo().name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Each topic opens up as soon as it has questions.</div></div>`;
+  const multi = new Set(topics.map(t=>t.category||"General")).size > 1;
+  const main = topicPickerHtml(topics, { row, isOn:t=>state.selected.includes(t.topic),
+    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all topics"}</button>`,
+    paneTools:c=>multi && categoryTopicNames(c).length ? `<button class="link-btn" data-select-cat="${esc(c)}">${esc(categorySelectLabel(c, categoryTopicNames(c)))}</button>` : "" });
+  const bands = difficultyBands();
+  const options = `${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
+      <label class="field">Difficulty</label>
       <div class="diff-row">
-        <label class="chk"><input type="checkbox" id="includeEasyCheck" ${state.includeEasy?"checked":""}> <span>${difficultyBands().easy}</span></label>
-        ${difficultyBands().medium ? `<label class="chk"><input type="checkbox" id="includeMediumCheck" ${state.includeMedium?"checked":""}> <span>${difficultyBands().medium}</span></label>` : ""}
-        <label class="chk"><input type="checkbox" id="includeHardCheck" ${state.includeHard?"checked":""}> <span>${difficultyBands().hard}</span></label>
+        <label class="chk"><input type="checkbox" id="includeEasyCheck" ${state.includeEasy?"checked":""}> <span>${bands.easy}</span></label>
+        ${bands.medium ? `<label class="chk"><input type="checkbox" id="includeMediumCheck" ${state.includeMedium?"checked":""}> <span>${bands.medium}</span></label>` : ""}
+        <label class="chk"><input type="checkbox" id="includeHardCheck" ${state.includeHard?"checked":""}> <span>${bands.hard}</span></label>
       </div>
       <label class="field" for="targetMarksInput">Target marks (optional)</label>
-      <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${state.targetMarks||""}">
-    </div>
-    ${noneYet ? "" : `<div class="btn-row" style="margin:0 0 6px;"><button class="btn-ghost" id="openPaperBtn">📄 Practice paper (PDF)</button><button class="btn-ghost" id="openLessonBtn">🎓 Lesson plan (PDF)</button></div>`}
-    ${noneYet ? `<div class="card"><strong>Questions for ${esc(subj.name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Here are the topics that will be covered. Each one opens up as soon as it has questions.</div></div>` : `<div class="select-row"><button class="btn-ghost" id="selectAllBtn">${allSelected ? "Clear all" : "Select all topics"}</button>${categorySelectButtons(topics)}</div>`}
-    ${folders}
-    ${noneYet ? "" : `<div class="start-bar"><div class="start-note" id="selCount" aria-live="polite">${selectedText()}</div><button class="btn-primary" id="startBtn">Start practice</button></div>`}
-    <div style="margin-top:10px;"><a class="reset" id="resetBtn">Reset all progress</a></div>
-  `;
+      <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${esc(state.targetMarks||"")}">`;
+  return subjectHeadHtml() + workHtml(main, options,
+    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start practice</button>`);
 }
 
 function renderStats(){
@@ -4528,12 +4996,13 @@ function renderStats(){
     </div>`;
   }).join("");
   return `
-    <div class="toprow"><h2>Your stats: ${esc(subjectInfo().name)}</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
-    <div class="btn-row" style="margin-top:0;">
-      <button class="${state.statsRange!=='month' ? 'btn-primary' : 'btn-ghost'}" id="rangeAllBtn">All time</button>
-      <button class="${state.statsRange==='month' ? 'btn-primary' : 'btn-ghost'}" id="rangeMonthBtn">Past 30 days</button>
+    ${subjectHeadHtml()}
+    <div class="seg" role="group" aria-label="Stats period">
+      <button type="button" class="${state.statsRange!=='month' ? "on" : ""}" aria-pressed="${state.statsRange!=='month'}" id="rangeAllBtn">All time</button>
+      <button type="button" class="${state.statsRange==='month' ? "on" : ""}" aria-pressed="${state.statsRange==='month'}" id="rangeMonthBtn">Past 30 days</button>
     </div>
     <div class="card">${rows || '<div class="sub">No practice recorded yet.</div>'}</div>
+    <a class="reset" id="resetBtn">Reset all progress</a>
   `;
 }
 
@@ -4705,7 +5174,7 @@ function renderSummary(){
   return `<div class="card">
     <h2>Session complete 🎉</h2>
     <p class="qprompt">You scored ${fmtPoints(s.earnedPoints)} / ${s.possibleMarks} marks — ${pct}% across ${s.answered} question${s.answered===1?"":"s"}.</p>
-    <button class="btn-primary" id="backBtn">${state.practiceOrigin==="browse" ? "Back to questions" : state.practiceOrigin==="decks" ? "Back to decks" : "Back to topics"}</button>
+    <button class="btn-primary" id="backBtn">${state.practiceOrigin==="browse" ? "Back to questions" : state.practiceOrigin==="decks" ? "Back to decks" : state.practiceOrigin==="roadmap" ? "Back to roadmap" : "Back to topics"}</button>
   </div>`;
 }
 
@@ -4718,7 +5187,7 @@ function renderPractice(){
       <button class="btn-ghost" id="backBtn">Back to topics</button></div>`;
   }
   const q = state.current;
-  const prevLink = state.lastAnswered && !(state.ans && state.ans.result) ? `<button class="link-btn" id="prevBtn" style="margin-bottom:8px;">◀ Back to previous question</button>` : "";
+  const prevLink = state.lastAnswered && !(state.ans && state.ans.result) ? `<button class="link-btn" id="prevBtn">◀ Previous question</button>` : "";
   const hintsHtml = state.hintIndex > 0
     ? q.hints.slice(0, state.hintIndex).map((h,i)=>`<div class="hintbox"><strong>Hint ${i+1}:</strong> ${esc(h)}</div>`).join("")
     : "";
@@ -4729,8 +5198,8 @@ function renderPractice(){
   const solBtn = !state.solutionShown && !typed ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
   const answerBox = typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
-  const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn" style="margin-top:12px;">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
-    <div class="assess">
+  const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
+    <div>
       <p>How did it go?</p>
       <div class="btn-row">
         <button class="correct" data-r="correct">Got it right</button>
@@ -4753,26 +5222,27 @@ function renderPractice(){
         <button class="btn-ghost" id="cancelReportBtn">Cancel</button>
       </div>
     </div>` : "";
+  const actions = typed ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
+    : state.solutionShown ? assess : `<div class="btn-row">${hintBtn}${solBtn}</div>`;
   return `
-    ${prevLink}
-    <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} marks</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span></div>
-    ${q.inspiredBy ? `<div class="sub" style="margin-top:-10px;font-style:italic;">${esc(q.inspiredBy)}</div>` : ""}
-    <div class="card">
-      ${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}
-      ${hintsHtml}
-      ${typed ? answerBox : ""}
-      ${solHtml}
-      <div class="btn-row">${hintBtn}${solBtn}</div>
-      ${assess}
-      ${reportHtml}
-      ${deckPickerHtml(q.id)}
-      <div class="btn-row" style="margin-top:4px;">
-        <button class="skip-link" id="suspendBtn">Don't ask again</button>
-        <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
-        ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
+    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
+    <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
+    <div class="prac-grid">
+      <div class="card">${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card prac-side">
+        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
+        ${hintsHtml}
+        ${solHtml}
+        ${reportHtml}
+        ${deckPickerHtml(q.id)}
+        <div class="prac-links">
+          <button class="skip-link" id="suspendBtn">Don't ask again</button>
+          <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
+          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
+        </div>
       </div>
     </div>
-    <a class="reset" id="quitBtn">End session</a>
+    <div class="prac-bar">${actions}</div>
   `;
 }
 
@@ -4795,6 +5265,34 @@ function deckPickerHtml(qid){
   </div>`;
 }
 
+// Three decks that keep themselves up to date. Each question sits in the deck for its latest answer.
+const AUTO_DECKS = [["wrong","Got wrong","#a61b1b","✗","Questions you get wrong land here. Get one right and it moves over."],
+  ["silly","Half marks","#8a5a00","½","Right idea, silly mistake: these are the quickest marks to win back."],
+  ["correct","Got right","#17784a","✓","Good for a confidence check before an exam."]];
+function autoDeckIds(rating, sid){
+  const last = new Map();
+  loadAttempts().forEach(a=>{ if(a.qid && (!sid || subjectOf(a)===sid)){ const b = last.get(a.qid); if(!b || (a.ts||0)>=(b.ts||0)) last.set(a.qid, a); } });
+  return [...last.values()].filter(a=>a.rating===rating).sort((a, b)=>(b.ts||0)-(a.ts||0)).map(a=>a.qid);
+}
+function autoDecksHtml(){
+  const subjects = SUBJECTS.filter(s=>loadAttempts().some(a=>subjectOf(a)===s.id));
+  if(!subjects.some(s=>s.id===state.autoDeckSubject)) state.autoDeckSubject = "";
+  const cards = AUTO_DECKS.map(([key, name, c, mark, empty])=>{
+    const ids = autoDeckIds(key, state.autoDeckSubject), open = state.viewDeckId==="auto:"+key && ids.length;
+    const list = !open ? "" : !questionsReadyFor(ids) ? `<div class="sub" style="padding:10px 14px;">Loading questions…</div>` : `<div class="auto-list">${ids.slice(0, 100).map(id=>{ const q = findQuestionById(id); return `<div class="qlist-row"><div class="qlist-text">${q ? `<div class="deck-q">${esc(q.prompt)}</div>` : `<span class="sub">(question no longer in the bank)</span>`}</div></div>`; }).join("")}${ids.length>100 ? `<div class="sub" style="padding:8px 0;">Showing the latest 100 of ${ids.length}.</div>` : ""}</div>`;
+    return `<article class="book hue auto-deck${open ? " open" : ""}" style="--c:${c}"><header>${stampHtml(mark)}<h3>${name}</h3><b>${ids.length}</b></header>
+      ${ids.length ? `<div class="auto-actions"><button class="btn-primary" data-auto-practice="${key}">Practise</button><button class="btn-ghost" data-auto-view="${key}">${open ? "Hide" : "View"}</button></div>` : `<p>${empty}</p>`}${list}</article>`;
+  }).join("");
+  return `<h2 class="shelf-name">Saved for you</h2>
+    ${subjects.length>1 ? `<select id="autoDeckSubject" aria-label="Subject for these decks"><option value="">All subjects</option>${subjects.map(s=>`<option value="${s.id}" ${s.id===state.autoDeckSubject?"selected":""}>${esc(s.name)}</option>`).join("")}</select>` : ""}
+    <div class="auto-decks">${cards}</div>
+    <h2 class="shelf-name">Your own decks</h2>`;
+}
+function attachAutoDecks(){
+  document.querySelectorAll("[data-auto-practice]").forEach(b=>{ b.onclick = async ()=>{ b.disabled = true; b.textContent = "Loading…"; await practiseIds(autoDeckIds(b.dataset.autoPractice, state.autoDeckSubject), "decks"); if(state.screen==="decks") render(); }; });
+  document.querySelectorAll("[data-auto-view]").forEach(b=>{ b.onclick = ()=>{ const k = "auto:"+b.dataset.autoView; state.viewDeckId = state.viewDeckId===k ? null : k; render(); }; });
+  const s = document.getElementById("autoDeckSubject"); if(s) s.onchange = ()=>{ state.autoDeckSubject = s.value; render(); };
+}
 function renderDecks(){
   const decks = loadDecks();
   const rows = decks.map(d=>{
@@ -4808,7 +5306,7 @@ function renderDecks(){
       } else {
         inner = d.questionIds.map(qid=>{
           const q = findQuestionById(qid);
-          const label = q ? snip(q.prompt, 70) : `<span class="sub">(question no longer in the bank)</span>`;
+          const label = q ? `<div class="deck-q">${esc(q.prompt)}</div>` : `<span class="sub">(question no longer in the bank)</span>`;
           return `<div class="qlist-row">
             <div class="qlist-text">${label}</div>
             <button class="icon-btn" data-deck-remove-q="${esc(d.id)}|${esc(qid)}">Remove</button>
@@ -4831,8 +5329,9 @@ function renderDecks(){
     </div>`;
   }).join("");
   return `
-    <div class="toprow"><h2>Your decks</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
-    <div class="sub" style="margin-bottom:10px;">Save any question to a deck from its question card, then drill just that set. Decks respect "Don't ask again" but ignore spacing — every non-hidden question in the deck is included each time.</div>
+    <div class="toprow"><h1>Decks</h1><button class="link-btn" id="backSelectBtn">Back</button></div>
+    ${autoDecksHtml()}
+    <div class="sub" style="margin-bottom:10px;">Save any question to a deck from its card, then practise just that set. Questions you've hidden are left out.</div>
     <div class="card">
       <label class="field">Create a new deck</label>
       <div class="btn-row" style="margin-top:0;">
@@ -4893,7 +5392,8 @@ function renderManage(){
   if(!reportsHtml) reportsHtml = `<div class="sub">No reports.</div>`;
 
   return `
-    <div class="toprow"><h2>${ef ? "Edit question" : "Add a question"}</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
+    ${subjectHeadHtml()}
+    <h2>${ef ? "Edit question" : "Add a question"}</h2>
     <div class="card">
       <label class="field">Topic</label>
       <select id="topicSelect">${options}</select>
@@ -4992,6 +5492,7 @@ function recordRating(rating, penalty, extra){
 }
 function nextQuestion(){
   state.current = state.queue.shift() || null;
+  if(!state.current && state.practiceOrigin==="roadmap" && state.session?.answered) finishRoadSession();
   state.hintIndex = 0;
   state.solutionShown = false;
   state.reportOpen = false;
@@ -5054,8 +5555,8 @@ function attachHandlers(){
       categoryButtons.forEach(({button, category, names})=>{
         button.textContent = categorySelectLabel(category, names);
       });
-      document.querySelectorAll("[data-folder-n]").forEach(el=>{ el.textContent = folderNote(el.dataset.folderN); });
-      document.getElementById("selCount").textContent = selectedText();
+      document.querySelectorAll("[data-cat]").forEach(c=>{ c.querySelector(".cat-n").textContent = categoryTopicNames(c.dataset.cat).filter(n=>state.selected.includes(n)).length || ""; });
+      document.getElementById("selCount").textContent = selectedCountText(state.selected.length);
     };
     const toggleTopics = boxes=>{
       const checked = !boxes.every(box=>box.checked);
@@ -5073,8 +5574,6 @@ function attachHandlers(){
   if(resetBtn) resetBtn.onclick = ()=>{
     if(confirm("Reset all saved progress and scheduling? Your coins and themes are kept.")){ markReset(); state.progress = {}; saveProgress(state.progress); saveQStates({}); saveAttempts([]); render(); }
   };
-  const statsBtn = document.getElementById("statsBtn");
-  if(statsBtn) statsBtn.onclick = ()=>{ state.screen="stats"; render(); };
   const decksBtn = document.getElementById("decksBtn");
   if(decksBtn) decksBtn.onclick = ()=>{ state.backTo = state.screen; state.viewDeckId=null; state.screen="decks"; render(); };
   const themeSwitch = document.getElementById("themeSwitch");
@@ -5082,8 +5581,6 @@ function attachHandlers(){
     localStorage.setItem(THEME_KEY, themeSwitch.checked ? "dark" : "light");
     applyTheme();
   };
-  const manageBtn = document.getElementById("manageBtn");
-  if(manageBtn) manageBtn.onclick = ()=>{ state.formHints=[""]; state.editForm=null; state.formDiagramImage=null; state.formDiagramRemoved=false; state.screen="manage"; render(); };
   const backSelectBtn = document.getElementById("backSelectBtn");
   if(backSelectBtn) backSelectBtn.onclick = ()=>{ state.editForm=null; state.screen = (["decks","shop","admin","friends"].includes(state.screen) && ["home","select","inbox","decks","friends","shop"].includes(state.backTo) && state.backTo!==state.screen) ? state.backTo : "select"; if(state.screen==="home") document.title = SITE_NAME; if(state.screen==="inbox") loadInbox(); render(); };
   const rangeAllBtn = document.getElementById("rangeAllBtn");
@@ -5092,9 +5589,9 @@ function attachHandlers(){
   if(rangeMonthBtn) rangeMonthBtn.onclick = ()=>{ state.statsRange="month"; render(); };
 
   const hintBtn = document.getElementById("hintBtn");
-  if(hintBtn) hintBtn.onclick = ()=>{ state.hintIndex++; render(); };
+  if(hintBtn) hintBtn.onclick = ()=>{ state.hintIndex++; render(); [...document.querySelectorAll(".hintbox")].pop()?.scrollIntoView({block:"nearest"}); };
   const solBtn = document.getElementById("solBtn");
-  if(solBtn) solBtn.onclick = ()=>{ state.solutionShown = true; render(); };
+  if(solBtn) solBtn.onclick = ()=>{ state.solutionShown = true; render(); document.querySelector(".solbox")?.scrollIntoView({block:"nearest"}); };
   const quitBtn = document.getElementById("quitBtn");
   if(quitBtn) quitBtn.onclick = leavePractice;
   const backBtn = document.getElementById("backBtn");
@@ -5177,6 +5674,7 @@ function attachHandlers(){
       recordRating(btn.dataset.r, state.hintIndex);
       nextQuestion();
       render();
+      window.scrollTo(0,0);
     };
   });
   attachAnswerHandlers();

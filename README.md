@@ -10,6 +10,8 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 - Hints and worked solutions
 - Printable practice papers with mark schemes
 - One-hour lesson plans for tutors, with a student sheet and a tutor copy
+- Revision roadmaps, ready-made or from a short survey, with topics suggested from your stats
+- Decks that fill themselves with questions you got wrong, got half marks on or got right
 - Drawing on questions, with pen colours and an eraser
 - Mobile-friendly pages and rendered maths
 - No account required to practise
