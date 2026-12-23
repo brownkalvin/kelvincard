@@ -5187,7 +5187,7 @@
      "marks": 4,
      "prompt": "(i) Name the two leptons emitted when ⁸⁷Rb decays to ⁸⁷Sr. (1)\n(ii) 95% of the Rb-87 (half-life 4.9 × 10¹⁰ years) remains in a rock. Estimate its age. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: β⁻; ln."
      ],
      "solution": "(i) Electron and electron antineutrino [B1]\n(ii) λ = 0.693 ÷ 4.9 × 10¹⁰ = 1.4 × 10⁻¹¹ yr⁻¹ [M1]\nt = ln(1/0.95) ÷ λ [M1]\n= 3.6 × 10⁹ years [A1]",
@@ -5382,7 +5382,7 @@
      "marks": 4,
      "prompt": "Lead-209 (half-life 3.3 h) has an activity of 12 kBq after 7.0 h. Calculate the initial number of nuclei. (4)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 0.693 ÷ (3.3 × 3600) = 5.83 × 10⁻⁵ s⁻¹ [M1]\nN = 1.2 × 10⁴ ÷ 5.83 × 10⁻⁵ = 2.06 × 10⁸ [M1]\nN₀ = 2.06 × 10⁸ × 2^(7.0/3.3) [M1]\n= 9.0 × 10⁸ [A1]",
@@ -5395,7 +5395,7 @@
      "marks": 3,
      "prompt": "A Tc-99m sample (half-life 6.01 h) has activity 900 MBq. Calculate the number of nuclei. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 0.693 ÷ (6.01 × 3600) = 3.20 × 10⁻⁵ s⁻¹ [M1]\nN = 9.0 × 10⁸ ÷ 3.20 × 10⁻⁵ [M1]\n= 2.8 × 10¹³ [A1]",
@@ -5460,7 +5460,7 @@
      "marks": 3,
      "prompt": "(i) Show the decay constant of C-14 (half-life 5700 years) is about 1.2 × 10⁻⁴ y⁻¹. (1)\n(ii) An axe has 78% of the current C-14 ratio. Calculate its age. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: ln 2/t½; t = ln(1/0.78)/λ."
      ],
      "solution": "(i) 0.693 ÷ 5700 = 1.2 × 10⁻⁴ y⁻¹ [B1]\n(ii) t = ln(1/0.78) ÷ 1.22 × 10⁻⁴ [M1]\n= 2000 years [A1]",
@@ -5499,7 +5499,7 @@
      "marks": 4,
      "prompt": "A probe needs 470 W from Pu-238 (half-life 88 years, alpha energy 8.8 × 10⁻¹³ J).\n(i) Calculate the nuclei needed. (2)\n(ii) Calculate the power after 100 years. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: A = P/E; (½)^(t/T)."
      ],
      "solution": "(i) λ = 2.5 × 10⁻¹⁰ s⁻¹; A = 5.3 × 10¹⁴ Bq [M1]\nN = 2.1 × 10²⁴ [A1]\n(ii) P = 470 × (½)^(100/88) [M1]\n= 210 W [A1]",
@@ -5512,7 +5512,7 @@
      "marks": 2,
      "prompt": "A source of 800 Bq has a half-life of 1220 s. Calculate its activity after 5.0 min. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: (½)^(t/T); 300 s."
      ],
      "solution": "800 × (½)^(300/1220) [M1]\n= 670 Bq [A1]",
@@ -5687,7 +5687,7 @@
      "marks": 3,
      "prompt": "F-18 has a half-life of 110 minutes. Explain one advantage for patients and one disadvantage for hospitals. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: short-lived; production."
      ],
      "solution": "Activity falls quickly, so the patient's dose is small [B1]\nMust be made nearby (cyclotron) [B1]\nMust be used quickly after production [B1]",

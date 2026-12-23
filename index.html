@@ -223,6 +223,11 @@ button:active:not(:disabled){transform:scale(.975);}
   border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);
   border-left:4px solid var(--accent);border-radius:13px;font-size:.94rem;line-height:1.55;
 }
+.bundle-card{display:grid;gap:10px;margin-bottom:14px;}
+.bundle-card p{margin:0;}
+.bundle-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.bundle-shots .style-shot{border-radius:10px;min-width:0;}
+.bundle-faces{display:flex;flex-wrap:wrap;gap:6px;}
 .alt-sol{margin-top:12px;border-top:1px solid var(--line, rgba(128,128,128,.35));padding-top:10px;white-space:normal;}
 .alt-sol summary{cursor:pointer;font-weight:600;}
 .alt-sol > div{margin-top:8px;white-space:pre-wrap;}
@@ -4439,6 +4444,33 @@ const AVATARS = [...SMILEYS.map(([id, name, face, ink, mood])=>({ id:"av-"+id, n
   { id:"av-lucky", name:"Lucky smiley", price:250, avatar:true, set:"Lucky" },
   ...PIXEL_FACES.map(([id, name, set, colours, rows])=>({ id:"av-"+id, name, price:300, avatar:true, set, colours, rows:rows.split(" ") }))];
 const SHOP_ITEMS = [...THEMES, ...AVATARS];
+// A bundle sells several items for less. Items you already own aren't charged for again. The server has its own copy (shop_bundles) and sets the real price.
+const BUNDLES = [{ id:"worlds", name:"Three Worlds bundle", off:40, items:[...THEMES.filter(t=>t.style && t.id!=="rainbow").map(t=>t.id), ...AVATARS.filter(a=>a.rows).map(a=>a.id)] }];
+function bundlePrice(b){
+  const left = b.items.filter(id=>!ownsTheme(id)).map(id=>SHOP_ITEMS.find(x=>x.id===id));
+  return { left:left.length, full:left.reduce((n,t)=>n+t.price, 0), price:left.reduce((n,t)=>n+Math.round(t.price*(100-b.off)/100), 0) };
+}
+function bundleHtml(b){
+  const { left, full, price } = bundlePrice(b), bal = coinBalance();
+  const action = !left ? `<button class="btn-ghost shop-btn" disabled>✓ You own all of it</button>`
+    : user && bal>=price ? `<button class="btn-primary shop-btn" data-bundle-buy="${b.id}">Buy · 🪙 ${price}</button>`
+    : `<button class="btn-ghost shop-btn" disabled>🪙 ${price}${user ? ` · need ${price-bal} more` : ""}</button>`;
+  return `<div class="card bundle-card"><div class="bundle-shots" aria-hidden="true">${THEMES.filter(t=>b.items.includes(t.id)).map(t=>`<div class="style-shot style-${t.base||t.id} world-${t.id}"><i></i><i></i><i></i><b>Start</b></div>`).join("")}</div>
+    <div class="bundle-faces" aria-hidden="true">${AVATARS.filter(a=>b.items.includes(a.id)).map(a=>avatarHtml(a.id, "s")).join("")}</div>
+    <div class="shop-name">${esc(b.name)} <span class="pill">${b.off}% off</span></div>
+    <p>Block World, Underworld and Outer Void, plus all 12 avatars that go with them.${left ? ` <s>🪙 ${full}</s> <strong>🪙 ${price}</strong>${left<b.items.length ? ` for the ${left} you don't have yet` : ""}` : ""}</p>${action}</div>`;
+}
+async function buyBundle(id){
+  const b = BUNDLES.find(x=>x.id===id); if(!b || buying) return;
+  const { left, price } = bundlePrice(b);
+  if(!left || !confirm(`Buy the ${b.name} for ${price} coins?`)) return;
+  buying = true;
+  let message = `${b.name} unlocked. Press Use on anything in it.`;
+  try{ storeWallet(await rpc("buy_bundle", { p_bundle:id })); }
+  catch(e){ message = /not enough/i.test(e.message||"") ? "You don't have enough coins for that yet." : "That didn't go through. Check your connection and try again."; refreshWallet(); }
+  buying = false; state.toast = { message, showUndo:false }; render();
+  setTimeout(()=>{ state.toast = null; if(state.screen==="shop") render(); }, 3000);
+}
 
 function luminance(hex){ const [r, g, b] = [1, 3, 5].map(i=>{ const v = parseInt(hex.slice(i, i+2), 16)/255; return v<=.04045 ? v/12.92 : ((v+.055)/1.055)**2.4; }); return .2126*r + .7152*g + .0722*b; }
 function contrast(a, b){ const [x, y] = [luminance(a), luminance(b)]; return (Math.max(x, y)+.05)/(Math.min(x, y)+.05); }
@@ -4466,7 +4498,13 @@ function avatarSvg(ref){
   a.rows.forEach((row, y)=>{ const full = row + [...row].reverse().join(""); for(let x = 0; x<12;){ let n = 1; while(full[x+n]===full[x]) n++; (paths[full[x]] ||= []).push(`M${x} ${y}h${n}v1h-${n}z`); x += n; } });
   return `<svg viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true">${Object.entries(paths).map(([c, p])=>`<path fill="${a.colours[c]}" d="${p.join("")}"/>`).join("")}</svg>`;
 }
-function myAvatar(){ const ref = (loadShop().avatar||{}).id || "av-sunny"; return ownsTheme(ref.split(":")[0]) ? ref : "av-sunny"; }
+function myAvatar(){ const ref = (loadShop().avatar||{}).id; return ref && ownsTheme(ref.split(":")[0]) ? ref : user && user.username ? starterFace(user.username) : "av-sunny"; }
+// Until someone picks an avatar they get a smiley worked out from their username, so they and their friends see the same one.
+const STARTER_FACES = ["ffd43b-3d2f00","ff9f68-5a1a00","8ce99a-0b4a24","7cc4ff-08305c","f7a8d8-5c0f45","c4b5fd-34107a","5eead4-0a4540","fda4af-6b0f24"];
+function starterFace(username){
+  let h = 7; for(const c of String(username||"?").toLowerCase()) h = (h*31 + c.charCodeAt(0)) >>> 0;
+  return `av-lucky:${STARTER_FACES[h % STARTER_FACES.length]}-${(h>>>8) % 5}`;
+}
 function avatarHtml(ref, cls=""){ return `<span class="avatar ${cls}${/^av-lucky/.test(ref) || AVATARS.find(a=>a.id===ref && !a.rows) ? "" : " px"}">${avatarSvg(ref)}</span>`; }
 // Other people's avatars, by user id. The server only answers for your friends and the people in your groups.
 const faces = {};
@@ -4488,11 +4526,11 @@ async function sendAvatar(){
   sentAvatar = key;
   try{ await rpc("set_avatar", { p_avatar:ref }); }catch(e){ if(sentAvatar===key) sentAvatar = ""; console.error("Avatar not sent:", e); }
 }
-// The picture beside someone's username, or their initial if they haven't picked one.
+// The picture beside someone's username.
 function faceFor(userId, username){
   if(user && userId===user.id) return avatarHtml(myAvatar(), "s");
   if(faces[userId]) return avatarHtml(faces[userId], "s");
-  return `<span class="avatar s initial" style="background:${deckColour({ id:username||"?" })}" aria-hidden="true">${esc(String(username||"?").charAt(0).toUpperCase())}</span>`;
+  return avatarHtml(starterFace(username), "s");
 }
 
 function loadShop(){ const s = loadJSON(SHOP_KEY, {}); s.active = s.active || {id:"classic", t:0}; return s; }
@@ -4620,7 +4658,7 @@ function renderShop(){
   const w = walletCache(), bal = coinBalance(), active = activeTheme().id;
   const face = myAvatar(), tab = state.shopTab||"styles";
   const card = t=>{
-    const lucky = t.id==="av-lucky"; if(lucky) state.lucky ||= face.startsWith("av-lucky:") ? face : rollSmiley();
+    const lucky = t.id==="av-lucky"; if(lucky) state.lucky ||= face.startsWith("av-lucky:") && (loadShop().avatar||{}).id===face ? face : rollSmiley();
     const owned = ownsTheme(t.id), isActive = t.avatar ? face===(lucky ? state.lucky : t.id) : active===t.id;
     let action;
     if(isActive) action = `<button class="btn-ghost shop-btn" disabled>✓ In use</button>`;
@@ -4654,10 +4692,11 @@ function renderShop(){
     ${top}
     <div class="seg shop-tabs" role="group" aria-label="Shop sections">${[["styles","Styles"],["avatars","Avatars"],["colours","Colours"]].map(([k, l])=>`<button class="${tab===k?"on":""}" data-shop-tab="${k}" aria-pressed="${tab===k}">${l}</button>`).join("")}</div>
     ${tab==="styles" ? `<div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on.</div>
+      ${BUNDLES.map(bundleHtml).join("")}
       <div class="style-grid">${THEMES.filter(t=>t.style).map(card).join("")}</div>`
     : tab==="colours" ? `<div class="sub" style="margin-bottom:10px;">Each theme works in light and dark mode (left and right of each preview).</div>
       <div class="shop-grid">${THEMES.filter(t=>!t.style).map(card).join("")}</div>`
-    : ["Smileys","Block World","Underworld","Outer Void"].map(set=>`<h2 class="shelf-name">${set}</h2><div class="avatar-grid">${AVATARS.filter(a=>a.set===set || (set==="Smileys" && a.set==="Lucky")).map(card).join("")}</div>`).join("")}`;
+    : BUNDLES.map(bundleHtml).join("") + ["Smileys","Block World","Underworld","Outer Void"].map(set=>`<h2 class="shelf-name">${set}</h2><div class="avatar-grid">${AVATARS.filter(a=>a.set===set || (set==="Smileys" && a.set==="Lucky")).map(card).join("")}</div>`).join("")}`;
 }
 function attachShopHandlers(){
   const sbn = document.getElementById("shopBtn");
@@ -4669,6 +4708,7 @@ function attachShopHandlers(){
   const lucky = document.getElementById("luckyBtn");
   if(lucky) lucky.onclick = ()=>{ state.lucky = rollSmiley(); render(); animateIn(document.querySelector(".avatar-card.lucky .avatar"), [{ transform:"rotate(-200deg) scale(.5)" }, { transform:"none" }], 450, "cubic-bezier(.3,1.5,.5,1)"); document.getElementById("luckyBtn")?.focus(); };
   document.querySelectorAll("[data-theme-buy]").forEach(b=>{ b.onclick = ()=>buyTheme(b.dataset.themeBuy); });
+  document.querySelectorAll("[data-bundle-buy]").forEach(b=>{ b.onclick = ()=>buyBundle(b.dataset.bundleBuy); });
   document.querySelectorAll("[data-theme-use]").forEach(b=>{ b.onclick = ()=>useTheme(b.dataset.themeUse); });
 }
 

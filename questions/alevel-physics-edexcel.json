@@ -3055,7 +3055,7 @@
      "marks": 2,
      "prompt": "Explain why muons from cosmic rays reach the ground despite their short half-life. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: time dilation; fast."
      ],
      "solution": "Muons travel near c [B1]\nTheir lifetime is dilated in the Earth's frame [B1]",
@@ -4048,7 +4048,7 @@
      "marks": 4,
      "prompt": "Isotopes X (half-life 10 days) and Y (half-life 5 days) start with equal numbers of nuclei. Explain why their activities are equal after 10 days. (4)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: A = λN; λ ∝ 1/t½."
      ],
      "solution": "After 10 days, N_X = N₀/2 and N_Y = N₀/4 [B1]\nλ_Y = 2λ_X [B1]\nA_X = λ_X N₀/2 [B1]\nA_Y = 2λ_X × N₀/4 = λ_X N₀/2 – equal [B1]",
@@ -4087,7 +4087,7 @@
      "marks": 3,
      "prompt": "A sample of radium-226 (half-life 1600 years) has activity 2.0 Bq. Calculate the number of radium nuclei. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 0.693 ÷ (1600 × 3.15 × 10⁷) = 1.375 × 10⁻¹¹ s⁻¹ [M1]\nN = 2.0 ÷ (1.375 × 10⁻¹¹) [M1]\n= 1.5 × 10¹¹ [A1]",
@@ -4126,7 +4126,7 @@
      "marks": 4,
      "prompt": "A caesium-137 source (half-life 30 years) has activity 1.0 × 10¹⁶ Bq. Calculate the time for its activity to fall to 100 Bq. (4)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ; ln."
      ],
      "solution": "λ = 0.693 ÷ 30 = 0.0231 yr⁻¹ [M1]\nt = ln(1.0 × 10¹⁶ ÷ 100) ÷ λ [M1]\n= 32.2 ÷ 0.0231 [M1]\n= 1.4 × 10³ years [A1]",
@@ -4282,7 +4282,7 @@
      "marks": 3,
      "prompt": "Show 2.9 × 10¹⁷ K-40 nuclei (half-life 1.25 × 10⁹ years) have activity about 5 Bq. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; A = λN."
      ],
      "solution": "λ = 0.693 ÷ (1.25 × 10⁹ × 3.16 × 10⁷) [M1]\n= 1.75 × 10⁻¹⁷ s⁻¹ [M1]\nA = 5.1 Bq [A1]",
@@ -4321,7 +4321,7 @@
      "marks": 1,
      "prompt": "Explain why K-40 (half-life 1.25 × 10⁹ years) is a better test source than Sr-90 (29 years). (1)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: constant activity; long life."
      ],
      "solution": "Activity effectively constant over the source's lifetime [B1]",
@@ -4334,7 +4334,7 @@
      "marks": 6,
      "prompt": "Cs-137 (half-life 9.5 × 10⁸ s) gives 2.5 × 10⁴ Bq per kg of a sample.\n(i) Complete its β⁻ decay to barium. (2)\n(ii) Calculate the Cs-137 atoms per kg. (2)\n(iii) Calculate the time for 10% to decay. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: ¹³⁷₅₅Cs; t = ln(1/0.9)/λ."
      ],
      "solution": "(i) ¹³⁷₅₅Cs → ¹³⁷₅₆Ba + ⁰₋₁e [B1]\n+ ν̄ₑ [B1]\n(ii) λ = 7.3 × 10⁻¹⁰ s⁻¹ [M1]\nN = 3.4 × 10¹³ [A1]\n(iii) t = ln(1/0.90) ÷ 7.3 × 10⁻¹⁰ [M1]\n= 1.4 × 10⁸ s [A1]",
@@ -4347,7 +4347,7 @@
      "marks": 3,
      "prompt": "(i) Complete the alpha decay of radon-220. (1)\n(ii) Test the claim that activity falls below 1% within 450 s (half-life 55.6 s). (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: polonium-216; number of half-lives."
      ],
      "solution": "(i) ²²⁰₈₆Rn → ²¹⁶₈₄Po + ⁴₂He [B1]\n(ii) 450 ÷ 55.6 = 8.1 half-lives [M1]\n(½)^8.1 = 0.4%, so correct [A1]",

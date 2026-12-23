@@ -24,8 +24,8 @@
           "inspiredBy": "Edexcel GCSE Maths Higher Paper 1 (Non-Calculator), June 2017, Q15",
           "prompt": "Work out 20% of 320. (2)",
           "hints": [
-            "A percentage means out of 100.",
-            "Find 1% or 4% first."
+            "Per cent means out of 100.",
+            "Find 10% first by dividing by 10, then double it."
           ],
           "solution": "$10\\%$ of $320$ is $320 \\div 10 = 32$ [M1]\n$20\\%$ is twice as much: $2 \\times 32 = 64$ [A1]",
           "subtopic": "Percentages",

@@ -692,7 +692,7 @@
      "marks": 3,
      "prompt": "The nucleus (8.02 × 10⁻²⁶ kg) has kinetic energy 215 MeV. Calculate its speed, ignoring relativity. (3)",
      "hints": [
-      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Close to the speed of light, ½mv² no longer works. Find the Lorentz factor γ first, then kinetic energy = (γ − 1)mc².",
       "Key ideas to use: convert MeV; ½mv²."
      ],
      "solution": "E = 215 × 1.60 × 10⁻¹³ = 3.44 × 10⁻¹¹ J [M1]\nv = √(2 × 3.44 × 10⁻¹¹ ÷ 8.02 × 10⁻²⁶) [M1]\n= 2.9 × 10⁷ m s⁻¹ [A1]",
@@ -3627,7 +3627,7 @@
      "marks": 2,
      "prompt": "A nuclide has a half-life of 8.0 days. Calculate its decay constant in s⁻¹. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: ln 2/t½; seconds."
      ],
      "solution": "t½ = 6.9 × 10⁵ s [M1]\nλ = 1.0 × 10⁻⁶ s⁻¹ [A1]",
@@ -3640,7 +3640,7 @@
      "marks": 2,
      "prompt": "Two samples of 10 g: X with half-life 2 h and Y with half-life 4 h. Calculate the mass of each remaining after 8 h. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: count half-lives; halve."
      ],
      "solution": "X: 4 half-lives → 0.63 g [B1]\nY: 2 half-lives → 2.5 g [B1]",
@@ -3822,7 +3822,7 @@
      "marks": 2,
      "prompt": "Tritium has a half-life of 12.3 years. Calculate the fraction remaining after 50 years. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: half-lives; (½)ⁿ."
      ],
      "solution": "n = 4.07 [M1]\n0.060 [A1]",
@@ -3952,7 +3952,7 @@
      "marks": 2,
      "prompt": "Calculate the activity of 1.0 g of cobalt-60 (half-life 5.27 years). (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: N = N_A/60; A = λN."
      ],
      "solution": "N = 1.0 × 10²²; λ = 4.17 × 10⁻⁹ s⁻¹ [M1]\nA = 4.2 × 10¹³ Bq [A1]",
@@ -5426,7 +5426,7 @@
      "marks": 3,
      "prompt": "(i) Show the effective half-life is about 70 min (physical 110 min, biological 185 min). (1)\n(ii) State the range of time differences a PET scanner must measure across a 0.2 m head. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: product over sum; d/c."
      ],
      "solution": "(i) Te = 110 × 185 ÷ 295 = 69 min [B1]\n(ii) Maximum = 0.2 ÷ 3 × 10⁸ = 7 × 10⁻¹⁰ s [M1]\nRange 0 to about 0.7 ns [A1]",
@@ -5971,7 +5971,7 @@
      "marks": 3,
      "prompt": "Calculate the kinetic energy of an electron travelling at 0.90c. (3)",
      "hints": [
-      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Close to the speed of light, ½mv² no longer works. Find the Lorentz factor γ first, then kinetic energy = (γ − 1)mc².",
       "Key ideas to use: γ; (γ − 1)mc²."
      ],
      "solution": "γ = 1/√(1 − 0.81) = 2.29 [M1]\nEk = 1.29 × 9.11 × 10⁻³¹ × 9.0 × 10¹⁶ [M1]\n= 1.1 × 10⁻¹³ J [A1]",
@@ -6179,7 +6179,7 @@
      "marks": 4,
      "prompt": "Particles at 0.97c travel 45 m; 12.5% survive. Calculate their rest-frame half-life. (4)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: 3 half-lives; divide by γ."
      ],
      "solution": "Lab time = 45 ÷ 2.91 × 10⁸ = 1.55 × 10⁻⁷ s [M1]\nLab half-life = 5.2 × 10⁻⁸ s [M1]\nγ = 4.1 [M1]\nProper half-life = 1.3 × 10⁻⁸ s [A1]",

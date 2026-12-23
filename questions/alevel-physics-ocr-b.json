@@ -1977,7 +1977,7 @@
      "marks": 6,
      "prompt": "Pions have kinetic energy 70 MeV and rest energy 140 MeV; mean lifetime 2.6 × 10⁻⁸ s at rest.\n(i) Show γ = 1.5. (2)\n(ii) Show their speed is about 0.75c. (2)\n(iii) Calculate the mean distance travelled. (2)",
      "hints": [
-      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Close to the speed of light, ½mv² no longer works. Find the Lorentz factor γ first, then kinetic energy = (γ − 1)mc².",
       "Key ideas to use: γ = total/rest; d = vγτ."
      ],
      "solution": "(i) Total energy = 210 MeV [M1]\nγ = 210/140 = 1.5 [A1]\n(ii) v = c√(1 − 1/1.5²) [M1]\n= 0.745c ≈ 0.75c [A1]\n(iii) Lifetime = 3.9 × 10⁻⁸ s [M1]\nd = 0.745 × 3.0 × 10⁸ × 3.9 × 10⁻⁸ = 8.7 m [A1]",
@@ -2055,7 +2055,7 @@
      "marks": 2,
      "prompt": "A muon with half-life 1.5 μs moves at a speed where γ = 5. Calculate its observed half-life. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: dilated; ×γ."
      ],
      "solution": "1.5 × 5 [M1]\n7.5 μs [A1]",
@@ -2419,7 +2419,7 @@
      "marks": 3,
      "prompt": "(i) Express 0.80 m in light-seconds. (1)\n(ii) Calculate the half-life of neutrons (rest 611 s) moving at 5.4 × 10⁷ m s⁻¹. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: ÷ c; γ."
      ],
      "solution": "(i) 2.7 × 10⁻⁹ light-seconds [B1]\n(ii) γ = 1.017 [M1]\n621 s [A1]",
@@ -4269,7 +4269,7 @@
      "marks": 4,
      "prompt": "A banana contains 6.0 × 10⁻⁸ kg of K-40 (molar mass 0.040 kg mol⁻¹, half-life 4.1 × 10¹⁶ s). Show its activity is between 10 and 20 Bq. (4)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: moles → N; A = λN."
      ],
      "solution": "n = 1.5 × 10⁻⁶ mol; N = 9.0 × 10¹⁷ [M1]\nλ = 0.693 ÷ 4.1 × 10¹⁶ = 1.7 × 10⁻¹⁷ s⁻¹ [M1]\nA = λN [M1]\n= 15 Bq [A1]",
@@ -4321,7 +4321,7 @@
      "marks": 2,
      "prompt": "A uranium-238 sample (half-life 4.51 × 10⁹ years) has activity 9.6 Bq. Calculate its number of nuclei. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 0.693 ÷ (4.51 × 10⁹ × 3.16 × 10⁷) = 4.9 × 10⁻¹⁸ s⁻¹ [M1]\nN = 2.0 × 10¹⁸ [A1]",
@@ -4334,7 +4334,7 @@
      "marks": 3,
      "prompt": "Calculate the time for one third of uranium-238 nuclei (half-life 4.51 × 10⁹ years) to decay to lead-206. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: N/N₀ = 2/3; t = ln(1.5)/λ."
      ],
      "solution": "N/N₀ = 2/3 [M1]\nt = ln 1.5 × 4.51 × 10⁹ ÷ 0.693 [M1]\n= 2.6 × 10⁹ years [A1]",
@@ -4464,7 +4464,7 @@
      "marks": 3,
      "prompt": "Compare the hazard of inhaled thorium-232 (half-life 1.4 × 10¹⁰ y) with radon-220 (half-life 55 s). (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: activity ∝ 1/t½; alpha inside."
      ],
      "solution": "For the same number of atoms, radon has far higher activity [B1]\nBoth are alpha emitters – very damaging inside the body [B1]\nRadon is a gas, easily inhaled [B1]",
@@ -4503,7 +4503,7 @@
      "marks": 5,
      "prompt": "A probe carries 36 mol of Pu-238 (half-life 2.8 × 10⁹ s, 5.6 MeV per decay).\n(i) Calculate the initial power. (3)\n(ii) Find the fraction left after a 9-year journey. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: A = λN; e^(−λt)."
      ],
      "solution": "(i) N = 2.2 × 10²⁵; λ = 2.5 × 10⁻¹⁰ s⁻¹ [M1]\nA = 5.4 × 10¹⁵ Bq [M1]\nP = 5.4 × 10¹⁵ × 9.0 × 10⁻¹³ = 4.8 × 10³ W [A1]\n(ii) t = 2.8 × 10⁸ s [M1]\ne^(−0.070) = 0.93 [A1]",
@@ -4607,7 +4607,7 @@
      "marks": 2,
      "prompt": "Living material has ¹⁴C/¹²C = 1.4 × 10⁻¹². Calculate the ratio after 9000 years (half-life 5700 years). (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: (½)^(t/T); multiply."
      ],
      "solution": "2^(−9000/5700) = 0.33 [M1]\n4.7 × 10⁻¹³ [A1]",
@@ -4620,7 +4620,7 @@
      "marks": 2,
      "prompt": "An I-125 seed (half-life 60 days) has activity 8.5 MBq. Calculate the number of atoms. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 1.3 × 10⁻⁷ s⁻¹ [M1]\nN = 6.4 × 10¹³ [A1]",
@@ -4633,7 +4633,7 @@
      "marks": 2,
      "prompt": "Free neutrons have half-life 650 s. Calculate the decays per second from 10⁴ neutrons. (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λN; s⁻¹."
      ],
      "solution": "λ = 1.07 × 10⁻³ s⁻¹ [M1]\n11 s⁻¹ [A1]",
@@ -4717,7 +4717,7 @@
      "marks": 3,
      "prompt": "A graph of ln(count rate) against t has gradient −0.0050 s⁻¹. Calculate the decay constant and half-life. (3)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: λ = −gradient; ln 2/λ."
      ],
      "solution": "λ = 0.0050 s⁻¹ [B1]\nt½ = 0.693 ÷ 0.0050 [M1]\n= 140 s [A1]",
@@ -4730,7 +4730,7 @@
      "marks": 2,
      "prompt": "Explain why counting in 10 s intervals over several minutes is suitable for protactinium (half-life about 70 s). (2)",
      "hints": [
-      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Decay is exponential: N = N₀e^(−λt), with λ = ln 2 ÷ half-life and activity A = λN. Keep λ and t in matching time units.",
       "Key ideas to use: several per half-life; enough counts."
      ],
      "solution": "Gives several readings per half-life [B1]\nEach count large enough to limit random variation [B1]",
