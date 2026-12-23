@@ -1366,7 +1366,13 @@
           "solution": "(a) $v = 0 + 2.5(4) = 10\\text{ m s}^{-1}$. [M1 A1]\n$s_1 = \\frac{1}{2}(2.5)(4^2) = 20\\text{ m}$. [A1]\n(b) Remaining distance $= 100 - 20 = 80\\text{ m}$, taking $\\frac{80}{10} = 8\\text{ s}$. [M1 A1]\nTotal time $= 4 + 8 = 12\\text{ s}$. [A1]",
           "year": "2023",
           "paper": "OCR H240/03",
-          "subtopic": "Constant acceleration stages"
+          "subtopic": "Constant acceleration stages",
+          "alt": [
+            {
+              "title": "Using a speed–time graph",
+              "steps": "If the total time is $T$, the graph is a trapezium with parallel sides $T$ and $T - 4$ and height 10\n$\\frac12(T + T - 4) \\times 10 = 100$\n$2T - 4 = 20$, so $T = 12$ s"
+            }
+          ]
         },
         {
           "id": "math-ocra-kin-02",
@@ -1431,7 +1437,13 @@
           "solution": "(a) $45 = 4.9t^2 \\implies t = \\sqrt{\\frac{45}{4.9}} \\approx 3.03\\text{ s}$. [M1 A1]\n$x = 15 \\times 3.030 = 45.5\\text{ m}$. [A1]\n(b) $v_y = 9.8(3.030) \\approx 29.70\\text{ m s}^{-1}$ downwards, $v_x = 15\\text{ m s}^{-1}$. [B1]\nSpeed $= \\sqrt{15^2 + 29.70^2} \\approx 33.3\\text{ m s}^{-1}$. [M1 A1]\nAngle below horizontal $= \\arctan\\!\\left(\\frac{29.70}{15}\\right) \\approx 63.2^\\circ$. [A1]",
           "year": "2019",
           "paper": "OCR H240/03",
-          "subtopic": "Horizontal projection"
+          "subtopic": "Horizontal projection",
+          "alt": [
+            {
+              "title": "Using energy, for the speed in part (b)",
+              "steps": "$\\frac12 v^2 = \\frac12(15^2) + 9.8 \\times 45$\n$v^2 = 225 + 882 = 1107$, so $v = 33.3$ m s⁻¹\nThe angle is $\\cos^{-1}\\left(\\dfrac{15}{33.3}\\right) = 63.2^\\circ$"
+            }
+          ]
         },
         {
           "id": "math-ocra-kin-07",
@@ -1476,7 +1488,13 @@
           "solution": "(a) $4.9 = \\frac{1}{2}a(2^2) \\implies a = 2.45\\text{ m s}^{-2} = \\frac{g}{4}$. [M1 A1]\n(b) Perpendicular to slope: $R = 3g\\left(\\frac{4}{5}\\right) = \\frac{12}{5}g$. [M1 A1]\nDown the slope: $3g\\left(\\frac{3}{5}\\right) - \\mu\\left(\\frac{12}{5}g\\right) = 3\\left(\\frac{g}{4}\\right)$. [M1 A1]\nDivide by $g$: $\\frac{9}{5} - \\frac{12}{5}\\mu = \\frac{3}{4} \\implies \\frac{12}{5}\\mu = \\frac{21}{20}$. [M1]\n$\\mu = \\frac{21}{20} \\times \\frac{5}{12} = \\frac{7}{16} = 0.4375$. [A1]",
           "year": "2022",
           "paper": "OCR H240/03",
-          "subtopic": "Finding coefficient of friction on a slope"
+          "subtopic": "Finding coefficient of friction on a slope",
+          "alt": [
+            {
+              "title": "Using energy, for part (b)",
+              "steps": "The final speed is $2.45 \\times 2 = 4.9$ m s⁻¹, and the vertical drop is $4.9 \\times \\frac35 = 2.94$ m\nEnergy lost to friction: $3 \\times 9.8 \\times 2.94 - \\frac12 \\times 3 \\times 4.9^2 = 86.4 - 36.0 = 50.4$ J\nFriction $= 50.4 \\div 4.9 = 10.29$ N, and $R = 23.52$ N, so $\\mu = \\dfrac{10.29}{23.52} = \\dfrac{7}{16}$"
+            }
+          ]
         },
         {
           "id": "math-ocra-force-03",
@@ -1489,7 +1507,13 @@
           "solution": "(a) For $Q$: $6g - T = 6a$; for $P$: $T - 4g\\sin 30^\\circ = 4a \\implies T - 2g = 4a$. [M1 M1]\nAdding: $4g = 10a \\implies a = 0.4g = 3.92\\text{ m s}^{-2}$. [M1 A1]\n$T = 6(9.8 - 3.92) = 35.28 \\approx 35.3\\text{ N}$. [A1]\n(b) Speed of $P$ when string breaks: $u = 3.92 \\times 1.5 = 5.88\\text{ m s}^{-1}$. [B1]\nNew deceleration: $a' = -g\\sin 30^\\circ = -4.9\\text{ m s}^{-2}$, so $0 = 5.88^2 - 2(4.9)s \\implies s = 3.53\\text{ m}$. [M1 A1]",
           "year": "2021",
           "paper": "OCR H240/03",
-          "subtopic": "Connected particles on a slope and string breaking"
+          "subtopic": "Connected particles on a slope and string breaking",
+          "alt": [
+            {
+              "title": "Using energy, for part (b)",
+              "steps": "After the string breaks, kinetic energy becomes potential energy: $\\frac12(5.88)^2 = 9.8 \\times h$, so $h = 1.764$ m\nAlong the slope: $s = 1.764 \\div \\sin 30^\\circ = 3.53$ m"
+            }
+          ]
         },
         {
           "id": "math-ocra-force-04",
@@ -1528,7 +1552,13 @@
           "solution": "(a) Vertically: $R\\cos\\alpha = mg \\implies R = mg\\sec\\alpha$. [M1 A1]\nHorizontally: $H = R\\sin\\alpha = mg\\tan\\alpha$. [M1 A1]\n(b) Acceleration down slope $= g\\sin 30^\\circ = 4.9\\text{ m s}^{-2}$. [B1]\n$10 = \\frac{1}{2}(4.9)t^2 \\implies t = \\sqrt{\\frac{20}{4.9}} \\approx 2.02\\text{ s}$. [M1 A1]",
           "year": "2019",
           "paper": "OCR H240/03",
-          "subtopic": "Equilibrium on a smooth slope"
+          "subtopic": "Equilibrium on a smooth slope",
+          "alt": [
+            {
+              "title": "Resolving along the plane, for part (a)",
+              "steps": "Along the plane, $R$ has no component: $H\\cos\\alpha = mg\\sin\\alpha$, so $H = mg\\tan\\alpha$\nPerpendicular to the plane: $R = mg\\cos\\alpha + H\\sin\\alpha = mg\\left(\\dfrac{\\cos^2\\alpha + \\sin^2\\alpha}{\\cos\\alpha}\\right) = mg\\sec\\alpha$"
+            }
+          ]
         },
         {
           "id": "math-ocra-force-07",
@@ -1560,7 +1590,13 @@
           "solution": "Moments about $A$: $6R_C = 150(4) + 90(8) = 600 + 720 = 1320$. [M1 M1]\n$R_C = \\frac{1320}{6} = 220\\text{ N}$. [A1]\nVertical equilibrium: $R_A + R_C = 150 + 90 = 240\\text{ N}$. [M1]\n$R_A = 240 - 220 = 20\\text{ N}$. [M1 A1]",
           "year": "2023",
           "paper": "OCR H240/03",
-          "subtopic": "Horizontal rod on two supports"
+          "subtopic": "Horizontal rod on two supports",
+          "alt": [
+            {
+              "title": "Taking moments about C",
+              "steps": "$6R_A + 90 \\times 2 = 150 \\times 2$\n$R_A = 20$ N, then $R_C = 240 - 20 = 220$ N"
+            }
+          ]
         },
         {
           "id": "math-ocra-mom-02",

@@ -439,8 +439,8 @@
      "marks": 2,
      "prompt": "Describe how lactose is formed from two monosaccharides. (2)",
      "hints": [
-      "Which two sugars?",
-      "What reaction?"
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: which two sugars?; what reaction?."
      ],
      "solution": "Glucose and galactose join [B1]\nIn a condensation reaction forming a (1,4) glycosidic bond, releasing water [B1]",
      "year": "June 2022",
@@ -770,8 +770,8 @@
      "marks": 3,
      "prompt": "In a population of snails, 16 % have the recessive pale shell (pp).\n\nCalculate the percentage of snails that are heterozygous. (3)",
      "hints": [
-      "q² = 0.16.",
-      "2pq gives heterozygotes."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: q² = 0.16; 2pq gives heterozygotes."
      ],
      "solution": "q = √0.16 = 0.4 [M1]\np = 0.6 [M1]\n2pq = 2 × 0.6 × 0.4 = 0.48 = 48 % [A1]",
      "year": "June 2019",
@@ -1043,8 +1043,8 @@
      "marks": 3,
      "prompt": "Explain why high temperatures increase the permeability of beetroot cell membranes. (3)",
      "hints": [
-      "Proteins and phospholipids.",
-      "Kinetic energy."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: proteins and phospholipids; kinetic energy."
      ],
      "solution": "Phospholipids gain kinetic energy and move more, making gaps [B1]\nMembrane proteins denature, leaving holes [B1]\nSo betalain leaks out more easily [B1]",
      "year": "June 2022",
@@ -1738,8 +1738,8 @@
      "marks": 1,
      "prompt": "Name two organelles, other than the Golgi apparatus and rough ER, that are surrounded by a single membrane. (1)",
      "hints": [
-      "Small vesicles.",
-      "Contain enzymes."
+      "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+      "Key ideas to use: small vesicles; contain enzymes."
      ],
      "solution": "Two of: lysosome, smooth ER, vesicle, (plant) vacuole [B1]",
      "year": "June 2022",
@@ -1842,8 +1842,8 @@
      "marks": 6,
      "prompt": "Explain how the lac operon is switched on in E. coli when lactose is present. (6)",
      "hints": [
-      "Repressor protein.",
-      "Inducer."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: repressor protein; inducer."
      ],
      "solution": "Regulator gene codes for a repressor protein [B1]\nWithout lactose, the repressor binds to the operator, blocking RNA polymerase [B1]\nLactose binds to the repressor, changing its shape [B1]\nRepressor can no longer bind to the operator [B1]\nRNA polymerase binds to the promoter and transcribes the structural genes [B1]\nProducing β-galactosidase to break down lactose [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3790,8 +3790,8 @@
      "marks": 2,
      "prompt": "Describe the structure of a mitochondrion. (2)",
      "hints": [
-      "Two membranes.",
-      "Inner membrane folded."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: two membranes; inner membrane folded."
      ],
      "solution": "Double membrane (envelope), with the inner membrane folded into cristae [B1]\nMatrix containing enzymes, ribosomes and circular DNA [B1]",
      "year": "June 2022",
@@ -3803,8 +3803,8 @@
      "marks": 2,
      "prompt": "Describe the structure of a chloroplast. (2)",
      "hints": [
-      "Double membrane.",
-      "Stacks of thylakoids."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: double membrane; stacks of thylakoids."
      ],
      "solution": "Double membrane, with thylakoid membranes stacked into grana [B1]\nStroma containing enzymes, starch grains, ribosomes and circular DNA [B1]",
      "year": "June 2022",
@@ -4037,8 +4037,8 @@
      "marks": 2,
      "prompt": "Explain how the body increases heat production when core temperature falls. (2)",
      "hints": [
-      "Muscles.",
-      "Hormones."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: muscles; hormones."
      ],
      "solution": "Shivering — rapid involuntary muscle contractions that increase respiration [B1]\nIncreased metabolic rate (e.g. thyroxine / adrenaline) [B1]",
      "year": "June 2022",
@@ -4076,8 +4076,8 @@
      "marks": 4,
      "prompt": "A study found that marathon runners who drank more water had a lower rise in core temperature. Comment on the conclusion that drinking water keeps runners cooler. (4)",
      "hints": [
-      "Mechanism?",
-      "Correlation vs causation."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: mechanism?; correlation vs causation."
      ],
      "solution": "Plausible: more water means more sweat production and evaporation [B1]\nCorrelation only; other factors may differ (fitness, pace, body mass) [B1]\nSample size / conditions not stated [B1]\nNeed a controlled study varying only water intake [B1]",
      "year": "June 2022",
@@ -4102,8 +4102,8 @@
      "marks": 3,
      "prompt": "After exercise, core temperature fell from 39.2 °C to 37.4 °C in 30 minutes in cool conditions, but only from 39.8 °C to 38.6 °C in warm, humid conditions.\n\nCompare and contrast the changes. (3)",
      "hints": [
-      "Similarity first.",
-      "Use figures."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: similarity first; use figures."
      ],
      "solution": "Similarity: temperature decreased in both [B1]\nDifference: fall was larger in cool conditions (1.8 °C vs 1.2 °C) [B1]\nDifference: temperature stayed higher / did not return to normal in warm conditions [B1]",
      "year": "June 2022",
@@ -4115,8 +4115,8 @@
      "marks": 3,
      "prompt": "Calculate the mean rate of fall in core temperature in each condition (cool: 39.2 → 37.4 °C; warm: 39.8 → 38.6 °C, both in 30 minutes). (3)",
      "hints": [
-      "Change ÷ time.",
-      "Give units."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: change ÷ time; give units."
      ],
      "solution": "Cool: 1.8 ÷ 30 = 0.06 °C min⁻¹ [M1]\nWarm: 1.2 ÷ 30 = 0.04 °C min⁻¹ [M1]\nCooling 1.5 times faster in cool conditions [A1]",
      "year": "June 2022",
@@ -4128,8 +4128,8 @@
      "marks": 3,
      "prompt": "Explain why core temperature falls faster after exercise in cool, dry conditions than in warm, humid conditions. (3)",
      "hints": [
-      "Temperature gradient.",
-      "Evaporation."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: temperature gradient; evaporation."
      ],
      "solution": "Larger temperature gradient between the skin and air, so more heat lost by radiation / convection [B1]\nDry air means more sweat evaporates, removing more heat [B1]\nIn humid air sweat drips off without evaporating, so less cooling [B1]",
      "year": "June 2022",
@@ -4329,8 +4329,8 @@
      "marks": 2,
      "prompt": "Give two reasons why PET scans are not used routinely for healthy people. (2)",
      "hints": [
-      "Think about radiation.",
-      "Think about cost."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: think about radiation; think about cost."
      ],
      "solution": "Uses ionising radiation / radioactive tracer, which carries a risk [B1]\nExpensive / limited availability / tracers have short half-lives [B1]",
      "year": "June 2019",
@@ -4602,8 +4602,8 @@
      "marks": 3,
      "prompt": "Compare the sympathetic and parasympathetic nervous systems. (3)",
      "hints": [
-      "Both are autonomic.",
-      "Usually antagonistic."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: both are autonomic; usually antagonistic."
      ],
      "solution": "Both are parts of the autonomic nervous system, controlling involuntary actions [B1]\nSympathetic prepares the body for action — e.g. increases heart rate, dilates pupils [B1]\nParasympathetic has calming / resting effects — e.g. slows heart rate, constricts pupils; often uses acetylcholine [B1]",
      "year": "June 2022",
@@ -5180,8 +5180,8 @@
      "marks": 2,
      "prompt": "Explain what a large standard deviation shows about a set of data. (2)",
      "hints": [
-      "SD measures spread.",
-      "Spread around what?"
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: SD measures spread; spread around what?."
      ],
      "solution": "The data are widely spread around the mean [B1]\nSo there is more variation / the mean is less reliable [B1]",
      "year": "June 2019",
@@ -5310,8 +5310,8 @@
      "marks": 6,
      "prompt": "Devise an investigation to compare the photosynthetic pigments in shade-grown and sun-grown leaves of the same species. (6)",
      "hints": [
-      "Use chromatography.",
-      "Calculate Rf values."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: use chromatography; calculate Rf values."
      ],
      "solution": "Grind leaves with a solvent (e.g. propanone) to extract pigments [B1]\nSpot extract repeatedly onto a pencil origin line on chromatography paper / TLC plate [B1]\nPlace in a running solvent below the origin line; lid on [B1]\nRemove before the solvent reaches the top; mark the solvent front [B1]\nCalculate Rf = distance moved by pigment ÷ distance moved by solvent; identify pigments [B1]\nUse same mass of leaf; compare number / intensity of spots between sun and shade leaves [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -5375,8 +5375,8 @@
      "marks": 1,
      "prompt": "Write a null hypothesis for an investigation into whether caffeine affects the heart rate of Daphnia. (1)",
      "hints": [
-      "No effect.",
-      "Name the variables."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: no effect; name the variables."
      ],
      "solution": "There is no difference in the heart rate of Daphnia with and without caffeine / caffeine has no effect on heart rate [B1]",
      "year": "June 2022",
@@ -5544,8 +5544,8 @@
      "marks": 6,
      "prompt": "Describe the features of a well-designed double-blind trial of a new drug, and explain why each is important. (6)",
      "hints": [
-      "Placebo, blinding, randomisation.",
-      "Sample size."
+      "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+      "Key ideas to use: placebo, blinding, randomisation; sample size."
      ],
      "solution": "Large sample, so results are representative and anomalies have less effect [B1]\nParticipants randomly allocated to drug or placebo groups to avoid bias [B1]\nPlacebo group to control for psychological effects [B1]\nDouble-blind — neither patients nor doctors know who has the drug, preventing bias [B1]\nGroups matched for age, sex, health [B1]\nStatistical analysis of results / repeated and peer reviewed [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",

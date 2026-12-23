@@ -23,8 +23,8 @@
      "marks": 4,
      "prompt": "(i) Name the error avoided by closing a micrometer's jaws before use. (1)\n(ii) Explain why recording 45.043 mm as 45.0 mm cannot be justified. (1)\n(iii) Describe how to measure a tube's external diameter accurately. (2)",
      "hints": [
-      "Zero.",
-      "Resolution."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: zero; resolution."
      ],
      "solution": "(i) Zero error [B1]\n(ii) Discards precision the instrument provides [B1]\n(iii) Measure at several points and orientations along the tube [B1]\nUse the ratchet; calculate the mean [B1]",
      "year": "June 2019",
@@ -62,8 +62,8 @@
      "marks": 2,
      "prompt": "Using a = ω²r with ω uncertain by 5.5% and r by 1.0%, calculate the percentage uncertainty in a. (2)",
      "hints": [
-      "Power of ω.",
-      "Add."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: power of ω; add."
      ],
      "solution": "2 × 5.5 + 1.0 [M1]\n12% [A1]",
      "year": "June 2019",
@@ -75,8 +75,8 @@
      "marks": 2,
      "prompt": "Classify displacement, energy, momentum and power as scalar or vector. (2)",
      "hints": [
-      "Direction.",
-      "Two each."
+      "Ask whether a direction is needed to describe it fully. A vector has size and direction; a scalar only has size.",
+      "Key ideas to use: direction; two each."
      ],
      "solution": "Vectors: displacement, momentum [B1]\nScalars: energy, power [B1]",
      "year": "June 2022",
@@ -88,8 +88,8 @@
      "marks": 4,
      "prompt": "(i) Distinguish accuracy and precision. (2)\n(ii) Explain how a thermometer reading can be precise but not accurate. (2)",
      "hints": [
-      "True value.",
-      "Spread."
+      "Uncertainty in a single reading comes from the instrument's smallest division; in repeats, use half the range. Percentage uncertainties add when you multiply or divide.",
+      "Key ideas to use: true value; spread."
      ],
      "solution": "(i) Accuracy: closeness to the true value [B1]\nPrecision: closeness of repeated readings [B1]\n(ii) Repeated readings agree closely [B1]\nBut a systematic error (e.g. not calibrated) shifts them from the true value [B1]",
      "year": "June 2018",
@@ -140,8 +140,8 @@
      "marks": 2,
      "prompt": "Pendulum lengths of 85.5, 86.0, 87.5 and 85.5 cm are recorded. Calculate a suitable mean. (2)",
      "hints": [
-      "Anomaly.",
-      "Exclude."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: anomaly; exclude."
      ],
      "solution": "87.5 cm is anomalous [B1]\nMean = 85.7 cm [B1]",
      "year": "June 2018",
@@ -166,8 +166,8 @@
      "marks": 4,
      "prompt": "(i) Distinguish error and uncertainty. (2)\n(ii) Give two reasons a measurement may be uncertain. (2)",
      "hints": [
-      "Difference from true.",
-      "Range."
+      "Uncertainty in a single reading comes from the instrument's smallest division; in repeats, use half the range. Percentage uncertainties add when you multiply or divide.",
+      "Key ideas to use: difference from true; range."
      ],
      "solution": "(i) Error: difference between a measured and true value [B1]\nUncertainty: range within which the true value is likely to lie [B1]\n(ii) Instrument resolution [B1]\nRandom variation in readings / human reaction time [B1]",
      "year": "June 2017",
@@ -179,8 +179,8 @@
      "marks": 2,
      "prompt": "What do electron deflection and electron diffraction experiments show? (2)",
      "hints": [
-      "Particles.",
-      "Waves."
+      "A particle's wavelength is λ = h ÷ mv, so more momentum means a shorter wavelength. Diffraction shows wave behaviour.",
+      "Key ideas to use: particles; waves."
      ],
      "solution": "Deflection (specific charge): electrons are charged particles [B1]\nDiffraction: electrons also behave as waves [B1]",
      "year": "June 2017",
@@ -302,8 +302,8 @@
      "marks": 2,
      "prompt": "Explain what can be concluded about the forces on an object falling at terminal velocity. (2)",
      "hints": [
-      "Resultant.",
-      "Drag."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: resultant; drag."
      ],
      "solution": "Resultant force is zero [B1]\nDrag (plus upthrust) equals weight [B1]",
      "year": "June 2018",
@@ -315,8 +315,8 @@
      "marks": 2,
      "prompt": "Explain why the horizontal and vertical motion of a projectile can be treated independently, ignoring air resistance. (2)",
      "hints": [
-      "Gravity vertical.",
-      "No horizontal force."
+      "Deal with the horizontal and vertical motion separately. Horizontally the speed is constant; vertically there is an acceleration of g. Time links the two.",
+      "Key ideas to use: gravity vertical; no horizontal force."
      ],
      "solution": "Only force is weight, acting vertically [B1]\nHorizontal velocity constant; vertical acceleration g [B1]",
      "year": "June 2022",
@@ -341,8 +341,8 @@
      "marks": 3,
      "prompt": "A ball leaves a table horizontally and passes through two strips 0.50 m apart horizontally in 0.10 s. Calculate its horizontal speed and how far it has fallen. (3)",
      "hints": [
-      "v = s/t.",
-      "s = ½gt²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: v = s/t; s = ½gt²."
      ],
      "solution": "v = 0.50 ÷ 0.10 = 5.0 m s⁻¹ [B1]\nFall = ½ × 9.81 × 0.10² [M1]\n= 4.9 cm [A1]",
      "year": "June 2018",
@@ -367,8 +367,8 @@
      "marks": 3,
      "prompt": "A 2000 kg car accelerates from rest to 25 m s⁻¹ in 4.0 s with a motor output of 400 kW. Calculate the work done against resistive forces. (3)",
      "hints": [
-      "Energy supplied.",
-      "Kinetic energy gained."
+      "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+      "Key ideas to use: energy supplied; kinetic energy gained."
      ],
      "solution": "Energy supplied = 400 × 10³ × 4.0 = 1.6 × 10⁶ J [M1]\nEk = ½ × 2000 × 25² = 6.25 × 10⁵ J [M1]\nWork against resistance = 9.8 × 10⁵ J [A1]",
      "year": "June 2023",
@@ -380,8 +380,8 @@
      "marks": 2,
      "prompt": "Explain how an airbag reduces injury using the idea of impulse. (2)",
      "hints": [
-      "Same Δp.",
-      "Longer time."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: same Δp; longer time."
      ],
      "solution": "Impulse (change in momentum) is the same [B1]\nSpread over a longer time, so force is smaller [B1]",
      "year": "June 2023",
@@ -393,8 +393,8 @@
      "marks": 2,
      "prompt": "A boiler receives 25 kW of fuel energy and delivers 21 kW to the water. Calculate its efficiency. (2)",
      "hints": [
-      "Useful ÷ input.",
-      "%."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: useful ÷ input; %."
      ],
      "solution": "21 ÷ 25 [M1]\n84% [A1]",
      "year": "June 2023",
@@ -419,8 +419,8 @@
      "marks": 4,
      "prompt": "A train accelerates uniformly from rest to 360 km h⁻¹ in 400 s.\n(i) Calculate its acceleration. (2)\n(ii) Deduce whether it reaches this speed within 25 km. (2)",
      "hints": [
-      "Convert km/h.",
-      "s = ½vt."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: convert km/h; s = ½vt."
      ],
      "solution": "(i) v = 100 m s⁻¹ [M1]\na = 0.25 m s⁻² [A1]\n(ii) s = ½ × 100 × 400 = 20 km [M1]\nLess than 25 km, so yes [A1]",
      "year": "June 2024",
@@ -458,8 +458,8 @@
      "marks": 2,
      "prompt": "A 60 kg cyclist climbs 20 m in 50 s with an output power of 300 W. Calculate the work done against resistive forces. (2)",
      "hints": [
-      "Pt − mgh.",
-      "J."
+      "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+      "Key ideas to use: pt − mgh; J."
      ],
      "solution": "Energy supplied = 15 000 J; GPE = 11 800 J [M1]\nWork against resistance = 3.2 × 10³ J [A1]",
      "year": "June 2024",
@@ -471,8 +471,8 @@
      "marks": 3,
      "prompt": "(i) State why the area under a force-time graph is impulse. (1)\n(ii) A 0.046 kg golf ball at rest receives an impulse of 1.4 N s. Calculate its speed. (2)",
      "hints": [
-      "FΔt = Δp.",
-      "Δp/m."
+      "On a velocity–time graph the gradient is the acceleration and the area underneath is the distance travelled.",
+      "Key ideas to use: FΔt = Δp; δp/m."
      ],
      "solution": "(i) Area = FΔt = change in momentum [B1]\n(ii) v = 1.4 ÷ 0.046 [M1]\n= 30 m s⁻¹ [A1]",
      "year": "June 2021",
@@ -484,8 +484,8 @@
      "marks": 4,
      "prompt": "A golf ball is hit at 30 m s⁻¹ at 35° to the horizontal. Calculate its time of flight and range on level ground. (4)",
      "hints": [
-      "Vertical component.",
-      "Horizontal component."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: vertical component; horizontal component."
      ],
      "solution": "uᵧ = 17.2 m s⁻¹; uₓ = 24.6 m s⁻¹ [M1]\nt = 2 × 17.2 ÷ 9.81 = 3.5 s [M1]\nRange = 24.6 × 3.5 [M1]\n= 86 m [A1]",
      "year": "June 2021",
@@ -497,8 +497,8 @@
      "marks": 4,
      "prompt": "A maglev train reaches 97 m s⁻¹ from rest in 120 s, then covers the rest of a 29.9 km journey in a further 320 s.\n(i) Calculate its acceleration. (2)\n(ii) Calculate its average speed after the acceleration phase. (2)",
      "hints": [
-      "Δv/t.",
-      "Remaining distance."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: δv/t; remaining distance."
      ],
      "solution": "(i) a = 97 ÷ 120 = 0.81 m s⁻² [M1 A1]\n(ii) Distance accelerating = ½ × 97 × 120 = 5.8 km [M1]\n(29.9 − 5.8) km ÷ 320 s = 75 m s⁻¹ [A1]",
      "year": "June 2018",
@@ -510,8 +510,8 @@
      "marks": 2,
      "prompt": "Explain why magnetic levitation is an advantage for high-speed trains. (2)",
      "hints": [
-      "No contact.",
-      "Friction."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no contact; friction."
      ],
      "solution": "No contact between train and track [B1]\nRemoves rolling friction, allowing higher speeds / less wear [B1]",
      "year": "June 2018",
@@ -536,8 +536,8 @@
      "marks": 5,
      "prompt": "A shot is thrown at 14.2 m s⁻¹ at 37.0° to the horizontal and lands 1.98 s later.\n(i) Show the vertical component of velocity is about 8.6 m s⁻¹. (2)\n(ii) Calculate the launch height. (3)",
      "hints": [
-      "sin 37°.",
-      "Displacement −h."
+      "Deal with the horizontal and vertical motion separately. Horizontally the speed is constant; vertically there is an acceleration of g. Time links the two.",
+      "Key ideas to use: sin 37°; displacement −h."
      ],
      "solution": "(i) uᵧ = 14.2 sin 37.0° [M1]\n= 8.5 m s⁻¹ [A1]\n(ii) s = 8.55 × 1.98 − ½ × 9.81 × 1.98² [M1]\n= −2.3 m [M1]\nLaunch height 2.3 m [A1]",
      "year": "June 2017",
@@ -549,8 +549,8 @@
      "marks": 3,
      "prompt": "Calculate the horizontal range of a shot thrown at 14.2 m s⁻¹, 37.0° above the horizontal, with time of flight 1.98 s. (3)",
      "hints": [
-      "cos 37°.",
-      "x = uₓt."
+      "Deal with the horizontal and vertical motion separately. Horizontally the speed is constant; vertically there is an acceleration of g. Time links the two.",
+      "Key ideas to use: cos 37°; x = uₓt."
      ],
      "solution": "uₓ = 14.2 cos 37.0° = 11.3 m s⁻¹ [M1]\nx = 11.3 × 1.98 [M1]\n= 22 m [A1]",
      "year": "June 2017",
@@ -562,8 +562,8 @@
      "marks": 3,
      "prompt": "A cyclist accelerates from rest on grass until reaching a constant speed. Explain the shape of the v–t graph. (3)",
      "hints": [
-      "Resistive forces grow.",
-      "Terminal speed."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: resistive forces grow; terminal speed."
      ],
      "solution": "Initially large resultant force: steep gradient [B1]\nResistive forces increase with speed, so acceleration falls [B1]\nDriving force = resistive forces: constant speed [B1]",
      "year": "June 2017",
@@ -575,8 +575,8 @@
      "marks": 2,
      "prompt": "Criticise the claim that all the work done by a cyclist becomes kinetic energy. (2)",
      "hints": [
-      "Resistance.",
-      "Thermal energy."
+      "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+      "Key ideas to use: resistance; thermal energy."
      ],
      "solution": "Work is also done against friction / air resistance [B1]\nSome energy is transferred thermally to the surroundings [B1]",
      "year": "June 2017",
@@ -614,8 +614,8 @@
      "marks": 4,
      "prompt": "(i) State two conditions for equilibrium. (2)\n(ii) A 260 g pan hangs 0.18 m from a lever's pivot. Calculate the counterweight needed 0.04 m from the pivot. (2)",
      "hints": [
-      "Forces and moments.",
-      "Principle of moments."
+      "Moment = force × perpendicular distance from the pivot. For balance, the clockwise moments equal the anticlockwise ones.",
+      "Key ideas to use: forces and moments; principle of moments."
      ],
      "solution": "(i) Resultant force is zero [B1]\nResultant moment about any point is zero [B1]\n(ii) W × 0.04 = 0.260 × 9.81 × 0.18 [M1]\nW = 11 N [A1]",
      "year": "June 2025",
@@ -653,8 +653,8 @@
      "marks": 3,
      "prompt": "A children's book says lift and gravity on a plane are a Newton's third law pair, and that equal forces mean the plane is at rest. Criticise this. (3)",
      "hints": [
-      "Third law pairs.",
-      "First law."
+      "The third law is about two objects pushing on each other with the same type of force. The first law is about balanced forces on one object.",
+      "Key ideas to use: third law pairs; first law."
      ],
      "solution": "Third law pairs act on different bodies and are the same type of force [B1]\nLift and weight both act on the plane, so they aren't a pair [B1]\nBalanced forces mean constant velocity, not necessarily rest [B1]",
      "year": "June 2017",
@@ -666,8 +666,8 @@
      "marks": 3,
      "prompt": "(i) A cylinder's light-gate times are 7.85, 7.81, 7.79 and 7.80 ms. Is omitting 7.85 ms justified? (1)\n(ii) Calculate its velocity after falling 0.75 m from rest. (2)",
      "hints": [
-      "Compare spread.",
-      "v² = 2gs."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: compare spread; v² = 2gs."
      ],
      "solution": "(i) Yes – it's well outside the spread of the others [B1]\n(ii) v = √(2 × 9.81 × 0.75) [M1]\n= 3.8 m s⁻¹ [A1]",
      "year": "June 2025",
@@ -685,8 +685,8 @@
      "marks": 6,
      "prompt": "Two resistors, 100 $\\Omega$ and 200 $\\Omega$, are connected in series to an ideal 6 V supply.\n(a) Calculate the current. (2)\n(b) Calculate the potential difference across the 200 $\\Omega$ resistor. (2)\n(c) Explain how the total current would change if the resistors were connected in parallel instead. (2)",
      "hints": [
-      "Series resistances add.",
-      "Use $V=IR$."
+      "In series, the same current flows through everything, the voltages share out, and the resistances add up.",
+      "Key ideas to use: series resistances add; use $V=IR$."
      ],
      "solution": "(a) $R_T=300\\,\\Omega$, so $I=V/R=0.0200$ A. [M1 A1]\n(b) $V_2=IR_2=4.00$ V. [M1 A1]\n(c) Parallel connection gives a smaller total resistance than either branch, so for the same supply voltage the total current is larger. [B1 B1]",
      "year": "Specification-aligned practice",
@@ -698,8 +698,8 @@
      "marks": 2,
      "prompt": "A motor's wiring dissipates 60 W when the current is 20 A. Calculate its resistance. (2)",
      "hints": [
-      "P = I²R.",
-      "Rearrange."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: P = I²R; rearrange."
      ],
      "solution": "R = 60 ÷ 20² [M1]\n= 0.15 Ω [A1]",
      "year": "June 2022",
@@ -711,8 +711,8 @@
      "marks": 3,
      "prompt": "A potentiometer track is 100 mm long and 4.0 mm wide, with resistance 10.0 kΩ. The material's resistivity is 0.50 Ω m. Calculate the track thickness. (3)",
      "hints": [
-      "R = ρL/A.",
-      "A = wt."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: R = ρL/A; A = wt."
      ],
      "solution": "A = ρL/R = 0.50 × 0.100 ÷ 1.0 × 10⁴ = 5.0 × 10⁻⁶ m² [M1]\nt = 5.0 × 10⁻⁶ ÷ 4.0 × 10⁻³ [M1]\n= 1.3 × 10⁻³ m [A1]",
      "year": "June 2022",
@@ -737,8 +737,8 @@
      "marks": 3,
      "prompt": "Calculate the resistance of 1.00 m of nichrome wire of diameter 0.40 mm (ρ = 1.10 × 10⁻⁶ Ω m). (3)",
      "hints": [
-      "A = πd²/4.",
-      "R = ρL/A."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: A = πd²/4; R = ρL/A."
      ],
      "solution": "A = π × (0.20 × 10⁻³)² = 1.257 × 10⁻⁷ m² [M1]\nR = 1.10 × 10⁻⁶ × 1.00 ÷ (1.257 × 10⁻⁷) [M1]\n= 8.8 Ω [A1]",
      "year": "June 2018",
@@ -750,8 +750,8 @@
      "marks": 3,
      "prompt": "A 1.50 V cell is connected across a uniform 1.00 m wire.\n(i) Describe how potential varies along the wire. (1)\n(ii) Calculate the p.d. between one end and a point 60.0 cm along. (2)",
      "hints": [
-      "Uniform.",
-      "Proportion."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: uniform; proportion."
      ],
      "solution": "(i) Increases uniformly / linearly with distance [B1]\n(ii) 1.50 × 0.600 [M1]\n= 0.90 V [A1]",
      "year": "June 2018",
@@ -763,8 +763,8 @@
      "marks": 2,
      "prompt": "Explain the effect of increased internal resistance on the current and terminal p.d. of a circuit. (2)",
      "hints": [
-      "Total resistance.",
-      "Lost volts."
+      "Some of the emf is used up inside the cell itself: emf = terminal pd + current × internal resistance.",
+      "Key ideas to use: total resistance; lost volts."
      ],
      "solution": "Current decreases [B1]\nTerminal p.d. decreases (more lost volts per amp) [B1]",
      "year": "June 2018",
@@ -776,8 +776,8 @@
      "marks": 2,
      "prompt": "Explain, in terms of charge carriers, why the current through an LDR increases with light intensity. (2)",
      "hints": [
-      "Electrons released.",
-      "n increases."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: electrons released; n increases."
      ],
      "solution": "Light releases more charge carriers [B1]\nResistance falls so current increases [B1]",
      "year": "June 2018",
@@ -802,8 +802,8 @@
      "marks": 3,
      "prompt": "Compare a potential divider circuit and a variable resistor circuit for obtaining a full I–V characteristic of a lamp. (3)",
      "hints": [
-      "Zero p.d.",
-      "Range."
+      "In a series circuit the bigger resistance takes the bigger share of the voltage. Decide which resistance changes first, then what happens to its share.",
+      "Key ideas to use: zero p.d; range."
      ],
      "solution": "Potential divider can vary p.d. from 0 V up to the supply [B1]\nVariable resistor can't reduce p.d. to zero [B1]\nPotential divider gives the full range of data, so it is more suitable [B1]",
      "year": "June 2022",
@@ -815,8 +815,8 @@
      "marks": 3,
      "prompt": "Explain, in terms of charge carriers, why the p.d. across a fixed resistor in series with an NTC thermistor falls as the water cools. (3)",
      "hints": [
-      "Fewer carriers.",
-      "Share of p.d."
+      "Remember which way each one changes: a thermistor's resistance falls as it gets hotter, and an LDR's falls as it gets brighter.",
+      "Key ideas to use: fewer carriers; share of p.d."
      ],
      "solution": "As temperature falls, fewer charge carriers are released in the thermistor [B1]\nThermistor resistance increases [B1]\nIt takes a larger share of the p.d., so the fixed resistor's p.d. falls [B1]",
      "year": "June 2022",
@@ -828,8 +828,8 @@
      "marks": 2,
      "prompt": "A constant current flows through a wire whose cross-section gets smaller. Explain the effect on drift velocity. (2)",
      "hints": [
-      "I = nAvq.",
-      "n constant."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: I = nAvq; n constant."
      ],
      "solution": "Same current and number density [B1]\nSmaller A, so drift velocity increases [B1]",
      "year": "June 2023",
@@ -841,8 +841,8 @@
      "marks": 3,
      "prompt": "Show that the units of ρ = E/j match, where E is electric field strength and j = I/A is current density. (3)",
      "hints": [
-      "V m⁻¹.",
-      "A m⁻²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: V m⁻¹; A m⁻²."
      ],
      "solution": "E in V m⁻¹, j in A m⁻² [M1]\nE/j in V m A⁻¹ [M1]\n= Ω m, the unit of resistivity [A1]",
      "year": "June 2023",
@@ -867,8 +867,8 @@
      "marks": 2,
      "prompt": "Explain why an increase in a car battery's internal resistance is a disadvantage. (2)",
      "hints": [
-      "Lost volts.",
-      "Heating."
+      "Some of the emf is used up inside the cell itself: emf = terminal pd + current × internal resistance.",
+      "Key ideas to use: lost volts; heating."
      ],
      "solution": "More lost volts, so less terminal p.d. / power to the motor [B1]\nMore energy wasted heating the battery [B1]",
      "year": "June 2023",
@@ -893,8 +893,8 @@
      "marks": 2,
      "prompt": "Show that a bulb rated 2.5 V, 0.50 W has an operating resistance of 12.5 Ω. (2)",
      "hints": [
-      "R = V²/P.",
-      "Substitute."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: R = V²/P; substitute."
      ],
      "solution": "R = 2.5² ÷ 0.50 [M1]\n= 12.5 Ω [A1]",
      "year": "June 2024",
@@ -906,8 +906,8 @@
      "marks": 3,
      "prompt": "A 1.0 F uncharged capacitor is connected in series with a 12.5 Ω bulb and a 2.5 V supply. Describe and explain how the bulb's brightness changes. (3)",
      "hints": [
-      "Current decays.",
-      "RC."
+      "Use Q = CV for charge and ½CV² for energy. When a capacitor discharges, everything falls exponentially with time constant RC.",
+      "Key ideas to use: current decays; RC."
      ],
      "solution": "Initially full current, bulb at full brightness [B1]\nCurrent falls exponentially as the capacitor charges [B1]\nBulb dims over about RC = 12.5 s and goes out [B1]",
      "year": "June 2024",
@@ -945,8 +945,8 @@
      "marks": 3,
      "prompt": "400 panels each deliver 0.40 A at 5.6 V to charge a 12 kWh battery. Calculate the charging time. (3)",
      "hints": [
-      "P total.",
-      "t = E/P."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: P total; t = E/P."
      ],
      "solution": "P = 400 × 0.40 × 5.6 = 896 W [M1]\nt = 12 000 ÷ 896 [M1]\n= 13 hours [A1]",
      "year": "June 2021",
@@ -971,8 +971,8 @@
      "marks": 4,
      "prompt": "A 12 V battery with internal resistance 0.50 Ω lights a bulb rated 40 W at 12 V. Calculate the terminal p.d. (4)",
      "hints": [
-      "R = V²/P.",
-      "Divider."
+      "Some of the emf is used up inside the cell itself: emf = terminal pd + current × internal resistance.",
+      "Key ideas to use: R = V²/P; divider."
      ],
      "solution": "R = 3.6 Ω [M1]\nI = 12 ÷ 4.1 = 2.9 A [M1]\nV = 2.9 × 3.6 [M1]\n= 10.5 V [A1]",
      "year": "June 2023",
@@ -984,8 +984,8 @@
      "marks": 3,
      "prompt": "A second identical bulb is switched on in parallel. Explain the effect on the first bulb's brightness. (3)",
      "hints": [
-      "Total resistance.",
-      "Lost volts."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: total resistance; lost volts."
      ],
      "solution": "Total resistance falls, current from battery increases [B1]\nMore lost volts across internal resistance [B1]\nTerminal p.d. falls, first bulb dims [B1]",
      "year": "June 2023",
@@ -997,8 +997,8 @@
      "marks": 3,
      "prompt": "A student says a straight-line I–V graph for a lamp between 3 V and 12 V shows it obeys Ohm's law. Evaluate this. (3)",
      "hints": [
-      "Through origin.",
-      "Range."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: through origin; range."
      ],
      "solution": "Ohm's law requires I ∝ V – line through the origin [B1]\nData don't extend below 2.5 V [B1]\nGradient changes / doesn't pass through origin, so claim invalid [B1]",
      "year": "June 2018",
@@ -1049,8 +1049,8 @@
      "marks": 2,
      "prompt": "An LDR and fixed resistor in series across 6 V each have 3.0 V in daylight. Describe the change in p.d. across the LDR in darkness. (2)",
      "hints": [
-      "Resistance rises.",
-      "Larger share."
+      "In a series circuit the bigger resistance takes the bigger share of the voltage. Decide which resistance changes first, then what happens to its share.",
+      "Key ideas to use: resistance rises; larger share."
      ],
      "solution": "LDR resistance increases [B1]\np.d. across it rises towards 6 V [B1]",
      "year": "June 2017",
@@ -1075,8 +1075,8 @@
      "marks": 3,
      "prompt": "(i) Describe the I–V graph of a diode. (1)\n(ii) Calculate the protective resistor for an LED rated 20 mA, 3.2 V on 5.0 V. (2)",
      "hints": [
-      "Threshold.",
-      "R = V/I."
+      "A diode only lets current through easily one way, and only once the pd across it is big enough.",
+      "Key ideas to use: threshold; R = V/I."
      ],
      "solution": "(i) No current in reverse; current rises steeply above a threshold forward p.d. [B1]\n(ii) R = (5.0 − 3.2) ÷ 0.020 [M1]\n= 90 Ω [A1]",
      "year": "June 2025",
@@ -1088,8 +1088,8 @@
      "marks": 2,
      "prompt": "A 104 cm² solar cell gives a maximum of 2.0 W in 1000 W m⁻² sunlight. Calculate its efficiency. (2)",
      "hints": [
-      "Input = IA.",
-      "Ratio."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: input = IA; ratio."
      ],
      "solution": "Input = 1000 × 0.0104 = 10.4 W [M1]\n19% [A1]",
      "year": "June 2025",
@@ -1114,8 +1114,8 @@
      "marks": 4,
      "prompt": "(i) Show an 8.5 V rms supply across 1.5 Ω gives about 48 W. (1)\n(ii) Calculate the time to heat 1.25 × 10⁻⁴ m³ of milk by 12 °C (c = 3930 J kg⁻¹ K⁻¹, ρ = 1050 kg m⁻³). (3)",
      "hints": [
-      "V²/R.",
-      "mcΔθ."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: V²/R; mcΔθ."
      ],
      "solution": "(i) P = 8.5² ÷ 1.5 = 48 W [B1]\n(ii) m = 0.131 kg [M1]\nE = 0.131 × 3930 × 12 = 6.2 × 10³ J [M1]\nt = 130 s [A1]",
      "year": "June 2025",
@@ -1127,8 +1127,8 @@
      "marks": 2,
      "prompt": "An LED with 1.9 V across it takes 18 mA from a 5.0 V supply through a resistor. Calculate the resistance. (2)",
      "hints": [
-      "Remaining p.d.",
-      "R = V/I."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: remaining p.d; R = V/I."
      ],
      "solution": "V = 3.1 V [M1]\nR = 170 Ω [A1]",
      "year": "June 2017",
@@ -1172,8 +1172,8 @@
      "marks": 3,
      "prompt": "An 80 kg dummy at 25 m s⁻¹ is stopped by a seat belt of cross-section 0.90 cm² and length 2.0 m. Show that the belt must absorb about 1.4 × 10⁸ J m⁻³. (3)",
      "hints": [
-      "Kinetic energy.",
-      "Belt volume."
+      "The change in momentum is fixed by the crash. Making it take longer makes the force smaller: force = change in momentum ÷ time.",
+      "Key ideas to use: kinetic energy; belt volume."
      ],
      "solution": "Ek = ½ × 80 × 25² = 2.5 × 10⁴ J [M1]\nVolume = 0.90 × 10⁻⁴ × 2.0 = 1.8 × 10⁻⁴ m³ [M1]\nEnergy per unit volume = 1.4 × 10⁸ J m⁻³ [A1]",
      "year": "June 2019",
@@ -1198,8 +1198,8 @@
      "marks": 3,
      "prompt": "(i) Show that the terminal velocity of a small sphere (ignoring upthrust) is v = 2ρgr²/9η. (2)\n(ii) State one condition for Stokes' law to apply. (1)",
      "hints": [
-      "Weight = drag.",
-      "Laminar."
+      "Compare the weight with the drag at each moment. Drag grows with speed, so the resultant force shrinks until the two forces balance.",
+      "Key ideas to use: weight = drag; laminar."
      ],
      "solution": "(i) (4/3)πr³ρg = 6πηrv [M1]\nRearranges to v = 2ρgr²/9η [A1]\n(ii) Laminar flow / small spherical object / low speed [B1]",
      "year": "June 2018",
@@ -1211,8 +1211,8 @@
      "marks": 2,
      "prompt": "Explain why Stokes' law overestimates the terminal velocity of large raindrops. (2)",
      "hints": [
-      "Turbulence.",
-      "Shape."
+      "Compare the weight with the drag at each moment. Drag grows with speed, so the resultant force shrinks until the two forces balance.",
+      "Key ideas to use: turbulence; shape."
      ],
      "solution": "At high speeds flow becomes turbulent [B1]\nDrag is much greater than Stokes' law predicts / drops deform [B1]",
      "year": "June 2018",
@@ -1224,8 +1224,8 @@
      "marks": 4,
      "prompt": "A ball bearing of radius 5.0 mm (density 7750 kg m⁻³) falls 25.0 cm through honey (density 1360 kg m⁻³) in a mean time of 6.37 s.\n(i) Calculate its terminal velocity. (1)\n(ii) Calculate the viscosity using η = 2r²g(ρ_B − ρ_H)/9v. (3)",
      "hints": [
-      "v = d/t.",
-      "Substitute."
+      "Compare the weight with the drag at each moment. Drag grows with speed, so the resultant force shrinks until the two forces balance.",
+      "Key ideas to use: v = d/t; substitute."
      ],
      "solution": "(i) 0.250 ÷ 6.37 = 0.039 m s⁻¹ [B1]\n(ii) 2 × (5.0 × 10⁻³)² × 9.81 × 6390 [M1]\n÷ (9 × 0.039) [M1]\n= 8.9 Pa s [A1]",
      "year": "June 2022",
@@ -1250,8 +1250,8 @@
      "marks": 3,
      "prompt": "Describe how to measure the extension of a spring as accurately as possible. (3)",
      "hints": [
-      "Fiducial marker.",
-      "Eye level."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: fiducial marker; eye level."
      ],
      "solution": "Attach a pointer to the spring and read against a vertical metre rule [B1]\nEye level with the pointer to avoid parallax [B1]\nCheck the rule is vertical with a set square; take readings loading and unloading [B1]",
      "year": "June 2022",
@@ -1315,8 +1315,8 @@
      "marks": 5,
      "prompt": "(i) Give one advantage of a reference wire in Searle's apparatus. (1)\n(ii) A brass wire 2.50 m long and 0.56 mm in diameter extends 0.40 mm under 5.0 N. Calculate its Young modulus. (4)",
      "hints": [
-      "Compensates.",
-      "E = FL/AΔx."
+      "Stress is force ÷ area, strain is extension ÷ original length, and the Young modulus is stress ÷ strain. The area under a force–extension graph is energy.",
+      "Key ideas to use: compensates; E = FL/AΔx."
      ],
      "solution": "(i) Compensates for temperature changes / sagging of the support [B1]\n(ii) A = 2.46 × 10⁻⁷ m² [M1]\nStress = 2.0 × 10⁷ Pa; strain = 1.6 × 10⁻⁴ [M1]\nE = stress ÷ strain [M1]\n= 1.3 × 10¹¹ Pa [A1]",
      "year": "June 2023",
@@ -1328,8 +1328,8 @@
      "marks": 3,
      "prompt": "Explain why a Young modulus test wire should be long and thin. (3)",
      "hints": [
-      "Large extension.",
-      "Large stress."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: large extension; large stress."
      ],
      "solution": "Long wire gives a larger extension for a given strain [B1]\nThin wire gives a larger stress for a given force [B1]\nReduces percentage uncertainty in extension [B1]",
      "year": "June 2023",
@@ -1341,8 +1341,8 @@
      "marks": 2,
      "prompt": "Two identical springs of stiffness k are joined end to end. Give the combined stiffness and compare the energy stored for the same force. (2)",
      "hints": [
-      "Series.",
-      "E = F²/2k."
+      "Extension is the new length minus the original length. Force = k × extension, and the energy stored is ½ × k × extension².",
+      "Key ideas to use: series; E = F²/2k."
      ],
      "solution": "Combined stiffness k/2 [B1]\nEnergy stored doubles [B1]",
      "year": "June 2021",
@@ -1354,8 +1354,8 @@
      "marks": 2,
      "prompt": "Calculate the extension of a 1.5 m steel wire (A = 3.1 × 10⁻⁶ m², E = 1.8 × 10¹¹ Pa) holding 24 kg. (2)",
      "hints": [
-      "x = FL/AE.",
-      "m."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: x = FL/AE; m."
      ],
      "solution": "24 × 9.81 × 1.5 ÷ (3.1 × 10⁻⁶ × 1.8 × 10¹¹) [M1]\n6.3 × 10⁻⁴ m [A1]",
      "year": "June 2021",
@@ -1367,8 +1367,8 @@
      "marks": 2,
      "prompt": "A spring of stiffness 200 N m⁻¹ is stretched 5.0 cm. Calculate the elastic strain energy. (2)",
      "hints": [
-      "½kx².",
-      "J."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: ½kx²; J."
      ],
      "solution": "½ × 200 × 0.050² [M1]\n0.25 J [A1]",
      "year": "June 2024",
@@ -1380,8 +1380,8 @@
      "marks": 2,
      "prompt": "A wire's length and diameter are both doubled and the force is doubled. How does the extension change? (2)",
      "hints": [
-      "x ∝ FL/d².",
-      "Combine."
+      "Extension is the new length minus the original length. Force = k × extension, and the energy stored is ½ × k × extension².",
+      "Key ideas to use: x ∝ FL/d²; combine."
      ],
      "solution": "2 × 2 ÷ 4 [M1]\nExtension unchanged [A1]",
      "year": "June 2024",
@@ -1393,8 +1393,8 @@
      "marks": 3,
      "prompt": "Find the effective stiffness of two identical springs in parallel and compare with resistors in parallel. (3)",
      "hints": [
-      "Forces add.",
-      "Same extension."
+      "Extension is the new length minus the original length. Force = k × extension, and the energy stored is ½ × k × extension².",
+      "Key ideas to use: forces add; same extension."
      ],
      "solution": "Each spring carries half the force for the same extension [B1]\nk_eff = 2k [B1]\nResistors in parallel give R/2 – springs behave the opposite way [B1]",
      "year": "June 2018",
@@ -1445,8 +1445,8 @@
      "marks": 3,
      "prompt": "An air bubble (r = 6.8 × 10⁻³ m) rises at constant speed through chocolate (ρ = 925 kg m⁻³, η = 52.6 Pa s). Ignoring the bubble's weight, calculate its speed. (3)",
      "hints": [
-      "Upthrust = drag.",
-      "6πηrv."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: upthrust = drag; 6πηrv."
      ],
      "solution": "4/3 πr³ρg = 6πηrv [M1]\nv = 2r²ρg ÷ 9η [M1]\n= 1.8 × 10⁻³ m s⁻¹ [A1]",
      "year": "June 2025",
@@ -1458,8 +1458,8 @@
      "marks": 3,
      "prompt": "A ball (r = 4.25 × 10⁻³ m, ρ = 7750 kg m⁻³) falls 22.5 cm in 9.7 s through chocolate (ρ = 1330 kg m⁻³). Calculate the viscosity. (3)",
      "hints": [
-      "Terminal velocity.",
-      "η = 2r²Δρg/9v."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: terminal velocity; η = 2r²Δρg/9v."
      ],
      "solution": "v = 0.0232 m s⁻¹ [M1]\nη = 2 × (4.25 × 10⁻³)² × 6420 × 9.81 ÷ (9 × 0.0232) [M1]\n= 11 Pa s [A1]",
      "year": "June 2024",
@@ -1484,8 +1484,8 @@
      "marks": 2,
      "prompt": "Sound travels through steel (ρ = 7850 kg m⁻³) at 6000 m s⁻¹. Use v = √(E/ρ) to find its Young modulus. (2)",
      "hints": [
-      "E = ρv².",
-      "Pa."
+      "Stress is force ÷ area, strain is extension ÷ original length, and the Young modulus is stress ÷ strain. The area under a force–extension graph is energy.",
+      "Key ideas to use: E = ρv²; pa."
      ],
      "solution": "E = 7850 × 6000² [M1]\n= 2.8 × 10¹¹ Pa [A1]",
      "year": "June 2017",
@@ -1555,8 +1555,8 @@
      "marks": 2,
      "prompt": "Explain why the lens separation in a refracting telescope equals fₒ + fₑ when the final image is at infinity. (2)",
      "hints": [
-      "Shared focal point.",
-      "Parallel rays."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: shared focal point; parallel rays."
      ],
      "solution": "Objective forms the image at its focal point [B1]\nWhich must be at the eyepiece's focal point for parallel rays to emerge [B1]",
      "year": "June 2022",
@@ -1568,8 +1568,8 @@
      "marks": 4,
      "prompt": "A nylon string (density 1100 kg m⁻³, diameter 1.00 mm, length 0.50 m) vibrates at a fundamental frequency of 300 Hz. Calculate the tension. (4)",
      "hints": [
-      "μ = ρA.",
-      "v = 2Lf."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: μ = ρA; v = 2Lf."
      ],
      "solution": "μ = 1100 × π × (0.50 × 10⁻³)² = 8.6 × 10⁻⁴ kg m⁻¹ [M1]\nv = 2 × 0.50 × 300 = 300 m s⁻¹ [M1]\nT = μv² [M1]\n= 78 N [A1]",
      "year": "June 2022",
@@ -1581,8 +1581,8 @@
      "marks": 4,
      "prompt": "Explain how a neon lamp produces a visible line spectrum. (4)",
      "hints": [
-      "Collisions.",
-      "Discrete levels."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: collisions; discrete levels."
      ],
      "solution": "Electrons collide with neon atoms, exciting atomic electrons to higher levels [B1]\nElectrons return to lower levels emitting photons [B1]\nEnergy levels are discrete, so photon energies are specific [B1]\nE = hf gives specific frequencies – lines [B1]",
      "year": "June 2022",
@@ -1607,8 +1607,8 @@
      "marks": 2,
      "prompt": "Explain why sound diffracts noticeably around a doorway but light doesn't. (2)",
      "hints": [
-      "Wavelength.",
-      "Gap size."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: wavelength; gap size."
      ],
      "solution": "Diffraction is greatest when gap ≈ wavelength [B1]\nSound wavelength ~1 m; light ~10⁻⁷ m [B1]",
      "year": "June 2022",
@@ -1620,8 +1620,8 @@
      "marks": 3,
      "prompt": "Explain the pattern produced when electrons pass one at a time through a double slit. (3)",
      "hints": [
-      "Wave behaviour.",
-      "Detection as particles."
+      "Bright or loud points happen where the path difference is a whole number of wavelengths. Half a wavelength out gives cancellation.",
+      "Key ideas to use: wave behaviour; detection as particles."
      ],
      "solution": "Each electron is detected at a point (particle) [B1]\nOver time an interference pattern of bands builds up [B1]\nElectrons behave as waves passing through both slits; λ = h/p [B1]",
      "year": "June 2018",
@@ -1646,8 +1646,8 @@
      "marks": 2,
      "prompt": "A +5.0 D converging lens and a −2.0 D diverging lens are in contact. Calculate the combined power and focal length. (2)",
      "hints": [
-      "Add powers.",
-      "f = 1/P."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: add powers; f = 1/P."
      ],
      "solution": "P = +3.0 D [B1]\nf = 0.33 m [B1]",
      "year": "June 2018",
@@ -1685,8 +1685,8 @@
      "marks": 2,
      "prompt": "Describe what happens to the intensity of polarised light through a polariser rotated through 360°. (2)",
      "hints": [
-      "Max and min.",
-      "Twice."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: max and min; twice."
      ],
      "solution": "Intensity varies between maximum and zero [B1]\nTwo maxima and two minima per rotation [B1]",
      "year": "June 2023",
@@ -1711,8 +1711,8 @@
      "marks": 4,
      "prompt": "(i) Define threshold frequency. (1)\n(ii) Explain why a threshold frequency contradicts the wave theory of light. (2)\n(iii) Define a photon. (1)",
      "hints": [
-      "Minimum frequency.",
-      "Energy builds up."
+      "One photon gives all its energy to one electron. Compare hf with the work function: anything left over is the electron's kinetic energy.",
+      "Key ideas to use: minimum frequency; energy builds up."
      ],
      "solution": "(i) Minimum frequency of radiation that releases electrons from a surface [B1]\n(ii) Wave theory predicts energy builds up with time at any frequency [B1]\nSo emission should eventually occur below the threshold – it doesn't [B1]\n(iii) A quantum of electromagnetic radiation, energy hf [B1]",
      "year": "June 2024",
@@ -1737,8 +1737,8 @@
      "marks": 5,
      "prompt": "A vibrating string shows three loops over 0.60 m. It has μ = 9.0 × 10⁻⁴ kg m⁻¹ and tension from a 10 g mass. Calculate the frequency of vibration. (5)",
      "hints": [
-      "λ from loops.",
-      "v = √(T/μ)."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: λ from loops; v = √(T/μ)."
      ],
      "solution": "λ = 0.40 m [M1]\nT = 0.010 × 9.81 = 0.098 N [M1]\nv = √(0.098 ÷ 9.0 × 10⁻⁴) [M1]\n= 10.4 m s⁻¹ [M1]\nf = 26 Hz [A1]",
      "year": "June 2024",
@@ -1750,8 +1750,8 @@
      "marks": 4,
      "prompt": "Show that the hydrogen-alpha line (656 nm) comes from a transition between −1.51 eV and −3.40 eV. (4)",
      "hints": [
-      "E = hc/λ.",
-      "In eV."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: E = hc/λ; in eV."
      ],
      "solution": "E = 6.63 × 10⁻³⁴ × 3.0 × 10⁸ ÷ 656 × 10⁻⁹ = 3.03 × 10⁻¹⁹ J [M1]\n= 1.89 eV [M1]\n−1.51 − (−3.40) = 1.89 eV [M1]\nMatches n = 3 → n = 2 [A1]",
      "year": "June 2024",
@@ -1763,8 +1763,8 @@
      "marks": 2,
      "prompt": "State two changes that increase the angle of electron diffraction rings. (2)",
      "hints": [
-      "Longer wavelength.",
-      "Lower p.d."
+      "A particle's wavelength is λ = h ÷ mv, so more momentum means a shorter wavelength. Diffraction shows wave behaviour.",
+      "Key ideas to use: longer wavelength; lower p.d."
      ],
      "solution": "Lower accelerating p.d. (longer λ) [B1]\nTarget with smaller atomic spacing [B1]",
      "year": "June 2024",
@@ -1789,8 +1789,8 @@
      "marks": 2,
      "prompt": "A converging lens of focal length 5.0 cm has an object at 10 cm. Describe the image. (2)",
      "hints": [
-      "At 2f.",
-      "Same size."
+      "Draw two rays: one parallel to the axis, which passes through the focus, and one straight through the centre of the lens. Magnification is image height ÷ object height.",
+      "Key ideas to use: at 2f; same size."
      ],
      "solution": "Real, inverted [B1]\nSame size, 10 cm from the lens [B1]",
      "year": "June 2021",
@@ -1841,8 +1841,8 @@
      "marks": 2,
      "prompt": "Explain why interference fringes need coherent light. (2)",
      "hints": [
-      "Constant phase difference.",
-      "Stable."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: constant phase difference; stable."
      ],
      "solution": "Coherent sources have a constant phase difference [B1]\nOtherwise the pattern changes too fast to see [B1]",
      "year": "June 2018",
@@ -1854,8 +1854,8 @@
      "marks": 4,
      "prompt": "Unpolarised light passes through two polarising filters, and the second is rotated through 180°. Describe and explain the transmitted intensity. (4)",
      "hints": [
-      "Halves first.",
-      "Crossed."
+      "Only transverse waves can be polarised, because their vibrations can be limited to one plane.",
+      "Key ideas to use: halves first; crossed."
      ],
      "solution": "First filter transmits half the intensity (one plane only) [B1]\nMaximum I₀/2 when the filters are aligned [B1]\nZero when crossed at 90° [B1]\nIntensity varies smoothly, maximum again at 180° [B1]",
      "year": "June 2017",
@@ -1867,8 +1867,8 @@
      "marks": 4,
      "prompt": "A negatively charged zinc plate keeps its charge in visible light but discharges in UV, and a larger plate discharges faster. Explain. (4)",
      "hints": [
-      "Photon energy.",
-      "More photons."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: photon energy; more photons."
      ],
      "solution": "Visible photons have energy below the work function [B1]\nUV photons exceed the work function, releasing electrons [B1]\nCharge falls as electrons leave [B1]\nLarger area receives more photons per second [B1]",
      "year": "June 2017",
@@ -1919,8 +1919,8 @@
      "marks": 3,
      "prompt": "Explain why goggles let swimmers see clearly underwater. (3)",
      "hints": [
-      "Water at cornea.",
-      "Air restores."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: water at cornea; air restores."
      ],
      "solution": "Water's refractive speed is close to the cornea's, so little refraction at the cornea [B1]\nEye loses most of its focusing power [B1]\nGoggles keep air in front of the cornea, restoring refraction [B1]",
      "year": "June 2017",
@@ -1932,8 +1932,8 @@
      "marks": 1,
      "prompt": "An object 6.5 cm from a lens forms an image 9.8 cm away. Calculate the magnification. (1)",
      "hints": [
-      "v/u.",
-      "Ratio."
+      "Draw two rays: one parallel to the axis, which passes through the focus, and one straight through the centre of the lens. Magnification is image height ÷ object height.",
+      "Key ideas to use: v/u; ratio."
      ],
      "solution": "1.5 [B1]",
      "year": "June 2017",
@@ -1958,8 +1958,8 @@
      "marks": 4,
      "prompt": "Explain how a laser interferometer detects a tiny change in one arm's length when the beams start half a wavelength out of step. (4)",
      "hints": [
-      "Destructive.",
-      "Path change."
+      "Bright or loud points happen where the path difference is a whole number of wavelengths. Half a wavelength out gives cancellation.",
+      "Key ideas to use: destructive; path change."
      ],
      "solution": "Beams initially interfere destructively: no light at the detector [B1]\nArm change alters the path difference [B1]\nBeams no longer cancel fully [B1]\nDetector intensity rises, revealing the change [B1]",
      "year": "June 2017",
@@ -1997,8 +1997,8 @@
      "marks": 3,
      "prompt": "(i) Calculate the wavelength of a 2.0 × 10¹³ eV gamma photon. (2)\n(ii) Explain why a source receding at 750 m s⁻¹ barely shifts it. (1)",
      "hints": [
-      "λ = hc/E.",
-      "v/c."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: λ = hc/E; v/c."
      ],
      "solution": "(i) E = 3.2 × 10⁻⁶ J [M1]\nλ = 6.2 × 10⁻²⁰ m [A1]\n(ii) v/c = 2.5 × 10⁻⁶, so the fractional shift is tiny [B1]",
      "year": "June 2025",
@@ -2023,8 +2023,8 @@
      "marks": 3,
      "prompt": "10.7 GHz microwaves reflected from a metal sheet give minima about 1.5 cm apart. Explain using a calculation. (3)",
      "hints": [
-      "λ = c/f.",
-      "Node spacing λ/2."
+      "The angle of incidence equals the angle of reflection, and both are measured from the normal.",
+      "Key ideas to use: λ = c/f; node spacing λ/2."
      ],
      "solution": "λ = 3.0 × 10⁸ ÷ 1.07 × 10¹⁰ = 2.8 cm [M1]\nIncident and reflected waves form a stationary wave [B1]\nNodes are λ/2 = 1.4 cm apart – matches [A1]",
      "year": "June 2025",
@@ -2081,8 +2081,8 @@
      "marks": 4,
      "prompt": "An electron of momentum 15 GeV/c strikes a stationary proton. The electron scatters at 30° with momentum 6.0 GeV/c. Calculate the magnitude of the proton's momentum. (4)",
      "hints": [
-      "Resolve.",
-      "Conserve each component."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: resolve; conserve each component."
      ],
      "solution": "Electron after: x = 5.2, y = 3.0 GeV/c [M1]\nProton: x = 15 − 5.2 = 9.8 GeV/c [M1]\ny = −3.0 GeV/c [M1]\np = √(9.8² + 3.0²) = 10.3 GeV/c [A1]",
      "year": "June 2022",
@@ -2094,8 +2094,8 @@
      "marks": 2,
      "prompt": "Explain why GeV/c is a valid unit of momentum. (2)",
      "hints": [
-      "Energy ÷ speed.",
-      "Base units."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: energy ÷ speed; base units."
      ],
      "solution": "GeV is energy (kg m² s⁻²); c is speed (m s⁻¹) [M1]\nQuotient gives kg m s⁻¹, the unit of momentum [A1]",
      "year": "June 2022",
@@ -2120,8 +2120,8 @@
      "marks": 4,
      "prompt": "A centrifuge of radius 8.0 m rotates at 60 revolutions per minute.\n(i) Calculate its angular velocity. (2)\n(ii) Calculate the acceleration at the rim in terms of g. (2)",
      "hints": [
-      "ω = 2πf.",
-      "a = ω²r."
+      "Something moving in a circle is always accelerating towards the centre. Decide which real force provides mv² ÷ r.",
+      "Key ideas to use: ω = 2πf; a = ω²r."
      ],
      "solution": "(i) f = 1.0 Hz [M1]\nω = 6.3 rad s⁻¹ [A1]\n(ii) a = (2π)² × 8.0 = 316 m s⁻² [M1]\n≈ 32g [A1]",
      "year": "June 2018",
@@ -2133,8 +2133,8 @@
      "marks": 3,
      "prompt": "Explain why, in a line of touching steel balls, an incoming ball causes only the last ball to move off. (3)",
      "hints": [
-      "Momentum.",
-      "Kinetic energy."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: momentum; kinetic energy."
      ],
      "solution": "Collisions are (almost) elastic [B1]\nBoth momentum and kinetic energy are conserved [B1]\nOnly one ball leaving at the same speed satisfies both [B1]",
      "year": "June 2018",
@@ -2159,8 +2159,8 @@
      "marks": 3,
      "prompt": "Stone A hits identical stationary stone B head-on elastically. Explain why A stops and B moves off at A's original speed. (3)",
      "hints": [
-      "Two conservation laws.",
-      "Equal masses."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: two conservation laws; equal masses."
      ],
      "solution": "Momentum conserved: mv = mv_A + mv_B [B1]\nKinetic energy conserved: ½mv² = ½mv_A² + ½mv_B² [B1]\nOnly solution with equal masses: v_A = 0, v_B = v [B1]",
      "year": "June 2019",
@@ -2185,8 +2185,8 @@
      "marks": 3,
      "prompt": "The ISS orbits at radius 6800 km with period 92 minutes. Calculate its centripetal acceleration. (3)",
      "hints": [
-      "a = 4π²r/T².",
-      "Seconds."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: a = 4π²r/T²; seconds."
      ],
      "solution": "T = 5520 s [M1]\na = 4π² × 6.8 × 10⁶ ÷ 5520² [M1]\n= 8.8 m s⁻² [A1]",
      "year": "June 2021",
@@ -2198,8 +2198,8 @@
      "marks": 3,
      "prompt": "Discuss whether astronauts on the ISS are truly weightless. (3)",
      "hints": [
-      "Gravity still acts.",
-      "Free fall."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: gravity still acts; free fall."
      ],
      "solution": "Gravitational force on them is still about 90% of that on Earth [B1]\nThey and the ISS are in free fall together [B1]\nNormal contact force is zero, so they feel weightless [B1]",
      "year": "June 2021",
@@ -2211,8 +2211,8 @@
      "marks": 4,
      "prompt": "(i) Explain why there is a maximum safe speed on a curved track. (2)\n(ii) The minimum safe radius is 1600 m at 200 km h⁻¹. Calculate it for 300 km h⁻¹. (2)",
      "hints": [
-      "Centripetal force limit.",
-      "r ∝ v²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: centripetal force limit; r ∝ v²."
      ],
      "solution": "(i) Required centripetal force mv²/r increases with speed [B1]\nTrack can only provide limited force, so above a certain speed the train can't follow the curve [B1]\n(ii) r = 1600 × (300/200)² [M1]\n= 3600 m [A1]",
      "year": "June 2024",
@@ -2224,8 +2224,8 @@
      "marks": 3,
      "prompt": "Calculate the momentum of an alpha particle (mass 6.64 × 10⁻²⁷ kg) with kinetic energy 7.0 × 10⁻¹³ J. (3)",
      "hints": [
-      "p = √(2mEk).",
-      "Substitute."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: p = √(2mEk); substitute."
      ],
      "solution": "p = √(2 × 6.64 × 10⁻²⁷ × 7.0 × 10⁻¹³) [M1]\n= √(9.3 × 10⁻³⁹) [M1]\n= 9.6 × 10⁻²⁰ kg m s⁻¹ [A1]",
      "year": "June 2024",
@@ -2250,8 +2250,8 @@
      "marks": 2,
      "prompt": "(i) Define an elastic interaction. (1)\n(ii) Explain why gold atoms are barely affected by alpha scattering. (1)",
      "hints": [
-      "KE conserved.",
-      "Massive."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: KE conserved; massive."
      ],
      "solution": "(i) Total kinetic energy is conserved [B1]\n(ii) Gold nuclei are very massive, so gain negligible kinetic energy [B1]",
      "year": "June 2024",
@@ -2263,8 +2263,8 @@
      "marks": 2,
      "prompt": "A 420 kg solar car with a 4.5 kW motor travels at 20 m s⁻¹ with 100 N of resistance. Calculate its acceleration. (2)",
      "hints": [
-      "F = P/v.",
-      "Net force."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: F = P/v; net force."
      ],
      "solution": "Driving force = 4500 ÷ 20 = 225 N [M1]\na = 125 ÷ 420 = 0.30 m s⁻² [A1]",
      "year": "June 2021",
@@ -2276,8 +2276,8 @@
      "marks": 3,
      "prompt": "Show that power = moment × angular velocity, starting from P = W/t. (3)",
      "hints": [
-      "W = Fs.",
-      "s = rθ."
+      "Something moving in a circle is always accelerating towards the centre. Decide which real force provides mv² ÷ r.",
+      "Key ideas to use: W = Fs; s = rθ."
      ],
      "solution": "P = Fs/t, with s = rθ for rotation [M1]\nP = F × r × θ/t [M1]\n= moment × ω [A1]",
      "year": "June 2017",
@@ -2289,8 +2289,8 @@
      "marks": 3,
      "prompt": "An electrostatic motor has two spheres 4.0 cm from the pivot, each pushed with 0.040 N. Deduce whether it could power a 0.5 W pump at 200 rad s⁻¹. (3)",
      "hints": [
-      "Torque = 2Fr.",
-      "P = τω."
+      "Only electrons move when things are rubbed together. The object that gains electrons becomes negative and the other is left positive.",
+      "Key ideas to use: torque = 2Fr; P = τω."
      ],
      "solution": "Torque = 2 × 0.040 × 0.040 = 3.2 × 10⁻³ N m [M1]\nP = 3.2 × 10⁻³ × 200 = 0.64 W [M1]\nJust enough for the pump [A1]",
      "year": "June 2017",
@@ -2302,8 +2302,8 @@
      "marks": 2,
      "prompt": "Name the forces acting on a mass moving in a horizontal circle on a string, and what provides the centripetal force. (2)",
      "hints": [
-      "Two forces.",
-      "Horizontal component."
+      "Something moving in a circle is always accelerating towards the centre. Decide which real force provides mv² ÷ r.",
+      "Key ideas to use: two forces; horizontal component."
      ],
      "solution": "Weight and tension only [B1]\nHorizontal component of tension provides the centripetal force [B1]",
      "year": "June 2017",
@@ -2328,8 +2328,8 @@
      "marks": 3,
      "prompt": "Explain how apparent weight changes around a vertical loop ride. (3)",
      "hints": [
-      "Normal force.",
-      "Top vs bottom."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: normal force; top vs bottom."
      ],
      "solution": "Bottom: R − mg = mv²/r, so apparent weight is greatest [B1]\nTop: R + mg = mv²/r, so apparent weight is least [B1]\nRiders stay in seats if v²/r ≥ g at the top [B1]",
      "year": "June 2021",
@@ -2360,8 +2360,8 @@
      "marks": 2,
      "prompt": "An a.c. supply has a period of 0.025 s and peak p.d. of 5.0 V. Calculate its frequency and rms p.d. (2)",
      "hints": [
-      "f = 1/T.",
-      "÷ √2."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: f = 1/T; ÷ √2."
      ],
      "solution": "40 Hz [B1]\n3.5 V [B1]",
      "year": "June 2022",
@@ -2373,8 +2373,8 @@
      "marks": 3,
      "prompt": "A smoothed rectifier output falls from 4.0 V to 3.0 V in 10 ms between peaks through a 2.2 kΩ load. Calculate the smoothing capacitance. (3)",
      "hints": [
-      "V = V₀e^(−t/RC).",
-      "ln(4/3)."
+      "Use Q = CV for charge and ½CV² for energy. When a capacitor discharges, everything falls exponentially with time constant RC.",
+      "Key ideas to use: V = V₀e^(−t/RC); ln(4/3)."
      ],
      "solution": "RC = 0.010 ÷ ln(4.0/3.0) [M1]\n= 0.035 s [M1]\nC = 16 μF [A1]",
      "year": "June 2022",
@@ -2399,8 +2399,8 @@
      "marks": 4,
      "prompt": "Explain how electrons are accelerated in a linear accelerator. (4)",
      "hints": [
-      "Drift tubes.",
-      "Alternating p.d."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: drift tubes; alternating p.d."
      ],
      "solution": "Electrons pass through a series of drift tubes connected to an alternating p.d. [B1]\nAccelerated across gaps between tubes [B1]\nNo field inside the tubes; p.d. reverses while electrons are inside [B1]\nTubes get longer as electrons speed up so timing stays matched [B1]",
      "year": "June 2022",
@@ -2412,8 +2412,8 @@
      "marks": 4,
      "prompt": "A copper disc sits near a rotating magnet in an eddy-current clutch.\n(i) Explain why a current is induced in the disc. (2)\n(ii) Use Lenz's law to explain why the disc rotates. (2)",
      "hints": [
-      "Changing flux.",
-      "Opposes relative motion."
+      "A pd is induced only while the magnetic field through the coil is changing. A faster change, a stronger field or more turns gives a bigger pd.",
+      "Key ideas to use: changing flux; opposes relative motion."
      ],
      "solution": "(i) Moving magnet changes the flux through the disc [B1]\nemf induced (Faraday) drives eddy currents [B1]\n(ii) Induced currents oppose the relative motion [B1]\nSo the disc is dragged round in the magnet's direction [B1]",
      "year": "June 2022",
@@ -2425,8 +2425,8 @@
      "marks": 2,
      "prompt": "Calculate the angular speed of a motor rotating at 600 rev min⁻¹. (2)",
      "hints": [
-      "rev/s.",
-      "2πf."
+      "Something moving in a circle is always accelerating towards the centre. Decide which real force provides mv² ÷ r.",
+      "Key ideas to use: rev/s; 2πf."
      ],
      "solution": "f = 10 Hz [M1]\nω = 63 rad s⁻¹ [A1]",
      "year": "June 2022",
@@ -2438,8 +2438,8 @@
      "marks": 4,
      "prompt": "Explain why the current in a motor is large at switch-on and falls as the motor speeds up. (4)",
      "hints": [
-      "Faraday.",
-      "Lenz."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: Faraday; Lenz."
      ],
      "solution": "Rotating coil cuts magnetic flux, inducing an emf (Faraday) [B1]\nThe emf opposes the supply (Lenz) – back emf [B1]\nAt switch-on there is no back emf so current is maximum [B1]\nAs speed increases, back emf increases and current falls [B1]",
      "year": "June 2018",
@@ -2451,8 +2451,8 @@
      "marks": 4,
      "prompt": "A charged sphere has a potential gradient of 2.0 × 10⁶ V over 0.50 m near 30 cm from its centre. Air ionises above 3.0 × 10⁶ V m⁻¹.\n(i) Calculate the field strength. (2)\n(ii) State whether air ionises there. (2)",
      "hints": [
-      "E = ΔV/Δr.",
-      "Compare."
+      "Between parallel plates the field is uniform, E = V ÷ d. Around a point charge it follows an inverse square law, so distance matters a lot.",
+      "Key ideas to use: E = ΔV/Δr; compare."
      ],
      "solution": "(i) E = 2.0 × 10⁶ ÷ 0.50 [M1]\n= 4.0 × 10⁶ V m⁻¹ [A1]\n(ii) Greater than 3.0 × 10⁶ V m⁻¹ [M1]\nAir is ionised [A1]",
      "year": "June 2018",
@@ -2464,8 +2464,8 @@
      "marks": 2,
      "prompt": "Explain why a person inside an earthed metal cage is safe from a high-voltage discharge. (2)",
      "hints": [
-      "Charge on outside.",
-      "No field inside."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: charge on outside; no field inside."
      ],
      "solution": "Charge flows through the cage to earth [B1]\nField inside a conducting enclosure is zero [B1]",
      "year": "June 2018",
@@ -2477,8 +2477,8 @@
      "marks": 2,
      "prompt": "Calculate the energy stored in a 40 μF capacitor charged to 1.5 V. (2)",
      "hints": [
-      "½CV².",
-      "J."
+      "Use Q = CV for charge and ½CV² for energy. When a capacitor discharges, everything falls exponentially with time constant RC.",
+      "Key ideas to use: ½CV²; J."
      ],
      "solution": "½ × 40 × 10⁻⁶ × 1.5² [M1]\n4.5 × 10⁻⁵ J [A1]",
      "year": "June 2018",
@@ -2490,8 +2490,8 @@
      "marks": 3,
      "prompt": "Protons move in a 27 km circumference ring with a magnetic flux density of 8.3 T. Calculate their momentum. (3)",
      "hints": [
-      "r = C/2π.",
-      "p = BQr."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: r = C/2π; p = BQr."
      ],
      "solution": "r = 27 000 ÷ 2π = 4.3 × 10³ m [M1]\np = 8.3 × 1.6 × 10⁻¹⁹ × 4.3 × 10³ [M1]\n= 5.7 × 10⁻¹⁵ kg m s⁻¹ [A1]",
      "year": "June 2018",
@@ -2503,8 +2503,8 @@
      "marks": 4,
      "prompt": "Explain how a shaker torch lights an LED. (4)",
      "hints": [
-      "Moving magnet.",
-      "Diode and capacitor."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: moving magnet; diode and capacitor."
      ],
      "solution": "Magnet moving through the coil induces an emf [B1]\nAlternating current pulses are produced [B1]\nDiode lets current flow one way to charge the capacitor [B1]\nCapacitor stores charge and discharges through the LED [B1]",
      "year": "June 2022",
@@ -2529,8 +2529,8 @@
      "marks": 4,
      "prompt": "Explain why a steel pan heats up on an induction hob whose coil carries alternating current. (4)",
      "hints": [
-      "Changing field.",
-      "Eddy currents."
+      "A pd is induced only while the magnetic field through the coil is changing. A faster change, a stronger field or more turns gives a bigger pd.",
+      "Key ideas to use: changing field; eddy currents."
      ],
      "solution": "Alternating current produces a changing magnetic field [B1]\nChanging flux through the pan base induces an emf [B1]\nEddy currents flow in the pan [B1]\nResistance of the steel causes heating (I²R) [B1]",
      "year": "June 2023",
@@ -2542,8 +2542,8 @@
      "marks": 2,
      "prompt": "Explain why induction hobs use a frequency much higher than mains. (2)",
      "hints": [
-      "Rate of change.",
-      "Larger emf."
+      "A pd is induced only while the magnetic field through the coil is changing. A faster change, a stronger field or more turns gives a bigger pd.",
+      "Key ideas to use: rate of change; larger emf."
      ],
      "solution": "Faster rate of change of flux [B1]\nLarger induced emf and eddy currents, so more heating [B1]",
      "year": "June 2023",
@@ -2555,8 +2555,8 @@
      "marks": 3,
      "prompt": "A 2.0 mF capacitor is connected to a supply V = 6.0 sin(100πt).\n(i) Calculate the rms p.d. and frequency. (2)\n(ii) Calculate the maximum energy stored. (1)",
      "hints": [
-      "ω = 2πf.",
-      "½CV²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: ω = 2πf; ½CV²."
      ],
      "solution": "(i) Vrms = 4.2 V [B1]\nf = 50 Hz [B1]\n(ii) ½ × 2.0 × 10⁻³ × 6.0² = 0.036 J [B1]",
      "year": "June 2023",
@@ -2568,8 +2568,8 @@
      "marks": 2,
      "prompt": "Explain why an ideal capacitor dissipates no net power over a full a.c. cycle. (2)",
      "hints": [
-      "Charges and discharges.",
-      "Phase."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: charges and discharges; phase."
      ],
      "solution": "Energy stored in one quarter cycle is returned in the next [B1]\nCurrent and p.d. are π/2 out of phase, so mean power is zero [B1]",
      "year": "June 2023",
@@ -2581,8 +2581,8 @@
      "marks": 3,
      "prompt": "Describe how the split ring and brushes keep a d.c. motor rotating. (3)",
      "hints": [
-      "Reverse current.",
-      "Half turn."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: reverse current; half turn."
      ],
      "solution": "Brushes connect the supply to the rotating coil through the split ring [B1]\nSplit ring reverses the current every half turn [B1]\nSo forces on each side keep turning the coil the same way [B1]",
      "year": "June 2023",
@@ -2594,8 +2594,8 @@
      "marks": 2,
      "prompt": "Show that a capacitor's p.d. halves in a time of 0.69RC. (2)",
      "hints": [
-      "V = V₀e^(−t/RC).",
-      "ln 2."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: V = V₀e^(−t/RC); ln 2."
      ],
      "solution": "½ = e^(−t/RC) [M1]\nt = RC ln 2 = 0.69RC [A1]",
      "year": "June 2023",
@@ -2620,8 +2620,8 @@
      "marks": 4,
      "prompt": "(i) Air breaks down at 3.0 × 10⁶ V m⁻¹. Calculate the minimum p.d. for sparks across a 2.5 mm gap. (2)\n(ii) Explain why a voltmeter reading drops when sparks occur from a supply with high internal resistance. (2)",
      "hints": [
-      "V = Ed.",
-      "Current flows."
+      "Some of the emf is used up inside the cell itself: emf = terminal pd + current × internal resistance.",
+      "Key ideas to use: V = Ed; current flows."
      ],
      "solution": "(i) V = 3.0 × 10⁶ × 2.5 × 10⁻³ [M1]\n= 7500 V [A1]\n(ii) Sparks allow current to flow [B1]\nLarge lost volts across the internal resistance [B1]",
      "year": "June 2024",
@@ -2633,8 +2633,8 @@
      "marks": 4,
      "prompt": "Describe how a coil rotating in a magnetic field acts as a regenerative brake. (4)",
      "hints": [
-      "Induced emf.",
-      "Opposing force."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: induced emf; opposing force."
      ],
      "solution": "Wheel turns coil in the magnetic field, inducing an emf [B1]\nCurrent flows to charge a battery / return to the grid [B1]\nCurrent in the field produces a force opposing the motion (Lenz) [B1]\nKinetic energy converted to electrical energy rather than heat [B1]",
      "year": "June 2024",
@@ -2672,8 +2672,8 @@
      "marks": 4,
      "prompt": "Explain why a suspended aluminium ring follows a magnet that is pulled away from it. (4)",
      "hints": [
-      "Flux decreases.",
-      "Attraction."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: flux decreases; attraction."
      ],
      "solution": "Flux through the ring decreases [B1]\nemf and current induced in the ring (Faraday) [B1]\nCurrent opposes the change, trying to maintain flux (Lenz) [B1]\nRing is attracted towards the magnet [B1]",
      "year": "June 2018",
@@ -2737,8 +2737,8 @@
      "marks": 3,
      "prompt": "A 50 μF capacitor charges through 100 Ω from a 5 V, 20 Hz square wave. Explain why it charges almost fully each half cycle. (3)",
      "hints": [
-      "τ = RC.",
-      "Half period."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: τ = RC; half period."
      ],
      "solution": "τ = 5.0 ms [M1]\nHalf period = 25 ms = 5τ [M1]\nCapacitor is almost fully charged / discharged each half cycle [A1]",
      "year": "June 2017",
@@ -2750,8 +2750,8 @@
      "marks": 4,
      "prompt": "Describe how the p.d.s across the resistor and capacitor change after a capacitor is connected to a battery through a resistor. (4)",
      "hints": [
-      "Current decays.",
-      "Sum = emf."
+      "Use Q = CV for charge and ½CV² for energy. When a capacitor discharges, everything falls exponentially with time constant RC.",
+      "Key ideas to use: current decays; sum = emf."
      ],
      "solution": "Initially all p.d. across the resistor, none across the capacitor [B1]\nCapacitor p.d. rises as charge builds [B1]\nResistor p.d. falls exponentially as current decreases [B1]\nTheir sum always equals the e.m.f. [B1]",
      "year": "June 2017",
@@ -2789,8 +2789,8 @@
      "marks": 4,
      "prompt": "Explain how a cyclotron accelerates protons. (4)",
      "hints": [
-      "Field across gap.",
-      "Magnetic field curves."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: field across gap; magnetic field curves."
      ],
      "solution": "Alternating p.d. across the gap accelerates protons each crossing [B1]\nMagnetic field makes them move in semicircles in the dees [B1]\nRadius increases with speed [B1]\nTime per half-orbit is constant, so a fixed frequency works [B1]",
      "year": "June 2017",
@@ -2802,8 +2802,8 @@
      "marks": 2,
      "prompt": "Calculate the speed of a 23 MeV proton (non-relativistic). (2)",
      "hints": [
-      "Convert to J.",
-      "v = √(2E/m)."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: convert to J; v = √(2E/m)."
      ],
      "solution": "E = 3.7 × 10⁻¹² J [M1]\nv = 6.6 × 10⁷ m s⁻¹ [A1]",
      "year": "June 2017",
@@ -2815,8 +2815,8 @@
      "marks": 5,
      "prompt": "(i) The potential is −16 V at 0.06 m from a point charge. Show the charge is about −0.1 nC. (2)\n(ii) A detector needs at least 120 V m⁻¹. Test whether it detects the charge at 10 cm. (3)",
      "hints": [
-      "Q = Vr/k.",
-      "E = kQ/r²."
+      "Between parallel plates the field is uniform, E = V ÷ d. Around a point charge it follows an inverse square law, so distance matters a lot.",
+      "Key ideas to use: Q = Vr/k; E = kQ/r²."
      ],
      "solution": "(i) Q = −16 × 0.06 ÷ 8.99 × 10⁹ [M1]\n= −1.1 × 10⁻¹⁰ C [A1]\n(ii) E = 8.99 × 10⁹ × 1.07 × 10⁻¹⁰ ÷ 0.10² [M1]\n= 96 V m⁻¹ [M1]\nLess than 120 V m⁻¹, so not detected [A1]",
      "year": "June 2025",
@@ -2828,8 +2828,8 @@
      "marks": 2,
      "prompt": "A pion with momentum 1.1 × 10⁻¹⁹ N s follows a 0.60 m radius track. Calculate B. (2)",
      "hints": [
-      "r = p/BQ.",
-      "Rearrange."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: r = p/BQ; rearrange."
      ],
      "solution": "B = 1.1 × 10⁻¹⁹ ÷ (1.6 × 10⁻¹⁹ × 0.60) [M1]\n= 1.1 T [A1]",
      "year": "June 2025",
@@ -2841,8 +2841,8 @@
      "marks": 5,
      "prompt": "(i) Explain why linac drift tubes get longer. (2)\n(ii) ²³⁸U with 80 electrons removed gains 200 MeV per nucleon. Calculate the accelerating p.d. (3)",
      "hints": [
-      "Constant frequency.",
-      "V = E/Q."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: constant frequency; V = E/Q."
      ],
      "solution": "(i) Ions speed up after each gap [B1]\nWith constant a.c. frequency, they must spend equal time in each tube [B1]\n(ii) Total KE = 200 × 238 = 4.76 × 10⁴ MeV [M1]\nCharge = 80e [M1]\nV = 6.0 × 10⁸ V [A1]",
      "year": "June 2025",
@@ -2867,8 +2867,8 @@
      "marks": 5,
      "prompt": "(i) Calculate B for protons at 3.0 × 10⁷ m s⁻¹ in a 27 km circumference ring. (3)\n(ii) Calculate the maximum mass creatable from 13 600 GeV. (2)",
      "hints": [
-      "r = C/2π.",
-      "m = E/c²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: r = C/2π; m = E/c²."
      ],
      "solution": "(i) r = 4300 m [M1]\nB = mv/er [M1]\n= 7.3 × 10⁻⁵ T [A1]\n(ii) E = 2.18 × 10⁻⁶ J [M1]\nm = 2.4 × 10⁻²³ kg [A1]",
      "year": "June 2025",
@@ -2880,8 +2880,8 @@
      "marks": 2,
      "prompt": "A 15.5 cm wire carrying 4.55 A raises a balance reading by 5.65 g. Calculate B. (2)",
      "hints": [
-      "F = mg.",
-      "B = F/Il."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: F = mg; B = F/Il."
      ],
      "solution": "F = 5.65 × 10⁻³ × 9.81 = 0.0554 N [M1]\nB = 0.0554 ÷ (4.55 × 0.155) = 0.079 T [A1]",
      "year": "June 2021",
@@ -2893,8 +2893,8 @@
      "marks": 7,
      "prompt": "Chlorine-35 ions (34.97 u, +e) are accelerated through 8.50 kV.\n(i) Show their speed is about 2.2 × 10⁵ m s⁻¹. (3)\n(ii) A selector uses 135 V across 2.5 cm and 24.5 mT. Check it's suitable. (2)\n(iii) Calculate their radius in 0.35 T. (2)",
      "hints": [
-      "eV = ½mv².",
-      "v = E/B."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: eV = ½mv²; v = E/B."
      ],
      "solution": "(i) m = 5.81 × 10⁻²⁶ kg [M1]\nv = √(2 × 1.6 × 10⁻¹⁹ × 8500 ÷ 5.81 × 10⁻²⁶) [M1]\n= 2.2 × 10⁵ m s⁻¹ [A1]\n(ii) E = 5400 V m⁻¹; v = E/B = 2.2 × 10⁵ m s⁻¹ [M1]\nMatches, so suitable [A1]\n(iii) r = mv/eB [M1]\n= 0.22 m [A1]",
      "year": "June 2017",
@@ -2938,8 +2938,8 @@
      "marks": 3,
      "prompt": "Explain why a cosmic-ray proton must have more than 140 MeV of kinetic energy to create a pion in a collision with a stationary proton. (3)",
      "hints": [
-      "Momentum.",
-      "Products must move."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: momentum; products must move."
      ],
      "solution": "Momentum must be conserved [B1]\nSo products can't be at rest and must have kinetic energy [B1]\nExtra energy beyond the pion's rest energy is needed [B1]",
      "year": "June 2022",
@@ -2951,8 +2951,8 @@
      "marks": 2,
      "prompt": "Explain why high-energy electrons are needed to probe the structure of protons. (2)",
      "hints": [
-      "de Broglie.",
-      "Small wavelength."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: de Broglie; small wavelength."
      ],
      "solution": "Wavelength λ = h/p must be comparable to / smaller than quark scale (~10⁻¹⁶ m) [B1]\nRequires very large momentum / energy [B1]",
      "year": "June 2022",
@@ -2964,8 +2964,8 @@
      "marks": 4,
      "prompt": "Describe the standard model of particle physics. (4)",
      "hints": [
-      "Quarks and leptons.",
-      "Exchange bosons."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: quarks and leptons; exchange bosons."
      ],
      "solution": "Six quarks and six leptons (plus antiparticles) [B1]\nHadrons made of quarks: baryons qqq, mesons qq̄ [B1]\nForces carried by exchange bosons (photon, W, Z, gluon) [B1]\nHiggs boson gives particles mass [B1]",
      "year": "June 2018",
@@ -2990,8 +2990,8 @@
      "marks": 2,
      "prompt": "Explain why Ek = p²/2m gives a wrong energy for LHC protons. (2)",
      "hints": [
-      "Relativistic.",
-      "Near c."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: relativistic; near c."
      ],
      "solution": "Protons travel close to c [B1]\nClassical formula doesn't apply; relativistic effects mean E ≈ pc [B1]",
      "year": "June 2018",
@@ -3003,8 +3003,8 @@
      "marks": 2,
      "prompt": "Describe thermionic emission. (2)",
      "hints": [
-      "Heated filament.",
-      "Electrons gain energy."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: heated filament; electrons gain energy."
      ],
      "solution": "A metal filament is heated [B1]\nElectrons gain enough energy to escape the surface [B1]",
      "year": "June 2022",
@@ -3029,8 +3029,8 @@
      "marks": 4,
      "prompt": "A neutral Δ⁰ at rest decays into a proton and a pion.\n(i) Deduce the charge of the pion and write the equation. (2)\n(ii) Explain why the Δ⁰ must be a baryon. (1)\n(iii) Compare the momenta of the two products. (1)",
      "hints": [
-      "Charge conservation.",
-      "Baryon number."
+      "Check each conserved quantity in turn: charge, baryon number, lepton number (and strangeness in strong interactions). The totals must match on both sides.",
+      "Key ideas to use: charge conservation; baryon number."
      ],
      "solution": "(i) Pion is negative [B1]\nΔ⁰ → p + π⁻ [B1]\n(ii) Baryon number conserved; products have B = 1 [B1]\n(iii) Equal and opposite momenta (total momentum zero) [B1]",
      "year": "June 2023",
@@ -3042,8 +3042,8 @@
      "marks": 4,
      "prompt": "Δ⁰ has mass 1232 MeV/c²; proton 938 MeV/c²; pion 140 MeV/c².\n(i) Convert the Δ⁰ mass to kg. (2)\n(ii) Explain why the products' masses don't add up to the Δ⁰ mass. (2)",
      "hints": [
-      "MeV to J.",
-      "Kinetic energy."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: meV to J; kinetic energy."
      ],
      "solution": "(i) 1232 × 1.6 × 10⁻¹³ ÷ 9.0 × 10¹⁶ [M1]\n= 2.2 × 10⁻²⁷ kg [A1]\n(ii) 154 MeV becomes kinetic energy of the products [B1]\nTotal energy (rest + kinetic) is conserved, not mass alone [B1]",
      "year": "June 2023",
@@ -3055,8 +3055,8 @@
      "marks": 2,
      "prompt": "Explain why muons from cosmic rays reach the ground despite their short half-life. (2)",
      "hints": [
-      "Time dilation.",
-      "Fast."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: time dilation; fast."
      ],
      "solution": "Muons travel near c [B1]\nTheir lifetime is dilated in the Earth's frame [B1]",
      "year": "June 2023",
@@ -3068,8 +3068,8 @@
      "marks": 1,
      "prompt": "State the numbers of protons and neutrons in ¹⁷₈O. (1)",
      "hints": [
-      "Z = 8.",
-      "17 − 8."
+      "The bottom number is the number of protons. The top number is protons plus neutrons, so subtract to find the neutrons.",
+      "Key ideas to use: Z = 8; 17 − 8."
      ],
      "solution": "8 protons, 9 neutrons [B1]",
      "year": "June 2023",
@@ -3094,8 +3094,8 @@
      "marks": 4,
      "prompt": "(i) State two features of all leptons. (2)\n(ii) Write the equation for μ⁺ decaying to a positron and two neutrinos. (2)",
      "hints": [
-      "Fundamental.",
-      "Lepton number."
+      "Check each conserved quantity in turn: charge, baryon number, lepton number (and strangeness in strong interactions). The totals must match on both sides.",
+      "Key ideas to use: fundamental; lepton number."
      ],
      "solution": "(i) Fundamental particles [B1]\nNot affected by the strong force [B1]\n(ii) μ⁺ → e⁺ + νₑ [M1]\n+ ν̄_μ [A1]",
      "year": "June 2024",
@@ -3107,8 +3107,8 @@
      "marks": 3,
      "prompt": "Describe the role of the magnetic field in a particle detector. (3)",
      "hints": [
-      "Curves tracks.",
-      "Radius and direction."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: curves tracks; radius and direction."
      ],
      "solution": "Charged particles follow curved paths [B1]\nDirection of curvature shows the sign of charge [B1]\nRadius gives momentum (r = p/BQ) [B1]",
      "year": "June 2024",
@@ -3120,8 +3120,8 @@
      "marks": 4,
      "prompt": "Deduce whether an alpha particle with 7.0 × 10⁻¹³ J of kinetic energy can get within 5.0 × 10⁻¹⁴ m of a gold nucleus (Z = 79). (4)",
      "hints": [
-      "Ek = kQq/r.",
-      "Compare."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: ek = kQq/r; compare."
      ],
      "solution": "r = kQq/Ek [M1]\n= 8.99 × 10⁹ × 79 × 2 × (1.6 × 10⁻¹⁹)² ÷ 7.0 × 10⁻¹³ [M1]\n= 5.2 × 10⁻¹⁴ m [A1]\nJust doesn't reach 5.0 × 10⁻¹⁴ m [B1]",
      "year": "June 2024",
@@ -3146,8 +3146,8 @@
      "marks": 3,
      "prompt": "A Λ (rest energy 1115 MeV) with 4950 MeV kinetic energy decays into a proton (938 MeV) and pion (140 MeV). Calculate their total kinetic energy. (3)",
      "hints": [
-      "Total energy conserved.",
-      "Subtract rest energies."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: total energy conserved; subtract rest energies."
      ],
      "solution": "Total energy = 6065 MeV [M1]\nRest energies of products = 1078 MeV [M1]\nKE = 4987 MeV [A1]",
      "year": "June 2021",
@@ -3159,8 +3159,8 @@
      "marks": 4,
      "prompt": "(i) Calculate the closest approach of a 7.7 MeV alpha particle to a gold nucleus (Z = 79). (3)\n(ii) Explain why fewer alpha particles scatter from aluminium foil (Z = 13). (1)",
      "hints": [
-      "kQq/E.",
-      "Smaller charge."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: kQq/E; smaller charge."
      ],
      "solution": "(i) E = 1.23 × 10⁻¹² J [M1]\nr = 3.64 × 10⁻²⁶ ÷ 1.23 × 10⁻¹² [M1]\n= 3.0 × 10⁻¹⁴ m [A1]\n(ii) Aluminium nucleus has a smaller charge, so weaker repulsion [B1]",
      "year": "June 2021",
@@ -3172,8 +3172,8 @@
      "marks": 3,
      "prompt": "A 5.5 MeV alpha particle approaches a gold nucleus head-on. Calculate its closest approach. (3)",
      "hints": [
-      "Convert to J.",
-      "kQq/E."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: convert to J; kQq/E."
      ],
      "solution": "E = 8.8 × 10⁻¹³ J [M1]\nr = 8.99 × 10⁹ × 158 × (1.6 × 10⁻¹⁹)² ÷ 8.8 × 10⁻¹³ [M1]\n= 4.1 × 10⁻¹⁴ m [A1]",
      "year": "June 2018",
@@ -3211,8 +3211,8 @@
      "marks": 3,
      "prompt": "Explain why each decay is impossible: Λ⁰ → e⁺ + e⁻, Λ⁰ → n, Λ⁰ → p + π⁰. (3)",
      "hints": [
-      "Baryon number.",
-      "Charge."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: baryon number; charge."
      ],
      "solution": "e⁺e⁻: baryon number not conserved [B1]\nSingle neutron: momentum and energy can't both be conserved [B1]\np + π⁰: charge not conserved [B1]",
      "year": "June 2017",
@@ -3224,8 +3224,8 @@
      "marks": 2,
      "prompt": "Explain how a cosmic-ray proton can create a heavier Λ⁰. (2)",
      "hints": [
-      "Kinetic energy.",
-      "E = mc²."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: kinetic energy; E = mc²."
      ],
      "solution": "Proton has large kinetic energy [B1]\nEnergy converted into mass of new particles [B1]",
      "year": "June 2017",
@@ -3237,8 +3237,8 @@
      "marks": 3,
      "prompt": "Explain why a Λ⁰ can't be seen directly in a detector, but can be studied. (3)",
      "hints": [
-      "No charge.",
-      "Decay products."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no charge; decay products."
      ],
      "solution": "Neutral, so leaves no track [B1]\nDecays into charged particles that do leave tracks [B1]\nTheir momenta reveal its properties [B1]",
      "year": "June 2017",
@@ -3250,8 +3250,8 @@
      "marks": 2,
      "prompt": "Match two alpha scattering observations to their conclusions. (2)",
      "hints": [
-      "Most pass through.",
-      "Few rebound."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: most pass through; few rebound."
      ],
      "solution": "Most pass straight through: atom mostly empty space [B1]\nFew come straight back: small, dense, charged nucleus [B1]",
      "year": "June 2017",
@@ -3263,8 +3263,8 @@
      "marks": 3,
      "prompt": "Use the binding energy per nucleon curve to explain why fission and fusion both release energy. (3)",
      "hints": [
-      "Peak at Fe-56.",
-      "Increase in BE."
+      "Light nuclei join to make a heavier one and release energy. They are both positive, so they need very high temperature and pressure to get close enough.",
+      "Key ideas to use: peak at Fe-56; increase in BE."
      ],
      "solution": "Curve peaks around iron-56 [B1]\nFission of heavy nuclei and fusion of light nuclei both increase BE per nucleon [B1]\nIncrease in binding energy is released [B1]",
      "year": "June 2017",
@@ -3276,8 +3276,8 @@
      "marks": 3,
      "prompt": "State and explain the conditions needed for sustained fusion. (3)",
      "hints": [
-      "Electrostatic repulsion.",
-      "Collision rate."
+      "Light nuclei join to make a heavier one and release energy. They are both positive, so they need very high temperature and pressure to get close enough.",
+      "Key ideas to use: electrostatic repulsion; collision rate."
      ],
      "solution": "Very high temperature, so nuclei have enough KE to overcome repulsion [B1]\nHigh density, so collisions are frequent [B1]\nConfinement for long enough [B1]",
      "year": "June 2017",
@@ -3289,8 +3289,8 @@
      "marks": 3,
      "prompt": "(i) Complete Σ⁺ → π⁺ + ? and check conservation of charge and baryon number. (2)\n(ii) Give the quark content of Σ⁺ (one strange quark). (1)",
      "hints": [
-      "Neutral baryon.",
-      "Charge +1."
+      "Check each conserved quantity in turn: charge, baryon number, lepton number (and strangeness in strong interactions). The totals must match on both sides.",
+      "Key ideas to use: neutral baryon; charge +1."
      ],
      "solution": "(i) Neutron: charge +1 = +1 + 0 [B1]\nBaryon number 1 = 0 + 1 [B1]\n(ii) uus [B1]",
      "year": "June 2025",
@@ -3334,8 +3334,8 @@
      "marks": 5,
      "prompt": "A 15 g aluminium can at 293 K is melted (melting point 660 K, c = 902 J kg⁻¹ K⁻¹, L = 3.96 × 10⁵ J kg⁻¹). Calculate the energy needed. (5)",
      "hints": [
-      "Heat then melt.",
-      "Add."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: heat then melt; add."
      ],
      "solution": "Heating: 0.015 × 902 × 367 [M1]\n= 4.97 × 10³ J [A1]\nMelting: 0.015 × 3.96 × 10⁵ [M1]\n= 5.94 × 10³ J [A1]\nTotal 1.09 × 10⁴ J [A1]",
      "year": "June 2022",
@@ -3360,8 +3360,8 @@
      "marks": 2,
      "prompt": "Use pV = NkT and pV = ⅓Nm(c_rms)² to show that mean molecular kinetic energy is proportional to absolute temperature. (2)",
      "hints": [
-      "Equate.",
-      "½m(c²)."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: equate; ½m(c²)."
      ],
      "solution": "⅓Nm(c_rms)² = NkT [M1]\n½m(c_rms)² = 3/2 kT so KE ∝ T [A1]",
      "year": "June 2018",
@@ -3373,8 +3373,8 @@
      "marks": 3,
      "prompt": "Calculate the rms speed of oxygen molecules (mass 5.3 × 10⁻²⁶ kg) at 25 °C. (3)",
      "hints": [
-      "3/2 kT.",
-      "Kelvin."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 3/2 kT; kelvin."
      ],
      "solution": "T = 298 K [M1]\nc² = 3 × 1.38 × 10⁻²³ × 298 ÷ 5.3 × 10⁻²⁶ [M1]\nc_rms = 480 m s⁻¹ [A1]",
      "year": "June 2018",
@@ -3399,8 +3399,8 @@
      "marks": 5,
      "prompt": "A claim states that slapping a 0.90 kg chicken (c = 1770 J kg⁻¹ K⁻¹) 8000 times will cook it from 23 °C to 165 °C. Each slap is a 1.8 kg hand at 6.0 m s⁻¹ with 65% of its kinetic energy heating the chicken. Deduce whether 8000 slaps is enough. (5)",
      "hints": [
-      "mcΔθ.",
-      "KE per slap."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: mcΔθ; KE per slap."
      ],
      "solution": "Energy needed = 0.90 × 1770 × 142 = 2.26 × 10⁵ J [M1]\nKE per slap = ½ × 1.8 × 6.0² = 32.4 J [M1]\nUseful per slap = 21 J [M1]\nSlaps needed ≈ 1.1 × 10⁴ [M1]\nSo 8000 isn't enough [A1]",
      "year": "June 2022",
@@ -3412,8 +3412,8 @@
      "marks": 3,
      "prompt": "A 37.5 W heater warms a 0.986 kg aluminium block, whose temperature rises at 0.040 K s⁻¹. Calculate the specific heat capacity. (3)",
      "hints": [
-      "P = mc(Δθ/Δt).",
-      "Rearrange."
+      "Energy to warm something = mass × specific heat capacity × temperature change. Check the mass is in kg, and think about where energy is lost.",
+      "Key ideas to use: P = mc(Δθ/Δt); rearrange."
      ],
      "solution": "c = P ÷ (m × Δθ/Δt) [M1]\n= 37.5 ÷ (0.986 × 0.040) [M1]\n= 950 J kg⁻¹ K⁻¹ [A1]",
      "year": "June 2019",
@@ -3425,8 +3425,8 @@
      "marks": 3,
      "prompt": "Explain the significance of the temperature-axis intercept of a graph of gas volume against temperature in °C. (3)",
      "hints": [
-      "Extrapolate.",
-      "Zero volume."
+      "Think about the particles hitting the walls. How often do they hit, and how hard? In gas calculations the temperature must be in kelvin.",
+      "Key ideas to use: extrapolate; zero volume."
      ],
      "solution": "Extrapolating to zero volume [B1]\nGives absolute zero [B1]\nApproximately −273 °C, where molecules have minimum kinetic energy [B1]",
      "year": "June 2019",
@@ -3438,8 +3438,8 @@
      "marks": 2,
      "prompt": "A gas at 300 K has its volume halved and temperature raised to 450 K. By what factor does its pressure change? (2)",
      "hints": [
-      "pV/T constant.",
-      "Combine."
+      "Think about the particles hitting the walls. How often do they hit, and how hard? In gas calculations the temperature must be in kelvin.",
+      "Key ideas to use: pV/T constant; combine."
      ],
      "solution": "p₂/p₁ = (450/300) × 2 [M1]\n= 3 [A1]",
      "year": "June 2018",
@@ -3464,8 +3464,8 @@
      "marks": 3,
      "prompt": "Explain why a gas canister cools as the stove uses gas. (3)",
      "hints": [
-      "Fastest molecules escape.",
-      "Latent heat."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: fastest molecules escape; latent heat."
      ],
      "solution": "Liquid evaporates to replace gas [B1]\nFaster molecules leave, lowering mean kinetic energy [B1]\nEnergy for evaporation (latent heat) comes from the canister [B1]",
      "year": "June 2023",
@@ -3477,8 +3477,8 @@
      "marks": 4,
      "prompt": "A cylinder of length 0.20 m and radius 0.10 m holds gas at 200 kPa and 20 °C. Calculate the number of molecules. (4)",
      "hints": [
-      "V = πr²L.",
-      "pV = NkT."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: V = πr²L; pV = NkT."
      ],
      "solution": "V = π × 0.10² × 0.20 = 6.3 × 10⁻³ m³ [M1]\nT = 293 K [M1]\nN = 2.0 × 10⁵ × 6.3 × 10⁻³ ÷ (1.38 × 10⁻²³ × 293) [M1]\n= 3.1 × 10²³ [A1]",
      "year": "June 2023",
@@ -3516,8 +3516,8 @@
      "marks": 4,
      "prompt": "A 12 V, 4.0 A heater keeps water boiling for 5.0 minutes and 6.5 g evaporates.\n(i) Calculate the specific latent heat of vaporisation. (2)\n(ii) Explain how heat loss affects the result. (2)",
      "hints": [
-      "L = Pt/m.",
-      "Overestimate."
+      "Energy to warm something = mass × specific heat capacity × temperature change. Check the mass is in kg, and think about where energy is lost.",
+      "Key ideas to use: L = Pt/m; overestimate."
      ],
      "solution": "(i) L = 12 × 4.0 × 300 ÷ 0.0065 [M1]\n= 2.2 × 10⁶ J kg⁻¹ [A1]\n(ii) Some heater energy is lost to the surroundings [B1]\nSo calculated L is too large [B1]",
      "year": "June 2023",
@@ -3555,8 +3555,8 @@
      "marks": 2,
      "prompt": "Use pV = NkT and pV = ⅓Nm(c_rms)² to show the mean kinetic energy is 3/2 kT. (2)",
      "hints": [
-      "Equate.",
-      "½m(c²)."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: equate; ½m(c²)."
      ],
      "solution": "⅓Nm(c_rms)² = NkT [M1]\n½m(c_rms)² = 3/2 kT [A1]",
      "year": "June 2024",
@@ -3581,8 +3581,8 @@
      "marks": 3,
      "prompt": "A diver of volume 8.0 × 10⁻⁶ m³ and mass 0.0059 kg floats. Show that about 0.02 N is needed to push it under. (3)",
      "hints": [
-      "Upthrust = ρVg.",
-      "Difference."
+      "Pressure in a liquid comes from the weight of liquid above, so it grows with depth and density: p = hρg.",
+      "Key ideas to use: upthrust = ρVg; difference."
      ],
      "solution": "Upthrust = 1000 × 8.0 × 10⁻⁶ × 9.81 = 0.078 N [M1]\nWeight = 0.058 N [M1]\nForce = 0.020 N [A1]",
      "year": "June 2017",
@@ -3594,8 +3594,8 @@
      "marks": 2,
      "prompt": "Show that the diver (mass 0.0059 kg) sinks when the displaced volume falls below about 6 × 10⁻⁶ m³. (2)",
      "hints": [
-      "Upthrust = weight.",
-      "V = m/ρ."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: upthrust = weight; V = m/ρ."
      ],
      "solution": "ρVg = mg [M1]\nV = 0.0059 ÷ 1000 = 5.9 × 10⁻⁶ m³ [A1]",
      "year": "June 2017",
@@ -3646,8 +3646,8 @@
      "marks": 5,
      "prompt": "(i) A heater takes 8.20 A at 230 V. Find the time to heat 0.655 kg of water from 22.5 °C to 100.0 °C. (3)\n(ii) 95.0 g of steam is condensed in 125 s. Calculate the rate of energy transfer (L = 2.26 × 10⁶ J kg⁻¹). (2)",
      "hints": [
-      "P = VI.",
-      "mL/t."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: P = VI; mL/t."
      ],
      "solution": "(i) P = 1890 W [M1]\nE = 0.655 × 4190 × 77.5 = 2.13 × 10⁵ J [M1]\nt = 113 s [A1]\n(ii) 0.0950 × 2.26 × 10⁶ ÷ 125 [M1]\n= 1.7 × 10³ W [A1]",
      "year": "June 2021",
@@ -3659,8 +3659,8 @@
      "marks": 3,
      "prompt": "Explain why air sealed at constant volume loses pressure when cooled. (3)",
      "hints": [
-      "Slower molecules.",
-      "Momentum change."
+      "Think about the particles hitting the walls. How often do they hit, and how hard? In gas calculations the temperature must be in kelvin.",
+      "Key ideas to use: slower molecules; momentum change."
      ],
      "solution": "Molecules have lower mean kinetic energy, so move slower [B1]\nSmaller momentum change per collision [B1]\nFewer collisions per second, so less force per area [B1]",
      "year": "June 2025",
@@ -3672,8 +3672,8 @@
      "marks": 1,
      "prompt": "Calculate the mean kinetic energy of an atom at 3100 K. (1)",
      "hints": [
-      "3/2 kT.",
-      "J."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: 3/2 kT; J."
      ],
      "solution": "6.4 × 10⁻²⁰ J [B1]",
      "year": "June 2017",
@@ -3691,8 +3691,8 @@
      "marks": 4,
      "prompt": "A hydrogen line of laboratory wavelength 486.1 nm is observed at 490.0 nm from a star.\n(i) Calculate the star's velocity. (3)\n(ii) Explain why longer-wavelength lines shift by more. (1)",
      "hints": [
-      "z = Δλ/λ.",
-      "Δλ ∝ λ."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: z = Δλ/λ; δλ ∝ λ."
      ],
      "solution": "(i) z = 3.9 ÷ 486.1 = 8.0 × 10⁻³ [M1]\nv = zc [M1]\n= 2.4 × 10⁶ m s⁻¹ away [A1]\n(ii) Shift is a fixed fraction of the wavelength [B1]",
      "year": "June 2022",
@@ -3704,8 +3704,8 @@
      "marks": 3,
      "prompt": "Intensity from a star at Earth is 2.5 × 10⁻⁸ W m⁻² at a distance of 4.0 × 10¹⁶ m. Calculate its luminosity as a fraction of the Sun's (3.85 × 10²⁶ W). (3)",
      "hints": [
-      "L = 4πd²I.",
-      "Divide."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: L = 4πd²I; divide."
      ],
      "solution": "L = 4π × (4.0 × 10¹⁶)² × 2.5 × 10⁻⁸ [M1]\n= 5.0 × 10²⁶ W [M1]\n= 1.3 L☉ [A1]",
      "year": "June 2018",
@@ -3717,8 +3717,8 @@
      "marks": 4,
      "prompt": "Explain why particular frequencies are missing from a star's spectrum and how this shows its composition. (4)",
      "hints": [
-      "Cooler outer layer.",
-      "Fingerprint."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: cooler outer layer; fingerprint."
      ],
      "solution": "Light passes through cooler gas in the star's outer layers [B1]\nAtoms absorb photons whose energy equals differences between energy levels [B1]\nRe-emitted in all directions, so dark lines appear [B1]\nPattern of lines matches specific elements [B1]",
      "year": "June 2018",
@@ -3730,8 +3730,8 @@
      "marks": 3,
      "prompt": "Describe how trigonometric parallax measures the distance to a nearby star. (3)",
      "hints": [
-      "Six months apart.",
-      "Background stars."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: six months apart; background stars."
      ],
      "solution": "Measure the star's position against distant stars six months apart [B1]\nMeasure the angular shift (2p) [B1]\nd = r/tan p, with r the Earth–Sun distance [B1]",
      "year": "June 2018",
@@ -3743,8 +3743,8 @@
      "marks": 3,
      "prompt": "A galaxy 1.0 × 10²⁵ m away recedes at 2.2 × 10⁷ m s⁻¹. Estimate the age of the universe. (3)",
      "hints": [
-      "H₀ = v/d.",
-      "t = 1/H₀."
+      "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+      "Key ideas to use: H₀ = v/d; t = 1/H₀."
      ],
      "solution": "H₀ = 2.2 × 10⁷ ÷ 1.0 × 10²⁵ = 2.2 × 10⁻¹⁸ s⁻¹ [M1]\nt = 1/H₀ = 4.5 × 10¹⁷ s [M1]\n≈ 1.4 × 10¹⁰ years [A1]",
      "year": "June 2019",
@@ -3769,8 +3769,8 @@
      "marks": 2,
      "prompt": "A red giant is cooler than the Sun but much more luminous. Explain what this shows about its size. (2)",
      "hints": [
-      "L = 4πr²σT⁴.",
-      "Lower T."
+      "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+      "Key ideas to use: L = 4πr²σT⁴; lower T."
      ],
      "solution": "Lower T means less power per unit area [B1]\nSo surface area must be much larger [B1]",
      "year": "June 2022",
@@ -3795,8 +3795,8 @@
      "marks": 4,
      "prompt": "(i) Show that the age of the universe is approximately 1/H₀ and state one assumption. (2)\n(ii) Calculate H₀ in km s⁻¹ Mpc⁻¹ for an age of 13.8 × 10⁹ years (1 pc = 3.1 × 10¹⁶ m, 1 year = 3.16 × 10⁷ s). (2)",
      "hints": [
-      "t = d/v.",
-      "Convert units."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: t = d/v; convert units."
      ],
      "solution": "(i) t = d/v = d/(H₀d) = 1/H₀ [B1]\nAssumes constant rate of expansion [B1]\n(ii) H₀ = 1 ÷ (13.8 × 10⁹ × 3.16 × 10⁷) = 2.3 × 10⁻¹⁸ s⁻¹ [M1]\n× 3.1 × 10¹⁹ km (1 Mpc) = 71 km s⁻¹ Mpc⁻¹ [A1]",
      "year": "June 2023",
@@ -3821,8 +3821,8 @@
      "marks": 2,
      "prompt": "Explain why a main sequence star doesn't collapse under gravity. (2)",
      "hints": [
-      "Radiation pressure.",
-      "Balance."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: radiation pressure; balance."
      ],
      "solution": "Fusion in the core produces outward radiation / gas pressure [B1]\nBalances the inward gravitational force [B1]",
      "year": "June 2023",
@@ -3834,8 +3834,8 @@
      "marks": 2,
      "prompt": "A telescope with a converging objective and diverging eyepiece has magnification 8 and lenses 70 cm apart, with separation fₒ − fₑ. Calculate both focal lengths. (2)",
      "hints": [
-      "fₒ = 8fₑ.",
-      "7fₑ = 70."
+      "Draw two rays: one parallel to the axis, which passes through the focus, and one straight through the centre of the lens. Magnification is image height ÷ object height.",
+      "Key ideas to use: fₒ = 8fₑ; 7fₑ = 70."
      ],
      "solution": "fₑ = 10 cm [B1]\nfₒ = 80 cm [B1]",
      "year": "June 2023",
@@ -3847,8 +3847,8 @@
      "marks": 4,
      "prompt": "A star's spectrum peaks at 7.25 × 10⁻⁷ m and its radius is 3.0 × 10¹⁰ m. Calculate its luminosity. (4)",
      "hints": [
-      "Wien then Stefan.",
-      "L = 4πr²σT⁴."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: wien then Stefan; L = 4πr²σT⁴."
      ],
      "solution": "T = 2.9 × 10⁻³ ÷ 7.25 × 10⁻⁷ = 4000 K [M1]\nL = 4π × (3.0 × 10¹⁰)² × 5.67 × 10⁻⁸ × 4000⁴ [M1]\n= 1.13 × 10²² × 5.67 × 10⁻⁸ × 2.56 × 10¹⁴ [M1]\n= 1.6 × 10²⁹ W [A1]",
      "year": "June 2024",
@@ -3860,8 +3860,8 @@
      "marks": 2,
      "prompt": "A star recedes at 6.0 km s⁻¹. Calculate the observed wavelength of the 656.46 nm line. (2)",
      "hints": [
-      "Δλ = λv/c.",
-      "Add."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: δλ = λv/c; add."
      ],
      "solution": "Δλ = 656.46 × 6.0 × 10³ ÷ 3.0 × 10⁸ = 0.013 nm [M1]\n656.47 nm [A1]",
      "year": "June 2024",
@@ -3873,8 +3873,8 @@
      "marks": 4,
      "prompt": "Explain how gases in the Sun's atmosphere produce dark absorption lines. (4)",
      "hints": [
-      "Cooler gas.",
-      "Specific energies."
+      "Electrons can only sit at certain energy levels. A photon is emitted or absorbed with exactly the energy gap between two of them.",
+      "Key ideas to use: cooler gas; specific energies."
      ],
      "solution": "Continuous spectrum from the hotter surface passes through cooler gas [B1]\nAtoms absorb photons with energies equal to differences between energy levels [B1]\nRe-emitted in all directions [B1]\nSo those wavelengths are dimmer – dark lines unique to each element [B1]",
      "year": "June 2024",
@@ -3886,8 +3886,8 @@
      "marks": 2,
      "prompt": "Describe the Sun's path on an HR diagram from main sequence to white dwarf. (2)",
      "hints": [
-      "Red giant.",
-      "Bottom left."
+      "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+      "Key ideas to use: red giant; bottom left."
      ],
      "solution": "Main sequence → red giant (up and right) [B1]\n→ white dwarf (bottom left) [B1]",
      "year": "June 2024",
@@ -3899,8 +3899,8 @@
      "marks": 2,
      "prompt": "Show that a satellite's orbital speed doesn't depend on its mass. (2)",
      "hints": [
-      "GMm/r² = mv²/r.",
-      "Cancel m."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: GMm/r² = mv²/r; cancel m."
      ],
      "solution": "GMm/r² = mv²/r [M1]\nv = √(GM/r), independent of m [A1]",
      "year": "June 2024",
@@ -3912,8 +3912,8 @@
      "marks": 5,
      "prompt": "Black holes of 36M and 29M (M = 1.99 × 10³⁰ kg) are 6.5 × 10¹⁰ m apart. The 36M hole orbits 2.9 × 10¹⁰ m from the centre of mass.\n(i) Calculate the force between them. (2)\n(ii) Calculate the orbital period. (3)",
      "hints": [
-      "GMm/r².",
-      "F = mω²r."
+      "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+      "Key ideas to use: GMm/r²; F = mω²r."
      ],
      "solution": "(i) F = 6.67 × 10⁻¹¹ × 36 × 29 × (1.99 × 10³⁰)² ÷ (6.5 × 10¹⁰)² [M1]\n= 6.5 × 10³¹ N [A1]\n(ii) ω² = 6.5 × 10³¹ ÷ (36 × 1.99 × 10³⁰ × 2.9 × 10¹⁰) [M1]\nω = 5.6 × 10⁻⁶ rad s⁻¹ [M1]\nT = 1.1 × 10⁶ s [A1]",
      "year": "June 2017",
@@ -3925,8 +3925,8 @@
      "marks": 3,
      "prompt": "(i) Define a standard candle. (1)\n(ii) Explain why parallax fails for distant stars. (2)",
      "hints": [
-      "Known luminosity.",
-      "Tiny angle."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: known luminosity; tiny angle."
      ],
      "solution": "(i) Object of known luminosity [B1]\n(ii) Parallax angle becomes too small [B1]\nSmaller than the measurement uncertainty [B1]",
      "year": "June 2017",
@@ -3938,8 +3938,8 @@
      "marks": 3,
      "prompt": "Explain how distances beyond the range of standard candles are found. (3)",
      "hints": [
-      "Redshift.",
-      "Hubble's law."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: redshift; hubble's law."
      ],
      "solution": "Measure redshift of spectral lines [B1]\nCalculate recession speed v = zc [B1]\nDistance d = v/H₀ [B1]",
      "year": "June 2017",
@@ -3964,8 +3964,8 @@
      "marks": 2,
      "prompt": "A hydrogen line at 654.9 nm in the lab is observed at 656.3 nm. Calculate the star's speed. (2)",
      "hints": [
-      "v = cΔλ/λ.",
-      "Receding."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: v = cΔλ/λ; receding."
      ],
      "solution": "v = 3.0 × 10⁸ × 1.4 ÷ 654.9 [M1]\n= 6.4 × 10⁵ m s⁻¹ away [A1]",
      "year": "June 2017",
@@ -3977,8 +3977,8 @@
      "marks": 2,
      "prompt": "A 656.28 nm line from the Triangulum Galaxy is observed at 655.88 nm. Calculate its speed and direction. (2)",
      "hints": [
-      "v = cΔλ/λ.",
-      "Shorter wavelength."
+      "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+      "Key ideas to use: v = cΔλ/λ; shorter wavelength."
      ],
      "solution": "v = 3.0 × 10⁸ × 0.40 ÷ 656.28 [M1]\n= 1.8 × 10⁵ m s⁻¹ towards us [A1]",
      "year": "June 2025",
@@ -3990,8 +3990,8 @@
      "marks": 2,
      "prompt": "Barnard's star shows a 656.2 nm line at 656.0 nm. Calculate its velocity. (2)",
      "hints": [
-      "Δλ/λ = v/c.",
-      "Sign."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: δλ/λ = v/c; sign."
      ],
      "solution": "v = 3.0 × 10⁸ × 0.2 ÷ 656.2 [M1]\n= 9 × 10⁴ m s⁻¹ towards us [A1]",
      "year": "June 2017",
@@ -4016,8 +4016,8 @@
      "marks": 2,
      "prompt": "Explain how an HR diagram shows a star cluster is young. (2)",
      "hints": [
-      "Massive stars.",
-      "Main sequence."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: massive stars; main sequence."
      ],
      "solution": "Very massive, luminous stars are still on the main sequence [B1]\nThese have short lifetimes, so the cluster must be young [B1]",
      "year": "June 2021",
@@ -4048,8 +4048,8 @@
      "marks": 4,
      "prompt": "Isotopes X (half-life 10 days) and Y (half-life 5 days) start with equal numbers of nuclei. Explain why their activities are equal after 10 days. (4)",
      "hints": [
-      "A = λN.",
-      "λ ∝ 1/t½."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: A = λN; λ ∝ 1/t½."
      ],
      "solution": "After 10 days, N_X = N₀/2 and N_Y = N₀/4 [B1]\nλ_Y = 2λ_X [B1]\nA_X = λ_X N₀/2 [B1]\nA_Y = 2λ_X × N₀/4 = λ_X N₀/2 – equal [B1]",
      "year": "June 2022",
@@ -4087,8 +4087,8 @@
      "marks": 3,
      "prompt": "A sample of radium-226 (half-life 1600 years) has activity 2.0 Bq. Calculate the number of radium nuclei. (3)",
      "hints": [
-      "λ in s⁻¹.",
-      "N = A/λ."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: λ in s⁻¹; N = A/λ."
      ],
      "solution": "λ = 0.693 ÷ (1600 × 3.15 × 10⁷) = 1.375 × 10⁻¹¹ s⁻¹ [M1]\nN = 2.0 ÷ (1.375 × 10⁻¹¹) [M1]\n= 1.5 × 10¹¹ [A1]",
      "year": "June 2018",
@@ -4100,8 +4100,8 @@
      "marks": 3,
      "prompt": "²²⁶Ra (225.97713 u) decays to ²²²Rn (221.97040 u) and an alpha particle (4.00151 u). Calculate the energy released in MeV. (3)",
      "hints": [
-      "Mass difference.",
-      "× 931.5."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: mass difference; × 931.5."
      ],
      "solution": "Δm = 225.97713 − 221.97040 − 4.00151 = 0.00522 u [M1]\n× 931.5 [M1]\n= 4.9 MeV [A1]",
      "year": "June 2018",
@@ -4113,8 +4113,8 @@
      "marks": 2,
      "prompt": "Explain why a GM tube outside a sealed bottle detects beta but not alpha radiation from protactinium. (2)",
      "hints": [
-      "Penetration.",
-      "Bottle."
+      "Compare the three: alpha is a helium nucleus, beta is a fast electron from the nucleus, gamma is a wave. The more ionising the radiation, the less it penetrates.",
+      "Key ideas to use: penetration; bottle."
      ],
      "solution": "Alpha is absorbed by the solvent and plastic [B1]\nBeta penetrates the bottle wall [B1]",
      "year": "June 2022",
@@ -4126,8 +4126,8 @@
      "marks": 4,
      "prompt": "A caesium-137 source (half-life 30 years) has activity 1.0 × 10¹⁶ Bq. Calculate the time for its activity to fall to 100 Bq. (4)",
      "hints": [
-      "λ.",
-      "ln."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: λ; ln."
      ],
      "solution": "λ = 0.693 ÷ 30 = 0.0231 yr⁻¹ [M1]\nt = ln(1.0 × 10¹⁶ ÷ 100) ÷ λ [M1]\n= 32.2 ÷ 0.0231 [M1]\n= 1.4 × 10³ years [A1]",
      "year": "June 2022",
@@ -4152,8 +4152,8 @@
      "marks": 2,
      "prompt": "Explain why repeated background counts from a GM tube vary. (2)",
      "hints": [
-      "Random.",
-      "Mean."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: random; mean."
      ],
      "solution": "Radioactive decay is random [B1]\nCount over a long time and average [B1]",
      "year": "June 2022",
@@ -4178,8 +4178,8 @@
      "marks": 4,
      "prompt": "(i) Explain the meaning of spontaneous and random in radioactive decay. (2)\n(ii) Explain why a decay constant can be found despite decay being random. (2)",
      "hints": [
-      "No external cause.",
-      "Large numbers."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no external cause; large numbers."
      ],
      "solution": "(i) Spontaneous: not affected by external factors [B1]\nRandom: can't predict which nucleus will decay or when [B1]\n(ii) Each nucleus has a constant probability of decay [B1]\nWith very large numbers, the decay rate is predictable [B1]",
      "year": "June 2024",
@@ -4204,8 +4204,8 @@
      "marks": 4,
      "prompt": "Describe how to use a GM tube to find the percentage of a source's activity due to beta radiation. (4)",
      "hints": [
-      "Absorbers.",
-      "Background."
+      "Compare the three: alpha is a helium nucleus, beta is a fast electron from the nucleus, gamma is a wave. The more ionising the radiation, the less it penetrates.",
+      "Key ideas to use: absorbers; background."
      ],
      "solution": "Measure background count, then count with the source [B1]\nInsert paper to remove alpha; record count [B1]\nInsert aluminium (few mm) to remove beta; record count [B1]\nDifference between paper and aluminium counts ÷ total corrected count gives beta % [B1]",
      "year": "June 2024",
@@ -4230,8 +4230,8 @@
      "marks": 4,
      "prompt": "Explain how high-frequency radiation is produced when fast electrons hit metal atoms. (4)",
      "hints": [
-      "Inner electrons.",
-      "Large energy gaps."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: inner electrons; large energy gaps."
      ],
      "solution": "Fast electrons knock out inner-shell electrons [B1]\nOuter electrons drop into the vacancies [B1]\nEnergy gaps are large [B1]\nSo high-energy (X-ray) photons are emitted, hf = ΔE [B1]",
      "year": "June 2018",
@@ -4282,8 +4282,8 @@
      "marks": 3,
      "prompt": "Show 2.9 × 10¹⁷ K-40 nuclei (half-life 1.25 × 10⁹ years) have activity about 5 Bq. (3)",
      "hints": [
-      "λ in s⁻¹.",
-      "A = λN."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: λ in s⁻¹; A = λN."
      ],
      "solution": "λ = 0.693 ÷ (1.25 × 10⁹ × 3.16 × 10⁷) [M1]\n= 1.75 × 10⁻¹⁷ s⁻¹ [M1]\nA = 5.1 Bq [A1]",
      "year": "June 2017",
@@ -4308,8 +4308,8 @@
      "marks": 2,
      "prompt": "Explain why a GM tube detects only a small fraction of a source's decays. (2)",
      "hints": [
-      "All directions.",
-      "Absorption."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: all directions; absorption."
      ],
      "solution": "Radiation is emitted in all directions; few enter the tube [B1]\nSome betas are absorbed by the sample / air / tube window [B1]",
      "year": "June 2017",
@@ -4321,8 +4321,8 @@
      "marks": 1,
      "prompt": "Explain why K-40 (half-life 1.25 × 10⁹ years) is a better test source than Sr-90 (29 years). (1)",
      "hints": [
-      "Constant activity.",
-      "Long life."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: constant activity; long life."
      ],
      "solution": "Activity effectively constant over the source's lifetime [B1]",
      "year": "June 2017",
@@ -4334,8 +4334,8 @@
      "marks": 6,
      "prompt": "Cs-137 (half-life 9.5 × 10⁸ s) gives 2.5 × 10⁴ Bq per kg of a sample.\n(i) Complete its β⁻ decay to barium. (2)\n(ii) Calculate the Cs-137 atoms per kg. (2)\n(iii) Calculate the time for 10% to decay. (2)",
      "hints": [
-      "¹³⁷₅₅Cs.",
-      "t = ln(1/0.9)/λ."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: ¹³⁷₅₅Cs; t = ln(1/0.9)/λ."
      ],
      "solution": "(i) ¹³⁷₅₅Cs → ¹³⁷₅₆Ba + ⁰₋₁e [B1]\n+ ν̄ₑ [B1]\n(ii) λ = 7.3 × 10⁻¹⁰ s⁻¹ [M1]\nN = 3.4 × 10¹³ [A1]\n(iii) t = ln(1/0.90) ÷ 7.3 × 10⁻¹⁰ [M1]\n= 1.4 × 10⁸ s [A1]",
      "year": "June 2025",
@@ -4347,8 +4347,8 @@
      "marks": 3,
      "prompt": "(i) Complete the alpha decay of radon-220. (1)\n(ii) Test the claim that activity falls below 1% within 450 s (half-life 55.6 s). (2)",
      "hints": [
-      "Polonium-216.",
-      "Number of half-lives."
+      "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+      "Key ideas to use: polonium-216; number of half-lives."
      ],
      "solution": "(i) ²²⁰₈₆Rn → ²¹⁶₈₄Po + ⁴₂He [B1]\n(ii) 450 ÷ 55.6 = 8.1 half-lives [M1]\n(½)^8.1 = 0.4%, so correct [A1]",
      "year": "June 2024",
@@ -4360,8 +4360,8 @@
      "marks": 3,
      "prompt": "(i) Explain what spontaneous decay means. (1)\n(ii) Explain why decay rate decreases exponentially for a large sample. (2)",
      "hints": [
-      "No external cause.",
-      "Rate ∝ N."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no external cause; rate ∝ N."
      ],
      "solution": "(i) Not affected by external factors [B1]\n(ii) Each nucleus has a constant probability of decay, so rate ∝ N [B1]\nAs N falls, rate falls in proportion: exponential [B1]",
      "year": "June 2021",
@@ -4444,8 +4444,8 @@
      "marks": 2,
      "prompt": "Explain one advantage of a highly elliptical orbit for a probe studying a hot planet. (2)",
      "hints": [
-      "Time far away.",
-      "Cooling."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: time far away; cooling."
      ],
      "solution": "Spends much of each orbit far from the planet [B1]\nAllows the probe to cool / avoid excessive heating [B1]",
      "year": "June 2018",
@@ -4457,8 +4457,8 @@
      "marks": 3,
      "prompt": "The Hubble Space Telescope orbits at 7.60 km s⁻¹. Show that its height is about 5 × 10⁵ m (M_E = 5.97 × 10²⁴ kg, R_E = 6.37 × 10⁶ m). (3)",
      "hints": [
-      "GM/r = v².",
-      "Subtract R."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: GM/r = v²; subtract R."
      ],
      "solution": "r = GM/v² = 3.98 × 10¹⁴ ÷ (7.60 × 10³)² [M1]\n= 6.89 × 10⁶ m [M1]\nh = 5.2 × 10⁵ m [A1]",
      "year": "June 2019",
@@ -4470,8 +4470,8 @@
      "marks": 3,
      "prompt": "Explain why giving a satellite extra energy raises its orbit but reduces its orbital speed. (3)",
      "hints": [
-      "Total energy.",
-      "v ∝ 1/√r."
+      "Gravity is the only force, and it pulls towards the centre. It changes the direction of the velocity, so speed can stay the same while velocity changes.",
+      "Key ideas to use: total energy; v ∝ 1/√r."
      ],
      "solution": "Extra energy increases gravitational potential energy so radius increases [B1]\nOrbital speed v = √(GM/r) decreases with r [B1]\nKinetic energy decreases while total energy increases [B1]",
      "year": "June 2019",
@@ -4483,8 +4483,8 @@
      "marks": 4,
      "prompt": "Europa orbits Jupiter at a radius of 6.71 × 10⁸ m with a period of 85.2 hours. Calculate Jupiter's mass. (4)",
      "hints": [
-      "M = 4π²r³/GT².",
-      "Seconds."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: M = 4π²r³/GT²; seconds."
      ],
      "solution": "T = 3.07 × 10⁵ s [M1]\nM = 4π² × (6.71 × 10⁸)³ ÷ (6.67 × 10⁻¹¹ × (3.07 × 10⁵)²) [M1]\n= 1.19 × 10²⁸ ÷ 6.28 [M1]\n= 1.9 × 10²⁷ kg [A1]",
      "year": "June 2023",
@@ -4496,8 +4496,8 @@
      "marks": 2,
      "prompt": "A planet has half Earth's diameter and one ninth of its mass. Calculate its surface gravity. (2)",
      "hints": [
-      "g ∝ M/R².",
-      "(1/9) ÷ (1/4)."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: g ∝ M/R²; (1/9) ÷ (1/4)."
      ],
      "solution": "g = 9.81 × (1/9) × 4 [M1]\n4.4 m s⁻² [A1]",
      "year": "June 2021",
@@ -4522,8 +4522,8 @@
      "marks": 3,
      "prompt": "Calculate the orbital speed of the ISS at radius 6800 km (M_E = 6.0 × 10²⁴ kg). (3)",
      "hints": [
-      "v = √(GM/r).",
-      "m s⁻¹."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: v = √(GM/r); m s⁻¹."
      ],
      "solution": "v = √(6.67 × 10⁻¹¹ × 6.0 × 10²⁴ ÷ 6.8 × 10⁶) [M1]\n= √(5.89 × 10⁷) [M1]\n= 7.7 × 10³ m s⁻¹ [A1]",
      "year": "June 2021",
@@ -4535,8 +4535,8 @@
      "marks": 2,
      "prompt": "Explain why astronauts on the ISS have zero apparent weight. (2)",
      "hints": [
-      "Free fall.",
-      "No contact force."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: free fall; no contact force."
      ],
      "solution": "They and the ISS accelerate towards Earth at the same rate [B1]\nNo normal contact force acts [B1]",
      "year": "June 2018",
@@ -4548,8 +4548,8 @@
      "marks": 4,
      "prompt": "An astronaut on a 6.0 kg platform attached to a spring (k = 400 N m⁻¹) oscillates at 0.35 Hz. Calculate the astronaut's mass. (4)",
      "hints": [
-      "T = 2π√(m/k).",
-      "Subtract platform."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: T = 2π√(m/k); subtract platform."
      ],
      "solution": "m_total = k ÷ (4π²f²) [M1]\n= 400 ÷ (4π² × 0.35²) [M1]\n= 83 kg [M1]\nAstronaut = 77 kg [A1]",
      "year": "June 2024",
@@ -4561,8 +4561,8 @@
      "marks": 2,
      "prompt": "Give one similarity and one difference between gravitational and electric fields. (2)",
      "hints": [
-      "Inverse square.",
-      "Attract/repel."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: inverse square; attract/repel."
      ],
      "solution": "Both follow inverse square laws for point sources [B1]\nGravity is only attractive / acts on all masses; electric acts only on charges [B1]",
      "year": "June 2017",
@@ -4574,8 +4574,8 @@
      "marks": 4,
      "prompt": "Bennu has radius 245 m and density 1260 kg m⁻³ and is 7.49 × 10⁸ m from Earth (5.98 × 10²⁴ kg).\n(i) Show its mass is about 7.8 × 10¹⁰ kg. (2)\n(ii) Calculate the force between Bennu and Earth. (2)",
      "hints": [
-      "4/3 πr³ρ.",
-      "GMm/r²."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 4/3 πr³ρ; GMm/r²."
      ],
      "solution": "(i) V = 6.2 × 10⁷ m³ [M1]\nm = 7.8 × 10¹⁰ kg [A1]\n(ii) F = 6.67 × 10⁻¹¹ × 7.8 × 10¹⁰ × 5.98 × 10²⁴ ÷ (7.49 × 10⁸)² [M1]\n= 5.5 × 10⁷ N [A1]",
      "year": "June 2025",
@@ -4587,8 +4587,8 @@
      "marks": 3,
      "prompt": "Bennu orbits the Sun every 1.17 years at 1.70 × 10¹¹ m (1 year = 3.15 × 10⁷ s). Calculate the Sun's mass. (3)",
      "hints": [
-      "M = 4π²r³/GT².",
-      "Seconds."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: M = 4π²r³/GT²; seconds."
      ],
      "solution": "T = 3.69 × 10⁷ s [M1]\nM = 4π² × (1.70 × 10¹¹)³ ÷ (6.67 × 10⁻¹¹ × (3.69 × 10⁷)²) [M1]\n= 2.1 × 10³⁰ kg [A1]",
      "year": "June 2025",
@@ -4619,8 +4619,8 @@
      "marks": 5,
      "prompt": "(i) Calculate the period of a 1.50 m pendulum. (2)\n(ii) Calculate its maximum speed for an amplitude of 8.0 cm. (3)",
      "hints": [
-      "T = 2π√(l/g).",
-      "v = ωA."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: T = 2π√(l/g); v = ωA."
      ],
      "solution": "(i) T = 2π√(1.50/9.81) [M1]\n= 2.46 s [A1]\n(ii) ω = 2π ÷ 2.46 = 2.55 rad s⁻¹ [M1]\nv = 2.55 × 0.080 [M1]\n= 0.20 m s⁻¹ [A1]",
      "year": "June 2022",
@@ -4632,8 +4632,8 @@
      "marks": 2,
      "prompt": "Explain why the oscillations of a spring toy die away. (2)",
      "hints": [
-      "Air resistance.",
-      "Energy transfer."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: air resistance; energy transfer."
      ],
      "solution": "Air resistance / internal friction acts on the toy [B1]\nEnergy is transferred to the surroundings, so amplitude decreases [B1]",
      "year": "June 2022",
@@ -4645,8 +4645,8 @@
      "marks": 4,
      "prompt": "Explain why energy transfers between two coupled pendulums of equal length, but hardly at all if their lengths differ. (4)",
      "hints": [
-      "Natural frequency.",
-      "Resonance."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: natural frequency; resonance."
      ],
      "solution": "Pendulum A drives B through the coupling [B1]\nEqual lengths give equal natural frequencies [B1]\nDriving at the natural frequency gives resonance and large energy transfer [B1]\nDifferent lengths: driving frequency ≠ natural frequency, so small response [B1]",
      "year": "June 2018",
@@ -4658,8 +4658,8 @@
      "marks": 2,
      "prompt": "Describe the velocity-time graph of a simple harmonic oscillator whose displacement is x = A sin ωt. (2)",
      "hints": [
-      "Derivative.",
-      "π/2 ahead."
+      "In simple harmonic motion the acceleration is proportional to displacement and points back to the middle. Resonance happens when the driving frequency matches the natural frequency.",
+      "Key ideas to use: derivative; π/2 ahead."
      ],
      "solution": "Cosine curve of amplitude Aω [B1]\nLeads displacement by π/2 [B1]",
      "year": "June 2018",
@@ -4671,8 +4671,8 @@
      "marks": 3,
      "prompt": "Explain how the maximum kinetic energy of an SHM oscillator changes when its amplitude is doubled. (3)",
      "hints": [
-      "v_max = ωA.",
-      "KE ∝ v²."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: v_max = ωA; KE ∝ v²."
      ],
      "solution": "Period unchanged so ω unchanged [B1]\nv_max doubles [B1]\nMax KE quadruples [B1]",
      "year": "June 2019",
@@ -4684,8 +4684,8 @@
      "marks": 3,
      "prompt": "Explain how to improve the measurement of a metronome's period, timed for one swing from extreme to extreme. (3)",
      "hints": [
-      "Many oscillations.",
-      "Fiducial marker."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: many oscillations; fiducial marker."
      ],
      "solution": "Time a full oscillation, not half [B1]\nTime many oscillations (e.g. 20) and divide [B1]\nUse a fiducial marker at the centre where it moves fastest; repeat and average [B1]",
      "year": "June 2022",
@@ -4697,8 +4697,8 @@
      "marks": 6,
      "prompt": "Each of a car's four springs is compressed 0.150 m by a quarter of the car's 1200 kg weight.\n(i) Show that the stiffness of each spring is about 2.0 × 10⁴ N m⁻¹. (3)\n(ii) Calculate the frequency of vertical oscillations. (3)",
      "hints": [
-      "k = F/x.",
-      "f = (1/2π)√(k/m)."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: k = F/x; f = (1/2π)√(k/m)."
      ],
      "solution": "(i) Force = 1200 × 9.81 ÷ 4 = 2940 N [M1]\nk = 2940 ÷ 0.150 [M1]\n= 1.96 × 10⁴ N m⁻¹ [A1]\n(ii) Mass per spring = 300 kg [M1]\nf = (1/2π)√(1.96 × 10⁴/300) [M1]\n= 1.3 Hz [A1]",
      "year": "June 2023",
@@ -4710,8 +4710,8 @@
      "marks": 3,
      "prompt": "Explain why high-viscosity oil in a car's shock absorbers gives heavy damping. (3)",
      "hints": [
-      "Resistive force.",
-      "Energy removal."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: resistive force; energy removal."
      ],
      "solution": "Viscous oil provides a large resistive force on the moving piston [B1]\nEnergy is removed quickly from the oscillation [B1]\nBody returns slowly without oscillating [B1]",
      "year": "June 2023",
@@ -4723,8 +4723,8 @@
      "marks": 2,
      "prompt": "Describe how kinetic energy varies with displacement in SHM. (2)",
      "hints": [
-      "Parabola.",
-      "Max at centre."
+      "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+      "Key ideas to use: parabola; max at centre."
      ],
      "solution": "Kinetic energy is maximum at x = 0 [B1]\nFalls to zero at ±A along a parabola [B1]",
      "year": "June 2023",
@@ -4736,8 +4736,8 @@
      "marks": 3,
      "prompt": "An 83 kg mass oscillates with simple harmonic motion at 0.35 Hz with peak-to-peak displacement 0.30 m. Calculate its maximum acceleration. (3)",
      "hints": [
-      "A = half.",
-      "ω²A."
+      "In simple harmonic motion the acceleration is proportional to displacement and points back to the middle. Resonance happens when the driving frequency matches the natural frequency.",
+      "Key ideas to use: A = half; ω²A."
      ],
      "solution": "A = 0.15 m [M1]\nω = 2.20 rad s⁻¹ [M1]\na = 2.20² × 0.15 = 0.73 m s⁻² [A1]",
      "year": "June 2024",
@@ -4749,8 +4749,8 @@
      "marks": 4,
      "prompt": "A trolley of mass 0.90 kg between springs resonates at 2.0 Hz.\n(i) Explain the shape of the amplitude-frequency graph. (2)\n(ii) Calculate the effective spring constant. (2)",
      "hints": [
-      "Peak.",
-      "k = 4π²f²m."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: peak; k = 4π²f²m."
      ],
      "solution": "(i) Amplitude peaks when driving frequency equals natural frequency [B1]\nDamping limits the peak height [B1]\n(ii) k = 4π² × 2.0² × 0.90 [M1]\n= 140 N m⁻¹ [A1]",
      "year": "June 2023",
@@ -4762,8 +4762,8 @@
      "marks": 2,
      "prompt": "A trolley in SHM has amplitude 6.0 cm and period 0.50 s. Calculate its maximum velocity. (2)",
      "hints": [
-      "v = ωA.",
-      "ω = 2π/T."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: v = ωA; ω = 2π/T."
      ],
      "solution": "ω = 12.6 rad s⁻¹ [M1]\nv = 0.75 m s⁻¹ [A1]",
      "year": "June 2023",
@@ -4775,8 +4775,8 @@
      "marks": 4,
      "prompt": "(i) Calculate the length of a pendulum with period 2.40 s. (2)\n(ii) Explain why a pendulum with a paper cone loses amplitude. (2)",
      "hints": [
-      "T = 2π√(l/g).",
-      "Air resistance."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: T = 2π√(l/g); air resistance."
      ],
      "solution": "(i) l = 9.81 × 2.40² ÷ 4π² [M1]\n= 1.43 m [A1]\n(ii) Large air resistance on the cone [B1]\nEnergy transferred to the surroundings each swing [B1]",
      "year": "June 2023",
@@ -4788,8 +4788,8 @@
      "marks": 3,
      "prompt": "Amplitude follows A = A₀e^(−kt). Explain how a graph of ln A against t gives A₀ and k. (3)",
      "hints": [
-      "ln.",
-      "Gradient and intercept."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ln; gradient and intercept."
      ],
      "solution": "ln A = ln A₀ − kt [B1]\nGradient = −k [B1]\nIntercept = ln A₀ [B1]",
      "year": "June 2023",
@@ -4801,8 +4801,8 @@
      "marks": 2,
      "prompt": "Describe the velocity-time graph corresponding to an acceleration-time graph a = −a₀ sin ωt. (2)",
      "hints": [
-      "Integrate.",
-      "Phase."
+      "On a velocity–time graph the gradient is the acceleration and the area underneath is the distance travelled.",
+      "Key ideas to use: integrate; phase."
      ],
      "solution": "Velocity is a cosine curve [B1]\nLeads displacement by π/2; maximum when acceleration is zero [B1]",
      "year": "June 2024",
@@ -4840,8 +4840,8 @@
      "marks": 2,
      "prompt": "A tower sways with amplitude 0.90 m at its natural frequency of 0.17 Hz. Calculate its maximum velocity. (2)",
      "hints": [
-      "v = 2πfA.",
-      "Substitute."
+      "In simple harmonic motion the acceleration is proportional to displacement and points back to the middle. Resonance happens when the driving frequency matches the natural frequency.",
+      "Key ideas to use: v = 2πfA; substitute."
      ],
      "solution": "v = 2π × 0.17 × 0.90 [M1]\n= 0.96 m s⁻¹ [A1]",
      "year": "June 2025",
@@ -4853,8 +4853,8 @@
      "marks": 3,
      "prompt": "Two springs (k = 22 N m⁻¹ each) in series hold a 120 g magnet. Calculate the oscillation frequency. (3)",
      "hints": [
-      "k/2 in series.",
-      "f = (1/2π)√(k/m)."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: k/2 in series; f = (1/2π)√(k/m)."
      ],
      "solution": "k = 11 N m⁻¹ [M1]\nf = (1/2π)√(11 ÷ 0.120) [M1]\n= 1.5 Hz [A1]",
      "year": "June 2017",
@@ -4879,8 +4879,8 @@
      "marks": 3,
      "prompt": "Explain how the resonant driving frequency changes for a heavier baby in a bouncer. (3)",
      "hints": [
-      "f ∝ 1/√m.",
-      "Resonance."
+      "In simple harmonic motion the acceleration is proportional to displacement and points back to the middle. Resonance happens when the driving frequency matches the natural frequency.",
+      "Key ideas to use: f ∝ 1/√m; resonance."
      ],
      "solution": "Natural frequency ∝ √(k/m) [B1]\nLarger mass gives lower natural frequency [B1]\nResonance (maximum amplitude) occurs at a lower driving frequency [B1]",
      "year": "June 2024",
@@ -4924,8 +4924,8 @@
      "marks": 4,
      "prompt": "V = V₀e^(−bθ). Explain how to determine b and V₀ from a graph. (4)",
      "hints": [
-      "ln V.",
-      "Gradient and intercept."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: ln V; gradient and intercept."
      ],
      "solution": "Plot ln V against θ [B1]\nln V = ln V₀ − bθ is a straight line [B1]\nGradient = −b [B1]\nIntercept = ln V₀ so V₀ = e^(intercept) [B1]",
      "year": "June 2022",
@@ -4937,8 +4937,8 @@
      "marks": 4,
      "prompt": "Two microphones on an oscilloscope come back into phase after one is moved 20.5 cm. The trace shows a period of 3 divisions at 0.20 ms per division. Calculate the speed of sound. (4)",
      "hints": [
-      "Separation = λ.",
-      "f from trace."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: separation = λ; f from trace."
      ],
      "solution": "λ = 0.205 m [B1]\nT = 0.60 ms [M1]\nf = 1670 Hz [M1]\nv = 340 m s⁻¹ [A1]",
      "year": "June 2022",
@@ -4963,8 +4963,8 @@
      "marks": 3,
      "prompt": "A student records trapped-air lengths at four temperatures only, with a thermometer of resolution 0.5 °C. Criticise the results. (3)",
      "hints": [
-      "Number of readings.",
-      "Range."
+      "Think about the particles hitting the walls. How often do they hit, and how hard? In gas calculations the temperature must be in kelvin.",
+      "Key ideas to use: number of readings; range."
      ],
      "solution": "Too few readings to establish a trend [B1]\nUneven spacing / limited range [B1]\nInconsistent precision / no repeats [B1]",
      "year": "June 2019",
@@ -4976,8 +4976,8 @@
      "marks": 3,
      "prompt": "Two clay spheres of the same material have diameters 2.0 cm and 4.0 cm and are dropped from the same height. Find the factor by which the kinetic energy at impact increases. (3)",
      "hints": [
-      "Same speed.",
-      "Mass ∝ d³."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: same speed; mass ∝ d³."
      ],
      "solution": "Same drop height so same impact speed [B1]\nMass increases by 2³ = 8 [M1]\nKE increases by a factor of 8 [A1]",
      "year": "June 2019",
@@ -4989,8 +4989,8 @@
      "marks": 3,
      "prompt": "Infrared of intensity 2.0 W m⁻² passes through 1.5 mm of blood with μ = 0.50 mm⁻¹. Calculate the transmitted intensity. (3)",
      "hints": [
-      "I = I₀e^(−μx).",
-      "μx dimensionless."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: I = I₀e^(−μx); μx dimensionless."
      ],
      "solution": "μx = 0.75 [M1]\nI = 2.0 e^(−0.75) [M1]\n= 0.94 W m⁻² [A1]",
      "year": "June 2019",
@@ -5002,8 +5002,8 @@
      "marks": 2,
      "prompt": "Calculate the peak wavelength of a 3000 K halogen lamp and state the region. (2)",
      "hints": [
-      "b/T.",
-      "nm."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: b/T; nm."
      ],
      "solution": "λ = 2.9 × 10⁻³ ÷ 3000 = 9.7 × 10⁻⁷ m [B1]\nInfrared [B1]",
      "year": "June 2019",
@@ -5028,8 +5028,8 @@
      "marks": 2,
      "prompt": "Explain why the student waits before timing an oil drop's fall. (2)",
      "hints": [
-      "Terminal velocity.",
-      "Constant speed."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: terminal velocity; constant speed."
      ],
      "solution": "The drop must first reach terminal velocity [B1]\nSo the speed measured is constant [B1]",
      "year": "June 2023",
@@ -5041,8 +5041,8 @@
      "marks": 4,
      "prompt": "Describe improvements to measuring the period of a trolley oscillating between springs. (4)",
      "hints": [
-      "Many oscillations.",
-      "Fiducial marker."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: many oscillations; fiducial marker."
      ],
      "solution": "Time 10 or more oscillations [B1]\nUse a fiducial marker at the equilibrium position [B1]\nRepeat and calculate a mean [B1]\nOr use a light gate / motion sensor and data logger [B1]",
      "year": "June 2023",
@@ -5067,8 +5067,8 @@
      "marks": 1,
      "prompt": "Give one reason a data logger suits monitoring a cell's terminal p.d. as it runs down. (1)",
      "hints": [
-      "Long duration.",
-      "Automatic."
+      "Some of the emf is used up inside the cell itself: emf = terminal pd + current × internal resistance.",
+      "Key ideas to use: long duration; automatic."
      ],
      "solution": "Records readings automatically over a long time [B1]",
      "year": "June 2018",
@@ -5080,8 +5080,8 @@
      "marks": 2,
      "prompt": "Assess whether a data logger would improve the accuracy of a capacitor discharge experiment. (2)",
      "hints": [
-      "Many readings.",
-      "Systematic errors remain."
+      "Use Q = CV for charge and ½CV² for energy. When a capacitor discharges, everything falls exponentially with time constant RC.",
+      "Key ideas to use: many readings; systematic errors remain."
      ],
      "solution": "More frequent readings, no reaction-time error [B1]\nBut component tolerance / systematic errors aren't removed [B1]",
      "year": "June 2023",
@@ -5093,8 +5093,8 @@
      "marks": 2,
      "prompt": "Explain where an ammeter must be placed to measure a heater's current. (2)",
      "hints": [
-      "Series.",
-      "Same current."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: series; same current."
      ],
      "solution": "In series with the heater [B1]\nSo it measures only the heater current [B1]",
      "year": "June 2023",
@@ -5106,8 +5106,8 @@
      "marks": 2,
      "prompt": "Describe a circuit giving a full range of p.d.s from 0 to 12 V across a lamp. (2)",
      "hints": [
-      "Potential divider.",
-      "Variable output."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: potential divider; variable output."
      ],
      "solution": "Use a potentiometer connected as a potential divider across the supply [B1]\nLamp connected between the slider and one end [B1]",
      "year": "June 2018",
@@ -5119,8 +5119,8 @@
      "marks": 3,
      "prompt": "A loop on a moving trolley touches a resistance wire across a 1.5 V cell. Explain how the recorded p.d. measures position. (3)",
      "hints": [
-      "Divider along wire.",
-      "p.d. ∝ length."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: divider along wire; p.d. ∝ length."
      ],
      "solution": "Wire acts as a potential divider [B1]\np.d. between end and contact ∝ length [B1]\nSo p.d. increases linearly with distance moved [B1]",
      "year": "June 2017",
@@ -5132,8 +5132,8 @@
      "marks": 3,
      "prompt": "Explain how to test whether a charge-time graph shows exponential decay. (3)",
      "hints": [
-      "Constant ratio.",
-      "ln graph."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: constant ratio; ln graph."
      ],
      "solution": "Read charge at equal time intervals [B1]\nCheck the ratio of successive values is constant [B1]\nOr plot ln Q against t – a straight line [B1]",
      "year": "June 2017",
@@ -5184,8 +5184,8 @@
      "marks": 2,
      "prompt": "Light-gate times are 7.81, 7.79 and 7.80 ms. Calculate the percentage uncertainty in the mean. (2)",
      "hints": [
-      "Half range.",
-      "÷ mean."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: half range; ÷ mean."
      ],
      "solution": "Mean 7.80 ms ± 0.01 ms [M1]\n0.13% [A1]",
      "year": "June 2025",
@@ -5236,8 +5236,8 @@
      "marks": 4,
      "prompt": "(i) Capillary rise is read as 12.00 cm and 27.10 cm (± 0.05 cm each). Calculate the percentage uncertainty in h. (2)\n(ii) r = 0.09 mm gives 16.56 cm and r = 0.15 mm gives 10.33 cm. Test h = k/r. (2)",
      "hints": [
-      "Add uncertainties.",
-      "hr constant?"
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: add uncertainties; hr constant?."
      ],
      "solution": "(i) h = 15.10 ± 0.10 cm [M1]\n0.66% [A1]\n(ii) hr = 1.49 and 1.55 [M1]\nDiffer by 4%, larger than measurement uncertainty, so not exactly k/r [A1]",
      "year": "June 2021",

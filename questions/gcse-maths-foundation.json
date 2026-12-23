@@ -68,7 +68,7 @@
             "Negative numbers are less than positive numbers.",
             "Place them on a number line if helpful."
           ],
-          "solution": "Compare the numbers by size. [M1]\nAscending order: -16, -3, 11, 12 [A1]",
+          "solution": "Put the negative numbers first. $-16$ is further below zero than $-3$, so it is smaller [M1]\n$-16,\\ -3,\\ 11,\\ 12$ [A1]",
           "subtopic": "Ordering integers",
           "answer": "-16, -3, 11, 12",
           "id": "gcse-f-2017jun-p3-q03a",
@@ -122,7 +122,7 @@
             "Use BIDMAS.",
             "Do the multiplication before the subtraction."
           ],
-          "solution": "7\\times 3=21 [M1]\n14-21=-7 [A1]",
+          "solution": "Multiply first: $7 \\times 3 = 21$ [M1]\nThen subtract: $14 - 21 = -7$ [A1]",
           "subtopic": "BIDMAS",
           "answer": "-7",
           "id": "gcse-f-2017nov-p1-q05a"
@@ -217,10 +217,16 @@
             "A percentage means out of 100.",
             "Find 1% or 4% first."
           ],
-          "solution": "20% of 320 = 20/100 \\times 320 [M1]\n= 64 [A1]",
+          "solution": "$10\\%$ of $320$ is $320 \\div 10 = 32$ [M1]\n$20\\%$ is twice as much: $2 \\times 32 = 64$ [A1]",
           "subtopic": "Percentages",
           "answer": "64",
-          "id": "gcse-f-2017jun-p1-q24a"
+          "id": "gcse-f-2017jun-p1-q24a",
+          "alt": [
+            {
+              "title": "Using a multiplier",
+              "steps": "$20\\% = 0.2$\n$0.2 \\times 320 = 64$"
+            }
+          ]
         }
       ]
     },
@@ -292,7 +298,7 @@
             "Multiply the ordinary numbers and the powers of 10 separately.",
             "Adjust so the first number is at least 1 and less than 10."
           ],
-          "solution": "4.5\\times 3=13.5 [M1]\n10^3\\times10^2=10^5 [M1]\nStandard form: $1.35 × 10^6$ [A1]",
+          "solution": "Numbers: $4.5 \\times 3 = 13.5$ [M1]\nPowers of 10: $10^3 \\times 10^2 = 10^5$ [M1]\n$13.5 \\times 10^5$ is not in standard form, because $13.5$ is more than 10. $13.5 = 1.35 \\times 10^1$, so the answer is $1.35 \\times 10^6$ [A1]",
           "subtopic": "Standard form",
           "answers": [
             "1.35 × 10^6",
@@ -409,10 +415,16 @@
             "List prime factors or common factors.",
             "Choose the greatest factor common to both numbers."
           ],
-          "solution": "Find the common factors of 36 and 54. [M1]\nHCF = 18 [A1]",
+          "solution": "$36 = 2^2 \\times 3^2$ and $54 = 2 \\times 3^3$ [M1]\nBoth contain one 2 and two 3s, so HCF $= 2 \\times 3^2 = 18$ [A1]",
           "subtopic": "HCF and LCM",
           "answer": "18",
-          "id": "gcse-f-2017jun-p1-q08a"
+          "id": "gcse-f-2017jun-p1-q08a",
+          "alt": [
+            {
+              "title": "Listing factors",
+              "steps": "Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36\nFactors of 54: 1, 2, 3, 6, 9, 18, 27, 54\nThe biggest number in both lists is 18"
+            }
+          ]
         }
       ]
     },
@@ -640,10 +652,16 @@
             "Use a written method or calculator if allowed.",
             "Check the size of your answer by estimating."
           ],
-          "solution": "Multiply 912 by 56. [M1]\n= 51072 [A1]",
+          "solution": "$912 \\times 50 = 45\\,600$ and $912 \\times 6 = 5472$ [M1]\n$45\\,600 + 5472 = 51\\,072$ [A1]",
           "subtopic": "Multiplication",
           "answer": "51072",
-          "id": "gcse-f-2017jun-p1-q25a"
+          "id": "gcse-f-2017jun-p1-q25a",
+          "alt": [
+            {
+              "title": "The grid method",
+              "steps": "Split 912 into 900, 10 and 2, and 56 into 50 and 6\n$900 \\times 50 = 45\\,000$, $10 \\times 50 = 500$, $2 \\times 50 = 100$\n$900 \\times 6 = 5400$, $10 \\times 6 = 60$, $2 \\times 6 = 12$\nAdd all six: $51\\,072$"
+            }
+          ]
         }
       ]
     },
@@ -786,7 +804,7 @@
             "Find the total cost first.",
             "Subtract the cost from the amount paid."
           ],
-          "solution": "Total cost = 6\\times£1.75=£10.50 [M1]\nChange = £30.00-£10.50 [M1]\n= £19.50 [A1]",
+          "solution": "Cost of 6 notebooks: $6 \\times \\pounds 1.75 = \\pounds 10.50$ [M1]\nChange: $\\pounds 30 - \\pounds 10.50$ [M1]\n$= \\pounds 19.50$ [A1]",
           "subtopic": "Money calculations",
           "answer": "£19.50",
           "id": "gcse-f-2017jun-p1-q17a"
@@ -1235,6 +1253,12 @@
               "label": "b",
               "answer": "x = 6"
             }
+          ],
+          "alt": [
+            {
+              "title": "Expanding the bracket first",
+              "steps": "For part (b): $6x - 15 = 21$\n$6x = 36$\n$x = 6$"
+            }
           ]
         },
         {
@@ -1260,6 +1284,12 @@
             {
               "label": "b",
               "answer": "y = 3"
+            }
+          ],
+          "alt": [
+            {
+              "title": "Expanding the bracket first",
+              "steps": "For part (b): $10y + 15 = 45$\n$10y = 30$\n$y = 3$"
             }
           ]
         },
@@ -1301,7 +1331,7 @@
             "Subtract 2 from both sides.",
             "Then divide by 4."
           ],
-          "solution": "$4x=24$ [M1]\n$x=6$ [A1]",
+          "solution": "Subtract 2 from both sides: $4x = 24$ [M1]\nDivide both sides by 4: $x = 6$ [A1]",
           "subtopic": "Linear equations",
           "answer": "6",
           "id": "gcse-f-2017jun-p2-q24a"
@@ -1321,10 +1351,16 @@
             "Add the equations to eliminate y.",
             "Then substitute back to find the other variable."
           ],
-          "solution": "Adding gives $3x=6$ [M1]\n$x=2$ [M1]\nSubstitute to get $y=3$ [A1]",
+          "solution": "Add the equations to remove $y$: $3x = 6$ [M1]\n$x = 2$ [M1]\nSubstitute into $2x + y = 7$: $4 + y = 7$, so $y = 3$ [A1]\nCheck in the other equation: $2 - 3 = -1$",
           "subtopic": "Linear simultaneous equations",
           "answer": "x=2, y=3",
-          "id": "gcse-f-2017jun-p1-q18a"
+          "id": "gcse-f-2017jun-p1-q18a",
+          "alt": [
+            {
+              "title": "Substitution",
+              "steps": "Rearrange the second equation: $y = x + 1$\nPut this into the first: $2x + (x + 1) = 7$\n$3x = 6$, so $x = 2$ and $y = 3$"
+            }
+          ]
         },
         {
           "id": "gcse-f-new-simultaneous-equations-01",
@@ -1334,7 +1370,7 @@
             "The coefficients of x are the same, so subtract the equations.",
             "Take care: $2y - (-y) = 3y$."
           ],
-          "solution": "Subtract: $3y=9$ [M1]\n$y=3$ [A1]\n$3x=9+3=12$, so $x=4$ [A1]",
+          "solution": "Subtract the second equation from the first: $2y - (-y) = 18 - 9$, so $3y = 9$ [M1]\n$y = 3$ [A1]\nSubstitute into $3x - y = 9$: $3x = 12$, so $x = 4$ [A1]",
           "calculator": false,
           "subtopic": "Simultaneous equations",
           "parts": [
@@ -1347,6 +1383,12 @@
               "label": "y",
               "prefix": "y =",
               "answer": "3"
+            }
+          ],
+          "alt": [
+            {
+              "title": "Substitution",
+              "steps": "Rearrange the second equation: $y = 3x - 9$\nPut this into the first: $3x + 2(3x - 9) = 18$\n$9x = 36$, so $x = 4$ and $y = 12 - 9 = 3$"
             }
           ]
         },
@@ -1370,6 +1412,12 @@
               "label": "tea",
               "answer": "£1.80"
             }
+          ],
+          "alt": [
+            {
+              "title": "Comparing the two orders",
+              "steps": "Both orders have 2 teas. The first has 2 more coffees and costs $\\pounds 5$ more\nSo 2 coffees cost $\\pounds 5$ and one coffee costs $\\pounds 2.50$\nFrom the second order, 2 teas cost $6.10 - 2.50 = \\pounds 3.60$, so one tea costs $\\pounds 1.80$"
+            }
           ]
         },
         {
@@ -1392,6 +1440,12 @@
               "label": "y",
               "prefix": "y =",
               "answer": "3"
+            }
+          ],
+          "alt": [
+            {
+              "title": "Substitution",
+              "steps": "From the second equation, $x = 5 - y$\n$2(5 - y) + 3y = 13$, so $10 + y = 13$\n$y = 3$ and $x = 2$"
             }
           ]
         },
@@ -1696,7 +1750,7 @@
             "Undo the addition of 9 first.",
             "Then divide by 3."
           ],
-          "solution": "18-9=9 [M1]\nInput = 3 [A1]",
+          "solution": "Work backwards. Undo the $+9$: $18 - 9 = 9$ [M1]\nUndo the $\\times 3$: $9 \\div 3 = 3$, so the input is 3 [A1]",
           "subtopic": "Inverse operations",
           "answer": "3",
           "id": "gcse-f-2017jun-p2-q25a"
@@ -1722,6 +1776,12 @@
           "roots": [
             "-5",
             "2"
+          ],
+          "alt": [
+            {
+              "title": "The quadratic formula",
+              "steps": "$a = 1$, $b = 3$, $c = -10$\n$x = \\dfrac{-3 \\pm \\sqrt{9 + 40}}{2} = \\dfrac{-3 \\pm 7}{2}$\n$x = 2$ or $x = -5$"
+            }
           ]
         },
         {
@@ -1739,6 +1799,12 @@
           "roots": [
             "3",
             "4"
+          ],
+          "alt": [
+            {
+              "title": "The quadratic formula",
+              "steps": "$a = 1$, $b = -7$, $c = 12$\n$x = \\dfrac{7 \\pm \\sqrt{49 - 48}}{2} = \\dfrac{7 \\pm 1}{2}$\n$x = 4$ or $x = 3$"
+            }
           ]
         },
         {
@@ -1750,10 +1816,16 @@
             "Factorise the quadratic.",
             "Set each factor equal to zero."
           ],
-          "solution": "$(x-1)(x-7)=0$ [M1]\n$x=1$ or $x=7$ [M1]\nBoth roots satisfy the equation. [A1]",
+          "solution": "$-1$ and $-7$ multiply to $7$ and add to $-8$, so $(x - 1)(x - 7) = 0$ [M1]\nOne bracket must be zero: $x - 1 = 0$ or $x - 7 = 0$ [M1]\n$x = 1$ or $x = 7$ [A1]",
           "subtopic": "Solving quadratics",
           "answer": "1, 7",
-          "id": "gcse-f-2017jun-p1-q19b"
+          "id": "gcse-f-2017jun-p1-q19b",
+          "alt": [
+            {
+              "title": "Completing the square",
+              "steps": "$x^2 - 8x + 7 = (x - 4)^2 - 16 + 7 = (x - 4)^2 - 9$\n$(x - 4)^2 = 9$, so $x - 4 = \\pm 3$\n$x = 1$ or $x = 7$"
+            }
+          ]
         }
       ]
     },
@@ -1822,10 +1894,16 @@
             "There are 5 equal parts altogether.",
             "Find one part, then multiply by the blue ratio number."
           ],
-          "solution": "One part = 30\\div 5=6 [M1]\nBlue = 3\\times 6 [M1]\n= 18 [A1]",
+          "solution": "There are $2 + 3 = 5$ parts, so one part is $30 \\div 5 = 6$ [M1]\nBlue is 3 parts: $3 \\times 6$ [M1]\n$= 18$ [A1]",
           "subtopic": "Sharing in a ratio",
           "answer": "18",
-          "id": "gcse-f-2017jun-p1-q11a"
+          "id": "gcse-f-2017jun-p1-q11a",
+          "alt": [
+            {
+              "title": "Using a fraction",
+              "steps": "3 of the 5 parts are blue, so $\\dfrac35$ of the counters are blue\n$\\dfrac35 \\times 30 = 18$"
+            }
+          ]
         }
       ]
     },
@@ -1873,6 +1951,12 @@
           "answers": [
             "750 g",
             "750"
+          ],
+          "alt": [
+            {
+              "title": "Using a multiplier",
+              "steps": "$10 \\div 4 = 2.5$, so you need 2.5 times as much\n$300 \\times 2.5 = 750$ g"
+            }
           ]
         },
         {
@@ -1897,7 +1981,13 @@
           "solution": "Small: $1.35\\div0.75=£1.80$ per litre [M1]\nLarge: $3.50\\div2=£1.75$ per litre [M1]\nLarge is better value [A1]",
           "calculator": true,
           "subtopic": "Proportion",
-          "answer": "Large"
+          "answer": "Large",
+          "alt": [
+            {
+              "title": "Comparing how much you get for £1",
+              "steps": "Small: $750 \\div 1.35 = 556$ ml for £1\nLarge: $2000 \\div 3.50 = 571$ ml for £1\nYou get more for your money with the large size"
+            }
+          ]
         },
         {
           "id": "gcse-f-new-proportion-04",
@@ -1909,7 +1999,13 @@
           "solution": "$14\\div4=3.5$ [M1]\n$3.5\\times10=35$ [A1]",
           "calculator": false,
           "subtopic": "Proportion",
-          "answer": "35"
+          "answer": "35",
+          "alt": [
+            {
+              "title": "Using a multiplier",
+              "steps": "$x$ goes from 4 to 10, which is $\\times 2.5$\n$y$ is directly proportional, so it is also $\\times 2.5$: $14 \\times 2.5 = 35$"
+            }
+          ]
         }
       ]
     },
@@ -1936,6 +2032,12 @@
             {
               "label": "b",
               "answer": "£8000"
+            }
+          ],
+          "alt": [
+            {
+              "title": "Using multipliers",
+              "steps": "(a) A $6\\%$ decrease is $\\times 0.94$: $340 \\times 0.94 = \\pounds 319.60$\n(b) $0.04 \\times \\text{value} = 320$, so value $= 320 \\div 0.04 = \\pounds 8000$"
             }
           ]
         },
@@ -2038,7 +2140,7 @@
             "Speed = distance ÷ time.",
             "Include the units."
           ],
-          "solution": "Speed = 180\\div 2.5 [M1]\n= 72 km/h [A1]",
+          "solution": "Speed $=$ distance $\\div$ time $= 180 \\div 2.5$ [M1]\n$= 72$ km/h [A1]",
           "subtopic": "Speed",
           "answer": "72 km/h",
           "id": "gcse-f-2017jun-p2-q26a"
@@ -2322,7 +2424,7 @@
             "1 metre = 100 centimetres.",
             "Multiply by 100."
           ],
-          "solution": "7\\times100=700 [M1]\n= 700 cm [A1]",
+          "solution": "There are 100 cm in 1 m, so multiply by 100: $7 \\times 100$ [M1]\n$= 700$ cm [A1]",
           "subtopic": "Metric conversions",
           "answer": "700 cm",
           "id": "gcse-f-2017jun-p1-q20a"
@@ -2453,7 +2555,7 @@
             "Angles in a triangle sum to 180°.",
             "Subtract the two known angles from 180°."
           ],
-          "solution": "Third angle = $180-47-43$ [M1]\n= 90° [A1]",
+          "solution": "The angles in a triangle add up to $180°$, so the third angle is $180 - 47 - 43$ [M1]\n$= 90°$, so this is a right-angled triangle [A1]",
           "subtopic": "Angles in triangles",
           "answer": "90°",
           "diagram": {
@@ -2494,7 +2596,7 @@
             "Area of a rectangle = length × width.",
             "Give square units."
           ],
-          "solution": "Area = 12\\times 8 [M1]\n= 96 cm² [A1]",
+          "solution": "Area of a rectangle $=$ length $\\times$ width $= 12 \\times 8$ [M1]\n$= 96$ cm$^2$ [A1]",
           "subtopic": "Area of rectangles",
           "answer": "96 cm²",
           "diagram": {
@@ -2562,7 +2664,7 @@
             "Volume of a cuboid = length × width × height.",
             "Use cubic centimetres."
           ],
-          "solution": "Volume = 2\\times 6\\times 7 [M1]\n= 84 cm³ [A1]",
+          "solution": "Volume of a cuboid $=$ length $\\times$ width $\\times$ height $= 2 \\times 6 \\times 7$ [M1]\n$= 84$ cm$^3$ [A1]",
           "subtopic": "Volume of cuboids",
           "answer": "84 cm³",
           "id": "gcse-f-2017jun-p1-q04a"
@@ -2631,7 +2733,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" style=\"max-width:420px\" role=\"img\"><polygon points=\"40.0,40.0 330.0,40.0 330.0,200.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"318\" y=\"40\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M300.2,183.6 A34,34 0 0 1 330.0,166.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"304.6\" y=\"156.9\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">55°</text><text x=\"28.0\" y=\"40.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text><text x=\"342.0\" y=\"36.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">B</text><text x=\"340.0\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">C</text><text x=\"340.0\" y=\"120.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\" fill=\"currentColor\">6.3 cm</text></svg>",
             "alt": "Right-angled triangle ABC with the right angle at B. Angle C is 55° and BC is 6.3 cm."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using the other angle",
+              "steps": "Angle $BAC = 180 - 90 - 55 = 35°$\n$\\tan 35° = \\dfrac{6.3}{AB}$, so $AB = 6.3 \\div \\tan 35° = 9.0$ cm"
+            }
+          ]
         },
         {
           "marks": 3,
@@ -2702,7 +2810,7 @@
             "Corresponding lengths use the linear scale factor.",
             "Multiply the smaller length by the scale factor."
           ],
-          "solution": "Length = 4\\times 3 [M1]\n= 12 cm [A1]",
+          "solution": "Every length on the larger shape is 3 times as long: $4 \\times 3$ [M1]\n$= 12$ cm [A1]",
           "subtopic": "Similar shapes",
           "answer": "12 cm",
           "id": "gcse-f-2017jun-p1-q13a"
@@ -2721,6 +2829,12 @@
           "answers": [
             "15 cm",
             "15"
+          ],
+          "alt": [
+            {
+              "title": "Comparing sides inside each triangle",
+              "steps": "In triangle $ABC$, $BC \\div AB = 9 \\div 6 = 1.5$\nSimilar triangles have the same ratio, so $QR = 1.5 \\times 10 = 15$ cm"
+            }
           ]
         },
         {
@@ -2769,6 +2883,12 @@
           "answers": [
             "8 m",
             "8"
+          ],
+          "alt": [
+            {
+              "title": "Using a scale factor",
+              "steps": "The tree's shadow is $14 \\div 2.1 = \\dfrac{20}{3}$ times as long as the stick's\nThe tree is $\\dfrac{20}{3}$ times as tall: $1.2 \\times \\dfrac{20}{3} = 8$ m"
+            }
           ]
         },
         {
@@ -2950,21 +3070,13 @@
             "100 000 cm = 1 km."
           ],
           "solution": "$9 \\times 50000 = 450000$ cm [M1]\n$450000 \\div 100\\,000$ [M1]\n$= 4.5$ km [A1]",
-          "answer": "4.5 km"
-        },
-        {
-          "marks": 1,
-          "calculator": true,
-          "inspiredBy": "Edexcel GCSE Maths Foundation Paper 2 (Calculator), June 2017, Q28",
-          "prompt": "A ship travels from A on a bearing of 125°. Write down this bearing in three-figure form. (1)",
-          "hints": [
-            "Bearings are measured clockwise from north.",
-            "A bearing is written using three digits."
-          ],
-          "solution": "Bearing = 125° [B1]",
-          "subtopic": "Bearings",
-          "answer": "125°",
-          "id": "gcse-f-2017jun-p2-q28a"
+          "answer": "4.5 km",
+          "alt": [
+            {
+              "title": "Converting the scale first",
+              "steps": "1 cm on the map is 50 000 cm $= 0.5$ km\n9 cm is $9 \\times 0.5 = 4.5$ km"
+            }
+          ]
         }
       ]
     },
@@ -3021,7 +3133,7 @@
             "Probability = favourable outcomes ÷ total outcomes.",
             "Simplify the fraction."
           ],
-          "solution": "Total counters = 14 [M1]\n$P(red)=8/14=4/7$ [A1]",
+          "solution": "There are $8 + 6 = 14$ counters altogether [M1]\n$P(\\text{red}) = \\dfrac{8}{14} = \\dfrac{4}{7}$ [A1]",
           "subtopic": "Simple probability",
           "answer": "4/7",
           "id": "gcse-f-2017jun-p1-q22a"
@@ -3227,7 +3339,7 @@
             "Add all the values.",
             "Divide by the number of values."
           ],
-          "solution": "Total = 51 [M1]\nMean = 51\\div5=10.2 [A1]",
+          "solution": "Add the numbers: $15 + 7 + 7 + 11 + 11 = 51$ [M1]\nDivide by how many there are: $51 \\div 5 = 10.2$ [A1]",
           "subtopic": "Mean",
           "answer": "10.2",
           "id": "gcse-f-2017nov-p1-q12a"
@@ -3271,7 +3383,13 @@
               "answer": "25"
             }
           ],
-          "table": "Travel | Car | Bus | Walk\nPeople | 35 | 30 | "
+          "table": "Travel | Car | Bus | Walk\nPeople | 35 | 30 | ",
+          "alt": [
+            {
+              "title": "Using fractions",
+              "steps": "(a) $\\dfrac{30}{90} = \\dfrac13$ of the people take the bus, and $\\dfrac13$ of $360° = 120°$\n(b) $\\dfrac{100}{360} \\times 90 = 25$ people"
+            }
+          ]
         },
         {
           "id": "gcse-f-new-charts-and-diagrams-02",
@@ -3397,7 +3515,7 @@
             "Sampling interval = population size ÷ sample size.",
             "Round sensibly if necessary."
           ],
-          "solution": "Interval = 560\\div 40 [M1]\nA suitable interval is approximately 14.0. [A1]",
+          "solution": "Interval $=$ population $\\div$ sample size $= 560 \\div 40$ [M1]\n$= 14$, so choose a random starting student from the first 14, then take every 14th student [A1]",
           "subtopic": "Systematic sampling",
           "answer": "14.0",
           "id": "gcse-f-2018nov-p1-q03c"
@@ -3456,7 +3574,13 @@
           ],
           "solution": "(a) $\\dfrac{18}{50}\\times1200$ [M1]\n$=432$ [A1]\n(b) Use a larger random sample [B1]",
           "calculator": true,
-          "subtopic": "Sampling"
+          "subtopic": "Sampling",
+          "alt": [
+            {
+              "title": "Finding the scale factor",
+              "steps": "The school is $1200 \\div 50 = 24$ times as big as the sample\n$18 \\times 24 = 432$"
+            }
+          ]
         }
       ]
     },

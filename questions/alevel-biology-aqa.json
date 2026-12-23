@@ -515,8 +515,8 @@
     "marks": 3,
     "prompt": "For each of starch, triglyceride and DNA, state the monomer (if any), the type of bond joining the units, and whether it's a polymer. (3)",
     "hints": [
-     "Triglycerides aren't polymers.",
-     "Glycosidic, ester, phosphodiester."
+     "A nucleotide is a phosphate, a sugar and a base. In DNA, A pairs with T and C with G, held by hydrogen bonds.",
+     "Key ideas to use: triglycerides aren't polymers; glycosidic, ester, phosphodiester."
     ],
     "solution": "Starch: α-glucose, glycosidic bonds, polymer [B1]\nTriglyceride: glycerol + 3 fatty acids, ester bonds, not a polymer [B1]\nDNA: nucleotides, phosphodiester bonds, polymer. [B1]",
     "year": "June 2022",
@@ -822,8 +822,8 @@
     "marks": 2,
     "prompt": "Describe how a dipeptide is formed from two amino acids. (2)",
     "hints": [
-     "Which groups react?",
-     "What is removed?"
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: which groups react?; what is removed?."
     ],
     "solution": "Condensation reaction between the amine group of one and the carboxyl group of the other [B1]\nForms a peptide bond and releases water. [B1]",
     "year": "June 2020",
@@ -1082,8 +1082,8 @@
     "marks": 2,
     "prompt": "Describe the bonds that maintain the tertiary structure of a protein. (2)",
     "hints": [
-     "Between R groups.",
-     "Three types."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: between R groups; three types."
     ],
     "solution": "Hydrogen bonds and ionic bonds between R groups [B1]\nDisulfide bridges between cysteines (and hydrophobic interactions). [B1]",
     "year": "June 2018",
@@ -1134,8 +1134,8 @@
     "marks": 3,
     "prompt": "Explain why protein from food can't be built directly into body proteins. (3)",
     "hints": [
-     "Digestion.",
-     "Primary structure."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: digestion; primary structure."
     ],
     "solution": "Proteins are hydrolysed into amino acids during digestion [B1]\nAmino acids absorbed and used to make new proteins [B1]\nBy translation, in the sequence coded by the person's own genes. [B1]",
     "year": "June 2021",
@@ -1175,8 +1175,8 @@
     "marks": 2,
     "prompt": "Draw (or describe) the general structure of an amino acid and name the bond that forms between two amino acids. (2)",
     "hints": [
-     "Central carbon.",
-     "Condensation."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: central carbon; condensation."
     ],
     "solution": "Central carbon bonded to H, an amine group (NH₂), a carboxyl group (COOH) and an R group [B1]\nPeptide bond, formed by condensation (water released). [B1]",
     "year": "June 2022",
@@ -1201,8 +1201,8 @@
     "marks": 1,
     "prompt": "Which statement about protein structure is correct?\n\nChoose one answer.\n\nA  Primary structure is held by hydrogen bonds\nB  Secondary structure includes α-helices held by hydrogen bonds\nC  All proteins have quaternary structure\nD  Tertiary structure is the sequence of amino acids (1)",
     "hints": [
-     "Hydrogen bonds.",
-     "Secondary."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: hydrogen bonds; secondary."
     ],
     "solution": "B [B1]",
     "year": "June 2025",
@@ -1214,8 +1214,8 @@
     "marks": 1,
     "prompt": "Which level of structure is the sequence of amino acids?\n\nChoose one answer.\n\nA  Primary\nB  Secondary\nC  Tertiary\nD  Quaternary (1)",
     "hints": [
-     "First.",
-     "Peptide bonds."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: first; peptide bonds."
     ],
     "solution": "A [B1]",
     "year": "June 2025",
@@ -2361,8 +2361,8 @@
     "marks": 3,
     "prompt": "Give three differences between the structure of DNA and ATP. (3)",
     "hints": [
-     "Sugar.",
-     "Phosphate groups."
+     "A nucleotide is a phosphate, a sugar and a base. In DNA, A pairs with T and C with G, held by hydrogen bonds.",
+     "Key ideas to use: sugar; phosphate groups."
     ],
     "solution": "DNA has deoxyribose; ATP has ribose [B1]\nDNA is a polymer of many nucleotides; ATP is a single (modified) nucleotide [B1]\nATP has three phosphate groups; DNA nucleotides have one / DNA has four bases, ATP only adenine. [B1]",
     "year": "June 2022",
@@ -3380,8 +3380,8 @@
     "marks": 1,
     "prompt": "Which structure is found in prokaryotic cells but not in animal cells?\n\nChoose one answer.\n\nA  Ribosomes\nB  Cell-surface membrane\nC  Murein cell wall\nD  Cytoplasm (1)",
     "hints": [
-     "Cell wall.",
-     "Murein."
+     "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+     "Key ideas to use: cell wall; murein."
     ],
     "solution": "C [B1]",
     "year": "June 2023",
@@ -3406,8 +3406,8 @@
     "marks": 2,
     "prompt": "A receptor protein in a cell-surface membrane is taken into the cell and destroyed by a lysosome. Explain how. (2)",
     "hints": [
-     "Endocytosis / vesicle.",
-     "Hydrolytic enzymes."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: endocytosis / vesicle; hydrolytic enzymes."
     ],
     "solution": "Receptor taken in by endocytosis in a vesicle, which fuses with a lysosome [B1]\nLysosome releases hydrolytic enzymes (proteases) that hydrolyse the receptor. [B1]",
     "year": "June 2023",
@@ -3419,8 +3419,8 @@
     "marks": 2,
     "prompt": "Describe the role of the rough endoplasmic reticulum and Golgi apparatus in producing a membrane receptor. (2)",
     "hints": [
-     "Synthesis.",
-     "Modification."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: synthesis; modification."
     ],
     "solution": "RER: ribosomes synthesise the protein, which is folded / transported in the RER [B1]\nGolgi modifies (e.g. adds carbohydrate) and packages it into vesicles that fuse with the membrane. [B1]",
     "year": "June 2023",
@@ -3458,8 +3458,8 @@
     "marks": 2,
     "prompt": "An electron micrograph of a plant cell shows an organelle with stacks of flattened membranes (W) and a large membrane-bound sac filled with cell sap (Z). Name W and Z and give a function of each. (2)",
     "hints": [
-     "Thylakoids.",
-     "Permanent vacuole."
+     "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+     "Key ideas to use: thylakoids; permanent vacuole."
     ],
     "solution": "W: chloroplast — photosynthesis [B1]\nZ: vacuole — keeps the cell turgid / stores substances. [B1]",
     "year": "Specimen",
@@ -3471,8 +3471,8 @@
     "marks": 2,
     "prompt": "Name the organelle with a double membrane whose inner membrane is folded into cristae, and give its function. (2)",
     "hints": [
-     "Cristae.",
-     "Respiration."
+     "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+     "Key ideas to use: cristae; respiration."
     ],
     "solution": "Mitochondrion [B1]\nSite of aerobic respiration — produces ATP. [B1]",
     "year": "Specimen",
@@ -3484,8 +3484,8 @@
     "marks": 2,
     "prompt": "Name the structure made of cellulose around a plant cell and give its function. (2)",
     "hints": [
-     "Cellulose.",
-     "Strength."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: cellulose; strength."
     ],
     "solution": "Cell wall [B1]\nProvides strength / prevents the cell bursting when turgid. [B1]",
     "year": "Specimen",
@@ -3961,8 +3961,8 @@
     "marks": 2,
     "prompt": "Describe how cells are broken open and large debris removed in cell fractionation. (2)",
     "hints": [
-     "Blender.",
-     "Filter."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: blender; filter."
     ],
     "solution": "Homogenise / blend the tissue [B1]\nFilter to remove large debris / whole cells. [B1]",
     "year": "June 2018",
@@ -3987,8 +3987,8 @@
     "marks": 2,
     "prompt": "Give the order in which nuclei, mitochondria and ribosomes are separated by differential centrifugation, and explain why. (2)",
     "hints": [
-     "Biggest first.",
-     "Mass / density."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: biggest first; mass / density."
     ],
     "solution": "Nuclei, then mitochondria, then ribosomes [B1]\nHeaviest / largest organelles sediment at the lowest speeds. [B1]",
     "year": "June 2018",
@@ -4026,8 +4026,8 @@
     "marks": 4,
     "prompt": "Describe how to use a light microscope to view a prepared slide at high power. (4)",
     "hints": [
-     "Low power first.",
-     "Focusing."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: low power first; focusing."
     ],
     "solution": "Clip the slide onto the stage and start with the lowest-power objective [B1]\nUse the coarse focus to bring the specimen into focus [B1]\nSwitch to a higher-power objective [B1]\nUse only the fine focus at high power, adjusting light / diaphragm. [B1]",
     "year": "Specimen",
@@ -4039,8 +4039,8 @@
     "marks": 4,
     "prompt": "Describe how to use an eyepiece graticule and stage micrometer to measure a cell. (4)",
     "hints": [
-     "Calibrate.",
-     "Each objective."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: calibrate; each objective."
     ],
     "solution": "Line up the eyepiece graticule with the stage micrometer [B1]\nFind how many micrometers one graticule division equals for that objective [B1]\nMeasure the cell in graticule divisions [B1]\nMultiply by the calibration value. [B1]",
     "year": "Specimen",
@@ -4052,8 +4052,8 @@
     "marks": 2,
     "prompt": "Explain why an image showing internal membranes of a chloroplast must have been produced by a transmission electron microscope. (2)",
     "hints": [
-     "Resolution.",
-     "Internal detail."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: resolution; internal detail."
     ],
     "solution": "Thylakoid membranes are too small to resolve with a light microscope — TEM has higher resolution [B1]\nTEM shows internal structures (thin section), SEM only surfaces. [B1]",
     "year": "Specimen",
@@ -4065,8 +4065,8 @@
     "marks": 2,
     "prompt": "Give two differences between transmission and scanning electron microscopes. (2)",
     "hints": [
-     "Thin section.",
-     "3D."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: thin section; 3D."
     ],
     "solution": "TEM passes electrons through a thin specimen; SEM scans the surface [B1]\nTEM gives 2D images with higher resolution; SEM gives 3D images. [B1]",
     "year": "Specimen",
@@ -4078,8 +4078,8 @@
     "marks": 2,
     "prompt": "Give two limitations of electron microscopes compared with light microscopes. (2)",
     "hints": [
-     "Living specimens.",
-     "Colour."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: living specimens; colour."
     ],
     "solution": "Specimens must be in a vacuum, so must be dead [B1]\nBlack and white only / complex preparation causing artefacts / expensive. [B1]",
     "year": "Specimen",
@@ -4570,8 +4570,8 @@
     "marks": 2,
     "prompt": "Explain why pressing down firmly on the coverslip helps to show the stages of mitosis. (2)",
     "hints": [
-     "Layers of cells.",
-     "Light passing through."
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: layers of cells; light passing through."
     ],
     "solution": "Spreads cells into a single layer [B1]\nSo light passes through and individual cells / chromosomes can be seen. [B1]",
     "year": "June 2022",
@@ -4596,8 +4596,8 @@
     "marks": 2,
     "prompt": "Explain why you should not twist or slide the coverslip when pressing down. (2)",
     "hints": [
-     "Cell damage.",
-     "Chromosome positions."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: cell damage; chromosome positions."
     ],
     "solution": "Twisting could break / smear cells [B1]\nChromosomes may be moved, making stages hard to identify. [B1]",
     "year": "June 2022",
@@ -4609,8 +4609,8 @@
     "marks": 2,
     "prompt": "In a cell, chromosomes are lined up across the middle of the cell. Name the stage and explain its appearance. (2)",
     "hints": [
-     "Equator.",
-     "Spindle fibres."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: equator; spindle fibres."
     ],
     "solution": "Metaphase [B1]\nChromosomes attached by centromeres to spindle fibres at the equator. [B1]",
     "year": "June 2022",
@@ -4622,8 +4622,8 @@
     "marks": 2,
     "prompt": "In a cell, two groups of chromatids are moving to opposite poles. Name the stage and explain its appearance. (2)",
     "hints": [
-     "Centromeres divide.",
-     "Spindle shortens."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: centromeres divide; spindle shortens."
     ],
     "solution": "Anaphase [B1]\nCentromeres divide and spindle fibres shorten, pulling sister chromatids to opposite poles. [B1]",
     "year": "June 2022",
@@ -4635,8 +4635,8 @@
     "marks": 2,
     "prompt": "In a cell, chromosomes are visible as condensed threads and the nuclear envelope is breaking down. Name the stage and explain. (2)",
     "hints": [
-     "First stage.",
-     "Condensing."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: first stage; condensing."
     ],
     "solution": "Prophase [B1]\nChromosomes condense / supercoil and become visible; nuclear envelope disappears. [B1]",
     "year": "June 2022",
@@ -4674,8 +4674,8 @@
     "marks": 2,
     "prompt": "Suggest why a tumour tissue would have a higher mitotic index than normal tissue. (2)",
     "hints": [
-     "Cell cycle control.",
-     "Rapid division."
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: cell cycle control; rapid division."
     ],
     "solution": "Cell division in tumours is uncontrolled [B1]\nMore cells are dividing at any one time. [B1]",
     "year": "June 2022",
@@ -4700,8 +4700,8 @@
     "marks": 3,
     "prompt": "Describe how viruses replicate. (3)",
     "hints": [
-     "Attachment.",
-     "Host machinery."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: attachment; host machinery."
     ],
     "solution": "Attachment proteins bind to complementary receptors on host cell [B1]\nNucleic acid is injected / enters the cell [B1]\nHost cell enzymes and ribosomes make new viral nucleic acid and proteins, which are assembled and released. [B1]",
     "year": "June 2025",
@@ -4713,8 +4713,8 @@
     "marks": 3,
     "prompt": "Give three differences between binary fission and mitosis. (3)",
     "hints": [
-     "Spindle.",
-     "DNA type."
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: spindle; DNA type."
     ],
     "solution": "Binary fission in prokaryotes; mitosis in eukaryotes [B1]\nNo spindle fibres in binary fission [B1]\nCircular DNA and plasmids copied in binary fission; linear chromosomes in mitosis / no nuclear envelope breakdown. [B1]",
     "year": "June 2025",
@@ -5071,8 +5071,8 @@
     "marks": 2,
     "prompt": "Explain why glucose needs carrier or channel proteins to cross a cell-surface membrane. (2)",
     "hints": [
-     "Is glucose polar?",
-     "Is it small?"
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: is glucose polar?; is it small?."
     ],
     "solution": "Glucose is polar / water-soluble and relatively large [B1]\nSo cannot pass through the hydrophobic core of the bilayer. [B1]",
     "year": "June 2022",
@@ -5084,8 +5084,8 @@
     "marks": 2,
     "prompt": "Explain why oxygen and carbon dioxide can diffuse quickly through cell-surface membranes. (2)",
     "hints": [
-     "Are they polar?",
-     "Are they large?"
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: are they polar?; are they large?."
     ],
     "solution": "Small molecules [B1]\nNon-polar / lipid-soluble, so pass through the phospholipid bilayer. [B1]",
     "year": "June 2022",
@@ -5552,8 +5552,8 @@
     "marks": 2,
     "prompt": "A channel protein (aquaporin) allows both water and carbon dioxide to pass through it. Suggest two reasons why both molecules can use the same channel. (2)",
     "hints": [
-     "Size of molecules?",
-     "Charge?"
+     "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+     "Key ideas to use: size of molecules?; charge?."
     ],
     "solution": "Both are small molecules (similar size) [B1]\nBoth have no overall charge / can fit and pass through the same pore. [B1]",
     "year": "June 2017",
@@ -5565,8 +5565,8 @@
     "marks": 2,
     "prompt": "Explain why water can pass through membranes even though they contain a hydrophobic layer. (2)",
     "hints": [
-     "Small molecule.",
-     "Special channels."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: small molecule; special channels."
     ],
     "solution": "Water molecules are small, so some can pass between phospholipids [B1]\nAquaporins (channel proteins) allow rapid movement. [B1]",
     "year": "June 2017",
@@ -5578,8 +5578,8 @@
     "marks": 2,
     "prompt": "Explain why sodium ions cannot diffuse through the phospholipid bilayer. (2)",
     "hints": [
-     "Charge.",
-     "Hydrophobic tails."
+     "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+     "Key ideas to use: charge; hydrophobic tails."
     ],
     "solution": "Ions are charged / water-soluble [B1]\nRepelled by the hydrophobic fatty acid tails, so need channel / carrier proteins. [B1]",
     "year": "June 2017",
@@ -6588,8 +6588,8 @@
     "marks": 3,
     "prompt": "Describe how monoclonal antibodies are produced. (3)",
     "hints": [
-     "Inject a mouse.",
-     "Fuse with what?"
+     "Monoclonal antibodies all have the same binding site, so they attach to just one antigen. A label or coloured particle then shows where they are.",
+     "Key ideas to use: inject a mouse; fuse with what?."
     ],
     "solution": "Inject a mouse with the antigen and extract the activated B cells / plasma cells [B1]\nFuse with tumour cells to form hybridoma cells that divide rapidly [B1]\nSelect the hybridoma producing the required antibody and clone it. [B1]",
     "year": "June 2018",
@@ -6653,8 +6653,8 @@
     "marks": 2,
     "prompt": "Name two types of cell that can stimulate an immune response by presenting antigens. (2)",
     "hints": [
-     "Phagocytes.",
-     "Infected cells."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: phagocytes; infected cells."
     ],
     "solution": "Two from: phagocytes / macrophages; cancer cells; virus-infected cells; transplanted cells; B cells. [B2]",
     "year": "June 2023",
@@ -6666,8 +6666,8 @@
     "marks": 2,
     "prompt": "Describe what is meant by an antigen and give two examples of where antigens are found. (2)",
     "hints": [
-     "Molecule.",
-     "Cell surface."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: molecule; cell surface."
     ],
     "solution": "A molecule (usually protein) that triggers an immune response [B1]\nOn pathogens, cancer cells, transplanted cells or toxins. [B1]",
     "year": "June 2023",
@@ -6706,8 +6706,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by an autoimmune disease. (3)",
     "hints": [
-     "Self antigens.",
-     "Attack."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: self antigens; attack."
     ],
     "solution": "Immune system fails to recognise self antigens [B1]\nLymphocytes / antibodies attack the body's own cells [B1]\nCausing tissue damage / inflammation. [B1]",
     "year": "June 2023",
@@ -6732,8 +6732,8 @@
     "marks": 4,
     "prompt": "Explain how antibodies lead to the destruction of pathogens. (4)",
     "hints": [
-     "Structure.",
-     "Agglutination."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: structure; agglutination."
     ],
     "solution": "Antibody variable region is complementary to a specific antigen [B1]\nForms antigen–antibody complexes [B1]\nAgglutination — clumps pathogens together [B1]\nMakes it easier for phagocytes to engulf them. [B1]",
     "year": "June 2023",
@@ -6745,8 +6745,8 @@
     "marks": 3,
     "prompt": "Complete the passage. 'Molecules on cell surfaces that trigger an immune response are called __1__. Antibodies made from a single clone of plasma cells are __2__ antibodies. Each antibody has two antigen-binding __3__. Antibodies are secreted by __4__ cells. A vaccine stimulates the production of __5__ cells. When enough of a population is vaccinated, the unvaccinated are protected by __6__ immunity.' (3)",
     "hints": [
-     "Clone = mono-.",
-     "Population protection."
+     "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+     "Key ideas to use: clone = mono-; population protection."
     ],
     "solution": "1 antigens; 2 monoclonal; 3 sites; 4 plasma; 5 memory; 6 herd. [B3]\n6 correct = 3 marks; 4 or 5 correct = 2 marks; 2 or 3 correct = 1 mark.",
     "year": "June 2024",
@@ -6758,8 +6758,8 @@
     "marks": 3,
     "prompt": "Complete the passage. 'Phagocytes engulf pathogens and display their antigens, acting as __1__ cells. T __2__ cells bind to these antigens and release __3__ that stimulate B cells. B cells divide by __4__ to form clones. This is called clonal __5__. Antibodies cause pathogens to clump together, called __6__.' (3)",
     "hints": [
-     "Antigen-presenting.",
-     "Helper."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: antigen-presenting; helper."
     ],
     "solution": "1 antigen-presenting; 2 helper; 3 cytokines; 4 mitosis; 5 selection / expansion; 6 agglutination. [B3]\n6 correct = 3 marks; 4 or 5 correct = 2 marks; 2 or 3 correct = 1 mark.",
     "year": "June 2024",
@@ -6771,8 +6771,8 @@
     "marks": 3,
     "prompt": "Complete the passage. 'Immunity gained by making your own antibodies is __1__ immunity. Antibodies received from the mother in breast milk give __2__ immunity, which is __3__-lived because no __4__ cells are made. The first response to an antigen is the __5__ response; a later, faster response is the __6__ response.' (3)",
     "hints": [
-     "Active vs passive.",
-     "Primary vs secondary."
+     "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+     "Key ideas to use: active vs passive; primary vs secondary."
     ],
     "solution": "1 active; 2 passive; 3 short; 4 memory; 5 primary; 6 secondary. [B3]\n6 correct = 3 marks; 4 or 5 correct = 2 marks; 2 or 3 correct = 1 mark.",
     "year": "June 2024",
@@ -6797,8 +6797,8 @@
     "marks": 1,
     "prompt": "Suggest why a new flu vaccine is needed every year. (1)",
     "hints": [
-     "Mutation.",
-     "Antigens."
+     "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+     "Key ideas to use: mutation; antigens."
     ],
     "solution": "Flu virus antigens change (antigenic variability), so memory cells no longer recognise them. [B1]",
     "year": "June 2024",
@@ -6810,8 +6810,8 @@
     "marks": 1,
     "prompt": "Suggest why the ELISA test for HIV detects antibodies rather than the virus itself. (1)",
     "hints": [
-     "Concentration.",
-     "Immune response."
+     "Monoclonal antibodies all have the same binding site, so they attach to just one antigen. A label or coloured particle then shows where they are.",
+     "Key ideas to use: concentration; immune response."
     ],
     "solution": "Antibodies are present in large amounts and are specific to HIV antigens, so easier to detect. [B1]",
     "year": "June 2024",
@@ -6823,8 +6823,8 @@
     "marks": 2,
     "prompt": "Antibiotic 1 breaks apart double-stranded DNA in bacteria; antibiotic 2 prevents cross-links between murein chains. Explain why neither works against HIV. (2)",
     "hints": [
-     "HIV's genetic material.",
-     "Cell wall."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: HIV's genetic material; cell wall."
     ],
     "solution": "Antibiotic 1: HIV has RNA, not double-stranded DNA (and its DNA is inside host cells) [B1]\nAntibiotic 2: HIV has no murein cell wall. [B1]",
     "year": "June 2024",
@@ -6836,8 +6836,8 @@
     "marks": 2,
     "prompt": "Explain why an antibiotic that inhibits bacterial 70S ribosomes doesn't harm human cells or viruses. (2)",
     "hints": [
-     "Human ribosomes.",
-     "Viruses."
+     "Viruses can only reproduce inside living cells, and burst or damage them as they leave. That is also why antibiotics don't work on them.",
+     "Key ideas to use: human ribosomes; viruses."
     ],
     "solution": "Human cells have 80S ribosomes in the cytoplasm, which aren't affected [B1]\nViruses have no ribosomes — they use host ribosomes. [B1]",
     "year": "June 2024",
@@ -6849,8 +6849,8 @@
     "marks": 2,
     "prompt": "Explain why antibiotics that stop cell wall synthesis cause bacteria to burst. (2)",
     "hints": [
-     "Osmosis.",
-     "Strength."
+     "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+     "Key ideas to use: osmosis; strength."
     ],
     "solution": "Water enters by osmosis [B1]\nWithout a strong murein wall, the cell can't resist expansion and bursts (osmotic lysis). [B1]",
     "year": "June 2024",
@@ -6875,8 +6875,8 @@
     "marks": 3,
     "prompt": "Young and old female mice were infected with the same flu virus and the number of B cells per gram of lung tissue measured over 8 days. Old mice had fewer B cells. Without referring to statistics, repeats or sample size, suggest three reasons why further investigation is needed before concluding that ageing reduces the immune response in humans. (3)",
     "hints": [
-     "Mice vs humans.",
-     "Only one measure."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: mice vs humans; only one measure."
     ],
     "solution": "Only female mice — males may differ [B1]\nMice not humans [B1]\nOnly B cells in lungs measured — not antibodies / T cells / other tissues / one virus strain only. [B1]",
     "year": "June 2025",
@@ -6888,8 +6888,8 @@
     "marks": 3,
     "prompt": "Suggest three reasons why older people may have a weaker immune response. (3)",
     "hints": [
-     "Fewer naive cells.",
-     "Thymus."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: fewer naive cells; thymus."
     ],
     "solution": "Fewer new lymphocytes produced / thymus shrinks [B1]\nFewer naive B and T cells that can respond to new antigens [B1]\nSlower clonal expansion / fewer plasma cells and antibodies. [B1]",
     "year": "June 2025",
@@ -6901,8 +6901,8 @@
     "marks": 3,
     "prompt": "Explain why the number of B cells in infected tissue rises over several days after infection. (3)",
     "hints": [
-     "Clonal selection.",
-     "Mitosis."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: clonal selection; mitosis."
     ],
     "solution": "B cells with complementary receptors are selected [B1]\nStimulated by T helper cells / cytokines [B1]\nDivide by mitosis to form clones of plasma and memory cells. [B1]",
     "year": "June 2025",
@@ -6914,8 +6914,8 @@
     "marks": 3,
     "prompt": "Some skin cancer cells have a faulty cell-surface receptor protein. Suggest why these tumour cells can be destroyed by the immune system. (3)",
     "hints": [
-     "Antigen.",
-     "T cells."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: antigen; T cells."
     ],
     "solution": "Faulty protein has a different shape — recognised as a non-self antigen [B1]\nCytotoxic T cells with complementary receptors bind [B1]\nAnd kill the tumour cell (perforin). [B1]",
     "year": "Specimen",
@@ -6940,8 +6940,8 @@
     "marks": 3,
     "prompt": "Suggest why tumours often escape destruction by the immune system. (3)",
     "hints": [
-     "Self cells.",
-     "Suppression."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: self cells; suppression."
     ],
     "solution": "Tumour cells are the body's own cells, so many antigens are self [B1]\nMay reduce display of abnormal antigens [B1]\nMay release chemicals that suppress T cells. [B1]",
     "year": "Specimen",
@@ -7089,8 +7089,8 @@
     "marks": 3,
     "prompt": "Describe and explain the relationship between surface area to volume ratio and metabolic rate in mammals. (3)",
     "hints": [
-     "Heat loss.",
-     "Small animals."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: heat loss; small animals."
     ],
     "solution": "Smaller animals have a larger SA : V ratio [B1]\nLose heat faster relative to their volume [B1]\nSo need a higher metabolic rate (more respiration) to keep body temperature constant. [B1]",
     "year": "June 2024",
@@ -7102,8 +7102,8 @@
     "marks": 3,
     "prompt": "Explain why large organisms need specialised gas exchange surfaces and transport systems. (3)",
     "hints": [
-     "SA : V.",
-     "Diffusion distance."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: SA : V; diffusion distance."
     ],
     "solution": "Large organisms have a small SA : V ratio [B1]\nBody surface too small to supply all cells by diffusion [B1]\nDiffusion distances to inner cells too long, so a transport system is needed. [B1]",
     "year": "June 2024",
@@ -7115,8 +7115,8 @@
     "marks": 3,
     "prompt": "Explain why animals living in cold climates tend to be larger and have smaller ears than related species in warm climates. (3)",
     "hints": [
-     "SA : V.",
-     "Heat."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: SA : V; heat."
     ],
     "solution": "Larger size gives a smaller SA : V ratio [B1]\nSmaller ears reduce surface area [B1]\nSo less heat is lost to the surroundings. [B1]",
     "year": "June 2024",
@@ -7733,8 +7733,8 @@
     "marks": 2,
     "prompt": "Explain how ventilation maintains a steep concentration gradient for oxygen in the alveoli. (2)",
     "hints": [
-     "Fresh air in.",
-     "Blood flow."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: fresh air in; blood flow."
     ],
     "solution": "Brings fresh air with high oxygen into the alveoli [B1]\nRemoves air with low oxygen / high CO₂, while blood flow carries oxygen away. [B1]",
     "year": "June 2020",
@@ -7746,8 +7746,8 @@
     "marks": 2,
     "prompt": "Describe how inspiration happens. (2)",
     "hints": [
-     "Muscles.",
-     "Volume and pressure."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: muscles; volume and pressure."
     ],
     "solution": "External intercostal muscles and diaphragm contract — ribs move up and out, diaphragm flattens [B1]\nVolume of thorax increases, pressure falls below atmospheric, air moves in. [B1]",
     "year": "June 2020",
@@ -7759,8 +7759,8 @@
     "marks": 1,
     "prompt": "Name two structural features of fish gills that increase the surface area for gas exchange. (1)",
     "hints": [
-     "Filaments.",
-     "Lamellae."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: filaments; lamellae."
     ],
     "solution": "Many gill filaments; many lamellae on each filament. [B1]",
     "year": "June 2024",
@@ -7772,8 +7772,8 @@
     "marks": 1,
     "prompt": "Name the mechanism in fish gills that keeps a diffusion gradient along the whole lamella. (1)",
     "hints": [
-     "Opposite directions.",
-     "Two words."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: opposite directions; two words."
     ],
     "solution": "Counter-current flow / exchange. [B1]",
     "year": "June 2024",
@@ -7785,8 +7785,8 @@
     "marks": 2,
     "prompt": "Describe the roles of the diaphragm and external intercostal muscles in increasing the volume of the thoracic cavity. (2)",
     "hints": [
-     "Contract.",
-     "Direction."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: contract; direction."
     ],
     "solution": "Diaphragm contracts and flattens (moves down) [B1]\nExternal intercostals contract, moving ribcage up and out. [B1]",
     "year": "June 2025",
@@ -7798,8 +7798,8 @@
     "marks": 2,
     "prompt": "Describe forced expiration. (2)",
     "hints": [
-     "Internal intercostals.",
-     "Volume."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: internal intercostals; volume."
     ],
     "solution": "Internal intercostal muscles contract, pulling ribs down and in (abdominal muscles push diaphragm up) [B1]\nVolume decreases, pressure rises above atmospheric, air forced out. [B1]",
     "year": "June 2025",
@@ -7811,8 +7811,8 @@
     "marks": 2,
     "prompt": "Describe the pathway taken by air from the nose to the alveoli. (2)",
     "hints": [
-     "Trachea.",
-     "Branching."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: trachea; branching."
     ],
     "solution": "Trachea, bronchi, bronchioles [B1]\nTo alveoli. [B1]",
     "year": "June 2025",
@@ -7837,8 +7837,8 @@
     "marks": 2,
     "prompt": "Explain why fibrosis reduces the efficiency of gas exchange. (2)",
     "hints": [
-     "Thickness.",
-     "Elasticity."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: thickness; elasticity."
     ],
     "solution": "Scar tissue thickens the alveolar walls, increasing diffusion distance [B1]\nLungs less elastic, so less air ventilated / smaller surface area. [B1]",
     "year": "June 2025",
@@ -7850,8 +7850,8 @@
     "marks": 2,
     "prompt": "Explain why people with emphysema are often short of breath. (2)",
     "hints": [
-     "Alveoli damaged.",
-     "Surface area."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: alveoli damaged; surface area."
     ],
     "solution": "Alveolar walls broken down, so smaller surface area [B1]\nLess oxygen diffuses into the blood / less elastic so less air exhaled. [B1]",
     "year": "June 2025",
@@ -7889,8 +7889,8 @@
     "marks": 2,
     "prompt": "Explain how FEV₁ (forced expiratory volume in 1 second) indicates lung disease. (2)",
     "hints": [
-     "Airway resistance.",
-     "Elasticity."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: airway resistance; elasticity."
     ],
     "solution": "Narrowed airways / less elastic lungs reduce how fast air can be breathed out [B1]\nSo FEV₁ is lower than normal. [B1]",
     "year": "June 2025",
@@ -8313,8 +8313,8 @@
     "marks": 2,
     "prompt": "During chewing, salivary amylase acts on starch in cooked wheat. State which reducing sugar is produced and give a reason. (2)",
     "hints": [
-     "Amylase product.",
-     "Disaccharide."
+     "For a food test give three things: the reagent, whether you heat it, and the colour change. Benedict's is the one that needs heating.",
+     "Key ideas to use: amylase product; disaccharide."
     ],
     "solution": "Maltose [B1]\nAmylase hydrolyses glycosidic bonds in starch to give maltose. [B1]",
     "year": "Specimen",
@@ -8326,8 +8326,8 @@
     "marks": 2,
     "prompt": "Describe the test for reducing sugars and the positive result. (2)",
     "hints": [
-     "Benedict's.",
-     "Heat."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: Benedict's; heat."
     ],
     "solution": "Add Benedict's reagent and heat in a water bath [B1]\nColour changes from blue to green / yellow / orange / brick red. [B1]",
     "year": "Specimen",
@@ -8417,8 +8417,8 @@
     "marks": 3,
     "prompt": "Chewed wheat released reducing sugar faster than blended wheat in a gut model. Explain what this suggests about chewing and starch digestion. (3)",
     "hints": [
-     "Salivary amylase.",
-     "Particle size."
+     "For a food test give three things: the reagent, whether you heat it, and the colour change. Benedict's is the one that needs heating.",
+     "Key ideas to use: salivary amylase; particle size."
     ],
     "solution": "Chewing mixes food with salivary amylase, starting starch digestion [B1]\nBreaks food into smaller pieces — larger surface area for enzymes [B1]\nSo starch hydrolysed to maltose faster. [B1]",
     "year": "Specimen",
@@ -8430,8 +8430,8 @@
     "marks": 3,
     "prompt": "Explain how bile helps digest lipids. (3)",
     "hints": [
-     "Emulsification.",
-     "Micelles."
+     "A triglyceride is glycerol joined to three fatty acids by condensation. Saturated means no C=C bonds in the fatty acid tails.",
+     "Key ideas to use: emulsification; micelles."
     ],
     "solution": "Bile salts emulsify lipids into small droplets [B1]\nLarger surface area for lipase [B1]\nBile salts form micelles that carry fatty acids / monoglycerides to the epithelium. [B1]",
     "year": "Specimen",
@@ -8443,8 +8443,8 @@
     "marks": 3,
     "prompt": "Explain why cooked starch is digested faster than raw starch. (3)",
     "hints": [
-     "Structure.",
-     "Access."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: structure; access."
     ],
     "solution": "Cooking breaks down starch granules / swells them (gelatinisation) [B1]\nMore glycosidic bonds exposed to amylase [B1]\nSo faster hydrolysis. [B1]",
     "year": "Specimen",
@@ -9047,8 +9047,8 @@
     "marks": 1,
     "prompt": "Name the blood vessel that carries blood from the right ventricle and the valve at its base. (1)",
     "hints": [
-     "To the lungs.",
-     "Half-moon valve."
+     "Follow the blood: body → right side → lungs → left side → body. The left ventricle has the thickest wall because it pumps blood all round the body.",
+     "Key ideas to use: to the lungs; half-moon valve."
     ],
     "solution": "Pulmonary artery; semilunar valve. [B1]",
     "year": "June 2019",
@@ -9099,8 +9099,8 @@
     "marks": 2,
     "prompt": "Explain why veins have valves but arteries (apart from at the heart) do not. (2)",
     "hints": [
-     "Pressure in veins.",
-     "Backflow risk."
+     "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+     "Key ideas to use: pressure in veins; backflow risk."
     ],
     "solution": "Blood pressure in veins is low, so there's a risk of backflow [B1]\nArteries have high pressure, so blood keeps flowing forward. [B1]",
     "year": "June 2019",
@@ -9125,8 +9125,8 @@
     "marks": 3,
     "prompt": "Explain why high blood pressure can cause tissue fluid to build up (oedema). (3)",
     "hints": [
-     "Hydrostatic pressure.",
-     "Return of fluid."
+     "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+     "Key ideas to use: hydrostatic pressure; return of fluid."
     ],
     "solution": "Higher hydrostatic pressure in capillaries [B1]\nMore fluid forced out at the arterial end [B1]\nLess returned at the venous end / lymph can't drain it all, so fluid accumulates. [B1]",
     "year": "June 2020",
@@ -9164,8 +9164,8 @@
     "marks": 2,
     "prompt": "Explain how atheroma formation can lead to a heart attack. (2)",
     "hints": [
-     "Coronary arteries.",
-     "Clot."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: coronary arteries; clot."
     ],
     "solution": "Atheroma narrows coronary arteries / can rupture, causing a clot (thrombosis) [B1]\nLess oxygen to heart muscle, so cells die (myocardial infarction). [B1]",
     "year": "June 2020",
@@ -9177,8 +9177,8 @@
     "marks": 2,
     "prompt": "Give two risk factors for cardiovascular disease and explain one. (2)",
     "hints": [
-     "Lifestyle.",
-     "Diet."
+     "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+     "Key ideas to use: lifestyle; diet."
     ],
     "solution": "Two from: smoking; high blood pressure; high LDL / cholesterol; obesity; inactivity [B1]\nE.g. high blood pressure damages artery lining, increasing atheroma formation. [B1]",
     "year": "June 2020",
@@ -9255,8 +9255,8 @@
     "marks": 2,
     "prompt": "Lugworms live in burrows with low oxygen. Explain why their haemoglobin has a high affinity for oxygen. (2)",
     "hints": [
-     "Low pO₂.",
-     "Loading."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: low pO₂; loading."
     ],
     "solution": "Little oxygen in the environment [B1]\nHigh affinity lets haemoglobin load oxygen at low pO₂. [B1]",
     "year": "June 2022",
@@ -9730,8 +9730,8 @@
     "marks": 2,
     "prompt": "Describe how radioactive tracers can be used to show that sucrose is transported in the phloem. (2)",
     "hints": [
-     "Supply ¹⁴CO₂.",
-     "Autoradiography."
+     "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+     "Key ideas to use: supply ¹⁴CO₂; autoradiography."
     ],
     "solution": "Supply leaf with ¹⁴CO₂, which is incorporated into sugars by photosynthesis [B1]\nCut sections and use autoradiography — radioactivity found in phloem. [B1]",
     "year": "June 2021",
@@ -9770,8 +9770,8 @@
     "marks": 4,
     "prompt": "Describe the mass flow hypothesis for translocation. (4)",
     "hints": [
-     "Source and sink.",
-     "Water potential."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: source and sink; water potential."
     ],
     "solution": "Sucrose actively loaded into phloem sieve tubes at the source (co-transport with H⁺) [B1]\nLowers water potential, so water enters by osmosis from xylem [B1]\nIncreases hydrostatic pressure, pushing sap towards the sink [B1]\nAt the sink sucrose is removed / used, so water leaves and pressure falls. [B1]",
     "year": "June 2021",
@@ -10010,8 +10010,8 @@
     "marks": 6,
     "prompt": "Describe the structure of a chromosome at metaphase of mitosis. (6)",
     "hints": [
-     "How many chromatids?",
-     "What joins them?"
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: how many chromatids?; what joins them?."
     ],
     "solution": "Two sister chromatids [B1]\nJoined at a centromere [B1]\nEach chromatid is one DNA molecule (identical copies) [B1]\nDNA wound around histones [B1]\nTightly coiled / condensed [B1]\nGenes found at the same loci on both chromatids. [B1]",
     "year": "June 2023",
@@ -10075,8 +10075,8 @@
     "marks": 2,
     "prompt": "Name two enzymes involved in semi-conservative replication of DNA. (2)",
     "hints": [
-     "One separates strands.",
-     "One joins nucleotides."
+     "The two DNA strands separate and each acts as a template. Every new molecule keeps one old strand and gains one new one.",
+     "Key ideas to use: one separates strands; one joins nucleotides."
     ],
     "solution": "DNA helicase [B1]\nDNA polymerase. [B1]",
     "year": "June 2017",
@@ -11105,8 +11105,8 @@
     "marks": 1,
     "prompt": "After meiosis I, a cell contained a chromosome with alleles A and a on its two chromatids. Which process produced this combination?\n\nChoose one answer.\n\nA  Anaphase\nB  Crossing over\nC  Independent segregation\nD  Semi-conservative replication (1)",
     "hints": [
-     "Chromatids exchange sections.",
-     "Prophase I."
+     "The two DNA strands separate and each acts as a template. Every new molecule keeps one old strand and gains one new one.",
+     "Key ideas to use: chromatids exchange sections; prophase I."
     ],
     "solution": "B [B1]",
     "year": "June 2018",
@@ -11696,8 +11696,8 @@
     "marks": 3,
     "prompt": "Male peacocks have large tail feathers that make them more visible to predators. Explain why this feature has been selected for. (3)",
     "hints": [
-     "Who chooses mates?",
-     "Reproductive success."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: who chooses mates?; reproductive success."
     ],
     "solution": "Females prefer males with large tails [B1]\nThose males mate more and pass on their alleles [B1]\nReproductive advantage outweighs the survival disadvantage. [B1]",
     "year": "June 2020",
@@ -11709,8 +11709,8 @@
     "marks": 3,
     "prompt": "Explain how courtship behaviour helps animals to reproduce successfully. (3)",
     "hints": [
-     "Species recognition.",
-     "Fertility."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: species recognition; fertility."
     ],
     "solution": "Recognise members of the same species, so offspring are fertile [B1]\nIdentify a mate that is sexually mature / fertile [B1]\nSynchronise mating / form a pair bond. [B1]",
     "year": "June 2020",
@@ -11735,8 +11735,8 @@
     "marks": 2,
     "prompt": "Explain how a new strain of influenza can arise to which people have no immunity. (2)",
     "hints": [
-     "Mutation.",
-     "Antigen shape."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: mutation; antigen shape."
     ],
     "solution": "Mutation changes the viral antigen (antigenic variability) [B1]\nMemory cells / antibodies no longer complementary, so no immunity. [B1]",
     "year": "June 2020",
@@ -11748,8 +11748,8 @@
     "marks": 2,
     "prompt": "Explain why viruses evolve quickly. (2)",
     "hints": [
-     "Replication rate.",
-     "Mutation rate."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: replication rate; mutation rate."
     ],
     "solution": "Short generation time / reproduce in large numbers [B1]\nHigh mutation rate (especially RNA viruses), so lots of variation for selection. [B1]",
     "year": "June 2020",
@@ -11774,8 +11774,8 @@
     "marks": 2,
     "prompt": "Explain how toxins in plants could become more common in a population over many generations. (2)",
     "hints": [
-     "Who survives?",
-     "Inheritance."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: who survives?; inheritance."
     ],
     "solution": "Plants with more toxin are eaten less, so survive and reproduce more [B1]\nPass on alleles for toxin production, so their frequency increases. [B1]",
     "year": "June 2022",
@@ -11787,8 +11787,8 @@
     "marks": 2,
     "prompt": "Suggest a disadvantage to a plant of producing large amounts of toxic chemicals. (2)",
     "hints": [
-     "Energy cost.",
-     "Growth."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: energy cost; growth."
     ],
     "solution": "Uses energy / resources (e.g. nitrogen) to make them [B1]\nSo less available for growth / reproduction. [B1]",
     "year": "June 2022",
@@ -11800,8 +11800,8 @@
     "marks": 2,
     "prompt": "Explain how a population of bacteria can become resistant to an antibiotic. (2)",
     "hints": [
-     "Mutation.",
-     "Selection."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: mutation; selection."
     ],
     "solution": "Random mutation produces an allele for resistance [B1]\nBacteria with it survive antibiotic treatment and reproduce, passing on the allele. [B1]",
     "year": "June 2023",
@@ -11813,8 +11813,8 @@
     "marks": 2,
     "prompt": "A recessive genetic disease is far more common on a group of isolated islands than worldwide. Suggest and explain one reason. (2)",
     "hints": [
-     "Small population.",
-     "Founders."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: small population; founders."
     ],
     "solution": "Founder effect — the original small population carried the allele by chance [B1]\nIsolation / inbreeding means carriers are more likely to have children together, so more homozygous recessive. [B1]",
     "year": "June 2024",
@@ -11826,8 +11826,8 @@
     "marks": 2,
     "prompt": "Explain what is meant by genetic drift and why it has a greater effect in small populations. (2)",
     "hints": [
-     "Chance.",
-     "Allele frequency."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: chance; allele frequency."
     ],
     "solution": "Random changes in allele frequency due to chance [B1]\nIn small populations, chance events change frequencies by a larger proportion. [B1]",
     "year": "June 2024",
@@ -11839,8 +11839,8 @@
     "marks": 2,
     "prompt": "Explain how a genetic bottleneck reduces genetic diversity. (2)",
     "hints": [
-     "Population crash.",
-     "Alleles lost."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: population crash; alleles lost."
     ],
     "solution": "A large fall in population size [B1]\nMany alleles lost, so few alleles in the gene pool when it recovers. [B1]",
     "year": "June 2024",
@@ -11852,8 +11852,8 @@
     "marks": 2,
     "prompt": "Explain how both genes and environment can affect a phenotype, with an example. (2)",
     "hints": [
-     "Genotype sets limits.",
-     "Environment acts."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: genotype sets limits; environment acts."
     ],
     "solution": "Genotype determines the potential [B1]\nEnvironment affects whether it is reached, e.g. height depends on genes and diet. [B1]",
     "year": "June 2025",
@@ -12352,8 +12352,8 @@
     "marks": 2,
     "prompt": "Explain how a phylogenetic tree shows which species are most closely related. (2)",
     "hints": [
-     "Branches.",
-     "Common ancestor."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: branches; common ancestor."
     ],
     "solution": "Species that branch from a more recent common ancestor are more closely related [B1]\nShorter branch distances / branch points closer to the tips. [B1]",
     "year": "June 2022",
@@ -12827,8 +12827,8 @@
     "marks": 1,
     "prompt": "For a fish survey, N = 400 and Σn(n − 1) = 19 950. Calculate the index of diversity d = N(N − 1) ÷ Σn(n − 1). (1)",
     "hints": [
-     "400 × 399.",
-     "Divide."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: 400 × 399; divide."
     ],
     "solution": "400 × 399 ÷ 19 950 = 8.0. [B1]",
     "year": "June 2023",
@@ -12866,8 +12866,8 @@
     "marks": 2,
     "prompt": "Two sites each have 5 species and 100 individuals. At site A each species has 20 individuals; at site B one species has 96. Explain which has the higher index of diversity. (2)",
     "hints": [
-     "Evenness.",
-     "Σn(n − 1)."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: evenness; σn(n − 1)."
     ],
     "solution": "Site A [B1]\nIndividuals evenly spread, so Σn(n − 1) is smaller and d is larger. [B1]",
     "year": "June 2023",
@@ -12892,8 +12892,8 @@
     "marks": 1,
     "prompt": "Which is the definition of species richness?\n\nChoose one answer.\n\nA  The number of different species in a community\nB  The number of individuals of each species\nC  The index of diversity\nD  The total biomass (1)",
     "hints": [
-     "Number.",
-     "Not individuals."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: number; not individuals."
     ],
     "solution": "A [B1]",
     "year": "June 2024",
@@ -12905,8 +12905,8 @@
     "marks": 1,
     "prompt": "Which measure takes account of both species and individuals?\n\nChoose one answer.\n\nA  Species richness\nB  Population size\nC  Index of diversity\nD  Carrying capacity (1)",
     "hints": [
-     "Formula.",
-     "d."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: formula; d."
     ],
     "solution": "C [B1]",
     "year": "June 2024",
@@ -12918,8 +12918,8 @@
     "marks": 4,
     "prompt": "Explain how protecting a woodland might increase bird diversity over time. (4)",
     "hints": [
-     "Succession.",
-     "Habitats."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: succession; habitats."
     ],
     "solution": "No logging / disturbance allows succession, with more trees and layers [B1]\nMore habitats / niches [B1]\nMore food sources (insects, seeds) [B1]\nSo more bird species can breed there. [B1]",
     "year": "June 2024",
@@ -13812,8 +13812,8 @@
     "marks": 2,
     "prompt": "Describe how a redox indicator such as DCPIP can be used to measure the rate of the light-dependent reaction in isolated chloroplasts. (2)",
     "hints": [
-     "DCPIP accepts electrons.",
-     "What colour change?"
+     "Light energy is used to make glucose from carbon dioxide and water. In more detail, the light-dependent stage makes ATP and reduced NADP, and the Calvin cycle uses them.",
+     "Key ideas to use: DCPIP accepts electrons; what colour change?."
     ],
     "solution": "DCPIP accepts electrons from the electron transfer chain and changes from blue to colourless [B1]\nFaster colour change means faster light-dependent reaction (measure with a colorimeter). [B1]",
     "year": "Specimen",
@@ -13825,8 +13825,8 @@
     "marks": 4,
     "prompt": "Explain why the rate of photosynthesis levels off at high light intensities. (4)",
     "hints": [
-     "What becomes limiting?",
-     "Enzymes?"
+     "Look at which factor stops the rate rising. If more of one factor no longer helps, something else, such as light, carbon dioxide or temperature, is limiting.",
+     "Key ideas to use: what becomes limiting?; enzymes?."
     ],
     "solution": "At low intensities, light is the limiting factor [B1]\nAs intensity increases, another factor becomes limiting [B1]\nSuch as CO₂ concentration or temperature [B1]\nOr the amount of rubisco / chlorophyll / rate of the light-independent reaction. [B1]",
     "year": "Specimen",
@@ -13877,8 +13877,8 @@
     "marks": 4,
     "prompt": "Explain why CO₂ uptake by a plant falls when the temperature is very high. (4)",
     "hints": [
-     "Enzymes.",
-     "Stomata."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: enzymes; stomata."
     ],
     "solution": "Enzymes such as rubisco denature [B1]\nLess CO₂ fixed with RuBP [B1]\nStomata close to reduce water loss [B1]\nLess CO₂ enters the leaf / photorespiration increases. [B1]",
     "year": "June 2022",
@@ -13890,8 +13890,8 @@
     "marks": 4,
     "prompt": "Describe and explain the effect of increasing light intensity on CO₂ uptake by a leaf from darkness to bright light. (4)",
     "hints": [
-     "Compensation point.",
-     "Limiting factor."
+     "Look at which factor stops the rate rising. If more of one factor no longer helps, something else, such as light, carbon dioxide or temperature, is limiting.",
+     "Key ideas to use: compensation point; limiting factor."
     ],
     "solution": "In darkness, CO₂ is released (respiration only) [B1]\nAs light increases, photosynthesis increases until CO₂ uptake equals release (compensation point) [B1]\nThen net CO₂ uptake increases as light is limiting [B1]\nLevels off when another factor (CO₂, temperature) becomes limiting. [B1]",
     "year": "June 2022",
@@ -14637,8 +14637,8 @@
     "marks": 3,
     "prompt": "Explain how endurance training could increase the maximum rate of oxygen uptake of muscles. (3)",
     "hints": [
-     "Mitochondria.",
-     "Blood supply."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: mitochondria; blood supply."
     ],
     "solution": "More mitochondria in muscle cells, so more aerobic respiration [B1]\nMore capillaries supply oxygen [B1]\nMore myoglobin / larger stroke volume. [B1]",
     "year": "June 2019",
@@ -14650,8 +14650,8 @@
     "marks": 1,
     "prompt": "Why can ATP only be made at a very high rate for a short time during maximum effort?\n\nChoose one answer.\n\nA  Glucose runs out within seconds\nB  Phosphocreatine is used up quickly and lactate builds up\nC  Oxygen cannot reach the mitochondria at all\nD  ATP synthase is denatured (1)",
     "hints": [
-     "Phosphocreatine stores.",
-     "Lactate."
+     "Respiration releases energy from glucose in every living cell, all the time. Say what the energy is used for, or which stage makes the ATP.",
+     "Key ideas to use: phosphocreatine stores; lactate."
     ],
     "solution": "B [B1]",
     "year": "June 2020",
@@ -14702,8 +14702,8 @@
     "marks": 2,
     "prompt": "Suggest why yeast produced no CO₂ when given lactose. (2)",
     "hints": [
-     "Enzymes.",
-     "Specificity."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: enzymes; specificity."
     ],
     "solution": "Yeast lacks the enzyme lactase / transport proteins for lactose [B1]\nSo lactose can't be hydrolysed into monosaccharides for respiration. [B1]",
     "year": "June 2023",
@@ -14728,8 +14728,8 @@
     "marks": 2,
     "prompt": "In the link reaction, pyruvate (3C) is converted into an acetyl group. Name the molecules released or formed: the gas released, the coenzyme that is reduced, the reduced molecule formed and the compound acetyl combines with. (2)",
     "hints": [
-     "Decarboxylation.",
-     "Coenzyme A."
+     "Respiration releases energy from glucose in every living cell, all the time. Say what the energy is used for, or which stage makes the ATP.",
+     "Key ideas to use: decarboxylation; coenzyme A."
     ],
     "solution": "CO₂; NAD; reduced NAD; coenzyme A (forming acetyl coenzyme A). [B2]\n4 correct = 2 marks; 2 or 3 correct = 1 mark.",
     "year": "June 2023",
@@ -14741,8 +14741,8 @@
     "marks": 2,
     "prompt": "Explain how pyruvate enters the mitochondrion and why the link reaction can't occur without oxygen. (2)",
     "hints": [
-     "Active transport.",
-     "NAD regeneration."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: active transport; NAD regeneration."
     ],
     "solution": "Pyruvate is actively transported into the matrix [B1]\nWithout oxygen, reduced NAD isn't reoxidised by the electron transfer chain, so no NAD is available. [B1]",
     "year": "June 2023",
@@ -14767,8 +14767,8 @@
     "marks": 3,
     "prompt": "Describe chemiosmosis in mitochondria. (3)",
     "hints": [
-     "Electron transfer chain.",
-     "Gradient."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: electron transfer chain; gradient."
     ],
     "solution": "Energy from electrons passing along the electron transfer chain pumps protons into the intermembrane space [B1]\nCreates a proton (electrochemical) gradient [B1]\nProtons diffuse back through ATP synthase, producing ATP from ADP + Pi. [B1]",
     "year": "June 2025",
@@ -14780,8 +14780,8 @@
     "marks": 3,
     "prompt": "A poison blocks the final electron carrier in the electron transfer chain. Explain why ATP production falls. (3)",
     "hints": [
-     "Electron flow.",
-     "Proton pumping."
+     "Respiration releases energy from glucose in every living cell, all the time. Say what the energy is used for, or which stage makes the ATP.",
+     "Key ideas to use: electron flow; proton pumping."
     ],
     "solution": "Electrons can't pass to oxygen, so the chain stops [B1]\nNo energy released to pump protons, so no proton gradient [B1]\nNo chemiosmosis, so little ATP produced. [B1]",
     "year": "June 2025",
@@ -15202,8 +15202,8 @@
     "marks": 2,
     "prompt": "Explain why young growing forests have a higher NPP : GPP ratio than mature forests. (2)",
     "hints": [
-     "Non-photosynthetic tissue.",
-     "Respiration."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: non-photosynthetic tissue; respiration."
     ],
     "solution": "Mature trees have more non-photosynthetic biomass (wood) that respires [B1]\nSo a greater proportion of GPP is lost in respiration. [B1]",
     "year": "June 2021",
@@ -15215,8 +15215,8 @@
     "marks": 2,
     "prompt": "Scientists were interested in the shoot-to-root ratio of a crop whose shoots are harvested. Explain why dry mass was an appropriate measure. (2)",
     "hints": [
-     "Water content.",
-     "Biomass."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: water content; biomass."
     ],
     "solution": "Water content of shoots and roots varies, so fresh mass is unreliable [B1]\nDry mass shows the actual biomass / organic matter produced. [B1]",
     "year": "Specimen",
@@ -15228,8 +15228,8 @@
     "marks": 2,
     "prompt": "Calculate the shoot-to-root ratio for plants with shoot mass 9.81 g and root mass 1.61 g, and explain why a high ratio is useful for a crop harvested for its leaves. (2)",
     "hints": [
-     "Divide.",
-     "Harvested part."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; harvested part."
     ],
     "solution": "9.81 ÷ 1.61 = 6.1 : 1 [M1]\nMore of the plant's biomass is in the harvested part. [A1]",
     "year": "Specimen",
@@ -15241,8 +15241,8 @@
     "marks": 2,
     "prompt": "Explain why a plant with a very small root system may grow poorly in dry soil. (2)",
     "hints": [
-     "Water uptake.",
-     "Surface area."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: water uptake; surface area."
     ],
     "solution": "Smaller root surface area for absorbing water and mineral ions [B1]\nSo less water for photosynthesis / turgor, slowing growth. [B1]",
     "year": "Specimen",
@@ -15254,8 +15254,8 @@
     "marks": 2,
     "prompt": "Shoot dry mass was 1.01 g (A), 9.81 g (B), 0.96 g (C) and 4.01 g (D). State which treatment gave the best commercial result and justify your answer. (2)",
     "hints": [
-     "Shoots are harvested.",
-     "Highest mass."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: shoots are harvested; highest mass."
     ],
     "solution": "B (live fungus + nitrate) [B1]\nHighest shoot mass — about 2.4 times D and nearly 10 times A. [B1]",
     "year": "Specimen",
@@ -15280,8 +15280,8 @@
     "marks": 2,
     "prompt": "Calculate how many times greater the shoot dry mass was with treatment D (4.01 g) than with treatment C (0.96 g), and what this shows. (2)",
     "hints": [
-     "Divide.",
-     "Effect of fungus."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; effect of fungus."
     ],
     "solution": "4.01 ÷ 0.96 = 4.2 times [M1]\nLiving fungus greatly increases growth even with ammonium fertiliser. [A1]",
     "year": "Specimen",
@@ -15652,8 +15652,8 @@
     "marks": 2,
     "prompt": "Give two biological molecules containing phosphorus that a plant needs phosphate ions to make. (2)",
     "hints": [
-     "Energy carrier.",
-     "Membranes."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: energy carrier; membranes."
     ],
     "solution": "Two from: ATP / ADP; DNA / RNA / nucleotides; phospholipids; NADP; RuBP / GP / TP. [B2]",
     "year": "June 2017",
@@ -15704,8 +15704,8 @@
     "marks": 2,
     "prompt": "Give two advantages of using natural fertilisers (manure) compared with artificial fertilisers. (2)",
     "hints": [
-     "Release rate.",
-     "Soil structure."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: release rate; soil structure."
     ],
     "solution": "Released more slowly, so less leaching [B1]\nImproves soil structure / organic matter / cheaper if available. [B1]",
     "year": "June 2017",
@@ -15743,8 +15743,8 @@
     "marks": 3,
     "prompt": "Describe the process of nitrification. (3)",
     "hints": [
-     "Two steps.",
-     "Oxygen needed."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: two steps; oxygen needed."
     ],
     "solution": "Ammonium ions oxidised to nitrite ions [B1]\nNitrite oxidised to nitrate ions [B1]\nBy nitrifying bacteria in aerobic conditions. [B1]",
     "year": "June 2018",
@@ -15808,8 +15808,8 @@
     "marks": 2,
     "prompt": "Explain why legume plants can grow well in soils low in nitrate. (2)",
     "hints": [
-     "Root nodules.",
-     "Bacteria."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: root nodules; bacteria."
     ],
     "solution": "Root nodules contain nitrogen-fixing bacteria [B1]\nThey convert nitrogen gas into ammonium for the plant. [B1]",
     "year": "June 2021",
@@ -15834,8 +15834,8 @@
     "marks": 4,
     "prompt": "Suggest how a fungus living in association with plant roots could increase plant growth. (4)",
     "hints": [
-     "Hyphae.",
-     "Mutualism."
+     "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+     "Key ideas to use: hyphae; mutualism."
     ],
     "solution": "Fungal hyphae increase surface area for absorption [B1]\nMore water and mineral ions (e.g. nitrate, phosphate) taken up [B1]\nMore proteins / nucleic acids / chlorophyll made, so more growth [B1]\nPlant provides fungus with sugars (mutualism). [B1]",
     "year": "Specimen",
@@ -16626,8 +16626,8 @@
     "marks": 2,
     "prompt": "Explain why heart rate takes some time to rise after a caffeinated drink. (2)",
     "hints": [
-     "Absorption.",
-     "Transport."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: absorption; transport."
     ],
     "solution": "Caffeine must be absorbed from the gut into the blood [B1]\nAnd transported to its site of action (brain / heart) before it has an effect. [B1]",
     "year": "June 2019",
@@ -16678,8 +16678,8 @@
     "marks": 2,
     "prompt": "Plant shoots grow towards light. Name this response and give one advantage. (2)",
     "hints": [
-     "Growth response.",
-     "Plants."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: growth response; plants."
     ],
     "solution": "Positive phototropism [B1]\nMore light for photosynthesis. [B1]",
     "year": "June 2021",
@@ -16730,8 +16730,8 @@
     "marks": 3,
     "prompt": "Explain why a stronger pressure on a Pacinian corpuscle leads to a higher frequency of action potentials in the sensory neurone. (3)",
     "hints": [
-     "More channels.",
-     "Threshold reached sooner."
+     "Think about which ion is moving and which channels are open: sodium in for depolarisation, potassium out for repolarisation.",
+     "Key ideas to use: more channels; threshold reached sooner."
     ],
     "solution": "More deformation, so more stretch-mediated sodium channels open [B1]\nLarger generator potential [B1]\nThreshold reached more often, so more frequent action potentials. [B1]",
     "year": "June 2023",
@@ -17113,8 +17113,8 @@
     "marks": 2,
     "prompt": "Stimulating three presynaptic neurones together triggers an action potential, but stimulating any one alone does not. Name and explain this. (2)",
     "hints": [
-     "How many neurones?",
-     "Effects combine."
+     "An electrical impulse can't cross a synapse. A chemical is released, diffuses across the gap and binds to receptors on the next neurone.",
+     "Key ideas to use: how many neurones?; effects combine."
     ],
     "solution": "Spatial summation [B1]\nNeurotransmitter from several neurones together is enough to reach threshold. [B1]",
     "year": "June 2022",
@@ -17308,8 +17308,8 @@
     "marks": 2,
     "prompt": "Explain how an inhibitory synapse causes hyperpolarisation of the postsynaptic membrane. (2)",
     "hints": [
-     "Which ions move?",
-     "Which direction?"
+     "An electrical impulse can't cross a synapse. A chemical is released, diffuses across the gap and binds to receptors on the next neurone.",
+     "Key ideas to use: which ions move?; which direction?."
     ],
     "solution": "Neurotransmitter opens chloride ion channels (chloride ions diffuse in) and potassium ion channels (potassium ions diffuse out) [B1]\nSo the inside becomes more negative than the resting potential. [B1]",
     "year": "June 2024",
@@ -17516,8 +17516,8 @@
     "marks": 2,
     "prompt": "A toxin blocks voltage-gated sodium channels. Explain its effect on nerve impulses. (2)",
     "hints": [
-     "Can depolarisation happen?",
-     "Action potentials?"
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: can depolarisation happen?; action potentials?."
     ],
     "solution": "Sodium ions can't diffuse into the axon [B1]\nNo depolarisation, so no action potentials — paralysis. [B1]",
     "year": "Specimen",
@@ -17620,8 +17620,8 @@
     "marks": 3,
     "prompt": "Explain why reflex actions are faster than voluntary responses. (3)",
     "hints": [
-     "Number of synapses.",
-     "Brain."
+     "The pathway is stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response. A reflex is fast because it skips the thinking part of the brain.",
+     "Key ideas to use: number of synapses; brain."
     ],
     "solution": "Reflex arc involves only a few neurones / synapses [B1]\nDoesn't involve conscious processing in the brain [B1]\nSo less time for transmission. [B1]",
     "year": "June 2022",
@@ -17633,8 +17633,8 @@
     "marks": 3,
     "prompt": "Explain three factors that increase the speed of conduction along an axon. (3)",
     "hints": [
-     "Myelin.",
-     "Diameter."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: myelin; diameter."
     ],
     "solution": "Myelination — saltatory conduction between nodes of Ranvier [B1]\nLarger axon diameter — less resistance [B1]\nHigher temperature — faster diffusion of ions (up to a point). [B1]",
     "year": "June 2022",
@@ -17659,8 +17659,8 @@
     "marks": 2,
     "prompt": "Two different strong stimuli both produced action potentials of +40 mV in the same neurone. Explain why. (2)",
     "hints": [
-     "All-or-nothing.",
-     "What differs instead?"
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: all-or-nothing; what differs instead?."
     ],
     "solution": "Action potentials are all-or-nothing — once threshold is reached they are the same size [B1]\nStimulus strength is shown by frequency of action potentials, not size. [B1]",
     "year": "June 2023",
@@ -17672,8 +17672,8 @@
     "marks": 2,
     "prompt": "Explain what is meant by the threshold of a neurone. (2)",
     "hints": [
-     "Minimum depolarisation.",
-     "Voltage-gated channels."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: minimum depolarisation; voltage-gated channels."
     ],
     "solution": "The minimum level of depolarisation (about −55 mV) needed to trigger an action potential [B1]\nAt which voltage-gated sodium channels open. [B1]",
     "year": "June 2023",
@@ -18030,8 +18030,8 @@
     "marks": 1,
     "prompt": "Which band or zone of a sarcomere contains only actin filaments?\n\nChoose one answer.\n\nA  A-band\nB  H-zone\nC  I-band\nD  M-line (1)",
     "hints": [
-     "Light band.",
-     "Not the H-zone."
+     "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+     "Key ideas to use: light band; not the H-zone."
     ],
     "solution": "C [B1]",
     "year": "June 2024",
@@ -18173,8 +18173,8 @@
     "marks": 4,
     "prompt": "Explain why anabolic steroids improve athletic performance and why they are banned. (4)",
     "hints": [
-     "Muscle protein.",
-     "Health."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: muscle protein; health."
     ],
     "solution": "Steroids increase protein synthesis, so bigger / stronger muscles [B1]\nFaster recovery / more training possible [B1]\nUnfair advantage over other athletes [B1]\nHealth risks (e.g. liver / heart damage). [B1]",
     "year": "June 2020",
@@ -18186,8 +18186,8 @@
     "marks": 4,
     "prompt": "Creatine supplements increase phosphocreatine in muscles. Explain how this improves performance in sprints but not marathons. (4)",
     "hints": [
-     "Which fibres?",
-     "Duration."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: which fibres?; duration."
     ],
     "solution": "Phosphocreatine regenerates ATP rapidly without oxygen [B1]\nFuels short, intense contraction of fast fibres [B1]\nStores are used in seconds [B1]\nMarathons rely on aerobic respiration in slow fibres, not phosphocreatine. [B1]",
     "year": "June 2020",
@@ -18218,8 +18218,8 @@
     "marks": 2,
     "prompt": "Give two differences between type I and type II diabetes. (2)",
     "hints": [
-     "Is insulin produced?",
-     "What causes each?"
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: is insulin produced?; what causes each?."
     ],
     "solution": "Type I: no insulin produced (β cells destroyed, often autoimmune); type II: insulin produced but cells less responsive [B1]\nType I usually starts in childhood; type II linked to obesity / lifestyle / later onset. [B1]",
     "year": "June 2017",
@@ -19025,8 +19025,8 @@
     "marks": 1,
     "prompt": "Which process forms glucose from amino acids and glycerol?\n\nChoose one answer.\n\nA  Glycogenesis\nB  Glycogenolysis\nC  Gluconeogenesis\nD  Glycolysis (1)",
     "hints": [
-     "New glucose.",
-     "Not from glycogen."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: new glucose; not from glycogen."
     ],
     "solution": "C [B1]",
     "year": "June 2025",
@@ -19155,8 +19155,8 @@
     "marks": 4,
     "prompt": "Describe how the structure of the glomerulus and Bowman's capsule allows ultrafiltration. (4)",
     "hints": [
-     "Pressure difference?",
-     "What are podocytes?"
+     "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+     "Key ideas to use: pressure difference?; what are podocytes?."
     ],
     "solution": "Afferent arteriole wider than efferent, so high hydrostatic pressure [B1]\nFenestrated capillary endothelium (pores) [B1]\nBasement membrane acts as a filter [B1]\nPodocytes have gaps so filtrate passes into the capsule; large proteins / cells stay in blood. [B1]",
     "year": "Specimen",
@@ -19272,8 +19272,8 @@
     "marks": 2,
     "prompt": "Explain why muscle cells respond to insulin but not to glucagon. (2)",
     "hints": [
-     "Receptors.",
-     "Specific shape."
+     "The pancreas detects blood glucose. Insulin lowers it by moving glucose into cells and storing it as glycogen; glucagon does the opposite.",
+     "Key ideas to use: receptors; specific shape."
     ],
     "solution": "Muscle cells have receptors complementary to insulin [B1]\nBut no glucagon receptors on their cell-surface membranes. [B1]",
     "year": "June 2018",
@@ -19298,8 +19298,8 @@
     "marks": 3,
     "prompt": "Explain why a fall in blood pressure reduces the rate of glomerular filtration. (3)",
     "hints": [
-     "What drives filtration?",
-     "Pressure gradient."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: what drives filtration?; pressure gradient."
     ],
     "solution": "Filtration is driven by hydrostatic pressure in the glomerulus [B1]\nLower blood pressure, lower hydrostatic pressure [B1]\nSo less fluid forced out into the Bowman's capsule. [B1]",
     "year": "June 2019",
@@ -19428,8 +19428,8 @@
     "marks": 2,
     "prompt": "Describe the function of the distal convoluted tubule and collecting duct. (2)",
     "hints": [
-     "ADH.",
-     "Water."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: ADH; water."
     ],
     "solution": "Reabsorb water by osmosis, controlled by ADH (via aquaporins) [B1]\nAdjust ion / pH balance; collecting duct carries urine to the pelvis. [B1]",
     "year": "June 2025",
@@ -19441,8 +19441,8 @@
     "marks": 2,
     "prompt": "Suggest why protein in the urine is a sign of kidney damage. (2)",
     "hints": [
-     "Filter.",
-     "Leaky."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: filter; leaky."
     ],
     "solution": "Damage to the glomerulus / basement membrane [B1]\nLets large protein molecules through into the filtrate. [B1]",
     "year": "June 2025",
@@ -19454,8 +19454,8 @@
     "marks": 2,
     "prompt": "Explain why urea is present in urine but glucose is not. (2)",
     "hints": [
-     "Both filtered.",
-     "Reabsorption."
+     "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+     "Key ideas to use: both filtered; reabsorption."
     ],
     "solution": "Both are small, so both are filtered [B1]\nAll glucose is reabsorbed in the PCT, but most urea is not. [B1]",
     "year": "June 2025",
@@ -19467,8 +19467,8 @@
     "marks": 5,
     "prompt": "Describe two treatments for kidney failure and give one advantage and one disadvantage of each. (5)",
     "hints": [
-     "Dialysis.",
-     "Transplant."
+     "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+     "Key ideas to use: dialysis; transplant."
     ],
     "solution": "Dialysis — blood passes alongside dialysis fluid across a partially permeable membrane, removing urea [B1]\nAdvantage: available without a donor; disadvantage: time-consuming, frequent sessions, diet restricted [B1]\nTransplant — healthy kidney from a donor [B1]\nAdvantage: long-term / no regular dialysis [B1]\nDisadvantage: needs a matching donor / immunosuppressants / risk of rejection. [B1]",
     "year": "June 2025",
@@ -20539,8 +20539,8 @@
     "marks": 2,
     "prompt": "Explain what is meant by the term phenotype. (2)",
     "hints": [
-     "Characteristics seen.",
-     "What influences it?"
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: characteristics seen; what influences it?."
     ],
     "solution": "The observable characteristics of an organism [B1]\nResult of interaction between the genotype and the environment. [B1]",
     "year": "June 2025",
@@ -20578,8 +20578,8 @@
     "marks": 2,
     "prompt": "A dihybrid cross gives a 9 : 3 : 4 ratio instead of 9 : 3 : 3 : 1. Suggest an explanation. (2)",
     "hints": [
-     "Two phenotypes combine.",
-     "Gene interaction."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: two phenotypes combine; gene interaction."
     ],
     "solution": "Epistasis [B1]\nOne gene masks the expression of the other, so two classes have the same phenotype (3 + 1 = 4). [B1]",
     "year": "June 2025",
@@ -20645,8 +20645,8 @@
     "marks": 1,
     "prompt": "Explain what is meant by a sex-linked gene. (1)",
     "hints": [
-     "Which chromosomes?",
-     "Usually the X."
+     "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+     "Key ideas to use: which chromosomes?; usually the X."
     ],
     "solution": "A gene carried on a sex chromosome (usually the X). [B1]",
     "year": "Specimen",
@@ -20672,8 +20672,8 @@
     "marks": 4,
     "prompt": "In a plant, tall (T) and round seed (R) are dominant. A TtRr plant made from TTRR × ttrr parents was test-crossed with ttrr. Explain the results in the table. (4)",
     "hints": [
-     "Is it 1:1:1:1?",
-     "Which are recombinants?"
+     "Write down the gametes each parent can make, then combine them. If the offspring ratios don't match the expected ones, think about genes on the same chromosome.",
+     "Key ideas to use: is it 1:1:1:1?; which are recombinants?."
     ],
     "solution": "Genes are linked: T with R and t with r on the same chromosomes [B1]\nMost gametes are TR or tr, so tall round and short wrinkled are most common [B1]\nCrossing over between the loci gives Tr and tR gametes [B1]\nSo a few tall wrinkled and short round offspring. [B1]",
     "year": "Specimen",
@@ -20790,8 +20790,8 @@
     "marks": 2,
     "prompt": "Explain what is meant by a polygenic characteristic and give an example. (2)",
     "hints": [
-     "Many genes.",
-     "Continuous."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: many genes; continuous."
     ],
     "solution": "Controlled by many genes (at different loci) [B1]\nShows continuous variation, e.g. height / skin colour. [B1]",
     "year": "June 2025",
@@ -21030,8 +21030,8 @@
     "marks": 2,
     "prompt": "1% of a population has a recessive condition. Use the Hardy–Weinberg equations to calculate the percentage who are heterozygous carriers. (2)",
     "hints": [
-     "q² = 0.01.",
-     "2pq."
+     "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+     "Key ideas to use: q² = 0.01; 2pq."
     ],
     "solution": "q = 0.1, p = 0.9 [M1]\n2pq = 0.18 = 18%. [A1]",
     "year": "June 2018",
@@ -21056,8 +21056,8 @@
     "marks": 2,
     "prompt": "91% of a population shows the dominant phenotype. Use the Hardy–Weinberg equations to calculate the percentage that are heterozygous. (2)",
     "hints": [
-     "q² = 0.09.",
-     "2pq."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: q² = 0.09; 2pq."
     ],
     "solution": "q = 0.3, p = 0.7 [M1]\n2pq = 0.42 = 42%. [A1]",
     "year": "June 2019",
@@ -21095,8 +21095,8 @@
     "marks": 2,
     "prompt": "In a population of plants with codominant red and white alleles, 16% of plants are red. Use the Hardy–Weinberg equations to calculate the percentage that are pink. (2)",
     "hints": [
-     "p² = 0.16.",
-     "Pink = 2pq."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: p² = 0.16; pink = 2pq."
     ],
     "solution": "p = 0.4, q = 0.6 [M1]\n2pq = 0.48 = 48%. [A1]",
     "year": "June 2020",
@@ -21316,8 +21316,8 @@
     "marks": 2,
     "prompt": "The frequency of a resistance allele was 0.15. Calculate the frequency of heterozygotes. (2)",
     "hints": [
-     "p = 0.85.",
-     "2pq."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: p = 0.85; 2pq."
     ],
     "solution": "p = 0.85 [M1]\n2pq = 2 × 0.85 × 0.15 = 0.255. [A1]",
     "year": "Specimen",
@@ -21394,8 +21394,8 @@
     "marks": 2,
     "prompt": "In a mouse population, some mice have an autoimmune disease caused by a dominant allele. Would the Hardy–Weinberg principle apply? Explain. (2)",
     "hints": [
-     "Conditions of Hardy–Weinberg.",
-     "Selection."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: conditions of Hardy–Weinberg; selection."
     ],
     "solution": "No (probably not) [B1]\nDisease may reduce survival / reproduction, so there's selection against the allele; mating may not be random / small population. [B1]",
     "year": "June 2023",
@@ -21420,8 +21420,8 @@
     "marks": 2,
     "prompt": "Explain why the Hardy–Weinberg equation can be used to predict the frequency of carriers of a recessive allele. (2)",
     "hints": [
-     "q² is known.",
-     "2pq."
+     "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+     "Key ideas to use: q² is known; 2pq."
     ],
     "solution": "Frequency of homozygous recessive (q²) can be counted, so q and p calculated [B1]\nCarriers = 2pq, assuming the population is in equilibrium. [B1]",
     "year": "June 2023",
@@ -21433,8 +21433,8 @@
     "marks": 2,
     "prompt": "A birth defect affects 1 in 700 births and has both genetic and environmental causes. Suggest two reasons the Hardy–Weinberg equation can't be used to estimate allele frequencies for it. (2)",
     "hints": [
-     "Environment.",
-     "Several genes."
+     "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+     "Key ideas to use: environment; several genes."
     ],
     "solution": "Not caused by a single gene with two alleles — many genes involved [B1]\nEnvironment also affects the phenotype, so frequency of phenotype ≠ q² / selection against it. [B1]",
     "year": "June 2025",
@@ -21842,8 +21842,8 @@
     "marks": 3,
     "prompt": "Explain the difference between allopatric and sympatric speciation. (3)",
     "hints": [
-     "Geography.",
-     "What isolates them?"
+     "Follow the blood: body → right side → lungs → left side → body. The left ventricle has the thickest wall because it pumps blood all round the body.",
+     "Key ideas to use: geography; what isolates them?."
     ],
     "solution": "Allopatric: populations separated geographically [B1]\nSympatric: in the same area, isolated reproductively (e.g. behaviour / timing) [B1]\nBoth lead to no gene flow and different allele frequencies. [B1]",
     "year": "June 2020",
@@ -21881,8 +21881,8 @@
     "marks": 1,
     "prompt": "Which is the original source of all new alleles?\n\nChoose one answer.\n\nA  Mutation\nB  Crossing over\nC  Independent segregation\nD  Random fertilisation (1)",
     "hints": [
-     "Change in DNA.",
-     "Not meiosis."
+     "Meiosis has two divisions and makes four genetically different cells, each with half the chromosomes. Fertilisation then restores the full number.",
+     "Key ideas to use: change in DNA; not meiosis."
     ],
     "solution": "A [B1]",
     "year": "June 2021",
@@ -22590,8 +22590,8 @@
     "marks": 3,
     "prompt": "Explain why random sampling is used and how enough quadrats can be decided. (3)",
     "hints": [
-     "Bias.",
-     "Running mean."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: bias; running mean."
     ],
     "solution": "Random sampling avoids bias [B1]\nPlot a running mean / cumulative species against number of quadrats [B1]\nEnough when the mean levels off / no new species appear. [B1]",
     "year": "June 2017",
@@ -22656,8 +22656,8 @@
     "marks": 3,
     "prompt": "Suggest and explain three ways farmers can conserve wildlife while keeping productive farmland. (3)",
     "hints": [
-     "Field edges.",
-     "Chemicals."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: field edges; chemicals."
     ],
     "solution": "Keep hedgerows / field margins to provide habitats and food [B1]\nReduce pesticide / fertiliser use to protect non-target species and water [B1]\nRotate crops / leave some land fallow / create ponds. [B1]",
     "year": "June 2020",
@@ -22669,8 +22669,8 @@
     "marks": 3,
     "prompt": "Explain why conflict can arise between conservation and human needs, giving examples. (3)",
     "hints": [
-     "Land for food.",
-     "Economics."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: land for food; economics."
     ],
     "solution": "Land needed for farming / housing reduces habitats [B1]\nPredators may kill livestock, so farmers want them removed [B1]\nLocal people rely on resources (timber, fishing) for income. [B1]",
     "year": "June 2020",
@@ -22682,8 +22682,8 @@
     "marks": 4,
     "prompt": "Explain how heated water released into a river could affect fish populations. (4)",
     "hints": [
-     "Oxygen solubility.",
-     "Enzymes."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: oxygen solubility; enzymes."
     ],
     "solution": "Warmer water holds less dissolved oxygen [B1]\nHigher temperature increases fish metabolic rate / oxygen demand [B1]\nSpecies with narrow temperature tolerance may die or move [B1]\nWarm-tolerant species may increase — change in community / competition. [B1]",
     "year": "June 2023",
@@ -22734,8 +22734,8 @@
     "marks": 2,
     "prompt": "A similarity index compared the bird community each year with the first year (1.0 = identical). It fell steadily over 20 years. Explain how this provides evidence of succession. (2)",
     "hints": [
-     "Changing species.",
-     "Conditions."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: changing species; conditions."
     ],
     "solution": "Species present gradually changed / were replaced over time [B1]\nAs conditions changed, new species colonised and others were outcompeted. [B1]",
     "year": "June 2024",
@@ -22747,8 +22747,8 @@
     "marks": 2,
     "prompt": "Explain why animal communities change during plant succession. (2)",
     "hints": [
-     "Food.",
-     "Habitat."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: food; habitat."
     ],
     "solution": "New plant species provide different food and habitats / niches [B1]\nSo different animal species can colonise. [B1]",
     "year": "June 2024",
@@ -22760,8 +22760,8 @@
     "marks": 2,
     "prompt": "In the last 10 years of a study, the similarity index stayed fairly constant. Name this stage of succession and suggest why the index is not perfectly constant. (2)",
     "hints": [
-     "Final stage.",
-     "Fluctuations."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: final stage; fluctuations."
     ],
     "solution": "Climax community [B1]\nPopulations still fluctuate due to weather / migration / predation, or random sampling variation. [B1]",
     "year": "June 2024",
@@ -22773,8 +22773,8 @@
     "marks": 2,
     "prompt": "Describe the features of a climax community. (2)",
     "hints": [
-     "Stable.",
-     "Dominant species."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: stable; dominant species."
     ],
     "solution": "Stable / little change over time [B1]\nDominated by a few large species (e.g. trees) / high biodiversity / complex food webs. [B1]",
     "year": "June 2024",
@@ -22786,8 +22786,8 @@
     "marks": 2,
     "prompt": "Explain what is meant by a plagioclimax and give one example. (2)",
     "hints": [
-     "Human activity.",
-     "Stopped."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: human activity; stopped."
     ],
     "solution": "A community where succession is stopped by human activity before the climax [B1]\ne.g. grassland grazed by sheep / mowed meadow / heather moorland managed by burning. [B1]",
     "year": "June 2024",
@@ -22799,8 +22799,8 @@
     "marks": 3,
     "prompt": "Beetles feed and complete their life cycle on one plant species. Suggest two reasons for capturing the first sample at the same time each year, and one reason for identifying the beetles before marking them. (3)",
     "hints": [
-     "Life cycle stage.",
-     "Similar species."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: life cycle stage; similar species."
     ],
     "solution": "Adults present at that stage of the life cycle [B1]\nPopulation not changing (no births / larvae emerging) between samples / comparable across years [B1]\nIdentify first because similar species are present, so only the target species is marked. [B1]",
     "year": "June 2025",
@@ -22812,8 +22812,8 @@
     "marks": 3,
     "prompt": "Give three assumptions made when using mark-release-recapture. (3)",
     "hints": [
-     "Mixing.",
-     "Births and deaths."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: mixing; births and deaths."
     ],
     "solution": "Marked individuals mix randomly with the population [B1]\nNo births, deaths, immigration or emigration between samples [B1]\nMarks don't come off or affect survival. [B1]",
     "year": "June 2025",
@@ -22825,8 +22825,8 @@
     "marks": 3,
     "prompt": "Explain why mark-release-recapture is not suitable for estimating the population of a plant species, and which method is used instead. (3)",
     "hints": [
-     "Plants don't move.",
-     "Quadrats."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: plants don't move; quadrats."
     ],
     "solution": "Plants don't move, so can't mix with the population [B1]\nUse quadrats placed randomly [B1]\nCount / estimate % cover and scale up. [B1]",
     "year": "June 2025",
@@ -22838,8 +22838,8 @@
     "marks": 2,
     "prompt": "Ecologists captured insects from several sites on an island for a mark-release-recapture study. Explain how they should choose the sites. (2)",
     "hints": [
-     "Random.",
-     "Grid."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: random; grid."
     ],
     "solution": "Randomly, e.g. grid the island and use random number coordinates [B1]\nTo avoid bias / get a representative sample. [B1]",
     "year": "Specimen",
@@ -22864,8 +22864,8 @@
     "marks": 2,
     "prompt": "Explain why several sites, rather than one, were used to capture insects for marking. (2)",
     "hints": [
-     "Distribution.",
-     "Mixing."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: distribution; mixing."
     ],
     "solution": "Insects may not be evenly distributed [B1]\nUsing several sites gives a more representative sample / marked insects spread through the population. [B1]",
     "year": "Specimen",
@@ -22877,8 +22877,8 @@
     "marks": 2,
     "prompt": "Explain why enough time must be left between release and recapture, but not too much. (2)",
     "hints": [
-     "Mixing.",
-     "Births and deaths."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: mixing; births and deaths."
     ],
     "solution": "Enough time for marked animals to mix with the population [B1]\nNot so long that births / deaths / migration change the population. [B1]",
     "year": "Specimen",
@@ -22890,8 +22890,8 @@
     "marks": 2,
     "prompt": "Explain why mark-release-recapture would overestimate the population if marked animals were more likely to be eaten. (2)",
     "hints": [
-     "Fewer marked recaptured.",
-     "Denominator."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: fewer marked recaptured; denominator."
     ],
     "solution": "Fewer marked animals in the second sample [B1]\nDividing by a smaller number gives a larger estimate. [B1]",
     "year": "Specimen",
@@ -22903,8 +22903,8 @@
     "marks": 2,
     "prompt": "Insects were marked with a fluorescent powder that glows red under UV light. Suggest the advantages of this method. (2)",
     "hints": [
-     "Visibility to predators.",
-     "Detection."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: visibility to predators; detection."
     ],
     "solution": "Not visible in normal light, so doesn't increase predation [B1]\nEasy to identify marked insects under UV / doesn't harm them / quick for many small insects. [B1]",
     "year": "Specimen",
@@ -22916,8 +22916,8 @@
     "marks": 2,
     "prompt": "Give two features of a good method for marking animals. (2)",
     "hints": [
-     "Harm.",
-     "Durability."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: harm; durability."
     ],
     "solution": "Doesn't harm the animal or make it more visible [B1]\nDoesn't wash or rub off during the study. [B1]",
     "year": "Specimen",
@@ -22955,8 +22955,8 @@
     "marks": 2,
     "prompt": "Mark–release–recapture was repeated on an insect population each day for 5 days. Population estimates rose each day after the first. Over 5 days, the number of marked insects caught fell from 78 to under 10. Suggest how the method could explain this. (2)",
     "hints": [
-     "Do marks last?",
-     "Learning."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: do marks last?; learning."
     ],
     "solution": "Fluorescent powder may wear / rub off over time [B1]\nSo marked insects not recognised, fewer counted as marked, giving higher estimates. [B1]",
     "year": "Specimen",
@@ -22968,8 +22968,8 @@
     "marks": 2,
     "prompt": "Suggest why marked animals might avoid traps after being captured once, and how this affects the estimate. (2)",
     "hints": [
-     "Learning.",
-     "Fewer recaptured."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: learning; fewer recaptured."
     ],
     "solution": "Trap-shy — learned to avoid the traps [B1]\nFewer marked recaptured, so population is overestimated. [B1]",
     "year": "Specimen",
@@ -22981,8 +22981,8 @@
     "marks": 2,
     "prompt": "Suggest why marked animals might be more likely to be recaptured, and how this affects the estimate. (2)",
     "hints": [
-     "Trap-happy.",
-     "Food in traps."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: trap-happy; food in traps."
     ],
     "solution": "Animals attracted to bait — trap-happy [B1]\nMore marked recaptured, so population is underestimated. [B1]",
     "year": "Specimen",
@@ -23566,8 +23566,8 @@
     "marks": 2,
     "prompt": "A protein of 412 amino acids is produced from an allele with a 36 base-pair deletion. Calculate the percentage reduction in protein length, to 3 significant figures. (2)",
     "hints": [
-     "36 ÷ 3.",
-     "Original length."
+     "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+     "Key ideas to use: 36 ÷ 3; original length."
     ],
     "solution": "12 amino acids lost; original = 424 [M1]\n12 ÷ 424 × 100 = 2.83%. [A1]",
     "year": "June 2021",
@@ -23605,8 +23605,8 @@
     "marks": 2,
     "prompt": "A mutated gene codes for a shorter polypeptide. Name one type of mutation that could cause this and explain how. (2)",
     "hints": [
-     "Stop codon.",
-     "Deletion."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: stop codon; deletion."
     ],
     "solution": "Substitution (or deletion/insertion causing frameshift) [B1]\nProduces a premature stop codon, so translation ends early. [B1]",
     "year": "June 2024",
@@ -23618,8 +23618,8 @@
     "marks": 2,
     "prompt": "Explain how a deletion of one base can lead to a longer polypeptide. (2)",
     "hints": [
-     "Frameshift.",
-     "Stop codon."
+     "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+     "Key ideas to use: frameshift; stop codon."
     ],
     "solution": "Frameshift changes all following codons [B1]\nThe original stop codon may be lost, so translation continues further. [B1]",
     "year": "June 2024",
@@ -23631,8 +23631,8 @@
     "marks": 2,
     "prompt": "Give two mutagenic agents and explain how one increases the mutation rate. (2)",
     "hints": [
-     "Radiation.",
-     "Chemicals."
+     "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+     "Key ideas to use: radiation; chemicals."
     ],
     "solution": "UV / ionising radiation / X-rays; chemicals such as benzene / tar [B1]\ne.g. radiation damages DNA bases, altering base pairing during replication. [B1]",
     "year": "June 2024",
@@ -24537,8 +24537,8 @@
     "marks": 3,
     "prompt": "Describe two differences between benign and malignant tumours. (3)",
     "hints": [
-     "Do they spread?",
-     "Are they encapsulated?"
+     "Cancer starts when changes in a cell lead to uncontrolled division. Malignant tumours can spread to other tissues in the blood; benign ones stay put.",
+     "Key ideas to use: do they spread?; are they encapsulated?."
     ],
     "solution": "Benign grow slowly; malignant grow rapidly [B1]\nBenign stay in one place / are encapsulated; malignant spread (metastasis) [B1]\nBenign cells are differentiated / normal nuclei; malignant cells unspecialised / large nuclei. [B1]",
     "year": "June 2017",
@@ -24719,8 +24719,8 @@
     "marks": 2,
     "prompt": "Explain how a mutation in a non-coding region of DNA can still affect the phenotype. (2)",
     "hints": [
-     "Regulatory sequences.",
-     "Promoters."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: regulatory sequences; promoters."
     ],
     "solution": "Non-coding regions include promoters / regulatory sequences [B1]\nMutation alters binding of transcription factors / RNA polymerase, changing how much protein is made. [B1]",
     "year": "June 2019",
@@ -24771,8 +24771,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by epigenetics and why epigenetic changes can be inherited by daughter cells. (3)",
     "hints": [
-     "DNA sequence unchanged.",
-     "Tags copied."
+     "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+     "Key ideas to use: DNA sequence unchanged; tags copied."
     ],
     "solution": "Heritable changes in gene function without changes to the base sequence [B1]\nCaused by changes in the environment (e.g. methylation / histone acetylation) [B1]\nTags are copied when DNA replicates / by enzymes, so daughter cells inherit them. [B1]",
     "year": "June 2020",
@@ -24797,8 +24797,8 @@
     "marks": 4,
     "prompt": "Describe two ways gene expression can be controlled after transcription in eukaryotes. (4)",
     "hints": [
-     "Splicing.",
-     "RNA interference."
+     "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+     "Key ideas to use: splicing; RNA interference."
     ],
     "solution": "Splicing of pre-mRNA — removing introns [B1]\nAlternative splicing gives different proteins [B1]\nRNA interference — siRNA binds to complementary mRNA [B1]\nmRNA cut / broken down, so not translated. [B1]",
     "year": "June 2021",
@@ -24823,8 +24823,8 @@
     "marks": 2,
     "prompt": "Explain how an enhancer region can increase transcription of a gene. (2)",
     "hints": [
-     "Transcription factors.",
-     "RNA polymerase."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: transcription factors; RNA polymerase."
     ],
     "solution": "Specific transcription factors (activators) bind to the enhancer [B1]\nHelps RNA polymerase bind to the promoter, increasing transcription. [B1]",
     "year": "June 2022",
@@ -24836,8 +24836,8 @@
     "marks": 4,
     "prompt": "Explain how induced pluripotent stem cells are produced and one advantage over embryonic stem cells. (4)",
     "hints": [
-     "Adult cells.",
-     "Transcription factors."
+     "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+     "Key ideas to use: adult cells; transcription factors."
     ],
     "solution": "Adult (unipotent) body cells are taken [B1]\nGenes for specific transcription factors are introduced / switched on [B1]\nThese reactivate genes, making cells pluripotent [B1]\nAdvantage: no embryo destroyed / patient's own cells so no rejection. [B1]",
     "year": "June 2023",
@@ -24862,8 +24862,8 @@
     "marks": 2,
     "prompt": "Explain why cells with the same genes can differentiate into different cell types. (2)",
     "hints": [
-     "Gene expression.",
-     "Transcription factors."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gene expression; transcription factors."
     ],
     "solution": "Different genes are switched on / off in different cells [B1]\nSo different proteins are made, giving different structures / functions. [B1]",
     "year": "June 2023",
@@ -24875,8 +24875,8 @@
     "marks": 2,
     "prompt": "Suggest how scientists could confirm that new heart cells came from the injected stem cells. (2)",
     "hints": [
-     "Label the cells.",
-     "Fluorescence."
+     "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+     "Key ideas to use: label the cells; fluorescence."
     ],
     "solution": "Label stem cells with a fluorescent marker / marker gene [B1]\nLook for the marker in new heart muscle cells. [B1]",
     "year": "June 2023",
@@ -24914,8 +24914,8 @@
     "marks": 1,
     "prompt": "Give one environmental factor that can cause epigenetic changes. (1)",
     "hints": [
-     "Diet.",
-     "Stress."
+     "Differences come from genes, the environment, or both. Ask which could have caused this one, and what evidence would separate them.",
+     "Key ideas to use: diet; stress."
     ],
     "solution": "Diet / stress / toxins / smoking / inflammation. [B1]",
     "year": "June 2025",
@@ -24927,8 +24927,8 @@
     "marks": 3,
     "prompt": "Explain how the two-hit hypothesis applies to tumour suppressor genes in cancer. (3)",
     "hints": [
-     "Two alleles.",
-     "Both inactivated."
+     "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+     "Key ideas to use: two alleles; both inactivated."
     ],
     "solution": "Tumour suppressor genes are recessive — one working allele is enough [B1]\nFirst hit: one allele mutated (inherited or acquired) [B1]\nSecond hit: other allele mutated / methylated — no functional protein, uncontrolled division. [B1]",
     "year": "June 2025",
@@ -25128,8 +25128,8 @@
     "marks": 2,
     "prompt": "Explain why different cells in the same body have the same genome but different proteomes. (2)",
     "hints": [
-     "Gene expression.",
-     "Specialisation."
+     "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+     "Key ideas to use: gene expression; specialisation."
     ],
     "solution": "All cells have the same DNA [B1]\nDifferent genes are switched on / expressed in different cell types. [B1]",
     "year": "June 2022",
@@ -25186,8 +25186,8 @@
     "marks": 1,
     "prompt": "Explain the role of DNA ligase in gene technology. (1)",
     "hints": [
-     "It joins things.",
-     "Which bonds?"
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: it joins things; which bonds?."
     ],
     "solution": "Joins DNA fragments by forming phosphodiester bonds in the sugar–phosphate backbone. [B1]",
     "year": "June 2017",
@@ -25654,8 +25654,8 @@
     "marks": 1,
     "prompt": "On a gel, volunteer A had bands at 250 and 400 base pairs, B at 535, C at 300, and D had no bands. Which volunteers had a fragment of either 250 or 535 base pairs? (1)",
     "hints": [
-     "Check each lane.",
-     "Two volunteers."
+     "A nucleotide is a phosphate, a sugar and a base. In DNA, A pairs with T and C with G, held by hydrogen bonds.",
+     "Key ideas to use: check each lane; two volunteers."
     ],
     "solution": "A and B. [B1]",
     "year": "June 2019",
@@ -25902,8 +25902,8 @@
     "marks": 4,
     "prompt": "Describe the stages of one cycle of PCR, giving the approximate temperature of each. (4)",
     "hints": [
-     "Three stages.",
-     "Separate, bind, extend."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: three stages; separate, bind, extend."
     ],
     "solution": "Heat to about 95 °C to separate the DNA strands (break hydrogen bonds) [B1]\nCool to about 55 °C so primers anneal to the strands [B1]\nHeat to about 72 °C; DNA polymerase adds complementary nucleotides [B1]\nProducing two copies of the DNA from one. [B1]",
     "year": "June 2021",
@@ -26292,8 +26292,8 @@
     "marks": 2,
     "prompt": "Give two uses of genetic screening using DNA probes. (2)",
     "hints": [
-     "Carriers of disease.",
-     "Personalised medicine."
+     "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+     "Key ideas to use: carriers of disease; personalised medicine."
     ],
     "solution": "Two from: identifying carriers of an inherited condition; prenatal / embryo testing; choosing drugs (personalised medicine); identifying alleles linked to cancer risk. [B2]",
     "year": "June 2025",
@@ -26437,8 +26437,8 @@
     "marks": 2,
     "prompt": "Give two ethical or environmental concerns about genetically modified animals. (2)",
     "hints": [
-     "Welfare.",
-     "Escape."
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: welfare; escape."
     ],
     "solution": "Animal welfare — modification may cause suffering [B1]\nGM animals could escape and interbreed with wild populations / unknown long-term effects. [B1]",
     "year": "Specimen",
@@ -26515,8 +26515,8 @@
     "marks": 4,
     "prompt": "Describe how a fluorescent DNA probe can be used to screen a patient for a specific mutated allele. (4)",
     "hints": [
-     "Probe design.",
-     "Detection."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: probe design; detection."
     ],
     "solution": "Probe is a short single-stranded DNA complementary to the mutated allele, with a fluorescent label [B1]\nPatient's DNA is separated into single strands [B1]\nProbe hybridises if the allele is present [B1]\nWash off unbound probe; fluorescence under UV shows the allele is present. [B1]",
     "year": "June 2021",
@@ -26528,8 +26528,8 @@
     "marks": 4,
     "prompt": "Describe how a gene can be isolated from a plant using mRNA. (4)",
     "hints": [
-     "Reverse transcriptase.",
-     "cDNA."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: reverse transcriptase; cDNA."
     ],
     "solution": "Extract mRNA from cells where the gene is expressed [B1]\nUse reverse transcriptase to make cDNA [B1]\nUse DNA polymerase to make double-stranded DNA [B1]\nNo introns, so it can be expressed in bacteria. [B1]",
     "year": "June 2021",
@@ -26554,8 +26554,8 @@
     "marks": 2,
     "prompt": "Explain why cDNA (made from mRNA) rather than genomic DNA is used to make human proteins in bacteria. (2)",
     "hints": [
-     "Introns.",
-     "Splicing."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: introns; splicing."
     ],
     "solution": "Human genes contain introns [B1]\nBacteria can't remove introns, so cDNA (no introns) is used. [B1]",
     "year": "June 2022",
@@ -26567,8 +26567,8 @@
     "marks": 2,
     "prompt": "Describe how a gene can be cut out of human DNA using enzymes. (2)",
     "hints": [
-     "Restriction enzymes.",
-     "Sticky ends."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: restriction enzymes; sticky ends."
     ],
     "solution": "Restriction endonucleases cut at specific recognition sequences either side of the gene [B1]\nLeaving sticky ends (staggered cuts). [B1]",
     "year": "June 2022",
@@ -26645,8 +26645,8 @@
     "marks": 2,
     "prompt": "Name the enzymes used to (i) cut a plasmid and (ii) join a gene into it. (2)",
     "hints": [
-     "Cut.",
-     "Join."
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: cut; join."
     ],
     "solution": "(i) Restriction endonuclease [B1]\n(ii) DNA ligase. [B1]",
     "year": "June 2022",
@@ -26671,8 +26671,8 @@
     "marks": 1,
     "prompt": "Give one example of a marker gene. (1)",
     "hints": [
-     "Fluorescence.",
-     "Antibiotic."
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: fluorescence; antibiotic."
     ],
     "solution": "Gene for green fluorescent protein / antibiotic resistance / an enzyme producing a coloured product. [B1]",
     "year": "June 2022",
@@ -26684,8 +26684,8 @@
     "marks": 1,
     "prompt": "Explain why marker genes for antibiotic resistance are less used now. (1)",
     "hints": [
-     "Spread.",
-     "Resistance."
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: spread; resistance."
     ],
     "solution": "Risk of spreading antibiotic resistance genes to other bacteria. [B1]",
     "year": "June 2022",
@@ -26710,8 +26710,8 @@
     "marks": 3,
     "prompt": "A recessive disease that is usually fatal in early childhood can be caused by mutations in more than 75 genes and affects 1 in 40 000 people worldwide. Evaluate whether everyone should be screened for it. (3)",
     "hints": [
-     "Benefits to carriers.",
-     "Practical problems."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: benefits to carriers; practical problems."
     ],
     "solution": "For: identifies carriers so couples can make informed decisions / embryo testing [B1]\nAgainst: rare, so very expensive to screen everyone for one rare disease [B1]\nSo many genes involved that a test may miss mutations / ethical issues and anxiety. [B1]",
     "year": "June 2024",
@@ -26736,8 +26736,8 @@
     "marks": 3,
     "prompt": "Explain how genetic screening can help with personalised medicine. (3)",
     "hints": [
-     "Drug response.",
-     "Alleles."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: drug response; alleles."
     ],
     "solution": "Identifies alleles that affect how a person responds to drugs [B1]\nDoctors can choose the most effective drug / dose [B1]\nFewer side-effects / less waste. [B1]",
     "year": "June 2024",
@@ -28592,8 +28592,8 @@
     "marks": 2,
     "prompt": "A population P after t years is P = 50e^(0.1t). Calculate the population after 20 years and how many times larger it is than at the start. (2)",
     "hints": [
-     "e² = 7.389.",
-     "Compare with 50."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: e² = 7.389; compare with 50."
     ],
     "solution": "P = 50 × 7.389 = 369 [M1]\n7.4 times larger. [A1]",
     "year": "June 2017",
@@ -28605,8 +28605,8 @@
     "marks": 2,
     "prompt": "In RT-PCR, sample A reached the detection threshold after 20 cycles and sample B after 25 cycles. Using relative amount = 1 ÷ number of cycles, calculate the ratio of RNA in A to B. (2)",
     "hints": [
-     "1/20 and 1/25.",
-     "Divide."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 1/20 and 1/25; divide."
     ],
     "solution": "0.050 and 0.040 [M1]\nRatio 1.25 : 1. [A1]",
     "year": "June 2017",
@@ -28904,8 +28904,8 @@
     "marks": 2,
     "prompt": "A culture starts with 1000 cells, which divide every 45 minutes. Calculate the number of cells after 6 hours, in standard form. (2)",
     "hints": [
-     "360 ÷ 45.",
-     "1000 × 2ⁿ."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 360 ÷ 45; 1000 × 2ⁿ."
     ],
     "solution": "8 divisions [M1]\n1000 × 2⁸ = 2.56 × 10⁵ cells. [A1]",
     "year": "June 2020",
@@ -28995,8 +28995,8 @@
     "marks": 2,
     "prompt": "240 patients were split equally. 80% of one group and 65% of the other were in remission after a year. Calculate the difference in the number in remission. (2)",
     "hints": [
-     "120 per group.",
-     "Multiply and subtract."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 120 per group; multiply and subtract."
     ],
     "solution": "96 and 78 [M1]\nDifference of 18 patients. [A1]",
     "year": "June 2021",
@@ -29008,8 +29008,8 @@
     "marks": 2,
     "prompt": "500 patients were split 1 : 1. After two years, 50% on drug A and 40% on drug B had survived. Calculate the difference in number of survivors. (2)",
     "hints": [
-     "250 per group.",
-     "Survivors in each."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 250 per group; survivors in each."
     ],
     "solution": "125 and 100 [M1]\nDifference of 25 patients. [A1]",
     "year": "June 2021",
@@ -29086,8 +29086,8 @@
     "marks": 2,
     "prompt": "Coral cover on a 2000 km² reef fell from 50% to 28% over 30 years. Calculate the mean loss of coral cover per year in km². (2)",
     "hints": [
-     "22% of 2000.",
-     "÷ 30."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 22% of 2000; ÷ 30."
     ],
     "solution": "440 km² lost [M1]\n14.7 km² per year. [A1]",
     "year": "June 2021",
@@ -29164,8 +29164,8 @@
     "marks": 2,
     "prompt": "Apart from the volume of oxygen absorbed, what two measurements are needed to calculate the rate of oxygen uptake per gram of seeds per hour? (2)",
     "hints": [
-     "Per gram.",
-     "Per hour."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: per gram; per hour."
     ],
     "solution": "Mass of the seeds [B1]\nTime taken. [B1]",
     "year": "June 2022",
@@ -29307,8 +29307,8 @@
     "marks": 2,
     "prompt": "400 volunteers were split equally into two groups. 27.5% of one group and 3.5% of the other went into remission. Calculate the difference in the number of people in remission. (2)",
     "hints": [
-     "200 per group.",
-     "Subtract."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 200 per group; subtract."
     ],
     "solution": "200 × 0.275 = 55; 200 × 0.035 = 7 [M1]\nDifference = 48. [A1]",
     "year": "June 2024",
@@ -29424,8 +29424,8 @@
     "marks": 2,
     "prompt": "Normal chloroplasts produced 35 µmol O₂ mg⁻¹ h⁻¹ and mutant chloroplasts produced 56 µmol O₂ mg⁻¹ h⁻¹. Calculate the percentage increase for the mutant. (2)",
     "hints": [
-     "Increase ÷ original.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: increase ÷ original; × 100."
     ],
     "solution": "(56 − 35) ÷ 35 × 100 [M1]\n= 60%. [A1]",
     "year": "Specimen",
@@ -29464,8 +29464,8 @@
     "marks": 3,
     "prompt": "Explain when to use (i) a bar chart, (ii) a histogram, and (iii) a line graph. (3)",
     "hints": [
-     "Discrete or continuous?",
-     "Change over time?"
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: discrete or continuous?; change over time?."
     ],
     "solution": "(i) Bar chart — categorical / discrete data [B1]\n(ii) Histogram — frequency of continuous data in classes [B1]\n(iii) Line graph — continuous independent variable / change over time. [B1]",
     "year": "Specimen",
@@ -29529,8 +29529,8 @@
     "marks": 2,
     "prompt": "Blood contains 5.0 × 10⁸ B cells per dm³. A drug destroyed 40% in one group and 12% in another. Calculate the difference in cells destroyed per dm³, in standard form. (2)",
     "hints": [
-     "28% difference.",
-     "Multiply."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 28% difference; multiply."
     ],
     "solution": "40 − 12 = 28% [M1]\n0.28 × 5.0 × 10⁸ = 1.4 × 10⁸ per dm³. [A1]",
     "year": "June 2018",
@@ -29659,8 +29659,8 @@
     "marks": 2,
     "prompt": "An animal moves at 300 mm per minute. Calculate the time, in hours, to travel from 50 m to 14 m below the surface. (2)",
     "hints": [
-     "36 m.",
-     "Convert to mm."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 36 m; convert to mm."
     ],
     "solution": "36 000 ÷ 300 = 120 minutes [M1]\n= 2 hours. [A1]",
     "year": "June 2019",
@@ -29750,8 +29750,8 @@
     "marks": 2,
     "prompt": "800 000 patients took a high-sodium medicine and 5.0% developed high blood pressure. The control group had 8.0 times fewer cases. Calculate the number of control patients with high blood pressure. (2)",
     "hints": [
-     "Find 5% first.",
-     "Divide by 8."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: find 5% first; divide by 8."
     ],
     "solution": "800 000 × 0.05 = 40 000 [M1]\n÷ 8.0 = 5000. [A1]",
     "year": "June 2020",
@@ -29763,8 +29763,8 @@
     "marks": 2,
     "prompt": "In one year, 600 000 people died in a country. Cancer caused 28% of deaths and one type of cancer caused 4% of cancer deaths. Calculate the mean number of deaths per month from this cancer. (2)",
     "hints": [
-     "28% then 4%.",
-     "÷ 12."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 28% then 4%; ÷ 12."
     ],
     "solution": "600 000 × 0.28 × 0.04 = 6720 [M1]\n÷ 12 = 560 per month. [A1]",
     "year": "June 2020",
@@ -29829,8 +29829,8 @@
     "marks": 2,
     "prompt": "R = (ln H₂ − ln H₁) ÷ t. A plant grew from 120 mm to 300 mm with R = 0.06 per day. Calculate t to the nearest day. (2)",
     "hints": [
-     "ln 2.5.",
-     "÷ 0.06."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: ln 2.5; ÷ 0.06."
     ],
     "solution": "ln 300 − ln 120 = 0.916 [M1]\n÷ 0.06 = 15.3, so 15 days. [A1]",
     "year": "June 2021",
@@ -29894,8 +29894,8 @@
     "marks": 2,
     "prompt": "A protein has three identical subunits of 220 amino acids and one subunit with 10% fewer amino acids. Calculate the total number of amino acids. (2)",
     "hints": [
-     "220 × 0.9.",
-     "Add."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: 220 × 0.9; add."
     ],
     "solution": "Smaller subunit = 198 [M1]\nTotal = 660 + 198 = 858. [A1]",
     "year": "June 2022",
@@ -29920,8 +29920,8 @@
     "marks": 2,
     "prompt": "Reaction times were 180, 40, 200 and 190 ms. 40 ms is anomalous. The pathway was 1.71 m long. Calculate the mean speed, excluding the anomaly. (2)",
     "hints": [
-     "Mean of three.",
-     "Divide."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mean of three; divide."
     ],
     "solution": "Mean = 190 ms = 0.19 s [M1]\n1.71 ÷ 0.19 = 9 m s⁻¹. [A1]",
     "year": "June 2022",
@@ -29959,8 +29959,8 @@
     "marks": 2,
     "prompt": "Using D = 0.4 × L ÷ F, calculate D when L = 3.5 × 10⁻² MJ m⁻² h⁻¹ and F = 17.5 MJ kg⁻¹. Give units. (2)",
     "hints": [
-     "Substitute.",
-     "Standard form."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: substitute; standard form."
     ],
     "solution": "0.4 × 3.5 × 10⁻² ÷ 17.5 [M1]\n= 8.0 × 10⁻⁴ kg m⁻² h⁻¹. [A1]",
     "year": "June 2022",
@@ -29972,8 +29972,8 @@
     "marks": 2,
     "prompt": "A drop of coloured liquid in a tube connected to yeast in glucose moved 14 mm in 300 s. Calculate the rate of CO₂ production in mm s⁻¹, in standard form to 2 significant figures. (2)",
     "hints": [
-     "Distance ÷ time.",
-     "Standard form."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: distance ÷ time; standard form."
     ],
     "solution": "14 ÷ 300 = 0.0467 [M1]\n= 4.7 × 10⁻² mm s⁻¹. [A1]",
     "year": "June 2023",
@@ -30050,8 +30050,8 @@
     "marks": 2,
     "prompt": "Mean ventricular pressure was 60 (control, 0% new cardiomyocytes), 90 (c-KIT⁺, 68% new cardiomyocytes) and 75 (c-KIT⁻). Assuming pressure is directly proportional to the number of cardiomyocytes, calculate the percentage of new cardiomyocytes in the c-KIT⁻ group. (2)",
     "hints": [
-     "Increase above control.",
-     "Compare with c-KIT⁺."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: increase above control; compare with c-KIT⁺."
     ],
     "solution": "(75 − 60) ÷ (90 − 60) = 0.5 [M1]\n0.5 × 68% = 34%. [A1]",
     "year": "June 2023",
@@ -30063,8 +30063,8 @@
     "marks": 2,
     "prompt": "Pressure was 70 in the control (0% new cells), 100 with treatment A (75% new cells) and 76 with treatment B. Assuming proportionality, calculate the percentage of new cells with treatment B. (2)",
     "hints": [
-     "6 ÷ 30.",
-     "× 75."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 6 ÷ 30; × 75."
     ],
     "solution": "(76 − 70) ÷ (100 − 70) = 0.2 [M1]\n0.2 × 75 = 15%. [A1]",
     "year": "June 2023",
@@ -30076,8 +30076,8 @@
     "marks": 3,
     "prompt": "The table shows mean increase in ear thickness (± 2 SD) for four groups of mice. Describe a suitable graph to display these data. (3)",
     "hints": [
-     "Categories on x-axis.",
-     "Error bars."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: categories on x-axis; error bars."
     ],
     "solution": "Bar chart — the groups are categories [B1]\nAxes labelled: group on x, increase in thickness / cm × 10⁻³ on y, with suitable linear scale [B1]\nError bars drawn at ± 2 SD for each bar. [B1]",
     "year": "June 2023",
@@ -30090,8 +30090,8 @@
     "marks": 3,
     "prompt": "Explain what error bars of ± 2 SD show and how to use them to compare groups. (3)",
     "hints": [
-     "About 95%.",
-     "Overlap."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: about 95%; overlap."
     ],
     "solution": "About 95% of the data fall within ± 2 SD of the mean [B1]\nShows spread / variability [B1]\nIf bars don't overlap, the difference is likely significant. [B1]",
     "year": "June 2023",
@@ -30103,8 +30103,8 @@
     "marks": 3,
     "prompt": "Using the ear thickness data, which groups are likely to be significantly different from healthy males? Explain using ± 2 SD. (3)",
     "hints": [
-     "Compare ranges.",
-     "Overlap."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: compare ranges; overlap."
     ],
     "solution": "Healthy males: 13.8–22.0; autoimmune males: 21.4–30.4 — slight overlap, so may not be significant [B1]\nHealthy females (15.6–21.4) and autoimmune females (13.7–19.7) overlap with healthy males [B1]\nSo none is clearly significantly different — a statistical test is needed. [B1]",
     "year": "June 2023",
@@ -30143,8 +30143,8 @@
     "marks": 3,
     "prompt": "Surface area (m²) = √(height in cm × mass in kg ÷ 3600) and volume (m³) = mass ÷ 1010. Person C is 190 cm and 100 kg; person D is 155 cm and 50 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
     "hints": [
-     "SA, V, ratio.",
-     "Compare."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: SA, V, ratio; compare."
     ],
     "solution": "C: SA = 2.30, V = 0.0990, ratio 23.2 [M1]\nD: SA = 1.47, V = 0.0495, ratio 29.6 [M1]\nC has the smaller ratio. [A1]",
     "year": "June 2024",
@@ -30156,8 +30156,8 @@
     "marks": 3,
     "prompt": "Surface area (m²) = √(height in cm × mass in kg ÷ 3600) and volume (m³) = mass ÷ 1010. Persons E and F are both 168 cm tall; E has a mass of 60.6 kg and F 90.9 kg. Which has the smaller SA : V ratio? Give values to 3 s.f. (3)",
     "hints": [
-     "Same height.",
-     "Calculate both."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: same height; calculate both."
     ],
     "solution": "E: SA = 1.68, V = 0.0600, ratio 28.0 [M1]\nF: SA = 2.06, V = 0.0900, ratio 22.9 [M1]\nF has the smaller ratio. [A1]",
     "year": "June 2024",
@@ -30169,8 +30169,8 @@
     "marks": 3,
     "prompt": "An island population of 60 000 has a genetic disease frequency of 1 in 2000. 70% of cases are caused by nuclear DNA mutations and 20% of those are in one gene. Estimate the number of people with the disease caused by a mutation in that gene, to the nearest whole number. (3)",
     "hints": [
-     "Total cases first.",
-     "Then two percentages."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: total cases first; then two percentages."
     ],
     "solution": "60 000 ÷ 2000 = 30 people with the disease [M1]\n30 × 0.7 = 21 from nuclear mutations [M1]\n21 × 0.2 = 4.2, so 4 people. [A1]",
     "year": "June 2024",
@@ -30221,8 +30221,8 @@
     "marks": 4,
     "prompt": "Of 160 patients on drug A, 12 stopped due to side-effects; of 200 on drug B, 30 stopped. Calculate the percentage for each and evaluate which drug is better tolerated. (4)",
     "hints": [
-     "Percentages.",
-     "Compare."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: percentages; compare."
     ],
     "solution": "A: 12 ÷ 160 × 100 = 7.5% [B1]\nB: 30 ÷ 200 × 100 = 15% [B1]\nDrug A is better tolerated (half the rate) [B1]\nBut effectiveness and severity of side-effects also need considering / no statistical test. [B1]",
     "year": "June 2025",
@@ -31005,8 +31005,8 @@
     "marks": 2,
     "prompt": "Muscle fibre diameters in young mice had a mean of 30 µm (range 15–45 µm). In adult mice the mean was 55 µm (range 20–90 µm). Describe two differences. (2)",
     "hints": [
-     "Compare averages.",
-     "Compare spread."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: compare averages; compare spread."
     ],
     "solution": "Adult fibres have a larger mean diameter [B1]\nAdult fibres have a larger range / more variation. [B1]",
     "year": "June 2017",
@@ -31137,8 +31137,8 @@
     "marks": 2,
     "prompt": "Mean urine volume (± 2 SD) was 900 ± 100 cm³ with drug P and 750 ± 120 cm³ with a placebo. What can you conclude? (2)",
     "hints": [
-     "Calculate both ranges.",
-     "Do they overlap?"
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: calculate both ranges; do they overlap?."
     ],
     "solution": "Drug P: 800–1000; placebo: 630–870 — ranges overlap [B1]\nSo drug P has not been shown to increase urine volume significantly. [B1]",
     "year": "June 2018",
@@ -31203,8 +31203,8 @@
     "marks": 2,
     "prompt": "Mean mass (± 2 SD) was 2.4 ± 0.5 g for transgenic fish and 1.0 ± 0.2 g for non-transgenic fish of the same age. What can you conclude about the effect of the gene? (2)",
     "hints": [
-     "Calculate both ranges.",
-     "Do they overlap?"
+     "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+     "Key ideas to use: calculate both ranges; do they overlap?."
     ],
     "solution": "Ranges (1.9–2.9 and 0.8–1.2) do not overlap, so the difference is significant [B1]\nTransgenic fish are about 2.4 times heavier — the gene is effective. [B1]",
     "year": "June 2020",
@@ -31269,8 +31269,8 @@
     "marks": 3,
     "prompt": "Root colonisation by mycorrhizal fungi was 60% with no phosphate fertiliser, 40% with low phosphate and 15% with high phosphate. Evaluate the conclusion that phosphate fertiliser reduces mycorrhizal colonisation. (3)",
     "hints": [
-     "Describe the trend.",
-     "What is missing?"
+     "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+     "Key ideas to use: describe the trend; what is missing?."
     ],
     "solution": "Colonisation falls as phosphate increases, supporting the conclusion [B1]\nPlausible: plants with plenty of phosphate may support fewer fungi [B1]\nBut no repeats / SD / statistics; one species / site; correlation only. [B1]",
     "year": "June 2022",
@@ -31444,8 +31444,8 @@
     "marks": 3,
     "prompt": "Explain what a P value of 0.03 means when comparing the means of two groups. (3)",
     "hints": [
-     "Compare with 0.05.",
-     "Probability of what?"
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: compare with 0.05; probability of what?."
     ],
     "solution": "Probability of the difference being due to chance is 3% [B1]\nLess than 5% (0.05), so reject the null hypothesis [B1]\nDifference is significant. [B1]",
     "year": "June 2024",
@@ -31673,8 +31673,8 @@
     "marks": 2,
     "prompt": "Name a statistical test to find whether the test-cross results differ significantly from the expected ratio, and justify your choice. (2)",
     "hints": [
-     "Observed vs expected.",
-     "Categories."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: observed vs expected; categories."
     ],
     "solution": "Chi-squared [B1]\nComparing observed and expected numbers in categories (categorical data). [B1]",
     "year": "Specimen",
@@ -31739,8 +31739,8 @@
     "marks": 2,
     "prompt": "The data show that countries with more fat in the diet had more cancer deaths. What can be concluded? (2)",
     "hints": [
-     "Positive correlation?",
-     "Causation?"
+     "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+     "Key ideas to use: positive correlation?; causation?."
     ],
     "solution": "Positive correlation between dietary fat and deaths [B1]\nBut it doesn't show fat causes cancer — other factors (e.g. lifestyle, age, detection) may be involved. [B1]",
     "year": "Specimen",
@@ -31791,8 +31791,8 @@
     "marks": 1,
     "prompt": "Plants were grown with or without a fungus on their roots, and their mass was recorded. State a null hypothesis. (1)",
     "hints": [
-     "No difference.",
-     "In mass."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: no difference; in mass."
     ],
     "solution": "There is no difference in mean mass between plants grown with and without the fungus. [B1]",
     "year": "June 2017",
@@ -31804,8 +31804,8 @@
     "marks": 1,
     "prompt": "An investigation tested whether the number of stomata on a leaf is related to light intensity. State a null hypothesis. (1)",
     "hints": [
-     "No correlation.",
-     "Between which variables?"
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: no correlation; between which variables?."
     ],
     "solution": "There is no correlation between light intensity and the number of stomata. [B1]",
     "year": "June 2017",
@@ -31872,8 +31872,8 @@
     "marks": 3,
     "prompt": "Explain what P ≤ 0.01 means and why scientists usually use 0.05 as a cut-off. (3)",
     "hints": [
-     "Probability of what?",
-     "Balance of errors."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: probability of what?; balance of errors."
     ],
     "solution": "P ≤ 0.01 means a 1% or less probability that the result is due to chance [B1]\n0.05 means a 5% probability [B1]\n0.05 is a convention — a balance between accepting a false result and rejecting a real one. [B1]",
     "year": "June 2017",
@@ -31885,8 +31885,8 @@
     "marks": 3,
     "prompt": "A change in species richness was +0.3 with P greater than 0.05. Explain what this means and why it does not prove there was no change. (3)",
     "hints": [
-     "Significant or not?",
-     "Sample size."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: significant or not?; sample size."
     ],
     "solution": "More than 5% probability the change is due to chance [B1]\nSo not significant — accept the null hypothesis [B1]\nA real small change might not be detected with a small sample. [B1]",
     "year": "June 2017",
@@ -31925,8 +31925,8 @@
     "marks": 1,
     "prompt": "Name a statistical test to find whether the mean of two groups is significantly different, and give a reason. (1)",
     "hints": [
-     "Comparing two means.",
-     "Not categories."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: comparing two means; not categories."
     ],
     "solution": "Student's t-test — comparing the means of two sets of data. [B1]",
     "year": "June 2018",
@@ -31938,8 +31938,8 @@
     "marks": 1,
     "prompt": "Name a statistical test to find whether the numbers of plants with different flower colours fit a 3 : 1 ratio, and give a reason. (1)",
     "hints": [
-     "Observed vs expected.",
-     "Categories."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: observed vs expected; categories."
     ],
     "solution": "Chi-squared — comparing observed and expected frequencies in categories. [B1]",
     "year": "June 2018",
@@ -32018,8 +32018,8 @@
     "marks": 3,
     "prompt": "Explain why a study showing that people with a particular allele perform better in endurance sports does not prove the allele causes better performance. (3)",
     "hints": [
-     "Confounding factors.",
-     "Sample."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: confounding factors; sample."
     ],
     "solution": "Correlation does not mean causation [B1]\nOther factors such as training, diet or other genes could be involved [B1]\nMay be a small / unrepresentative sample. [B1]",
     "year": "June 2019",
@@ -32044,8 +32044,8 @@
     "marks": 1,
     "prompt": "Maggots were placed in a choice chamber with a dark and a light side. State a null hypothesis. (1)",
     "hints": [
-     "No preference.",
-     "Equal numbers."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: no preference; equal numbers."
     ],
     "solution": "There is no difference in the number of maggots in the light and dark sides. [B1]",
     "year": "June 2019",
@@ -32057,8 +32057,8 @@
     "marks": 1,
     "prompt": "Woodlice were placed in a chamber with humid and dry sides. State a null hypothesis. (1)",
     "hints": [
-     "No preference.",
-     "Humidity."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: no preference; humidity."
     ],
     "solution": "Humidity has no effect on the distribution of woodlice. [B1]",
     "year": "June 2019",
@@ -32138,8 +32138,8 @@
     "marks": 2,
     "prompt": "Drug A reduced tumour volume by 50 ± 6% and drug B by 25 ± 8% (± 2 SD). What can you conclude? (2)",
     "hints": [
-     "Ranges?",
-     "Significance."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: ranges?; significance."
     ],
     "solution": "Ranges don't overlap (44–56 vs 17–33) [B1]\nSo drug A is significantly more effective. [B1]",
     "year": "June 2019",
@@ -32151,8 +32151,8 @@
     "marks": 2,
     "prompt": "Explain why a doctor might choose a lower dose of a drug even if a higher dose gives a slightly larger mean effect. (2)",
     "hints": [
-     "Overlap.",
-     "Side-effects."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: overlap; side-effects."
     ],
     "solution": "Difference may not be significant (overlapping error bars) [B1]\nHigher doses may cause more side-effects / cost more. [B1]",
     "year": "June 2019",
@@ -32217,8 +32217,8 @@
     "marks": 3,
     "prompt": "Mean joint swelling was recorded for patients on a drug or a placebo. Evaluate the conclusion that the drug reduces swelling. (3)",
     "hints": [
-     "Compare the changes.",
-     "Spread."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: compare the changes; spread."
     ],
     "solution": "Drug group fell from 4.2 to 2.1 cm (50%) vs placebo 4.1 to 3.6 cm [B1]\nLarger reduction with drug supports the conclusion [B1]\nBut no SD / statistical test, so may not be significant; small study. [B1]",
     "year": "June 2019",
@@ -32231,8 +32231,8 @@
     "marks": 3,
     "prompt": "Explain why scientists use a placebo group in a trial measuring pain. (3)",
     "hints": [
-     "Is pain subjective?",
-     "Expectation."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: is pain subjective?; expectation."
     ],
     "solution": "Pain is subjective and may improve if patients expect it to (placebo effect) [B1]\nPlacebo group shows how much improvement happens without the drug [B1]\nSo the effect of the drug itself can be measured. [B1]",
     "year": "June 2019",
@@ -32257,8 +32257,8 @@
     "marks": 2,
     "prompt": "Explain the advantage of using matched pairs in a medical study. (2)",
     "hints": [
-     "Confounding variables.",
-     "Fair comparison."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: confounding variables; fair comparison."
     ],
     "solution": "Reduces the effect of other variables (age, sex etc.) [B1]\nSo differences are more likely due to the factor being studied. [B1]",
     "year": "June 2020",
@@ -32270,8 +32270,8 @@
     "marks": 2,
     "prompt": "Suggest why very large numbers of patients are useful in an observational study of medicines. (2)",
     "hints": [
-     "Rare effects.",
-     "Representative."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: rare effects; representative."
     ],
     "solution": "Effects may be small / rare, so large numbers are needed to detect them [B1]\nMore representative / statistically significant results. [B1]",
     "year": "June 2020",
@@ -32296,8 +32296,8 @@
     "marks": 3,
     "prompt": "Suggest three reasons why a study on mice showing a drug shrinks tumours does not prove it will work in humans. (3)",
     "hints": [
-     "Physiology.",
-     "Dose."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: physiology; dose."
     ],
     "solution": "Mice have different physiology / metabolism [B1]\nDose may not be safe / equivalent in humans [B1]\nTumours in mice may differ from human cancers; side-effects unknown. [B1]",
     "year": "June 2020",
@@ -32309,8 +32309,8 @@
     "marks": 3,
     "prompt": "A study found people who eat more broccoli have lower cancer rates. Suggest three reasons why this doesn't prove broccoli prevents cancer. (3)",
     "hints": [
-     "Lifestyle.",
-     "Correlation."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: lifestyle; correlation."
     ],
     "solution": "Correlation, not causation [B1]\nBroccoli eaters may have healthier lifestyles (exercise, less smoking) [B1]\nOther factors such as genetics / sample size / self-reported diet. [B1]",
     "year": "June 2020",
@@ -32322,8 +32322,8 @@
     "marks": 2,
     "prompt": "Normal male haematocrit is 47 ± 5%. Professional cyclists are allowed up to 50%. Give two reasons why this limit is not a valid way to detect EPO use. (2)",
     "hints": [
-     "Natural variation.",
-     "Altitude training."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: natural variation; altitude training."
     ],
     "solution": "Some people naturally have a haematocrit above 50% (within 47 ± 5) [B1]\nCheaters could use EPO and stay under 50% / altitude training raises it naturally. [B1]",
     "year": "June 2020",
@@ -32335,8 +32335,8 @@
     "marks": 2,
     "prompt": "Explain why a single blood test may not reliably show whether an athlete is using a performance-enhancing drug. (2)",
     "hints": [
-     "Timing.",
-     "Natural variation."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: timing; natural variation."
     ],
     "solution": "Drug may have been used earlier and cleared from the blood [B1]\nNatural levels vary between people / over time, so a baseline is needed. [B1]",
     "year": "June 2020",
@@ -32348,8 +32348,8 @@
     "marks": 2,
     "prompt": "Suggest why keeping a 'biological passport' of an athlete's blood values over time is better than a single limit. (2)",
     "hints": [
-     "Individual baseline.",
-     "Sudden changes."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: individual baseline; sudden changes."
     ],
     "solution": "Compares with the athlete's own normal values [B1]\nSudden unexplained changes can be detected. [B1]",
     "year": "June 2020",
@@ -32374,8 +32374,8 @@
     "marks": 5,
     "prompt": "A new HIV drug was given to 200 patients. After a year, viral load fell by 90% in 150 patients. Evaluate the drug as a treatment. (5)",
     "hints": [
-     "What proportion responded?",
-     "Control group?"
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: what proportion responded?; control group?."
     ],
     "solution": "75% of patients showed a large reduction in viral load, suggesting it's effective [B1]\n25% didn't respond / may be resistant [B1]\nNo control / placebo group for comparison [B1]\nOnly one year — long-term effects / resistance unknown [B1]\nSide-effects and cost not given. [B1]",
     "year": "June 2021",
@@ -32427,8 +32427,8 @@
     "marks": 2,
     "prompt": "A t-test comparing two means gave P less than 0.01. What does this tell you? Use the terms probability and chance. (2)",
     "hints": [
-     "Less than 1%.",
-     "Reject."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: less than 1%; reject."
     ],
     "solution": "Probability the difference is due to chance is less than 1% [B1]\nSo the difference is significant — reject the null hypothesis. [B1]",
     "year": "June 2022",
@@ -32440,8 +32440,8 @@
     "marks": 2,
     "prompt": "Explain why a P value of 0.06 is not considered significant even though the difference in means looks large. (2)",
     "hints": [
-     "Cut-off.",
-     "Variation."
+     "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+     "Key ideas to use: cut-off; variation."
     ],
     "solution": "Probability that the difference is due to chance is 6%, above the 5% threshold [B1]\nLarge spread / small sample may mean the difference could be due to chance. [B1]",
     "year": "June 2022",
@@ -32492,8 +32492,8 @@
     "marks": 4,
     "prompt": "Suggest why results from mouse studies of autoimmune disease might not apply to humans. (4)",
     "hints": [
-     "Physiology.",
-     "Hormone levels."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: physiology; hormone levels."
     ],
     "solution": "Mice have different immune systems / genes [B1]\nHormone levels and lifespans differ [B1]\nDisease in mice may be induced and not identical to the human disease [B1]\nSmall samples / inbred strains lack human genetic variation. [B1]",
     "year": "June 2023",
@@ -32557,8 +32557,8 @@
     "marks": 5,
     "prompt": "Describe how a new drug should be tested before it is given to patients. (5)",
     "hints": [
-     "Lab, animals, humans.",
-     "Phases."
+     "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+     "Key ideas to use: lab, animals, humans; phases."
     ],
     "solution": "Lab tests on cells / tissues [B1]\nTests on animals for safety / dosage [B1]\nPhase 1: small group of healthy volunteers for safety [B1]\nPhase 2/3: larger groups of patients, randomised, double-blind with placebo [B1]\nCompare effectiveness and side-effects with existing treatments. [B1]",
     "year": "June 2024",
@@ -32570,8 +32570,8 @@
     "marks": 5,
     "prompt": "Explain the features of a well-designed clinical trial. (5)",
     "hints": [
-     "Placebo.",
-     "Blind."
+     "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+     "Key ideas to use: placebo; blind."
     ],
     "solution": "Large sample — representative [B1]\nRandom allocation — avoids bias [B1]\nPlacebo / control group — comparison [B1]\nDouble blind — patients and doctors unaware of groups [B1]\nControlled variables e.g. age, sex, severity. [B1]",
     "year": "June 2024",
@@ -32583,8 +32583,8 @@
     "marks": 4,
     "prompt": "In one protected woodland, the number of breeding bird species rose from 20 to 32 over 30 years. A student concluded that all woodlands should be protected to increase bird biodiversity. Evaluate this conclusion. (4)",
     "hints": [
-     "One woodland.",
-     "Richness vs diversity."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: one woodland; richness vs diversity."
     ],
     "solution": "Species richness increased while protected, supporting the conclusion [B1]\nBut only one woodland — may not apply to others [B1]\nNo unprotected woodland compared (no control) [B1]\nOnly breeding birds counted on one day each year / richness isn't the same as index of diversity / other factors (climate, succession) may explain the increase. [B1]",
     "year": "June 2024",
@@ -32596,8 +32596,8 @@
     "marks": 4,
     "prompt": "A study found more butterfly species in organic farms than in conventional farms. Evaluate the conclusion that organic farming increases biodiversity. (4)",
     "hints": [
-     "Sample size.",
-     "Other differences."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: sample size; other differences."
     ],
     "solution": "Supports — more species on organic farms [B1]\nBut correlation; other differences (hedgerows, location) may explain it [B1]\nNumber of farms / sampling effort unknown [B1]\nOnly butterflies — other groups may differ / no statistical test. [B1]",
     "year": "June 2024",
@@ -32648,8 +32648,8 @@
     "marks": 3,
     "prompt": "An index of wildlife populations was set to 1.0 in 1970 and had fallen to 0.7 by 2005. A news headline claimed human activities are causing significant biodiversity decline. Suggest three reasons why this headline may not be valid. (3)",
     "hints": [
-     "Error bands.",
-     "Cause."
+     "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+     "Key ideas to use: error bands; cause."
     ],
     "solution": "The ± 2 SD band may include 1.0, so the decline may not be significant [B1]\nNo evidence linking the decline to human activities (correlation / cause not shown) [B1]\nIndex based on a sample of species / populations, not all biodiversity / news graph may use a misleading scale. [B1]",
     "year": "June 2024",
@@ -32661,8 +32661,8 @@
     "marks": 3,
     "prompt": "Explain why a graph's y-axis that doesn't start at zero can be misleading. (3)",
     "hints": [
-     "Size of change.",
-     "Visual impression."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: size of change; visual impression."
     ],
     "solution": "Small changes appear much larger [B1]\nGives a false impression of the size of a trend [B1]\nReaders should check axis values / scale. [B1]",
     "year": "June 2024",
@@ -32687,8 +32687,8 @@
     "marks": 5,
     "prompt": "A study found that adults who ate high-protein diets had a higher rate of kidney disease. Evaluate the conclusion that high-protein diets cause kidney disease. (5)",
     "hints": [
-     "Correlation.",
-     "Other factors."
+     "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+     "Key ideas to use: correlation; other factors."
     ],
     "solution": "Positive correlation between protein intake and kidney disease [B1]\nCorrelation doesn't prove causation [B1]\nOther factors — diabetes, blood pressure, obesity, age — may be responsible [B1]\nSelf-reported diet may be inaccurate [B1]\nSample size / statistical significance not given. [B1]",
     "year": "June 2025",
@@ -32713,8 +32713,8 @@
     "marks": 3,
     "prompt": "Suggest three ways to improve an investigation of whether inflammation causes methylation of a gene. (3)",
     "hints": [
-     "Repeats.",
-     "Range of doses."
+     "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+     "Key ideas to use: repeats; range of doses."
     ],
     "solution": "Use several concentrations of the inflammation drug [B1]\nRepeat / several cell lines / use a statistical test [B1]\nMeasure protein levels / mRNA to show expression changes / include a control without drug. [B1]",
     "year": "June 2025",
@@ -32739,8 +32739,8 @@
     "marks": 1,
     "prompt": "Suggest how a trial without a placebo group could still compare a new treatment. (1)",
     "hints": [
-     "Existing treatment.",
-     "Historical data."
+     "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+     "Key ideas to use: existing treatment; historical data."
     ],
     "solution": "Compare with an existing standard treatment / previous patients' data. [B1]",
     "year": "June 2025",
@@ -32765,8 +32765,8 @@
     "marks": 4,
     "prompt": "Two drugs slow the progression of a lung disease (IPF) that, like asbestosis, involves death of alveolar cells and scar tissue. Drug N: 124 patients, 7 stopped due to side-effects. Drug P: 139 patients, 14 stopped. There's no cure for asbestosis. Evaluate whether these drugs should be considered for treating asbestosis. (4)",
     "hints": [
-     "Similar disease mechanisms.",
-     "Side-effects as percentages."
+     "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+     "Key ideas to use: similar disease mechanisms; side-effects as percentages."
     ],
     "solution": "Both diseases involve similar damage, so the drugs might slow asbestosis too [B1]\nNo other cure, so worth investigating [B1]\nSide-effects: N 5.6%, P 10.1% — N better tolerated [B1]\nBut tested on IPF, not asbestosis / no control group / slows not cures — trials needed in asbestosis patients. [B1]",
     "year": "June 2025",
@@ -32778,8 +32778,8 @@
     "marks": 4,
     "prompt": "Explain why median survival time is often used to compare treatments for serious diseases. (4)",
     "hints": [
-     "Skewed data.",
-     "Patients still alive."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: skewed data; patients still alive."
     ],
     "solution": "Survival data are often skewed, with a few patients living much longer [B1]\nMedian isn't affected by extreme values [B1]\nCan be calculated even if some patients are still alive at the end [B1]\nGives a fair comparison of typical outcomes. [B1]",
     "year": "June 2025",
@@ -32791,8 +32791,8 @@
     "marks": 2,
     "prompt": "Explain how to find the median survival time for a group of patients in a trial. (2)",
     "hints": [
-     "Order.",
-     "Middle."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: order; middle."
     ],
     "solution": "Put survival times in order [B1]\nMedian is the middle value (or mean of the two middle values). [B1]",
     "year": "Specimen",
@@ -32804,8 +32804,8 @@
     "marks": 2,
     "prompt": "Find the median of these survival times in months: 4, 12, 7, 9, 15, 6. (2)",
     "hints": [
-     "Order them.",
-     "Even number."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: order them; even number."
     ],
     "solution": "4, 6, 7, 9, 12, 15 [M1]\nMedian = (7 + 9) ÷ 2 = 8 months. [A1]",
     "year": "Specimen",
@@ -32817,8 +32817,8 @@
     "marks": 2,
     "prompt": "Explain why the median survival time can be found before all patients in a trial have died. (2)",
     "hints": [
-     "Half.",
-     "Order."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: half; order."
     ],
     "solution": "The median is the time when half the patients have died [B1]\nSo it only needs data up to that point. [B1]",
     "year": "Specimen",
@@ -32870,8 +32870,8 @@
     "marks": 4,
     "prompt": "Use the table to evaluate whether drug Z should replace drug Y for treating a cancer. (4)",
     "hints": [
-     "Survival vs side-effects.",
-     "Spread."
+     "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+     "Key ideas to use: survival vs side-effects; spread."
     ],
     "solution": "Drug Z gives slightly longer median survival (14.2 vs 13.5 months) [B1]\nBut many more serious side-effects (32% vs 12%) [B1]\nDifference in survival is small and may not be significant [B1]\nSo drug Y may be preferred unless the difference is significant / quality of life considered. [B1]",
     "year": "Specimen",
@@ -32884,8 +32884,8 @@
     "marks": 4,
     "prompt": "Explain why both survival time and tumour size are measured in cancer drug trials. (4)",
     "hints": [
-     "Different outcomes.",
-     "Quality of life."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: different outcomes; quality of life."
     ],
     "solution": "Survival time shows whether the drug prolongs life [B1]\nTumour size shows whether the drug acts on the cancer directly [B1]\nA drug may shrink tumours without extending life (or vice versa) [B1]\nBoth together give a fuller picture of effectiveness. [B1]",
     "year": "Specimen",
@@ -32911,8 +32911,8 @@
     "marks": 4,
     "prompt": "Using the table of mean dry mass ± SD, explain how standard deviations help decide whether differences between groups are meaningful. (4)",
     "hints": [
-     "Overlap.",
-     "Spread."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: overlap; spread."
     ],
     "solution": "SD shows the spread of data around the mean [B1]\nIf means differ by much more than the SDs (e.g. shoot mass 9.81 ± 0.33 vs 1.01 ± 0.12), difference is likely real [B1]\nIf ranges overlap (e.g. A 1.01 ± 0.12 vs C 0.96 ± 0.26), difference is probably due to chance [B1]\nA statistical test (t-test) is needed to confirm. [B1]",
     "year": "Specimen",
@@ -34491,8 +34491,8 @@
     "marks": 2,
     "prompt": "Describe how to carry out a serial dilution of a bacterial culture. (2)",
     "hints": [
-     "What volumes?",
-     "Mixing."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: what volumes?; mixing."
     ],
     "solution": "Transfer 1 cm³ of culture to 9 cm³ sterile water / broth and mix [B1]\nRepeat, transferring 1 cm³ of each dilution into the next tube, using a new sterile pipette each time. [B1]",
     "year": "June 2017",
@@ -34556,8 +34556,8 @@
     "marks": 2,
     "prompt": "Suggest why a sample is mixed thoroughly before it is placed in a haemocytometer. (2)",
     "hints": [
-     "Do cells settle?",
-     "Representative sample."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: do cells settle?; representative sample."
     ],
     "solution": "Cells settle / clump [B1]\nMixing ensures an even distribution so the sample is representative. [B1]",
     "year": "June 2018",
@@ -34647,8 +34647,8 @@
     "marks": 4,
     "prompt": "Describe how you could measure the growth of a bacterial population in a liquid culture. (4)",
     "hints": [
-     "Turbidity.",
-     "Counting colonies."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: turbidity; counting colonies."
     ],
     "solution": "Measure absorbance / turbidity with a colorimeter at intervals [B1]\nOr take samples, serial dilute and plate [B1]\nCount colonies after incubation and multiply by the dilution factor [B1]\nPlot log of number against time. [B1]",
     "year": "June 2018",
@@ -34686,8 +34686,8 @@
     "marks": 2,
     "prompt": "Explain why agar plates are taped but not sealed completely and incubated at 25 °C rather than 37 °C. (2)",
     "hints": [
-     "Anaerobic pathogens.",
-     "Body temperature."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: anaerobic pathogens; body temperature."
     ],
     "solution": "Not sealed so oxygen gets in and anaerobic (pathogenic) bacteria don't grow [B1]\n25 °C reduces the chance of growing human pathogens. [B1]",
     "year": "June 2018",
@@ -34777,8 +34777,8 @@
     "marks": 2,
     "prompt": "Explain why participants in a caffeine study should not know whether their drink contains caffeine. (2)",
     "hints": [
-     "Expectation.",
-     "Blind."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: expectation; blind."
     ],
     "solution": "Knowing might change their heart rate (expectation / stress / placebo effect) [B1]\nBlind trial reduces bias. [B1]",
     "year": "June 2019",
@@ -34881,8 +34881,8 @@
     "marks": 3,
     "prompt": "Explain why each female in a mate-choice experiment should only be tested once, and why the observer should not know the type of female. (3)",
     "hints": [
-     "Learning.",
-     "Bias."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: learning; bias."
     ],
     "solution": "Testing once avoids learning / previous experience affecting choice [B1]\nEach female is an independent data point [B1]\nObserver unaware avoids bias in recording behaviour. [B1]",
     "year": "June 2020",
@@ -34920,8 +34920,8 @@
     "marks": 3,
     "prompt": "Explain the difference between a taxis and a kinesis, and how you could show which a woodlouse shows in response to humidity. (3)",
     "hints": [
-     "Direction.",
-     "Speed / turning."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: direction; speed / turning."
     ],
     "solution": "Taxis is directional; kinesis is a change in speed / rate of turning [B1]\nTrack woodlice paths in humid and dry areas [B1]\nIf they move faster / turn less in dry and slow in humid without directional movement, it is kinesis. [B1]",
     "year": "June 2021",
@@ -34946,8 +34946,8 @@
     "marks": 2,
     "prompt": "Explain why dry mass is the most accurate measure of plant growth, and its disadvantage. (2)",
     "hints": [
-     "Water content.",
-     "Killing."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: water content; killing."
     ],
     "solution": "Water content varies, so dry mass is a reliable measure [B1]\nPlants must be killed, so growth over time can't be followed in the same plant. [B1]",
     "year": "June 2021",
@@ -34959,8 +34959,8 @@
     "marks": 2,
     "prompt": "Suggest two non-destructive measurements of plant growth and one limitation of each. (2)",
     "hints": [
-     "Height.",
-     "Leaves."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: height; leaves."
     ],
     "solution": "Height — doesn't include width / roots [B1]\nNumber / area of leaves — doesn't reflect stem or root growth. [B1]",
     "year": "June 2021",
@@ -35089,8 +35089,8 @@
     "marks": 2,
     "prompt": "Suggest why methylene blue is used to compare the respiration rate of yeast at different temperatures, and one limitation. (2)",
     "hints": [
-     "Redox indicator.",
-     "End point."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: redox indicator; end point."
     ],
     "solution": "Methylene blue accepts electrons / H and becomes colourless — faster decolourisation means faster respiration [B1]\nEnd point is subjective / hard to judge. [B1]",
     "year": "June 2023",
@@ -35102,8 +35102,8 @@
     "marks": 2,
     "prompt": "Suggest two ways to improve the reliability of a method that times a colour change. (2)",
     "hints": [
-     "Repeats.",
-     "Standard."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: repeats; standard."
     ],
     "solution": "Repeat and calculate a mean [B1]\nCompare with a colour standard / use a white tile / same person judges each end point. [B1]",
     "year": "June 2023",
@@ -35180,8 +35180,8 @@
     "marks": 1,
     "prompt": "Woodlice were placed in a respirometer in a water bath and the movement of a coloured drop measured each minute for 5 minutes. Suggest two further variables to keep constant. (1)",
     "hints": [
-     "Not temperature.",
-     "Organisms and chemicals."
+     "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+     "Key ideas to use: not temperature; organisms and chemicals."
     ],
     "solution": "Two from: mass / number of woodlice; volume of KOH / soda lime; time to acclimatise; volume of air in the tube. [B1]",
     "year": "June 2024",
@@ -35206,8 +35206,8 @@
     "marks": 1,
     "prompt": "Explain why the respirometer is left for 10 minutes before readings are taken. (1)",
     "hints": [
-     "Temperature.",
-     "Pressure."
+     "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+     "Key ideas to use: temperature; pressure."
     ],
     "solution": "To let the apparatus reach the water-bath temperature / organisms acclimatise / pressure equalise. [B1]",
     "year": "June 2024",
@@ -35219,8 +35219,8 @@
     "marks": 2,
     "prompt": "Describe how a syringe attached to a respirometer can be used to reset the coloured drop to the start of the scale. (2)",
     "hints": [
-     "Open the tap?",
-     "Push air in."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: open the tap?; push air in."
     ],
     "solution": "Open the tap / connect the syringe [B1]\nPush the syringe plunger to move the drop back to the start, then close the tap. [B1]",
     "year": "June 2024",
@@ -35232,8 +35232,8 @@
     "marks": 2,
     "prompt": "Explain how a syringe on a respirometer can be used to measure the volume of oxygen used. (2)",
     "hints": [
-     "Return the drop.",
-     "Read the syringe."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: return the drop; read the syringe."
     ],
     "solution": "After a set time, push the syringe to return the drop to its starting position [B1]\nVolume pushed in from the syringe scale equals the volume of oxygen absorbed. [B1]",
     "year": "June 2024",
@@ -35245,8 +35245,8 @@
     "marks": 2,
     "prompt": "Explain why the capillary tube of a respirometer must be airtight. (2)",
     "hints": [
-     "Leaks.",
-     "Pressure."
+     "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+     "Key ideas to use: leaks; pressure."
     ],
     "solution": "Leaks would let air in or out, so pressure / volume changes wouldn't be due to respiration [B1]\nResults would be inaccurate. [B1]",
     "year": "June 2024",
@@ -35258,8 +35258,8 @@
     "marks": 2,
     "prompt": "Suggest a suitable control for a respirometer experiment with woodlice and explain why it is needed. (2)",
     "hints": [
-     "Non-living.",
-     "Same volume."
+     "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+     "Key ideas to use: non-living; same volume."
     ],
     "solution": "Same apparatus with glass beads (same volume / mass) instead of woodlice [B1]\nShows changes due to temperature / pressure, not respiration. [B1]",
     "year": "June 2024",
@@ -35271,8 +35271,8 @@
     "marks": 2,
     "prompt": "Explain how a differential (two-tube) respirometer reduces the effect of temperature and pressure changes. (2)",
     "hints": [
-     "Two tubes.",
-     "Both affected."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: two tubes; both affected."
     ],
     "solution": "Both tubes are affected equally by changes in temperature / atmospheric pressure [B1]\nSo the drop only moves because of respiration in the tube with organisms. [B1]",
     "year": "June 2024",
@@ -35284,8 +35284,8 @@
     "marks": 2,
     "prompt": "Suggest why boiled seeds should not be used as the only control in a respirometer experiment. (2)",
     "hints": [
-     "Microorganisms.",
-     "Volume."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: microorganisms; volume."
     ],
     "solution": "Boiled seeds may be decomposed by microorganisms, which respire [B1]\nSo volume changes may still occur — glass beads are better. [B1]",
     "year": "June 2024",
@@ -35297,8 +35297,8 @@
     "marks": 2,
     "prompt": "A mark-release-recapture study was repeated for five years. State two precautions taken each year so data could be compared. (2)",
     "hints": [
-     "Same site.",
-     "Same timing."
+     "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+     "Key ideas to use: same site; same timing."
     ],
     "solution": "Same area / plants sampled, same method and sampling effort [B1]\nSame time of year / interval between samples / same weather conditions. [B1]",
     "year": "June 2025",
@@ -35310,8 +35310,8 @@
     "marks": 2,
     "prompt": "Explain why long-term monitoring is needed to judge the effect of a conservation scheme on a population. (2)",
     "hints": [
-     "Fluctuations.",
-     "Trends."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: fluctuations; trends."
     ],
     "solution": "Populations fluctuate naturally from year to year [B1]\nLong-term data show whether there's a real trend. [B1]",
     "year": "June 2025",
@@ -35323,8 +35323,8 @@
     "marks": 2,
     "prompt": "Suggest two ways to make sure marking an animal doesn't affect the population estimate. (2)",
     "hints": [
-     "Visibility.",
-     "Harm."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: visibility; harm."
     ],
     "solution": "Use a mark that doesn't make animals more visible to predators [B1]\nNon-toxic / small mark that doesn't affect movement or survival and won't rub off. [B1]",
     "year": "June 2025",
@@ -35362,8 +35362,8 @@
     "marks": 2,
     "prompt": "Describe how to dissect the gas exchange system of a mammal safely. (2)",
     "hints": [
-     "Equipment.",
-     "Hygiene."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: equipment; hygiene."
     ],
     "solution": "Use a sharp scalpel / scissors, cutting away from the body, on a dissecting board [B1]\nWear gloves / wash hands / disinfect surfaces afterwards. [B1]",
     "year": "June 2025",
@@ -35388,8 +35388,8 @@
     "marks": 2,
     "prompt": "Explain how to show that saliva contains an enzyme that digests starch. (2)",
     "hints": [
-     "Iodine test.",
-     "Control."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: iodine test; control."
     ],
     "solution": "Mix saliva with starch and test samples with iodine over time — blue-black disappears [B1]\nControl with boiled saliva / water stays blue-black. [B1]",
     "year": "Specimen",
@@ -35414,8 +35414,8 @@
     "marks": 2,
     "prompt": "Explain why the experimental pots were kept in a sterile greenhouse. (2)",
     "hints": [
-     "Contamination.",
-     "Variables."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: contamination; variables."
     ],
     "solution": "Prevent contamination by other microorganisms / spores [B1]\nWhich could affect growth and confound results. [B1]",
     "year": "Specimen",
@@ -35427,8 +35427,8 @@
     "marks": 2,
     "prompt": "Explain why the same species and variety of plant was used in every pot. (2)",
     "hints": [
-     "Genetics.",
-     "Fair."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: genetics; fair."
     ],
     "solution": "Different varieties grow at different rates / respond differently [B1]\nSo genotype is controlled and only the treatment varies. [B1]",
     "year": "Specimen",
@@ -35440,8 +35440,8 @@
     "marks": 1,
     "prompt": "Explain why the soil used contained no useful mineral ions. (1)",
     "hints": [
-     "Fertiliser effect.",
-     "Control."
+     "Moving a substance from low to high concentration needs energy from respiration and carrier proteins. That is why cells that do this have many mitochondria.",
+     "Key ideas to use: fertiliser effect; control."
     ],
     "solution": "So mineral ions only come from the fertiliser added, allowing its effect to be measured. [B1]",
     "year": "Specimen",
@@ -35492,8 +35492,8 @@
     "marks": 2,
     "prompt": "Explain why each treatment was given to several plants. (2)",
     "hints": [
-     "Variation.",
-     "Mean and SD."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: variation; mean and SD."
     ],
     "solution": "Plants vary, so repeats allow a mean to be calculated [B1]\nSD / statistical tests can show whether differences are significant. [B1]",
     "year": "Specimen",
@@ -35505,8 +35505,8 @@
     "marks": 2,
     "prompt": "Explain why plant material is dried at about 90 °C rather than 200 °C. (2)",
     "hints": [
-     "Burning.",
-     "Organic matter."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: burning; organic matter."
     ],
     "solution": "At high temperature, organic material would burn / decompose [B1]\nSo mass lost would include more than water. [B1]",
     "year": "Specimen",

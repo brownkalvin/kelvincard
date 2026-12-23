@@ -147,8 +147,8 @@
     "marks": 2,
     "prompt": "Explain why a red blood cell has no nucleus. (2)",
     "hints": [
-     "Space.",
-     "Oxygen."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: space; oxygen."
     ],
     "solution": "More space for haemoglobin [B1]\nSo it can carry more oxygen [B1]",
     "year": "Specification-aligned practice",
@@ -162,8 +162,8 @@
     "marks": 3,
     "prompt": "A cell is 25 μm long. In a drawing it is 50 mm long. Calculate the magnification of the drawing. (3)",
     "hints": [
-     "Same units.",
-     "Image ÷ actual."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: same units; image ÷ actual."
     ],
     "solution": "50 mm = 50 000 μm [B1]\nMagnification = 50 000 ÷ 25 [B1]\n= × 2000 [B1]",
     "year": "Specification-aligned practice",
@@ -192,8 +192,8 @@
     "marks": 3,
     "prompt": "Explain why electron microscopes have increased our understanding of sub-cellular structures. (3)",
     "hints": [
-     "Resolution.",
-     "Magnification."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: resolution; magnification."
     ],
     "solution": "Higher magnification than light microscopes [B1]\nHigher resolution, so smaller structures can be distinguished [B1]\nSo structures such as ribosomes and the inside of mitochondria can be studied [B1]",
     "year": "Specification-aligned practice",
@@ -207,8 +207,8 @@
     "marks": 4,
     "prompt": "Describe how to prepare a slide of onion epidermis cells and view it with a light microscope. (4)",
     "hints": [
-     "Thin layer, stain.",
-     "Lowest power first."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: thin layer, stain; lowest power first."
     ],
     "solution": "Peel a thin layer of epidermis and place it on a slide with a drop of water [B1]\nAdd iodine stain and lower a coverslip at an angle to avoid bubbles [B1]\nStart with the lowest-power objective and focus with the coarse focus [B1]\nSwitch to higher power and use the fine focus [B1]",
     "year": "Specification-aligned practice",
@@ -222,8 +222,8 @@
     "marks": 4,
     "prompt": "Describe what happens during the cell cycle to produce two identical cells. (4)",
     "hints": [
-     "Growth and copying.",
-     "Mitosis then division."
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: growth and copying; mitosis then division."
     ],
     "solution": "Cell grows and increases the number of sub-cellular structures (ribosomes, mitochondria) [B1]\nDNA replicates to form two copies of each chromosome [B1]\nIn mitosis, one set of chromosomes is pulled to each end of the cell and the nucleus divides [B1]\nCytoplasm and cell membrane divide to form two identical cells [B1]",
     "year": "Specification-aligned practice",
@@ -237,8 +237,8 @@
     "marks": 2,
     "prompt": "Give two reasons why mitosis is important in multicellular organisms. (2)",
     "hints": [
-     "Growth.",
-     "Repair."
+     "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+     "Key ideas to use: growth; repair."
     ],
     "solution": "Growth and development [B1]\nRepair of damaged tissue / asexual reproduction [B1]",
     "year": "Specification-aligned practice",
@@ -267,8 +267,8 @@
     "marks": 3,
     "prompt": "Explain why therapeutic cloning might be used to produce stem cells for a patient. (3)",
     "hints": [
-     "Same genes.",
-     "Rejection."
+     "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+     "Key ideas to use: same genes; rejection."
     ],
     "solution": "An embryo is produced with the same genes as the patient [B1]\nIts stem cells are genetically identical to the patient [B1]\nSo they won't be rejected by the patient's immune system [B1]",
     "year": "Specification-aligned practice",
@@ -312,8 +312,8 @@
     "marks": 3,
     "prompt": "A cube of side 2 cm has surface area 24 cm² and volume 8 cm³. A cube of side 4 cm has surface area 96 cm². Calculate both surface area to volume ratios and compare. (3)",
     "hints": [
-     "Volume = side³.",
-     "Ratio."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: volume = side³; ratio."
     ],
     "solution": "Small cube 24 : 8 = 3 : 1 [B1]\nLarge cube volume 64 cm³, ratio 96 : 64 = 1.5 : 1 [B1]\nLarger cube has the smaller ratio [B1]",
     "year": "Specification-aligned practice",
@@ -327,8 +327,8 @@
     "marks": 2,
     "prompt": "Explain why active transport is needed for plants to absorb mineral ions from the soil. (2)",
     "hints": [
-     "Concentration gradient.",
-     "Energy."
+     "Moving a substance from low to high concentration needs energy from respiration and carrier proteins. That is why cells that do this have many mitochondria.",
+     "Key ideas to use: concentration gradient; energy."
     ],
     "solution": "Mineral ion concentration in soil is lower than in root hair cells [B1]\nIons must move against the gradient, needing energy from respiration [B1]",
     "year": "Specification-aligned practice",
@@ -357,8 +357,8 @@
     "marks": 4,
     "prompt": "Describe how to prepare an uncontaminated culture of bacteria on an agar plate. (4)",
     "hints": [
-     "Sterilise.",
-     "Lid and temperature."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: sterilise; lid and temperature."
     ],
     "solution": "Sterilise Petri dish and agar before use [B1]\nPass the inoculating loop through a flame [B1]\nTape the lid on and store upside down [B1]\nIncubate at no more than 25 °C to reduce growth of pathogens [B1]",
     "year": "Specification-aligned practice",
@@ -372,8 +372,8 @@
     "marks": 3,
     "prompt": "A bacterium divides every 20 minutes. Calculate how many bacteria there will be after 2 hours, starting from one cell. (3)",
     "hints": [
-     "Number of divisions.",
-     "2ⁿ."
+     "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+     "Key ideas to use: number of divisions; 2ⁿ."
     ],
     "solution": "2 hours = 120 min, so 6 divisions [B1]\nNumber = 2⁶ [B1]\n= 64 bacteria [B1]",
     "year": "Specification-aligned practice",
@@ -387,8 +387,8 @@
     "marks": 3,
     "prompt": "A clear zone around an antibiotic disc has a diameter of 14 mm. Calculate its area. (3)",
     "hints": [
-     "Radius.",
-     "πr²."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: radius; πr²."
     ],
     "solution": "r = 7 mm [B1]\nArea = π × 7² [B1]\n= 154 mm² [B1]",
     "year": "Specification-aligned practice",
@@ -402,8 +402,8 @@
     "marks": 3,
     "prompt": "A student's drawing of a 0.08 mm pollen grain is 40 mm wide. Calculate the magnification of the drawing. (3)",
     "hints": [
-     "Same units.",
-     "÷."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: same units; ÷."
     ],
     "solution": "Both in mm [B1]\n40 ÷ 0.08 [B1]\n= × 500 [B1]",
     "year": "Specification-aligned practice",
@@ -417,8 +417,8 @@
     "marks": 2,
     "prompt": "Explain the difference between magnification and resolution. (2)",
     "hints": [
-     "Bigger.",
-     "Detail."
+     "Magnification = image size ÷ actual size. Measure the image, change it to µm (1 mm = 1000 µm), then rearrange.",
+     "Key ideas to use: bigger; detail."
     ],
     "solution": "Magnification: how many times bigger the image is [B1]\nResolution: ability to distinguish two points close together [B1]",
     "year": "Specification-aligned practice",
@@ -432,8 +432,8 @@
     "marks": 3,
     "prompt": "Explain why a liver cell contains many ribosomes and mitochondria. (3)",
     "hints": [
-     "Proteins.",
-     "Energy."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: proteins; energy."
     ],
     "solution": "Ribosomes make the many enzymes/proteins it needs [B1]\nMitochondria release energy by respiration [B1]\nFor the many metabolic reactions in the liver [B1]",
     "year": "Specification-aligned practice",
@@ -447,8 +447,8 @@
     "marks": 3,
     "prompt": "Explain how muscle cells are adapted for contraction. (3)",
     "hints": [
-     "Protein fibres.",
-     "Energy."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: protein fibres; energy."
     ],
     "solution": "Contain protein fibres that can slide to contract [B1]\nMany mitochondria for energy [B1]\nCan store glycogen [B1]",
     "year": "Specification-aligned practice",
@@ -462,8 +462,8 @@
     "marks": 2,
     "prompt": "Explain why sperm and egg cells contain only half the normal number of chromosomes. (2)",
     "hints": [
-     "Fertilisation.",
-     "Full number."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: fertilisation; full number."
     ],
     "solution": "Gametes fuse at fertilisation [B1]\nRestoring the full chromosome number [B1]",
     "year": "Specification-aligned practice",
@@ -477,8 +477,8 @@
     "marks": 3,
     "prompt": "Explain why oxygen diffuses into a respiring cell continuously. (3)",
     "hints": [
-     "Used up.",
-     "Gradient."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: used up; gradient."
     ],
     "solution": "The cell uses oxygen in respiration [B1]\nKeeps the concentration inside low [B1]\nMaintains a concentration gradient [B1]",
     "year": "Specification-aligned practice",
@@ -492,8 +492,8 @@
     "marks": 3,
     "prompt": "Explain how villi increase the rate of absorption in the small intestine. (3)",
     "hints": [
-     "Surface area.",
-     "Blood."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: surface area; blood."
     ],
     "solution": "Large surface area [B1]\nThin walls (one cell thick) [B1]\nGood blood supply maintains the gradient [B1]",
     "year": "Specification-aligned practice",
@@ -507,8 +507,8 @@
     "marks": 4,
     "prompt": "Potato chips change mass by +8%, +2%, −5% and −11% in 0.0, 0.2, 0.4 and 0.6 mol/dm³ sucrose. Estimate the concentration of the potato cytoplasm and explain your method. (4)",
     "hints": [
-     "Plot.",
-     "Crosses zero."
+     "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+     "Key ideas to use: plot; crosses zero."
     ],
     "solution": "Plot % change against concentration [B1]\nLine crosses 0% between 0.2 and 0.4 [B1]\nAbout 0.27 mol/dm³ [B1]\nNo net osmosis where concentrations are equal [B1]",
     "year": "Specification-aligned practice",
@@ -522,8 +522,8 @@
     "marks": 2,
     "prompt": "Explain why percentage change in mass is used rather than change in mass. (2)",
     "hints": [
-     "Different starting masses.",
-     "Compare."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: different starting masses; compare."
     ],
     "solution": "Starting masses differ [B1]\nAllows a fair comparison [B1]",
     "year": "Specification-aligned practice",
@@ -537,8 +537,8 @@
     "marks": 3,
     "prompt": "Explain why cancer cells divide uncontrollably. (3)",
     "hints": [
-     "Mutations.",
-     "Cell cycle."
+     "Cancer starts when changes in a cell lead to uncontrolled division. Malignant tumours can spread to other tissues in the blood; benign ones stay put.",
+     "Key ideas to use: mutations; cell cycle."
     ],
     "solution": "Mutations in genes controlling the cell cycle [B1]\nCell division isn't stopped [B1]\nForms a mass of cells – a tumour [B1]",
     "year": "Specification-aligned practice",
@@ -552,8 +552,8 @@
     "marks": 3,
     "prompt": "Explain why bacterial cultures in schools are incubated at 25 °C rather than 37 °C. (3)",
     "hints": [
-     "Human pathogens.",
-     "Body temperature."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: human pathogens; body temperature."
     ],
     "solution": "37 °C is body temperature [B1]\nHuman pathogens grow fastest at 37 °C [B1]\n25 °C reduces the risk of growing them [B1]",
     "year": "Specification-aligned practice",
@@ -567,8 +567,8 @@
     "marks": 3,
     "prompt": "Clear zones of 20 mm, 12 mm and 6 mm diameter form around antibiotics A, B and C. Rank their effectiveness and explain. (3)",
     "hints": [
-     "Larger zone.",
-     "Kills more."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: larger zone; kills more."
     ],
     "solution": "A most effective, then B, then C [B1]\nLarger clear zone [B1]\nMeans more bacteria killed / growth inhibited [B1]",
     "year": "Specification-aligned practice",
@@ -582,8 +582,8 @@
     "marks": 2,
     "prompt": "Explain why stem cells could be used to treat type 1 diabetes. (2)",
     "hints": [
-     "Differentiate.",
-     "Insulin."
+     "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+     "Key ideas to use: differentiate; insulin."
     ],
     "solution": "Stem cells could be made to differentiate into insulin-producing cells [B1]\nReplacing the damaged pancreas cells [B1]",
     "year": "Specification-aligned practice",
@@ -612,8 +612,8 @@
     "marks": 2,
     "prompt": "A potato piece increased from 2.5 g to 2.7 g. Calculate the percentage increase. (2)",
     "hints": [
-     "Change ÷ start.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: change ÷ start; × 100."
     ],
     "solution": "0.2 ÷ 2.5 × 100 [M1]\n= 8% [A1]",
     "year": "June 2022",
@@ -642,8 +642,8 @@
     "marks": 2,
     "prompt": "Give two differences you'd see in onion cells with an electron microscope compared with a light microscope. (2)",
     "hints": [
-     "Detail.",
-     "Organelles."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: detail; organelles."
     ],
     "solution": "Higher magnification / resolution [B1]\nSub-cellular structures like mitochondria / ribosomes visible [B1]",
     "year": "June 2022",
@@ -672,8 +672,8 @@
     "marks": 1,
     "prompt": "A cell with 8 chromosomes divides by mitosis. How many chromosomes does each new cell have? (1)",
     "hints": [
-     "Identical.",
-     "Same number."
+     "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+     "Key ideas to use: identical; same number."
     ],
     "solution": "8 [B1]",
     "year": "June 2018",
@@ -717,8 +717,8 @@
     "marks": 1,
     "prompt": "How does an unspecialised cell become a root hair cell? (1)",
     "hints": [
-     "Process.",
-     "Specialise."
+     "Moving a substance from low to high concentration needs energy from respiration and carrier proteins. That is why cells that do this have many mitochondria.",
+     "Key ideas to use: process; specialise."
     ],
     "solution": "By differentiation [B1]",
     "year": "June 2018",
@@ -732,8 +732,8 @@
     "marks": 2,
     "prompt": "A cell's image is 40 mm wide and its real width is 0.1 mm. Calculate the magnification. (2)",
     "hints": [
-     "Image ÷ real.",
-     "Same units."
+     "Magnification = image size ÷ actual size. Measure the image, change it to µm (1 mm = 1000 µm), then rearrange.",
+     "Key ideas to use: image ÷ real; same units."
     ],
     "solution": "40 ÷ 0.1 [M1]\n= ×400 [A1]",
     "year": "June 2020",
@@ -792,8 +792,8 @@
     "marks": 3,
     "prompt": "A cell image is 50 mm wide at ×800. Calculate its real width in µm. (3)",
     "hints": [
-     "Divide.",
-     "Convert."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; convert."
     ],
     "solution": "50 ÷ 800 = 0.0625 mm [M1]\n× 1000 [M1]\n= 62.5 µm [A1]",
     "year": "June 2024",
@@ -933,8 +933,8 @@
     "marks": 3,
     "prompt": "Explain the difference between a tissue, an organ and an organ system. (3)",
     "hints": [
-     "Groups.",
-     "Examples."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: groups; examples."
     ],
     "solution": "Tissue: a group of similar cells with a similar function [B1]\nOrgan: a group of tissues working together, e.g. stomach [B1]\nOrgan system: organs working together, e.g. digestive system [B1]",
     "year": "Specification-aligned practice",
@@ -948,8 +948,8 @@
     "marks": 3,
     "prompt": "Name the enzyme that digests each of these, and the product: starch, protein, lipid. (3)",
     "hints": [
-     "Carbohydrase, protease, lipase.",
-     "Products."
+     "A triglyceride is glycerol joined to three fatty acids by condensation. Saturated means no C=C bonds in the fatty acid tails.",
+     "Key ideas to use: carbohydrase, protease, lipase; products."
     ],
     "solution": "Amylase: starch → sugars [B1]\nProtease: protein → amino acids [B1]\nLipase: lipids → fatty acids and glycerol [B1]",
     "year": "Specification-aligned practice",
@@ -963,8 +963,8 @@
     "marks": 3,
     "prompt": "Explain the role of bile in digestion. (3)",
     "hints": [
-     "Where made.",
-     "pH and emulsifying."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: where made; pH and emulsifying."
     ],
     "solution": "Made in the liver and stored in the gall bladder [B1]\nAlkaline, so it neutralises stomach acid for enzymes in the small intestine [B1]\nEmulsifies fats, increasing surface area for lipase [B1]",
     "year": "Specification-aligned practice",
@@ -978,8 +978,8 @@
     "marks": 4,
     "prompt": "Explain why enzyme activity decreases at very high temperatures. (4)",
     "hints": [
-     "Active site.",
-     "Lock and key."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: active site; lock and key."
     ],
     "solution": "High temperature changes the shape of the active site [B1]\nThe enzyme is denatured [B1]\nThe substrate no longer fits the active site [B1]\nSo fewer enzyme–substrate complexes form [B1]",
     "year": "Specification-aligned practice",
@@ -993,8 +993,8 @@
     "marks": 3,
     "prompt": "Amylase breaks down 6.0 g of starch in 4 minutes. Calculate the rate in g/min and explain why the rate falls over time. (3)",
     "hints": [
-     "Mass ÷ time.",
-     "Substrate used up."
+     "An enzyme only works if the substrate fits its active site. More kinetic energy means more collisions, but too much heat or the wrong pH changes the active site's shape.",
+     "Key ideas to use: mass ÷ time; substrate used up."
     ],
     "solution": "Rate = 6.0 ÷ 4 = 1.5 g/min [B1]\nAs starch is used up [B1]\nThere are fewer substrate molecules to collide with active sites [B1]",
     "year": "Specification-aligned practice",
@@ -1008,8 +1008,8 @@
     "marks": 4,
     "prompt": "Describe the tests for starch and for protein, including the positive results. (4)",
     "hints": [
-     "Iodine.",
-     "Biuret."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: iodine; biuret."
     ],
     "solution": "Starch: add iodine solution [B1]\nTurns orange-brown to blue-black [B1]\nProtein: add Biuret reagent [B1]\nTurns blue to purple [B1]",
     "year": "Specification-aligned practice",
@@ -1023,8 +1023,8 @@
     "marks": 3,
     "prompt": "Describe the test for reducing sugars. (3)",
     "hints": [
-     "Benedict's.",
-     "Heat."
+     "For a food test give three things: the reagent, whether you heat it, and the colour change. Benedict's is the one that needs heating.",
+     "Key ideas to use: Benedict's; heat."
     ],
     "solution": "Add Benedict's reagent [B1]\nHeat in a water bath at about 75 °C [B1]\nBlue → green/yellow/brick-red if sugar is present [B1]",
     "year": "Specification-aligned practice",
@@ -1038,8 +1038,8 @@
     "marks": 4,
     "prompt": "Explain how the alveoli are adapted for efficient gas exchange. (4)",
     "hints": [
-     "Surface area.",
-     "Distance and gradient."
+     "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+     "Key ideas to use: surface area; distance and gradient."
     ],
     "solution": "Very large surface area [B1]\nWalls one cell thick for a short diffusion distance [B1]\nRich blood supply maintains the concentration gradient [B1]\nVentilation brings fresh air [B1]",
     "year": "Specification-aligned practice",
@@ -1053,8 +1053,8 @@
     "marks": 3,
     "prompt": "Explain why humans have a double circulatory system. (3)",
     "hints": [
-     "Two circuits.",
-     "Pressure."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: two circuits; pressure."
     ],
     "solution": "One circuit to the lungs, one to the rest of the body [B1]\nBlood returns to the heart after the lungs to be pumped again [B1]\nSo blood reaches body tissues at high pressure [B1]",
     "year": "Specification-aligned practice",
@@ -1068,8 +1068,8 @@
     "marks": 3,
     "prompt": "Explain how the natural resting heart rate is controlled and what an artificial pacemaker does. (3)",
     "hints": [
-     "Right atrium.",
-     "Electrical impulses."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: right atrium; electrical impulses."
     ],
     "solution": "A group of cells in the right atrium act as a pacemaker [B1]\nThey send electrical impulses to make the heart contract [B1]\nAn artificial pacemaker corrects an irregular heart rate [B1]",
     "year": "Specification-aligned practice",
@@ -1083,8 +1083,8 @@
     "marks": 2,
     "prompt": "A heart beats 72 times per minute. Calculate the number of beats in one hour. (2)",
     "hints": [
-     "× 60.",
-     "Beats."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: × 60; beats."
     ],
     "solution": "72 × 60 [B1]\n= 4320 beats [B1]",
     "year": "Specification-aligned practice",
@@ -1098,8 +1098,8 @@
     "marks": 4,
     "prompt": "Compare the structure of arteries and veins and link each to its function. (4)",
     "hints": [
-     "Pressure.",
-     "Valves."
+     "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+     "Key ideas to use: pressure; valves."
     ],
     "solution": "Arteries have thick muscular, elastic walls [B1]\nTo withstand high pressure from the heart [B1]\nVeins have thin walls and a large lumen [B1]\nAnd valves to stop backflow at low pressure [B1]",
     "year": "Specification-aligned practice",
@@ -1128,8 +1128,8 @@
     "marks": 3,
     "prompt": "Evaluate the use of statins to treat coronary heart disease. (3)",
     "hints": [
-     "Cholesterol.",
-     "Side effects."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: cholesterol; side effects."
     ],
     "solution": "Statins reduce blood cholesterol, slowing fatty deposits in arteries [B1]\nLong-term, must be taken regularly [B1]\nPossible side effects, e.g. liver damage [B1]",
     "year": "Specification-aligned practice",
@@ -1143,8 +1143,8 @@
     "marks": 2,
     "prompt": "Explain why a faulty heart valve can cause problems. (2)",
     "hints": [
-     "Leaking.",
-     "Circulation."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: leaking; circulation."
     ],
     "solution": "Valve may not open fully or may leak [B1]\nBlood flows backwards, so circulation is less efficient [B1]",
     "year": "Specification-aligned practice",
@@ -1158,8 +1158,8 @@
     "marks": 3,
     "prompt": "Explain why a person's lifestyle can increase their risk of non-communicable diseases. Give two examples. (3)",
     "hints": [
-     "Risk factors.",
-     "Diet, smoking, alcohol."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: risk factors; diet, smoking, alcohol."
     ],
     "solution": "Risk factors increase the chance of disease [B1]\nSmoking increases risk of lung cancer / CVD [B1]\nPoor diet / obesity increases risk of type 2 diabetes [B1]",
     "year": "Specification-aligned practice",
@@ -1173,8 +1173,8 @@
     "marks": 3,
     "prompt": "Explain the difference between benign and malignant tumours. (3)",
     "hints": [
-     "Spread.",
-     "Secondary tumours."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: spread; secondary tumours."
     ],
     "solution": "Tumours result from uncontrolled cell division [B1]\nBenign tumours stay in one place and don't invade tissues [B1]\nMalignant tumours invade tissues and spread in the blood to form secondary tumours [B1]",
     "year": "Specification-aligned practice",
@@ -1188,8 +1188,8 @@
     "marks": 4,
     "prompt": "Explain how water moves from the roots to the leaves of a plant. (4)",
     "hints": [
-     "Transpiration stream.",
-     "Evaporation."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: transpiration stream; evaporation."
     ],
     "solution": "Water enters root hair cells by osmosis [B1]\nMoves up xylem vessels [B1]\nEvaporates from leaf cells and diffuses out through stomata [B1]\nPulling more water up – the transpiration stream [B1]",
     "year": "Specification-aligned practice",
@@ -1203,8 +1203,8 @@
     "marks": 4,
     "prompt": "Explain how each factor affects the rate of transpiration: temperature, humidity, wind, light intensity. (4)",
     "hints": [
-     "Evaporation and diffusion.",
-     "Stomata."
+     "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+     "Key ideas to use: evaporation and diffusion; stomata."
     ],
     "solution": "Higher temperature increases evaporation and diffusion [B1]\nHigher humidity decreases the gradient, so rate falls [B1]\nWind removes water vapour, increasing rate [B1]\nBrighter light opens more stomata, increasing rate [B1]",
     "year": "Specification-aligned practice",
@@ -1222,8 +1222,8 @@
     "marks": 3,
     "prompt": "A plant took up 4.5 cm³ of water in 15 minutes. Calculate the rate in cm³ per hour. (3)",
     "hints": [
-     "Per minute first.",
-     "× 60."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: per minute first; × 60."
     ],
     "solution": "4.5 ÷ 15 = 0.30 cm³/min [B1]\n× 60 [B1]\n= 18 cm³/hour [B1]",
     "year": "Specification-aligned practice",
@@ -1256,8 +1256,8 @@
     "marks": 3,
     "prompt": "Explain why the pH in the small intestine is higher than in the stomach. (3)",
     "hints": [
-     "Bile.",
-     "Neutralise."
+     "Large insoluble molecules must be broken into small soluble ones before they can be absorbed. Match the enzyme to its substrate and product.",
+     "Key ideas to use: bile; neutralise."
     ],
     "solution": "Bile is alkaline [B1]\nNeutralises stomach acid [B1]\nProvides the optimum pH for enzymes in the small intestine [B1]",
     "year": "Specification-aligned practice",
@@ -1271,8 +1271,8 @@
     "marks": 3,
     "prompt": "An enzyme's activity is 4 units at 20 °C, 12 at 40 °C and 1 at 60 °C. Describe and explain the trend. (3)",
     "hints": [
-     "Rises then falls.",
-     "Denatured."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: rises then falls; denatured."
     ],
     "solution": "Activity rises to an optimum around 40 °C [B1]\nFaster collisions as temperature increases [B1]\nAt 60 °C the enzyme is denatured [B1]",
     "year": "Specification-aligned practice",
@@ -1286,8 +1286,8 @@
     "marks": 2,
     "prompt": "Explain why protease is added to some biological washing powders. (2)",
     "hints": [
-     "Stains.",
-     "Proteins."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: stains; proteins."
     ],
     "solution": "Breaks down protein stains [B1]\nInto soluble amino acids that wash away [B1]",
     "year": "Specification-aligned practice",
@@ -1301,8 +1301,8 @@
     "marks": 3,
     "prompt": "Explain why a hole between the left and right ventricles reduces oxygen delivery to the body. (3)",
     "hints": [
-     "Mixing.",
-     "Less oxygenated."
+     "Follow the blood: body → right side → lungs → left side → body. The left ventricle has the thickest wall because it pumps blood all round the body.",
+     "Key ideas to use: mixing; less oxygenated."
     ],
     "solution": "Oxygenated and deoxygenated blood mix [B1]\nBlood pumped to the body carries less oxygen [B1]\nLess oxygen reaches respiring cells [B1]",
     "year": "Specification-aligned practice",
@@ -1320,8 +1320,8 @@
     "marks": 3,
     "prompt": "Blood is pumped at 5.0 dm³/min. The heart beats 70 times per minute. Calculate the volume of blood per beat in cm³. (3)",
     "hints": [
-     "÷ beats.",
-     "dm³ to cm³."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: ÷ beats; dm³ to cm³."
     ],
     "solution": "5.0 ÷ 70 = 0.0714 dm³ [B1]\n× 1000 [B1]\n= 71 cm³ [B1]",
     "year": "Specification-aligned practice",
@@ -1335,8 +1335,8 @@
     "marks": 2,
     "prompt": "Explain why arteries have elastic fibres. (2)",
     "hints": [
-     "Stretch.",
-     "Recoil."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: stretch; recoil."
     ],
     "solution": "Stretch as blood surges through [B1]\nRecoil to keep blood flowing smoothly [B1]",
     "year": "Specification-aligned practice",
@@ -1350,8 +1350,8 @@
     "marks": 3,
     "prompt": "Explain why an artificial heart might be used. (3)",
     "hints": [
-     "Temporary.",
-     "Donor."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: temporary; donor."
     ],
     "solution": "Keeps a patient alive while waiting for a transplant [B1]\nOr lets the heart rest to recover [B1]\nNo rejection, but risk of blood clots [B1]",
     "year": "Specification-aligned practice",
@@ -1365,8 +1365,8 @@
     "marks": 3,
     "prompt": "Explain how the tissues in a leaf work together for photosynthesis. (3)",
     "hints": [
-     "Epidermis, palisade.",
-     "Xylem, phloem."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: epidermis, palisade; xylem, phloem."
     ],
     "solution": "Palisade mesophyll cells carry out most photosynthesis [B1]\nSpongy mesophyll has air spaces for gas diffusion [B1]\nXylem brings water; phloem removes sugars [B1]",
     "year": "Specification-aligned practice",
@@ -1380,8 +1380,8 @@
     "marks": 3,
     "prompt": "Explain how a potometer can be used to measure the rate of transpiration. (3)",
     "hints": [
-     "Air bubble.",
-     "Distance moved."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: air bubble; distance moved."
     ],
     "solution": "A bubble is introduced into the capillary tube [B1]\nMeasure how far it moves in a set time [B1]\nDistance per time shows the rate of water uptake [B1]",
     "year": "Specification-aligned practice",
@@ -1395,8 +1395,8 @@
     "marks": 2,
     "prompt": "Explain why potometers measure water uptake, not exactly transpiration. (2)",
     "hints": [
-     "Photosynthesis.",
-     "Water used."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: photosynthesis; water used."
     ],
     "solution": "Some water is used for photosynthesis / to keep cells turgid [B1]\nSo not all uptake is lost by transpiration [B1]",
     "year": "Specification-aligned practice",
@@ -1410,8 +1410,8 @@
     "marks": 3,
     "prompt": "Explain how diseases can interact, using HIV and tuberculosis as an example. (3)",
     "hints": [
-     "Immune system.",
-     "Infections."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: immune system; infections."
     ],
     "solution": "HIV weakens the immune system [B1]\nThe person is more likely to catch other diseases [B1]\ne.g. tuberculosis [B1]",
     "year": "Specification-aligned practice",
@@ -1470,8 +1470,8 @@
     "marks": 2,
     "prompt": "Give two differences between the transpiration stream and translocation. (2)",
     "hints": [
-     "Tissue.",
-     "Substance."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: tissue; substance."
     ],
     "solution": "Transpiration in xylem, translocation in phloem [B1]\nTranspiration moves water up only; translocation moves sugars up and down [B1]",
     "year": "June 2022",
@@ -1500,8 +1500,8 @@
     "marks": 4,
     "prompt": "Describe how to test food for protein, including a safety precaution. (4)",
     "hints": [
-     "Biuret.",
-     "Colour."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: biuret; colour."
     ],
     "solution": "Add Biuret reagent to a food solution [B1]\nPurple colour means protein present [B1]\nBlue means no protein [B1]\nWear eye protection [B1]",
     "year": "June 2018",
@@ -1515,8 +1515,8 @@
     "marks": 2,
     "prompt": "Give two advantages of a stent over a coronary artery bypass graft. (2)",
     "hints": [
-     "Surgery.",
-     "Recovery."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: surgery; recovery."
     ],
     "solution": "Less invasive / no general anaesthetic [B1]\nFaster recovery [B1]",
     "year": "June 2018",
@@ -1530,8 +1530,8 @@
     "marks": 2,
     "prompt": "Give two advantages of a coronary artery bypass graft over a stent. (2)",
     "hints": [
-     "Durability.",
-     "Multiple blockages."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: durability; multiple blockages."
     ],
     "solution": "Longer lasting [B1]\nCan treat several blocked arteries / higher success rate [B1]",
     "year": "June 2018",
@@ -1590,8 +1590,8 @@
     "marks": 2,
     "prompt": "Explain why a blocked coronary artery could cause heart cells to die. (2)",
     "hints": [
-     "Oxygen.",
-     "Respiration."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: oxygen; respiration."
     ],
     "solution": "Less oxygen reaches heart cells [B1]\nCells can't respire aerobically [B1]",
     "year": "June 2021",
@@ -1635,8 +1635,8 @@
     "marks": 2,
     "prompt": "Explain why the upper epidermis of a leaf is transparent. (2)",
     "hints": [
-     "Light.",
-     "Palisade."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: light; palisade."
     ],
     "solution": "Lets light through [B1]\nTo reach the palisade cells for photosynthesis [B1]",
     "year": "June 2024",
@@ -1650,8 +1650,8 @@
     "marks": 2,
     "prompt": "Arteries are 10 000 µm wide and carry blood at high pressure. Explain why they have thick walls. (2)",
     "hints": [
-     "Pressure.",
-     "Withstand."
+     "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+     "Key ideas to use: pressure; withstand."
     ],
     "solution": "Blood is at high pressure [B1]\nThick muscular and elastic walls withstand it [B1]",
     "year": "June 2025",
@@ -1665,8 +1665,8 @@
     "marks": 1,
     "prompt": "Why is coronary heart disease non-communicable? (1)",
     "hints": [
-     "Pathogen.",
-     "Spread."
+     "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+     "Key ideas to use: pathogen; spread."
     ],
     "solution": "It is not caused by a pathogen, so can't spread between people [B1]",
     "year": "June 2025",
@@ -1695,8 +1695,8 @@
     "marks": 2,
     "prompt": "Explain why enzyme X works best in the stomach. (2)",
     "hints": [
-     "pH.",
-     "Acid."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: pH; acid."
     ],
     "solution": "Optimum pH is low / acidic [B1]\nStomach contains hydrochloric acid [B1]",
     "year": "June 2023",
@@ -1806,8 +1806,8 @@
     "marks": 2,
     "prompt": "Explain how viruses make us ill. (2)",
     "hints": [
-     "Inside cells.",
-     "Damage."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: inside cells; damage."
     ],
     "solution": "Viruses live and reproduce inside cells [B1]\nCausing cell damage [B1]",
     "year": "Specification-aligned practice",
@@ -1836,8 +1836,8 @@
     "marks": 3,
     "prompt": "Describe the symptoms of tobacco mosaic virus and explain how it affects plant growth. (3)",
     "hints": [
-     "Leaf pattern.",
-     "Chlorophyll."
+     "Viruses can only reproduce inside living cells, and burst or damage them as they leave. That is also why antibiotics don't work on them.",
+     "Key ideas to use: leaf pattern; chlorophyll."
     ],
     "solution": "Mosaic pattern of discolouration on leaves [B1]\nLess chlorophyll in affected areas [B1]\nLess photosynthesis, so reduced growth [B1]",
     "year": "Specification-aligned practice",
@@ -1851,8 +1851,8 @@
     "marks": 3,
     "prompt": "Describe how salmonella food poisoning is spread and controlled in the UK. (3)",
     "hints": [
-     "Food.",
-     "Vaccination."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: food; vaccination."
     ],
     "solution": "Spread by bacteria in undercooked food or food prepared in unhygienic conditions [B1]\nCauses fever, cramps, vomiting and diarrhoea [B1]\nPoultry are vaccinated against salmonella [B1]",
     "year": "Specification-aligned practice",
@@ -1866,8 +1866,8 @@
     "marks": 3,
     "prompt": "Explain how gonorrhoea is spread and why it is harder to treat now. (3)",
     "hints": [
-     "Sexual contact.",
-     "Resistance."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: sexual contact; resistance."
     ],
     "solution": "Spread by sexual contact [B1]\nWas treated with penicillin [B1]\nMany strains are now resistant; condoms help prevent spread [B1]",
     "year": "Specification-aligned practice",
@@ -1881,8 +1881,8 @@
     "marks": 3,
     "prompt": "Explain how malaria is spread and give two ways to reduce its spread. (3)",
     "hints": [
-     "Vector.",
-     "Breeding."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: vector; breeding."
     ],
     "solution": "Spread by mosquitoes (a vector) [B1]\nPrevent mosquitoes breeding (drain stagnant water) [B1]\nUse mosquito nets [B1]",
     "year": "Specification-aligned practice",
@@ -1896,8 +1896,8 @@
     "marks": 3,
     "prompt": "Describe rose black spot and how it is treated. (3)",
     "hints": [
-     "Leaves.",
-     "Spores."
+     "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+     "Key ideas to use: leaves; spores."
     ],
     "solution": "Black spots on leaves, which turn yellow and drop early [B1]\nSpread by spores in water or wind [B1]\nTreated with fungicides and removing affected leaves [B1]",
     "year": "Specification-aligned practice",
@@ -1911,8 +1911,8 @@
     "marks": 4,
     "prompt": "Describe three ways white blood cells defend the body against pathogens. (4)",
     "hints": [
-     "Engulf.",
-     "Antibodies, antitoxins."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: engulf; antibodies, antitoxins."
     ],
     "solution": "Phagocytosis – engulfing pathogens [B1]\nProducing antibodies [B1]\nWhich bind to specific antigens [B1]\nProducing antitoxins that neutralise toxins [B1]",
     "year": "Specification-aligned practice",
@@ -1926,8 +1926,8 @@
     "marks": 4,
     "prompt": "Explain why a vaccinated person doesn't usually become ill when infected with the pathogen. (4)",
     "hints": [
-     "Memory cells.",
-     "Speed."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: memory cells; speed."
     ],
     "solution": "Vaccine contains dead or inactive pathogen [B1]\nWhite blood cells make antibodies and memory cells form [B1]\nOn infection, antibodies are made rapidly [B1]\nPathogen destroyed before symptoms develop [B1]",
     "year": "Specification-aligned practice",
@@ -1941,8 +1941,8 @@
     "marks": 3,
     "prompt": "Explain how antibiotic-resistant bacteria develop. (3)",
     "hints": [
-     "Mutation.",
-     "Selection."
+     "Tell the story in order: variation from mutation, a selection pressure, the best adapted survive and breed, and they pass on the helpful alleles.",
+     "Key ideas to use: mutation; selection."
     ],
     "solution": "A random mutation makes a bacterium resistant [B1]\nAntibiotic kills non-resistant bacteria [B1]\nResistant bacteria survive and reproduce, so the strain spreads [B1]",
     "year": "Specification-aligned practice",
@@ -1956,8 +1956,8 @@
     "marks": 2,
     "prompt": "Explain why painkillers don't cure a disease. (2)",
     "hints": [
-     "Symptoms.",
-     "Pathogens."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: symptoms; pathogens."
     ],
     "solution": "Painkillers only relieve symptoms [B1]\nThey don't kill pathogens [B1]",
     "year": "Specification-aligned practice",
@@ -1971,8 +1971,8 @@
     "marks": 4,
     "prompt": "Describe the stages of testing a new drug before it can be used. (4)",
     "hints": [
-     "Preclinical.",
-     "Trials."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: preclinical; trials."
     ],
     "solution": "Preclinical testing on cells, tissues and live animals [B1]\nTesting for toxicity, efficacy and dose [B1]\nClinical trials on healthy volunteers at low doses [B1]\nThen patients, often in double-blind trials with placebos [B1]",
     "year": "Specification-aligned practice",
@@ -1986,8 +1986,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by a double-blind trial and why one is used. (3)",
     "hints": [
-     "Who knows.",
-     "Bias."
+     "New drugs are tested for toxicity, efficacy and dose: first on cells and animals, then healthy volunteers, then patients. A placebo and double-blind design remove bias.",
+     "Key ideas to use: who knows; bias."
     ],
     "solution": "Neither patients nor doctors know who gets the drug or placebo [B1]\nAvoids bias in results [B1]\nSo any effect is due to the drug [B1]",
     "year": "Specification-aligned practice",
@@ -2001,8 +2001,8 @@
     "marks": 2,
     "prompt": "Name the plant sources of aspirin and digitalis. (2)",
     "hints": [
-     "Willow.",
-     "Foxglove."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: willow; foxglove."
     ],
     "solution": "Aspirin – willow [B1]\nDigitalis – foxglove [B1]",
     "year": "Specification-aligned practice",
@@ -2016,8 +2016,8 @@
     "marks": 3,
     "prompt": "Describe three physical defences plants have against pathogens. (3)",
     "hints": [
-     "Barriers.",
-     "Leaves."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: barriers; leaves."
     ],
     "solution": "Cellulose cell walls [B1]\nTough waxy cuticle on leaves [B1]\nLayers of dead cells (bark) that fall off [B1]",
     "year": "Specification-aligned practice",
@@ -2031,8 +2031,8 @@
     "marks": 2,
     "prompt": "Give two chemical and two mechanical plant defences. (2)",
     "hints": [
-     "Chemical.",
-     "Mechanical."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: chemical; mechanical."
     ],
     "solution": "Chemical: antibacterial chemicals, poisons [B1]\nMechanical: thorns and hairs, drooping leaves / mimicry [B1]",
     "year": "Specification-aligned practice",
@@ -2046,8 +2046,8 @@
     "marks": 3,
     "prompt": "Explain how nitrate and magnesium deficiency affect plant growth. (3)",
     "hints": [
-     "Proteins.",
-     "Chlorophyll."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: proteins; chlorophyll."
     ],
     "solution": "Nitrates are needed for protein synthesis, so deficiency causes stunted growth [B1]\nMagnesium is needed for chlorophyll [B1]\nDeficiency causes chlorosis (yellow leaves) [B1]",
     "year": "Specification-aligned practice",
@@ -2061,8 +2061,8 @@
     "marks": 3,
     "prompt": "Compare the size and reproduction of bacteria and viruses. (3)",
     "hints": [
-     "Size.",
-     "Inside cells."
+     "Viruses can only reproduce inside living cells, and burst or damage them as they leave. That is also why antibiotics don't work on them.",
+     "Key ideas to use: size; inside cells."
     ],
     "solution": "Viruses are much smaller than bacteria [B1]\nBacteria reproduce by division [B1]\nViruses only reproduce inside host cells [B1]",
     "year": "Specification-aligned practice",
@@ -2076,8 +2076,8 @@
     "marks": 3,
     "prompt": "Explain why a new flu vaccine is needed each year. (3)",
     "hints": [
-     "Mutation.",
-     "Antigens."
+     "Viruses can only reproduce inside living cells, and burst or damage them as they leave. That is also why antibiotics don't work on them.",
+     "Key ideas to use: mutation; antigens."
     ],
     "solution": "Flu virus mutates rapidly [B1]\nIts antigens change [B1]\nExisting memory cells don't recognise the new strain [B1]",
     "year": "Specification-aligned practice",
@@ -2091,8 +2091,8 @@
     "marks": 3,
     "prompt": "Explain why it's difficult to develop drugs that kill viruses. (3)",
     "hints": [
-     "Inside cells.",
-     "Damage."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: inside cells; damage."
     ],
     "solution": "Viruses live inside cells [B1]\nDrugs that kill viruses may damage body cells [B1]\nAntibiotics don't affect viruses [B1]",
     "year": "Specification-aligned practice",
@@ -2106,8 +2106,8 @@
     "marks": 3,
     "prompt": "Explain why a drug might pass animal tests but fail in human trials. (3)",
     "hints": [
-     "Different.",
-     "Side effects."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: different; side effects."
     ],
     "solution": "Animals' bodies work differently from humans' [B1]\nSide effects may only appear in humans [B1]\nOr the dose/effect may differ [B1]",
     "year": "Specification-aligned practice",
@@ -2121,8 +2121,8 @@
     "marks": 3,
     "prompt": "Explain why aphids can damage crop plants. (3)",
     "hints": [
-     "Phloem.",
-     "Vectors."
+     "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+     "Key ideas to use: phloem; vectors."
     ],
     "solution": "Aphids feed on sap from phloem [B1]\nTake sugars needed for growth [B1]\nCan spread viruses between plants [B1]",
     "year": "Specification-aligned practice",
@@ -2136,8 +2136,8 @@
     "marks": 2,
     "prompt": "Explain why a fever can help fight infection. (2)",
     "hints": [
-     "Pathogens.",
-     "Immune."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: pathogens; immune."
     ],
     "solution": "Higher temperature can slow pathogen growth [B1]\nSpeeds up some immune responses [B1]",
     "year": "Specification-aligned practice",
@@ -2151,8 +2151,8 @@
     "marks": 2,
     "prompt": "Explain why there is no cure for HIV. (2)",
     "hints": [
-     "Inside cells.",
-     "Drugs."
+     "Viruses can only reproduce inside living cells, and burst or damage them as they leave. That is also why antibiotics don't work on them.",
+     "Key ideas to use: inside cells; drugs."
     ],
     "solution": "Virus hides inside the host's cells [B1]\nAntiretroviral drugs slow it but don't remove it [B1]",
     "year": "Specification-aligned practice",
@@ -2196,8 +2196,8 @@
     "marks": 2,
     "prompt": "Describe two aseptic techniques used when culturing bacteria. (2)",
     "hints": [
-     "Sterilise.",
-     "Lid."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: sterilise; lid."
     ],
     "solution": "Pass the inoculating loop through a flame [B1]\nLift the Petri dish lid only slightly / tape the lid [B1]",
     "year": "June 2021",
@@ -2256,8 +2256,8 @@
     "marks": 2,
     "prompt": "Give two ways a gardener could identify a plant disease. (2)",
     "hints": [
-     "Reference.",
-     "Lab."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: reference; lab."
     ],
     "solution": "Use a gardening manual / website [B1]\nSend samples to a lab / testing kit with monoclonal antibodies [B1]",
     "year": "June 2025",
@@ -2271,8 +2271,8 @@
     "marks": 2,
     "prompt": "Explain how aphids removing sugar from phloem causes stunted growth. (2)",
     "hints": [
-     "Respiration.",
-     "Building."
+     "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+     "Key ideas to use: respiration; building."
     ],
     "solution": "Less sugar for respiration / energy [B1]\nLess glucose to build new cells / proteins [B1]",
     "year": "June 2018",
@@ -2331,8 +2331,8 @@
     "marks": 1,
     "prompt": "How do honey fungus spores travel between plants? (1)",
     "hints": [
-     "Air.",
-     "Spores."
+     "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+     "Key ideas to use: air; spores."
     ],
     "solution": "Carried by the wind / water [B1]",
     "year": "June 2020",
@@ -2361,8 +2361,8 @@
     "marks": 2,
     "prompt": "New HIV cases were 2642 in 2010, 2767 in 2014 and 1530 in 2018. Describe the change. (2)",
     "hints": [
-     "Up then down.",
-     "Values."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: up then down; values."
     ],
     "solution": "Rose slightly from 2010 to 2014 [B1]\nThen fell to 1530 by 2018 [B1]",
     "year": "June 2022",
@@ -2525,8 +2525,8 @@
     "marks": 4,
     "prompt": "Describe four ways plants use the glucose produced in photosynthesis. (4)",
     "hints": [
-     "Respiration.",
-     "Storage, structure."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: respiration; storage, structure."
     ],
     "solution": "Respiration [B1]\nConverted to starch for storage [B1]\nConverted to cellulose for cell walls [B1]\nCombined with nitrate ions to make amino acids / proteins (or stored as fats/oils) [B1]",
     "year": "Specification-aligned practice",
@@ -2540,8 +2540,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by a limiting factor, using light intensity as an example. (3)",
     "hints": [
-     "Rate.",
-     "Flattening graph."
+     "Look at which factor stops the rate rising. If more of one factor no longer helps, something else, such as light, carbon dioxide or temperature, is limiting.",
+     "Key ideas to use: rate; flattening graph."
     ],
     "solution": "A factor in short supply that restricts the rate [B1]\nAt low light, increasing light increases rate [B1]\nEventually another factor (CO₂ / temperature) limits, so the graph levels off [B1]",
     "year": "Specification-aligned practice",
@@ -2559,8 +2559,8 @@
     "marks": 3,
     "prompt": "Explain why a beaker of water is placed between the lamp and the pondweed. (3)",
     "hints": [
-     "Heat.",
-     "Control."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: heat; control."
     ],
     "solution": "Lamp gives off heat [B1]\nTemperature affects the rate of photosynthesis [B1]\nWater absorbs heat, keeping temperature constant [B1]",
     "year": "Specification-aligned practice",
@@ -2619,8 +2619,8 @@
     "marks": 4,
     "prompt": "Explain how the body responds to exercise. (4)",
     "hints": [
-     "Heart and breathing.",
-     "Why."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: heart and breathing; why."
     ],
     "solution": "Heart rate increases [B1]\nBreathing rate and depth increase [B1]\nMore oxygenated blood is delivered to muscles [B1]\nAnd more CO₂ removed [B1]",
     "year": "Specification-aligned practice",
@@ -2634,8 +2634,8 @@
     "marks": 3,
     "prompt": "A student's heart rate rises from 70 to 154 beats/min during exercise. Calculate the percentage increase. (3)",
     "hints": [
-     "Increase ÷ original.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: increase ÷ original; × 100."
     ],
     "solution": "Increase = 84 [B1]\n84 ÷ 70 × 100 [B1]\n= 120% [B1]",
     "year": "Specification-aligned practice",
@@ -2664,8 +2664,8 @@
     "marks": 2,
     "prompt": "Explain why photosynthesis is described as endothermic. (2)",
     "hints": [
-     "Energy in.",
-     "Light."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: energy in; light."
     ],
     "solution": "Energy is transferred from the environment to the chloroplasts [B1]\nBy light [B1]",
     "year": "Specification-aligned practice",
@@ -2679,8 +2679,8 @@
     "marks": 3,
     "prompt": "A muscle produced 12 mmol of lactic acid in 4 minutes of sprinting. Calculate the rate in mmol per second. (3)",
     "hints": [
-     "Seconds.",
-     "÷."
+     "Without oxygen, glucose isn't fully broken down, so much less energy is released. Muscles make lactic acid; plants and yeast make ethanol and carbon dioxide.",
+     "Key ideas to use: seconds; ÷."
     ],
     "solution": "4 min = 240 s [B1]\n12 ÷ 240 [B1]\n= 0.05 mmol/s [B1]",
     "year": "Specification-aligned practice",
@@ -2694,8 +2694,8 @@
     "marks": 2,
     "prompt": "Describe how you could show that germinating seeds release heat. (2)",
     "hints": [
-     "Flasks.",
-     "Control."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: flasks; control."
     ],
     "solution": "Put germinating seeds in a vacuum flask with a thermometer [B1]\nCompare with boiled (dead) seeds as a control [B1]",
     "year": "Specification-aligned practice",
@@ -2709,8 +2709,8 @@
     "marks": 3,
     "prompt": "Explain why plants need nitrate ions from the soil. (3)",
     "hints": [
-     "Amino acids.",
-     "Proteins."
+     "Moving a substance from low to high concentration needs energy from respiration and carrier proteins. That is why cells that do this have many mitochondria.",
+     "Key ideas to use: amino acids; proteins."
     ],
     "solution": "Nitrate ions combine with glucose [B1]\nTo make amino acids [B1]\nWhich form proteins for growth [B1]",
     "year": "Specification-aligned practice",
@@ -2724,8 +2724,8 @@
     "marks": 2,
     "prompt": "Explain why the rate of photosynthesis falls above about 45 °C. (2)",
     "hints": [
-     "Enzymes.",
-     "Denatured."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: enzymes; denatured."
     ],
     "solution": "Photosynthesis is controlled by enzymes [B1]\nWhich are denatured at high temperature [B1]",
     "year": "Specification-aligned practice",
@@ -2739,8 +2739,8 @@
     "marks": 2,
     "prompt": "Compare the energy released by aerobic and anaerobic respiration. (2)",
     "hints": [
-     "Complete oxidation.",
-     "Less energy."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: complete oxidation; less energy."
     ],
     "solution": "Aerobic releases much more energy per glucose [B1]\nAnaerobic is incomplete oxidation of glucose [B1]",
     "year": "Specification-aligned practice",
@@ -2754,8 +2754,8 @@
     "marks": 3,
     "prompt": "A student counts 30 bubbles per minute at 10 cm and 8 per minute at 20 cm. Explain the results. (3)",
     "hints": [
-     "Light intensity.",
-     "Distance."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: light intensity; distance."
     ],
     "solution": "Closer lamp gives higher light intensity [B1]\nMore light energy for photosynthesis [B1]\nSo more oxygen produced per minute [B1]",
     "year": "Specification-aligned practice",
@@ -2769,8 +2769,8 @@
     "marks": 3,
     "prompt": "Explain why plants in a greenhouse might be lit with blue and red light rather than green. (3)",
     "hints": [
-     "Absorbed.",
-     "Reflected."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: absorbed; reflected."
     ],
     "solution": "Chlorophyll absorbs mainly red and blue light [B1]\nGreen light is reflected [B1]\nSo red and blue give more photosynthesis [B1]",
     "year": "Specification-aligned practice",
@@ -2784,8 +2784,8 @@
     "marks": 3,
     "prompt": "Explain why adding CO₂ to a greenhouse at night doesn't increase growth. (3)",
     "hints": [
-     "Light.",
-     "Limiting."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: light; limiting."
     ],
     "solution": "No light at night [B1]\nNo photosynthesis can occur [B1]\nSo light is the limiting factor, not CO₂ [B1]",
     "year": "Specification-aligned practice",
@@ -2799,8 +2799,8 @@
     "marks": 3,
     "prompt": "Explain why sprinters build up an oxygen debt but marathon runners usually don't. (3)",
     "hints": [
-     "Intensity.",
-     "Anaerobic."
+     "Without oxygen, glucose isn't fully broken down, so much less energy is released. Muscles make lactic acid; plants and yeast make ethanol and carbon dioxide.",
+     "Key ideas to use: intensity; anaerobic."
     ],
     "solution": "Sprinting needs energy faster than aerobic respiration can supply [B1]\nSo muscles respire anaerobically, producing lactic acid [B1]\nMarathon runners run more slowly, mostly aerobically [B1]",
     "year": "Specification-aligned practice",
@@ -2814,8 +2814,8 @@
     "marks": 3,
     "prompt": "A student's heart rate is 65 at rest and returns to 65, 6 minutes after exercise. A fitter student recovers in 3 minutes. Explain the difference. (3)",
     "hints": [
-     "Recovery time.",
-     "Fitness."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: recovery time; fitness."
     ],
     "solution": "Fitter student's heart pumps more blood per beat [B1]\nLactic acid is removed more quickly [B1]\nOxygen debt is repaid sooner [B1]",
     "year": "Specification-aligned practice",
@@ -2829,8 +2829,8 @@
     "marks": 2,
     "prompt": "Calculate the percentage of oxygen in exhaled air if 100 cm³ contains 16 cm³ of oxygen. (2)",
     "hints": [
-     "÷.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: ÷; × 100."
     ],
     "solution": "16 ÷ 100 × 100 [B1]\n= 16% [B1]",
     "year": "Specification-aligned practice",
@@ -2844,8 +2844,8 @@
     "marks": 3,
     "prompt": "Explain why protein synthesis requires energy. (3)",
     "hints": [
-     "Bonds.",
-     "Respiration."
+     "Follow the information: DNA is copied to mRNA in the nucleus, and ribosomes read mRNA three bases at a time while tRNA brings the matching amino acids.",
+     "Key ideas to use: bonds; respiration."
     ],
     "solution": "Amino acids are joined by chemical bonds [B1]\nBuilding large molecules needs energy [B1]\nSupplied by respiration [B1]",
     "year": "Specification-aligned practice",
@@ -2859,8 +2859,8 @@
     "marks": 3,
     "prompt": "Explain why sodium hydrogencarbonate is added to the water in the pondweed experiment. (3)",
     "hints": [
-     "CO₂ source.",
-     "Limiting."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: CO₂ source; limiting."
     ],
     "solution": "Releases carbon dioxide [B1]\nSo CO₂ isn't limiting [B1]\nOnly light intensity affects the rate [B1]",
     "year": "Specification-aligned practice",
@@ -2874,8 +2874,8 @@
     "marks": 2,
     "prompt": "Explain why the amount of starch in a leaf is highest at the end of a sunny day. (2)",
     "hints": [
-     "Photosynthesis.",
-     "Stored."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: photosynthesis; stored."
     ],
     "solution": "Photosynthesis all day produced glucose [B1]\nExcess stored as starch [B1]",
     "year": "Specification-aligned practice",
@@ -2889,8 +2889,8 @@
     "marks": 2,
     "prompt": "Oxygen produced at 20 °C was 18.5, 19.3 and 19.5 cm³/hour. Calculate the mean. (2)",
     "hints": [
-     "Add.",
-     "÷ 3."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: add; ÷ 3."
     ],
     "solution": "57.3 ÷ 3 [M1]\n= 19.1 cm³/hour [A1]",
     "year": "June 2020",
@@ -2904,8 +2904,8 @@
     "marks": 1,
     "prompt": "Define a limiting factor. (1)",
     "hints": [
-     "Short supply.",
-     "Rate."
+     "Look at which factor stops the rate rising. If more of one factor no longer helps, something else, such as light, carbon dioxide or temperature, is limiting.",
+     "Key ideas to use: short supply; rate."
     ],
     "solution": "The factor in shortest supply that limits the rate [B1]",
     "year": "June 2024",
@@ -2919,8 +2919,8 @@
     "marks": 2,
     "prompt": "Give two uses of glucose in a plant. (2)",
     "hints": [
-     "Respiration.",
-     "Storage."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: respiration; storage."
     ],
     "solution": "Respiration [B1]\nMaking starch / cellulose / amino acids [B1]",
     "year": "June 2020",
@@ -2949,8 +2949,8 @@
     "marks": 2,
     "prompt": "Explain why water temperature must be kept the same in a light-colour photosynthesis experiment. (2)",
     "hints": [
-     "Control.",
-     "Enzymes."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: control; enzymes."
     ],
     "solution": "Temperature affects the rate of photosynthesis [B1]\nSo only light colour affects the results [B1]",
     "year": "June 2023",
@@ -2964,8 +2964,8 @@
     "marks": 2,
     "prompt": "Explain how oxygen is used in cells. (2)",
     "hints": [
-     "Aerobic.",
-     "Energy."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: aerobic; energy."
     ],
     "solution": "For aerobic respiration [B1]\nTo release energy from glucose [B1]",
     "year": "June 2023",
@@ -2979,8 +2979,8 @@
     "marks": 3,
     "prompt": "Pondweed released 10 bubbles in 33 s at 50 °C. Calculate the rate to 1 d.p. (3)",
     "hints": [
-     "Bubbles ÷ time.",
-     "Round."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: bubbles ÷ time; round."
     ],
     "solution": "10 ÷ 33 [M1]\n= 0.303 [A1]\n= 0.3 bubbles per second [A1]",
     "year": "June 2025",
@@ -3090,8 +3090,8 @@
     "marks": 3,
     "prompt": "Explain what homeostasis is and why it is important. (3)",
     "hints": [
-     "Internal conditions.",
-     "Enzymes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: internal conditions; enzymes."
     ],
     "solution": "Regulating internal conditions [B1]\nTo maintain optimum conditions for cells / enzymes [B1]\nIn response to internal and external changes [B1]",
     "year": "Specification-aligned practice",
@@ -3120,8 +3120,8 @@
     "marks": 4,
     "prompt": "Describe the pathway of a reflex arc. (4)",
     "hints": [
-     "Receptor to effector.",
-     "Neurones."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: receptor to effector; neurones."
     ],
     "solution": "Stimulus detected by receptor [B1]\nSensory neurone carries impulse to the spinal cord [B1]\nRelay neurone passes impulse to motor neurone [B1]\nMotor neurone carries impulse to effector (muscle) [B1]",
     "year": "Specification-aligned practice",
@@ -3139,8 +3139,8 @@
     "marks": 3,
     "prompt": "Explain how impulses cross a synapse. (3)",
     "hints": [
-     "Chemical.",
-     "Diffusion."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: chemical; diffusion."
     ],
     "solution": "Impulse arrives at end of neurone, releasing chemicals [B1]\nChemicals diffuse across the gap [B1]\nBind to receptors on the next neurone, starting an impulse [B1]",
     "year": "Specification-aligned practice",
@@ -3158,8 +3158,8 @@
     "marks": 4,
     "prompt": "Describe how to investigate the effect of caffeine on reaction time using a ruler drop test. (4)",
     "hints": [
-     "Control variables.",
-     "Repeat."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: control variables; repeat."
     ],
     "solution": "Person catches a ruler dropped without warning; record the distance [B1]\nRepeat several times and take a mean [B1]\nRepeat after drinking caffeine [B1]\nControl variables, e.g. same hand, same person, same starting position [B1]",
     "year": "Specification-aligned practice",
@@ -3173,8 +3173,8 @@
     "marks": 3,
     "prompt": "Reaction distances are 12, 15, 9, 14 and 10 cm. Calculate the mean and identify one way to improve the method. (3)",
     "hints": [
-     "Mean.",
-     "Improvements."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mean; improvements."
     ],
     "solution": "Mean = 60 ÷ 5 [B1]\n= 12 cm [B1]\nUse a computer test / more repeats / remove anomalies [B1]",
     "year": "Specification-aligned practice",
@@ -3203,8 +3203,8 @@
     "marks": 3,
     "prompt": "Explain why treating brain disorders is difficult. (3)",
     "hints": [
-     "Complexity.",
-     "Damage."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: complexity; damage."
     ],
     "solution": "The brain is complex and delicate [B1]\nHard to access without damaging tissue [B1]\nNot fully understood which parts do what [B1]",
     "year": "Specification-aligned practice",
@@ -3218,8 +3218,8 @@
     "marks": 4,
     "prompt": "Describe the functions of the cornea, iris, lens and retina. (4)",
     "hints": [
-     "Refraction.",
-     "Light detection."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: refraction; light detection."
     ],
     "solution": "Cornea refracts light [B1]\nIris controls the amount of light entering [B1]\nLens focuses light on the retina [B1]\nRetina contains receptors sensitive to light [B1]",
     "year": "Specification-aligned practice",
@@ -3237,8 +3237,8 @@
     "marks": 3,
     "prompt": "Explain how the eye focuses on a near object. (3)",
     "hints": [
-     "Ciliary muscles.",
-     "Lens shape."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: ciliary muscles; lens shape."
     ],
     "solution": "Ciliary muscles contract [B1]\nSuspensory ligaments loosen [B1]\nLens becomes thicker, refracting light more [B1]",
     "year": "Specification-aligned practice",
@@ -3256,8 +3256,8 @@
     "marks": 3,
     "prompt": "Explain the causes of myopia and how it can be corrected. (3)",
     "hints": [
-     "Focus.",
-     "Lens type."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: focus; lens type."
     ],
     "solution": "Light is focused in front of the retina [B1]\nEyeball too long or lens too curved [B1]\nCorrected with a concave lens / laser surgery [B1]",
     "year": "Specification-aligned practice",
@@ -3271,8 +3271,8 @@
     "marks": 4,
     "prompt": "Explain how the body responds when it is too hot. (4)",
     "hints": [
-     "Sweat.",
-     "Blood vessels."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: sweat; blood vessels."
     ],
     "solution": "Thermoregulatory centre detects rise in blood temperature [B1]\nSweat produced; evaporation cools the skin [B1]\nBlood vessels in skin dilate (vasodilation) [B1]\nMore heat lost by radiation from the skin [B1]",
     "year": "Specification-aligned practice",
@@ -3286,8 +3286,8 @@
     "marks": 3,
     "prompt": "Explain why shivering helps warm the body. (3)",
     "hints": [
-     "Muscles.",
-     "Respiration."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: muscles; respiration."
     ],
     "solution": "Muscles contract rapidly [B1]\nIncreased respiration [B1]\nReleasing energy as heat [B1]",
     "year": "Specification-aligned practice",
@@ -3301,8 +3301,8 @@
     "marks": 3,
     "prompt": "Compare nervous and hormonal responses. (3)",
     "hints": [
-     "Speed.",
-     "Duration."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: speed; duration."
     ],
     "solution": "Nervous: electrical impulses, hormonal: chemicals in blood [B1]\nNervous responses are faster [B1]\nHormonal responses last longer [B1]",
     "year": "Specification-aligned practice",
@@ -3331,8 +3331,8 @@
     "marks": 3,
     "prompt": "Compare type 1 and type 2 diabetes. (3)",
     "hints": [
-     "Insulin.",
-     "Treatment."
+     "The pancreas detects blood glucose. Insulin lowers it by moving glucose into cells and storing it as glycogen; glucagon does the opposite.",
+     "Key ideas to use: insulin; treatment."
     ],
     "solution": "Type 1: pancreas doesn't produce enough insulin [B1]\nType 2: body cells no longer respond to insulin [B1]\nType 1 treated with insulin injections; type 2 with diet and exercise [B1]",
     "year": "Specification-aligned practice",
@@ -3346,8 +3346,8 @@
     "marks": 3,
     "prompt": "Explain how kidney dialysis works. (3)",
     "hints": [
-     "Partially permeable.",
-     "Concentration gradient."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: partially permeable; concentration gradient."
     ],
     "solution": "Blood passes over a partially permeable membrane [B1]\nDialysis fluid has the same concentration of useful substances as blood [B1]\nUrea diffuses out, but useful substances don't [B1]",
     "year": "Specification-aligned practice",
@@ -3361,8 +3361,8 @@
     "marks": 3,
     "prompt": "Explain why a shoot grows towards light. (3)",
     "hints": [
-     "Auxin.",
-     "Unequal growth."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: auxin; unequal growth."
     ],
     "solution": "Auxin moves to the shaded side of the shoot [B1]\nAuxin stimulates cell elongation in shoots [B1]\nShaded side grows faster, so the shoot bends towards light [B1]",
     "year": "Specification-aligned practice",
@@ -3376,8 +3376,8 @@
     "marks": 3,
     "prompt": "Explain why damage to the spinal cord can cause paralysis. (3)",
     "hints": [
-     "Impulses.",
-     "Motor neurones."
+     "The pathway is stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response. A reflex is fast because it skips the thinking part of the brain.",
+     "Key ideas to use: impulses; motor neurones."
     ],
     "solution": "Impulses can't pass along the spinal cord [B1]\nBetween the brain and motor neurones [B1]\nMuscles below the injury receive no impulses [B1]",
     "year": "Specification-aligned practice",
@@ -3391,8 +3391,8 @@
     "marks": 2,
     "prompt": "Explain why impulses only travel one way across a synapse. (2)",
     "hints": [
-     "Chemicals released.",
-     "Receptors."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: chemicals released; receptors."
     ],
     "solution": "Chemicals are only released from one side [B1]\nReceptors are only on the other side [B1]",
     "year": "Specification-aligned practice",
@@ -3410,8 +3410,8 @@
     "marks": 3,
     "prompt": "Explain how scientists study brain function. (3)",
     "hints": [
-     "Patients.",
-     "Scans."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: patients; scans."
     ],
     "solution": "Studying patients with brain damage [B1]\nElectrically stimulating parts of the brain [B1]\nMRI scans show active areas [B1]",
     "year": "Specification-aligned practice",
@@ -3425,8 +3425,8 @@
     "marks": 3,
     "prompt": "Explain how the pupil responds to bright light. (3)",
     "hints": [
-     "Iris muscles.",
-     "Reflex."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: iris muscles; reflex."
     ],
     "solution": "Circular muscles of the iris contract [B1]\nRadial muscles relax [B1]\nPupil becomes smaller, letting in less light [B1]",
     "year": "Specification-aligned practice",
@@ -3440,8 +3440,8 @@
     "marks": 3,
     "prompt": "Explain how vasoconstriction helps conserve heat. (3)",
     "hints": [
-     "Narrowing.",
-     "Less blood."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: narrowing; less blood."
     ],
     "solution": "Blood vessels near the skin surface narrow [B1]\nLess blood flows near the surface [B1]\nLess heat lost by radiation [B1]",
     "year": "Specification-aligned practice",
@@ -3455,8 +3455,8 @@
     "marks": 3,
     "prompt": "A person's blood glucose is 4.5 mmol/dm³ before a meal and 8.0 an hour later. Calculate the percentage increase and explain what happens next. (3)",
     "hints": [
-     "÷ start.",
-     "Insulin."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: ÷ start; insulin."
     ],
     "solution": "Increase = 3.5; 3.5 ÷ 4.5 × 100 = 78% [B1]\nPancreas releases insulin [B1]\nGlucose taken into cells and stored as glycogen, so level falls [B1]",
     "year": "Specification-aligned practice",
@@ -3470,8 +3470,8 @@
     "marks": 3,
     "prompt": "Explain why a person produces more concentrated urine on a hot day. (3)",
     "hints": [
-     "Sweating.",
-     "ADH."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: sweating; ADH."
     ],
     "solution": "More water lost in sweat [B1]\nMore ADH released [B1]\nKidneys reabsorb more water [B1]",
     "year": "Specification-aligned practice",
@@ -3485,8 +3485,8 @@
     "marks": 2,
     "prompt": "Give one advantage and one disadvantage of a kidney transplant compared with dialysis. (2)",
     "hints": [
-     "Freedom.",
-     "Rejection."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: freedom; rejection."
     ],
     "solution": "No regular dialysis sessions needed [B1]\nRisk of rejection / need immunosuppressants / donor shortage [B1]",
     "year": "Specification-aligned practice",
@@ -3545,8 +3545,8 @@
     "marks": 2,
     "prompt": "Explain how the iris helps when moving from dim to bright light. (2)",
     "hints": [
-     "Pupil.",
-     "Muscles."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: pupil; muscles."
     ],
     "solution": "Circular muscles contract, radial muscles relax [B1]\nPupil gets smaller so less light enters [B1]",
     "year": "June 2023",
@@ -3560,8 +3560,8 @@
     "marks": 2,
     "prompt": "Describe two effects of adrenaline on the body. (2)",
     "hints": [
-     "Heart.",
-     "Fuel."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: heart; fuel."
     ],
     "solution": "Increases heart rate [B1]\nMore oxygen and glucose to muscles / brain [B1]",
     "year": "June 2024",
@@ -3680,8 +3680,8 @@
     "marks": 2,
     "prompt": "Some fruits reflect UV light. Explain why detecting UV is an advantage for birds. (2)",
     "hints": [
-     "Food.",
-     "Survival."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: food; survival."
     ],
     "solution": "Birds can find fruit more easily [B1]\nMore likely to survive and reproduce [B1]",
     "year": "June 2020",
@@ -3770,8 +3770,8 @@
     "marks": 2,
     "prompt": "Ruler-drop results were 18, 17 and 13 cm. Calculate the mean. (2)",
     "hints": [
-     "Add.",
-     "÷ 3."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: add; ÷ 3."
     ],
     "solution": "48 ÷ 3 [M1]\n= 16 cm [A1]",
     "year": "June 2025",
@@ -3885,8 +3885,8 @@
     "marks": 3,
     "prompt": "Compare sexual and asexual reproduction. (3)",
     "hints": [
-     "Gametes.",
-     "Variation."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: gametes; variation."
     ],
     "solution": "Sexual reproduction involves fusion of gametes; asexual doesn't [B1]\nSexual produces genetic variation [B1]\nAsexual produces genetically identical clones by mitosis [B1]",
     "year": "Specification-aligned practice",
@@ -3915,8 +3915,8 @@
     "marks": 3,
     "prompt": "Explain why gametes must be produced by meiosis. (3)",
     "hints": [
-     "Chromosome number.",
-     "Fertilisation."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: chromosome number; fertilisation."
     ],
     "solution": "Meiosis halves the chromosome number [B1]\nGametes have 23 chromosomes in humans [B1]\nFertilisation restores the full number (46) [B1]",
     "year": "Specification-aligned practice",
@@ -3930,8 +3930,8 @@
     "marks": 3,
     "prompt": "Describe the structure of DNA. (3)",
     "hints": [
-     "Polymer.",
-     "Helix."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: polymer; helix."
     ],
     "solution": "A polymer of two strands [B1]\nForming a double helix [B1]\nContained in chromosomes; a gene is a small section of DNA [B1]",
     "year": "Specification-aligned practice",
@@ -3975,8 +3975,8 @@
     "marks": 3,
     "prompt": "Explain why two parents without cystic fibrosis can have a child with it. (3)",
     "hints": [
-     "Recessive.",
-     "Carriers."
+     "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+     "Key ideas to use: recessive; carriers."
     ],
     "solution": "Cystic fibrosis is caused by a recessive allele [B1]\nBoth parents are carriers (heterozygous) [B1]\nThere's a 1 in 4 chance a child inherits two recessive alleles [B1]",
     "year": "Specification-aligned practice",
@@ -4005,8 +4005,8 @@
     "marks": 3,
     "prompt": "Explain why there is a 50% chance of a baby being a boy. (3)",
     "hints": [
-     "XX and XY.",
-     "Gametes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: XX and XY; gametes."
     ],
     "solution": "Female XX, male XY [B1]\nAll eggs carry X; half the sperm carry X and half Y [B1]\nPunnett square gives 2 XX : 2 XY [B1]",
     "year": "Specification-aligned practice",
@@ -4020,8 +4020,8 @@
     "marks": 3,
     "prompt": "Explain the causes of variation within a species. (3)",
     "hints": [
-     "Genes.",
-     "Environment."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: genes; environment."
     ],
     "solution": "Genetic causes – different alleles inherited [B1]\nEnvironmental causes – conditions in which they developed [B1]\nUsually a combination of both [B1]",
     "year": "Specification-aligned practice",
@@ -4035,8 +4035,8 @@
     "marks": 3,
     "prompt": "Explain how antibiotic resistance in bacteria is evidence for evolution. (3)",
     "hints": [
-     "Observed quickly.",
-     "Selection."
+     "Tell the story in order: variation from mutation, a selection pressure, the best adapted survive and breed, and they pass on the helpful alleles.",
+     "Key ideas to use: observed quickly; selection."
     ],
     "solution": "Bacteria reproduce rapidly [B1]\nResistant strains survive and reproduce when antibiotics are used [B1]\nSo the population changes over a short time – evolution by natural selection [B1]",
     "year": "Specification-aligned practice",
@@ -4050,8 +4050,8 @@
     "marks": 4,
     "prompt": "Describe how farmers use selective breeding to produce cattle that give more milk. (4)",
     "hints": [
-     "Choose parents.",
-     "Repeat."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: choose parents; repeat."
     ],
     "solution": "Select cows with high milk yield and bulls from such mothers [B1]\nBreed them together [B1]\nSelect the best offspring and breed them [B1]\nRepeat over many generations [B1]",
     "year": "Specification-aligned practice",
@@ -4065,8 +4065,8 @@
     "marks": 2,
     "prompt": "Give two problems with selective breeding. (2)",
     "hints": [
-     "Inbreeding.",
-     "Gene pool."
+     "Choose parents with the characteristic you want, breed them, pick the best offspring, and repeat for many generations. Fewer alleles is the main drawback.",
+     "Key ideas to use: inbreeding; gene pool."
     ],
     "solution": "Inbreeding increases the risk of inherited disorders [B1]\nReduced variation, so populations are more vulnerable to new diseases [B1]",
     "year": "Specification-aligned practice",
@@ -4080,8 +4080,8 @@
     "marks": 4,
     "prompt": "Describe how a gene for insulin can be inserted into bacteria. (4)",
     "hints": [
-     "Enzymes.",
-     "Vectors."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: enzymes; vectors."
     ],
     "solution": "The gene is cut from human DNA using enzymes [B1]\nA plasmid is cut open with the same enzyme [B1]\nThe gene is inserted into the plasmid (vector) [B1]\nThe plasmid is put into bacteria, which then make insulin [B1]",
     "year": "Specification-aligned practice",
@@ -4110,8 +4110,8 @@
     "marks": 4,
     "prompt": "Describe how adult cell cloning was used to produce Dolly the sheep. (4)",
     "hints": [
-     "Nucleus.",
-     "Electric shock."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: nucleus; electric shock."
     ],
     "solution": "Nucleus removed from an unfertilised egg [B1]\nNucleus from an adult body cell inserted [B1]\nElectric shock makes the egg divide into an embryo [B1]\nEmbryo implanted into a surrogate mother [B1]",
     "year": "Specification-aligned practice",
@@ -4125,8 +4125,8 @@
     "marks": 3,
     "prompt": "Explain how fossils provide evidence for evolution. (3)",
     "hints": [
-     "How formed.",
-     "Change."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: how formed; change."
     ],
     "solution": "Fossils are remains of organisms from millions of years ago [B1]\nFormed when parts don't decay, or are replaced by minerals [B1]\nShow how organisms changed over time [B1]",
     "year": "Specification-aligned practice",
@@ -4140,8 +4140,8 @@
     "marks": 3,
     "prompt": "Describe Woese's three-domain system. (3)",
     "hints": [
-     "Archaea.",
-     "Eukaryota."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: archaea; eukaryota."
     ],
     "solution": "Archaea – primitive bacteria in extreme environments [B1]\nBacteria – true bacteria [B1]\nEukaryota – protists, fungi, plants and animals [B1]",
     "year": "Specification-aligned practice",
@@ -4170,8 +4170,8 @@
     "marks": 4,
     "prompt": "In pea plants, round seeds (R) are dominant to wrinkled (r). A heterozygous plant is crossed with a wrinkled plant and produces 200 seeds. Predict how many will be wrinkled. (4)",
     "hints": [
-     "Rr × rr.",
-     "Ratio."
+     "Mendel saw that characteristics are passed on as separate units that don't blend. We now call these units genes, and they sit on chromosomes.",
+     "Key ideas to use: rr × rr; ratio."
     ],
     "solution": "Gametes R, r and r, r [B1]\nOffspring Rr, Rr, rr, rr [B1]\n50% wrinkled [B1]\n100 seeds [B1]",
     "year": "Specification-aligned practice",
@@ -4185,8 +4185,8 @@
     "marks": 3,
     "prompt": "Explain why the actual ratio from a cross often differs from the predicted ratio. (3)",
     "hints": [
-     "Random.",
-     "Probability."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: random; probability."
     ],
     "solution": "Fertilisation is random [B1]\nRatios are probabilities [B1]\nSmall samples vary more from the expected ratio [B1]",
     "year": "Specification-aligned practice",
@@ -4200,8 +4200,8 @@
     "marks": 3,
     "prompt": "Describe Mendel's work and why its importance wasn't recognised at the time. (3)",
     "hints": [
-     "Peas.",
-     "Units."
+     "Mendel saw that characteristics are passed on as separate units that don't blend. We now call these units genes, and they sit on chromosomes.",
+     "Key ideas to use: peas; units."
     ],
     "solution": "Bred pea plants and observed inherited characteristics [B1]\nConcluded characteristics are determined by units passed on unchanged [B1]\nDNA, genes and chromosomes weren't yet known [B1]",
     "year": "Specification-aligned practice",
@@ -4215,8 +4215,8 @@
     "marks": 3,
     "prompt": "Explain how warfarin resistance spread in rats. (3)",
     "hints": [
-     "Mutation.",
-     "Survival."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: mutation; survival."
     ],
     "solution": "Some rats had a mutation giving resistance [B1]\nWarfarin killed non-resistant rats [B1]\nResistant rats survived and passed on the allele [B1]",
     "year": "Specification-aligned practice",
@@ -4230,8 +4230,8 @@
     "marks": 3,
     "prompt": "Compare selective breeding and genetic engineering. (3)",
     "hints": [
-     "Speed.",
-     "Species."
+     "Choose parents with the characteristic you want, breed them, pick the best offspring, and repeat for many generations. Fewer alleles is the main drawback.",
+     "Key ideas to use: speed; species."
     ],
     "solution": "Genetic engineering is faster [B1]\nCan transfer genes between species [B1]\nSelective breeding only uses existing variation in a species [B1]",
     "year": "Specification-aligned practice",
@@ -4245,8 +4245,8 @@
     "marks": 3,
     "prompt": "Explain how cuttings are used to clone plants and one advantage. (3)",
     "hints": [
-     "Stem.",
-     "Identical."
+     "Clones have identical genes because they come from one parent's body cells. Say where the genetic information comes from at each step.",
+     "Key ideas to use: stem; identical."
     ],
     "solution": "Cut a stem with leaves from a parent plant [B1]\nPlant it in compost (often with rooting powder) [B1]\nQuick and cheap; offspring identical to a good parent [B1]",
     "year": "Specification-aligned practice",
@@ -4260,8 +4260,8 @@
     "marks": 3,
     "prompt": "Explain how embryo transplants are used to clone cattle. (3)",
     "hints": [
-     "Split embryo.",
-     "Surrogates."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: split embryo; surrogates."
     ],
     "solution": "An embryo is split into several cells before they specialise [B1]\nEach grows into an identical embryo [B1]\nEmbryos implanted into surrogate mothers [B1]",
     "year": "Specification-aligned practice",
@@ -4275,8 +4275,8 @@
     "marks": 3,
     "prompt": "Explain why the classification system has changed over time. (3)",
     "hints": [
-     "Microscopes.",
-     "DNA."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: microscopes; DNA."
     ],
     "solution": "Better microscopes show more internal structures [B1]\nBiochemical/DNA analysis shows relationships [B1]\nLed to the three-domain system [B1]",
     "year": "Specification-aligned practice",
@@ -4290,8 +4290,8 @@
     "marks": 2,
     "prompt": "Explain why fossils of ancient species are rarely found intact. (2)",
     "hints": [
-     "Decay.",
-     "Soft parts."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: decay; soft parts."
     ],
     "solution": "Soft tissues decay quickly [B1]\nOnly hard parts like bones and shells usually fossilise [B1]",
     "year": "Specification-aligned practice",
@@ -4350,8 +4350,8 @@
     "marks": 3,
     "prompt": "Describe the process of natural selection. (3)",
     "hints": [
-     "Variation.",
-     "Pass on."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: variation; pass on."
     ],
     "solution": "Individuals in a species show variation [B1]\nBest-adapted survive and reproduce [B1]\nPass on their genes to offspring [B1]",
     "year": "June 2018",
@@ -4380,8 +4380,8 @@
     "marks": 2,
     "prompt": "Explain why a woman's three children are not genetically identical. (2)",
     "hints": [
-     "Gametes.",
-     "Fertilisation."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gametes; fertilisation."
     ],
     "solution": "Each egg / sperm is genetically different from meiosis [B1]\nRandom fertilisation [B1]",
     "year": "June 2019",
@@ -4410,8 +4410,8 @@
     "marks": 2,
     "prompt": "Explain why all asexual offspring of a blight-resistant potato are also resistant. (2)",
     "hints": [
-     "Clone.",
-     "Same alleles."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: clone; same alleles."
     ],
     "solution": "Offspring are genetically identical [B1]\nThey inherit the resistance allele [B1]",
     "year": "June 2021",
@@ -4440,8 +4440,8 @@
     "marks": 2,
     "prompt": "Describe how selective breeding could produce a less aggressive domestic animal. (2)",
     "hints": [
-     "Calm parents.",
-     "Repeat."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: calm parents; repeat."
     ],
     "solution": "Breed the least aggressive animals together [B1]\nRepeat with the calmest offspring over many generations [B1]",
     "year": "June 2024",
@@ -4500,8 +4500,8 @@
     "marks": 1,
     "prompt": "How many amino acids does the DNA sequence AGTAAGTAC code for? (1)",
     "hints": [
-     "Triplets.",
-     "9 bases."
+     "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+     "Key ideas to use: triplets; 9 bases."
     ],
     "solution": "3 [B1]",
     "year": "June 2025",
@@ -4634,8 +4634,8 @@
     "marks": 3,
     "prompt": "Explain what interdependence means in a community. (3)",
     "hints": [
-     "Food, shelter.",
-     "Changes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: food, shelter; changes."
     ],
     "solution": "Species depend on each other for food, shelter, pollination, seed dispersal [B1]\nRemoving one species affects others [B1]\nA stable community has all populations in balance [B1]",
     "year": "Specification-aligned practice",
@@ -4679,8 +4679,8 @@
     "marks": 3,
     "prompt": "Explain why predator numbers rise and fall after prey numbers. (3)",
     "hints": [
-     "Food supply.",
-     "Lag."
+     "Every organism depends on others for food, shelter and pollination. Trace what a rise or fall in one species does to those it eats and those that eat it.",
+     "Key ideas to use: food supply; lag."
     ],
     "solution": "More prey means more food for predators [B1]\nPredator numbers rise, then eat more prey [B1]\nPrey falls, so predators starve and fall – lag behind [B1]",
     "year": "Specification-aligned practice",
@@ -4694,8 +4694,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by a producer, primary consumer and apex predator. (3)",
     "hints": [
-     "Photosynthesis.",
-     "Top."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: photosynthesis; top."
     ],
     "solution": "Producer: makes food by photosynthesis [B1]\nPrimary consumer: eats producers [B1]\nApex predator: carnivore with no predators [B1]",
     "year": "Specification-aligned practice",
@@ -4709,8 +4709,8 @@
     "marks": 3,
     "prompt": "10 quadrats (each 0.25 m²) contain a total of 30 daisies. The field is 200 m². Estimate the number of daisies. (3)",
     "hints": [
-     "Per m².",
-     "Scale."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: per m²; scale."
     ],
     "solution": "Area sampled = 2.5 m² [B1]\n30 ÷ 2.5 = 12 per m² [B1]\n12 × 200 = 2400 daisies [B1]",
     "year": "Specification-aligned practice",
@@ -4728,8 +4728,8 @@
     "marks": 3,
     "prompt": "Explain how to use a transect to show how distribution changes across a habitat. (3)",
     "hints": [
-     "Line.",
-     "Quadrats at intervals."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: line; quadrats at intervals."
     ],
     "solution": "Lay a tape measure across the habitat [B1]\nPlace quadrats at regular intervals along it [B1]\nCount species and measure an abiotic factor at each point [B1]",
     "year": "Specification-aligned practice",
@@ -4747,8 +4747,8 @@
     "marks": 2,
     "prompt": "Explain why quadrats are placed randomly. (2)",
     "hints": [
-     "Bias.",
-     "Representative."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: bias; representative."
     ],
     "solution": "Avoids bias [B1]\nGives a representative sample [B1]",
     "year": "Specification-aligned practice",
@@ -4766,8 +4766,8 @@
     "marks": 3,
     "prompt": "Describe the water cycle. (3)",
     "hints": [
-     "Evaporation.",
-     "Precipitation."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: evaporation; precipitation."
     ],
     "solution": "Water evaporates and is transpired [B1]\nVapour cools and condenses into clouds [B1]\nPrecipitation returns water to land and seas [B1]",
     "year": "Specification-aligned practice",
@@ -4781,8 +4781,8 @@
     "marks": 3,
     "prompt": "Explain why high biodiversity is important. (3)",
     "hints": [
-     "Stability.",
-     "Dependence."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: stability; dependence."
     ],
     "solution": "Ensures stability of ecosystems [B1]\nReduces dependence of one species on another [B1]\nFor food, shelter, maintaining physical environment [B1]",
     "year": "Specification-aligned practice",
@@ -4796,8 +4796,8 @@
     "marks": 3,
     "prompt": "Explain how human waste can pollute land, water and air. (3)",
     "hints": [
-     "Three places.",
-     "Examples."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: three places; examples."
     ],
     "solution": "Land: landfill and toxic chemicals [B1]\nWater: sewage, fertilisers, toxic chemicals [B1]\nAir: smoke and acidic gases [B1]",
     "year": "Specification-aligned practice",
@@ -4811,8 +4811,8 @@
     "marks": 3,
     "prompt": "Explain why tropical deforestation increases CO₂ in the atmosphere. (3)",
     "hints": [
-     "Burning.",
-     "Less photosynthesis."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: burning; less photosynthesis."
     ],
     "solution": "Burning trees releases CO₂ [B1]\nDecay of wood by microorganisms releases CO₂ [B1]\nFewer trees to absorb CO₂ by photosynthesis [B1]",
     "year": "Specification-aligned practice",
@@ -4826,8 +4826,8 @@
     "marks": 3,
     "prompt": "Explain why destroying peat bogs contributes to climate change. (3)",
     "hints": [
-     "Carbon store.",
-     "Decay."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: carbon store; decay."
     ],
     "solution": "Peat stores carbon [B1]\nBurning or draining peat releases CO₂ [B1]\nCO₂ is a greenhouse gas, increasing global warming [B1]",
     "year": "Specification-aligned practice",
@@ -4841,8 +4841,8 @@
     "marks": 3,
     "prompt": "Give three biological consequences of global warming. (3)",
     "hints": [
-     "Distribution.",
-     "Habitats."
+     "Think about habitats and food supply: what is lost, which species depend on it and what that does to the variety of life there.",
+     "Key ideas to use: distribution; habitats."
     ],
     "solution": "Changes in species distribution [B1]\nLoss of habitats from rising sea levels [B1]\nChanges in migration patterns / reduced biodiversity [B1]",
     "year": "Specification-aligned practice",
@@ -4856,8 +4856,8 @@
     "marks": 3,
     "prompt": "Explain how polar bears are adapted to their environment. (3)",
     "hints": [
-     "Fur and fat.",
-     "Surface area."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: fur and fat; surface area."
     ],
     "solution": "Thick fur and fat insulate [B1]\nWhite fur for camouflage [B1]\nSmall surface area to volume ratio reduces heat loss [B1]",
     "year": "Specification-aligned practice",
@@ -4871,8 +4871,8 @@
     "marks": 3,
     "prompt": "Explain why the populations of lynx and snowshoe hares go up and down in cycles. (3)",
     "hints": [
-     "Food.",
-     "Lag."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: food; lag."
     ],
     "solution": "More hares mean more food, so lynx increase [B1]\nMore lynx eat more hares, so hares decrease [B1]\nThen lynx decline from lack of food [B1]",
     "year": "Specification-aligned practice",
@@ -4886,8 +4886,8 @@
     "marks": 3,
     "prompt": "Capture-recapture: 40 beetles are marked and released. Later 50 are caught, of which 8 are marked. Estimate the population. (3)",
     "hints": [
-     "Formula.",
-     "Multiply."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: formula; multiply."
     ],
     "solution": "Population = (first × second) ÷ marked recaptured [B1]\n= (40 × 50) ÷ 8 [B1]\n= 250 beetles [B1]",
     "year": "Specification-aligned practice",
@@ -4901,8 +4901,8 @@
     "marks": 3,
     "prompt": "Explain why breeding programmes for endangered species may still fail. (3)",
     "hints": [
-     "Genetic variation.",
-     "Habitats."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: genetic variation; habitats."
     ],
     "solution": "Small populations have low genetic variation [B1]\nMore vulnerable to disease [B1]\nReleased animals may lack suitable habitat [B1]",
     "year": "Specification-aligned practice",
@@ -4916,8 +4916,8 @@
     "marks": 3,
     "prompt": "Explain why some insects that spread disease may move into the UK. (3)",
     "hints": [
-     "Temperature.",
-     "Distribution."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: temperature; distribution."
     ],
     "solution": "Temperatures rise [B1]\nAreas become suitable for these insects [B1]\nDiseases such as malaria could spread to new areas [B1]",
     "year": "Specification-aligned practice",
@@ -4931,8 +4931,8 @@
     "marks": 2,
     "prompt": "Describe how fishing quotas help fish stocks recover. (2)",
     "hints": [
-     "Limits.",
-     "Breeding."
+     "Think about habitats and food supply: what is lost, which species depend on it and what that does to the variety of life there.",
+     "Key ideas to use: limits; breeding."
     ],
     "solution": "Limit the number of fish caught [B1]\nMore fish survive to breed [B1]",
     "year": "June 2020",
@@ -4976,8 +4976,8 @@
     "marks": 2,
     "prompt": "Describe how algae obtain energy. (2)",
     "hints": [
-     "Producer.",
-     "Light."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: producer; light."
     ],
     "solution": "Photosynthesis [B1]\nAbsorb light energy [B1]",
     "year": "June 2021",
@@ -5006,8 +5006,8 @@
     "marks": 2,
     "prompt": "Invertebrate biomass is 200 units and large fish biomass is 10 units. Calculate the percentage transferred. (2)",
     "hints": [
-     "Divide.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; × 100."
     ],
     "solution": "10 ÷ 200 × 100 [M1]\n= 5% [A1]",
     "year": "June 2018",
@@ -5066,8 +5066,8 @@
     "marks": 3,
     "prompt": "Five 1 m² quadrat counts were 2, 7, 0, 0 and 1 on a 15 m × 10 m lawn. Estimate the buttercup population. (3)",
     "hints": [
-     "Mean per m².",
-     "× area."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mean per m²; × area."
     ],
     "solution": "Mean = 10 ÷ 5 = 2 per m² [M1]\nArea = 150 m² [M1]\n2 × 150 = 300 [A1]",
     "year": "June 2023",
@@ -5085,8 +5085,8 @@
     "marks": 2,
     "prompt": "Indoor cows: total energy input 16 000 kJ/m²/year, output 40. Calculate the percentage efficiency. (2)",
     "hints": [
-     "Output ÷ input.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: output ÷ input; × 100."
     ],
     "solution": "40 ÷ 16 000 × 100 [M1]\n= 0.25% [A1]",
     "year": "June 2023",
@@ -5100,8 +5100,8 @@
     "marks": 2,
     "prompt": "Explain why antibiotic-resistant bacteria are a problem for farmers. (2)",
     "hints": [
-     "Treatment.",
-     "Spread."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: treatment; spread."
     ],
     "solution": "Infections can't be treated [B1]\nAnimals may die or spread disease [B1]",
     "year": "June 2023",
@@ -5130,8 +5130,8 @@
     "marks": 3,
     "prompt": "Give three factors weeds and crop plants compete for. (3)",
     "hints": [
-     "Above ground.",
-     "Below ground."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: above ground; below ground."
     ],
     "solution": "Light [B1]\nWater [B1]\nMineral ions / space [B1]",
     "year": "June 2024",

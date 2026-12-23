@@ -223,6 +223,9 @@ button:active:not(:disabled){transform:scale(.975);}
   border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);
   border-left:4px solid var(--accent);border-radius:13px;font-size:.94rem;line-height:1.55;
 }
+.alt-sol{margin-top:12px;border-top:1px solid var(--line, rgba(128,128,128,.35));padding-top:10px;white-space:normal;}
+.alt-sol summary{cursor:pointer;font-weight:600;}
+.alt-sol > div{margin-top:8px;white-space:pre-wrap;}
 .solbox{
   margin-top:14px;padding:14px 16px;
   background:color-mix(in srgb,var(--warn) 8%,var(--panel));
@@ -1888,7 +1891,7 @@ function renderAdmin(){
             <div class="qprompt">${fmtPrompt(q.prompt)}</div>${diagramHtml(q, "answers")}
             ${(q.hints||[]).map((h,i)=>`<div class="hintbox"><strong>Hint ${i+1}:</strong> ${esc(h)}</div>`).join("")}
             ${answerSpec(q) ? `<div class="qlist-topic">Accepted answers: ${q.roots ? `${esc(q.variable||"x")} = ${q.roots.map(esc).join(", ")} (any order)` : answerSpec(q).map(p=>`${p.label?`(${esc(p.label)}) `:""}${p.answers.map(esc).join(" / ")}`).join(" · ")}${q.exact ? " (exact)" : ""}</div>` : ""}
-            <div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}</div>
+            <div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}</div>
           </div>` : `<div class="hintbox">This question isn't in the site's question bank. It was probably one the reporter added themselves in Manage. What they reported: “${esc(rs[0].prompt_snippet||"")}”</div>`;
         const acts = admin.status==="open"
           ? `<button class="btn-ghost" data-admin-act="fixed" data-ids="${ids}">Mark fixed</button><button class="btn-ghost" data-admin-act="dismissed" data-ids="${ids}">Dismiss</button>`
@@ -1911,6 +1914,7 @@ function renderAdmin(){
   }
   return `
     <div class="toprow"><h2>Admin</h2><button class="link-btn" id="backSelectBtn">Back</button></div>
+    ${studentsCardHtml()}
     ${renderSafetyQueue()}
     <div class="card"><h2 style="font-size:1rem;">Coins</h2>
       <div class="sub" style="margin:0 0 10px;">Questions only earn coins once the server knows about them. ${admin.catalogCount===null||admin.catalogCount===undefined ? "" : `The server knows <strong>${admin.catalogCount}</strong> question${admin.catalogCount===1?"":"s"}; the site has <strong>${siteQuestionItems().length}</strong>.`} Press this after uploading new or changed question files.</div>
@@ -1921,6 +1925,144 @@ function renderAdmin(){
     <div class="auth-tabs admin-tabs">${tabs}</div>
     <div style="margin-bottom:12px;"><button class="link-btn" id="adminRefreshBtn">Refresh</button></div>
     ${body}`;
+}
+// ---------- admin: students ----------
+// The server only answers these calls for admins, and logs each time a student's record is opened.
+const students = { list:[], query:"", loaded:false, error:"", view:null, loading:false, deckId:"" };
+async function loadStudents(){
+  try{ students.list = await rpc("admin_list_users", { p_query:students.query }) || []; students.error = ""; }
+  catch(e){ students.list = []; students.error = studentErr(e); }
+  students.loaded = true;
+  if(state.screen==="admin"){ const box = document.getElementById("studentRows"); if(box) box.innerHTML = studentRowsHtml(); }
+}
+function studentErr(e){ return /could not find|does not exist|schema cache/i.test(e.message||"") ? "Student records aren't switched on in the database yet." : socialErr(e); }
+function studentRowsHtml(){
+  if(students.error) return `<div class="auth-msg err">${esc(students.error)}</div>`;
+  if(!students.loaded) return `<div class="sub" style="margin:0;">Loading students…</div>`;
+  return students.list.map(u=>`<div class="qlist-row"><div><div class="social-name">@${esc(u.username)}</div>
+      <div class="qlist-topic">${u.answers} answer${u.answers===1?"":"s"} · ${u.last_active ? `last active ${fmtWhen(u.last_active)}` : "not started"}</div></div>
+      <div class="qlist-actions"><button class="icon-btn accent" data-student="${esc(u.user_id)}">Open</button></div></div>`).join("") || `<div class="sub" style="margin:0;">No one matches that username.</div>`;
+}
+function studentsCardHtml(){
+  return `<div class="card"><h2 style="font-size:1rem;">Students</h2>
+    <div class="sub" style="margin:0 0 10px;">Open a student to see how they're doing and set them a deck or lesson.</div>
+    <input id="studentSearch" type="search" placeholder="Search by username" aria-label="Search students by username" value="${esc(students.query)}">
+    <div id="studentRows" class="student-rows">${studentRowsHtml()}</div></div>`;
+}
+async function openStudent(uid){
+  students.view = null; students.loading = true; students.error = ""; state.screen = "adminUser"; render(); window.scrollTo(0,0);
+  try{ students.view = await rpc("admin_user_overview", { p_user:uid }); }
+  catch(e){ students.error = studentErr(e); }
+  students.loading = false;
+  if(state.screen==="adminUser") render();
+}
+function studentTopics(attempts){
+  const by = {};
+  attempts.forEach(a=>{
+    if(!a || !a.topic) return;
+    const sid = a.subject||"alevel-maths", k = sid+"|"+a.topic, m = a.marks||1;
+    const t = by[k] || (by[k] = { subject:sid, topic:String(a.topic), seen:0, possibleMarks:0, earnedPoints:0 });
+    t.seen++; t.possibleMarks += m; t.earnedPoints += ratingDelta(a.rating, a.hints, m);
+  });
+  return Object.values(by).map(t=>({...t, pct:pctFor(t)})).sort((a,b)=>a.pct-b.pct);
+}
+function renderStudent(){
+  const v = students.view, head = `<div class="toprow"><h2>${v ? "@"+esc(v.username) : "Student"}</h2><button class="link-btn" id="studentBackBtn">Back</button></div>`;
+  if(students.loading) return `${head}<div class="sub">Loading…</div>`;
+  if(!v) return `${head}<div class="auth-msg err">${esc(students.error||"Couldn't load this student.")}</div>`;
+  const attempts = (Array.isArray(v.attempts) ? v.attempts : []), topics = studentTopics(attempts);
+  const week = attempts.filter(a=>a.ts > Date.now()-7*864e5).length;
+  const all = pctFor({ possibleMarks:topics.reduce((n,t)=>n+t.possibleMarks,0), earnedPoints:topics.reduce((n,t)=>n+t.earnedPoints,0) });
+  const subjects = [...new Set(topics.map(t=>t.subject))];
+  const word = { correct:"Correct", silly:"Half marks", wrong:"Wrong" };
+  const recent = [...attempts].sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0,12);
+  const answered = new Set(attempts.map(a=>String(a.qid)));
+  const decks = loadDecks().filter(d=>d.questionIds.length);
+  const assigned = (v.assigned||[]).map(x=>{
+    const ids = ((x.payload||{}).questionIds||[]).map(String), done = ids.filter(id=>answered.has(id)).length;
+    return `<div class="qlist-row"><div><div class="social-name">${esc(x.title)}</div><div class="qlist-topic">${x.kind==="lesson" ? "Lesson" : "Deck"} · set ${fmtWhen(x.created_at)} · ${done} of ${ids.length} answered on the site</div></div>
+      <div class="qlist-actions"><button class="icon-btn" data-unassign="${x.id}">Remove</button></div></div>`;
+  }).join("");
+  return `${head}
+    <div class="card"><div class="bank-total">
+        <div><strong>${attempts.length}</strong><span>Answers</span></div><div><strong>${week}</strong><span>Last 7 days</span></div>
+        <div><strong>${all===null ? "–" : all+"%"}</strong><span>Score</span></div><div><strong>${v.coins||0}</strong><span>Coins</span></div></div>
+      <div class="sub" style="margin:0;">Joined ${fmtWhen(v.joined_at)}${v.last_active ? ` · last active ${fmtWhen(v.last_active)}` : ""}</div></div>
+    <div class="card"><h2 style="font-size:1rem;">Set work</h2>
+      ${assigned || `<div class="sub" style="margin:0 0 10px;">Nothing set yet.</div>`}
+      <label class="field" for="assignDeck">One of your decks</label>
+      ${decks.length ? `<select id="assignDeck">${decks.map(d=>`<option value="${esc(d.id)}"${d.id===students.deckId?" selected":""}>${esc(d.name)} (${d.questionIds.length})</option>`).join("")}</select>
+      <div class="btn-row"><button class="btn-primary" id="assignDeckBtn">Set this deck</button></div>` : `<div class="sub">You have no decks with questions yet.</div>`}
+      <label class="field" for="assignSubject">Or plan a lesson</label>
+      <select id="assignSubject">${SUBJECTS.map(s=>`<option value="${s.id}"${s.id===(subjects[0]||currentSubject())?" selected":""}>${esc(s.name)}</option>`).join("")}</select>
+      <div class="btn-row"><button class="btn-ghost" id="assignLessonBtn">Plan a lesson for @${esc(v.username)}</button></div>
+      <div class="sub" style="margin:6px 0 0;">Their two weakest topics in that subject are picked for you. You can change them, then press Set for @${esc(v.username)} on the finished lesson.</div></div>
+    <div class="card"><h2 style="font-size:1rem;">Topics, weakest first</h2>${subjects.map(sid=>`<h3>${esc(subjectInfo(sid).name)}</h3>${topics.filter(t=>t.subject===sid).map(t=>`<div class="bank-topic"><span>${esc(t.topic)}</span><span>${t.pct}% · ${t.seen} answer${t.seen===1?"":"s"}</span></div>`).join("")}`).join("") || `<div class="sub" style="margin:0;">No answers yet.</div>`}</div>
+    <div class="card"><h2 style="font-size:1rem;">Latest answers</h2>${recent.map(a=>`<div class="bank-topic"><span>${esc(a.topic)}</span><span>${word[a.rating]||"Answered"} · ${a.marks||1} mark${(a.marks||1)===1?"":"s"} · ${fmtWhen(a.ts)}</span></div>`).join("") || `<div class="sub" style="margin:0;">No answers yet.</div>`}</div>
+    <div class="card"><h2 style="font-size:1rem;">Their decks</h2>${(Array.isArray(v.decks) ? v.decks : []).map(d=>`<div class="bank-topic"><span>${esc(d.name)}</span><span>${(d.questionIds||[]).length} questions</span></div>`).join("") || `<div class="sub" style="margin:0;">No decks yet.</div>`}</div>`;
+}
+function lessonPayload(doc){
+  return { name:`${subjectInfo(doc.subject).name} lesson`, subject:doc.subject, questionIds:doc.questions.map(q=>String(q.id)), code:doc.code, created:doc.created, topics:doc.lesson.topics,
+           sections:doc.lesson.plan.map(s=>({ title:s.title, from:s.from, to:s.to, ids:doc.questions.slice(s.start, s.start+s.count).map(q=>String(q.id)) })) };
+}
+// Rebuilds a set lesson from its question ids. Questions no longer on the site are left out.
+function lessonFromPayload(p){
+  const plan = [], questions = [], marks = qs=>qs.reduce((n,q)=>n+(q.marks||1),0);
+  (Array.isArray(p.sections) ? p.sections : []).slice(0,6).forEach(s=>{
+    const qs = (Array.isArray(s.ids) ? s.ids : []).map(id=>findQuestionById(String(id))).filter(Boolean);
+    if(!qs.length) return;
+    plan.push({ title:plainLabel(s.title,120), from:Number(s.from)||0, to:Number(s.to)||0, start:questions.length, count:qs.length, marks:marks(qs) });
+    questions.push(...qs);
+  });
+  if(!questions.length) return null;
+  const sid = SUBJECTS.some(x=>x.id===p.subject) ? p.subject : currentSubject(), calc = new Set(questions.filter(q=>typeof q.calculator==="boolean").map(q=>q.calculator)), total = marks(questions);
+  return { assigned:true, lesson:{ plan, topics:plan.slice(1).map(s=>s.title), longStarter:false }, subject:sid, category:null, questions, total, target:total, created:Number(p.created)||Date.now(),
+    code:plainLabel(p.code,12), calc:isGcseMaths(sid) ? (calc.size===1 ? ([...calc][0] ? "calc" : "noncalc") : "mixed") : null, topics:[...new Set(questions.map(q=>q.topic))] };
+}
+async function openSetLesson(p){
+  await ensureQuestions(p.questionIds);
+  const doc = lessonFromPayload(p||{});
+  if(!doc){ alert("These questions aren't on the site any more."); return; }
+  try{ localStorage.setItem(SUBJECT_KEY, doc.subject); }catch(e){}
+  await loadSubject(doc.subject);
+  paper.doc = doc; paper.view = "paper"; state.screen = "paperView"; render(); window.scrollTo(0,0);
+}
+async function setWork(kind, title, payload, btn){
+  const v = students.view; if(!v) return;
+  if(btn) btn.disabled = true;
+  try{ await rpc("admin_assign", { p_user:v.user_id, p_kind:kind, p_title:title, p_payload:payload }); }
+  catch(e){ if(btn) btn.disabled = false; socialToast(deckShareError(e)); return; }
+  await openStudent(v.user_id); socialToast(`Set for @${v.username}.`);
+}
+function attachStudentHandlers(){
+  if(state.screen==="admin"){
+    const box = document.getElementById("studentSearch");
+    if(box) box.oninput = ()=>{ students.query = box.value; clearTimeout(students.timer); students.timer = setTimeout(loadStudents, 250); };
+    const rows = document.getElementById("studentRows");
+    if(rows) rows.onclick = e=>{ const b = e.target.closest("[data-student]"); if(b) openStudent(b.dataset.student); };
+    if(!students.loaded && !students.asked){ students.asked = true; loadStudents(); }
+  }
+  if(state.screen!=="adminUser") return;
+  const v = students.view, on = (id, fn)=>{ const b = document.getElementById(id); if(b) b.onclick = ()=>fn(b); };
+  on("studentBackBtn", ()=>{ students.view = null; state.screen = "admin"; render(); loadStudents(); });
+  on("assignDeckBtn", b=>{
+    const d = loadDecks().find(x=>x.id===document.getElementById("assignDeck").value); if(!d) return;
+    students.deckId = d.id;
+    let p; try{ p = deckPayload(d); }catch(e){ socialToast(e.message); return; }
+    setWork("deck", d.name, p, b);
+  });
+  on("assignLessonBtn", async ()=>{
+    const sid = document.getElementById("assignSubject").value;
+    try{ localStorage.setItem(SUBJECT_KEY, sid); }catch(e){}
+    state.selected = []; await loadSubject(sid);
+    const names = new Set(getAllTopics().filter(t=>t.questions.length).map(t=>t.topic));
+    openLesson(); lesson.topics = studentTopics(v.attempts||[]).filter(t=>t.subject===sid && names.has(t.topic)).slice(0,2).map(t=>t.topic);
+    state.screen = "lessonSetup"; render(); window.scrollTo(0,0);
+  });
+  document.querySelectorAll("[data-unassign]").forEach(b=>{ b.onclick = async ()=>{
+    if(!confirm("Remove this from the student's Shared list?")) return;
+    try{ await rpc("admin_unassign", { p_id:Number(b.dataset.unassign) }); await openStudent(v.user_id); }catch(e){ socialToast(studentErr(e)); }
+  }; });
 }
 const SAFETY_KIND = { group_message:"Group message", direct_message:"Private message", group_share:"Shared in a group", friend_share:"Sent to a friend", user:"User" };
 async function loadSafetyReports(){
@@ -2039,6 +2181,7 @@ async function syncCatalog(btn){
 function attachAdminHandlers(){
   const ab = document.getElementById("adminBtn");
   if(ab) ab.onclick = ()=>{ state.backTo = state.screen; state.screen = "admin"; admin.expanded = {}; loadAdminReports(); window.scrollTo(0,0); };
+  attachStudentHandlers();
   if(state.screen!=="admin") return;
   document.querySelectorAll("[data-admin-tab]").forEach(b=>{ b.onclick = ()=>{ admin.status = b.dataset.adminTab; admin.expanded = {}; loadAdminReports(); }; });
   const rf = document.getElementById("adminRefreshBtn"); if(rf) rf.onclick = loadAdminReports;
@@ -2124,7 +2267,7 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "44";
+const QUESTIONS_VERSION = "45";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -2512,7 +2655,7 @@ function importCustom(items){
     if(!e){ e = {topic:topicName, category:plainLabel(it.category||"Shared", 80) || "Shared", subject:sid, questions:[]}; custom.push(e); }
     const q = it.question;
     e.questions.push({ id:String(q.id), prompt:String(q.prompt||""), solution:String(q.solution||""), hints:Array.isArray(q.hints)?q.hints.map(String):[], marks:Math.max(1, parseInt(q.marks)||1),
-      year:plainLabel(q.year, 40), paper:plainLabel(q.paper, 80), link:"", subtopic:plainLabel(q.subtopic, 120), ...(typeof q.calculator==="boolean" ? {calculator:q.calculator} : {}), ...(Array.isArray(q.answers) ? {answers:q.answers.map(String).slice(0,20)} : q.answer!==undefined ? {answers:[String(q.answer)]} : {}), ...(q.exact ? {exact:true} : {}), ...(Array.isArray(q.roots) ? {roots:q.roots.map(String).slice(0,10), variable:String(q.variable||"x").slice(0,3)} : {}), ...(q.table ? {table:tableToText(q.table).slice(0,5000)} : {}), ...(Array.isArray(q.parts) ? {parts:q.parts.slice(0,10).map(pp=>({label:String(pp.label||""), answers:acceptedList(pp).slice(0,20), ...(pp.exact?{exact:true}:{})}))} : {}), ...(q.diagram && safeImage(q.diagram.image) ? {diagram:{image:safeImage(q.diagram.image), caption:String(q.diagram.caption||"").slice(0,300), alt:String(q.diagram.alt||"Diagram").slice(0,300)}} : {}) });
+      year:plainLabel(q.year, 40), paper:plainLabel(q.paper, 80), link:"", subtopic:plainLabel(q.subtopic, 120), ...(typeof q.calculator==="boolean" ? {calculator:q.calculator} : {}), ...(Array.isArray(q.alt) ? {alt:q.alt.slice(0,3).map(a=>({title:plainLabel(a&&a.title, 80), steps:String(a&&a.steps||"").slice(0,4000)}))} : {}), ...(Array.isArray(q.answers) ? {answers:q.answers.map(String).slice(0,20)} : q.answer!==undefined ? {answers:[String(q.answer)]} : {}), ...(q.exact ? {exact:true} : {}), ...(Array.isArray(q.roots) ? {roots:q.roots.map(String).slice(0,10), variable:String(q.variable||"x").slice(0,3)} : {}), ...(q.table ? {table:tableToText(q.table).slice(0,5000)} : {}), ...(Array.isArray(q.parts) ? {parts:q.parts.slice(0,10).map(pp=>({label:String(pp.label||""), answers:acceptedList(pp).slice(0,20), ...(pp.exact?{exact:true}:{})}))} : {}), ...(q.diagram && safeImage(q.diagram.image) ? {diagram:{image:safeImage(q.diagram.image), caption:String(q.diagram.caption||"").slice(0,300), alt:String(q.diagram.alt||"Diagram").slice(0,300)}} : {}) });
     have.add(q.id); added++;
   });
   if(added) saveCustom(custom);
@@ -2676,7 +2819,7 @@ function startInboxPolling(){
 }
 
 // ---------- saving shared things ----------
-function payloadQuestionCount(kind, p){ return kind==="deck" ? ((p && p.questionIds) || []).length : 1; }
+function payloadQuestionCount(kind, p){ return kind==="deck" || kind==="lesson" ? ((p && p.questionIds) || []).length : 1; }
 function saveSharedThing(kind, title, p){
   p = p || {};
   if(kind==="deck"){
@@ -2722,16 +2865,16 @@ function renderInbox(){
     const seen = seenKeys();
     const rows = inbox.items.map((it,i)=>{
       const n = payloadQuestionCount(it.kind, it.payload);
-      const src = it.source==="group" ? `@${esc(it.from_user||"someone")} in ${esc(it.group_name||"a group")}` : `from @${esc(it.from_user||"someone")}`;
+      const src = it.source==="assigned" ? `set by @${esc(it.from_user||"your tutor")}` : it.source==="group" ? `@${esc(it.from_user||"someone")} in ${esc(it.group_name||"a group")}` : `from @${esc(it.from_user||"someone")}`;
       return `<button class="inbox-row" data-inbox-item="${i}">
-        <span class="inbox-icon" aria-hidden="true">${it.kind==="deck" ? "📚" : "❓"}</span>
+        <span class="inbox-icon" aria-hidden="true">${it.kind==="lesson" ? "📝" : it.kind==="deck" ? "📚" : "❓"}</span>
         <span class="inbox-text"><span class="social-name">${esc(it.title)}${seen.has(it.item_key) ? "" : ` <span class="new-pill">New</span>`}</span>
-          <span class="qlist-topic">${it.kind==="deck" ? `Deck · ${n} question${n===1?"":"s"}` : "Question"} · ${src} · ${fmtWhen(it.created_at)}</span></span>
+          <span class="qlist-topic">${it.kind==="lesson" ? "1-hour lesson" : it.kind==="deck" ? `Deck · ${n} question${n===1?"":"s"}` : "Question"} · ${src} · ${fmtWhen(it.created_at)}</span></span>
         <span class="subject-card-go" aria-hidden="true">›</span>
       </button>`;
     }).join("");
     return `${head}${err}
-      <div class="card">${rows || `<div class="sub" style="margin:0;">Nothing here yet. When a friend sends you a deck, or someone shares one in your groups, it appears here. To share one of your own, open Decks and press "Share with friends or groups".</div>`}</div>
+      <div class="card">${rows || `<div class="sub" style="margin:0;">Nothing here yet. When a friend sends you a deck, someone shares one in your groups, or your tutor sets you work, it appears here. To share one of your own, open Decks and press "Share with friends or groups".</div>`}</div>
       ${inbox.items.length && unseen ? `<button class="skip-link" id="markAllSeenBtn">Mark all as seen</button>` : ""}`;
   }
 }
@@ -2744,8 +2887,14 @@ function renderSharedItem(){
   const back = `<button class="link-btn" id="sharedBackBtn">Back</button>`;
   const canReport = it.item_key && it.source!=="sent";
   const reportLink = canReport ? ` · <button class="link-btn" style="font-size:inherit;" data-report-kind="${it.item_key[0]==="g" ? "group_share" : "friend_share"}" data-report-target="${esc(it.item_key.slice(1))}" data-report-label="this ${esc(it.kind==="deck" ? "deck" : "question")}">Report</button>` : "";
-  const src = it.source==="group" ? `Shared by @${esc(it.from_user||"someone")} in ${esc(it.group_name||"a group")}` :
+  const src = it.source==="assigned" ? `Set by @${esc(it.from_user||"your tutor")}` : it.source==="group" ? `Shared by @${esc(it.from_user||"someone")} in ${esc(it.group_name||"a group")}` :
               it.source==="sent" ? "You sent this" : `Sent by @${esc(it.from_user||"someone")}`;
+  if(it.kind==="lesson") return `<div class="toprow"><h2>${esc(it.title)}</h2>${back}</div>
+      <div class="card"><div class="qlist-topic" style="margin-bottom:4px;">${src} · ${fmtWhen(it.created_at)}</div>
+        <div class="sub" style="margin:0 0 12px;">A 1-hour lesson with ${(p.questionIds||[]).length} questions, going from easier to harder in each topic.</div>
+        <ul class="plan-list">${(Array.isArray(p.sections) ? p.sections : []).map(s=>`<li><b>${Number(s.from)||0}–${Number(s.to)||0} min</b><span>${esc(plainLabel(s.title,120))} (${(s.ids||[]).length} questions)</span></li>`).join("")}</ul>
+        <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise on screen</button></div>
+        <button class="skip-link" id="sharedDeleteBtn">Remove from my Shared list</button></div>`;
   if(it.kind==="deck"){
     const ids = (p.questionIds||[]).map(String);
     const ready = questionsReadyFor(ids);
@@ -2792,6 +2941,8 @@ function attachInboxHandlers(){
       if(inbox.viewFrom==="group" && social.group){ state.screen = "group"; render(); loadGroupTab(); }
       else { state.screen = "inbox"; render(); }
     };
+    const ol = document.getElementById("setLessonOpenBtn"); if(ol) ol.onclick = ()=>{ ol.disabled = true; openSetLesson(it.payload||{}); };
+    const pl = document.getElementById("setLessonPractiseBtn"); if(pl) pl.onclick = ()=>practiseIds(((it.payload||{}).questionIds||[]).map(String), "decks");
     const save = document.getElementById("sharedSaveBtn");
     if(save) save.onclick = ()=>{
       const r = saveSharedThing(it.kind, it.title, it.payload);
@@ -2824,7 +2975,7 @@ const TAB_ICONS = {
   friends:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/>',
   shop:'<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
 };
-const TAB_FOR_SCREEN = { home:"home", select:"home", stats:"home", browse:"home", manage:"home", admin:"home",
+const TAB_FOR_SCREEN = { home:"home", select:"home", stats:"home", browse:"home", manage:"home", admin:"home", adminUser:"home",
   decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home" };
 function goTab(tab){
   state.editForm = null; state.backTo = "home";
@@ -3517,6 +3668,11 @@ function solutionHtml(text){
   return solutionLines(text).map(l=> l.text.trim()==="" && !l.marks.length ? `<div class="sol-gap"></div>`
     : `<div class="sol-line"><span class="sol-text">${esc(l.text)}</span>${markBadges(l.marks)}</div>`).join("");
 }
+// Other valid methods for the same question: "alt": [{ "title": "Using energy", "steps": "..." }]
+function altHtml(q, open){
+  return (Array.isArray(q.alt) ? q.alt : []).filter(a=>a && a.steps).map(a=>
+    `<details class="alt-sol"${open ? " open" : ""}><summary>Another way: ${esc(a.title||"a different method")}</summary><div>${solutionHtml(String(a.steps))}</div></details>`).join("");
+}
 function hasMarkTags(q){ return solutionLines(q.solution).some(l=>l.marks.length); }
 function questionFamily(q){
   // Numbered GCSE science additions have independent prompts even when their
@@ -3734,7 +3890,7 @@ function msDocHtml(doc){
       ${doc.lesson ? `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${figureHtml(q)}` : ""}
       ${q.table ? diagramHtml({table:q.table}, "answers") : ""}
       ${doc.lesson && (q.hints||[]).length ? `<div class="ls-hints"><strong>Prompts if stuck:</strong><ul style="margin:0;padding-left:18px;">${q.hints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
-      <div class="ms-sol">${solutionHtml(q.solution)}</div>
+      <div class="ms-sol">${solutionHtml(q.solution)}${altHtml(q, true)}</div>
       ${tagged ? "" : `<div class="ms-note">Total ${q.marks||1} mark${(q.marks||1)===1?"":"s"}. A line-by-line mark breakdown isn't available for this question yet: award marks for correct method and a correct final answer.</div>`}
     </section>`;
   }).join("");
@@ -3746,15 +3902,16 @@ function msDocHtml(doc){
 function renderPaperView(){
   const doc = paper.doc; if(!doc) return renderPaperSetup();
   const short = doc.total < doc.target;
-  const what = doc.lesson ? ["Student sheet","Tutor copy"] : ["Question paper","Mark scheme"];
-  return `<div class="toprow no-print"><h2>${doc.lesson ? "Your lesson" : "Your paper"}</h2><button class="link-btn" id="paperEditBtn">Change options</button></div>
+  const what = doc.assigned ? ["Lesson sheet","Answers"] : doc.lesson ? ["Student sheet","Tutor copy"] : ["Question paper","Mark scheme"];
+  return `<div class="toprow no-print"><h2>${doc.lesson ? "Your lesson" : "Your paper"}</h2><button class="link-btn" id="paperEditBtn">${doc.assigned ? "Back" : "Change options"}</button></div>
     <div class="card no-print">
       <div class="sub" style="margin:0 0 10px;">${doc.questions.length} questions · ${doc.total} marks${short ? ` (the closest to ${doc.target} these topics allow)` : ""}. To make a PDF, press Save and choose <strong>Save as PDF</strong> (on a phone: Print, then Share → Save to Files).</div>
       <div class="auth-tabs"><button type="button" data-paper-view="paper" class="${paper.view==="paper"?"on":""}">${what[0]}</button><button type="button" data-paper-view="ms" class="${paper.view==="ms"?"on":""}">${what[1]}</button></div>
       <div class="btn-row" style="margin-top:0;">
         <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} as PDF</button>
-        <button class="btn-ghost" id="paperNewBtn">New questions</button>
+        ${doc.assigned ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
       </div>
+      ${isAdmin && students.view && doc.lesson && !doc.assigned ? `<div class="btn-row"><button class="btn-primary" id="paperAssignBtn">Set for @${esc(students.view.username)}</button></div>` : ""}
       ${!isGcse(doc.subject) && !doc.lesson && paper.view==="paper" ? extraPagesToggleHtml() : ""}
       <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save as a deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise on screen</button></div>
     </div>
@@ -3800,9 +3957,10 @@ function attachPaperHandlers(){
     };
   }
   if(state.screen==="paperView"){
-    const ed = document.getElementById("paperEditBtn"); if(ed) ed.onclick = ()=>{ state.screen = paper.doc.lesson ? "lessonSetup" : "paperSetup"; render(); window.scrollTo(0,0); };
+    const ed = document.getElementById("paperEditBtn"); if(ed) ed.onclick = ()=>{ state.screen = paper.doc.assigned ? "inbox" : paper.doc.lesson ? "lessonSetup" : "paperSetup"; render(); window.scrollTo(0,0); };
     document.querySelectorAll("[data-paper-view]").forEach(b=>{ b.onclick = ()=>{ paper.view = b.dataset.paperView; render(); }; });
     const pr = document.getElementById("paperPrintBtn"); if(pr) pr.onclick = printPaper;
+    const as = document.getElementById("paperAssignBtn"); if(as) as.onclick = ()=>setWork("lesson", `${subjectInfo(paper.doc.subject).name} lesson: ${paper.doc.lesson.topics.join(" and ")}`, lessonPayload(paper.doc), as);
     const nw = document.getElementById("paperNewBtn"); if(nw) nw.onclick = ()=>{ const r = paper.doc.lesson ? buildLesson() : buildPaper(); if(!r.error){ paper.doc = r; paper.view = "paper"; render(); window.scrollTo(0,0); } };
     const dk = document.getElementById("paperDeckBtn");
     if(dk) dk.onclick = ()=>{
@@ -5023,6 +5181,7 @@ function render(){
   else if(state.screen === "browse") html = renderBrowse();
   else if(state.screen === "decks") html = renderDecks();
   else if(state.screen === "admin") html = renderAdmin();
+  else if(state.screen === "adminUser") html = isAdmin ? renderStudent() : renderHome();
   else if(state.screen === "shop") html = renderShop();
   else if(state.screen === "friends") html = renderFriendsPage();
   else if(state.screen === "group") html = renderGroupPage();
@@ -5429,7 +5588,7 @@ function renderReview(){
       ${practiceInkHtml(q, "answers")}
       ${q.inspiredBy ? `<div class="sub" style="font-style:italic;margin-top:-6px;">${esc(q.inspiredBy)}</div>` : ""}
       ${hintsHtml}
-      <div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>
+      <div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>
       ${q.rating ? (q.auto ? `<div class="sub" style="margin-top:8px;">Marked automatically: ${q.rating==="correct" ? `correct${q.wrongTries ? ` after ${q.wrongTries} wrong ${q.wrongTries===1?"try":"tries"}` : ""}` : "not answered correctly"}.</div>` : ratingBlock) : ""}
       <button class="btn-primary" id="returnPracticeBtn" style="margin-top:14px;">Back to practice</button>
     </div>`;
@@ -5464,7 +5623,7 @@ function renderPractice(){
   if(!state.ans) resetAnswerState();
   const solBtn = !state.solutionShown && !typed ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
   const answerBox = typed ? answerBoxHtml(q) : "";
-  const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
+  const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
   const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
     <div>
       <p>How did it go?</p>

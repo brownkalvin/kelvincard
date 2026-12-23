@@ -27,10 +27,16 @@
             "A percentage means out of 100.",
             "Find 1% or 4% first."
           ],
-          "solution": "20% of 320 = 20/100 \\times 320 [M1]\n= 64 [A1]",
+          "solution": "$10\\%$ of $320$ is $320 \\div 10 = 32$ [M1]\n$20\\%$ is twice as much: $2 \\times 32 = 64$ [A1]",
           "subtopic": "Percentages",
           "answer": "64",
-          "id": "gcse-h-2017jun-p1-q15a"
+          "id": "gcse-h-2017jun-p1-q15a",
+          "alt": [
+            {
+              "title": "Using a multiplier",
+              "steps": "$20\\% = 0.2$\n$0.2 \\times 320 = 64$"
+            }
+          ]
         }
       ]
     },
@@ -171,7 +177,7 @@
             "Multiply the ordinary numbers and the powers of 10 separately.",
             "Adjust so the first number is at least 1 and less than 10."
           ],
-          "solution": "3.6\\times 5=18 [M1]\n10^7\\times10^2=10^9 [M1]\nStandard form: $1.8 × 10^10$ [A1]",
+          "solution": "Numbers: $3.6 \\times 5 = 18$ [M1]\nPowers of 10: $10^7 \\times 10^2 = 10^9$ [M1]\n$18 \\times 10^9$ is not in standard form, because $18$ is more than 10. $18 = 1.8 \\times 10^1$, so the answer is $1.8 \\times 10^{10}$ [A1]",
           "subtopic": "Standard form",
           "answers": [
             "1.8 × 10^10",
@@ -222,7 +228,7 @@
             "Look for the largest square factor.",
             "Use $\\sqrt{ab}=\\sqrt a\\sqrt b$."
           ],
-          "solution": "$12=4\\times 3$ [M1]\n$\\sqrt{12}=2√3$ [A1]",
+          "solution": "Find a square factor: $\\sqrt{12} = \\sqrt{4 \\times 3}$ [M1]\n$= \\sqrt{4} \\times \\sqrt{3} = 2\\sqrt{3}$ [A1]",
           "subtopic": "Simplifying surds",
           "answer": "2√3",
           "id": "gcse-h-2017nov-p1-q13a"
@@ -253,10 +259,16 @@
             "List prime factors or common factors.",
             "Choose the greatest factor common to both numbers."
           ],
-          "solution": "Find the common factors of 72 and 54. [M1]\nHCF = 18 [A1]",
+          "solution": "$72 = 2^3 \\times 3^2$ and $54 = 2 \\times 3^3$ [M1]\nBoth contain one 2 and two 3s, so HCF $= 2 \\times 3^2 = 18$ [A1]",
           "subtopic": "HCF and LCM",
           "answer": "18",
-          "id": "gcse-h-2017nov-p1-q04a"
+          "id": "gcse-h-2017nov-p1-q04a",
+          "alt": [
+            {
+              "title": "Listing factors",
+              "steps": "Factors of 72: 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72\nFactors of 54: 1, 2, 3, 6, 9, 18, 27, 54\nThe biggest number in both lists is 18"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-factors-multiples-and-01",
@@ -273,6 +285,12 @@
             "10 12",
             "10:12",
             "10.12"
+          ],
+          "alt": [
+            {
+              "title": "Listing the times",
+              "steps": "First bus: 18, 36, 54, 72 minutes\nSecond bus: 24, 48, 72 minutes\nThey first match at 72 minutes, which is 10 12"
+            }
           ]
         },
         {
@@ -336,10 +354,16 @@
             "Let x equal the recurring decimal.",
             "Multiply by 10 and subtract the original equation."
           ],
-          "solution": "Let $x=0.\\overline{3}$. [M1]\n$10x=3.\\overline{3}$, so $9x=3$. [M1]\n$x=\\dfrac{3}{9}=\\dfrac{1}{3}$. [A1]",
+          "solution": "Let $x = 0.\\overline{3}$, so $10x = 3.\\overline{3}$ [M1]\nSubtract to remove the recurring part: $10x - x = 3.\\overline{3} - 0.\\overline{3}$, so $9x = 3$ [M1]\n$x = \\dfrac{3}{9} = \\dfrac{1}{3}$ [A1]",
           "subtopic": "Recurring decimals",
           "answer": "1/3",
-          "id": "gcse-h-2018nov-p1-q12a"
+          "id": "gcse-h-2018nov-p1-q12a",
+          "alt": [
+            {
+              "title": "Using a fraction you know",
+              "steps": "$1 \\div 9 = 0.111\\ldots$, so $0.\\overline{1} = \\dfrac19$\n$0.\\overline{3} = 3 \\times \\dfrac19 = \\dfrac13$"
+            }
+          ]
         }
       ]
     },
@@ -426,10 +450,16 @@
             "Use a written method or calculator if allowed.",
             "Check the size of your answer by estimating."
           ],
-          "solution": "Multiply 781 by 74. [M1]\n= 57794 [A1]",
+          "solution": "$781 \\times 70 = 54\\,670$ and $781 \\times 4 = 3124$ [M1]\n$54\\,670 + 3124 = 57\\,794$ [A1]",
           "subtopic": "Multiplication",
           "answer": "57794",
-          "id": "gcse-h-2017jun-p1-q07a"
+          "id": "gcse-h-2017jun-p1-q07a",
+          "alt": [
+            {
+              "title": "The grid method",
+              "steps": "Split 781 into 700, 80 and 1, and 74 into 70 and 4\n$700 \\times 70 = 49\\,000$, $80 \\times 70 = 5600$, $1 \\times 70 = 70$\n$700 \\times 4 = 2800$, $80 \\times 4 = 320$, $1 \\times 4 = 4$\nAdd all six: $57\\,794$"
+            }
+          ]
         }
       ]
     },
@@ -526,7 +556,7 @@
             "Use the product rule for counting.",
             "Multiply the number of choices at each stage."
           ],
-          "solution": "Number = 6\\times 2\\times 4 [M1]\n= 48 [A1]",
+          "solution": "Multiply the number of choices for each course: $6 \\times 2 \\times 4$ [M1]\n$= 48$ meals [A1]",
           "subtopic": "Product rule for counting",
           "answer": "48",
           "id": "gcse-h-2017nov-p1-q05a"
@@ -612,7 +642,7 @@
             "Subtract 4 from both sides.",
             "Then divide by 7."
           ],
-          "solution": "$7x=35$ [M1]\n$x=5$ [A1]",
+          "solution": "Subtract 4 from both sides: $7x = 35$ [M1]\nDivide both sides by 7: $x = 5$ [A1]",
           "subtopic": "Linear equations",
           "answer": "5",
           "id": "gcse-h-2017jun-p1-q17a"
@@ -631,6 +661,12 @@
           "answers": [
             "-14",
             "x = -14"
+          ],
+          "alt": [
+            {
+              "title": "Making the denominators the same",
+              "steps": "$\\dfrac{2(2x + 1)}{6} = \\dfrac{3(x - 4)}{6}$\nThe denominators match, so the tops are equal: $4x + 2 = 3x - 12$\n$x = -14$"
+            }
           ]
         },
         {
@@ -733,10 +769,16 @@
             "Add the equations to eliminate y.",
             "Then substitute back to find the other variable."
           ],
-          "solution": "Adding gives $3x=9$ [M1]\n$x=3$ [M1]\nSubstitute to get $y=4$ [A1]",
+          "solution": "Add the equations to remove $y$: $3x = 9$ [M1]\n$x = 3$ [M1]\nSubstitute into $2x + y = 10$: $6 + y = 10$, so $y = 4$ [A1]\nCheck in the other equation: $3 - 4 = -1$",
           "subtopic": "Linear simultaneous equations",
           "answer": "x=3, y=4",
-          "id": "gcse-h-2017jun-p1-q08a"
+          "id": "gcse-h-2017jun-p1-q08a",
+          "alt": [
+            {
+              "title": "Substitution",
+              "steps": "Rearrange the second equation: $y = x + 1$\nPut this into the first: $2x + (x + 1) = 10$\n$3x = 9$, so $x = 3$ and $y = 4$"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-simultaneous-equations-01",
@@ -753,7 +795,13 @@
             "(3, 4) and (-4, -3)",
             "(-4, -3) and (3, 4)"
           ],
-          "answer": "(3, 4) and (-4, -3)"
+          "answer": "(3, 4) and (-4, -3)",
+          "alt": [
+            {
+              "title": "Checking with a sketch",
+              "steps": "$x^2 + y^2 = 25$ is a circle with centre $(0, 0)$ and radius 5, and $y = x + 1$ is a straight line with gradient 1\nA line can cross a circle twice, so expect two pairs of answers\n$(3, 4)$ is on both, because $9 + 16 = 25$ and $4 = 3 + 1$\n$(-4, -3)$ is on both, because $16 + 9 = 25$ and $-3 = -4 + 1$"
+            }
+          ]
         }
       ]
     },
@@ -788,7 +836,7 @@
             "Factorise the quadratic.",
             "Set each factor equal to zero."
           ],
-          "solution": "$(x-1)(x-1)=0$ [M1]\n$x=1$ or $x=1$ [M1]\nBoth roots satisfy the equation. [A1]",
+          "solution": "$-1$ and $-1$ multiply to $1$ and add to $-2$, so $(x - 1)(x - 1) = 0$ [M1]\nThis is $(x - 1)^2 = 0$, so $x - 1 = 0$ [M1]\n$x = 1$ only. This is a repeated root, so the curve just touches the $x$-axis there [A1]",
           "subtopic": "Solving quadratics",
           "answer": "1, 1",
           "id": "gcse-h-2017jun-p2-q06c"
@@ -855,6 +903,12 @@
           "answers": [
             "1 < x < 4",
             "x > 1 and x < 4"
+          ],
+          "alt": [
+            {
+              "title": "Trying the boundary",
+              "steps": "The area is exactly 27 when $(x + 5)(x - 1) = 27$\n$x = 4$ works, because $9 \\times 3 = 27$\nFor positive sides, a bigger $x$ gives a bigger area, so $x$ must be less than 4\nThe width must be positive, so $x > 1$. Therefore $1 < x < 4$"
+            }
           ]
         },
         {
@@ -1010,7 +1064,13 @@
           ],
           "solution": "(a) $(x-3)^2-9+11$ [M1]\n$a=3$, $b=2$ [A1]\n(b) $(3,2)$ [B1]\n(c) The minimum value of $y$ is 2, which is above the axis [C1]",
           "calculator": false,
-          "subtopic": "Quadratic and other graphs"
+          "subtopic": "Quadratic and other graphs",
+          "alt": [
+            {
+              "title": "Comparing coefficients",
+              "steps": "For part (a): $(x - a)^2 + b = x^2 - 2ax + a^2 + b$\nCompare the $x$ terms: $-2a = -6$, so $a = 3$\nCompare the constants: $9 + b = 11$, so $b = 2$"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-quadratic-and-other-02",
@@ -1192,6 +1252,12 @@
                 "x = 3"
               ]
             }
+          ],
+          "alt": [
+            {
+              "title": "Using a fact about inverses, for part (b)",
+              "steps": "The graphs of $f$ and $f^{-1}$ are reflections in $y = x$, so for this function they meet on that line\nSolve $2x - 3 = x$, giving $x = 3$"
+            }
           ]
         }
       ]
@@ -1289,7 +1355,13 @@
           ],
           "solution": "$n+(n+1)+(n+2)$ [M1]\n$=3n+3$ [M1]\n$=3(n+1)$, which is a multiple of 3 [A1]",
           "calculator": false,
-          "subtopic": "Algebraic proof"
+          "subtopic": "Algebraic proof",
+          "alt": [
+            {
+              "title": "Starting from the middle number",
+              "steps": "Call the integers $n - 1$, $n$ and $n + 1$\nTheir sum is $3n$, which is a multiple of 3"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-algebraic-proof-02",
@@ -1300,7 +1372,13 @@
           ],
           "solution": "$(2n+3)^2-(2n+1)^2$ [M1]\n$=4n^2+12n+9-(4n^2+4n+1)$ [M1]\n$=8n+8$ [A1]\n$=8(n+1)$, which is a multiple of 8 [A1]",
           "calculator": false,
-          "subtopic": "Algebraic proof"
+          "subtopic": "Algebraic proof",
+          "alt": [
+            {
+              "title": "The difference of two squares",
+              "steps": "$(2n + 3)^2 - (2n + 1)^2 = [(2n + 3) + (2n + 1)][(2n + 3) - (2n + 1)]$\n$= (4n + 4)(2) = 8(n + 1)$, which is a multiple of 8"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-algebraic-proof-03",
@@ -1311,7 +1389,13 @@
           ],
           "solution": "$(9n^2+6n+1)-(9n^2-6n+1)$ [M1]\n$=12n$ [A1]\n$n$ is an integer, so $12n$ is a multiple of 12 [A1]",
           "calculator": false,
-          "subtopic": "Algebraic proof"
+          "subtopic": "Algebraic proof",
+          "alt": [
+            {
+              "title": "The difference of two squares",
+              "steps": "$(3n + 1)^2 - (3n - 1)^2 = [(3n + 1) + (3n - 1)][(3n + 1) - (3n - 1)]$\n$= 6n \\times 2 = 12n$, which is a multiple of 12"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-algebraic-proof-04",
@@ -1430,7 +1514,7 @@
             "Distance is the area under a velocity–time graph.",
             "Use the area of a triangle."
           ],
-          "solution": "Distance = area under graph. [M1]\nArea = $\\frac12\\times 6\\times 4$ [M1]\n= 12 m [A1]",
+          "solution": "On a velocity–time graph, distance is the area underneath [M1]\nArea of the triangle $= \\frac12 \\times 6 \\times 4$ [M1]\n$= 12$ m [A1]",
           "subtopic": "Area under a graph",
           "answer": "12 m",
           "id": "gcse-h-2017nov-p3-q03a"
@@ -1529,7 +1613,7 @@
             "Factorise the numerator as a difference of two squares.",
             "Cancel the common factor."
           ],
-          "solution": "$x^2-64=(x-8)(x+8)$ [M1]\nAnswer: $x+8$, where $x\\ne 8$ [A1]",
+          "solution": "The top is a difference of two squares: $x^2 - 64 = (x - 8)(x + 8)$ [M1]\nCancel the common factor $(x - 8)$: the answer is $x + 8$, where $x \\ne 8$ [A1]",
           "subtopic": "Simplifying algebraic fractions",
           "answer": "x + 8",
           "id": "gcse-h-2017jun-p1-q10a"
@@ -1614,10 +1698,16 @@
             "There are 7 equal parts altogether.",
             "Find one part, then multiply by the blue ratio number."
           ],
-          "solution": "One part = 42\\div 7=6 [M1]\nBlue = 4\\times 6 [M1]\n= 24 [A1]",
+          "solution": "There are $3 + 4 = 7$ parts, so one part is $42 \\div 7 = 6$ [M1]\nBlue is 4 parts: $4 \\times 6$ [M1]\n$= 24$ [A1]",
           "subtopic": "Sharing in a ratio",
           "answer": "24",
-          "id": "gcse-h-2017nov-p1-q08a"
+          "id": "gcse-h-2017nov-p1-q08a",
+          "alt": [
+            {
+              "title": "Using a fraction",
+              "steps": "4 of the 7 parts are blue, so $\\dfrac47$ of the counters are blue\n$\\dfrac47 \\times 42 = 24$"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-ratio-01",
@@ -1656,7 +1746,13 @@
           "solution": "$y=kx^2$, so $36=9k$ [M1]\n$k=4$ [A1]\n$y=4\\times25=100$ [A1]",
           "calculator": false,
           "subtopic": "Direct and inverse proportion",
-          "answer": "100"
+          "answer": "100",
+          "alt": [
+            {
+              "title": "Using multipliers",
+              "steps": "$x$ is multiplied by $\\dfrac53$, so $y$ is multiplied by $\\left(\\dfrac53\\right)^2 = \\dfrac{25}{9}$\n$36 \\times \\dfrac{25}{9} = 100$"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-direct-and-inverse-02",
@@ -1692,7 +1788,13 @@
           "solution": "$y=\\dfrac kx$, so the new value is $\\dfrac{k}{1.25x}$ [M1]\n$1\\div1.25=0.8$ [M1]\nDecrease of $20\\%$ [A1]",
           "calculator": true,
           "subtopic": "Direct and inverse proportion",
-          "answer": "20%"
+          "answer": "20%",
+          "alt": [
+            {
+              "title": "Trying a number",
+              "steps": "Say $x = 4$ and $y = 100$, so $xy = 400$\nIncrease $x$ by $25\\%$: $x = 5$\n$y = 400 \\div 5 = 80$, which is a $20\\%$ decrease"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-direct-and-inverse-05",
@@ -1775,7 +1877,13 @@
             "Divide by the multiplier rather than adding the percentage back on."
           ],
           "solution": "$62.40 \\div 0.8$ [M1]\n$= \\pounds 78.00$ [A1]",
-          "answer": "£78.00"
+          "answer": "£78.00",
+          "alt": [
+            {
+              "title": "Finding 10% first",
+              "steps": "$\\pounds 62.40$ is $80\\%$ of the normal price\n$10\\%$ is $62.40 \\div 8 = \\pounds 7.80$\n$100\\%$ is $\\pounds 78$"
+            }
+          ]
         },
         {
           "id": "gcse-h-2024nov-p3-q10b",
@@ -1788,7 +1896,13 @@
             "Divide by the multiplier rather than adding the percentage back on."
           ],
           "solution": "$48.75 \\div 0.65$ [M1]\n$= \\pounds 75.00$ [A1]",
-          "answer": "£75.00"
+          "answer": "£75.00",
+          "alt": [
+            {
+              "title": "Finding 5% first",
+              "steps": "$\\pounds 48.75$ is $65\\%$ of the normal price\n$5\\%$ is $48.75 \\div 13 = \\pounds 3.75$\n$100\\%$ is $20 \\times 3.75 = \\pounds 75$"
+            }
+          ]
         }
       ]
     },
@@ -1852,7 +1966,7 @@
             "Speed = distance ÷ time.",
             "Include the units."
           ],
-          "solution": "Speed = 180\\div 4 [M1]\n= 45 km/h [A1]",
+          "solution": "Speed $=$ distance $\\div$ time $= 180 \\div 4$ [M1]\n$= 45$ km/h [A1]",
           "subtopic": "Speed",
           "answer": "45 km/h",
           "id": "gcse-h-2017jun-p1-q11a"
@@ -1896,7 +2010,7 @@
             "Use multiplier 1.05 each year.",
             "Use compound growth, not simple interest."
           ],
-          "solution": "Multiplier = 1.05 [M1]\nValue = 800\\times(1.05)^5 [M1]\n= £1021.03 [A1]",
+          "solution": "An increase of $5\\%$ is a multiplier of $1.05$ [M1]\nAfter 5 years: $800 \\times 1.05^5$ [M1]\n$= \\pounds 1021.03$ [A1]",
           "subtopic": "Compound growth",
           "answer": "£1021.03",
           "id": "gcse-h-2017jun-p1-q02a"
@@ -1991,7 +2105,7 @@
             "Angles in a triangle sum to 180°.",
             "Subtract the two known angles from 180°."
           ],
-          "solution": "Third angle = $180-60-60$ [M1]\n= 60° [A1]",
+          "solution": "The angles in a triangle add up to $180°$, so the third angle is $180 - 60 - 60$ [M1]\n$= 60°$, so this triangle is equilateral [A1]",
           "subtopic": "Angles in triangles",
           "answer": "60°",
           "id": "gcse-h-2017nov-p1-q18a"
@@ -2046,7 +2160,7 @@
             "Area of a rectangle = length × width.",
             "Give square units."
           ],
-          "solution": "Area = 5\\times 4 [M1]\n= 20 cm² [A1]",
+          "solution": "Area of a rectangle $=$ length $\\times$ width $= 5 \\times 4$ [M1]\n$= 20$ cm$^2$ [A1]",
           "subtopic": "Area of rectangles",
           "answer": "20 cm²",
           "diagram": {
@@ -2136,7 +2250,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 230\" width=\"100%\" style=\"max-width:420px\" role=\"img\"><polygon points=\"40.0,40.0 330.0,40.0 330.0,200.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"318\" y=\"40\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\"/><path d=\"M300.2,183.6 A34,34 0 0 1 330.0,166.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"304.6\" y=\"156.9\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">48°</text><text x=\"28.0\" y=\"40.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text><text x=\"342.0\" y=\"36.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">B</text><text x=\"340.0\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"17\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">C</text><text x=\"340.0\" y=\"120.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" text-anchor=\"start\" dominant-baseline=\"middle\" fill=\"currentColor\">9.3 cm</text></svg>",
             "alt": "Right-angled triangle ABC, right angle at B, angle C = 48°, BC = 9.3 cm."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using the other angle",
+              "steps": "Angle $BAC = 180 - 90 - 48 = 42°$\n$\\tan 42° = \\dfrac{9.3}{AB}$, so $AB = 9.3 \\div \\tan 42° = 10.3$ cm"
+            }
+          ]
         },
         {
           "marks": 3,
@@ -2209,10 +2329,16 @@
             "Use the cosine rule because two sides and the included angle are known.",
             "Square-root only after evaluating the full right-hand side."
           ],
-          "solution": "$c^2=7^2+9^2-2(7)(9)\\cos 60°$ [M1]\n$c^2=67.000$ [M1]\n$c=8.2$ cm [A1]",
+          "solution": "Two sides and the angle between them, so use the cosine rule: $c^2 = 7^2 + 9^2 - 2(7)(9)\\cos 60°$ [M1]\n$c^2 = 130 - 63 = 67$ [M1]\n$c = \\sqrt{67} = 8.2$ cm (1 d.p.) [A1]",
           "subtopic": "Cosine rule",
           "answer": "8.2 cm",
-          "id": "gcse-h-2017jun-p1-q12a"
+          "id": "gcse-h-2017jun-p1-q12a",
+          "alt": [
+            {
+              "title": "Using right-angled triangles",
+              "steps": "Draw the height from the end of the 7 cm side to the 9 cm side\nHeight $= 7\\sin 60° = 6.06$ and base part $= 7\\cos 60° = 3.5$\nThe rest of the base is $9 - 3.5 = 5.5$\nThird side $= \\sqrt{6.06^2 + 5.5^2} = 8.2$ cm"
+            }
+          ]
         }
       ]
     },
@@ -2247,7 +2373,7 @@
             "Use the angle-at-the-centre theorem.",
             "The angle at the centre is twice the angle at the circumference."
           ],
-          "solution": "Centre angle = $2\\times 41°$ [M1]\n= 82° [A1]",
+          "solution": "The angle at the centre is twice the angle at the circumference on the same arc: $2 \\times 41°$ [M1]\n$= 82°$ [A1]",
           "subtopic": "Circle theorems",
           "answer": "82°",
           "id": "gcse-h-2017jun-p1-q03a"
@@ -2404,7 +2530,7 @@
             "Corresponding lengths use the linear scale factor.",
             "Multiply the smaller length by the scale factor."
           ],
-          "solution": "Length = 6\\times 2 [M1]\n= 12 cm [A1]",
+          "solution": "Every length on the larger shape is 2 times as long: $6 \\times 2$ [M1]\n$= 12$ cm [A1]",
           "subtopic": "Similar shapes",
           "answer": "12 cm",
           "id": "gcse-h-2017nov-p1-q01a"
@@ -2632,7 +2758,13 @@
           "solution": "$\\tan\\theta=\\dfrac59$ [M1]\n$\\theta=29.05\\ldots°$ [A1]\n$90+29.05\\ldots$ [M1]\n$=119°$ [A1]",
           "calculator": true,
           "subtopic": "Bearings",
-          "answer": "119"
+          "answer": "119",
+          "alt": [
+            {
+              "title": "Finding the angle from south",
+              "steps": "At $P$, the angle between south and $PR$ has $\\tan = \\dfrac95$, so it is $60.9°$\nSouth is a bearing of $180°$, so the bearing of $R$ is $180 - 60.9 = 119°$"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-bearings-04",
@@ -2693,7 +2825,7 @@
             "Probability = favourable outcomes ÷ total outcomes.",
             "Simplify the fraction."
           ],
-          "solution": "Total counters = 9 [M1]\n$P(red)=5/9=5/9$ [A1]",
+          "solution": "There are $5 + 4 = 9$ counters altogether [M1]\n$P(\\text{red}) = \\dfrac{5}{9}$ [A1]",
           "subtopic": "Simple probability",
           "answer": "5/9",
           "id": "gcse-h-2017nov-p1-q11a"
@@ -2848,7 +2980,7 @@
             "The condition restricts the sample space to French students.",
             "Use the number in both groups over the number in the conditioned group."
           ],
-          "solution": "Conditional probability = $21/35$ [M1]\n= $3/5$ [A1]",
+          "solution": "Only the 35 French students are being chosen from, and 21 of them study Spanish: $\\dfrac{21}{35}$ [M1]\n$= \\dfrac{3}{5}$ [A1]",
           "subtopic": "Conditional probability",
           "answer": "3/5",
           "id": "gcse-h-2017jun-p1-q14a"
@@ -2872,6 +3004,12 @@
             {
               "label": "b",
               "answer": "8/15"
+            }
+          ],
+          "alt": [
+            {
+              "title": "Counting combinations, and adding cases",
+              "steps": "(a) There are $\\dfrac{10 \\times 9}{2} = 45$ possible pairs and $\\dfrac{7 \\times 6}{2} = 21$ milk pairs: $\\dfrac{21}{45} = \\dfrac{7}{15}$\n(b) Dark–dark, dark–milk or milk–dark: $\\dfrac{3 \\times 2 + 3 \\times 7 + 7 \\times 3}{90} = \\dfrac{48}{90} = \\dfrac{8}{15}$"
             }
           ]
         }
@@ -2903,7 +3041,7 @@
             "Add all the values.",
             "Divide by the number of values."
           ],
-          "solution": "Total = 54 [M1]\nMean = 54\\div5=10.8 [A1]",
+          "solution": "Add the numbers: $9 + 11 + 8 + 17 + 9 = 54$ [M1]\nDivide by how many there are: $54 \\div 5 = 10.8$ [A1]",
           "subtopic": "Mean",
           "answer": "10.8",
           "id": "gcse-h-2017jun-p1-q05a"
@@ -3245,7 +3383,13 @@
           "solution": "$420+380=800$ [M1]\n$\\dfrac{420}{800}\\times60=31.5$ [M1]\n32 students (rounding 31.5 up) [A1]",
           "calculator": true,
           "subtopic": "Sampling",
-          "answer": "32"
+          "answer": "32",
+          "alt": [
+            {
+              "title": "Using the sampling fraction",
+              "steps": "The sample is $\\dfrac{60}{800} = 7.5\\%$ of the college\n$7.5\\%$ of $420 = 31.5$, so 32 students"
+            }
+          ]
         },
         {
           "id": "gcse-h-new-sampling-06",

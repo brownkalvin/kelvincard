@@ -75,8 +75,8 @@
      "marks": 7,
      "prompt": "(i) Explain the trend in melting points across Period 3 from Na to Ar. (5)\n(ii) Explain why sulfur has a higher melting point than phosphorus. (2)",
      "hints": [
-      "Bonding changes.",
-      "S₈ vs P₄."
+      "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+      "Key ideas to use: bonding changes; S₈ vs P₄."
      ],
      "solution": "(i) Na, Mg, Al: metallic bonding, increasing as more delocalised electrons and higher charge [B1]\nSi: giant covalent, highest [B1]\nP, S, Cl: simple molecules with London forces [B1]\nAr: monatomic, lowest [B1]\nMelting point depends on strength of forces broken [B1]\n(ii) S₈ molecules have more electrons than P₄ [B1]\nStronger London forces [B1]",
      "year": "June 2022",
@@ -114,8 +114,8 @@
      "marks": 4,
      "prompt": "(i) Define relative isotopic mass. (1)\n(ii) Explain why Ar values are rarely whole numbers. (1)\n(iii) Magnesium is 79.0 % ²⁴Mg, 10.0 % ²⁵Mg and 11.0 % ²⁶Mg. Calculate Ar. (2)",
      "hints": [
-      "One isotope.",
-      "Weighted mean."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: one isotope; weighted mean."
      ],
      "solution": "(i) Mass of an atom of an isotope relative to 1/12 of a ¹²C atom [B1]\n(ii) Weighted averages of isotopes [B1]\n(iii) (24 × 79.0 + 25 × 10.0 + 26 × 11.0) / 100 [M1]\n= 24.3 [A1]",
      "year": "June 2022",
@@ -153,8 +153,8 @@
      "marks": 7,
      "prompt": "(i) Explain the general trend in first ionisation energy across Period 4 from K to Kr. (3)\n(ii) Explain why the first IEs of the d-block elements are similar. (2)\n(iii) Write an equation for the first IE of iron. (2)",
      "hints": [
-      "Shielding by 3d.",
-      "Gas state."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: shielding by 3d; gas state."
      ],
      "solution": "(i) Increases across the period [B1]\nNuclear charge increases [B1]\nElectrons added to the same shell, similar shielding [B1]\n(ii) Electrons added to inner 3d [B1]\nShield the 4s electrons, cancelling the extra nuclear charge [B1]\n(iii) Fe(g) → Fe⁺(g) + e⁻ [B1 B1]",
      "year": "June 2023",
@@ -179,8 +179,8 @@
      "marks": 6,
      "prompt": "(i) Explain the trend in atomic radius across Period 3. (2)\n(ii) Explain the trend in electrical conductivity from Na to Ar. (4)",
      "hints": [
-      "Nuclear charge.",
-      "Delocalised electrons."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: nuclear charge; delocalised electrons."
      ],
      "solution": "(i) Decreases [B1]\nNuclear charge increases, same shell / shielding [B1]\n(ii) Na to Al: conductivity increases [B1]\nMore delocalised electrons per atom [B1]\nSi: semiconductor [B1]\nP to Ar: non-conductors — no mobile charge [B1]",
      "year": "June 2023",
@@ -192,8 +192,8 @@
      "marks": 6,
      "prompt": "(i) Explain why the second IE of Na is much higher than that of Mg. (3)\n(ii) Sketch the trend in successive IEs of Al and explain. (3)",
      "hints": [
-      "New shell.",
-      "Jump after 3."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: new shell; jump after 3."
      ],
      "solution": "(i) Na's second electron comes from the 2p sub-shell [B1]\nCloser to the nucleus [B1]\nLess shielding [B1]\n(ii) Three gradually increasing values [B1]\nLarge jump to the 4th [B1]\nAl has three outer electrons in shell 3 [B1]",
      "year": "June 2023",
@@ -224,8 +224,8 @@
      "marks": 8,
      "prompt": "(i) Explain how London forces arise. (3)\n(ii) Explain the trend in boiling temperatures of the noble gases. (2)\n(iii) Explain why pentane boils higher than 2,2-dimethylpropane. (3)",
      "hints": [
-      "Instantaneous dipoles.",
-      "Surface contact."
+      "First decide which forces act between the molecules: London forces always, dipoles if the molecule is polar, hydrogen bonds with N, O or F joined to H. Stronger forces need more energy to overcome.",
+      "Key ideas to use: instantaneous dipoles; surface contact."
      ],
      "solution": "(i) Electron density fluctuates, forming an instantaneous dipole [B1]\nInduces a dipole in a neighbouring molecule [B1]\nAttraction between dipoles [B1]\n(ii) More electrons down the group [B1]\nStronger London forces [B1]\n(iii) Same number of electrons [B1]\nPentane is straight, more surface contact [B1]\nStronger London forces [B1]",
      "year": "June 2019",
@@ -237,8 +237,8 @@
      "marks": 8,
      "prompt": "Explain whether each is polar: (i) CCl₄ (2), (ii) CHCl₃ (2), (iii) BF₃ (2), (iv) NH₃ (2). (8)",
      "hints": [
-      "Symmetry.",
-      "Lone pairs."
+      "First decide which forces act between the molecules: London forces always, dipoles if the molecule is polar, hydrogen bonds with N, O or F joined to H. Stronger forces need more energy to overcome.",
+      "Key ideas to use: symmetry; lone pairs."
      ],
      "solution": "(i) Non-polar [B1]\nTetrahedral and symmetrical, dipoles cancel [B1]\n(ii) Polar [B1]\nH in place of Cl makes it unsymmetrical [B1]\n(iii) Non-polar [B1]\nTrigonal planar, symmetrical [B1]\n(iv) Polar [B1]\nPyramidal; dipoles don't cancel [B1]",
      "year": "June 2019",
@@ -263,8 +263,8 @@
      "marks": 12,
      "prompt": "(i) Define covalent bonding. (1)\n(ii) Define metallic bonding. (1)\n(iii) Draw dot-and-cross diagrams of CO₂, N₂ and NH₄⁺. (3)\n(iv) Explain why graphite conducts but diamond doesn't. (3)\n(v) Explain why graphene is strong and conducts. (2)\n(vi) Explain why metals are malleable. (2)",
      "hints": [
-      "Shared pair.",
-      "Delocalised electrons."
+      "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+      "Key ideas to use: shared pair; delocalised electrons."
      ],
      "solution": "(i) Electrostatic attraction between two nuclei and a shared pair of electrons [B1]\n(ii) Attraction between cations and delocalised electrons [B1]\n(iii) CO₂: two double bonds, two lone pairs on each O [B1]\nN₂: triple bond, one lone pair on each N [B1]\nNH₄⁺: four bond pairs, one dative [B1]\n(iv) Graphite: each C bonds to 3 others [B1]\nOne delocalised electron per C, free to move [B1]\nDiamond: all 4 electrons in bonds [B1]\n(v) Strong covalent bonds in a single layer [B1]\nDelocalised electrons [B1]\n(vi) Layers of ions slide [B1]\nMetallic bonding retained [B1]",
      "year": "June 2022",
@@ -289,8 +289,8 @@
      "marks": 10,
      "prompt": "(i) Draw dot-and-cross diagrams of N₂ and N³⁻ in Na₃N. (2)\n(ii) Explain why NH₃ and NH₄⁺ have different shapes and bond angles. (4)\n(iii) 2C₄H₉NH₂ + CH₃COCl → C₄H₉NHCOCH₃ + C₄H₉NH₃⁺Cl⁻. Explain how this shows butylamine is both a nucleophile and a base. (4)",
      "hints": [
-      "Lone pair repulsion.",
-      "Two roles."
+      "Count the bonding pairs and lone pairs around the central atom. Pairs repel to get as far apart as possible, and lone pairs repel more.",
+      "Key ideas to use: lone pair repulsion; two roles."
      ],
      "solution": "(i) N₂: triple bond, one lone pair each [B1]\nN³⁻: 8 outer electrons (5 dots, 3 crosses), 3− charge [B1]\n(ii) NH₃: 3 bond pairs, 1 lone pair — pyramidal [B1]\n107° [B1]\nNH₄⁺: 4 bond pairs — tetrahedral, 109.5° [B1]\nLone pairs repel more than bond pairs [B1]\n(iii) One butylamine donates its lone pair to the δ+ carbon [B1]\nActing as a nucleophile, forming the amide [B1]\nThe other accepts H⁺ (from HCl formed) [B1]\nActing as a base, forming C₄H₉NH₃⁺Cl⁻ [B1]",
      "year": "June 2022",
@@ -399,8 +399,8 @@
      "marks": 9,
      "prompt": "(i) State what happens to bromide ions with concentrated H₂SO₄ and the sulfur product. (1)\n(ii) Give the results of testing bromide with acidified AgNO₃ then ammonia. (1)\n(iii) Explain why AgNO₃ is acidified, and which acid is used. (3)\n(iv) Describe how to confirm molten I₂Cl₆ dissociates into ions. (2)\n(v) Give the shape of ICl₄⁻. (1)\n(vi) For I₂Cl₆ ⇌ ICl₂⁺ + ICl₄⁻ lying to the left, suggest a likely Kc. (1)",
      "hints": [
-      "HNO₃.",
-      "Conductivity."
+      "Positive ions go to the negative electrode and gain electrons; negative ions go to the positive electrode and lose them. In solution, water supplies H⁺ and OH⁻ ions as well.",
+      "Key ideas to use: HNO₃; conductivity."
      ],
      "solution": "(i) Br⁻ oxidised; SO₂ formed [B1]\n(ii) Cream precipitate, soluble only in concentrated NH₃ [B1]\n(iii) Removes CO₃²⁻ / OH⁻ that would give precipitates [B1]\nUse dilute nitric acid [B1]\nHCl adds Cl⁻; H₂SO₄ can precipitate Ag₂SO₄ [B1]\n(iv) Electrodes in molten I₂Cl₆ connected to a bulb / ammeter [B1]\nBulb lights — it conducts, so ions present [B1]\n(v) Square planar [B1]\n(vi) 5.0 × 10⁻³ [B1]",
      "year": "June 2023",
@@ -412,8 +412,8 @@
      "marks": 9,
      "prompt": "(i) Give the oxidation state of I in ICl, ICl₃, ICl₂⁺, ICl₄⁻ and IO₃⁻. (5)\n(ii) Predict the shapes of ICl₂⁺ and ICl₃. (2)\n(iii) Explain why iodine forms more interhalogens than fluorine. (2)",
      "hints": [
-      "Cl −1.",
-      "Count lone pairs."
+      "Aim for 9 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: cl −1; count lone pairs."
      ],
      "solution": "(i) ICl +1 [B1]\nICl₃ +3 [B1]\nICl₂⁺ +3 [B1]\nICl₄⁻ +3 [B1]\nIO₃⁻ +5 [B1]\n(ii) ICl₂⁺: bent (2 bp, 2 lp) [B1]\nICl₃: T-shaped (3 bp, 2 lp) [B1]\n(iii) Iodine is larger [B1]\nCan expand its octet / accommodate more atoms [B1]",
      "year": "June 2023",
@@ -444,8 +444,8 @@
      "marks": 8,
      "prompt": "(i) Identify the gas that relights a glowing splint when nitrates decompose. (1)\n(ii) Name and describe the other gas given off by Group 2 nitrates. (1)\n(iii) Write an equation for the decomposition of NaNO₃. (1)\n(iv) Describe how to compare the thermal stability of carbonates. (2)\n(v) Explain why MgCO₃ decomposes more readily than BaCO₃. (3)",
      "hints": [
-      "NO₂ is brown.",
-      "Polarisation."
+      "Tiny particles have a huge surface area compared with their volume. Link that to why so little is needed, and to the possible risks.",
+      "Key ideas to use: NO₂ is brown; polarisation."
      ],
      "solution": "(i) Oxygen [B1]\n(ii) Nitrogen dioxide, brown [B1]\n(iii) 2NaNO₃ → 2NaNO₂ + O₂ [B1]\n(iv) Heat equal masses / moles with the same heat source; pass gas into limewater [B1]\nTime how long until limewater turns cloudy [B1]\n(v) Mg²⁺ is smaller, same charge — higher charge density [B1]\nPolarises the carbonate ion more [B1]\nWeakening C–O bonds, so less heat needed [B1]",
      "year": "June 2019",
@@ -457,8 +457,8 @@
      "marks": 8,
      "prompt": "(i) Write an equation for the decomposition of Mg(NO₃)₂. (2)\n(ii) Explain why Group 1 nitrates (except Li) decompose differently from Group 2. (2)\n(iii) Explain the trend in thermal stability of Group 2 nitrates. (3)\n(iv) Name a Group 1 carbonate that decomposes on heating. (1)",
      "hints": [
-      "Oxide, NO₂, O₂.",
-      "Lower charge density."
+      "Aim for 8 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: oxide, NO₂, O₂; lower charge density."
      ],
      "solution": "(i) 2Mg(NO₃)₂ → 2MgO + 4NO₂ + O₂ [B1 B1]\n(ii) Group 1 ions have a 1+ charge, lower charge density [B1]\nLess polarisation, so give nitrite + O₂ only [B1]\n(iii) Stability increases down the group [B1]\nCation radius increases, charge density decreases [B1]\nNitrate ion polarised less [B1]\n(iv) Lithium carbonate [B1]",
      "year": "June 2019",
@@ -470,8 +470,8 @@
      "marks": 8,
      "prompt": "(i) Give the flame colours of Li⁺, Na⁺, K⁺, Ca²⁺ and Ba²⁺. (5)\n(ii) Explain the origin of flame colours. (3)",
      "hints": [
-      "Excited electrons.",
-      "Emission."
+      "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+      "Key ideas to use: excited electrons; emission."
      ],
      "solution": "(i) Li⁺ red [B1]\nNa⁺ yellow / orange [B1]\nK⁺ lilac [B1]\nCa²⁺ orange-red / brick red [B1]\nBa²⁺ pale green [B1]\n(ii) Heat promotes electrons to higher energy levels [B1]\nElectrons fall back, releasing energy as light [B1]\nFrequency corresponds to ΔE; specific to each ion [B1]",
      "year": "June 2019",
@@ -483,8 +483,8 @@
      "marks": 9,
      "prompt": "(i) Magnesium powder is left in water with Universal Indicator for a few days. Give two changes seen. (2)\n(ii) Explain how the trend in Group 2 reactivity relates to electron configuration. (3)\n(iii) Explain why Ca + Cl₂ → CaCl₂ is redox, in terms of electrons. (2)\n(iv) 0.035 g of Mg gives 32 cm³ of H₂ with excess HCl. Calculate the molar volume of H₂. (2)",
      "hints": [
-      "Slow reaction, alkaline.",
-      "n(H₂) = n(Mg)."
+      "Group 2 atoms lose two outer electrons. Going down the group these are further away and more shielded, so reactions get faster.",
+      "Key ideas to use: slow reaction, alkaline; n(H₂) = n(Mg)."
      ],
      "solution": "(i) Bubbles of gas [B1]\nIndicator turns blue / purple [B1]\n(ii) Reactivity increases down the group [B1]\nOuter s electrons further from nucleus, more shielding [B1]\nElectrons lost more easily [B1]\n(iii) Ca loses two electrons — oxidised [B1]\nEach Cl gains one electron — reduced [B1]\n(iv) n = 0.035 / 24.3 = 1.44 × 10⁻³ [M1]\n32 / 1.44 × 10⁻³ = 22 200 cm³ mol⁻¹ (22.2 dm³ mol⁻¹) [A1]",
      "year": "June 2022",
@@ -496,8 +496,8 @@
      "marks": 9,
      "prompt": "(i) Give equations for CaO with water and with HCl. (2)\n(ii) Describe the trend in solubility of Group 2 hydroxides and sulfates. (2)\n(iii) Give the pH of Ca(OH)₂(aq) and Mg(OH)₂(aq) roughly and explain. (3)\n(iv) Give two uses of Group 2 compounds. (2)",
      "hints": [
-      "Opposite solubility trends.",
-      "More dissolved OH⁻."
+      "Aim for 9 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: opposite solubility trends; more dissolved OH⁻."
      ],
      "solution": "(i) CaO + H₂O → Ca(OH)₂ [B1]\nCaO + 2HCl → CaCl₂ + H₂O [B1]\n(ii) Hydroxides: more soluble down the group [B1]\nSulfates: less soluble down the group [B1]\n(iii) Ca(OH)₂ about pH 12 [B1]\nMg(OH)₂ about pH 9–10 [B1]\nMg(OH)₂ is less soluble, so fewer OH⁻ ions [B1]\n(iv) Mg(OH)₂ as antacid [B1]\nCa(OH)₂ to neutralise acidic soil [B1]",
      "year": "June 2022",
@@ -509,8 +509,8 @@
      "marks": 6,
      "prompt": "(i) Describe how to carry out a flame test. (3)\n(ii) The flame is yellow. Give the metal ion. (1)\n(iii) Acidified BaCl₂ gives a white precipitate. Give the anion and deduce the formula of the salt. (2)",
      "hints": [
-      "Nichrome wire.",
-      "Sulfate."
+      "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+      "Key ideas to use: nichrome wire; sulfate."
      ],
      "solution": "(i) Clean a nichrome wire in conc. HCl [B1]\nDip into the solid [B1]\nHold in a roaring (blue) Bunsen flame [B1]\n(ii) Na⁺ [B1]\n(iii) SO₄²⁻ [B1]\nNa₂SO₄ [B1]",
      "year": "June 2022",
@@ -522,8 +522,8 @@
      "marks": 6,
      "prompt": "Describe tests for (i) NH₄⁺ (2), (ii) CO₃²⁻ (2), (iii) Cl⁻ (2), with observations. (6)",
      "hints": [
-      "Warm with NaOH.",
-      "Acid then limewater."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: warm with NaOH; acid then limewater."
      ],
      "solution": "(i) Warm with NaOH(aq) [B1]\nGas turns damp red litmus blue [B1]\n(ii) Add dilute HCl [B1]\nGas turns limewater cloudy [B1]\n(iii) Add HNO₃ then AgNO₃ [B1]\nWhite precipitate, soluble in dilute NH₃ [B1]",
      "year": "June 2022",
@@ -535,8 +535,8 @@
      "marks": 6,
      "prompt": "A white solid gives a lilac flame. Its solution gives a cream precipitate with acidified AgNO₃, which dissolves in concentrated but not dilute ammonia.\n(i) Identify the solid. (2)\n(ii) Give the ionic equation for the precipitate. (1)\n(iii) Give the equation for dissolving in ammonia. (2)\n(iv) Explain why HNO₃ is added first. (1)",
      "hints": [
-      "Lilac = K⁺.",
-      "Cream = AgBr."
+      "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+      "Key ideas to use: lilac = K⁺; cream = AgBr."
      ],
      "solution": "(i) K⁺ and Br⁻ [B1]\nKBr [B1]\n(ii) Ag⁺ + Br⁻ → AgBr [B1]\n(iii) AgBr + 2NH₃ → [Ag(NH₃)₂]⁺ + Br⁻ [B1 B1]\n(iv) Removes carbonate / hydroxide ions that would also give precipitates [B1]",
      "year": "June 2022",
@@ -567,8 +567,8 @@
      "marks": 5,
      "prompt": "(i) A crisp packet holds 0.420 g of N₂ at 120 kPa and 20 °C. Calculate its volume in cm³. R = 8.31. (4)\n(ii) Give a reason N₂ is used rather than air. (1)",
      "hints": [
-      "n = 0.0150.",
-      "Unreactive."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: n = 0.0150; unreactive."
      ],
      "solution": "(i) n = 0.420 / 28.0 = 0.0150 mol [M1]\nT = 293 K, p = 120 000 Pa [M1]\nV = 0.0150 × 8.31 × 293 / 120 000 = 3.04 × 10⁻⁴ m³ [M1]\n= 304 cm³ [A1]\n(ii) Unreactive, so prevents oxidation of the crisps [B1]",
      "year": "June 2022",
@@ -580,8 +580,8 @@
      "marks": 5,
      "prompt": "(i) 1.00 g of a gas occupies 820 cm³ at 300 K and 101 kPa. Calculate its Mr. (4)\n(ii) Identify the gas from: N₂, NO, O₂, CO₂. (1)",
      "hints": [
-      "n = pV/RT.",
-      "Compare Mr."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: n = pV/RT; compare Mr."
      ],
      "solution": "(i) n = 101 000 × 8.20 × 10⁻⁴ / (8.31 × 300) [M1]\n= 0.0332 mol [M1]\nMr = 1.00 / 0.0332 [M1]\n= 30.1 [A1]\n(ii) NO (Mr 30) [B1]",
      "year": "June 2022",
@@ -658,8 +658,8 @@
      "marks": 7,
      "prompt": "(i) Calculate the moles in 250 cm³ of gas at 25 °C and 101 kPa. (3)\n(ii) Calculate the pressure of 0.0500 mol of gas in 1.20 dm³ at 50 °C. (3)\n(iii) State one assumption of the ideal gas equation. (1)",
      "hints": [
-      "SI units.",
-      "No intermolecular forces."
+      "Go through moles: mass → moles (divide by Mr), use the ratio in the balanced equation, then moles → what the question asks for.",
+      "Key ideas to use: SI units; no intermolecular forces."
      ],
      "solution": "(i) n = 101 000 × 2.50 × 10⁻⁴ / (8.31 × 298) [M1]\n= 25.25 / 2476 [M1]\n= 0.0102 mol [A1]\n(ii) p = 0.0500 × 8.31 × 323 / 1.20 × 10⁻³ [M1]\n= 1.12 × 10⁵ [M1]\nPa [A1]\n(iii) No intermolecular forces / particles have negligible volume [B1]",
      "year": "June 2023",
@@ -684,8 +684,8 @@
      "marks": 4,
      "prompt": "A compound is 54.5 % C, 9.1 % H and 36.4 % O, Mr 88.\n(i) Calculate the empirical formula. (2)\n(ii) Find the molecular formula. (2)",
      "hints": [
-      "Divide by Ar.",
-      "88 / 44."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: divide by Ar; 88 / 44."
      ],
      "solution": "(i) C 4.54 : H 9.1 : O 2.275 = 2 : 4 : 1 [M1]\nC₂H₄O [A1]\n(ii) 88 / 44 = 2 [M1]\nC₄H₈O₂ [A1]",
      "year": "June 2023",
@@ -729,8 +729,8 @@
      "marks": 4,
      "prompt": "(i) Explain why poly(alkenes) are non-biodegradable. (1)\n(ii) Give one problem with burning PVC and how it is reduced. (2)\n(iii) Give one advantage of biodegradable polymers. (1)",
      "hints": [
-      "Saturated, non-polar.",
-      "HCl."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: saturated, non-polar; HCl."
      ],
      "solution": "(i) Strong non-polar C–C and C–H bonds; not broken down by microorganisms [B1]\n(ii) Releases toxic HCl [B1]\nRemoved by scrubbing with a base [B1]\n(iii) Break down in landfill / reduce plastic pollution [B1]",
      "year": "June 2022",
@@ -742,8 +742,8 @@
      "marks": 4,
      "prompt": "(i) Draw the monomer of –CH₂–CHCl–. (1)\n(ii) Name it. (1)\n(iii) Explain why the polymer has a high Mr but no C=C bonds. (2)",
      "hints": [
-      "Chloroethene.",
-      "π bonds break."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: chloroethene; π bonds break."
      ],
      "solution": "(i) CH₂=CHCl [B1]\n(ii) Chloroethene [B1]\n(iii) Many monomers join [B1]\nπ bonds open up to form single C–C bonds [B1]",
      "year": "June 2022",
@@ -755,8 +755,8 @@
      "marks": 4,
      "prompt": "(i) Define hydrocarbon. (1)\n(ii) Explain why 2,2-dimethylpropane boils at a much lower temperature than pentane. (2)\n(iii) State the products of heterolytic fission of a σ bond. (1)",
      "hints": [
-      "Surface contact.",
-      "Ions."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: surface contact; ions."
      ],
      "solution": "(i) Compound of hydrogen and carbon only [B1]\n(ii) Branched molecule has less surface contact [B1]\nWeaker London forces [B1]\n(iii) Ions (a cation and an anion) [B1]",
      "year": "June 2022",
@@ -768,8 +768,8 @@
      "marks": 4,
      "prompt": "(i) Write equations for complete and incomplete combustion of octane. (2)\n(ii) Explain how a catalytic converter removes NO and CO. (2)",
      "hints": [
-      "CO from incomplete.",
-      "Pt/Rh."
+      "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+      "Key ideas to use: CO from incomplete; Pt/Rh."
      ],
      "solution": "(i) C₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O [B1]\nC₈H₁₈ + 8½O₂ → 8CO + 9H₂O [B1]\n(ii) 2CO + 2NO → 2CO₂ + N₂ [B1]\nOn a platinum / rhodium catalyst [B1]",
      "year": "June 2022",
@@ -781,8 +781,8 @@
      "marks": 4,
      "prompt": "Outline the mechanism for ethane reacting with bromine in UV light, naming each stage. (4)",
      "hints": [
-      "Homolytic fission.",
-      "Three stages."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: homolytic fission; three stages."
      ],
      "solution": "Initiation: Br₂ → 2Br• [B1]\nPropagation: C₂H₆ + Br• → C₂H₅• + HBr [B1]\nC₂H₅• + Br₂ → C₂H₅Br + Br• [B1]\nTermination: C₂H₅• + Br• → C₂H₅Br [B1]",
      "year": "June 2022",
@@ -794,8 +794,8 @@
      "marks": 5,
      "prompt": "(i) Outline the mechanism for 2-methylbut-1-ene reacting with chlorine. (3)\n(ii) Name the product. (1)\n(iii) Classify each chlorine in the product as primary, secondary or tertiary. (1)",
      "hints": [
-      "Induced dipole.",
-      "Tertiary carbocation."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: induced dipole; tertiary carbocation."
      ],
      "solution": "(i) C=C induces a dipole; arrow from C=C to Clδ+, Cl–Cl breaks [B1]\nTertiary carbocation with Cl on the end carbon [B1]\nCl⁻ lone pair attacks C⁺ [B1]\n(ii) 1,2-dichloro-2-methylbutane [B1]\n(iii) One primary, one tertiary [B1]",
      "year": "June 2022",
@@ -872,8 +872,8 @@
      "marks": 14,
      "prompt": "(i) Give the number of structural isomers of C₅H₁₂. (1)\n(ii) Outline the mechanism for propene + Br₂. (3)\n(iii) Explain why 1,2-dichloropropane doesn't form when Br₂ and NaCl are both present. (2)\n(iv) Explain why 1-bromo-2-chloropropane forms more than 2-bromo-1-chloropropane. (2)\n(v) Discuss stereoisomerism in CHCl=C(CH₃)Br and in lactic acid, CH₃CH(OH)COOH. (6)",
      "hints": [
-      "Carbocation stability.",
-      "E/Z and optical."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: carbocation stability; E/Z and optical."
      ],
      "solution": "(i) 3 [B1]\n(ii) C=C induces dipole in Br₂; arrow to Brδ+ [B1]\nSecondary carbocation [B1]\nBr⁻ attacks [B1]\n(iii) First step needs Br₂ as electrophile [B1]\nCl⁻ only attacks the carbocation — at most one Cl [B1]\n(iv) Br adds first to the end carbon [B1]\nSecondary carbocation more stable, so Cl⁻ attacks C2 [B1]\n(v) Alkene: restricted rotation about C=C [B1]\nTwo different groups on each C — E/Z isomers [B1]\nNamed using CIP priorities: Cl > H, Br > CH₃ [B1]\nLactic acid: chiral C with four different groups [B1]\nEnantiomers: non-superimposable mirror images [B1]\nRotate plane-polarised light in opposite directions [B1]",
      "year": "June 2023",
@@ -885,8 +885,8 @@
      "marks": 14,
      "prompt": "(i) Draw and name the structural isomers of C₅H₁₂. (3)\n(ii) Draw and name all alkene isomers of C₄H₈, including stereoisomers. (5)\n(iii) Explain why but-1-ene has no E/Z isomers. (2)\n(iv) Explain why boiling points of C₅H₁₂ isomers differ. (4)",
      "hints": [
-      "Pentane, 2-methylbutane, 2,2-dimethylpropane.",
-      "But-1-ene, E/Z-but-2-ene, methylpropene."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: pentane, 2-methylbutane, 2,2-dimethylpropane; but-1-ene, E/Z-but-2-ene, methylpropene."
      ],
      "solution": "(i) Pentane [B1]\n2-methylbutane [B1]\n2,2-dimethylpropane [B1]\n(ii) But-1-ene [B1]\nE-but-2-ene [B1]\nZ-but-2-ene [B1]\n2-methylpropene [B1]\nStructures drawn [B1]\n(iii) One C of C=C has two H atoms [B1]\nTwo identical groups [B1]\n(iv) Branching decreases surface contact [B1]\nWeaker London forces [B1]\nPentane highest [B1]\n2,2-dimethylpropane lowest [B1]",
      "year": "June 2023",
@@ -898,8 +898,8 @@
      "marks": 14,
      "prompt": "(i) Give the product and colour change of propene with bromine water. (3)\n(ii) Outline the mechanism for propene + HBr and explain the major product. (6)\n(iii) Give the product of propene with acidified KMnO₄. (2)\n(iv) Give the conditions and product of hydrogenation. (3)",
      "hints": [
-      "Bromohydrin.",
-      "Markovnikov."
+      "The C=C double bond is the reactive part. It opens up so that other atoms can add on, which is why bromine water loses its colour.",
+      "Key ideas to use: bromohydrin; markovnikov."
      ],
      "solution": "(i) Orange to colourless [B1]\n1-bromopropan-2-ol [B1]\nAs water is in excess [B1]\n(ii) Arrow from C=C to H of HBr [B1]\nH–Br bond breaks [B1]\nSecondary carbocation [B1]\nBr⁻ attacks C⁺ [B1]\nMajor: 2-bromopropane [B1]\nSecondary carbocation more stable [B1]\n(iii) Propane-1,2-diol [B1]\nPurple to colourless [B1]\n(iv) H₂, Ni catalyst [B1]\n150 °C [B1]\nPropane [B1]",
      "year": "June 2023",
@@ -1001,8 +1001,8 @@
      "marks": 7,
      "prompt": "(i) A thermometer reads to ±0.5 °C. Calculate the % uncertainty for ΔT = 6.5 °C. (2)\n(ii) Suggest one change to reduce it. (1)\n(iii) A burette reads ±0.05 cm³ per reading. Calculate the % uncertainty for a 50.00 cm³ volume. (2)\n(iv) Explain why a polystyrene cup with a lid is used. (2)",
      "hints": [
-      "Two readings.",
-      "Insulation."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: two readings; insulation."
      ],
      "solution": "(i) 2 × 0.5 / 6.5 × 100 [M1]\n= 15 % [A1]\n(ii) Use a more precise thermometer / larger ΔT (more concentrated solutions) [B1]\n(iii) 2 × 0.05 / 50.00 × 100 [M1]\n= 0.2 % [A1]\n(iv) Polystyrene is an insulator [B1]\nLid reduces heat loss by evaporation / convection [B1]",
      "year": "June 2019",
@@ -1027,8 +1027,8 @@
      "marks": 14,
      "prompt": "(i) Describe how to measure an enthalpy of neutralisation accurately. (6)\n(ii) 50.0 cm³ of 2.00 mol dm⁻³ HNO₃ is mixed with 50.0 cm³ of 2.00 mol dm⁻³ KOH. ΔT = 13.5 °C. Calculate ΔneutH. (3)\n(iii) Explain why it is similar to that for HCl/NaOH. (2)\n(iv) Give one reason the experimental value is lower than −57.1. (1)\n(v) Predict ΔT with 1.00 mol dm⁻³ solutions. (2)",
      "hints": [
-      "Extrapolate.",
-      "Same reaction."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: extrapolate; same reaction."
      ],
      "solution": "(i) Measure volumes with burettes / pipettes [B1]\nUse a polystyrene cup with a lid [B1]\nRecord initial temperatures of both [B1]\nMix and stir [B1]\nRecord temperature every 30 s [B1]\nExtrapolate to find maximum ΔT [B1]\n(ii) q = 100 × 4.18 × 13.5 = 5643 J [M1]\nn = 0.100 [M1]\nΔH = −56.4 kJ mol⁻¹ [A1]\n(iii) Both strong acid/strong base [B1]\nReaction is H⁺ + OH⁻ → H₂O in each case [B1]\n(iv) Heat loss to surroundings [B1]\n(v) 6.75 °C [B1]\nHalf the moles, same total mass [B1]",
      "year": "June 2023",
@@ -1046,8 +1046,8 @@
      "marks": 7,
      "prompt": "(i) Sketch the Maxwell–Boltzmann distribution at two temperatures. (3)\n(ii) Use it to explain the effect of temperature on rate. (2)\n(iii) Use it to explain the effect of a catalyst. (2)",
      "hints": [
-      "Area unchanged.",
-      "Ea moves left."
+      "Explain rate with collisions: how often particles collide, and what fraction have at least the activation energy. Say which one the change affects.",
+      "Key ideas to use: area unchanged; ea moves left."
      ],
      "solution": "(i) Axes: number of molecules, energy [B1]\nHigher-T curve lower peak, shifted right [B1]\nSame area [B1]\n(ii) More molecules have E ≥ Ea [B1]\nMore successful collisions per second [B1]\n(iii) Catalyst lowers Ea [B1]\nMore molecules exceed it, same curve [B1]",
      "year": "June 2022",
@@ -1059,8 +1059,8 @@
      "marks": 12,
      "prompt": "Propanone and H₂SO₄ (both in excess) are mixed with iodine. 10.0 cm³ samples are withdrawn, NaHCO₃ is added, and the iodine is titrated with 0.0100 mol dm⁻³ thiosulfate. Titres: 2.0 min 19.2; 5.0 min 15.5; 6.5 min 14.0; 8.0 min 12.1; 10.5 min 9.5; 12.0 min 7.2 cm³.\n(i) Explain why NaHCO₃ is added. (2)\n(ii) Write the ionic equation for the titration. (1)\n(iii) Plot titre against time. (2)\n(iv) Explain how the graph shows zero order in I₂. (3)\n(v) Rate = k[H⁺][propanone]. Identify the rate-determining step from: (1) protonation of propanone; (2) enol formation; (3) enol + I₂. (2)\n(vi) Evaluate a claim that H⁺ is not a catalyst. (2)",
      "hints": [
-      "Quenching.",
-      "Straight line."
+      "Compare two experiments where only one concentration changes. See what happens to the rate: no change is order 0, doubling is order 1, four times is order 2.",
+      "Key ideas to use: quenching; straight line."
      ],
      "solution": "(i) Neutralises the acid catalyst [B1]\nStopping (quenching) the reaction [B1]\n(ii) 2S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2I⁻ [B1]\n(iii) Points plotted with a straight best-fit line [B1 B1]\n(iv) Straight line — constant gradient [B1]\nRate doesn't change as [I₂] falls [B1]\nSo zero order in I₂ [B1]\n(v) Step 1 or 2 — involves H⁺ and propanone but not I₂ [B1]\nI₂ only appears after the RDS [B1]\n(vi) Claim invalid: H⁺ used in step 1 [B1]\nBut regenerated in step 2, so it is a catalyst [B1]",
      "year": "June 2022",
@@ -1085,8 +1085,8 @@
      "marks": 10,
      "prompt": "2NO(g) + O₂(g) → 2NO₂(g); rate = k[NO]²[O₂].\n(i) Explain why measuring total pressure follows this reaction. (1)\n(ii) Give two variables to keep constant. (1)\n(iii) Describe the graph of [NO] against time. (1)\n(iv) Describe the graph of rate against [O₂]. (1)\n(v) Rate is z. Give the new rate if [NO] doubles and [O₂] halves. (1)\n(vi) Draw the enthalpy profile for 2NO + 2CO → 2CO₂ + N₂ (exothermic) with and without Pt. (3)\n(vii) Explain an economic benefit of a catalyst despite its cost. (2)",
      "hints": [
-      "Gas moles decrease.",
-      "4 × ½."
+      "Aim for 10 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: gas moles decrease; 4 × ½."
      ],
      "solution": "(i) 3 mol gas → 2 mol gas, so pressure falls [B1]\n(ii) Temperature and volume [B1]\n(iii) Curve falling with decreasing gradient [B1]\n(iv) Straight line through origin [B1]\n(v) 2z [B1]\n(vi) Products below reactants; ΔH labelled [B1]\nUncatalysed hump labelled Ea [B1]\nLower catalysed hump [B1]\n(vii) Lower temperature needed, saving energy costs [B1]\nCatalyst not used up, so reused [B1]",
      "year": "June 2023",
@@ -1111,8 +1111,8 @@
      "marks": 10,
      "prompt": "(i) Explain how a catalyst increases rate, using a Maxwell–Boltzmann diagram. (4)\n(ii) Explain heterogeneous catalysis. (3)\n(iii) Explain the environmental benefits of catalysts. (3)",
      "hints": [
-      "Lower Ea.",
-      "Adsorption."
+      "Aim for 10 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lower Ea; adsorption."
      ],
      "solution": "(i) Provides alternative pathway [B1]\nLower Ea marked on the diagram [B1]\nLarger area under the curve beyond Ea [B1]\nMore successful collisions per second [B1]\n(ii) Catalyst in a different phase [B1]\nReactants adsorb onto surface; bonds weaken [B1]\nProducts desorb [B1]\n(iii) Lower temperatures — less fuel burnt [B1]\nLess CO₂ [B1]\nHigher atom economy routes / less waste [B1]",
      "year": "June 2023",
@@ -1130,8 +1130,8 @@
      "marks": 12,
      "prompt": "(i) Explain what is meant by dynamic equilibrium. (2)\n(ii) For H₂ + I₂ ⇌ 2HI (ΔH = −9 kJ mol⁻¹), explain the effect on equilibrium position of increasing temperature. (2)\n(iii) Explain the effect of increasing pressure. (2)\n(iv) Explain the effect of adding a catalyst. (2)\n(v) Write Kc. (1)\n(vi) Give the equilibrium in which brown NO₂ forms colourless N₂O₄ and explain the colour change when heated (ΔH negative). (3)",
      "hints": [
-      "Rates equal.",
-      "Exothermic forward."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: rates equal; exothermic forward."
      ],
      "solution": "(i) Forward and reverse rates are equal [B1]\nConcentrations constant in a closed system [B1]\n(ii) Shifts left [B1]\nEndothermic direction favoured [B1]\n(iii) No change [B1]\nEqual gas moles each side [B1]\n(iv) No change [B1]\nSpeeds up both reactions equally [B1]\n(v) Kc = [HI]² / ([H₂][I₂]) [B1]\n(vi) 2NO₂ ⇌ N₂O₄ [B1]\nHeating shifts left (endothermic direction) [B1]\nMixture becomes darker brown [B1]",
      "year": "June 2022",
@@ -1156,8 +1156,8 @@
      "marks": 7,
      "prompt": "2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹.\n(i) Predict and explain the colour change when heated. (2)\n(ii) Explain the effect of increasing pressure on the equilibrium. (2)\n(iii) Explain why a catalyst does not change the colour. (1)\n(iv) State what happens to K when temperature rises. (1)\n(v) Explain why ΔG becomes more negative at higher temperature for N₂O₄ → 2NO₂. (1)",
      "hints": [
-      "Endothermic direction.",
-      "ΔS positive."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: endothermic direction; ΔS positive."
      ],
      "solution": "(i) Darker brown [B1]\nEquilibrium shifts left, in the endothermic direction [B1]\n(ii) Shifts right [B1]\nFewer gas moles [B1]\n(iii) Speeds up both directions equally [B1]\n(iv) K decreases [B1]\n(v) ΔS positive, so −TΔS more negative [B1]",
      "year": "June 2023",
@@ -1188,8 +1188,8 @@
      "marks": 11,
      "prompt": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) at 698 K and 2.40 atm. Equilibrium moles: SO₂ 0.0160, O₂ 0.0120, SO₃ 0.772.\n(i) Calculate Kp with units. (5)\n(ii) Calculate the number of SO₂ molecules. (1)\n(iii) Explain, using Kp, how adding O₂ changes the number of SO₂ molecules. (2)\n(iv) Explain the effect of adding NaOH to 2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O. (2)\n(v) Write Kc for Fe₃O₄(s) + 4H₂(g) ⇌ 3Fe(s) + 4H₂O(g). (1)",
      "hints": [
-      "Total 0.800 mol.",
-      "Solids omitted."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: total 0.800 mol; solids omitted."
      ],
      "solution": "(i) Mole fractions: SO₂ 0.0200, O₂ 0.0150, SO₃ 0.965 [M1]\nPartial pressures: 0.0480, 0.0360, 2.316 atm [M1]\nKp = p(SO₃)² / (p(SO₂)² p(O₂)) [M1]\n= 2.316² / (0.0480² × 0.0360) = 6.47 × 10⁴ [A1]\natm⁻¹ [B1]\n(ii) 0.0160 × 6.022 × 10²³ = 9.64 × 10²¹ [B1]\n(iii) p(O₂) increases, so p(SO₃)²/p(SO₂)² must increase to keep Kp constant [B1]\nSo fewer SO₂ molecules [B1]\n(iv) OH⁻ removes H⁺ [B1]\nEquilibrium shifts left — more yellow CrO₄²⁻ [B1]\n(v) Kc = [H₂O]⁴ / [H₂]⁴ [B1]",
      "year": "June 2019",
@@ -1201,8 +1201,8 @@
      "marks": 11,
      "prompt": "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). 0.200 mol PCl₅ in a 2.00 dm³ flask; at equilibrium 0.080 mol Cl₂ is present.\n(i) Calculate equilibrium concentrations. (3)\n(ii) Calculate Kc with units. (3)\n(iii) Kc increases with temperature. Deduce the sign of ΔH. (2)\n(iv) Explain why a catalyst does not change Kc. (2)\n(v) Write Kc for CaCO₃(s) ⇌ CaO(s) + CO₂(g). (1)",
      "hints": [
-      "Divide by 2.00.",
-      "Solids omitted."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: divide by 2.00; solids omitted."
      ],
      "solution": "(i) [PCl₅] = 0.120 / 2.00 = 0.0600 [M1]\n[PCl₃] = 0.0400 [M1]\n[Cl₂] = 0.0400 [A1]\n(ii) Kc = 0.0400² / 0.0600 [M1]\n= 0.0267 [A1]\nmol dm⁻³ [B1]\n(iii) Endothermic forward, ΔH positive [B1]\nHigher T favours endothermic direction [B1]\n(iv) Speeds up forward and reverse rates equally [B1]\nPosition of equilibrium unchanged [B1]\n(v) Kc = [CO₂] [B1]",
      "year": "June 2019",
@@ -1259,8 +1259,8 @@
      "marks": 7,
      "prompt": "(i) Calculate the pH of 0.025 mol dm⁻³ HCl. (1)\n(ii) Calculate the pH of 0.025 mol dm⁻³ Ba(OH)₂ at 298 K. (3)\n(iii) Calculate [OH⁻] in a solution of pH 3.40 at 298 K. (2)\n(iv) Explain why diluting a strong acid by 10 raises pH by 1. (1)",
      "hints": [
-      "2 OH⁻.",
-      "Logs."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 2 OH⁻; logs."
      ],
      "solution": "(i) 1.60 [B1]\n(ii) [OH⁻] = 0.050 [M1]\n[H⁺] = 2.0 × 10⁻¹³ [M1]\npH = 12.70 [A1]\n(iii) [H⁺] = 3.98 × 10⁻⁴ [M1]\n[OH⁻] = 2.51 × 10⁻¹¹ mol dm⁻³ [A1]\n(iv) [H⁺] falls by a factor of 10; pH is −log₁₀[H⁺] [B1]",
      "year": "June 2019",
@@ -1272,8 +1272,8 @@
      "marks": 15,
      "prompt": "(i) State what a buffer does. (1)\n(ii) Calculate the mass of sodium ethanoate to add to 50.0 cm³ of 0.800 mol dm⁻³ ethanoic acid to give pH 3.90 (Ka = 1.74 × 10⁻⁵). (5)\n(iii) Explain how the H₂CO₃/HCO₃⁻ buffer controls blood pH when extra CO₂ is produced. (3)\n(iv) Describe the curve for 0.100 mol dm⁻³ NaOH added to 40.0 cm³ of 0.100 mol dm⁻³ propanoic acid, and show the buffer region. (4)\n(v) Describe how the curve gives Ka. (2)",
      "hints": [
-      "[A⁻] = Ka[HA]/[H⁺].",
-      "Half-equivalence."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: [A⁻] = Ka[HA]/[H⁺]; half-equivalence."
      ],
      "solution": "(i) Resists pH change when small amounts of acid or base are added [B1]\n(ii) [H⁺] = 10⁻³·⁹⁰ = 1.259 × 10⁻⁴ [M1]\n[CH₃COO⁻] = 1.74 × 10⁻⁵ × 0.800 / 1.259 × 10⁻⁴ = 0.1106 [M1]\nn = 0.1106 × 0.0500 = 5.53 × 10⁻³ [M1]\nMass = 5.53 × 10⁻³ × 82.0 [M1]\n= 0.453 g [A1]\n(iii) CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻ [B1]\nExtra H⁺ reacts with HCO₃⁻ to form H₂CO₃ [B1]\nLarge reservoir of HCO₃⁻ so [H₂CO₃]/[HCO₃⁻] changes little [B1]\n(iv) Starts at pH 3.0 [B1]\nGradual rise — buffer region [B1]\nVertical section pH 7–11 at 40.0 cm³ [B1]\nLevels off near pH 12.8 [B1]\n(v) Read pH at 20.0 cm³ (half-equivalence) [B1]\npH = pKa, so Ka = 10⁻ᵖᴴ [B1]",
      "year": "June 2019",
@@ -1441,8 +1441,8 @@
      "marks": 14,
      "prompt": "(i) Calculate the pH of 0.0200 mol dm⁻³ benzoic acid, Ka 6.28 × 10⁻⁵. (3)\n(ii) Calculate the percentage dissociation. (2)\n(iii) State the assumptions and evaluate them here. (3)\n(iv) Calculate the pH of a buffer of 0.0200 mol dm⁻³ benzoic acid and 0.0300 mol dm⁻³ sodium benzoate. (3)\n(v) Calculate pKa. (1)\n(vi) Explain why benzoic acid is stronger than ethanoic acid (Ka 1.74 × 10⁻⁵). (2)",
      "hints": [
-      "√(Ka × c).",
-      "Delocalisation into ring."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: √(Ka × c); delocalisation into ring."
      ],
      "solution": "(i) [H⁺] = √(6.28 × 10⁻⁵ × 0.0200) [M1]\n= 1.12 × 10⁻³ [M1]\npH = 2.95 [A1]\n(ii) 1.12 × 10⁻³ / 0.0200 × 100 [M1]\n= 5.6 % [A1]\n(iii) [H⁺] = [A⁻] [B1]\n[HA] ≈ initial [B1]\n5.6 % dissociation, so second assumption slightly inaccurate [B1]\n(iv) [H⁺] = 6.28 × 10⁻⁵ × 0.0200 / 0.0300 [M1]\n= 4.19 × 10⁻⁵ [M1]\npH = 4.38 [A1]\n(v) 4.20 [B1]\n(vi) Benzoate negative charge partly delocalised over the ring [B1]\nMore stable anion [B1]",
      "year": "June 2023",
@@ -1486,8 +1486,8 @@
      "marks": 8,
      "prompt": "(i) Explain the meaning of entropy. (1)\n(ii) Calculate ΔS(system) for 2Mg(s) + O₂(g) → 2MgO(s). S: Mg 32.7, O₂ 205, MgO 26.9 J K⁻¹ mol⁻¹. (2)\n(iii) ΔH = −1203 kJ mol⁻¹. Calculate ΔS(surroundings) and ΔS(total) at 298 K. (4)\n(iv) Explain why the reaction is feasible though ΔS(system) is negative. (1)",
      "hints": [
-      "−ΔH/T.",
-      "Total positive."
+      "Use ΔG = ΔH − TΔS with entropy in kJ, so divide J by 1000. A reaction is feasible when ΔG is zero or negative.",
+      "Key ideas to use: −ΔH/T; total positive."
      ],
      "solution": "(i) Measure of disorder / ways of arranging particles and energy [B1]\n(ii) 2(26.9) − 2(32.7) − 205 [M1]\n= −217 J K⁻¹ mol⁻¹ [A1]\n(iii) ΔSsurr = 1 203 000 / 298 [M1]\n= +4037 J K⁻¹ mol⁻¹ [A1]\nΔStotal = 4037 − 217 [M1]\n= +3820 J K⁻¹ mol⁻¹ [A1]\n(iv) ΔStotal is positive [B1]",
      "year": "June 2019",
@@ -1512,8 +1512,8 @@
      "marks": 9,
      "prompt": "Lattice energy MgCl₂ −2526; ΔhydH Mg²⁺ −1920; ΔhydH Cl⁻ −364 kJ mol⁻¹.\n(i) Draw an energy cycle and calculate ΔsolH of MgCl₂. (4)\n(ii) Explain why Mg²⁺ hydrates more exothermically than Na⁺. (2)\n(iii) Explain whether MgCl₂ dissolves with a temperature rise or fall. (1)\n(iv) Explain why ΔS for dissolving is usually positive. (2)",
      "hints": [
-      "Two Cl⁻.",
-      "Ions spread out."
+      "Draw the energy cycle and go round it both ways: the totals are equal. Smaller ions with bigger charges attract more strongly.",
+      "Key ideas to use: two Cl⁻; ions spread out."
      ],
      "solution": "(i) Cycle: gaseous ions → solid (lattice), gaseous ions → aqueous (hydration) [B1]\nΔsolH = +2526 − 1920 − 2(364) [M1]\n= +2526 − 2648 [M1]\n= −122 kJ mol⁻¹ [A1]\n(ii) Mg²⁺ is smaller with a higher charge [B1]\nAttracts water molecules more strongly [B1]\n(iii) Temperature rises (exothermic) [B1]\n(iv) Ions spread out in solution [B1]\nMore disorder than in the lattice [B1]",
      "year": "June 2022",
@@ -1538,8 +1538,8 @@
      "marks": 13,
      "prompt": "CaCO₃(s) → CaO(s) + CO₂(g), ΔH = +178 kJ mol⁻¹, ΔSsystem = +161 J K⁻¹ mol⁻¹.\n(i) Calculate ΔStotal at 298 K and 1200 K. (6)\n(ii) Explain what the results show. (2)\n(iii) Explain why a reaction with positive ΔStotal may not happen. (2)\n(iv) Write the expression for ΔStotal. (1)\n(v) Calculate ΔG at 1200 K. (2)",
      "hints": [
-      "ΔSsurr = −ΔH/T.",
-      "Kinetics."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: ΔSsurr = −ΔH/T; kinetics."
      ],
      "solution": "(i) 298 K: ΔSsurr = −178 000 / 298 = −597 [M1]\nΔStotal = 161 − 597 [M1]\n= −436 J K⁻¹ mol⁻¹ [A1]\n1200 K: ΔSsurr = −148 [M1]\nΔStotal = 161 − 148 [M1]\n= +13 J K⁻¹ mol⁻¹ [A1]\n(ii) Not feasible at 298 K [B1]\nFeasible at 1200 K [B1]\n(iii) High activation energy [B1]\nSo too slow (kinetically stable) [B1]\n(iv) ΔStotal = ΔSsystem + ΔSsurroundings [B1]\n(v) ΔG = 178 − 1200 × 0.161 [M1]\n= −15.2 kJ mol⁻¹ [A1]",
      "year": "June 2022",
@@ -1551,8 +1551,8 @@
      "marks": 13,
      "prompt": "(i) Predict and explain the sign of ΔSsystem for: N₂O₄(g) → 2NO₂(g); NaCl(s) → NaCl(aq); H₂O(g) → H₂O(l). (6)\n(ii) Calculate ΔSsystem for N₂ + 3H₂ → 2NH₃. S: N₂ 192, H₂ 131, NH₃ 193 J K⁻¹ mol⁻¹. (3)\n(iii) ΔH = −92 kJ mol⁻¹. Calculate ΔStotal at 298 K. (3)\n(iv) State whether feasible. (1)",
      "hints": [
-      "Gas moles.",
-      "Products − reactants."
+      "Use ΔG = ΔH − TΔS with entropy in kJ, so divide J by 1000. A reaction is feasible when ΔG is zero or negative.",
+      "Key ideas to use: gas moles; products − reactants."
      ],
      "solution": "(i) Positive [B1]\nMore gas molecules [B1]\nPositive [B1]\nIons spread out in solution [B1]\nNegative [B1]\nGas → liquid, less disorder [B1]\n(ii) 2(193) − 192 − 3(131) [M1]\n= 386 − 585 [M1]\n= −199 J K⁻¹ mol⁻¹ [A1]\n(iii) ΔSsurr = 92 000 / 298 = +309 [M1]\nΔStotal = 309 − 199 [M1]\n= +110 J K⁻¹ mol⁻¹ [A1]\n(iv) Feasible [B1]",
      "year": "June 2022",
@@ -1564,8 +1564,8 @@
      "marks": 13,
      "prompt": "Ag₂O: ΔfH −31; first IE Ag +731 (×2); O atomisation +249.2; first EA O −141.1; second EA O +798; lattice energy −2969 kJ mol⁻¹.\n(i) Write equations for the first and second electron affinities of O. (2)\n(ii) Explain why the first EA is negative and the second positive. (3)\n(iii) Calculate ΔatH of silver. (3)\n(iv) Give two assumptions of the theoretical lattice energy. (2)\n(v) Explain why AgCl's experimental lattice energy (−905) differs from theoretical (−833). (3)",
      "hints": [
-      "Two Ag atoms.",
-      "Polarisation."
+      "Draw the energy cycle and go round it both ways: the totals are equal. Smaller ions with bigger charges attract more strongly.",
+      "Key ideas to use: two Ag atoms; polarisation."
      ],
      "solution": "(i) O(g) + e⁻ → O⁻(g); O⁻(g) + e⁻ → O²⁻(g) [B1 B1]\n(ii) First: electron attracted to the nucleus, energy released [B1]\nSecond: electron added to a negative ion [B1]\nRepulsion must be overcome [B1]\n(iii) −31 = 2x + 1462 + 249.2 − 141.1 + 798 − 2969 [M1]\n2x = 569.9 [M1]\nx = +285 kJ mol⁻¹ [A1]\n(iv) Ions are perfect spheres [B1]\n100 % ionic bonding / no distortion [B1]\n(v) Experimental more exothermic [B1]\nAg⁺ polarises Cl⁻ [B1]\nCovalent character adds extra bonding [B1]",
      "year": "June 2023",
@@ -1687,8 +1687,8 @@
      "marks": 13,
      "prompt": "Cu²⁺/Cu +0.34 V; Ag⁺/Ag +0.80 V.\n(i) Draw and label a cell made from these half-cells. (3)\n(ii) Calculate E°cell and write the overall equation. (2)\n(iii) Calculate ΔG° using ΔG = −nFE°. (2)\n(iv) Explain why KNO₃, not KCl, is used in the salt bridge. (2)\n(v) Explain the effect on Ecell of increasing [Ag⁺]. (2)\n(vi) Explain the link between E°cell and ΔStotal. (2)",
      "hints": [
-      "n = 2.",
-      "AgCl precipitates."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: n = 2; agCl precipitates."
      ],
      "solution": "(i) Cu in Cu²⁺(aq) and Ag in Ag⁺(aq), 1.00 mol dm⁻³ [B1]\nSalt bridge [B1]\nHigh-resistance voltmeter [B1]\n(ii) 0.80 − 0.34 = +0.46 V [B1]\nCu + 2Ag⁺ → Cu²⁺ + 2Ag [B1]\n(iii) ΔG = −2 × 96 500 × 0.46 [M1]\n= −88.8 kJ mol⁻¹ [A1]\n(iv) Cl⁻ would precipitate AgCl [B1]\nLowering [Ag⁺] [B1]\n(v) Ag⁺/Ag electrode potential becomes more positive [B1]\nEcell increases [B1]\n(vi) E°cell ∝ ΔStotal [B1]\nPositive E°cell means positive ΔStotal (feasible) [B1]",
      "year": "June 2022",
@@ -1700,8 +1700,8 @@
      "marks": 13,
      "prompt": "(i) Write the half-equations for an alkaline hydrogen fuel cell. (2)\n(ii) Give the overall equation. (1)\n(iii) Explain why the EMF of a fuel cell stays constant. (2)\n(iv) Compare hydrogen fuel cells with rechargeable cells. (4)\n(v) Explain how a breathalyser uses an ethanol fuel cell. (2)\n(vi) Write the half-equation for ethanol oxidised to ethanoic acid. (2)",
      "hints": [
-      "Continuous supply.",
-      "Current ∝ concentration."
+      "The bigger the difference between the two electrodes, the bigger the voltage. For E° values, EMF = positive electrode − negative electrode.",
+      "Key ideas to use: continuous supply; current ∝ concentration."
      ],
      "solution": "(i) H₂ + 2OH⁻ → 2H₂O + 2e⁻ [B1]\nO₂ + 2H₂O + 4e⁻ → 4OH⁻ [B1]\n(ii) 2H₂ + O₂ → 2H₂O [B1]\n(iii) Reactants supplied continuously [B1]\nConcentrations stay constant [B1]\n(iv) Fuel cell: water only product [B1]\nDoesn't need recharging but needs H₂ supply [B1]\nH₂ is flammable and hard to store [B1]\nRechargeable cells contain toxic metals; need electricity to recharge [B1]\n(v) Ethanol oxidised at an electrode [B1]\nCurrent proportional to ethanol concentration [B1]\n(vi) CH₃CH₂OH + H₂O → CH₃COOH + 4H⁺ + 4e⁻ [B1 B1]",
      "year": "June 2022",
@@ -1797,8 +1797,8 @@
      "marks": 8,
      "prompt": "(i) Describe the stages in heterogeneous catalysis. (3)\n(ii) Explain why silver is a poor catalyst. (1)\n(iii) Give the equations in a catalytic converter. (2)\n(iv) Explain catalyst poisoning. (2)",
      "hints": [
-      "Adsorption, reaction, desorption.",
-      "Too weak."
+      "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+      "Key ideas to use: adsorption, reaction, desorption; too weak."
      ],
      "solution": "(i) Reactants adsorb onto the surface [B1]\nBonds weaken, reaction occurs [B1]\nProducts desorb [B1]\n(ii) Adsorbs too weakly [B1]\n(iii) 2CO + 2NO → 2CO₂ + N₂ [B1]\nCₓHᵧ + O₂ → CO₂ + H₂O [B1]\n(iv) Impurities (e.g. lead) adsorb strongly [B1]\nBlocking active sites [B1]",
      "year": "June 2019",
@@ -1810,8 +1810,8 @@
      "marks": 8,
      "prompt": "(i) Define homogeneous catalyst. (1)\n(ii) Explain why transition metals make good homogeneous catalysts. (2)\n(iii) Describe how you would show the MnO₄⁻/C₂O₄²⁻ reaction is autocatalysed. (3)\n(iv) Sketch the concentration–time curve for an autocatalysed reaction. (2)",
      "hints": [
-      "Same phase.",
-      "Slow then fast."
+      "Transition metals have partly filled d sub-shells. That gives them several oxidation states, coloured compounds and catalytic activity.",
+      "Key ideas to use: same phase; slow then fast."
      ],
      "solution": "(i) Catalyst in the same phase as the reactants [B1]\n(ii) Variable oxidation states [B1]\nCan gain and lose electrons readily [B1]\n(iii) Measure [MnO₄⁻] over time by colorimetry [B1]\nRate increases after the start [B1]\nAdding Mn²⁺ at the start removes the slow initial stage [B1]\n(iv) Slow initial fall in [MnO₄⁻] [B1]\nThen steep fall, then levels off [B1]",
      "year": "June 2019",
@@ -1836,8 +1836,8 @@
      "marks": 6,
      "prompt": "Explain why [Cu(H₂O)₆]²⁺ is pale blue and [Cu(NH₃)₄(H₂O)₂]²⁺ is deep blue, and why [Zn(H₂O)₆]²⁺ is colourless. (6)",
      "hints": [
-      "Ligand strength.",
-      "d¹⁰."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ligand strength; d¹⁰."
      ],
      "solution": "Ligands split d orbitals [B1]\nNH₃ causes larger splitting than H₂O [B1]\nSo a different frequency is absorbed [B1]\nDifferent colour transmitted [B1]\nZn²⁺ is 3d¹⁰ — full [B1]\nNo d–d transitions, so colourless [B1]",
      "year": "June 2019",
@@ -1875,8 +1875,8 @@
      "marks": 8,
      "prompt": "(i) Describe what is seen when NaOH is added to Cr³⁺(aq) dropwise then in excess, with equations. (4)\n(ii) Describe the oxidation of [Cr(OH)₆]³⁻ by H₂O₂ and the colour change. (2)\n(iii) Explain the effect of acid on CrO₄²⁻. (2)",
      "hints": [
-      "Amphoteric.",
-      "Yellow to orange."
+      "Aim for 8 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: amphoteric; yellow to orange."
      ],
      "solution": "(i) Green precipitate [B1]\n[Cr(H₂O)₆]³⁺ + 3OH⁻ → Cr(OH)₃(H₂O)₃ + 3H₂O [B1]\nDissolves in excess to a dark green solution [B1]\nCr(OH)₃(H₂O)₃ + 3OH⁻ → [Cr(OH)₆]³⁻ + 3H₂O [B1]\n(ii) Warm with H₂O₂ in alkali [B1]\nGreen to yellow CrO₄²⁻ [B1]\n(iii) 2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O [B1]\nYellow to orange [B1]",
      "year": "June 2022",
@@ -1888,8 +1888,8 @@
      "marks": 8,
      "prompt": "(i) Give the electron configurations of Cr, Cr³⁺ and Cr²⁺. (3)\n(ii) Explain why Cr has a 4s¹ configuration. (1)\n(iii) Draw a dot-and-cross diagram for CrO₄²⁻. (2)\n(iv) Give the oxidation number of Cr in Cr₂O₇²⁻ and CrO₄²⁻. (2)",
      "hints": [
-      "Half-full 3d.",
-      "Same in both."
+      "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+      "Key ideas to use: half-full 3d; same in both."
      ],
      "solution": "(i) Cr: [Ar] 3d⁵ 4s¹ [B1]\nCr³⁺: [Ar] 3d³ [B1]\nCr²⁺: [Ar] 3d⁴ [B1]\n(ii) Half-filled 3d sub-shell is more stable [B1]\n(iii) Cr with four O; two Cr=O and two Cr–O⁻ [B1]\nTwo extra electrons shown [B1]\n(iv) +6 [B1]\n+6 [B1]",
      "year": "June 2022",
@@ -1901,8 +1901,8 @@
      "marks": 12,
      "prompt": "Ammonium cobalt(II) sulfate is made by crystallising a mixture of (NH₄)₂SO₄ and excess CoSO₄, then gravity filtering, rinsing with a little ice-cold water and drying in a warm oven.\n(i) Explain why [Co(H₂O)₆]²⁺ is pink. (4)\n(ii) Explain its shape. (3)\n(iii) Give reasons for rinsing with a little ice-cold water and drying in a warm (not hot) oven. (3)\n(iv) The yield is 70.0 %. Give two reasons other than incomplete reaction. (2)",
      "hints": [
-      "d-orbital splitting.",
-      "Water of crystallisation."
+      "Aim for 12 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: d-orbital splitting; water of crystallisation."
      ],
      "solution": "(i) Water ligands split the 3d orbitals [B1]\nElectrons absorb energy from visible light [B1]\nPromoted to higher d orbitals [B1]\nPink is the light transmitted / reflected [B1]\n(ii) Six bonding pairs around Co [B1]\nRepel as far apart as possible [B1]\nOctahedral, 90° [B1]\n(iii) Washes away soluble impurities [B1]\nCold and little, so product doesn't dissolve [B1]\nWarm not hot, so water of crystallisation isn't lost [B1]\n(iv) Some product stays dissolved in the filtrate [B1]\nLosses on transfer / filter paper [B1]",
      "year": "June 2022",
@@ -1914,8 +1914,8 @@
      "marks": 12,
      "prompt": "(i) Give the equation and colour change for [Co(H₂O)₆]²⁺ reacting with concentrated HCl. (3)\n(ii) Explain the change in shape and coordination number. (3)\n(iii) Explain why the reaction is reversible on dilution. (2)\n(iv) Give observations and an equation for NaOH added to [Co(H₂O)₆]²⁺. (3)\n(v) Give the oxidation state of Co. (1)",
      "hints": [
-      "Tetrahedral.",
-      "Blue precipitate."
+      "Aim for 12 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: tetrahedral; blue precipitate."
      ],
      "solution": "(i) [Co(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CoCl₄]²⁻ + 6H₂O [B1 B1]\nPink to blue [B1]\n(ii) Six water ligands replaced by four chloride ligands [B1]\nCl⁻ is larger [B1]\nOctahedral to tetrahedral, CN 6 → 4 [B1]\n(iii) Adding water increases [H₂O] [B1]\nEquilibrium shifts left [B1]\n(iv) Blue precipitate [B1]\nTurns pink / beige on standing [B1]\n[Co(H₂O)₆]²⁺ + 2OH⁻ → Co(OH)₂(H₂O)₄ + 2H₂O [B1]\n(v) +2 [B1]",
      "year": "June 2022",
@@ -1927,8 +1927,8 @@
      "marks": 13,
      "prompt": "(i) Define isotopes using chromium as an example. (2)\n(ii) Give the electron configuration of Cr²⁺. (1)\n(iii) Cr: IE1 653, IE2 1592 kJ mol⁻¹, radius 0.129 nm; Ca: IE1 590, IE2 1145, radius 0.197 nm. Explain which forms a 2+ ion more easily. (3)\n(iv) Give the colour of [Cr(H₂O)₆]³⁺. (1)\n(v) Explain why its solution is acidic. (2)\n(vi) E°(Cr₂O₇²⁻/Cr³⁺) = +1.33 V; E°(Cl₂/Cl⁻) = +1.36 V. Comment on the claim that dichromate can never oxidise Cl⁻ in HCl. (4)",
      "hints": [
-      "Sum of IEs.",
-      "Non-standard conditions."
+      "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+      "Key ideas to use: sum of IEs; non-standard conditions."
      ],
      "solution": "(i) Atoms of the same element (same protons, 24) [B1]\nWith different numbers of neutrons (e.g. ⁵⁰Cr, ⁵²Cr) [B1]\n(ii) [Ar] 3d⁴ [B1]\n(iii) Ca: IE1 + IE2 = 1735 [B1]\nCr: 2245 kJ mol⁻¹ [B1]\nCa needs less energy — larger atom, more shielding [B1]\n(iv) Green / violet [B1]\n(v) Cr³⁺ polarises water ligands, weakening O–H [B1]\nH⁺ released: [Cr(H₂O)₆]³⁺ ⇌ [Cr(H₂O)₅(OH)]²⁺ + H⁺ [B1]\n(vi) Under standard conditions E°cell = 1.33 − 1.36 = −0.03 V, not feasible [B1]\nBut the difference is very small [B1]\nConcentrated HCl increases [H⁺] and [Cl⁻] [B1]\nMakes Ecell positive, so the claim is wrong [B1]",
      "year": "June 2023",
@@ -1940,8 +1940,8 @@
      "marks": 13,
      "prompt": "(i) Define ligand, dative bond and coordination number. (3)\n(ii) Draw [Cr(H₂O)₆]³⁺ and give its shape and bond angle. (3)\n(iii) Give an equation for excess NH₃ with [Cr(H₂O)₆]³⁺ and the colour. (3)\n(iv) Explain the chelate effect with EDTA. (4)",
      "hints": [
-      "Lone pair donor.",
-      "Entropy."
+      "Count the bonding pairs and lone pairs around the central atom. Pairs repel to get as far apart as possible, and lone pairs repel more.",
+      "Key ideas to use: lone pair donor; entropy."
      ],
      "solution": "(i) Ligand: species with a lone pair forming a dative bond to a metal [B1]\nDative bond: both electrons from one atom [B1]\nCoordination number: number of dative bonds to the metal [B1]\n(ii) Six H₂O around Cr³⁺ [B1]\nOctahedral [B1]\n90° [B1]\n(iii) [Cr(H₂O)₆]³⁺ + 6NH₃ → [Cr(NH₃)₆]³⁺ + 6H₂O [B1 B1]\nPurple solution [B1]\n(iv) EDTA⁴⁻ is hexadentate [B1]\nOne EDTA replaces six water molecules [B1]\n2 particles → 7 particles: entropy increases [B1]\nΔH ≈ 0, so ΔG negative — stable complex [B1]",
      "year": "June 2023",
@@ -1953,8 +1953,8 @@
      "marks": 6,
      "prompt": "Compare and contrast platinum in catalytic converters with Mn²⁺ in the oxidation of ethanedioate by manganate(VII). (6)",
      "hints": [
-      "Heterogeneous vs homogeneous.",
-      "Autocatalysis."
+      "Transition metals have partly filled d sub-shells. That gives them several oxidation states, coloured compounds and catalytic activity.",
+      "Key ideas to use: heterogeneous vs homogeneous; autocatalysis."
      ],
      "solution": "Pt is heterogeneous — different phase from gases [B1]\nGases adsorb onto Pt, react, products desorb [B1]\nMn²⁺ is homogeneous — same (aqueous) phase [B1]\nMn²⁺ is a product, so the reaction is autocatalytic [B1]\nMn²⁺ uses variable oxidation states (Mn³⁺ intermediate) [B1]\nBoth provide a lower-Ea route and are regenerated [B1]",
      "year": "June 2023",
@@ -1966,8 +1966,8 @@
      "marks": 6,
      "prompt": "(i) Give two equations for reactions in a catalytic converter. (2)\n(ii) Explain why a honeycomb support is used. (2)\n(iii) Explain why lead poisons the catalyst. (2)",
      "hints": [
-      "CO, NO.",
-      "Surface area."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: CO, NO; surface area."
      ],
      "solution": "(i) 2CO + 2NO → 2CO₂ + N₂ [B1]\nC₈H₁₈ + 12½O₂ → 8CO₂ + 9H₂O [B1]\n(ii) Large surface area [B1]\nLess metal needed [B1]\n(iii) Lead adsorbs strongly [B1]\nBlocks active sites [B1]",
      "year": "June 2023",
@@ -1985,8 +1985,8 @@
      "marks": 8,
      "prompt": "(i) Explain why I⁻ + S₂O₈²⁻ has a high activation energy. (1)\n(ii) Explain, with two equations, how Fe²⁺ catalyses 2I⁻ + S₂O₈²⁻ → I₂ + 2SO₄²⁻. (3)\n(iii) Suggest two equations for Co²⁺ catalysing SO₃²⁻ + ½O₂ → SO₄²⁻ in acid. (2)\n(iv) Name the autocatalyst in the MnO₄⁻/C₂O₄²⁻ reaction. (1)\n(v) Adsorption strength is W > Pt > Ag. Explain why tungsten is unsuitable for catalytic converters. (1)",
      "hints": [
-      "Like charges.",
-      "Too strongly adsorbed."
+      "Aim for 8 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: like charges; too strongly adsorbed."
      ],
      "solution": "(i) Both are negative ions, so repel [B1]\n(ii) S₂O₈²⁻ + 2Fe²⁺ → 2SO₄²⁻ + 2Fe³⁺ [B1]\n2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ [B1]\nEach step is between oppositely charged ions, lowering Ea; Fe²⁺ regenerated [B1]\n(iii) 2Co²⁺ + ½O₂ + 2H⁺ → 2Co³⁺ + H₂O [B1]\n2Co³⁺ + SO₃²⁻ + H₂O → 2Co²⁺ + SO₄²⁻ + 2H⁺ [B1]\n(iv) Mn²⁺ [B1]\n(v) Adsorbs too strongly, so products don't desorb [B1]",
      "year": "June 2019",
@@ -1998,8 +1998,8 @@
      "marks": 6,
      "prompt": "CH₃CHO → CH₄ + CO is second order in ethanal.\n(i) Write the rate equation. (1)\n(ii) Give the units of k. (1)\n(iii) [CH₃CHO] = 0.72 at 0 s, 0.36 at 420 s, 0.18 at 1260 s. Calculate average rates for 0–420 s and 420–1260 s. (2)\n(iv) Explain why the data show the reaction is not zero or first order. (2)",
      "hints": [
-      "Half-lives.",
-      "Doubling half-life."
+      "Compare two experiments where only one concentration changes. See what happens to the rate: no change is order 0, doubling is order 1, four times is order 2.",
+      "Key ideas to use: half-lives; doubling half-life."
      ],
      "solution": "(i) Rate = k[CH₃CHO]² [B1]\n(ii) dm³ mol⁻¹ s⁻¹ [B1]\n(iii) 0.36 / 420 = 8.6 × 10⁻⁴ mol dm⁻³ s⁻¹ [B1]\n0.18 / 840 = 2.1 × 10⁻⁴ mol dm⁻³ s⁻¹ [B1]\n(iv) Rate is not constant, so not zero order [B1]\nHalf-life doubles (420 then 840 s), so not first order [B1]",
      "year": "June 2022",
@@ -2011,8 +2011,8 @@
      "marks": 6,
      "prompt": "A first-order reaction has k = 2.31 × 10⁻³ s⁻¹.\n(i) Calculate the half-life using t½ = ln 2 / k. (2)\n(ii) Calculate the fraction left after 900 s. (2)\n(iii) Sketch a rate–concentration graph for zero, first and second order. (2)",
      "hints": [
-      "0.693 / k.",
-      "3 half-lives."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 0.693 / k; 3 half-lives."
      ],
      "solution": "(i) 0.693 / 2.31 × 10⁻³ [M1]\n= 300 s [A1]\n(ii) 900 / 300 = 3 half-lives [M1]\n1/8 [A1]\n(iii) Zero: horizontal line; first: straight line through origin [B1]\nSecond: upward curve [B1]",
      "year": "June 2022",
@@ -2037,8 +2037,8 @@
      "marks": 7,
      "prompt": "Data for the decomposition of ethanal: 700 K, k = 0.011; 730 K, k = 0.035; 760 K, k = 0.105; 790 K, k = 0.343; 810 K, k = 0.787 (dm³ mol⁻¹ s⁻¹).\n(i) Calculate 1/T and ln k at 790 K. (2)\n(ii) Use ln k = −Ea/RT + constant to find Ea from the 700 K and 810 K points. (5)",
      "hints": [
-      "Gradient = −Ea/R.",
-      "R = 8.31."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: gradient = −Ea/R; R = 8.31."
      ],
      "solution": "(i) 1/T = 1.27 × 10⁻³ K⁻¹ [B1]\nln k = −1.07 [B1]\n(ii) ln k values: −4.51 and −0.24 [M1]\n1/T: 1.429 × 10⁻³ and 1.235 × 10⁻³ [M1]\nGradient = 4.27 / (−1.94 × 10⁻⁴) = −2.20 × 10⁴ K [M1]\nEa = 2.20 × 10⁴ × 8.31 = 1.83 × 10⁵ J mol⁻¹ [M1]\n= 183 kJ mol⁻¹ [A1]",
      "year": "June 2022",
@@ -2063,8 +2063,8 @@
      "marks": 6,
      "prompt": "(i) Write the equation for MnO₄⁻ with C₂O₄²⁻ in acid. (2)\n(ii) Explain why the reaction starts slowly. (1)\n(iii) Give two equations showing Mn²⁺ as the catalyst via Mn³⁺. (2)\n(iv) Describe the shape of the [MnO₄⁻]–time graph. (1)",
      "hints": [
-      "Negative ions repel.",
-      "S-shaped."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: negative ions repel; S-shaped."
      ],
      "solution": "(i) 2MnO₄⁻ + 16H⁺ + 5C₂O₄²⁻ → 2Mn²⁺ + 8H₂O + 10CO₂ [B1 B1]\n(ii) Both reactants are negative ions — repel [B1]\n(iii) 4Mn²⁺ + MnO₄⁻ + 8H⁺ → 5Mn³⁺ + 4H₂O [B1]\n2Mn³⁺ + C₂O₄²⁻ → 2Mn²⁺ + 2CO₂ [B1]\n(iv) Slow start, rapid fall, then levels off [B1]",
      "year": "June 2023",
@@ -2102,8 +2102,8 @@
      "marks": 12,
      "prompt": "(i) Rate = k[RBr] for 2-bromo-2-methylpropane hydrolysis. Name and outline the mechanism. (4)\n(ii) Rate = k[RBr][OH⁻] for bromoethane. Name and outline the mechanism. (4)\n(iii) Explain why tertiary halogenoalkanes use SN1. (2)\n(iv) Explain the product stereochemistry for each with a chiral substrate. (2)",
      "hints": [
-      "Carbocation.",
-      "Transition state."
+      "Going down Group 7 the outer shell is further from the nucleus, so it is harder to attract an extra electron. A more reactive halogen displaces a less reactive one.",
+      "Key ideas to use: carbocation; transition state."
      ],
      "solution": "(i) SN1 [B1]\nC–Br breaks heterolytically (slow) [B1]\nTertiary carbocation [B1]\nOH⁻ attacks (fast) [B1]\n(ii) SN2 [B1]\nOH⁻ attacks δ+ C opposite Br [B1]\nTransition state with partial bonds [B1]\nBr⁻ leaves [B1]\n(iii) Tertiary carbocation stabilised by three alkyl groups [B1]\nSteric hindrance blocks SN2 [B1]\n(iv) SN1: racemic mixture [B1]\nSN2: inversion — single enantiomer [B1]",
      "year": "June 2023",
@@ -2134,8 +2134,8 @@
      "marks": 8,
      "prompt": "(i) Describe tests with Fehling's and Tollens' reagents to distinguish propanal from propanone. (4)\n(ii) Give the test for a carbonyl group and its observation. (2)\n(iii) Give the test for a methyl ketone. (2)",
      "hints": [
-      "Aldehydes reduce.",
-      "Iodoform."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: aldehydes reduce; iodoform."
      ],
      "solution": "(i) Fehling's: warm; aldehyde gives red precipitate [B1]\nKetone stays blue [B1]\nTollens': warm; aldehyde gives silver mirror [B1]\nKetone no change [B1]\n(ii) 2,4-DNPH (Brady's reagent) [B1]\nOrange precipitate [B1]\n(iii) Iodine in alkali, warm [B1]\nYellow precipitate of CHI₃ [B1]",
      "year": "June 2022",
@@ -2173,8 +2173,8 @@
      "marks": 6,
      "prompt": "(i) Explain why short-chain alcohols are soluble but long-chain ones are not. (3)\n(ii) Explain why ethanal boils lower than ethanol. (3)",
      "hints": [
-      "Hydrocarbon chain.",
-      "No O–H."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: hydrocarbon chain; no O–H."
      ],
      "solution": "(i) OH forms hydrogen bonds with water [B1]\nLonger chains are non-polar [B1]\nHydrocarbon part disrupts hydrogen bonding with water [B1]\n(ii) Ethanal has no O–H, so no hydrogen bonds between molecules [B1]\nOnly dipole and London forces [B1]\nWeaker, so lower bp [B1]",
      "year": "June 2022",
@@ -2199,8 +2199,8 @@
      "marks": 12,
      "prompt": "Propanone is converted to methyl methacrylate: propanone → (HCN/KCN) hydroxynitrile → (HCl(aq), heat) 2-hydroxy-2-methylpropanoic acid → (conc. H₂SO₄) methacrylic acid → (methanol, H₂SO₄) methyl methacrylate.\n(i) Outline the mechanism for step 1. (4)\n(ii) Name the reaction types for steps 2, 3 and 4. (3)\n(iii) Draw the structure of the hydroxynitrile. (1)\n(iv) Draw methyl methacrylate and the repeat unit of its polymer. (2)\n(v) Give one use of the polymer. (2)",
      "hints": [
-      "Nucleophilic addition.",
-      "Hydrolysis, dehydration, esterification."
+      "For addition polymers, open up the C=C. For condensation polymers, look for two different functional groups that join and lose a small molecule.",
+      "Key ideas to use: nucleophilic addition; hydrolysis, dehydration, esterification."
      ],
      "solution": "(i) CN⁻ attacks δ+ C [B1]\nπ bond breaks; O⁻ intermediate [B1]\nLone pairs and dipoles shown [B1]\nO⁻ takes H⁺ from HCN [B1]\n(ii) Step 2: hydrolysis [B1]\nStep 3: dehydration / elimination [B1]\nStep 4: esterification [B1]\n(iii) (CH₃)₂C(OH)CN [B1]\n(iv) CH₂=C(CH₃)COOCH₃; –CH₂–C(CH₃)(COOCH₃)– [B1 B1]\n(v) Perspex [B1]\nTransparent replacement for glass [B1]",
      "year": "June 2022",
@@ -2212,8 +2212,8 @@
      "marks": 12,
      "prompt": "(i) Give the products of hydrolysing ethanenitrile with acid and with alkali. (4)\n(ii) Give the reagent to reduce a nitrile to an amine. (1)\n(iii) Explain why making nitriles is useful in synthesis. (1)\n(iv) Give two hazards of HCN and how they're controlled. (4)\n(v) Explain why KCN and acid are used rather than HCN. (2)",
      "hints": [
-      "Adds a carbon.",
-      "Toxic gas."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: adds a carbon; toxic gas."
      ],
      "solution": "(i) Acid: ethanoic acid [B1]\n+ NH₄⁺ [B1]\nAlkali: ethanoate ion [B1]\n+ NH₃ [B1]\n(ii) LiAlH₄ (or H₂/Ni) [B1]\n(iii) Increases the carbon chain length [B1]\n(iv) HCN is very toxic [B1]\nUse fume cupboard [B1]\nKCN toxic if ingested [B1]\nWear gloves; avoid acid contact except in a controlled way [B1]\n(v) HCN is a toxic gas, hard to handle [B1]\nKCN provides CN⁻ nucleophile in solution [B1]",
      "year": "June 2022",
@@ -2303,8 +2303,8 @@
      "marks": 11,
      "prompt": "(i) Explain why carbonyls undergo nucleophilic addition but alkenes undergo electrophilic addition. (3)\n(ii) Give the reagent and mechanism name for reducing propanone. (2)\n(iii) Outline that mechanism. (4)\n(iv) Name the product. (2)",
      "hints": [
-      "Polar C=O.",
-      "H⁻."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: polar C=O; H⁻."
      ],
      "solution": "(i) C=O is polar [B1]\nC is δ+, attracting nucleophiles [B1]\nC=C is non-polar, electron-rich — attracts electrophiles [B1]\n(ii) LiAlH₄ (or NaBH₄) [B1]\nNucleophilic addition [B1]\n(iii) H⁻ attacks δ+ C [B1]\nπ electrons to O [B1]\nAlkoxide intermediate [B1]\nProtonated by water / acid [B1]\n(iv) Propan-2-ol [B1 B1]",
      "year": "June 2023",
@@ -2322,8 +2322,8 @@
      "marks": 5,
      "prompt": "(i) Give the reagent, condition and equation for making propylamine from propanenitrile. (2)\n(ii) Give the reagent, conditions and equation for making propylamine from 1-bromopropane. (3)",
      "hints": [
-      "LiAlH₄.",
-      "Excess ammonia, sealed."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: liAlH₄; excess ammonia, sealed."
      ],
      "solution": "(i) LiAlH₄ in dry ether: CH₃CH₂CN + 4[H] → CH₃CH₂CH₂NH₂ [B1 B1]\n(ii) Excess ammonia in ethanol [B1]\nHeated in a sealed tube [B1]\nCH₃CH₂CH₂Br + 2NH₃ → CH₃CH₂CH₂NH₂ + NH₄Br [B1]",
      "year": "June 2022",
@@ -2348,8 +2348,8 @@
      "marks": 8,
      "prompt": "(i) Compare alanine (R = CH₃) and glycine (R = H) in structure, optical activity and reactions with acids and bases, with structures and equations. (6)\n(ii) Explain why 10.0 cm³ of 0.010 mol dm⁻³ lysine (R = (CH₂)₄NH₂) needs twice the HCl of serine (R = CH₂OH). (2)",
      "hints": [
-      "Chiral centre.",
-      "Extra NH₂."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: chiral centre; extra NH₂."
      ],
      "solution": "(i) Both H₂NCH(R)COOH [B1]\nAlanine chiral, optically active; glycine not (two H) [B1]\nBoth form zwitterions [B1]\nReact with acid: H₃N⁺CH(R)COOH [B1]\nReact with base: H₂NCH(R)COO⁻ [B1]\nEquations shown with HCl and NaOH [B1]\n(ii) Lysine has two NH₂ groups [B1]\nEach accepts H⁺, so twice the HCl [B1]",
      "year": "June 2022",
@@ -2361,8 +2361,8 @@
      "marks": 8,
      "prompt": "(i) Draw the two dipeptides from glycine and alanine. (4)\n(ii) Name the link and the reaction. (2)\n(iii) Describe how a protein is hydrolysed and the products separated. (2)",
      "hints": [
-      "Gly–Ala and Ala–Gly.",
-      "Chromatography."
+      "Put the steps in order and aim for 8 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: gly–Ala and Ala–Gly; chromatography."
      ],
      "solution": "(i) Gly–Ala: H₂NCH₂CONHCH(CH₃)COOH [B1 B1]\nAla–Gly: H₂NCH(CH₃)CONHCH₂COOH [B1 B1]\n(ii) Peptide (amide) link [B1]\nCondensation [B1]\n(iii) Heat with 6 mol dm⁻³ HCl [B1]\nSeparate by chromatography, locate with ninhydrin [B1]",
      "year": "June 2022",
@@ -2374,8 +2374,8 @@
      "marks": 8,
      "prompt": "(i) Explain what makes alanine optically active. (2)\n(ii) Describe how optical activity is detected. (2)\n(iii) Explain why SN2 substitution at a chiral centre gives one enantiomer, but SN1 gives a racemic mixture. (4)",
      "hints": [
-      "Four different groups.",
-      "Planar carbocation."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: four different groups; planar carbocation."
      ],
      "solution": "(i) Chiral carbon with four different groups [B1]\nExists as non-superimposable mirror images [B1]\n(ii) Polarimeter / plane-polarised light [B1]\nEnantiomers rotate it in opposite directions [B1]\n(iii) SN2: nucleophile attacks from the opposite side to the leaving group [B1]\nInversion — single enantiomer [B1]\nSN1: planar carbocation intermediate [B1]\nAttacked equally from either side — racemic [B1]",
      "year": "June 2022",
@@ -2400,8 +2400,8 @@
      "marks": 9,
      "prompt": "(i) Give reagents and conditions for making ethyl ethanoate from ethanoic acid. (2)\n(ii) Explain why the yield is low and how to improve it. (3)\n(iii) Describe how to purify the ester. (4)",
      "hints": [
-      "Equilibrium.",
-      "Separating funnel."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: equilibrium; separating funnel."
      ],
      "solution": "(i) Ethanol [B1]\nConc. H₂SO₄ catalyst, heat under reflux [B1]\n(ii) Reaction is reversible [B1]\nUse excess ethanol [B1]\nOr use ethanoyl chloride / anhydride instead [B1]\n(iii) Distil off the crude ester [B1]\nWash with Na₂CO₃(aq) to remove acid [B1]\nDry with anhydrous CaCl₂ [B1]\nRedistil, collecting at the boiling point [B1]",
      "year": "June 2022",
@@ -2413,8 +2413,8 @@
      "marks": 9,
      "prompt": "(i) Give the products of ethanoyl chloride with water, ethanol, ammonia and methylamine. (4)\n(ii) Outline the mechanism with ethanol. (4)\n(iii) Give a reason acyl chlorides are more reactive than acids. (1)",
      "hints": [
-      "Addition–elimination.",
-      "Cl electron-withdrawing."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: addition–elimination; cl electron-withdrawing."
      ],
      "solution": "(i) Ethanoic acid + HCl [B1]\nEthyl ethanoate + HCl [B1]\nEthanamide + NH₄Cl [B1]\nN-methylethanamide + HCl [B1]\n(ii) O lone pair attacks δ+ C [B1]\nC=O π electrons to O [B1]\nC=O reforms, Cl⁻ leaves [B1]\nH⁺ lost [B1]\n(iii) Carbonyl C very δ+ due to Cl and O [B1]",
      "year": "June 2022",
@@ -2439,8 +2439,8 @@
      "marks": 6,
      "prompt": "Explain the evidence that benzene does not have the Kekulé structure. (6)",
      "hints": [
-      "Bond lengths.",
-      "Hydrogenation enthalpy."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: bond lengths; hydrogenation enthalpy."
      ],
      "solution": "All C–C bond lengths are equal [B1]\nBetween single and double bond lengths [B1]\nEnthalpy of hydrogenation less exothermic than 3 × cyclohexene (−360) [B1]\nAbout 150 kJ mol⁻¹ more stable [B1]\nDoesn't decolourise bromine water [B1]\nUndergoes substitution, not addition [B1]",
      "year": "June 2022",
@@ -2465,8 +2465,8 @@
      "marks": 5,
      "prompt": "(i) Define electrophile. (1)\n(ii) Explain why benzene resists bromination but ethene reacts readily with bromine. (4)",
      "hints": [
-      "Electron density.",
-      "Delocalisation."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: electron density; delocalisation."
      ],
      "solution": "(i) Electron-pair acceptor [B1]\n(ii) Ethene has a localised π bond — high electron density between two carbons [B1]\nPolarises Br₂ [B1]\nBenzene's π electrons are delocalised over six carbons — lower electron density [B1]\nCan't polarise Br₂; would lose stability — needs a halogen carrier [B1]",
      "year": "June 2023",
@@ -2478,8 +2478,8 @@
      "marks": 5,
      "prompt": "(i) Give the equation for forming the electrophile from Br₂ and FeBr₃. (1)\n(ii) Outline the mechanism for bromination of benzene. (3)\n(iii) Explain how FeBr₃ is regenerated. (1)",
      "hints": [
-      "Br⁺.",
-      "H⁺ + FeBr₄⁻."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: Br⁺; H⁺ + FeBr₄⁻."
      ],
      "solution": "(i) Br₂ + FeBr₃ → Br⁺ + FeBr₄⁻ [B1]\n(ii) Arrow from ring to Br⁺ [B1]\nIntermediate with partial ring and + [B1]\nArrow from C–H to ring; H⁺ lost [B1]\n(iii) H⁺ + FeBr₄⁻ → HBr + FeBr₃ [B1]",
      "year": "June 2023",
@@ -2491,8 +2491,8 @@
      "marks": 5,
      "prompt": "(i) Explain why phenol reacts with bromine water without a catalyst. (2)\n(ii) Give the product and observation. (2)\n(iii) Explain why phenol is a weaker acid than ethanoic acid but stronger than ethanol. (1)",
      "hints": [
-      "O lone pair.",
-      "Anion stability."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: O lone pair; anion stability."
      ],
      "solution": "(i) Lone pair on O delocalised into ring [B1]\nIncreases electron density, polarising Br₂ [B1]\n(ii) 2,4,6-tribromophenol [B1]\nWhite precipitate; bromine decolourised [B1]\n(iii) Phenoxide charge partly delocalised into the ring (less than carboxylate, more than ethoxide) [B1]",
      "year": "June 2023",
@@ -2504,8 +2504,8 @@
      "marks": 10,
      "prompt": "(i) A (C₃H₇Cl) reacts with NaOH(aq) to give B (C₃H₈O), which oxidises to C (C₃H₆O) that can't be oxidised further. A with Mg in dry ether gives D; D with CO₂ then acid gives E (C₄H₈O₂). Identify A–E. (5)\n(ii) 1.19 g of Q (C, H, N only) is heated with NaOH; the NH₃ is absorbed in 100.0 cm³ of 0.225 mol dm⁻³ HCl. 25.0 cm³ portions of the remaining acid need 15.5 cm³ of 0.100 mol dm⁻³ NaOH. Calculate % N in Q. (5)",
      "hints": [
-      "Secondary alcohol.",
-      "Back titration."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: secondary alcohol; back titration."
      ],
      "solution": "(i) A: 2-chloropropane [B1]\nB: propan-2-ol [B1]\nC: propanone [B1]\nD: (CH₃)₂CHMgCl [B1]\nE: 2-methylpropanoic acid [B1]\n(ii) n(HCl) = 0.0225 [M1]\nExcess = 4 × 1.55 × 10⁻³ = 6.20 × 10⁻³ [M1]\nn(NH₃) = 0.0163 [M1]\nMass N = 0.0163 × 14.0 = 0.228 g [M1]\n% N = 19.2 % [A1]",
      "year": "June 2023",
@@ -2549,8 +2549,8 @@
      "marks": 5,
      "prompt": "(i) Explain whether an N–H stretch at 3220 cm⁻¹ shows an amine or amide. (1)\n(ii) Give two IR absorptions that distinguish an amide from an amine. (2)\n(iii) Explain how mass spectrometry distinguishes propylamine (Mr 59) and propanamide (Mr 73). (2)",
      "hints": [
-      "Both have N–H.",
-      "Molecular ion peak."
+      "Relative atomic mass is a weighted mean: multiply each isotope's mass by its abundance, add them up, then divide by the total abundance.",
+      "Key ideas to use: both have N–H; molecular ion peak."
      ],
      "solution": "(i) Could be either [B1]\n(ii) Amide has C=O around 1650 cm⁻¹ [B1]\nAmine has none [B1]\n(iii) Molecular ion at m/z 59 for propylamine [B1]\n73 for propanamide [B1]",
      "year": "June 2022",
@@ -2601,8 +2601,8 @@
      "marks": 7,
      "prompt": "(i) Describe how to form and purify the 2,4-DNPH derivative of a carbonyl X. (3)\n(ii) The derivative melts at 155 °C and X absorbs at 1730 cm⁻¹. Melting points: ethanal 165–168; propanal 154–156; propanone 127–129; cyclohexanone 158–160 °C. Identify X and justify. (2)\n(iii) X gives a silver mirror with Tollens'. Explain why this confirms it. (2)",
      "hints": [
-      "Recrystallise.",
-      "Aldehyde."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: recrystallise; aldehyde."
      ],
      "solution": "(i) Add 2,4-DNPH; orange precipitate [B1]\nFilter under reduced pressure [B1]\nRecrystallise from minimum hot ethanol and dry [B1]\n(ii) Propanal [B1]\nmp matches 154–156; C=O at 1730 (aldehyde) [B1]\n(iii) Tollens' only reacts with aldehydes [B1]\nRules out ketones [B1]",
      "year": "June 2023",
@@ -2614,8 +2614,8 @@
      "marks": 7,
      "prompt": "Give the number of proton environments and relative areas for: (i) pentan-3-one (2), (ii) pentan-2-one (2), (iii) 2-methylpropanal (2), (iv) explain why TMS is used (1). (7)",
      "hints": [
-      "Symmetry.",
-      "Reference."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: symmetry; reference."
      ],
      "solution": "(i) 2 environments [B1]\n6 : 4 (3 : 2) [B1]\n(ii) 4 environments [B1]\n3 : 2 : 2 : 3 [B1]\n(iii) 3 environments [B1]\n1 : 1 : 6 [B1]\n(iv) Single peak at δ 0 as a reference; inert [B1]",
      "year": "June 2023",
@@ -2627,8 +2627,8 @@
      "marks": 7,
      "prompt": "A compound C₄H₈O shows IR at 1715 cm⁻¹ (no O–H). Its ¹H NMR shows a quartet (2H), singlet (3H) and triplet (3H).\n(i) Identify the functional group. (1)\n(ii) Deduce the structure, explaining the splitting. (4)\n(iii) Give the number of ¹³C peaks. (1)\n(iv) Give its 2,4-DNPH observation. (1)",
      "hints": [
-      "Ketone.",
-      "Ethyl + CH₃CO."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ketone; ethyl + CH₃CO."
      ],
      "solution": "(i) Ketone C=O [B1]\n(ii) Quartet 2H: CH₂ next to CH₃ [B1]\nTriplet 3H: CH₃ next to CH₂ [B1]\nSinglet 3H: CH₃ with no neighbours, next to C=O [B1]\nButanone, CH₃COCH₂CH₃ [B1]\n(iii) 4 [B1]\n(iv) Orange precipitate [B1]",
      "year": "June 2023",
@@ -2646,8 +2646,8 @@
      "marks": 12,
      "prompt": "Describe how to make pure dry crystals of copper(II) sulfate from copper(II) oxide and sulfuric acid, explaining each step. (12)",
      "hints": [
-      "Excess solid.",
-      "Crystallise slowly."
+      "Aim for 12 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: excess solid; crystallise slowly."
      ],
      "solution": "Warm dilute sulfuric acid in a beaker [B1]\nAdd copper(II) oxide a little at a time [B1]\nUntil some remains unreacted — excess [B1]\nEnsures all the acid reacts [B1]\nFilter to remove excess CuO [B1]\nCollect the blue filtrate [B1]\nHeat in an evaporating basin to concentrate it [B1]\nUntil crystals form on a cold glass rod [B1]\nLeave to cool and crystallise slowly [B1]\nFilter off the crystals [B1]\nWash with a little cold distilled water [B1]\nDry between filter papers [B1]",
      "year": "June 2022",
@@ -2659,8 +2659,8 @@
      "marks": 7,
      "prompt": "Hydrated K₂CO₃·nH₂O is heated in a crucible with the lid loosely on, then reweighed.\n(i) A student forgot the lid. Explain the effect on n. (2)\n(ii) Another heated for only 1 minute. Explain the effect on n. (2)\n(iii) The hydrated solid is 71.9 % K₂CO₃ by mass (Mr 138.2). Calculate n. (3)",
      "hints": [
-      "Solid spits out.",
-      "Mole ratio."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: solid spits out; mole ratio."
      ],
      "solution": "(i) Solid lost by spitting, so mass loss too large [B1]\nn too high [B1]\n(ii) Not all water removed, so mass loss too small [B1]\nn too low [B1]\n(iii) K₂CO₃: 71.9 / 138.2 = 0.520; H₂O: 28.1 / 18.0 = 1.56 [M1]\nRatio 1.56 / 0.520 = 3.0 [M1]\nn = 3 [A1]",
      "year": "June 2022",
@@ -2685,8 +2685,8 @@
      "marks": 7,
      "prompt": "A balance reads to ±0.005 g.\n(i) Calculate the % uncertainty in a mass loss of 1.20 g found by difference. (2)\n(ii) Explain how to reduce it. (1)\n(iii) A burette reads ±0.05 cm³. Calculate the % uncertainty for a titre of 12.50 cm³. (2)\n(iv) Explain the difference between accuracy and precision. (2)",
      "hints": [
-      "Two readings.",
-      "Larger quantity."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: two readings; larger quantity."
      ],
      "solution": "(i) 2 × 0.005 / 1.20 × 100 [M1]\n= 0.83 % [A1]\n(ii) Use a larger sample [B1]\n(iii) 2 × 0.05 / 12.50 × 100 [M1]\n= 0.80 % [A1]\n(iv) Accuracy: how close to the true value [B1]\nPrecision: how close repeat values are to each other [B1]",
      "year": "June 2022",
@@ -2711,8 +2711,8 @@
      "marks": 9,
      "prompt": "(i) Describe how to measure a melting point. (4)\n(ii) Explain how melting point shows purity. (2)\n(iii) Explain why the solid must be dry. (1)\n(iv) Give one reason the yield after recrystallisation is low. (2)",
      "hints": [
-      "Capillary tube.",
-      "Range."
+      "Aim for 9 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: capillary tube; range."
      ],
      "solution": "(i) Pack solid into a sealed capillary tube [B1]\nHeat slowly in melting point apparatus [B1]\nRecord temperature when it starts and finishes melting [B1]\nHeat slowly near the expected mp [B1]\n(ii) Pure: sharp mp [B1]\nImpure: lower and over a range [B1]\n(iii) Solvent lowers the mp [B1]\n(iv) Some product remains dissolved in the solvent [B1]\nEven when cold [B1]",
      "year": "June 2022",

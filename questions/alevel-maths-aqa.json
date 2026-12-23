@@ -1490,7 +1490,13 @@
           "solution": "(a) Deceleration time: $t_3 = \\frac{28}{0.7} = 40\\text{ s}$. [B1]\n$s_1 = \\frac{1}{2}(12 + 28)(20) = 400\\text{ m}$; $s_3 = \\frac{1}{2}(28)(40) = 560\\text{ m}$. [M1 A1]\n(b) Constant-speed distance $= 2500 - 400 - 560 = 1540\\text{ m}$. [M1]\n$28T = 1540 \\implies T = 55\\text{ s}$. [M1 A1]",
           "year": "2023",
           "paper": "AQA 7357/2",
-          "subtopic": "Velocity-time graphs and SUVAT"
+          "subtopic": "Velocity-time graphs and SUVAT",
+          "alt": [
+            {
+              "title": "Using a speed–time graph",
+              "steps": "The area under the graph is the distance: a trapezium, a rectangle and a triangle\n$\\frac12(12 + 28)(20) + 28T + \\frac12(40)(28) = 2500$\n$400 + 28T + 560 = 2500$, so $T = 55$ s"
+            }
+          ]
         },
         {
           "id": "math-aqa-kin-02",
@@ -1516,7 +1522,13 @@
           "solution": "(a) $u_y = 20\\sin 30^\\circ = 10\\text{ m s}^{-1}$. At max height, $0 = 10^2 - 2(9.8)h \\implies h = \\frac{100}{19.6} \\approx 5.10\\text{ m}$. [M1 A1]\nGreatest height above ground $= 1.5 + 5.10 = 6.60\\text{ m}$. [A1]\n(b) $-1.5 = 10t - 4.9t^2 \\implies 4.9t^2 - 10t - 1.5 = 0$. [M1]\n$t = \\frac{10 + \\sqrt{100 + 29.4}}{9.8} = \\frac{10 + 11.375}{9.8} \\approx 2.18\\text{ s}$ (rejecting $t < 0$). [M1 A1]\n(c) $x = (20\\cos 30^\\circ)(2.181) = 17.321 \\times 2.181 \\approx 37.8\\text{ m}$. [M1 A1]",
           "year": "2021",
           "paper": "AQA 7357/2",
-          "subtopic": "Projectiles from raised height"
+          "subtopic": "Projectiles from raised height",
+          "alt": [
+            {
+              "title": "Splitting the flight at the highest point, for part (b)",
+              "steps": "Time up: $10 \\div 9.8 = 1.020$ s\nFall from $6.60$ m: $6.60 = 4.9t^2$, so $t = 1.161$ s\nTotal $= 2.18$ s"
+            }
+          ]
         },
         {
           "id": "math-aqa-kin-04",
@@ -1555,7 +1567,13 @@
           "solution": "$s_1 = 19.6t - 4.9t^2$ and $s_2 = 24.5(t - 1) - 4.9(t - 1)^2$. [B1 B1]\nEquating: $19.6t - 4.9t^2 = 24.5t - 24.5 - 4.9t^2 + 9.8t - 4.9$. [M1]\n$19.6t = 34.3t - 29.4 \\implies 14.7t = 29.4 \\implies t = 2\\text{ s}$. [A1]\nHeight $= 19.6(2) - 4.9(4) = 19.6\\text{ m}$. [A1]",
           "year": "2019",
           "paper": "AQA 7357/2",
-          "subtopic": "Vertical motion under gravity"
+          "subtopic": "Vertical motion under gravity",
+          "alt": [
+            {
+              "title": "Using relative motion",
+              "steps": "After 1 s the first stone is at $19.6 - 4.9 = 14.7$ m, moving up at $9.8$ m s⁻¹\nBoth stones have the same acceleration, so the second gains on the first at a steady $24.5 - 9.8 = 14.7$ m s⁻¹\nIt closes the $14.7$ m gap in 1 s, so they are level at $t = 2$ s, at height $19.6$ m"
+            }
+          ]
         }
       ]
     },
@@ -1587,7 +1605,13 @@
           "solution": "(a) For $A$: $R = 5g$, $F = 0.4(5g) = 2g$, so $T - 2g = 5a$. [M1]\nFor $B$: $3g - T = 3a$. [M1]\nAdding: $g = 8a \\implies a = \\frac{9.8}{8} = 1.225\\text{ m s}^{-2}$. [M1 A1]\n$T = 3(9.8 - 1.225) = 25.725 \\approx 25.7\\text{ N}$. [A1]\n(b) Force on pulley $= \\sqrt{T^2 + T^2} = T\\sqrt{2} \\approx 36.4\\text{ N}$ (at $45^\\circ$ below horizontal). [M1 A1]",
           "year": "2022",
           "paper": "AQA 7357/2",
-          "subtopic": "Connected particles over a pulley"
+          "subtopic": "Connected particles over a pulley",
+          "alt": [
+            {
+              "title": "Treating the system as one object, for the acceleration",
+              "steps": "The pull is the weight of $B$, $3g$, and the resistance is friction, $2g$\nTotal mass is 8 kg: $3g - 2g = 8a$, so $a = 1.225$ m s⁻²\nThe tension still needs one particle on its own"
+            }
+          ]
         },
         {
           "id": "math-aqa-force-03",
@@ -1600,7 +1624,13 @@
           "solution": "(a) $3200 - 600 - 200 = 1600a \\implies a = \\frac{2400}{1600} = 1.5\\text{ m s}^{-2}$. [M1 A1]\n(b) Trailer: $T - 200 = 400(1.5) \\implies T = 800\\text{ N}$. [M1 A1]\n(c) Deceleration: $4000 + 600 + 200 = 1600d \\implies d = 3\\text{ m s}^{-2}$. Trailer: $P + 200 = 400(3) \\implies P = 1000\\text{ N}$ thrust. [M1 A1]",
           "year": "2021",
           "paper": "AQA 7357/2",
-          "subtopic": "Car and trailer (tension and thrust)"
+          "subtopic": "Car and trailer (tension and thrust)",
+          "alt": [
+            {
+              "title": "Using the car to check the tension",
+              "steps": "For the car in part (b): $3200 - 600 - T = 1200 \\times 1.5$\n$T = 2600 - 1800 = 800$ N, the same as from the trailer"
+            }
+          ]
         },
         {
           "id": "math-aqa-force-04",
@@ -1613,7 +1643,13 @@
           "solution": "Horizontally: $T_1\\cos 35^\\circ = T_2\\cos 55^\\circ$. [M1]\nVertically: $T_1\\sin 35^\\circ + T_2\\sin 55^\\circ = 4g = 39.2$. [M1]\nSince $35^\\circ + 55^\\circ = 90^\\circ$, $\\cos 55^\\circ = \\sin 35^\\circ$ and $\\cos 35^\\circ = \\sin 55^\\circ$. [M1]\nResolving along each string: $T_1 = 39.2\\sin 35^\\circ \\approx 22.5\\text{ N}$. [M1 A1]\n$T_2 = 39.2\\sin 55^\\circ \\approx 32.1\\text{ N}$. [A1]",
           "year": "2020",
           "paper": "AQA 7357/2",
-          "subtopic": "Equilibrium of a particle"
+          "subtopic": "Equilibrium of a particle",
+          "alt": [
+            {
+              "title": "Lami's theorem",
+              "steps": "The strings are at $90^\\circ$ to each other. The angle opposite $T_1$ (between $T_2$ and the weight) is $90^\\circ + 55^\\circ = 145^\\circ$, and opposite $T_2$ it is $125^\\circ$\n$\\dfrac{T_1}{\\sin 145^\\circ} = \\dfrac{T_2}{\\sin 125^\\circ} = \\dfrac{39.2}{\\sin 90^\\circ}$\n$T_1 = 22.5$ N and $T_2 = 32.1$ N"
+            }
+          ]
         },
         {
           "id": "math-aqa-force-05",
@@ -1658,7 +1694,13 @@
           "solution": "Take moments about $C$: $R_D \\times 3.5 = 20g(2) + 15g(5) = 115g$. [M1 M1]\n$R_D = \\frac{115 \\times 9.8}{3.5} = 322\\text{ N}$. [A1]\nVertical equilibrium: $R_C + R_D = (20 + 15)g = 343\\text{ N}$. [M1]\n$R_C = 343 - 322 = 21\\text{ N}$. [M1 A1]",
           "year": "2023",
           "paper": "AQA 7357/2",
-          "subtopic": "Uniform horizontal beam on two supports"
+          "subtopic": "Uniform horizontal beam on two supports",
+          "alt": [
+            {
+              "title": "Taking moments about D",
+              "steps": "$D$ is $4.5$ m from $A$. The beam's centre is $1.5$ m to its left and the load is $1.5$ m to its right\n$R_C \\times 3.5 + 15g \\times 1.5 = 20g \\times 1.5$\n$R_C = \\dfrac{7.5g}{3.5} = 21$ N, then $R_D = 343 - 21 = 322$ N"
+            }
+          ]
         },
         {
           "id": "math-aqa-mom-02",
@@ -1697,7 +1739,13 @@
           "solution": "(a) $\\tan\\theta = \\frac{1.5}{2} = \\frac{3}{4} \\implies \\sin\\theta = \\frac{3}{5}, \\cos\\theta = \\frac{4}{5}$. [B1]\nMoments about $A$: $T\\sin\\theta \\times 2 = 120 \\times 1 \\implies \\frac{6}{5}T = 120 \\implies T = 100\\text{ N}$. [M1 A1]\n(b) Horizontally: $H = T\\cos\\theta = 80\\text{ N}$ (away from wall). [M1]\nVertically: $V + T\\sin\\theta = 120 \\implies V = 120 - 60 = 60\\text{ N}$ (upwards). [M1]\nMagnitude $= \\sqrt{80^2 + 60^2} = 100\\text{ N}$ at $\\arctan\\!\\left(\\frac{60}{80}\\right) = 36.9^\\circ$ above the horizontal. [M1 A1]",
           "year": "2024",
           "paper": "AQA 7357/2",
-          "subtopic": "Hinged rod held by a wire"
+          "subtopic": "Hinged rod held by a wire",
+          "alt": [
+            {
+              "title": "Three forces meeting at a point",
+              "steps": "Three forces in equilibrium that are not parallel must pass through one point\nThe weight acts through the middle of the sign, so the hinge force passes through the point on the wire directly above the middle. That point is halfway along the wire\nBy symmetry, the hinge force makes the same angle with the sign as the wire does, and has the same size: $100$ N at $36.9^\\circ$ above the horizontal"
+            }
+          ]
         },
         {
           "id": "math-aqa-mom-05",

@@ -45,7 +45,13 @@
           "year": "",
           "paper": "",
           "subtopic": "Algebraic proof and parity",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q14"
+          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2023, Q14",
+          "alt": [
+            {
+              "title": "Considering odd and even",
+              "steps": "$n$ and $n + 1$ are consecutive, so one is odd and the other is even\nThe cube of an odd number is odd and the cube of an even number is even\nThe difference between an odd and an even number is always odd"
+            }
+          ]
         },
         {
           "id": "al-2023jun-p2-q15a",
@@ -248,7 +254,13 @@
           "year": "",
           "paper": "",
           "subtopic": "Factor theorem",
-          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2024, Q1"
+          "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2024, Q1",
+          "alt": [
+            {
+              "title": "Comparing coefficients",
+              "steps": "Write $g(x) = (x - 2)(2x^2 + bx + c)$\n$x^2$ terms: $b - 4 = -9$, so $b = -5$\n$x$ terms: $c - 2b = k + 4$, so $c = k - 6$\nConstants: $-2c = k$, so $-2(k - 6) = k$ and $k = 4$"
+            }
+          ]
         },
         {
           "id": "al-2024jun-p1-q08a",
@@ -333,7 +345,13 @@
           "id": "al-2018jun-p2-q06a",
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2018, Q6",
           "year": "",
-          "paper": ""
+          "paper": "",
+          "alt": [
+            {
+              "title": "Comparing coefficients",
+              "steps": "Write $x^3 + kx^2 - 4x - 24 = (x + 2)(x^2 + bx - 12)$, so that the constants match\n$x$ terms: $-12 + 2b = -4$, so $b = 4$\n$x^2$ terms: $k = b + 2 = 6$"
+            }
+          ]
         }
       ]
     },
@@ -499,7 +517,13 @@
           "id": "al-2018jun-p1-q06a",
           "inspiredBy": "Edexcel A Level Maths Paper 1 (Pure Mathematics 1), June 2018, Q6",
           "year": "",
-          "paper": ""
+          "paper": "",
+          "alt": [
+            {
+              "title": "Using the distance from a point to a line, for part (b)",
+              "steps": "The line touches the circle when its distance from the centre $(8, 2)$ equals the radius, 4\nThe line is $2x + y - c = 0$, so $\\dfrac{\\vert 16 + 2 - c\\vert }{\\sqrt5} = 4$\n$c = 18 \\pm 4\\sqrt5$"
+            }
+          ]
         },
         {
           "prompt": "A projectile path is modelled by a quadratic $y=ax(L-x)$, where it starts and lands at ground level $56$ m apart and reaches a maximum height of $14$ m.\n(a) Find $a$. (3)\n(b) Find the height when $x=14$. (2)\n(c) State one limitation of this model. (1)",
@@ -996,7 +1020,13 @@
           "solution": "Take natural logs of both sides: $\\ln 5^{x} = \\ln 11^{y}$. [M1]\nUse the power law: $x\\ln 5 = y\\ln 11$.\nRearrange: $\\frac{x}{y} = \\frac{\\ln 11}{\\ln 5}$. [A1]\n\nFinal answer: $\\frac{x}{y} = \\frac{\\ln 11}{\\ln 5}$",
           "year": "",
           "paper": "Edexcel Paper 2 2025",
-          "subtopic": "Solving index equations using logarithms"
+          "subtopic": "Solving index equations using logarithms",
+          "alt": [
+            {
+              "title": "Taking logs to a different base",
+              "steps": "Take logs to base 5: $x = y\\log_5 11$\n$\\dfrac{x}{y} = \\log_5 11 = \\dfrac{\\ln 11}{\\ln 5}$"
+            }
+          ]
         },
         {
           "id": "edx-m-p2-shadow-025",
@@ -1560,7 +1590,7 @@
           "inspiredBy": "Edexcel A Level Maths Paper 2 (Pure Mathematics 2), June 2023, Q13"
         },
         {
-          "prompt": "(a) Find $\\displaystyle\\int_0^10 x(x+9)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+9)$ and the $x$-axis bound a finite region between $x=-9$ and $x=0$. Find its exact area. (3)",
+          "prompt": "(a) Find $\\displaystyle\\int_0^{10} x(x+9)\\,dx$, giving an exact value. (3)\n(b) The curve $y=x(x+9)$ and the $x$-axis bound a finite region between $x=-9$ and $x=0$. Find its exact area. (3)",
           "hints": [
             "Expand the integrand first.",
             "For area, check whether the curve is above or below the x-axis."
@@ -1647,7 +1677,7 @@
             "Use $t=0$ first.",
             "Differentiate and use the initial rate $dH/dt$."
           ],
-          "solution": "(a) $A=90-25=65$ [B1]\n\n(b) $\\dfrac{dH}{dt}=-ABe^{-Bt}$ [M1]\nAt $t=0$, $-65B=-6.5$, so $B=0.100000$ [M1]\nThus $H=65e^{-0.100t}+25$ [A1]",
+          "solution": "(a) $A=90-25=65$ [B1]\n\n(b) $\\dfrac{dH}{dt}=-ABe^{-Bt}$ [M1]\nAt $t=0$, $-65B=-6.5$, so $B=0.1$ [M1]\nThus $H=65e^{-0.100t}+25$ [A1]",
           "year": "",
           "paper": "",
           "subtopic": "Exponential cooling models",
@@ -2253,7 +2283,7 @@
             "Use the binomial probability formula.",
             "Recall E(X)=np and Var(X)=np(1−p)."
           ],
-          "solution": "(a) $P(X=17)=\\binom{45}{17}(0.35)^17(0.65)^{28}=0.1131$. [M1] [A1]\n(b) $E(X)=np=15.75$ [B1] and $\\mathrm{Var}(X)=np(1-p)=10.2375$. [B1]\n(c) Trials must be independent with a constant success probability (and two outcomes per trial). [B1]",
+          "solution": "(a) $P(X=17)=\\binom{45}{17}(0.35)^{17}(0.65)^{28}=0.1131$. [M1] [A1]\n(b) $E(X)=np=15.75$ [B1] and $\\mathrm{Var}(X)=np(1-p)=10.2375$. [B1]\n(c) Trials must be independent with a constant success probability (and two outcomes per trial). [B1]",
           "subtopic": "Large data set and discrete distribution",
           "marks": 5,
           "id": "al-2018jun-s-q01a",
@@ -2447,7 +2477,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"100%\" style=\"max-width:400px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"44.0\" y1=\"196.0\" x2=\"356.0\" y2=\"196.0\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><line x1=\"44.0\" y1=\"196.0\" x2=\"44.0\" y2=\"44.0\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><line x1=\"44.0\" y1=\"196.0\" x2=\"114.9\" y2=\"74.4\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"114.9\" y1=\"74.4\" x2=\"233.1\" y2=\"74.4\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"233.1\" y1=\"74.4\" x2=\"327.6\" y2=\"141.3\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"114.9\" y1=\"74.4\" x2=\"114.9\" y2=\"196.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"233.1\" y1=\"74.4\" x2=\"233.1\" y2=\"196.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"327.6\" y1=\"141.3\" x2=\"327.6\" y2=\"196.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"44.0\" y1=\"141.3\" x2=\"327.6\" y2=\"141.3\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"44.0\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">0</text><text x=\"114.9\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">3</text><text x=\"233.1\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">8</text><text x=\"327.6\" y=\"210.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">12</text><text x=\"30.0\" y=\"74.4\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">10</text><text x=\"32.0\" y=\"141.3\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">U</text><text x=\"360.0\" y=\"182.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">t (s)</text><text x=\"50.0\" y=\"34.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"12\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">speed (m s⁻¹)</text></svg>",
             "alt": "Speed–time graph: rising from 0 to 10 m/s by t = 3, constant until t = 8, then falling to U at t = 12."
-          }
+          },
+          "alt": [
+            {
+              "title": "Finding the acceleration in the last stage, for part (c)",
+              "steps": "In the last 4 s: $35 = 10 \\times 4 + \\frac12 a \\times 4^2$, so $a = -0.625$ m s⁻²\n$U = 10 - 0.625 \\times 4 = 7.5$"
+            }
+          ]
         },
         {
           "id": "al-2024jun-m-q04a",
@@ -2475,7 +2511,13 @@
           "year": "",
           "paper": "",
           "subtopic": "Constant acceleration",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2023, Q1"
+          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2023, Q1",
+          "alt": [
+            {
+              "title": "Using the average speed",
+              "steps": "(b) The speed goes from 0 to 15 m s⁻¹, so the average is 7.5 m s⁻¹\nDistance $= 7.5 \\times 6 = 45$ m"
+            }
+          ]
         },
         {
           "id": "al-2023jun-m-q03a",
@@ -2503,7 +2545,13 @@
           "year": "",
           "paper": "",
           "subtopic": "Constant acceleration in vector form",
-          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2023, Q4"
+          "inspiredBy": "Edexcel A Level Maths Paper 32 (Mechanics), June 2023, Q4",
+          "alt": [
+            {
+              "title": "Finding the unknown directly in part (a)",
+              "steps": "For the $\\mathbf{i}$ direction: $v = -9 + 1.5 \\times 4 = -3$. For the $\\mathbf{j}$ direction: $v = 4 - 2 \\times 4 = -4$\nThese are a 3, 4, 5 triangle, so the speed is 5 m s⁻¹"
+            }
+          ]
         },
         {
           "id": "al-2022jun-m-q01a",
@@ -2601,7 +2649,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 165\" width=\"100%\" style=\"max-width:470px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"30.0\" y1=\"140.0\" x2=\"440.0\" y2=\"140.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"180\" y=\"118\" width=\"34\" height=\"22\" fill=\"currentColor\"/><line x1=\"214.0\" y1=\"129.0\" x2=\"349.9\" y2=\"65.6\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><text x=\"361.9\" y=\"57.6\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\"  text-anchor=\"start\" dominant-baseline=\"middle\" fill=\"currentColor\">10 N</text><line x1=\"214.0\" y1=\"129.0\" x2=\"330.0\" y2=\"129.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M270,129 A56,56 0 0 0 264.8,105.3\" fill=\"none\" stroke=\"currentColor\"/><text x=\"282.0\" y=\"117.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">α</text><text x=\"197.0\" y=\"104.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">B (3 kg)</text></svg>",
             "alt": "A box B of mass 3 kg on a horizontal plane pulled by a force of 10 N at angle α above the horizontal."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using energy, for part (d)",
+              "steps": "The kinetic energy at $O$ is $\\frac12 \\times 3 \\times 5^2 = 37.5$ J\nFriction ($7.35$ N) does all the work of stopping the box: $7.35 \\times OX = 37.5$\n$OX = 5.1$ m"
+            }
+          ]
         },
         {
           "id": "al-2024jun-m-q01a",
@@ -2702,7 +2756,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" style=\"max-width:440px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"50.0\" y1=\"215.0\" x2=\"300.0\" y2=\"215.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"50.0\" y1=\"215.0\" x2=\"270.0\" y2=\"50.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"270.0\" y1=\"50.0\" x2=\"270.0\" y2=\"215.0\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"276.0\" cy=\"42.0\" r=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"280.0\" y=\"24.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">P</text><line x1=\"145.4\" y1=\"135.9\" x2=\"271.2\" y2=\"35.6\" stroke=\"currentColor\" stroke-width=\"1.1\"/><circle cx=\"145.4\" cy=\"135.9\" r=\"7\" fill=\"currentColor\"/><text x=\"121.4\" y=\"119.9\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A (4m)</text><line x1=\"284.0\" y1=\"42.0\" x2=\"284.0\" y2=\"112.0\" stroke=\"currentColor\" stroke-width=\"1.1\"/><circle cx=\"284.0\" cy=\"112.0\" r=\"6\" fill=\"currentColor\"/><text x=\"314.0\" y=\"116.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">B (m)</text><path d=\"M94,215 A44,44 0 0 0 85.2,188.6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"108.0\" y=\"205.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">α</text></svg>",
             "alt": "Stone A on a rough inclined plane connected by a string over a pulley P at the top to stone B hanging freely."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using energy to check part (c)",
+              "steps": "$A$ slides down 1.5 m and $B$ rises 1.5 m\nPotential energy lost overall: $4mg \\times 1.5 \\times \\frac35 - mg \\times 1.5 = 2.1mg$\nWork done against friction: $\\frac25 mg \\times 1.5 = 0.6mg$\nSo $\\frac12(5m)v^2 = 1.5mg$, giving $v^2 = 0.6g$ and $v = 2.42$ m s⁻¹"
+            }
+          ]
         },
         {
           "prompt": "A block of mass $6$ kg rests on a rough plane inclined at angle $\\alpha$ where $\\tan\\alpha=0.6$. The block is on the point of sliding down the plane.\n(a) Find the normal reaction. (2)\n(b) Find the coefficient of friction. (3)",
@@ -2744,7 +2804,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 280\" width=\"100%\" style=\"max-width:470px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"40.0\" y1=\"60.0\" x2=\"70.0\" y2=\"60.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"60.0\" x2=\"70.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"230.0\" x2=\"420.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"250.0\" x2=\"420.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"264.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">67.2 m</text><polyline points=\"70.0,60.0 78.8,57.9 87.5,56.1 96.2,54.7 105.0,53.6 113.8,52.8 122.5,52.4 131.2,52.2 140.0,52.4 148.8,52.9 157.5,53.8 166.2,54.9 175.0,56.4 183.8,58.2 192.5,60.4 201.2,62.8 210.0,65.6 218.8,68.7 227.5,72.2 236.2,75.9 245.0,80.0 253.8,84.4 262.5,89.2 271.2,94.2 280.0,99.6 288.8,105.3 297.5,111.4 306.2,117.7 315.0,124.4 323.8,131.4 332.5,138.8 341.2,146.4 350.0,154.4 358.8,162.7 367.5,171.3 376.2,180.3 385.0,189.6 393.8,199.2 402.5,209.1 411.2,219.4 420.0,230.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"60.0\" x2=\"130.0\" y2=\"42.0\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><text x=\"152.0\" y=\"30.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">21 m s⁻¹</text><line x1=\"70.0\" y1=\"60.0\" x2=\"160.0\" y2=\"60.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"125.0\" y=\"54.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">θ</text><text x=\"58.0\" y=\"48.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">O</text><text x=\"56.0\" y=\"230.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">N</text><text x=\"432.0\" y=\"224.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text><text x=\"40.0\" y=\"145.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">H m</text></svg>",
             "alt": "A stone projected from O on top of a cliff of height H m at 21 m/s and angle θ, landing at A, 67.2 m from the foot N."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using the equation of the path, and energy",
+              "steps": "(a) $y = x\\tan\\theta - \\dfrac{gx^2}{2u^2\\cos^2\\theta}$ with $x = 67.2$\n$y = 50.4 - \\dfrac{9.8 \\times 67.2^2}{2 \\times 21^2 \\times 0.64} = 50.4 - 78.4 = -28$, so $H = 28$\n(b) At the top only the horizontal speed is left: $\\frac12(21^2 - 16.8^2) = gh$, so $h = 8.1$ m and the height is $36.1$ m"
+            }
+          ]
         },
         {
           "id": "al-2024jun-m-q05a",
@@ -2763,7 +2829,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 200\" width=\"100%\" style=\"max-width:460px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"30.0\" y1=\"170.0\" x2=\"440.0\" y2=\"170.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polyline points=\"50.0,170.0 59.0,157.3 68.0,145.3 77.0,133.9 86.0,123.2 95.0,113.1 104.0,103.7 113.0,94.9 122.0,86.8 131.0,79.3 140.0,72.5 149.0,66.3 158.0,60.8 167.0,55.9 176.0,51.7 185.0,48.1 194.0,45.2 203.0,42.9 212.0,41.3 221.0,40.3 230.0,40.0 239.0,40.3 248.0,41.3 257.0,42.9 266.0,45.2 275.0,48.1 284.0,51.7 293.0,55.9 302.0,60.8 311.0,66.3 320.0,72.5 329.0,79.3 338.0,86.8 347.0,94.9 356.0,103.7 365.0,113.1 374.0,123.2 383.0,133.9 392.0,145.3 401.0,157.3 410.0,170.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"95.0\" y2=\"125.0\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><text x=\"120.0\" y=\"112.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">35 m s⁻¹</text><line x1=\"50.0\" y1=\"170.0\" x2=\"120.0\" y2=\"170.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"84.0\" y=\"160.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">α</text><text x=\"46.0\" y=\"186.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">O</text><text x=\"410.0\" y=\"186.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text></svg>",
             "alt": "The path of a stone projected from O on horizontal ground, landing at A."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using symmetry, for parts (b) and (c)",
+              "steps": "(b) The time of flight is twice the time to the top: $2 \\times \\dfrac{28}{9.8} = \\dfrac{40}{7}$ s\n$OA = 21 \\times \\dfrac{40}{7} = 120$ m\n(c) At the top $v_y = 0$: $H = \\dfrac{28^2}{2 \\times 9.8} = 40$ m"
+            }
+          ]
         },
         {
           "id": "al-2023jun-m-q05a",
@@ -2818,7 +2890,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 280\" width=\"100%\" style=\"max-width:470px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"40.0\" y1=\"60.0\" x2=\"70.0\" y2=\"60.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"60.0\" x2=\"70.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"230.0\" x2=\"420.0\" y2=\"230.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"250.0\" x2=\"420.0\" y2=\"250.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"245.0\" y=\"264.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\"></text><polyline points=\"70.0,60.0 78.8,57.9 87.5,56.1 96.2,54.7 105.0,53.6 113.8,52.8 122.5,52.4 131.2,52.2 140.0,52.4 148.8,52.9 157.5,53.8 166.2,54.9 175.0,56.4 183.8,58.2 192.5,60.4 201.2,62.8 210.0,65.6 218.8,68.7 227.5,72.2 236.2,75.9 245.0,80.0 253.8,84.4 262.5,89.2 271.2,94.2 280.0,99.6 288.8,105.3 297.5,111.4 306.2,117.7 315.0,124.4 323.8,131.4 332.5,138.8 341.2,146.4 350.0,154.4 358.8,162.7 367.5,171.3 376.2,180.3 385.0,189.6 393.8,199.2 402.5,209.1 411.2,219.4 420.0,230.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"60.0\" x2=\"130.0\" y2=\"42.0\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#ah)\"/><text x=\"152.0\" y=\"30.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">50 m s⁻¹</text><line x1=\"70.0\" y1=\"60.0\" x2=\"160.0\" y2=\"60.0\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"125.0\" y=\"54.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">θ</text><text x=\"58.0\" y=\"48.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">O</text><text x=\"56.0\" y=\"230.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">N</text><text x=\"432.0\" y=\"224.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text><text x=\"40.0\" y=\"145.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">80 m</text></svg>",
             "alt": "A stone projected from O at the top of a 80 m cliff, landing at A on the ground."
-          }
+          },
+          "alt": [
+            {
+              "title": "Using energy, for part (b)",
+              "steps": "$\\frac12 v^2 = \\frac12(50^2) + 10 \\times 80$\n$v^2 = 2500 + 1600 = 4100$, so $v = 64$ m s⁻¹\nThis does not need the time, or the angle"
+            }
+          ]
         },
         {
           "prompt": "A particle is projected from horizontal ground with speed $20$ m s$^{-1}$ at $45^\\circ$ above the horizontal. Ignore air resistance.\n(a) Find the time of flight. (3)\n(b) Find the horizontal range. (2)\n(c) Find the maximum height. (3)",
@@ -2836,7 +2914,13 @@
           "id": "al-2018jun-m-q05a",
           "inspiredBy": "Edexcel A Level Maths Paper 3 (Statistics and Mechanics), June 2018, Q10",
           "year": "",
-          "paper": ""
+          "paper": "",
+          "alt": [
+            {
+              "title": "Using the time to the highest point",
+              "steps": "Time to the top $= \\dfrac{20\\sin 45^\\circ}{9.8} = 1.443$ s. The path is symmetrical, so the time of flight is $2.886$ s\nThe height is the average vertical speed $\\times$ time: $\\frac12(14.14)(1.443) = 10.2$ m"
+            }
+          ]
         }
       ]
     },
@@ -2879,7 +2963,13 @@
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"100%\" style=\"max-width:440px\" role=\"img\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\"/></marker></defs><line x1=\"40.0\" y1=\"200.0\" x2=\"420.0\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"90.0\" y1=\"200.0\" x2=\"322.0\" y2=\"26.0\" stroke=\"currentColor\" stroke-width=\"2.4\"/><circle cx=\"269.4\" cy=\"76.7\" r=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"285.4\" y=\"82.7\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">P</text><text x=\"256.0\" y=\"55.5\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">C</text><text x=\"80.0\" y=\"190.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">A</text><text x=\"332.0\" y=\"18.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">B</text><line x1=\"81.6\" y1=\"188.8\" x2=\"255.6\" y2=\"58.3\" stroke=\"currentColor\" stroke-width=\"1\" marker-end=\"url(#ah)\"/><text x=\"158.5\" y=\"110.1\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"13\"  text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">1.2a</text><path d=\"M134,200 A44,44 0 0 0 125.2,173.6\" fill=\"none\" stroke=\"currentColor\"/><text x=\"148.0\" y=\"186.0\" font-family=\"Times New Roman, Georgia, serif\" font-size=\"14\" font-style=\"italic\" text-anchor=\"middle\" dominant-baseline=\"middle\" fill=\"currentColor\">θ</text></svg>",
             "alt": "A rod AB with end A on the ground resting on a peg P at point C, with AC = 1.2a, at angle θ to the ground."
-          }
+          },
+          "alt": [
+            {
+              "title": "Taking moments about C, to check R",
+              "steps": "Taking moments about $C$ removes $S$. The centre of the rod is $0.2a$ from $C$\n$R \\times 1.2a\\cos\\theta = Mg \\times 0.2a\\cos\\theta + F \\times 1.2a\\sin\\theta$\nWith $F = \\frac25 Mg$: $0.96R = 0.16Mg + 0.288Mg$, so $R = \\frac{7}{15}Mg$, as before"
+            }
+          ]
         },
         {
           "id": "al-2023jun-m-q06a",

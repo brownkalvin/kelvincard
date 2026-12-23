@@ -236,7 +236,7 @@
             "Use p(a)=0 for the factor theorem.",
             "Then divide the cubic by the known linear factor."
           ],
-          "solution": "Substitution gives $p(2)=0$, so $(x-2)$ is a factor. Dividing gives $(x-1)(x-2)$, hence $p(x)=(x-2)(x-1)(x-2)$. Therefore the roots are $x=2,1,2$.\n\n[M1] [A1] [B1] [M1] [A1] [B1] [M1]",
+          "solution": "(a) $p(2) = 2^3 - 5(2^2) + 8(2) - 4$ [M1]\n$= 8 - 20 + 16 - 4 = 0$, so $(x - 2)$ is a factor [A1]\n(b) Divide: $x^3 - 5x^2 + 8x - 4 = (x - 2)(x^2 - 3x + 2)$ [M1 A1]\n$= (x - 2)(x - 1)(x - 2) = (x - 1)(x - 2)^2$ [A1]\n(c) Set each factor equal to zero [M1]\n$x = 1$ or $x = 2$ (repeated) [A1]",
           "year": "June 2025",
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Expanding and factorising",
@@ -437,7 +437,7 @@
             "Work from the inside function out.",
             "Swap x and y and rearrange to find the inverse."
           ],
-          "solution": "(a) $g(2)=4+5=9$, so $f(g(2))=2(9)-1=17$.\n(b) If $y=2x-1$, then $x=(y+1)/2$, so $f^{-1}(x)=\\dfrac{x+1}{2}$.\n(c) $2(x^2+5)-1=17$ gives $x^2=4$, so $x=\\pm2$.\n\n[M1] [A1] [B1] [M1] [A1] [B1]",
+          "solution": "(a) $g(2) = 2^2 + 5 = 9$ [M1]\n$f(9) = 2(9) - 1 = 17$ [A1]\n(b) Let $y = 2x - 1$. Rearrange: $x = \\dfrac{y + 1}{2}$ [M1]\n$f^{-1}(x) = \\dfrac{x + 1}{2}$ [A1]\n(c) $2(x^2 + 5) - 1 = 17$, so $2x^2 + 9 = 17$ [M1]\n$x^2 = 4$, so $x = \\pm 2$ [A1]",
           "year": "June 2025",
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Functions (composite and inverse)",
@@ -458,7 +458,7 @@
             "Differentiate each power term.",
             "Use y-y1=m(x-x1) for the tangent."
           ],
-          "solution": "$\\dfrac{dy}{dx}=6x^2-10x+4$. At $x=1$ the gradient is $0$. The point is $(1,0)$, so the tangent is $y-0=0(x-1)$.\n\n[M1] [A1] [B1] [M1] [A1] [B1] [M1]",
+          "solution": "(a) Multiply by each power and reduce it by 1 [M1]\n$\\dfrac{dy}{dx} = 6x^2 - 10x + 4$ [A1]\n(b) At $x = 1$: $6 - 10 + 4$ [M1]\n$= 0$ [A1]\n(c) $y = 2 - 5 + 4 - 1 = 0$, so the point is $(1, 0)$ [B1]\n$y - 0 = 0(x - 1)$ [M1]\nThe tangent is $y = 0$, which is the $x$-axis [A1]",
           "year": "June 2025",
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Differentiation",
@@ -523,7 +523,7 @@
             "Perpendicular gradients multiply to -1.",
             "Use the distance formula for the final part."
           ],
-          "solution": "A perpendicular gradient is $-1/2$. Using point-gradient form gives $y-(9)=-\\frac1{2}(x-2)$.\nAt $x=0$, the intercept is $10$.\nDistance $=\\sqrt{2^2+(4)^2}=\\sqrt{20}$.\n\n[M1] [A1] [B1] [M1] [A1] [B1]",
+          "solution": "(a) The gradient of $L$ is 2, so a perpendicular line has gradient $-\\dfrac12$ [B1]\n$y - 9 = -\\dfrac12(x - 2)$ [M1]\n$y = -\\dfrac12 x + 10$ [A1]\n(b) At $x = 0$, $y = 10$, so the intercept is $(0, 10)$ [B1]\n(c) Distance $= \\sqrt{(2 - 0)^2 + (9 - 5)^2}$ [M1]\n$= \\sqrt{20} = 2\\sqrt5$ [A1]",
           "year": "June 2025",
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Parallel and perpendicular lines",

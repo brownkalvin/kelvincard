@@ -83,8 +83,8 @@
     "marks": 3,
     "prompt": "Explain the difference between an element, a compound and a mixture. (3)",
     "hints": [
-     "Types of atom.",
-     "Bonds."
+     "A pure substance is one element or compound and melts at one exact temperature. A formulation is a mixture designed for a purpose, with measured amounts.",
+     "Key ideas to use: types of atom; bonds."
     ],
     "solution": "Element: only one type of atom [B1]\nCompound: two or more elements chemically combined in fixed proportions [B1]\nMixture: substances not chemically combined, can be separated physically [B1]",
     "year": "Specification-aligned practice",
@@ -98,8 +98,8 @@
     "marks": 4,
     "prompt": "Describe how to obtain pure water from salt water. (4)",
     "hints": [
-     "Distillation.",
-     "Condenser."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: distillation; condenser."
     ],
     "solution": "Heat the salt water so water boils/evaporates [B1]\nVapour passes into a condenser [B1]\nCooled and condenses back to liquid [B1]\nSalt remains in the flask; collect pure water [B1]",
     "year": "Specification-aligned practice",
@@ -113,8 +113,8 @@
     "marks": 3,
     "prompt": "Describe how to separate sand and salt. (3)",
     "hints": [
-     "Dissolve.",
-     "Filter, evaporate."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: dissolve; filter, evaporate."
     ],
     "solution": "Add water and stir to dissolve the salt [B1]\nFilter to remove sand [B1]\nEvaporate/crystallise the filtrate to obtain salt [B1]",
     "year": "Specification-aligned practice",
@@ -128,8 +128,8 @@
     "marks": 3,
     "prompt": "Explain why fractional distillation can separate ethanol (78 °C) from water (100 °C). (3)",
     "hints": [
-     "Boiling points.",
-     "Column."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: boiling points; column."
     ],
     "solution": "Different boiling points [B1]\nEthanol evaporates first and rises through the fractionating column [B1]\nCondenses and is collected separately [B1]",
     "year": "Specification-aligned practice",
@@ -147,8 +147,8 @@
     "marks": 4,
     "prompt": "Describe how the model of the atom changed from the plum pudding model to the nuclear model. (4)",
     "hints": [
-     "Alpha scattering.",
-     "Conclusions."
+     "Match each discovery to the change it forced in the model: what was expected, what was seen, and what that meant.",
+     "Key ideas to use: alpha scattering; conclusions."
     ],
     "solution": "Plum pudding: ball of positive charge with electrons embedded [B1]\nAlpha particles fired at gold foil; most passed through [B1]\nSome deflected, showing a small positive nucleus [B1]\nSo most of the atom is empty space with mass concentrated in the nucleus [B1]",
     "year": "Specification-aligned practice",
@@ -162,8 +162,8 @@
     "marks": 2,
     "prompt": "Describe the contributions of Bohr and Chadwick to the atomic model. (2)",
     "hints": [
-     "Shells.",
-     "Neutrons."
+     "Match each discovery to the change it forced in the model: what was expected, what was seen, and what that meant.",
+     "Key ideas to use: shells; neutrons."
     ],
     "solution": "Bohr: electrons orbit in shells at fixed distances [B1]\nChadwick: provided evidence for neutrons [B1]",
     "year": "Specification-aligned practice",
@@ -192,8 +192,8 @@
     "marks": 3,
     "prompt": "An ion has 12 protons, 12 neutrons and 10 electrons. Give its mass number, charge and name. (3)",
     "hints": [
-     "Protons + neutrons.",
-     "Electrons."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: protons + neutrons; electrons."
     ],
     "solution": "Mass number 24 [B1]\nCharge 2+ [B1]\nMagnesium ion, Mg²⁺ [B1]",
     "year": "Specification-aligned practice",
@@ -222,8 +222,8 @@
     "marks": 3,
     "prompt": "Chlorine is 75% chlorine-35 and 25% chlorine-37. Calculate its relative atomic mass. (3)",
     "hints": [
-     "Weighted mean.",
-     "÷ 100."
+     "Relative atomic mass is a weighted mean: multiply each isotope's mass by its abundance, add them up, then divide by the total abundance.",
+     "Key ideas to use: weighted mean; ÷ 100."
     ],
     "solution": "(75 × 35) + (25 × 37) = 2625 + 925 [B1]\n= 3550 [B1]\nAr = 3550 ÷ 100 = 35.5 [B1]",
     "year": "Specification-aligned practice",
@@ -237,8 +237,8 @@
     "marks": 3,
     "prompt": "Explain why elements in the same group have similar chemical properties. (3)",
     "hints": [
-     "Outer shell.",
-     "Reactions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: outer shell; reactions."
     ],
     "solution": "Same number of outer-shell electrons [B1]\nChemical reactions involve outer electrons [B1]\nSo they react in similar ways [B1]",
     "year": "Specification-aligned practice",
@@ -252,8 +252,8 @@
     "marks": 3,
     "prompt": "Explain why noble gases are unreactive and how their boiling points change down the group. (3)",
     "hints": [
-     "Stable arrangement.",
-     "Relative atomic mass."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: stable arrangement; relative atomic mass."
     ],
     "solution": "Full outer shells – stable arrangement [B1]\nDon't easily gain, lose or share electrons [B1]\nBoiling points increase down the group [B1]",
     "year": "Specification-aligned practice",
@@ -267,8 +267,8 @@
     "marks": 3,
     "prompt": "Describe what you would see when potassium is added to water, and write the word equation. (3)",
     "hints": [
-     "Lilac.",
-     "Products."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: lilac; products."
     ],
     "solution": "Floats, moves, fizzes, melts into a ball [B1]\nLilac flame [B1]\nPotassium + water → potassium hydroxide + hydrogen [B1]",
     "year": "Specification-aligned practice",
@@ -282,8 +282,8 @@
     "marks": 2,
     "prompt": "Write a balanced symbol equation for sodium reacting with water. (2)",
     "hints": [
-     "Hydroxide.",
-     "Balance."
+     "Going down Group 1 the outer electron is further from the nucleus and more shielded. Is it easier or harder to lose?",
+     "Key ideas to use: hydroxide; balance."
     ],
     "solution": "2Na + 2H₂O → 2NaOH + H₂ [B2]",
     "year": "Specification-aligned practice",
@@ -297,8 +297,8 @@
     "marks": 4,
     "prompt": "Explain the trend in reactivity down Group 7. (4)",
     "hints": [
-     "Gaining electrons.",
-     "Shielding."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gaining electrons; shielding."
     ],
     "solution": "Reactivity decreases down the group [B1]\nHalogens react by gaining one electron [B1]\nOuter shell is further from the nucleus with more shielding [B1]\nSo attraction for an extra electron is weaker [B1]",
     "year": "Specification-aligned practice",
@@ -312,8 +312,8 @@
     "marks": 3,
     "prompt": "Chlorine water is added to potassium bromide solution. Describe and explain what happens. (3)",
     "hints": [
-     "Displacement.",
-     "Colour."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: displacement; colour."
     ],
     "solution": "Solution turns orange/brown [B1]\nChlorine is more reactive than bromine [B1]\nChlorine displaces bromine: Cl₂ + 2KBr → 2KCl + Br₂ [B1]",
     "year": "Specification-aligned practice",
@@ -327,8 +327,8 @@
     "marks": 3,
     "prompt": "Describe the trends in colour, state and melting point down Group 7. (3)",
     "hints": [
-     "Fluorine to iodine.",
-     "Increases."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: fluorine to iodine; increases."
     ],
     "solution": "Colours get darker (pale yellow → green → red-brown → grey) [B1]\nChange from gas to liquid to solid [B1]\nMelting and boiling points increase [B1]",
     "year": "Specification-aligned practice",
@@ -342,8 +342,8 @@
     "marks": 3,
     "prompt": "Explain why Mendeleev left gaps in his periodic table. (3)",
     "hints": [
-     "Undiscovered elements.",
-     "Predictions."
+     "The group number gives the number of outer electrons and the period gives the number of shells. Elements react in similar ways when their outer shells match.",
+     "Key ideas to use: undiscovered elements; predictions."
     ],
     "solution": "Left gaps for elements not yet discovered [B1]\nSo elements with similar properties lined up in groups [B1]\nPredicted properties of missing elements, later confirmed [B1]",
     "year": "Specification-aligned practice",
@@ -357,8 +357,8 @@
     "marks": 3,
     "prompt": "Magnesium is 79% Mg-24, 10% Mg-25 and 11% Mg-26. Calculate its relative atomic mass to 1 d.p. (3)",
     "hints": [
-     "Weighted mean.",
-     "÷ 100."
+     "Relative atomic mass is a weighted mean: multiply each isotope's mass by its abundance, add them up, then divide by the total abundance.",
+     "Key ideas to use: weighted mean; ÷ 100."
     ],
     "solution": "(79 × 24) + (10 × 25) + (11 × 26) = 1896 + 250 + 286 [B1]\n= 2432 [B1]\nAr = 24.3 [B1]",
     "year": "Specification-aligned practice",
@@ -372,8 +372,8 @@
     "marks": 2,
     "prompt": "Explain how electronic structure relates to an element's group and period. (2)",
     "hints": [
-     "Outer electrons.",
-     "Shells."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: outer electrons; shells."
     ],
     "solution": "Group = number of outer electrons [B1]\nPeriod = number of shells [B1]",
     "year": "Specification-aligned practice",
@@ -387,8 +387,8 @@
     "marks": 3,
     "prompt": "Describe the trends in melting point and density down Group 1. (3)",
     "hints": [
-     "Melting falls.",
-     "Density rises."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: melting falls; density rises."
     ],
     "solution": "Melting point decreases [B1]\nDensity generally increases [B1]\nReactivity increases [B1]",
     "year": "Specification-aligned practice",
@@ -417,8 +417,8 @@
     "marks": 3,
     "prompt": "Explain why fluorine is the most reactive halogen. (3)",
     "hints": [
-     "Outer shell.",
-     "Attraction."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: outer shell; attraction."
     ],
     "solution": "Smallest atom; outer shell closest to nucleus [B1]\nLeast shielding [B1]\nStrongest attraction for an extra electron [B1]",
     "year": "Specification-aligned practice",
@@ -447,8 +447,8 @@
     "marks": 2,
     "prompt": "Name a transition metal catalyst and the process it's used in. (2)",
     "hints": [
-     "Iron.",
-     "Haber."
+     "Transition metals have partly filled d sub-shells. That gives them several oxidation states, coloured compounds and catalytic activity.",
+     "Key ideas to use: iron; haber."
     ],
     "solution": "Iron [B1]\nHaber process [B1]",
     "year": "Specification-aligned practice",
@@ -462,8 +462,8 @@
     "marks": 3,
     "prompt": "Describe how to obtain pure copper sulfate from a mixture with sand. (3)",
     "hints": [
-     "Dissolve.",
-     "Filter, crystallise."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: dissolve; filter, crystallise."
     ],
     "solution": "Add water and stir [B1]\nFilter off sand [B1]\nEvaporate some water and leave to crystallise [B1]",
     "year": "Specification-aligned practice",
@@ -477,8 +477,8 @@
     "marks": 2,
     "prompt": "Explain why early periodic tables put some elements in the wrong groups. (2)",
     "hints": [
-     "Atomic weight.",
-     "Isotopes."
+     "The group number gives the number of outer electrons and the period gives the number of shells. Elements react in similar ways when their outer shells match.",
+     "Key ideas to use: atomic weight; isotopes."
     ],
     "solution": "Ordered strictly by atomic weight [B1]\nIsotopes weren't known, so some were misplaced [B1]",
     "year": "Specification-aligned practice",
@@ -492,8 +492,8 @@
     "marks": 2,
     "prompt": "Give two differences between the properties of iron and sodium. (2)",
     "hints": [
-     "Hardness.",
-     "Reactivity."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: hardness; reactivity."
     ],
     "solution": "Iron has a higher melting point / density / is harder [B1]\nIron is less reactive / forms coloured compounds / ions with different charges [B1]",
     "year": "June 2018",
@@ -507,8 +507,8 @@
     "marks": 3,
     "prompt": "Give the numbers of protons, neutrons and electrons in iron-56 (atomic number 26). (3)",
     "hints": [
-     "Protons = 26.",
-     "56 − 26."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: protons = 26; 56 − 26."
     ],
     "solution": "26 protons [B1]\n30 neutrons [B1]\n26 electrons [B1]",
     "year": "June 2018",
@@ -522,8 +522,8 @@
     "marks": 2,
     "prompt": "Give the number of electrons and neutrons in gallium-69 (atomic number 31). (2)",
     "hints": [
-     "Electrons = protons.",
-     "Subtract."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: electrons = protons; subtract."
     ],
     "solution": "31 electrons [B1]\n38 neutrons [B1]",
     "year": "June 2021",
@@ -537,8 +537,8 @@
     "marks": 2,
     "prompt": "Give two differences in physical properties between Group 1 metals and transition metals. (2)",
     "hints": [
-     "Hardness.",
-     "Melting point."
+     "Transition metals have partly filled d sub-shells. That gives them several oxidation states, coloured compounds and catalytic activity.",
+     "Key ideas to use: hardness; melting point."
     ],
     "solution": "Transition metals are harder / stronger [B1]\nHigher melting points / densities [B1]",
     "year": "June 2022",
@@ -567,8 +567,8 @@
     "marks": 1,
     "prompt": "Element X is 4% mass 113 and 96% mass 115. Estimate its relative atomic mass. (1)",
     "hints": [
-     "Mostly 115.",
-     "Weighted."
+     "Relative atomic mass is a weighted mean: multiply each isotope's mass by its abundance, add them up, then divide by the total abundance.",
+     "Key ideas to use: mostly 115; weighted."
     ],
     "solution": "114.9 [B1]",
     "year": "June 2025",
@@ -642,8 +642,8 @@
     "marks": 2,
     "prompt": "Element Y has atomic number 9 and mass number 19. How many electrons and neutrons does it have? (2)",
     "hints": [
-     "Electrons = protons.",
-     "19 − 9."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: electrons = protons; 19 − 9."
     ],
     "solution": "9 electrons [B1]\n10 neutrons [B1]",
     "year": "June 2022",
@@ -672,8 +672,8 @@
     "marks": 1,
     "prompt": "Element Z has 3 protons, 4 neutrons and 3 electrons. Name it. (1)",
     "hints": [
-     "Atomic number 3.",
-     "Periodic table."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: atomic number 3; periodic table."
     ],
     "solution": "Lithium [B1]",
     "year": "June 2023",
@@ -687,8 +687,8 @@
     "marks": 3,
     "prompt": "How many protons, neutrons and electrons are in a carbon-13 atom (atomic number 6)? (3)",
     "hints": [
-     "6 protons.",
-     "13 − 6."
+     "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+     "Key ideas to use: 6 protons; 13 − 6."
     ],
     "solution": "6 protons [B1]\n7 neutrons [B1]\n6 electrons [B1]",
     "year": "June 2024",
@@ -783,8 +783,8 @@
     "marks": 4,
     "prompt": "Describe how sodium and chlorine atoms form an ionic bond. (4)",
     "hints": [
-     "Electron transfer.",
-     "Ions."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: electron transfer; ions."
     ],
     "solution": "Sodium transfers one electron to chlorine [B1]\nSodium forms Na⁺ (2,8) [B1]\nChlorine forms Cl⁻ (2,8,8) [B1]\nOppositely charged ions attract strongly [B1]",
     "year": "Specification-aligned practice",
@@ -798,8 +798,8 @@
     "marks": 3,
     "prompt": "Explain why magnesium oxide has a much higher melting point than sodium chloride. (3)",
     "hints": [
-     "Charges.",
-     "Attraction."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: charges; attraction."
     ],
     "solution": "MgO contains Mg²⁺ and O²⁻ ions [B1]\nHigher charges than Na⁺ and Cl⁻ [B1]\nStronger electrostatic attraction needs more energy to overcome [B1]",
     "year": "Specification-aligned practice",
@@ -813,8 +813,8 @@
     "marks": 3,
     "prompt": "Work out the formulae of calcium chloride, aluminium oxide and sodium sulfate. (3)",
     "hints": [
-     "Balance charges.",
-     "Ions."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: balance charges; ions."
     ],
     "solution": "CaCl₂ [B1]\nAl₂O₃ [B1]\nNa₂SO₄ [B1]",
     "year": "Specification-aligned practice",
@@ -828,8 +828,8 @@
     "marks": 3,
     "prompt": "Describe the structure of sodium chloride. (3)",
     "hints": [
-     "Lattice.",
-     "Forces."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: lattice; forces."
     ],
     "solution": "Giant ionic lattice [B1]\nRegular arrangement of Na⁺ and Cl⁻ ions [B1]\nStrong electrostatic forces in all directions [B1]",
     "year": "Specification-aligned practice",
@@ -843,8 +843,8 @@
     "marks": 3,
     "prompt": "Explain how covalent bonds hold the atoms together in a molecule of methane. (3)",
     "hints": [
-     "Shared pairs.",
-     "Four bonds."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: shared pairs; four bonds."
     ],
     "solution": "Carbon shares a pair of electrons with each hydrogen [B1]\nFour single covalent bonds [B1]\nShared electrons attracted to both nuclei [B1]",
     "year": "Specification-aligned practice",
@@ -858,8 +858,8 @@
     "marks": 2,
     "prompt": "Draw or describe the bonding in an oxygen molecule and a nitrogen molecule. (2)",
     "hints": [
-     "Double.",
-     "Triple."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: double; triple."
     ],
     "solution": "O₂ has a double covalent bond (two shared pairs) [B1]\nN₂ has a triple covalent bond [B1]",
     "year": "Specification-aligned practice",
@@ -873,8 +873,8 @@
     "marks": 3,
     "prompt": "Explain why water has a low boiling point. (3)",
     "hints": [
-     "Intermolecular forces.",
-     "Bonds not broken."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: intermolecular forces; bonds not broken."
     ],
     "solution": "Water is a simple molecular substance [B1]\nWeak intermolecular forces between molecules [B1]\nLittle energy needed to overcome them; covalent bonds don't break [B1]",
     "year": "Specification-aligned practice",
@@ -888,8 +888,8 @@
     "marks": 2,
     "prompt": "Explain why simple molecular substances don't conduct electricity. (2)",
     "hints": [
-     "Charge.",
-     "Molecules."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: charge; molecules."
     ],
     "solution": "Molecules have no overall charge [B1]\nNo free electrons or ions to carry charge [B1]",
     "year": "Specification-aligned practice",
@@ -903,8 +903,8 @@
     "marks": 2,
     "prompt": "Explain why polymers are usually solids at room temperature. (2)",
     "hints": [
-     "Large molecules.",
-     "Forces."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: large molecules; forces."
     ],
     "solution": "Very large molecules [B1]\nIntermolecular forces are relatively strong [B1]",
     "year": "Specification-aligned practice",
@@ -918,8 +918,8 @@
     "marks": 4,
     "prompt": "Explain why diamond is very hard and has a high melting point. (4)",
     "hints": [
-     "Bonds per atom.",
-     "Lattice."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: bonds per atom; lattice."
     ],
     "solution": "Each carbon forms four covalent bonds [B1]\nGiant covalent structure [B1]\nMany strong bonds must be broken to melt it [B1]\nRigid lattice makes it hard [B1]",
     "year": "Specification-aligned practice",
@@ -933,8 +933,8 @@
     "marks": 3,
     "prompt": "Explain why graphite is soft and slippery. (3)",
     "hints": [
-     "Layers.",
-     "Weak forces between."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: layers; weak forces between."
     ],
     "solution": "Layers of hexagonal rings [B1]\nNo covalent bonds between layers [B1]\nLayers slide over each other [B1]",
     "year": "Specification-aligned practice",
@@ -948,8 +948,8 @@
     "marks": 3,
     "prompt": "Describe the structures and one use each of graphene and fullerenes. (3)",
     "hints": [
-     "Single layer.",
-     "Hollow shapes."
+     "Think about the bonds in the whole structure: how many each atom makes, whether any electrons are free to move, and what must break to melt it.",
+     "Key ideas to use: single layer; hollow shapes."
     ],
     "solution": "Graphene is a single layer of graphite, used in electronics/composites [B1]\nFullerenes are hollow molecules of carbon, e.g. C₆₀ [B1]\nUsed for drug delivery / lubricants / catalysts; nanotubes for reinforcing [B1]",
     "year": "Specification-aligned practice",
@@ -963,8 +963,8 @@
     "marks": 3,
     "prompt": "Describe the structure of a metal. (3)",
     "hints": [
-     "Positive ions.",
-     "Delocalised electrons."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: positive ions; delocalised electrons."
     ],
     "solution": "Giant structure of positive ions [B1]\nSea of delocalised electrons [B1]\nStrong electrostatic attraction between them [B1]",
     "year": "Specification-aligned practice",
@@ -978,8 +978,8 @@
     "marks": 3,
     "prompt": "Explain why alloys are harder than pure metals. (3)",
     "hints": [
-     "Different sized atoms.",
-     "Layers."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: different sized atoms; layers."
     ],
     "solution": "Different sized atoms in alloys [B1]\nDistort the regular layers [B1]\nLayers can't slide easily [B1]",
     "year": "Specification-aligned practice",
@@ -993,8 +993,8 @@
     "marks": 3,
     "prompt": "Explain why the particle model is limited. (3)",
     "hints": [
-     "Spheres.",
-     "Forces."
+     "Describe how the particles are arranged and how they move in each state. The energy supplied overcomes forces between particles.",
+     "Key ideas to use: spheres; forces."
     ],
     "solution": "Particles shown as solid, inelastic spheres [B1]\nNo forces between them shown [B1]\nReal particles are atoms/ions/molecules of different shapes [B1]",
     "year": "Specification-aligned practice",
@@ -1012,8 +1012,8 @@
     "marks": 2,
     "prompt": "A substance melts at −7 °C and boils at 59 °C. State its state at 25 °C and explain. (2)",
     "hints": [
-     "Compare.",
-     "Between."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: compare; between."
     ],
     "solution": "Liquid [B1]\nRoom temperature is between its melting and boiling points [B1]",
     "year": "Specification-aligned practice",
@@ -1042,8 +1042,8 @@
     "marks": 3,
     "prompt": "Nanoparticles of side 10 nm and a 1 μm particle are compared. Calculate the surface area to volume ratios of cubes with these sides and compare them. (3)",
     "hints": [
-     "SA:V = 6/side.",
-     "Units."
+     "Tiny particles have a huge surface area compared with their volume. Link that to why so little is needed, and to the possible risks.",
+     "Key ideas to use: SA:V = 6/side; units."
     ],
     "solution": "10 nm cube: 6 ÷ 10 = 0.6 nm⁻¹ [B1]\n1 μm = 1000 nm: 6 ÷ 1000 = 0.006 nm⁻¹ [B1]\nNanoparticle ratio is 100 times larger [B1]",
     "year": "Specification-aligned practice",
@@ -1057,8 +1057,8 @@
     "marks": 3,
     "prompt": "Give two uses of nanoparticles and one possible risk. (3)",
     "hints": [
-     "Sun cream, catalysts.",
-     "Health."
+     "Tiny particles have a huge surface area compared with their volume. Link that to why so little is needed, and to the possible risks.",
+     "Key ideas to use: Sun cream, catalysts; health."
     ],
     "solution": "Sun creams – better skin coverage [B1]\nCatalysts / medicine / electronics / deodorants [B1]\nPossible harm to cells or the environment not fully known [B1]",
     "year": "Specification-aligned practice",
@@ -1072,8 +1072,8 @@
     "marks": 3,
     "prompt": "Explain why ionic compounds conduct when dissolved in water. (3)",
     "hints": [
-     "Ions free.",
-     "Charge."
+     "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+     "Key ideas to use: ions free; charge."
     ],
     "solution": "Ions are free to move when dissolved [B1]\nMoving ions carry charge [B1]\nIn the solid, ions are fixed in place [B1]",
     "year": "Specification-aligned practice",
@@ -1087,8 +1087,8 @@
     "marks": 3,
     "prompt": "Explain why potassium oxide has the formula K₂O. (3)",
     "hints": [
-     "Charges.",
-     "Balance."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: charges; balance."
     ],
     "solution": "Potassium forms K⁺ ions [B1]\nOxygen forms O²⁻ ions [B1]\nTwo K⁺ balance one O²⁻ [B1]",
     "year": "Specification-aligned practice",
@@ -1102,8 +1102,8 @@
     "marks": 3,
     "prompt": "Describe the bonding in hydrogen chloride and predict its boiling point. (3)",
     "hints": [
-     "Shared pair.",
-     "Simple molecule."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: shared pair; simple molecule."
     ],
     "solution": "One shared pair of electrons between H and Cl [B1]\nSimple molecular substance [B1]\nLow boiling point (weak intermolecular forces) [B1]",
     "year": "Specification-aligned practice",
@@ -1117,8 +1117,8 @@
     "marks": 2,
     "prompt": "Explain why ethene has a double bond. (2)",
     "hints": [
-     "Carbon needs four.",
-     "Share two pairs."
+     "The C=C double bond is the reactive part. It opens up so that other atoms can add on, which is why bromine water loses its colour.",
+     "Key ideas to use: carbon needs four; share two pairs."
     ],
     "solution": "Each carbon needs four bonds [B1]\nTwo carbons share two pairs of electrons [B1]",
     "year": "Specification-aligned practice",
@@ -1132,8 +1132,8 @@
     "marks": 2,
     "prompt": "Explain why iodine sublimes easily. (2)",
     "hints": [
-     "Weak forces.",
-     "Gas."
+     "Describe how the particles are arranged and how they move in each state. The energy supplied overcomes forces between particles.",
+     "Key ideas to use: weak forces; gas."
     ],
     "solution": "Weak intermolecular forces [B1]\nLittle energy needed to separate molecules [B1]",
     "year": "Specification-aligned practice",
@@ -1147,8 +1147,8 @@
     "marks": 3,
     "prompt": "Explain why the melting point of magnesium is higher than that of sodium. (3)",
     "hints": [
-     "Charge on ions.",
-     "Electrons."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: charge on ions; electrons."
     ],
     "solution": "Mg²⁺ ions have a higher charge [B1]\nTwo delocalised electrons per atom [B1]\nStronger metallic bonding [B1]",
     "year": "Specification-aligned practice",
@@ -1162,8 +1162,8 @@
     "marks": 3,
     "prompt": "Compare the uses of diamond and graphite and link each to its structure. (3)",
     "hints": [
-     "Hard.",
-     "Conducts."
+     "Think about the bonds in the whole structure: how many each atom makes, whether any electrons are free to move, and what must break to melt it.",
+     "Key ideas to use: hard; conducts."
     ],
     "solution": "Diamond: cutting tools – very hard [B1]\nGraphite: electrodes – conducts electricity [B1]\nGraphite: lubricant – layers slide [B1]",
     "year": "Specification-aligned practice",
@@ -1177,8 +1177,8 @@
     "marks": 2,
     "prompt": "Explain how poly(ethene) forms from ethene. (2)",
     "hints": [
-     "Double bonds open.",
-     "Chain."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: double bonds open; chain."
     ],
     "solution": "C=C double bonds break [B1]\nMonomers join to form a long chain [B1]",
     "year": "Specification-aligned practice",
@@ -1192,8 +1192,8 @@
     "marks": 3,
     "prompt": "A nanoparticle cube of side 20 nm and a cube of side 2 mm are compared. Calculate how many times larger the SA:V ratio of the nanoparticle is. (3)",
     "hints": [
-     "6/side.",
-     "Same units."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 6/side; same units."
     ],
     "solution": "2 mm = 2 × 10⁶ nm [B1]\nRatio = (6/20) ÷ (6/2 × 10⁶) [B1]\n= 10⁵ times larger [B1]",
     "year": "Specification-aligned practice",
@@ -1207,8 +1207,8 @@
     "marks": 2,
     "prompt": "Explain why the boiling point of a substance depends on intermolecular forces. (2)",
     "hints": [
-     "Overcome.",
-     "Stronger needs more."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: overcome; stronger needs more."
     ],
     "solution": "Boiling overcomes intermolecular forces [B1]\nStronger forces need more energy, so higher boiling point [B1]",
     "year": "Specification-aligned practice",
@@ -1305,8 +1305,8 @@
     "marks": 2,
     "prompt": "Describe how to obtain sodium chloride crystals from its solution. (2)",
     "hints": [
-     "Heat.",
-     "Cool."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: heat; cool."
     ],
     "solution": "Heat to evaporate some of the water [B1]\nLeave to cool so crystals form [B1]",
     "year": "June 2022",
@@ -1320,8 +1320,8 @@
     "marks": 3,
     "prompt": "Solder contains 6 lead atoms for every 24 tin atoms. Calculate the percentage of lead atoms. (3)",
     "hints": [
-     "Total atoms.",
-     "Part ÷ total."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: total atoms; part ÷ total."
     ],
     "solution": "Total = 30 [M1]\n6 ÷ 30 × 100 [M1]\n= 20% [A1]",
     "year": "June 2023",
@@ -1521,8 +1521,8 @@
     "marks": 3,
     "prompt": "12 g of magnesium reacts with 8 g of oxygen. Calculate the mass of magnesium oxide formed and explain. (3)",
     "hints": [
-     "Conservation.",
-     "Add."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: conservation; add."
     ],
     "solution": "Mass is conserved [B1]\nNo atoms are lost or made [B1]\n12 + 8 = 20 g [B1]",
     "year": "Specification-aligned practice",
@@ -1536,8 +1536,8 @@
     "marks": 3,
     "prompt": "Explain why heating magnesium in a crucible makes the mass increase. (3)",
     "hints": [
-     "Oxygen.",
-     "Gain."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: oxygen; gain."
     ],
     "solution": "Magnesium reacts with oxygen from the air [B1]\nOxygen atoms add to the product [B1]\nSo the product weighs more than the magnesium [B1]",
     "year": "Specification-aligned practice",
@@ -1581,8 +1581,8 @@
     "marks": 3,
     "prompt": "Calculate the Mr of aluminium sulfate, Al₂(SO₄)₃. (Ar: Al = 27, S = 32, O = 16) (3)",
     "hints": [
-     "Brackets.",
-     "Add."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: brackets; add."
     ],
     "solution": "2 × 27 = 54 [B1]\n3 × (32 + 64) = 288 [B1]\nMr = 342 [B1]",
     "year": "Specification-aligned practice",
@@ -1596,8 +1596,8 @@
     "marks": 3,
     "prompt": "Calculate the percentage by mass of nitrogen in ammonium nitrate, NH₄NO₃ (Mr = 80). (3)",
     "hints": [
-     "Two N atoms.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: two N atoms; × 100."
     ],
     "solution": "Mass of N = 28 [B1]\n28 ÷ 80 × 100 [B1]\n= 35% [B1]",
     "year": "Specification-aligned practice",
@@ -1626,8 +1626,8 @@
     "marks": 4,
     "prompt": "Describe how to carry out a titration to find the volume of acid that neutralises 25.0 cm³ of alkali. (4)",
     "hints": [
-     "Pipette, burette.",
-     "Indicator, concordant."
+     "Match the reaction to its pattern: acid + metal gives salt + hydrogen, acid + base gives salt + water, and carbonates also give carbon dioxide. The acid decides the salt's name.",
+     "Key ideas to use: pipette, burette; indicator, concordant."
     ],
     "solution": "Measure 25.0 cm³ alkali with a pipette into a conical flask [B1]\nAdd a few drops of indicator (e.g. phenolphthalein) [B1]\nAdd acid from a burette, swirling, dropwise near the end-point until the colour changes [B1]\nRepeat until concordant results (within 0.10 cm³) [B1]",
     "year": "Specification-aligned practice",
@@ -1645,8 +1645,8 @@
     "marks": 3,
     "prompt": "The theoretical yield is 20 g and 14 g is obtained. Calculate the percentage yield. (3)",
     "hints": [
-     "Actual ÷ theoretical.",
-     "× 100."
+     "Percentage yield = actual mass ÷ maximum theoretical mass × 100. Think about where product could be lost.",
+     "Key ideas to use: actual ÷ theoretical; × 100."
     ],
     "solution": "14 ÷ 20 [B1]\n× 100 [B1]\n= 70% [B1]",
     "year": "Specification-aligned practice",
@@ -1660,8 +1660,8 @@
     "marks": 2,
     "prompt": "Calculate the Mr of ammonium sulfate, (NH₄)₂SO₄. (Ar: N = 14, H = 1, S = 32, O = 16) (2)",
     "hints": [
-     "Brackets.",
-     "Add."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: brackets; add."
     ],
     "solution": "2 × 18 = 36; SO₄ = 96 [B1]\nMr = 132 [B1]",
     "year": "Specification-aligned practice",
@@ -1675,8 +1675,8 @@
     "marks": 3,
     "prompt": "Titres are 23.40, 22.80, 22.85 and 22.75 cm³. Identify the concordant results and calculate the mean titre. (3)",
     "hints": [
-     "Within 0.10 cm³.",
-     "Exclude rough."
+     "Find the moles of the solution you know everything about, use the equation's ratio, then find the other solution. Average only the concordant titres.",
+     "Key ideas to use: within 0.10 cm³; exclude rough."
     ],
     "solution": "23.40 is not concordant (rough) [B1]\nMean of 22.80, 22.85, 22.75 [B1]\n= 22.80 cm³ [B1]",
     "year": "Specification-aligned practice",
@@ -1690,8 +1690,8 @@
     "marks": 2,
     "prompt": "The theoretical yield of titanium is 13.5 kg and the percentage yield is 92.3%. Calculate the actual mass. (2)",
     "hints": [
-     "Multiply.",
-     "Decimal."
+     "Percentage yield = actual mass ÷ maximum theoretical mass × 100. Think about where product could be lost.",
+     "Key ideas to use: multiply; decimal."
     ],
     "solution": "0.923 × 13.5 [M1]\n= 12.5 kg [A1]",
     "year": "June 2018",
@@ -1720,8 +1720,8 @@
     "marks": 3,
     "prompt": "The theoretical yield of a salt is 12.5 g and the percentage yield is 92.8%. Calculate the mass produced. (3)",
     "hints": [
-     "Percentage of 12.5.",
-     "Decimal."
+     "Percentage yield = actual mass ÷ maximum theoretical mass × 100. Think about where product could be lost.",
+     "Key ideas to use: percentage of 12.5; decimal."
     ],
     "solution": "92.8 ÷ 100 [M1]\n× 12.5 [M1]\n= 11.6 g [A1]",
     "year": "June 2024",
@@ -1765,8 +1765,8 @@
     "marks": 3,
     "prompt": "A carton uses 40 cm³ of cardboard with density 0.40 g/cm³. Calculate its mass. (3)",
     "hints": [
-     "m = ρV.",
-     "Multiply."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: m = ρV; multiply."
     ],
     "solution": "m = density × volume [M1]\n0.40 × 40 [M1]\n= 16 g [A1]",
     "year": "June 2022",
@@ -1795,8 +1795,8 @@
     "marks": 2,
     "prompt": "Air is about 80% nitrogen. Estimate the volume of air needed to obtain 50 dm³ of nitrogen. (2)",
     "hints": [
-     "Divide.",
-     "Percentage."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; percentage."
     ],
     "solution": "50 ÷ 0.80 [M1]\n= 62.5 dm³ [A1]",
     "year": "June 2025",
@@ -1810,8 +1810,8 @@
     "marks": 2,
     "prompt": "The expected yield of titanium was 1.2 kg but only 900 g was made. Calculate the percentage yield. (2)",
     "hints": [
-     "Same units.",
-     "Actual ÷ expected."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: same units; actual ÷ expected."
     ],
     "solution": "900 ÷ 1200 × 100 [M1]\n= 75% [A1]",
     "year": "June 2018",
@@ -1885,8 +1885,8 @@
     "marks": 2,
     "prompt": "Mass decreases were 0.84, 0.79, 0.86 and 0.47 g. Calculate the mean, excluding the anomaly. (2)",
     "hints": [
-     "Spot it.",
-     "÷ 3."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: spot it; ÷ 3."
     ],
     "solution": "(0.84 + 0.79 + 0.86) ÷ 3 [M1]\n= 0.83 g [A1]",
     "year": "June 2019",
@@ -1900,8 +1900,8 @@
     "marks": 2,
     "prompt": "Calculate Mr of FeBr₃. (Fe = 56, Br = 80) (2)",
     "hints": [
-     "Three Br.",
-     "Add."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: three Br; add."
     ],
     "solution": "56 + (3 × 80) [M1]\n= 296 [A1]",
     "year": "June 2020",
@@ -1945,8 +1945,8 @@
     "marks": 3,
     "prompt": "A NaOH solution has a concentration of 4.00 g/dm³. Calculate the mass in 25.0 cm³. (3)",
     "hints": [
-     "cm³ → dm³.",
-     "Multiply."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: cm³ → dm³; multiply."
     ],
     "solution": "25.0 cm³ = 0.0250 dm³ [M1]\n4.00 × 0.0250 [M1]\n= 0.100 g [A1]",
     "year": "June 2023",
@@ -1960,8 +1960,8 @@
     "marks": 3,
     "prompt": "Calculate the percentage by mass of copper in CuSO₄ to 3 s.f. (Cu = 63.5; Mr = 159.5) (3)",
     "hints": [
-     "Part ÷ whole.",
-     "Round."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: part ÷ whole; round."
     ],
     "solution": "63.5 ÷ 159.5 [M1]\n× 100 = 39.81 [A1]\n= 39.8% [A1]",
     "year": "June 2024",
@@ -1975,8 +1975,8 @@
     "marks": 3,
     "prompt": "6.75 g of copper sulfate is dissolved in 25 cm³. Calculate the concentration in g/dm³. (3)",
     "hints": [
-     "Volume in dm³.",
-     "Divide."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: volume in dm³; divide."
     ],
     "solution": "25 cm³ = 0.025 dm³ [M1]\n6.75 ÷ 0.025 [M1]\n= 270 g/dm³ [A1]",
     "year": "June 2024",
@@ -1990,8 +1990,8 @@
     "marks": 4,
     "prompt": "Acid volumes were 8.95, 9.00, 8.85 and 8.45 cm³. Calculate the mean to 3 s.f., excluding the anomalous result. (4)",
     "hints": [
-     "Spot it.",
-     "Round."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: spot it; round."
     ],
     "solution": "Exclude 8.45 [B1]\n8.95 + 9.00 + 8.85 = 26.80 [M1]\n÷ 3 = 8.933 [A1]\n= 8.93 cm³ [A1]",
     "year": "June 2025",
@@ -2005,8 +2005,8 @@
     "marks": 2,
     "prompt": "8 g of methane has a volume of 12 dm³. Calculate the mass of 36 dm³. (2)",
     "hints": [
-     "Scale up.",
-     "× 3."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: scale up; × 3."
     ],
     "solution": "36 ÷ 12 = 3 [M1]\n3 × 8 = 24 g [A1]",
     "year": "June 2019",
@@ -2035,8 +2035,8 @@
     "marks": 3,
     "prompt": "50 cm³ of sea water left 0.05 g of salt (dish 30.44 g, dish + salt 30.49 g). Calculate the mass of salt in 1000 cm³. (3)",
     "hints": [
-     "Mass of salt.",
-     "Scale."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mass of salt; scale."
     ],
     "solution": "30.49 − 30.44 = 0.05 g [M1]\n× 20 [M1]\n= 1.0 g [A1]",
     "year": "June 2021",
@@ -2154,8 +2154,8 @@
     "marks": 3,
     "prompt": "Explain why magnesium displaces copper from copper sulfate solution. Write the word equation. (3)",
     "hints": [
-     "More reactive.",
-     "Displacement."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: more reactive; displacement."
     ],
     "solution": "Magnesium is more reactive than copper [B1]\nIt displaces copper from its compound [B1]\nMagnesium + copper sulfate → magnesium sulfate + copper [B1]",
     "year": "Specification-aligned practice",
@@ -2169,8 +2169,8 @@
     "marks": 2,
     "prompt": "Explain, in terms of ions, why potassium is more reactive than magnesium. (2)",
     "hints": [
-     "Form positive ions.",
-     "Ease."
+     "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+     "Key ideas to use: form positive ions; ease."
     ],
     "solution": "Metals react by losing electrons to form positive ions [B1]\nPotassium loses its outer electron more easily [B1]",
     "year": "Specification-aligned practice",
@@ -2199,8 +2199,8 @@
     "marks": 3,
     "prompt": "Explain how iron is extracted from iron(III) oxide in a blast furnace. (3)",
     "hints": [
-     "Carbon.",
-     "Reduction."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: carbon; reduction."
     ],
     "solution": "Iron is less reactive than carbon [B1]\nCarbon (as CO) removes oxygen from iron oxide [B1]\nIron oxide is reduced to iron [B1]",
     "year": "Specification-aligned practice",
@@ -2274,8 +2274,8 @@
     "marks": 3,
     "prompt": "Describe the pH scale and how to measure pH. (3)",
     "hints": [
-     "0–14.",
-     "Indicator, meter."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: 0–14; indicator, meter."
     ],
     "solution": "Scale from 0 to 14; 7 is neutral [B1]\nBelow 7 acidic, above 7 alkaline [B1]\nMeasure with universal indicator or a pH probe [B1]",
     "year": "Specification-aligned practice",
@@ -2289,8 +2289,8 @@
     "marks": 3,
     "prompt": "Explain why ionic compounds must be molten or dissolved for electrolysis. (3)",
     "hints": [
-     "Ions.",
-     "Moving."
+     "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+     "Key ideas to use: ions; moving."
     ],
     "solution": "Ions must be free to move [B1]\nIn a solid they are fixed [B1]\nMoving ions carry charge to the electrodes [B1]",
     "year": "Specification-aligned practice",
@@ -2327,8 +2327,8 @@
     "marks": 3,
     "prompt": "Explain why oxygen forms at the anode in the electrolysis of copper sulfate solution. (3)",
     "hints": [
-     "No halide.",
-     "Hydroxide ions."
+     "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+     "Key ideas to use: no halide; hydroxide ions."
     ],
     "solution": "Sulfate ions are not discharged [B1]\nHydroxide ions from water are discharged instead [B1]\nForming oxygen and water [B1]",
     "year": "Specification-aligned practice",
@@ -2346,8 +2346,8 @@
     "marks": 4,
     "prompt": "Describe how to investigate the electrolysis of an aqueous solution using inert electrodes. (4)",
     "hints": [
-     "Set-up.",
-     "Gas tests."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: set-up; gas tests."
     ],
     "solution": "Put solution in a beaker with two inert (graphite) electrodes [B1]\nConnect to a low-voltage d.c. supply [B1]\nObserve each electrode: bubbles or deposits [B1]\nTest gases: chlorine bleaches litmus, hydrogen pops, oxygen relights a splint [B1]",
     "year": "Specification-aligned practice",
@@ -2365,8 +2365,8 @@
     "marks": 3,
     "prompt": "Explain why the anodes in aluminium extraction need replacing regularly. (3)",
     "hints": [
-     "Oxygen.",
-     "Carbon."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: oxygen; carbon."
     ],
     "solution": "Oxygen forms at the carbon anodes [B1]\nOxygen reacts with carbon [B1]\nForming CO₂, so the anodes wear away [B1]",
     "year": "Specification-aligned practice",
@@ -2380,8 +2380,8 @@
     "marks": 2,
     "prompt": "Explain why cryolite is used in the extraction of aluminium. (2)",
     "hints": [
-     "Melting point.",
-     "Energy."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: melting point; energy."
     ],
     "solution": "Lowers the melting point of aluminium oxide [B1]\nReducing energy costs [B1]",
     "year": "Specification-aligned practice",
@@ -2395,8 +2395,8 @@
     "marks": 3,
     "prompt": "Explain why excess copper oxide is added when making copper sulfate. (3)",
     "hints": [
-     "All acid used.",
-     "Filter."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: all acid used; filter."
     ],
     "solution": "Ensures all the acid reacts [B1]\nExcess is insoluble [B1]\nSo it can be removed by filtration [B1]",
     "year": "Specification-aligned practice",
@@ -2425,8 +2425,8 @@
     "marks": 3,
     "prompt": "Explain why magnesium reacts faster than iron with the same acid. (3)",
     "hints": [
-     "Reactivity.",
-     "Ions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reactivity; ions."
     ],
     "solution": "Magnesium is more reactive [B1]\nLoses electrons more easily [B1]\nSo hydrogen is produced faster [B1]",
     "year": "Specification-aligned practice",
@@ -2455,8 +2455,8 @@
     "marks": 4,
     "prompt": "Describe the electrolysis of brine and give a use of each product. (4)",
     "hints": [
-     "Three products.",
-     "Uses."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: three products; uses."
     ],
     "solution": "Hydrogen at the cathode – fuel / margarine [B1]\nChlorine at the anode – bleach / water treatment [B1]\nSodium hydroxide left in solution [B1]\nUsed for soap / bleach [B1]",
     "year": "Specification-aligned practice",
@@ -2474,8 +2474,8 @@
     "marks": 3,
     "prompt": "Explain how copper is purified by electrolysis. (3)",
     "hints": [
-     "Anode impure.",
-     "Cathode pure."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: anode impure; cathode pure."
     ],
     "solution": "Impure copper anode dissolves [B1]\nCopper ions move to the pure copper cathode [B1]\nCopper deposits on the cathode; impurities fall as sludge [B1]",
     "year": "Specification-aligned practice",
@@ -2493,8 +2493,8 @@
     "marks": 3,
     "prompt": "Explain why you filter before crystallising when making copper sulfate from copper oxide. (3)",
     "hints": [
-     "Excess solid.",
-     "Pure."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: excess solid; pure."
     ],
     "solution": "Removes excess unreacted copper oxide [B1]\nInsoluble solid would contaminate crystals [B1]\nGives pure crystals [B1]",
     "year": "Specification-aligned practice",
@@ -2508,8 +2508,8 @@
     "marks": 3,
     "prompt": "Describe how to make the insoluble salt barium sulfate. (3)",
     "hints": [
-     "Precipitation.",
-     "Wash."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: precipitation; wash."
     ],
     "solution": "Mix solutions of barium chloride and sodium sulfate [B1]\nFilter off the precipitate [B1]\nWash with water and dry [B1]",
     "year": "Specification-aligned practice",
@@ -2523,8 +2523,8 @@
     "marks": 2,
     "prompt": "Describe how to make a 12 V battery from 1.5 V cells. (2)",
     "hints": [
-     "Divide.",
-     "Series."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: divide; series."
     ],
     "solution": "8 cells [B1]\nConnected in series [B1]",
     "year": "June 2019",
@@ -2538,8 +2538,8 @@
     "marks": 2,
     "prompt": "Give one advantage and one disadvantage of a hydrogen fuel cell compared with a rechargeable cell. (2)",
     "hints": [
-     "Recharging.",
-     "Storage."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: recharging; storage."
     ],
     "solution": "Advantage: doesn't need recharging / only water produced [B1]\nDisadvantage: hydrogen is flammable / hard to store [B1]",
     "year": "June 2019",
@@ -2553,8 +2553,8 @@
     "marks": 2,
     "prompt": "Which two of copper, iron and magnesium give the greatest cell voltage? Give a reason. (2)",
     "hints": [
-     "Reactivity difference.",
-     "Most and least."
+     "The bigger the difference between the two electrodes, the bigger the voltage. For E° values, EMF = positive electrode − negative electrode.",
+     "Key ideas to use: reactivity difference; most and least."
     ],
     "solution": "Copper and magnesium [B1]\nBiggest difference in reactivity [B1]",
     "year": "June 2020",
@@ -2628,8 +2628,8 @@
     "marks": 2,
     "prompt": "HCl titres were 24.3, 24.5, 28.1 and 24.4 cm³. Which is anomalous and why might it have occurred? (2)",
     "hints": [
-     "Furthest.",
-     "Overshoot."
+     "Find the moles of the solution you know everything about, use the equation's ratio, then find the other solution. Average only the concordant titres.",
+     "Key ideas to use: furthest; overshoot."
     ],
     "solution": "28.1 cm³ [B1]\nEnd point overshot / colour change missed [B1]",
     "year": "June 2023",
@@ -2662,8 +2662,8 @@
     "marks": 1,
     "prompt": "Name a suitable indicator for an acid–alkali titration. (1)",
     "hints": [
-     "Single colour change.",
-     "Not universal."
+     "Match the reaction to its pattern: acid + metal gives salt + hydrogen, acid + base gives salt + water, and carbonates also give carbon dioxide. The acid decides the salt's name.",
+     "Key ideas to use: single colour change; not universal."
     ],
     "solution": "Phenolphthalein / methyl orange [B1]",
     "year": "June 2024",
@@ -2692,8 +2692,8 @@
     "marks": 1,
     "prompt": "Cell voltages with metals A–D were 1.1, 0.0, 0.8 and 2.7 V against copper. Order them from most to least reactive. (1)",
     "hints": [
-     "Bigger voltage.",
-     "More reactive."
+     "The bigger the difference between the two electrodes, the bigger the voltage. For E° values, EMF = positive electrode − negative electrode.",
+     "Key ideas to use: bigger voltage; more reactive."
     ],
     "solution": "D, A, C, B [B1]",
     "year": "June 2025",
@@ -2707,8 +2707,8 @@
     "marks": 2,
     "prompt": "Explain why aluminium forms at the negative electrode in the electrolysis of aluminium oxide. (2)",
     "hints": [
-     "Positive ion.",
-     "Gains."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: positive ion; gains."
     ],
     "solution": "Al³⁺ ions are positive, so attracted to the negative electrode [B1]\nThey gain electrons to form aluminium [B1]",
     "year": "June 2025",
@@ -2726,8 +2726,8 @@
     "marks": 2,
     "prompt": "Aluminium oxide melts at 2045 °C; mixed with cryolite it melts at 950 °C. Explain why the mixture is used. (2)",
     "hints": [
-     "Temperature.",
-     "Energy."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: temperature; energy."
     ],
     "solution": "Lower melting point [B1]\nLess energy needed, so cheaper [B1]",
     "year": "June 2025",
@@ -2871,8 +2871,8 @@
     "marks": 3,
     "prompt": "Explain why the reaction is done in a polystyrene cup with a lid. (3)",
     "hints": [
-     "Insulation.",
-     "Heat loss."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: insulation; heat loss."
     ],
     "solution": "Polystyrene is a thermal insulator [B1]\nLid reduces heat loss to the surroundings [B1]\nSo the temperature change measured is more accurate [B1]",
     "year": "Specification-aligned practice",
@@ -2886,8 +2886,8 @@
     "marks": 3,
     "prompt": "Temperature rises from 19.5 °C to 27.0 °C, 26.5 °C and 27.5 °C in three repeats. Calculate the mean temperature rise. (3)",
     "hints": [
-     "Rises.",
-     "Mean."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: rises; mean."
     ],
     "solution": "Rises: 7.5, 7.0, 8.0 °C [B1]\nTotal 22.5 [B1]\nMean = 7.5 °C [B1]",
     "year": "Specification-aligned practice",
@@ -2901,8 +2901,8 @@
     "marks": 3,
     "prompt": "Describe a reaction profile for an endothermic reaction. (3)",
     "hints": [
-     "Products higher.",
-     "Activation energy."
+     "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+     "Key ideas to use: products higher; activation energy."
     ],
     "solution": "Products at higher energy than reactants [B1]\nEnergy is taken in overall [B1]\nActivation energy shown as the peak above reactants [B1]",
     "year": "Specification-aligned practice",
@@ -2935,8 +2935,8 @@
     "marks": 3,
     "prompt": "Explain how a simple cell produces a voltage and what affects its size. (3)",
     "hints": [
-     "Two metals.",
-     "Electrolyte."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: two metals; electrolyte."
     ],
     "solution": "Two different metals in an electrolyte [B1]\nVoltage depends on the metals used [B1]\nBigger difference in reactivity gives a bigger voltage (also electrolyte) [B1]",
     "year": "Specification-aligned practice",
@@ -2950,8 +2950,8 @@
     "marks": 2,
     "prompt": "Explain why non-rechargeable batteries eventually stop working. (2)",
     "hints": [
-     "Reactants.",
-     "Used up."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reactants; used up."
     ],
     "solution": "Chemical reactions stop [B1]\nWhen one reactant is used up [B1]",
     "year": "Specification-aligned practice",
@@ -2965,8 +2965,8 @@
     "marks": 2,
     "prompt": "A cell uses zinc and copper. Explain how the voltage would change if magnesium replaced zinc. (2)",
     "hints": [
-     "Reactivity.",
-     "Difference."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reactivity; difference."
     ],
     "solution": "Magnesium is more reactive than zinc [B1]\nBigger difference in reactivity from copper gives a higher voltage [B1]",
     "year": "Specification-aligned practice",
@@ -2980,8 +2980,8 @@
     "marks": 3,
     "prompt": "Evaluate hydrogen fuel cells compared with rechargeable batteries for cars. (3)",
     "hints": [
-     "Pollution.",
-     "Storage."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: pollution; storage."
     ],
     "solution": "Fuel cells only produce water [B1]\nDon't need recharging; run while fuel is supplied [B1]\nBut hydrogen is hard to store and often made from fossil fuels [B1]",
     "year": "Specification-aligned practice",
@@ -2995,8 +2995,8 @@
     "marks": 2,
     "prompt": "Explain why temperature rises in an exothermic reaction. (2)",
     "hints": [
-     "Transfer.",
-     "Surroundings."
+     "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+     "Key ideas to use: transfer; surroundings."
     ],
     "solution": "Energy is transferred to the surroundings [B1]\nSo the temperature of the surroundings increases [B1]",
     "year": "Specification-aligned practice",
@@ -3010,8 +3010,8 @@
     "marks": 3,
     "prompt": "Explain how a self-heating can works. (3)",
     "hints": [
-     "Exothermic.",
-     "Separation."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: exothermic; separation."
     ],
     "solution": "Two chemicals are kept separate [B1]\nWhen mixed they react exothermically [B1]\nEnergy is transferred to heat the food [B1]",
     "year": "Specification-aligned practice",
@@ -3025,8 +3025,8 @@
     "marks": 2,
     "prompt": "Explain what a catalyst does to a reaction profile. (2)",
     "hints": [
-     "Lower activation energy.",
-     "Products unchanged."
+     "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+     "Key ideas to use: lower activation energy; products unchanged."
     ],
     "solution": "Lowers the activation energy (lower peak) [B1]\nEnergy of reactants and products unchanged [B1]",
     "year": "Specification-aligned practice",
@@ -3044,8 +3044,8 @@
     "marks": 3,
     "prompt": "Describe how to investigate how the volume of acid affects the temperature change in a neutralisation. (3)",
     "hints": [
-     "Fixed alkali.",
-     "Vary acid."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: fixed alkali; vary acid."
     ],
     "solution": "Fixed volume of alkali in a polystyrene cup; measure start temperature [B1]\nAdd acid in 5 cm³ portions, stirring [B1]\nRecord the highest temperature after each addition [B1]",
     "year": "Specification-aligned practice",
@@ -3059,8 +3059,8 @@
     "marks": 2,
     "prompt": "Ammonium nitrate dissolving in water makes the temperature fall. Explain. (2)",
     "hints": [
-     "Endothermic.",
-     "Energy in."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: endothermic; energy in."
     ],
     "solution": "It's endothermic [B1]\nEnergy is taken in from the surroundings [B1]",
     "year": "Specification-aligned practice",
@@ -3089,8 +3089,8 @@
     "marks": 3,
     "prompt": "Explain why the temperature of the reacting mixture is measured until it starts to fall. (3)",
     "hints": [
-     "Maximum.",
-     "Heat loss."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: maximum; heat loss."
     ],
     "solution": "To find the maximum temperature [B1]\nReaction complete at the maximum [B1]\nAfter that, heat loss to surroundings exceeds heat released [B1]",
     "year": "Specification-aligned practice",
@@ -3104,8 +3104,8 @@
     "marks": 3,
     "prompt": "Cells using Mg/Cu, Zn/Cu and Fe/Cu give 2.0 V, 1.1 V and 0.8 V. Explain the pattern. (3)",
     "hints": [
-     "Reactivity.",
-     "Difference."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reactivity; difference."
     ],
     "solution": "Voltage depends on the difference in reactivity [B1]\nMg is most reactive, Fe least [B1]\nBigger difference gives a bigger voltage [B1]",
     "year": "Specification-aligned practice",
@@ -3119,8 +3119,8 @@
     "marks": 2,
     "prompt": "Explain why hydrogen fuel cells are not zero-emission overall. (2)",
     "hints": [
-     "Production.",
-     "Fossil fuels."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: production; fossil fuels."
     ],
     "solution": "Hydrogen is often made using fossil fuels [B1]\nReleasing CO₂ in production [B1]",
     "year": "Specification-aligned practice",
@@ -3134,8 +3134,8 @@
     "marks": 3,
     "prompt": "Describe a reaction profile for a reaction that is exothermic with a high activation energy. (3)",
     "hints": [
-     "Products lower.",
-     "Tall peak."
+     "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+     "Key ideas to use: products lower; tall peak."
     ],
     "solution": "Products lower than reactants [B1]\nEnergy released overall [B1]\nLarge rise to the peak (activation energy) [B1]",
     "year": "Specification-aligned practice",
@@ -3153,8 +3153,8 @@
     "marks": 2,
     "prompt": "Explain why the dissolving of anhydrous copper sulfate in water is exothermic. (2)",
     "hints": [
-     "Temperature rises.",
-     "Energy out."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: temperature rises; energy out."
     ],
     "solution": "Temperature of the solution rises [B1]\nEnergy released to surroundings [B1]",
     "year": "Specification-aligned practice",
@@ -3183,8 +3183,8 @@
     "marks": 2,
     "prompt": "Temperature rises for magnesium with acid were 54, 50, 37 and 55 °C. Calculate the mean, excluding the anomaly. (2)",
     "hints": [
-     "Spot it.",
-     "÷ 3."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: spot it; ÷ 3."
     ],
     "solution": "(54 + 50 + 55) ÷ 3 [M1]\n= 53 °C [A1]",
     "year": "June 2021",
@@ -3228,8 +3228,8 @@
     "marks": 2,
     "prompt": "Heating calcium hydroxide: mass fell from 2.00 g to 1.51 g. Calculate the mass of water vapour produced. (2)",
     "hints": [
-     "Subtract.",
-     "Mass lost."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: subtract; mass lost."
     ],
     "solution": "2.00 − 1.51 [M1]\n= 0.49 g [A1]",
     "year": "June 2023",
@@ -3258,8 +3258,8 @@
     "marks": 2,
     "prompt": "20 g of calcium oxide reacting with water releases 23 kJ. Calculate the energy from 4 g. (2)",
     "hints": [
-     "Scale.",
-     "÷ 5."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: scale; ÷ 5."
     ],
     "solution": "23 × 4 ÷ 20 [M1]\n= 4.6 kJ [A1]",
     "year": "June 2025",
@@ -3354,8 +3354,8 @@
     "marks": 3,
     "prompt": "A reaction produces 60 cm³ of gas in 40 s. Calculate the mean rate. (3)",
     "hints": [
-     "Amount ÷ time.",
-     "Units."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: amount ÷ time; units."
     ],
     "solution": "Rate = 60 ÷ 40 [B1]\n= 1.5 [B1]\ncm³/s [B1]",
     "year": "Specification-aligned practice",
@@ -3369,8 +3369,8 @@
     "marks": 3,
     "prompt": "The mass of a flask falls by 2.4 g in 3 minutes. Calculate the mean rate in g/s. (3)",
     "hints": [
-     "Seconds.",
-     "÷."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: seconds; ÷."
     ],
     "solution": "3 min = 180 s [B1]\n2.4 ÷ 180 [B1]\n= 0.013 g/s [B1]",
     "year": "Specification-aligned practice",
@@ -3384,8 +3384,8 @@
     "marks": 3,
     "prompt": "Explain why increasing concentration increases the rate of reaction. (3)",
     "hints": [
-     "Particles per volume.",
-     "Collisions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: particles per volume; collisions."
     ],
     "solution": "More reactant particles in the same volume [B1]\nMore frequent collisions [B1]\nMore successful collisions per second [B1]",
     "year": "Specification-aligned practice",
@@ -3399,8 +3399,8 @@
     "marks": 3,
     "prompt": "Explain why powder reacts faster than lumps of the same mass. (3)",
     "hints": [
-     "Surface area.",
-     "Collisions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: surface area; collisions."
     ],
     "solution": "Powder has a larger surface area to volume ratio [B1]\nMore particles exposed [B1]\nMore frequent collisions [B1]",
     "year": "Specification-aligned practice",
@@ -3414,8 +3414,8 @@
     "marks": 3,
     "prompt": "Explain why increasing pressure increases the rate of a gas reaction. (3)",
     "hints": [
-     "Closer together.",
-     "Collisions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: closer together; collisions."
     ],
     "solution": "Same number of particles in a smaller volume [B1]\nParticles closer together [B1]\nMore frequent collisions [B1]",
     "year": "Specification-aligned practice",
@@ -3429,8 +3429,8 @@
     "marks": 3,
     "prompt": "Explain how a catalyst increases the rate of a reaction. (3)",
     "hints": [
-     "Pathway.",
-     "Activation energy."
+     "Explain rate with collisions: how often particles collide, and what fraction have at least the activation energy. Say which one the change affects.",
+     "Key ideas to use: pathway; activation energy."
     ],
     "solution": "Provides a different pathway [B1]\nWith lower activation energy [B1]\nMore particles have enough energy to react [B1]",
     "year": "Specification-aligned practice",
@@ -3444,8 +3444,8 @@
     "marks": 2,
     "prompt": "Explain how you could show that manganese dioxide is a catalyst for decomposing hydrogen peroxide. (2)",
     "hints": [
-     "Mass unchanged.",
-     "Rate."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mass unchanged; rate."
     ],
     "solution": "Rate increases when it's added [B1]\nIts mass is the same at the end [B1]",
     "year": "Specification-aligned practice",
@@ -3459,8 +3459,8 @@
     "marks": 4,
     "prompt": "Describe how to investigate how concentration of acid affects the rate of reaction with magnesium, measuring gas volume. (4)",
     "hints": [
-     "Gas syringe.",
-     "Variables."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: gas syringe; variables."
     ],
     "solution": "Add magnesium ribbon to acid in a conical flask connected to a gas syringe [B1]\nRecord gas volume at regular intervals [B1]\nRepeat with different concentrations [B1]\nSame mass of magnesium, volume of acid and temperature [B1]",
     "year": "Specification-aligned practice",
@@ -3478,8 +3478,8 @@
     "marks": 2,
     "prompt": "Explain why the thiosulfate disappearing-cross method is subjective. (2)",
     "hints": [
-     "Judgement.",
-     "Different people."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: judgement; different people."
     ],
     "solution": "Judging when the cross disappears depends on the observer [B1]\nDifferent people may stop the clock at different times [B1]",
     "year": "Specification-aligned practice",
@@ -3493,8 +3493,8 @@
     "marks": 3,
     "prompt": "Explain what happens when blue hydrated copper sulfate is heated, then water is added. (3)",
     "hints": [
-     "Reversible.",
-     "Endo/exo."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reversible; endo/exo."
     ],
     "solution": "Heating gives white anhydrous copper sulfate and water (endothermic) [B1]\nAdding water turns it blue again [B1]\nThe reverse reaction is exothermic – same amount of energy [B1]",
     "year": "Specification-aligned practice",
@@ -3508,8 +3508,8 @@
     "marks": 2,
     "prompt": "Describe the reversible decomposition of ammonium chloride. (2)",
     "hints": [
-     "Heat.",
-     "Cooling."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: heat; cooling."
     ],
     "solution": "Heating gives ammonia and hydrogen chloride [B1]\nOn cooling they recombine to form ammonium chloride [B1]",
     "year": "Specification-aligned practice",
@@ -3523,8 +3523,8 @@
     "marks": 3,
     "prompt": "A reaction finishes in 50 s at 20 °C and 25 s at 30 °C. Calculate 1/time for each and comment. (3)",
     "hints": [
-     "Rate ∝ 1/time.",
-     "Compare."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: rate ∝ 1/time; compare."
     ],
     "solution": "1/50 = 0.020 s⁻¹ [B1]\n1/25 = 0.040 s⁻¹ [B1]\nRate doubles for a 10 °C rise [B1]",
     "year": "Specification-aligned practice",
@@ -3538,8 +3538,8 @@
     "marks": 2,
     "prompt": "Explain why the rate of reaction decreases as a reaction proceeds. (2)",
     "hints": [
-     "Reactants used up.",
-     "Collisions."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reactants used up; collisions."
     ],
     "solution": "Reactants are used up / concentration falls [B1]\nFewer collisions per second [B1]",
     "year": "Specification-aligned practice",
@@ -3553,8 +3553,8 @@
     "marks": 2,
     "prompt": "Explain why enzymes are useful catalysts in industry. (2)",
     "hints": [
-     "Biological.",
-     "Conditions."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: biological; conditions."
     ],
     "solution": "Enzymes are biological catalysts [B1]\nWork at lower temperatures, saving energy [B1]",
     "year": "Specification-aligned practice",
@@ -3568,8 +3568,8 @@
     "marks": 3,
     "prompt": "Describe how to use the disappearing cross method to investigate the effect of temperature. (3)",
     "hints": [
-     "Water bath.",
-     "Timing."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: water bath; timing."
     ],
     "solution": "Warm thiosulfate solution to set temperatures in a water bath [B1]\nAdd acid and start timing over a cross [B1]\nStop the clock when the cross disappears; repeat at other temperatures [B1]",
     "year": "Specification-aligned practice",
@@ -3583,8 +3583,8 @@
     "marks": 3,
     "prompt": "A reaction produces 48 cm³ of hydrogen in the first 20 s and 12 cm³ in the next 20 s. Calculate both rates and explain the change. (3)",
     "hints": [
-     "Volume ÷ time.",
-     "Concentration."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: volume ÷ time; concentration."
     ],
     "solution": "2.4 cm³/s then 0.60 cm³/s [B1]\nRate slows [B1]\nReactants are used up, so fewer collisions [B1]",
     "year": "Specification-aligned practice",
@@ -3598,8 +3598,8 @@
     "marks": 3,
     "prompt": "Explain why food goes off more slowly in a fridge. (3)",
     "hints": [
-     "Temperature.",
-     "Enzymes/microbes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: temperature; enzymes/microbes."
     ],
     "solution": "Lower temperature [B1]\nMicroorganisms' enzymes work more slowly [B1]\nFewer successful collisions [B1]",
     "year": "Specification-aligned practice",
@@ -3613,8 +3613,8 @@
     "marks": 3,
     "prompt": "Describe how to measure the rate of reaction between marble chips and acid by collecting gas. (3)",
     "hints": [
-     "Gas syringe.",
-     "Interval."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: gas syringe; interval."
     ],
     "solution": "Connect a flask to a gas syringe [B1]\nAdd marble chips and start timing [B1]\nRecord volume of gas at regular intervals [B1]",
     "year": "Specification-aligned practice",
@@ -3632,8 +3632,8 @@
     "marks": 3,
     "prompt": "Explain why hydrated cobalt chloride paper turns from blue to pink with water. (3)",
     "hints": [
-     "Reversible.",
-     "Hydration."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reversible; hydration."
     ],
     "solution": "Anhydrous cobalt chloride is blue [B1]\nWater reacts to form the pink hydrated form [B1]\nReversible on heating [B1]",
     "year": "Specification-aligned practice",
@@ -3696,8 +3696,8 @@
     "marks": 2,
     "prompt": "Describe how gas volume changes from 0–20 s and from 80–100 s when acid reacts with marble. (2)",
     "hints": [
-     "Fast start.",
-     "Slow end."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: fast start; slow end."
     ],
     "solution": "Increases quickly at first [B1]\nIncreases slowly / levels off near the end [B1]",
     "year": "June 2020",
@@ -3715,8 +3715,8 @@
     "marks": 2,
     "prompt": "Describe an error in setting up a delivery tube for collecting hydrogen and the problem it causes. (2)",
     "hints": [
-     "Into liquid.",
-     "Gas lost."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: into liquid; gas lost."
     ],
     "solution": "Delivery tube end is in the acid / stopper loose [B1]\nGas escapes or liquid is pushed out [B1]",
     "year": "June 2021",
@@ -3749,8 +3749,8 @@
     "marks": 1,
     "prompt": "How does the rate of cracking at 750 °C compare with 450 °C? (1)",
     "hints": [
-     "Hotter.",
-     "Collisions."
+     "Cracking breaks long hydrocarbon chains into shorter, more useful ones. The carbons and hydrogens on each side must balance.",
+     "Key ideas to use: hotter; collisions."
     ],
     "solution": "Faster [B1]",
     "year": "June 2025",
@@ -3849,8 +3849,8 @@
     "marks": 3,
     "prompt": "Explain what crude oil is and how it was formed. (3)",
     "hints": [
-     "Fossil fuel.",
-     "Plankton."
+     "Count the carbon atoms. Longer chains have stronger forces between molecules, so they boil at higher temperatures and are thicker and harder to light.",
+     "Key ideas to use: fossil fuel; plankton."
     ],
     "solution": "A finite resource / fossil fuel [B1]\nFormed from remains of plankton buried in mud [B1]\nOver millions of years under heat and pressure [B1]",
     "year": "Specification-aligned practice",
@@ -3894,8 +3894,8 @@
     "marks": 3,
     "prompt": "Describe how boiling point, viscosity and flammability change as hydrocarbon chain length increases. (3)",
     "hints": [
-     "Longer chains.",
-     "Trends."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: longer chains; trends."
     ],
     "solution": "Boiling point increases [B1]\nViscosity increases [B1]\nFlammability decreases [B1]",
     "year": "Specification-aligned practice",
@@ -3909,8 +3909,8 @@
     "marks": 3,
     "prompt": "Write the balanced equation for complete combustion of methane and explain what's oxidised. (3)",
     "hints": [
-     "CO₂ and H₂O.",
-     "Carbon and hydrogen."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: CO₂ and H₂O; carbon and hydrogen."
     ],
     "solution": "CH₄ + 2O₂ → CO₂ + 2H₂O [B2]\nBoth carbon and hydrogen are oxidised [B1]",
     "year": "Specification-aligned practice",
@@ -3924,8 +3924,8 @@
     "marks": 3,
     "prompt": "Explain why incomplete combustion is dangerous. (3)",
     "hints": [
-     "Limited oxygen.",
-     "Toxic gas."
+     "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+     "Key ideas to use: limited oxygen; toxic gas."
     ],
     "solution": "Occurs when oxygen is limited [B1]\nProduces carbon monoxide [B1]\nCO is toxic – binds to haemoglobin [B1]",
     "year": "Specification-aligned practice",
@@ -3958,8 +3958,8 @@
     "marks": 3,
     "prompt": "Describe two methods of cracking. (3)",
     "hints": [
-     "Catalytic.",
-     "Steam."
+     "Cracking breaks long hydrocarbon chains into shorter, more useful ones. The carbons and hydrogens on each side must balance.",
+     "Key ideas to use: catalytic; steam."
     ],
     "solution": "Thermal decomposition of long-chain hydrocarbons [B1]\nCatalytic cracking: vapour over a hot catalyst [B1]\nSteam cracking: mixed with steam at very high temperature [B1]",
     "year": "Specification-aligned practice",
@@ -4003,8 +4003,8 @@
     "marks": 3,
     "prompt": "Describe how ethanol is made by fermentation. (3)",
     "hints": [
-     "Yeast.",
-     "Conditions."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: yeast; conditions."
     ],
     "solution": "Sugar solution with yeast [B1]\nWarm (30–35 °C) [B1]\nAnaerobic conditions; produces ethanol and CO₂ [B1]",
     "year": "Specification-aligned practice",
@@ -4033,8 +4033,8 @@
     "marks": 3,
     "prompt": "Explain why alkanes are fairly unreactive apart from combustion. (3)",
     "hints": [
-     "Single bonds.",
-     "Saturated."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: single bonds; saturated."
     ],
     "solution": "Only C–C and C–H single bonds [B1]\nSaturated [B1]\nNo double bond to react [B1]",
     "year": "Specification-aligned practice",
@@ -4048,8 +4048,8 @@
     "marks": 3,
     "prompt": "Describe what happens when sodium is added to ethanol. (3)",
     "hints": [
-     "Fizzing.",
-     "Products."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: fizzing; products."
     ],
     "solution": "Fizzes – hydrogen given off [B1]\nSodium dissolves slowly [B1]\nForms sodium ethoxide solution [B1]",
     "year": "Specification-aligned practice",
@@ -4063,8 +4063,8 @@
     "marks": 3,
     "prompt": "Compare making ethanol by fermentation and by hydration of ethene. (3)",
     "hints": [
-     "Raw materials.",
-     "Purity, rate."
+     "Look for the –OH group. Alcohols burn, can be oxidised to carboxylic acids, and can be made from sugar by fermentation or from ethene and steam.",
+     "Key ideas to use: raw materials; purity, rate."
     ],
     "solution": "Fermentation uses renewable sugar; hydration uses non-renewable crude oil [B1]\nHydration is continuous and fast; fermentation is slow, batch [B1]\nHydration gives purer ethanol [B1]",
     "year": "Specification-aligned practice",
@@ -4123,8 +4123,8 @@
     "marks": 2,
     "prompt": "Describe a test to show propene is unsaturated and its result. (2)",
     "hints": [
-     "Bromine water.",
-     "Decolourised."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: bromine water; decolourised."
     ],
     "solution": "Add bromine water [B1]\nOrange to colourless [B1]",
     "year": "June 2019",
@@ -4198,8 +4198,8 @@
     "marks": 1,
     "prompt": "What small molecule forms when beta-alanine (an amino acid) polymerises? (1)",
     "hints": [
-     "Condensation.",
-     "Small molecule."
+     "For addition polymers, open up the C=C. For condensation polymers, look for two different functional groups that join and lose a small molecule.",
+     "Key ideas to use: condensation; small molecule."
     ],
     "solution": "Water [B1]",
     "year": "June 2023",
@@ -4258,8 +4258,8 @@
     "marks": 1,
     "prompt": "Name the type of condensation polymer made from glycine. (1)",
     "hints": [
-     "Amino acid.",
-     "Peptide."
+     "For addition polymers, open up the C=C. For condensation polymers, look for two different functional groups that join and lose a small molecule.",
+     "Key ideas to use: amino acid; peptide."
     ],
     "solution": "Polypeptide / protein [B1]",
     "year": "June 2025",
@@ -4273,8 +4273,8 @@
     "marks": 3,
     "prompt": "E5 fuel is 5% ethanol by mass. Calculate the mass of ethanol in 4.4 kg of E5, in grams. (3)",
     "hints": [
-     "5% of 4.4.",
-     "kg → g."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: 5% of 4.4; kg → g."
     ],
     "solution": "0.05 × 4.4 [M1]\n= 0.22 kg [A1]\n= 220 g [A1]",
     "year": "June 2022",
@@ -4348,8 +4348,8 @@
     "marks": 2,
     "prompt": "Describe the test for alkenes and its result. (2)",
     "hints": [
-     "Bromine water.",
-     "Colour change."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: bromine water; colour change."
     ],
     "solution": "Add bromine water [B1]\nOrange to colourless [B1]",
     "year": "June 2025",
@@ -4452,8 +4452,8 @@
     "marks": 3,
     "prompt": "Explain how melting point can be used to show whether a substance is pure. (3)",
     "hints": [
-     "Sharp.",
-     "Range."
+     "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+     "Key ideas to use: sharp; range."
     ],
     "solution": "Pure substances melt at a specific temperature [B1]\nImpure substances melt over a range [B1]\nUsually at lower temperatures [B1]",
     "year": "Specification-aligned practice",
@@ -4467,8 +4467,8 @@
     "marks": 3,
     "prompt": "Explain what a formulation is and give two examples. (3)",
     "hints": [
-     "Mixture.",
-     "Measured quantities."
+     "A pure substance is one element or compound and melts at one exact temperature. A formulation is a mixture designed for a purpose, with measured amounts.",
+     "Key ideas to use: mixture; measured quantities."
     ],
     "solution": "A mixture designed as a useful product [B1]\nComponents in measured quantities [B1]\ne.g. paints, medicines, fertilisers, alloys [B1]",
     "year": "Specification-aligned practice",
@@ -4482,8 +4482,8 @@
     "marks": 3,
     "prompt": "Explain why the start line is drawn in pencil and above the solvent level. (3)",
     "hints": [
-     "Ink dissolves.",
-     "Spots washing away."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: ink dissolves; spots washing away."
     ],
     "solution": "Pencil won't dissolve in the solvent [B1]\nInk would run and spoil results [B1]\nAbove the solvent so the spots don't dissolve into it [B1]",
     "year": "Specification-aligned practice",
@@ -4512,8 +4512,8 @@
     "marks": 3,
     "prompt": "A spot moves 3.6 cm and the solvent 9.0 cm. Calculate Rf and identify it from: A 0.30, B 0.40, C 0.55. (3)",
     "hints": [
-     "Spot ÷ solvent.",
-     "Match."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: spot ÷ solvent; match."
     ],
     "solution": "Rf = 3.6 ÷ 9.0 [B1]\n= 0.40 [B1]\nSubstance B [B1]",
     "year": "Specification-aligned practice",
@@ -4527,8 +4527,8 @@
     "marks": 2,
     "prompt": "Describe the test for oxygen. (2)",
     "hints": [
-     "Splint.",
-     "Glowing."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: splint; glowing."
     ],
     "solution": "Insert a glowing splint [B1]\nRelights [B1]",
     "year": "Specification-aligned practice",
@@ -4542,8 +4542,8 @@
     "marks": 2,
     "prompt": "Describe the test for chlorine. (2)",
     "hints": [
-     "Litmus.",
-     "Bleached."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: litmus; bleached."
     ],
     "solution": "Damp litmus paper [B1]\nBleached white [B1]",
     "year": "Specification-aligned practice",
@@ -4557,8 +4557,8 @@
     "marks": 3,
     "prompt": "Give the flame colours of lithium, sodium and potassium ions. (3)",
     "hints": [
-     "Red, yellow, lilac.",
-     "Group 1."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: red, yellow, lilac; group 1."
     ],
     "solution": "Lithium: crimson [B1]\nSodium: yellow [B1]\nPotassium: lilac [B1]",
     "year": "Specification-aligned practice",
@@ -4572,8 +4572,8 @@
     "marks": 2,
     "prompt": "Explain why flame tests may not identify all metal ions in a mixture. (2)",
     "hints": [
-     "Masking.",
-     "Colours."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: masking; colours."
     ],
     "solution": "Some colours mask others [B1]\ne.g. yellow from sodium hides other colours [B1]",
     "year": "Specification-aligned practice",
@@ -4587,8 +4587,8 @@
     "marks": 4,
     "prompt": "Describe the colours of the precipitates when sodium hydroxide is added to Cu²⁺, Fe²⁺, Fe³⁺ and Al³⁺ ions. (4)",
     "hints": [
-     "Colours.",
-     "Excess."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: colours; excess."
     ],
     "solution": "Cu²⁺ blue [B1]\nFe²⁺ green [B1]\nFe³⁺ brown [B1]\nAl³⁺ white, dissolves in excess [B1]",
     "year": "Specification-aligned practice",
@@ -4617,8 +4617,8 @@
     "marks": 3,
     "prompt": "Describe the test for carbonate ions. (3)",
     "hints": [
-     "Acid.",
-     "Limewater."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: acid; limewater."
     ],
     "solution": "Add dilute acid [B1]\nEffervescence [B1]\nGas turns limewater milky (CO₂) [B1]",
     "year": "Specification-aligned practice",
@@ -4647,8 +4647,8 @@
     "marks": 2,
     "prompt": "Describe the test for sulfate ions. (2)",
     "hints": [
-     "HCl then BaCl₂.",
-     "White."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: HCl then BaCl₂; white."
     ],
     "solution": "Add dilute HCl then barium chloride solution [B1]\nWhite precipitate [B1]",
     "year": "Specification-aligned practice",
@@ -4662,8 +4662,8 @@
     "marks": 3,
     "prompt": "A white solid gives a crimson flame and a cream precipitate with silver nitrate. Identify it. (3)",
     "hints": [
-     "Lithium.",
-     "Bromide."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: lithium; bromide."
     ],
     "solution": "Crimson = lithium [B1]\nCream = bromide [B1]\nLithium bromide [B1]",
     "year": "Specification-aligned practice",
@@ -4677,8 +4677,8 @@
     "marks": 3,
     "prompt": "Describe how flame emission spectroscopy identifies metal ions. (3)",
     "hints": [
-     "Light emitted.",
-     "Spectrum."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: light emitted; spectrum."
     ],
     "solution": "Sample put into a flame, emits light [B1]\nLight passed through a spectroscope to give a line spectrum [B1]\nCompared with reference spectra [B1]",
     "year": "Specification-aligned practice",
@@ -4692,8 +4692,8 @@
     "marks": 2,
     "prompt": "Explain how flame emission spectroscopy can show concentration. (2)",
     "hints": [
-     "Intensity.",
-     "Calibration."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: intensity; calibration."
     ],
     "solution": "Intensity of light relates to concentration [B1]\nCompared with standard solutions / calibration [B1]",
     "year": "Specification-aligned practice",
@@ -4707,8 +4707,8 @@
     "marks": 2,
     "prompt": "Explain the difference between \"pure\" in chemistry and in everyday language. (2)",
     "hints": [
-     "Single substance.",
-     "Natural."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: single substance; natural."
     ],
     "solution": "In chemistry, pure means a single element or compound [B1]\nIn everyday use it means unadulterated / natural [B1]",
     "year": "Specification-aligned practice",
@@ -4722,8 +4722,8 @@
     "marks": 2,
     "prompt": "Explain why different substances travel different distances in chromatography. (2)",
     "hints": [
-     "Solubility.",
-     "Attraction."
+     "In chromatography, a substance moves further if it is more attracted to the solvent than to the paper. Rf = distance moved by the spot ÷ distance moved by the solvent.",
+     "Key ideas to use: solubility; attraction."
     ],
     "solution": "Different solubility in the mobile phase [B1]\nDifferent attraction to the stationary phase [B1]",
     "year": "Specification-aligned practice",
@@ -4741,8 +4741,8 @@
     "marks": 2,
     "prompt": "Describe the test for hydrogen and the reason for the result. (2)",
     "hints": [
-     "Squeaky pop.",
-     "Burning."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: squeaky pop; burning."
     ],
     "solution": "Lighted splint gives a squeaky pop [B1]\nHydrogen burns rapidly with oxygen [B1]",
     "year": "Specification-aligned practice",
@@ -4756,8 +4756,8 @@
     "marks": 3,
     "prompt": "A solution gives a green precipitate with NaOH that turns brown on standing. Explain. (3)",
     "hints": [
-     "Fe²⁺.",
-     "Oxidation."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: fe²⁺; oxidation."
     ],
     "solution": "Green precipitate = iron(II) hydroxide [B1]\nIron(II) is oxidised in air [B1]\nForms brown iron(III) hydroxide [B1]",
     "year": "Specification-aligned practice",
@@ -4771,8 +4771,8 @@
     "marks": 2,
     "prompt": "Explain why nitric acid is added before silver nitrate in the halide test. (2)",
     "hints": [
-     "Carbonates.",
-     "False positive."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: carbonates; false positive."
     ],
     "solution": "Removes carbonate ions [B1]\nWhich would also form a precipitate [B1]",
     "year": "Specification-aligned practice",
@@ -4786,8 +4786,8 @@
     "marks": 2,
     "prompt": "Explain why hydrochloric acid is added before barium chloride. (2)",
     "hints": [
-     "Carbonates.",
-     "False result."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: carbonates; false result."
     ],
     "solution": "Removes carbonate ions [B1]\nBarium carbonate would also be a white precipitate [B1]",
     "year": "Specification-aligned practice",
@@ -4801,8 +4801,8 @@
     "marks": 4,
     "prompt": "A white solid gives a yellow flame and a white precipitate with acidified barium chloride. Identify it and write its formula. (4)",
     "hints": [
-     "Sodium.",
-     "Sulfate."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: sodium; sulfate."
     ],
     "solution": "Yellow flame – sodium [B1]\nWhite precipitate with BaCl₂ – sulfate [B1]\nSodium sulfate [B1]\nNa₂SO₄ [B1]",
     "year": "Specification-aligned practice",
@@ -4831,8 +4831,8 @@
     "marks": 2,
     "prompt": "Give the flame colours of calcium and copper ions. (2)",
     "hints": [
-     "Orange-red.",
-     "Green."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: orange-red; green."
     ],
     "solution": "Calcium: orange-red [B1]\nCopper: green [B1]",
     "year": "Specification-aligned practice",
@@ -4861,8 +4861,8 @@
     "marks": 3,
     "prompt": "Spots A and B have Rf 0.25 and 0.75 with a 12 cm solvent front. Calculate the distance between the spots. (3)",
     "hints": [
-     "Distances.",
-     "Difference."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: distances; difference."
     ],
     "solution": "A: 3.0 cm, B: 9.0 cm [B1]\nDifference [B1]\n= 6.0 cm [B1]",
     "year": "Specification-aligned practice",
@@ -4895,8 +4895,8 @@
     "marks": 2,
     "prompt": "Methylated spirit contains 265.5 g ethanol, 23.3 g methanol, 3.0 g pyridine and 1.5 g methyl violet. Calculate the percentage by mass of methanol. (2)",
     "hints": [
-     "Total.",
-     "Part ÷ total."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: total; part ÷ total."
     ],
     "solution": "Total = 293.3 g [M1]\n23.3 ÷ 293.3 × 100 = 7.94% [A1]",
     "year": "June 2018",
@@ -4910,8 +4910,8 @@
     "marks": 3,
     "prompt": "A 1.20 g tablet contains 700 mg of lithium carbonate. Calculate the percentage by mass. (3)",
     "hints": [
-     "Same units.",
-     "÷ × 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: same units; ÷ × 100."
     ],
     "solution": "700 mg = 0.700 g [M1]\n0.700 ÷ 1.20 × 100 [M1]\n= 58.3% [A1]",
     "year": "June 2019",
@@ -4970,8 +4970,8 @@
     "marks": 2,
     "prompt": "Name an instrumental method to detect potassium ions and give one advantage over chemical tests. (2)",
     "hints": [
-     "Spectroscopy.",
-     "Accuracy."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: spectroscopy; accuracy."
     ],
     "solution": "Flame emission spectroscopy [B1]\nMore sensitive / accurate / works on small samples / identifies mixtures [B1]",
     "year": "June 2023",
@@ -4985,8 +4985,8 @@
     "marks": 2,
     "prompt": "Describe how to confirm aluminium ions in a solution that gives a white precipitate with NaOH. (2)",
     "hints": [
-     "Excess.",
-     "Dissolves."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: excess; dissolves."
     ],
     "solution": "Add excess sodium hydroxide [B1]\nPrecipitate dissolves [B1]",
     "year": "June 2025",
@@ -5064,8 +5064,8 @@
     "marks": 2,
     "prompt": "Describe how to do a flame test. (2)",
     "hints": [
-     "Clean wire.",
-     "Blue flame."
+     "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+     "Key ideas to use: clean wire; blue flame."
     ],
     "solution": "Dip a clean wire loop in the sample [B1]\nHold it in a blue Bunsen flame and observe the colour [B1]",
     "year": "June 2025",
@@ -5079,8 +5079,8 @@
     "marks": 1,
     "prompt": "Give one advantage of gas chromatography over paper chromatography. (1)",
     "hints": [
-     "Accuracy.",
-     "Instrument."
+     "In chromatography, a substance moves further if it is more attracted to the solvent than to the paper. Rf = distance moved by the spot ÷ distance moved by the solvent.",
+     "Key ideas to use: accuracy; instrument."
     ],
     "solution": "More sensitive / accurate / faster [B1]",
     "year": "June 2025",
@@ -5179,8 +5179,8 @@
     "marks": 3,
     "prompt": "Explain how oxygen levels in the atmosphere increased. (3)",
     "hints": [
-     "Algae and plants.",
-     "Photosynthesis."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: algae and plants; photosynthesis."
     ],
     "solution": "Algae and plants evolved [B1]\nPhotosynthesis produced oxygen [B1]\nOxygen built up over billions of years [B1]",
     "year": "Specification-aligned practice",
@@ -5194,8 +5194,8 @@
     "marks": 3,
     "prompt": "Explain how carbon dioxide levels in the early atmosphere decreased. (3)",
     "hints": [
-     "Oceans, photosynthesis.",
-     "Rocks."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: oceans, photosynthesis; rocks."
     ],
     "solution": "CO₂ dissolved in oceans [B1]\nAbsorbed by plants in photosynthesis [B1]\nLocked in sedimentary rocks and fossil fuels [B1]",
     "year": "Specification-aligned practice",
@@ -5224,8 +5224,8 @@
     "marks": 3,
     "prompt": "Name three greenhouse gases and explain how they keep Earth warm. (3)",
     "hints": [
-     "CO₂, CH₄, H₂O.",
-     "Long-wavelength radiation."
+     "Short-wave radiation from the Sun gets in, but greenhouse gases absorb the long-wave radiation going out. Link human activity to how much of the gas there is.",
+     "Key ideas to use: CO₂, CH₄, H₂O; long-wavelength radiation."
     ],
     "solution": "Carbon dioxide, methane, water vapour [B1]\nAbsorb long-wavelength infrared emitted by Earth [B1]\nRe-emit it, warming the atmosphere [B1]",
     "year": "Specification-aligned practice",
@@ -5239,8 +5239,8 @@
     "marks": 4,
     "prompt": "Explain how human activities increase greenhouse gas levels. (4)",
     "hints": [
-     "Burning.",
-     "Agriculture, landfill."
+     "Short-wave radiation from the Sun gets in, but greenhouse gases absorb the long-wave radiation going out. Link human activity to how much of the gas there is.",
+     "Key ideas to use: burning; agriculture, landfill."
     ],
     "solution": "Burning fossil fuels releases CO₂ [B1]\nDeforestation reduces CO₂ absorption [B1]\nCattle farming releases methane [B1]\nLandfill releases methane [B1]",
     "year": "Specification-aligned practice",
@@ -5269,8 +5269,8 @@
     "marks": 2,
     "prompt": "Explain why it is hard to prove that human activity causes climate change. (2)",
     "hints": [
-     "Complexity.",
-     "Models."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: complexity; models."
     ],
     "solution": "Climate is complex with many factors [B1]\nModels rely on simplified data, leading to speculation [B1]",
     "year": "Specification-aligned practice",
@@ -5284,8 +5284,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by carbon footprint and give two problems with reducing it. (3)",
     "hints": [
-     "Total greenhouse gas.",
-     "Barriers."
+     "Short-wave radiation from the Sun gets in, but greenhouse gases absorb the long-wave radiation going out. Link human activity to how much of the gas there is.",
+     "Key ideas to use: total greenhouse gas; barriers."
     ],
     "solution": "Total CO₂ and other greenhouse gases emitted over a product's life cycle [B1]\nAlternatives may be expensive [B1]\nLack of public/government action or understanding [B1]",
     "year": "Specification-aligned practice",
@@ -5299,8 +5299,8 @@
     "marks": 3,
     "prompt": "Explain how burning fuels produces sulfur dioxide and its effect. (3)",
     "hints": [
-     "Sulfur impurity.",
-     "Acid rain."
+     "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+     "Key ideas to use: sulfur impurity; acid rain."
     ],
     "solution": "Fuels contain sulfur [B1]\nSulfur oxidises to SO₂ when burnt [B1]\nCauses acid rain and respiratory problems [B1]",
     "year": "Specification-aligned practice",
@@ -5314,8 +5314,8 @@
     "marks": 3,
     "prompt": "Explain how oxides of nitrogen form in car engines. (3)",
     "hints": [
-     "High temperature.",
-     "Air."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: high temperature; air."
     ],
     "solution": "Engines operate at high temperature [B1]\nNitrogen and oxygen from air react [B1]\nForming NOx, which cause acid rain / breathing problems [B1]",
     "year": "Specification-aligned practice",
@@ -5329,8 +5329,8 @@
     "marks": 2,
     "prompt": "Explain why particulates are harmful. (2)",
     "hints": [
-     "Global dimming.",
-     "Lungs."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: global dimming; lungs."
     ],
     "solution": "Cause global dimming [B1]\nDamage lungs when breathed in [B1]",
     "year": "Specification-aligned practice",
@@ -5344,8 +5344,8 @@
     "marks": 2,
     "prompt": "Explain why carbon monoxide is hard to detect and why it's dangerous. (2)",
     "hints": [
-     "Colourless.",
-     "Haemoglobin."
+     "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+     "Key ideas to use: colourless; haemoglobin."
     ],
     "solution": "Colourless and odourless [B1]\nReduces blood's oxygen-carrying capacity [B1]",
     "year": "Specification-aligned practice",
@@ -5359,8 +5359,8 @@
     "marks": 2,
     "prompt": "Describe the early atmosphere according to one theory. (2)",
     "hints": [
-     "Volcanoes.",
-     "CO₂."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: volcanoes; CO₂."
     ],
     "solution": "Mainly carbon dioxide, little or no oxygen [B1]\nVolcanoes released CO₂, water vapour, nitrogen; water condensed to oceans [B1]",
     "year": "Specification-aligned practice",
@@ -5374,8 +5374,8 @@
     "marks": 2,
     "prompt": "Explain the difference between global warming and climate change. (2)",
     "hints": [
-     "Temperature.",
-     "Wider changes."
+     "Short-wave radiation from the Sun gets in, but greenhouse gases absorb the long-wave radiation going out. Link human activity to how much of the gas there is.",
+     "Key ideas to use: temperature; wider changes."
     ],
     "solution": "Global warming: rise in average temperature [B1]\nClimate change: wider changes in weather patterns [B1]",
     "year": "Specification-aligned practice",
@@ -5389,8 +5389,8 @@
     "marks": 2,
     "prompt": "Give two ways to reduce carbon dioxide emissions. (2)",
     "hints": [
-     "Energy.",
-     "Capture."
+     "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+     "Key ideas to use: energy; capture."
     ],
     "solution": "Use renewable energy / energy conservation [B1]\nCarbon capture and storage / carbon offsetting [B1]",
     "year": "Specification-aligned practice",
@@ -5404,8 +5404,8 @@
     "marks": 2,
     "prompt": "Explain how coal and limestone formed from early atmospheric carbon. (2)",
     "hints": [
-     "Plants.",
-     "Shells."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: plants; shells."
     ],
     "solution": "Coal from plant deposits [B1]\nLimestone from shells and skeletons of marine organisms [B1]",
     "year": "Specification-aligned practice",
@@ -5434,8 +5434,8 @@
     "marks": 3,
     "prompt": "Explain how rising temperatures can affect food production. (3)",
     "hints": [
-     "Rain.",
-     "Crops."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: rain; crops."
     ],
     "solution": "Changes in rainfall/drought [B1]\nAffect where crops grow [B1]\nMay reduce yields in some regions [B1]",
     "year": "Specification-aligned practice",
@@ -5449,8 +5449,8 @@
     "marks": 2,
     "prompt": "Explain how catalytic converters reduce pollution. (2)",
     "hints": [
-     "Reactions.",
-     "Products."
+     "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+     "Key ideas to use: reactions; products."
     ],
     "solution": "Convert carbon monoxide to CO₂ [B1]\nAnd NOx to nitrogen [B1]",
     "year": "Specification-aligned practice",
@@ -5464,8 +5464,8 @@
     "marks": 2,
     "prompt": "Explain why methane is a concern even though less is emitted than CO₂. (2)",
     "hints": [
-     "Stronger effect.",
-     "Per molecule."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: stronger effect; per molecule."
     ],
     "solution": "Methane is a much more effective greenhouse gas [B1]\nAbsorbs more infrared per molecule [B1]",
     "year": "Specification-aligned practice",
@@ -5479,8 +5479,8 @@
     "marks": 3,
     "prompt": "Methane concentration rose from 0.7 ppm to 1.9 ppm. Calculate the percentage increase. (3)",
     "hints": [
-     "Increase.",
-     "÷ original."
+     "Moles = concentration × volume in dm³. Divide cm³ by 1000 first.",
+     "Key ideas to use: increase; ÷ original."
     ],
     "solution": "Increase = 1.2 ppm [B1]\n1.2 ÷ 0.7 × 100 [B1]\n= 171% [B1]",
     "year": "Specification-aligned practice",
@@ -5494,8 +5494,8 @@
     "marks": 3,
     "prompt": "Explain why diesel cars release more particulates than petrol cars. (3)",
     "hints": [
-     "Incomplete combustion.",
-     "Longer chains."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: incomplete combustion; longer chains."
     ],
     "solution": "Diesel has longer hydrocarbon chains [B1]\nMore incomplete combustion [B1]\nMore carbon particles released [B1]",
     "year": "Specification-aligned practice",
@@ -5509,8 +5509,8 @@
     "marks": 3,
     "prompt": "Explain why there is evidence that Earth's early atmosphere was like that of Mars and Venus today. (3)",
     "hints": [
-     "Composition.",
-     "Volcanoes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: composition; volcanoes."
     ],
     "solution": "Mars and Venus atmospheres are mainly CO₂ [B1]\nThought to be formed by volcanic activity [B1]\nWithout life to change them [B1]",
     "year": "Specification-aligned practice",
@@ -5524,8 +5524,8 @@
     "marks": 3,
     "prompt": "Give three ways governments can reduce greenhouse gas emissions. (3)",
     "hints": [
-     "Taxes.",
-     "Renewables."
+     "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+     "Key ideas to use: taxes; renewables."
     ],
     "solution": "Carbon taxes / emissions limits [B1]\nSubsidise renewable energy [B1]\nPromote public transport / electric vehicles [B1]",
     "year": "Specification-aligned practice",
@@ -5539,8 +5539,8 @@
     "marks": 2,
     "prompt": "Explain why carbon footprints are hard to measure accurately. (2)",
     "hints": [
-     "Many stages.",
-     "Estimates."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: many stages; estimates."
     ],
     "solution": "Many stages in a product's life [B1]\nMany values must be estimated [B1]",
     "year": "Specification-aligned practice",
@@ -5554,8 +5554,8 @@
     "marks": 3,
     "prompt": "Give three properties of carbon monoxide that make detectors necessary. (3)",
     "hints": [
-     "Senses.",
-     "Effect."
+     "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+     "Key ideas to use: senses; effect."
     ],
     "solution": "Colourless [B1]\nOdourless [B1]\nToxic [B1]",
     "year": "June 2019",
@@ -5659,8 +5659,8 @@
     "marks": 3,
     "prompt": "Water vapour is 0.25% by mass of the atmosphere. Calculate the mass in 350 kg of atmosphere, in grams. (3)",
     "hints": [
-     "Percentage.",
-     "kg → g."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: percentage; kg → g."
     ],
     "solution": "0.0025 × 350 [M1]\n= 0.875 kg [A1]\n= 875 g [A1]",
     "year": "June 2023",
@@ -5689,8 +5689,8 @@
     "marks": 2,
     "prompt": "Burning 3000 kg of coal produces 7000 kg of CO₂. Calculate the CO₂ from 1 kg of coal. (2)",
     "hints": [
-     "Divide.",
-     "Per kg."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: divide; per kg."
     ],
     "solution": "7000 ÷ 3000 [M1]\n= 2.33 kg [A1]",
     "year": "June 2024",
@@ -5800,8 +5800,8 @@
     "marks": 3,
     "prompt": "Explain what sustainable development means and how chemists contribute. (3)",
     "hints": [
-     "Future needs.",
-     "Processes."
+     "Think about every stage: getting the raw materials, making it, using it and throwing it away. Compare energy, resources and waste at each.",
+     "Key ideas to use: future needs; processes."
     ],
     "solution": "Meeting current needs without compromising future generations [B1]\nChemists develop processes using fewer resources [B1]\ne.g. catalysts, renewable feedstocks, less waste [B1]",
     "year": "Specification-aligned practice",
@@ -5815,8 +5815,8 @@
     "marks": 3,
     "prompt": "Explain why water is filtered and sterilised. (3)",
     "hints": [
-     "Solids.",
-     "Microbes."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: solids; microbes."
     ],
     "solution": "Filtering removes solids [B1]\nSterilising kills microbes [B1]\nWith chlorine, ozone or UV [B1]",
     "year": "Specification-aligned practice",
@@ -5830,8 +5830,8 @@
     "marks": 3,
     "prompt": "Describe how desalination produces potable water and a disadvantage. (3)",
     "hints": [
-     "Distillation, reverse osmosis.",
-     "Energy."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: distillation, reverse osmosis; energy."
     ],
     "solution": "Distillation [B1]\nOr reverse osmosis through membranes [B1]\nRequires large amounts of energy [B1]",
     "year": "Specification-aligned practice",
@@ -5845,8 +5845,8 @@
     "marks": 4,
     "prompt": "Describe the stages of sewage treatment. (4)",
     "hints": [
-     "Screening.",
-     "Digestion."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: screening; digestion."
     ],
     "solution": "Screening and grit removal [B1]\nSedimentation into sludge and effluent [B1]\nAnaerobic digestion of sludge [B1]\nAerobic biological treatment of effluent [B1]",
     "year": "Specification-aligned practice",
@@ -5860,8 +5860,8 @@
     "marks": 3,
     "prompt": "Describe how to analyse water by measuring pH and dissolved solids. (3)",
     "hints": [
-     "pH.",
-     "Evaporation."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: pH; evaporation."
     ],
     "solution": "Use universal indicator or a pH meter [B1]\nEvaporate a known volume to dryness [B1]\nMeasure the mass of solid left [B1]",
     "year": "Specification-aligned practice",
@@ -5875,8 +5875,8 @@
     "marks": 4,
     "prompt": "Give the four stages of a life-cycle assessment. (4)",
     "hints": [
-     "Raw materials.",
-     "Disposal."
+     "Think about every stage: getting the raw materials, making it, using it and throwing it away. Compare energy, resources and waste at each.",
+     "Key ideas to use: raw materials; disposal."
     ],
     "solution": "Extracting and processing raw materials [B1]\nManufacturing and packaging [B1]\nUse and operation [B1]\nDisposal at end of life [B1]",
     "year": "Specification-aligned practice",
@@ -5890,8 +5890,8 @@
     "marks": 3,
     "prompt": "Compare paper and plastic shopping bags. (3)",
     "hints": [
-     "Raw materials.",
-     "Disposal."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: raw materials; disposal."
     ],
     "solution": "Paper from trees (renewable); plastic from crude oil (finite) [B1]\nPaper biodegrades; plastic doesn't [B1]\nPlastic can be reused more and uses less energy to make [B1]",
     "year": "Specification-aligned practice",
@@ -5905,8 +5905,8 @@
     "marks": 2,
     "prompt": "Explain why glass bottles can be reused and recycled. (2)",
     "hints": [
-     "Washing.",
-     "Melting."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: washing; melting."
     ],
     "solution": "Bottles washed and reused [B1]\nCrushed and melted to make new glass [B1]",
     "year": "Specification-aligned practice",
@@ -5920,8 +5920,8 @@
     "marks": 3,
     "prompt": "Describe an experiment to show that iron needs both air and water to rust. (3)",
     "hints": [
-     "Three tubes.",
-     "Control."
+     "Rusting needs both water and oxygen. Protection works either by keeping them out or by using a more reactive metal that corrodes first.",
+     "Key ideas to use: three tubes; control."
     ],
     "solution": "Tube 1: nail in water and air – rusts [B1]\nTube 2: boiled water with oil layer (no air) – no rust [B1]\nTube 3: calcium chloride drying agent (no water) – no rust [B1]",
     "year": "Specification-aligned practice",
@@ -5935,8 +5935,8 @@
     "marks": 3,
     "prompt": "Explain how galvanising prevents iron from rusting. (3)",
     "hints": [
-     "Zinc.",
-     "Sacrificial."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: zinc; sacrificial."
     ],
     "solution": "Iron coated with zinc [B1]\nZinc is more reactive than iron [B1]\nZinc corrodes first, protecting iron even if scratched [B1]",
     "year": "Specification-aligned practice",
@@ -5965,8 +5965,8 @@
     "marks": 2,
     "prompt": "Explain why gold for jewellery is usually alloyed. (2)",
     "hints": [
-     "Soft.",
-     "Carat."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: soft; carat."
     ],
     "solution": "Pure gold is too soft [B1]\nAlloying with silver/copper makes it harder [B1]",
     "year": "Specification-aligned practice",
@@ -5980,8 +5980,8 @@
     "marks": 3,
     "prompt": "Describe how glass and clay ceramics are made. (3)",
     "hints": [
-     "Melting sand.",
-     "Firing clay."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: melting sand; firing clay."
     ],
     "solution": "Soda-lime glass: melt sand, sodium carbonate and limestone [B1]\nBorosilicate glass: sand and boron trioxide [B1]\nClay ceramics: shape wet clay and heat in a furnace [B1]",
     "year": "Specification-aligned practice",
@@ -5995,8 +5995,8 @@
     "marks": 2,
     "prompt": "Explain what a composite is and give an example. (2)",
     "hints": [
-     "Matrix.",
-     "Reinforcement."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: matrix; reinforcement."
     ],
     "solution": "Two materials: reinforcement in a matrix [B1]\ne.g. fibreglass / carbon fibre / concrete [B1]",
     "year": "Specification-aligned practice",
@@ -6010,8 +6010,8 @@
     "marks": 3,
     "prompt": "Explain the difference between thermosoftening and thermosetting polymers. (3)",
     "hints": [
-     "Cross-links.",
-     "Heating."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: cross-links; heating."
     ],
     "solution": "Thermosoftening: no cross-links, melt when heated [B1]\nThermosetting: cross-links between chains [B1]\nDon't melt when heated [B1]",
     "year": "Specification-aligned practice",
@@ -6025,8 +6025,8 @@
     "marks": 2,
     "prompt": "Explain how LDPE and HDPE are produced differently. (2)",
     "hints": [
-     "Conditions.",
-     "Catalyst."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: conditions; catalyst."
     ],
     "solution": "LDPE: ethene at high pressure, mild conditions [B1]\nHDPE: lower temperature and pressure with a catalyst [B1]",
     "year": "Specification-aligned practice",
@@ -6055,8 +6055,8 @@
     "marks": 3,
     "prompt": "Describe how ammonium sulfate is made in the lab and industrially. (3)",
     "hints": [
-     "Titration.",
-     "Scale."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: titration; scale."
     ],
     "solution": "Lab: neutralise ammonia solution with sulfuric acid by titration [B1]\nCrystallise the product [B1]\nIndustry: large-scale continuous process from raw materials [B1]",
     "year": "Specification-aligned practice",
@@ -6070,8 +6070,8 @@
     "marks": 3,
     "prompt": "Explain why sterilisation is needed even after filtering water. (3)",
     "hints": [
-     "Microbes.",
-     "Small."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: microbes; small."
     ],
     "solution": "Microorganisms are too small to be removed by filtration [B1]\nThey can cause disease [B1]\nChlorine / UV / ozone kills them [B1]",
     "year": "Specification-aligned practice",
@@ -6085,8 +6085,8 @@
     "marks": 3,
     "prompt": "Explain why electric cars aren't necessarily better for the environment than petrol cars. (3)",
     "hints": [
-     "Battery.",
-     "Electricity source."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: battery; electricity source."
     ],
     "solution": "Battery production uses lots of energy and raw materials [B1]\nElectricity may come from fossil fuels [B1]\nBattery disposal can be harmful [B1]",
     "year": "Specification-aligned practice",
@@ -6100,8 +6100,8 @@
     "marks": 3,
     "prompt": "Explain why tin-plated steel cans rust quickly once scratched. (3)",
     "hints": [
-     "Barrier.",
-     "Less reactive."
+     "Rusting needs both water and oxygen. Protection works either by keeping them out or by using a more reactive metal that corrodes first.",
+     "Key ideas to use: barrier; less reactive."
     ],
     "solution": "Tin is a barrier to air and water [B1]\nTin is less reactive than iron [B1]\nWhen scratched, iron reacts – tin doesn't protect sacrificially [B1]",
     "year": "Specification-aligned practice",
@@ -6115,8 +6115,8 @@
     "marks": 2,
     "prompt": "Explain why ships' hulls have zinc blocks attached. (2)",
     "hints": [
-     "Sacrificial.",
-     "More reactive."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: sacrificial; more reactive."
     ],
     "solution": "Zinc is more reactive than iron [B1]\nCorrodes instead of the steel hull [B1]",
     "year": "Specification-aligned practice",
@@ -6130,8 +6130,8 @@
     "marks": 2,
     "prompt": "Explain why thermosetting polymers are used for kettle handles. (2)",
     "hints": [
-     "Don't melt.",
-     "Heat."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: don't melt; heat."
     ],
     "solution": "Don't soften when heated [B1]\nCross-links hold the structure rigid [B1]",
     "year": "Specification-aligned practice",
@@ -6145,8 +6145,8 @@
     "marks": 3,
     "prompt": "Explain why potassium nitrate is a useful fertiliser. (3)",
     "hints": [
-     "Two elements.",
-     "Soluble."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: two elements; soluble."
     ],
     "solution": "Provides potassium [B1]\nProvides nitrogen [B1]\nSoluble, so plants absorb it [B1]",
     "year": "Specification-aligned practice",
@@ -6160,8 +6160,8 @@
     "marks": 2,
     "prompt": "Name the raw materials used to make phosphate fertilisers. (2)",
     "hints": [
-     "Rock.",
-     "Acid."
+     "Think about every stage: getting the raw materials, making it, using it and throwing it away. Compare energy, resources and waste at each.",
+     "Key ideas to use: rock; acid."
     ],
     "solution": "Phosphate rock [B1]\nTreated with nitric, sulfuric or phosphoric acid [B1]",
     "year": "Specification-aligned practice",
@@ -6175,8 +6175,8 @@
     "marks": 2,
     "prompt": "Explain why concrete is reinforced with steel rods. (2)",
     "hints": [
-     "Composite.",
-     "Tension."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: composite; tension."
     ],
     "solution": "Concrete is strong in compression but weak in tension [B1]\nSteel adds tensile strength [B1]",
     "year": "Specification-aligned practice",
@@ -6235,8 +6235,8 @@
     "marks": 2,
     "prompt": "Describe the two components of a carbon-fibre composite. (2)",
     "hints": [
-     "Reinforcement.",
-     "Matrix."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: reinforcement; matrix."
     ],
     "solution": "Carbon fibres provide reinforcement [B1]\nPolymer resin is the matrix / binder [B1]",
     "year": "June 2024",
@@ -6280,8 +6280,8 @@
     "marks": 2,
     "prompt": "Name the raw materials used to make soda-lime glass. (2)",
     "hints": [
-     "Sand.",
-     "Carbonates."
+     "Think about every stage: getting the raw materials, making it, using it and throwing it away. Compare energy, resources and waste at each.",
+     "Key ideas to use: sand; carbonates."
     ],
     "solution": "Sand, sodium carbonate [B1]\nAnd limestone [B1]",
     "year": "June 2019",
@@ -6325,8 +6325,8 @@
     "marks": 2,
     "prompt": "Solid left from sea water samples was 1.73, 1.70, 1.75 and 1.78 g. Calculate the mean. (2)",
     "hints": [
-     "Add.",
-     "÷ 4."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: add; ÷ 4."
     ],
     "solution": "6.96 ÷ 4 [M1]\n= 1.74 g [A1]",
     "year": "June 2022",
@@ -6340,8 +6340,8 @@
     "marks": 2,
     "prompt": "50 cm³ of sea water contains 1.50 g of dissolved solids. Calculate the mass in 1000 cm³. (2)",
     "hints": [
-     "Scale.",
-     "× 20."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: scale; × 20."
     ],
     "solution": "1000 ÷ 50 = 20 [M1]\n1.50 × 20 = 30 g [A1]",
     "year": "June 2022",
@@ -6400,8 +6400,8 @@
     "marks": 4,
     "prompt": "World ammonia production was 130 units in 2000 and 165 in 2020. Calculate the mean change per year. (4)",
     "hints": [
-     "Change.",
-     "÷ years."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: change; ÷ years."
     ],
     "solution": "165 − 130 = 35 [M1]\n20 years [M1]\n35 ÷ 20 [M1]\n= 1.75 units per year [A1]",
     "year": "June 2025",

@@ -10,8 +10,8 @@
      "marks": 5,
      "prompt": "Explain when a line of best fit should be straight, curved or replaced by joining points with straight lines. (5)",
      "hints": [
-      "Expected relationship.",
-      "Intermediate values."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: expected relationship; intermediate values."
      ],
      "solution": "Straight line of best fit when the relationship is linear [B1]\nSmooth curve when the relationship is clearly non-linear [B1]\nJoin points with ruled straight lines when intermediate values can't be predicted [B1]\nLine should pass close to most points, with roughly equal numbers above and below [B1]\nDon't force through the origin unless justified [B1]",
      "year": "June 2018",
@@ -23,8 +23,8 @@
      "marks": 5,
      "prompt": "Describe how to use a colorimeter correctly. (5)",
      "hints": [
-      "Filter, blank, cuvettes.",
-      "Calibration."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: filter, blank, cuvettes; calibration."
      ],
      "solution": "Choose a filter of complementary colour to the solution [B1]\nZero the colorimeter with a blank (e.g. distilled water) [B1]\nUse the same cuvette, wiped clean, inserted the same way round [B1]\nFill cuvettes to the same level; avoid bubbles / fingerprints [B1]\nUse a calibration curve of known concentrations to convert absorbance to concentration [B1]",
      "year": "June 2018",
@@ -36,8 +36,8 @@
      "marks": 3,
      "prompt": "Two students compared their maximum oxygen uptake (VO₂max) after 30 minutes' exercise. Student 1 concluded that his higher value was because he was heavier.\n\nGive three variables that were not controlled. (3)",
      "hints": [
-      "Not just mass.",
-      "Fitness, age, diet."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: not just mass; fitness, age, diet."
      ],
      "solution": "Fitness / amount of training [B1]\nAge / sex / height / body composition [B1]\nType or intensity of exercise / time of day / food eaten / health / smoking [B1]",
      "year": "June 2019",
@@ -62,8 +62,8 @@
      "marks": 3,
      "prompt": "Explain why VO₂max is often given in cm³ kg⁻¹ min⁻¹ rather than cm³ min⁻¹. (3)",
      "hints": [
-      "Body size.",
-      "Fair comparison."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: body size; fair comparison."
      ],
      "solution": "Larger people use more oxygen simply because they have more tissue [B1]\nDividing by mass allows fair comparison between people of different sizes [B1]\nShows how efficiently the body supplies oxygen per unit mass [B1]",
      "year": "June 2019",
@@ -101,8 +101,8 @@
      "marks": 4,
      "prompt": "Explain how error bars (e.g. ± 1 standard deviation) on a graph help you interpret results. (4)",
      "hints": [
-      "Spread of data.",
-      "Overlap."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: spread of data; overlap."
      ],
      "solution": "Error bars show the spread / variability of repeat readings around the mean [B1]\nLarge error bars show low precision / reliability [B1]\nIf error bars overlap, the difference may not be significant [B1]\nIf they don't overlap, the difference is likely to be real (confirm with a statistical test) [B1]",
      "year": "June 2019",
@@ -114,8 +114,8 @@
      "marks": 3,
      "prompt": "The number of urine samples testing positive for testosterone was 180 in 1988 and 66 in 1991.\n\nCalculate the percentage change. (3)",
      "hints": [
-      "Change ÷ original.",
-      "Negative."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: change ÷ original; negative."
      ],
      "solution": "Change = 66 − 180 = −114 [M1]\n−114 ÷ 180 × 100 [M1]\n= −63 % (63 % decrease) [A1]",
      "year": "June 2019",
@@ -127,8 +127,8 @@
      "marks": 3,
      "prompt": "In one year, 4.2 % of 3500 samples tested positive. The next year 2.8 % of 5000 tested positive.\n\nCalculate the number of positive samples each year and comment. (3)",
      "hints": [
-      "Percentage × total.",
-      "Compare."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: percentage × total; compare."
      ],
      "solution": "Year 1: 0.042 × 3500 = 147 [M1]\nYear 2: 0.028 × 5000 = 140 [M1]\nPercentage fell, but the number of positives barely changed because more samples were tested [A1]",
      "year": "June 2019",
@@ -140,8 +140,8 @@
      "marks": 3,
      "prompt": "Calculate the mean annual decrease if positives fell from 240 in 2010 to 96 in 2016. (3)",
      "hints": [
-      "Total decrease.",
-      "Number of years."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: total decrease; number of years."
      ],
      "solution": "Decrease = 144 [M1]\nYears = 6 [M1]\n24 per year [A1]",
      "year": "June 2019",
@@ -179,8 +179,8 @@
      "marks": 6,
      "prompt": "Discuss the arguments for and against banning performance-enhancing drugs in sport. (6)",
      "hints": [
-      "Fairness and health.",
-      "Personal choice."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: fairness and health; personal choice."
      ],
      "solution": "For a ban: unfair advantage over clean athletes [B1]\nHealth risks — e.g. heart disease, liver damage, infertility [B1]\nPressure on young athletes to use them [B1]\nAgainst: athletes' right to choose / informed adults [B1]\nTesting is expensive and some drugs undetectable [B1]\nA level playing field if everyone could use them / medical supervision [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -218,8 +218,8 @@
      "marks": 3,
      "prompt": "A protein molecule of 268 nm³ contains 4500 metal ions of 0.002 nm³ each. Calculate the percentage of the volume filled by ions. (3)",
      "hints": [
-      "Total ion volume.",
-      "Divide by total."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: total ion volume; divide by total."
      ],
      "solution": "4500 × 0.002 = 9 nm³ [M1]\n9 ÷ 268 × 100 [M1]\n= 3.4 % [A1]",
      "year": "June 2019",
@@ -244,8 +244,8 @@
      "marks": 4,
      "prompt": "Describe how to control light intensity, temperature and CO₂ in an investigation into photosynthesis of pondweed. (4)",
      "hints": [
-      "Lamp distance.",
-      "Water bath, hydrogencarbonate."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: lamp distance; water bath, hydrogencarbonate."
      ],
      "solution": "Light: same lamp at a fixed distance in a darkened room [B1]\nUse a heat shield / water bath to keep temperature constant [B1]\nAdd the same concentration of sodium hydrogencarbonate as a CO₂ source [B1]\nUse the same species, mass and length of pondweed [B1]",
      "year": "June 2019",
@@ -283,8 +283,8 @@
      "marks": 4,
      "prompt": "A balance reads to ±0.01 g. A potato cylinder weighed 2.45 g before and 2.21 g after soaking.\n\nCalculate the percentage uncertainty in the change in mass and suggest how to reduce it. (4)",
      "hints": [
-      "Two readings.",
-      "Larger samples."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: two readings; larger samples."
      ],
      "solution": "Change = 0.24 g; uncertainty = ±0.02 g [M1]\n0.02 ÷ 0.24 × 100 = 8.3 % [A1]\nUse larger cylinders / longer time, so the change is larger [B1]\nUse a more precise balance (±0.001 g) [B1]",
      "year": "June 2019",
@@ -296,8 +296,8 @@
      "marks": 4,
      "prompt": "Explain the difference between random and systematic errors, with an example of each. (4)",
      "hints": [
-      "Unpredictable vs consistent.",
-      "Zero errors."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: unpredictable vs consistent; zero errors."
      ],
      "solution": "Random errors vary unpredictably between readings [B1]\ne.g. reading a meniscus inconsistently / not blotting cylinders equally [B1]\nSystematic errors shift all readings by the same amount / in the same direction [B1]\ne.g. a balance not zeroed / a miscalibrated thermometer [B1]",
      "year": "June 2019",
@@ -322,8 +322,8 @@
      "marks": 6,
      "prompt": "Plan an investigation into the effect of nitrate concentration on the growth of duckweed. (6)",
      "hints": [
-      "Count fronds.",
-      "Range and controls."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: count fronds; range and controls."
      ],
      "solution": "Set up containers with a range of nitrate concentrations (e.g. 0, 2, 4, 6, 8 g dm⁻³) [B1]\nSame number of duckweed plants / fronds in each [B1]\nSame volume, light, temperature [B1]\nCount fronds every few days for two weeks [B1]\nRepeat each concentration at least 3 times [B1]\nCalculate mean growth rate and plot against concentration [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -335,8 +335,8 @@
      "marks": 6,
      "prompt": "Explain how a t-test would be used to compare plant growth with two fertilisers. (6)",
      "hints": [
-      "Null hypothesis.",
-      "Critical values."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: null hypothesis; critical values."
      ],
      "solution": "Null hypothesis: no significant difference in mean growth [B1]\nCalculate the mean and standard deviation for each group [B1]\nCalculate t [B1]\nDegrees of freedom = n₁ + n₂ − 2 [B1]\nCompare with the critical value at p = 0.05 [B1]\nIf t is greater, reject the null hypothesis — difference is significant [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -361,8 +361,8 @@
      "marks": 1,
      "prompt": "Name the statistical test used to compare the mean number of chloroplasts in leaves from high-light and low-light areas. (1)",
      "hints": [
-      "Two means.",
-      "Continuous data."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: two means; continuous data."
      ],
      "solution": "Student's t-test (unpaired) [B1]",
      "year": "June 2022",
@@ -387,8 +387,8 @@
      "marks": 5,
      "prompt": "(i) Describe how to make 30 cm³ of 0.8, 0.6 and 0.4 mol dm⁻³ sucrose solutions from a 1.0 mol dm⁻³ stock. (3)\n(ii) A weighing boat weighed 10.55 g empty and 44.78 g with sucrose, on a balance accurate to ±0.01 g. Calculate the percentage uncertainty in the mass of sucrose. (2)",
      "hints": [
-      "Proportions of 30.",
-      "Two readings."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: proportions of 30; two readings."
      ],
      "solution": "(i) 0.8: 24 cm³ stock + 6 cm³ water [B1]\n0.6: 18 cm³ stock + 12 cm³ water [B1]\n0.4: 12 cm³ stock + 18 cm³ water [B1]\n(ii) Mass = 34.23 g; uncertainty = ±0.02 g [M1]\n0.02 ÷ 34.23 × 100 = 0.058 % [A1]",
      "year": "June 2022",
@@ -413,8 +413,8 @@
      "marks": 5,
      "prompt": "Explain why a graduated pipette is better than a measuring cylinder for making dilutions, and calculate the percentage uncertainty of measuring 2.0 cm³ with a pipette accurate to ±0.05 cm³. (5)",
      "hints": [
-      "Precision.",
-      "Uncertainty ÷ value."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: precision; uncertainty ÷ value."
      ],
      "solution": "Pipette has finer graduations / is more precise [B1]\nSmaller volumes can be measured accurately [B1]\nReduces errors in concentration [B1]\n0.05 ÷ 2.0 × 100 [M1]\n= 2.5 % [A1]",
      "year": "June 2022",
@@ -426,8 +426,8 @@
      "marks": 7,
      "prompt": "The lengths of 500 cod were recorded in classes 100–199 mm, 200–299 mm, up to 700–799 mm.\n\n(i) Describe how to present these data. (5)\n(ii) Explain why the distribution suggests that some variation in length is caused by the environment. (2)",
      "hints": [
-      "Histogram.",
-      "Continuous variation."
+      "Differences come from genes, the environment, or both. Ask which could have caused this one, and what evidence would separate them.",
+      "Key ideas to use: histogram; continuous variation."
      ],
      "solution": "(i) Histogram (continuous data in classes) [B1]\nLength on x-axis, frequency on y-axis, with labels and units [B1]\nBars touching, equal class widths [B1]\nSensible linear scale using most of the grid [B1]\nBars plotted accurately [B1]\n(ii) Continuous variation / normal distribution [B1]\nContinuous variation is influenced by many genes and the environment (e.g. food availability, temperature) [B1]",
      "year": "June 2022",
@@ -452,8 +452,8 @@
      "marks": 7,
      "prompt": "Five cod measured 410, 450, 470, 500 and 520 mm. Calculate the mean and the standard deviation, using SD = √[Σ(x − x̄)² ÷ (n − 1)]. (7)",
      "hints": [
-      "Mean first.",
-      "Square the deviations."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: mean first; square the deviations."
      ],
      "solution": "Mean = 2350 ÷ 5 = 470 mm [M1 A1]\nDeviations: −60, −20, 0, 30, 50 [M1]\nSquares: 3600, 400, 0, 900, 2500; sum = 7400 [M1]\n7400 ÷ 4 = 1850 [M1]\n√1850 [M1]\n= 43.0 mm [A1]",
      "year": "June 2022",
@@ -465,8 +465,8 @@
      "marks": 2,
      "prompt": "Mean root length was 16.5 grid squares in IAA and 13.9 grid squares in water.\n\nCalculate the percentage change to 2 significant figures. (2)",
      "hints": [
-      "Change ÷ control.",
-      "2.6 ÷ 13.9."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: change ÷ control; 2.6 ÷ 13.9."
      ],
      "solution": "(16.5 − 13.9) ÷ 13.9 × 100 [M1]\n= 19 % increase [A1]",
      "year": "June 2023",
@@ -478,8 +478,8 @@
      "marks": 2,
      "prompt": "Shoot length fell from 24.0 mm in water to 18.6 mm in a high IAA concentration. Calculate the percentage change. (2)",
      "hints": [
-      "Negative.",
-      "−5.4 ÷ 24.0."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: negative; −5.4 ÷ 24.0."
      ],
      "solution": "−5.4 ÷ 24.0 × 100 [M1]\n= −22.5 % [A1]",
      "year": "June 2023",
@@ -491,8 +491,8 @@
      "marks": 2,
      "prompt": "Explain why using grid squares to measure root length introduces uncertainty, and suggest an improvement. (2)",
      "hints": [
-      "Resolution.",
-      "Roots aren't straight."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: resolution; roots aren't straight."
      ],
      "solution": "Only measures to the nearest grid square / curved roots hard to measure [B1]\nUse thread along the root and measure with a ruler in mm / image analysis software [B1]",
      "year": "June 2023",
@@ -517,8 +517,8 @@
      "marks": 9,
      "prompt": "Plan an investigation into the effect of gibberellin concentration on the growth of dwarf pea seedlings. (9)",
      "hints": [
-      "Range of concentrations.",
-      "Controls, repeats, measurement."
+      "Put the steps in order and aim for 9 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: range of concentrations; controls, repeats, measurement."
      ],
      "solution": "Grow dwarf pea seedlings of the same age / variety [B1]\nPrepare a range of gibberellin concentrations by serial dilution [B1]\nInclude a control with water only [B1]\nApply the same volume to each plant (e.g. drop at the apical bud) [B1]\nControl light, temperature, water, soil [B1]\nMeasure height / internode length at the start and after a set time [B1]\nUse several plants per concentration [B1]\nCalculate mean growth and percentage change [B1]\nPlot against log concentration; apply a statistical test [B1]",
      "year": "June 2023",
@@ -530,8 +530,8 @@
      "marks": 9,
      "prompt": "Explain how to evaluate the quality of the data from an investigation into the effect of IAA on root growth. (9)",
      "hints": [
-      "Accuracy, precision, repeatability.",
-      "Anomalies and uncertainty."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: accuracy, precision, repeatability; anomalies and uncertainty."
      ],
      "solution": "Look at repeats — are they close together (precision)? [B1]\nCalculate standard deviation / range for each concentration [B1]\nIdentify anomalies and suggest causes [B1]\nConsider measurement uncertainty (grid squares vs mm) [B1]\nConsider whether variables were controlled (temperature, seed age) [B1]\nCheck if sample size is large enough [B1]\nUse a statistical test to check significance [B1]\nConsider validity — does it measure the effect of IAA? [B1]\nSuggest improvements and further work [B1]",
      "year": "June 2023",
@@ -569,8 +569,8 @@
      "marks": 8,
      "prompt": "A gas syringe reads to ±0.5 cm³ and a stopwatch to ±0.1 s.\n\n(i) Calculate the percentage uncertainty in measuring 20.0 cm³ of gas. (2)\n(ii) Explain why reaction time is often a bigger source of error than the stopwatch. (2)\n(iii) Explain two ways of reducing uncertainty. (4)",
      "hints": [
-      "Uncertainty ÷ value.",
-      "Human reaction time."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: uncertainty ÷ value; human reaction time."
      ],
      "solution": "(i) 0.5 ÷ 20.0 × 100 [M1]\n= 2.5 % [A1]\n(ii) Human reaction time is around 0.2–0.3 s [B1]\nLarger than the stopwatch resolution [B1]\n(iii) Measure larger volumes / longer times, so uncertainty is a smaller percentage [B1]\nBecause uncertainty is fixed in absolute terms [B1]\nUse more precise apparatus / data logger [B1]\nRemoving human reaction time errors [B1]",
      "year": "June 2023",
@@ -627,8 +627,8 @@
      "marks": 2,
      "prompt": "Give two structural features of chloroplasts found in all photosynthetic eukaryotes. (2)",
      "hints": [
-      "Membranes.",
-      "DNA."
+      "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+      "Key ideas to use: membranes; DNA."
      ],
      "solution": "Double membrane / envelope; thylakoid membranes [B1]\nOwn circular DNA and 70S ribosomes / stroma / starch grains [B1]",
      "year": "June 2018",
@@ -640,8 +640,8 @@
      "marks": 2,
      "prompt": "Compare the ultrastructure of a typical plant cell and a typical animal cell. (2)",
      "hints": [
-      "Wall, chloroplasts, vacuole.",
-      "Centrioles."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: wall, chloroplasts, vacuole; centrioles."
      ],
      "solution": "Plant cells have a cellulose cell wall, chloroplasts and a large permanent vacuole [B1]\nAnimal cells have centrioles and no cell wall / small temporary vacuoles [B1]",
      "year": "June 2018",
@@ -653,8 +653,8 @@
      "marks": 2,
      "prompt": "Give two structures found in prokaryotic cells but not eukaryotic cells. (2)",
      "hints": [
-      "Bacterial cell wall.",
-      "Extra DNA."
+      "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+      "Key ideas to use: bacterial cell wall; extra DNA."
      ],
      "solution": "Peptidoglycan (murein) cell wall / capsule [B1]\nPlasmids / pili / naked circular DNA / mesosomes / 70S ribosomes in cytoplasm [B1]",
      "year": "June 2018",
@@ -718,8 +718,8 @@
      "marks": 5,
      "prompt": "Describe the structure and functions of microtubules and microfilaments. (5)",
      "hints": [
-      "Tubulin and actin.",
-      "Roles."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: tubulin and actin; roles."
      ],
      "solution": "Microtubules are hollow tubes made of tubulin [B1]\nForm spindle fibres, cilia and flagella; tracks for transporting vesicles [B1]\nMicrofilaments are made of actin [B1]\nAllow cell movement / cytokinesis / changes in shape [B1]\nIntermediate filaments give mechanical strength [B1]",
      "year": "June 2023",
@@ -731,8 +731,8 @@
      "marks": 5,
      "prompt": "Describe the structure of cilia and explain how they function in the airways. (5)",
      "hints": [
-      "9 + 2.",
-      "Mucus."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: 9 + 2; mucus."
      ],
      "solution": "Cilia are extensions of the cell membrane containing microtubules [B1]\nIn a 9 + 2 arrangement [B1]\nMicrotubules slide past each other using ATP, making the cilia beat [B1]\nBeat in a coordinated wave [B1]\nMove mucus (with trapped pathogens and dust) up out of the airways [B1]",
      "year": "June 2023",
@@ -750,8 +750,8 @@
      "marks": 4,
      "prompt": "(i) Give three properties of cellulose that make it suitable for plant cell walls. (3)\n(ii) Explain whether the cellulose-digesting enzymes of gut bacteria act inside or outside the bacterial cells. (1)",
      "hints": [
-      "Strength, insolubility.",
-      "Cellulose is huge."
+      "Large insoluble molecules must be broken into small soluble ones before they can be absorbed. Match the enzyme to its substrate and product.",
+      "Key ideas to use: strength, insolubility; cellulose is huge."
      ],
      "solution": "(i) High tensile strength [B1]\nInsoluble / not digested by most organisms [B1]\nFreely permeable to water / forms microfibrils with hydrogen bonds [B1]\n(ii) Extracellularly — cellulose molecules are too large to enter bacterial cells [B1]",
      "year": "June 2018",
@@ -763,8 +763,8 @@
      "marks": 4,
      "prompt": "Compare the structures of cellulose and starch. (4)",
      "hints": [
-      "α vs β.",
-      "Branching."
+      "Say which monomer it is made of and how the chain is shaped, then link that to its job: storage molecules are compact and insoluble, structural ones form strong fibres.",
+      "Key ideas to use: α vs β; branching."
      ],
      "solution": "Cellulose made of β-glucose; starch of α-glucose [B1]\nCellulose: alternate glucose units inverted, forming straight chains [B1]\nStarch: amylose coiled, amylopectin branched (1,6 bonds) [B1]\nCellulose chains form microfibrils with hydrogen bonds; starch forms compact granules [B1]",
      "year": "June 2018",
@@ -802,8 +802,8 @@
      "marks": 4,
      "prompt": "Compare amylopectin and glycogen. (4)",
      "hints": [
-      "Both branched.",
-      "Degree of branching."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: both branched; degree of branching."
      ],
      "solution": "Both are polymers of α-glucose [B1]\nBoth have 1,4 and 1,6 glycosidic bonds [B1]\nGlycogen is more highly branched [B1]\nAmylopectin is in plants (starch); glycogen in animals and fungi [B1]",
      "year": "June 2018",
@@ -815,8 +815,8 @@
      "marks": 4,
      "prompt": "Explain what is meant by monomers and polymers, with two examples of each. (4)",
      "hints": [
-      "Small units.",
-      "Chains."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: small units; chains."
      ],
      "solution": "Monomers are small units that join to form polymers [B1]\nExamples: glucose, amino acids, nucleotides [B1]\nPolymers are long chains of repeating monomers joined by condensation reactions [B1]\nExamples: starch / cellulose, proteins, DNA [B1]",
      "year": "June 2018",
@@ -880,8 +880,8 @@
      "marks": 3,
      "prompt": "Describe the test for non-reducing sugars. (3)",
      "hints": [
-      "Negative Benedict's first.",
-      "Hydrolyse with acid."
+      "For a food test give three things: the reagent, whether you heat it, and the colour change. Benedict's is the one that needs heating.",
+      "Key ideas to use: negative Benedict's first; hydrolyse with acid."
      ],
      "solution": "Do a Benedict's test first — stays blue [B1]\nBoil a new sample with dilute HCl, then neutralise with sodium hydrogencarbonate [B1]\nHeat with Benedict's — brick-red precipitate shows non-reducing sugar [B1]",
      "year": "June 2019",
@@ -893,8 +893,8 @@
      "marks": 3,
      "prompt": "Explain why glucose test strips are useful for testing the urine of diabetic patients. (3)",
      "hints": [
-      "Specific.",
-      "Quantitative."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: specific; quantitative."
      ],
      "solution": "Contain the enzyme glucose oxidase, specific to glucose [B1]\nColour change can be compared with a chart to give the concentration [B1]\nQuick, cheap and easy to use at home [B1]",
      "year": "June 2019",
@@ -906,8 +906,8 @@
      "marks": 3,
      "prompt": "Rubredoxin is a small protein with an iron ion held in place by the sulfur atoms of four cysteine residues.\n\nExplain what is meant by a conjugated protein, using rubredoxin as an example. (3)",
      "hints": [
-      "Prosthetic group.",
-      "Non-protein."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: prosthetic group; non-protein."
      ],
      "solution": "A protein with a non-protein (prosthetic) group attached [B1]\nIn rubredoxin the prosthetic group is the iron ion [B1]\nHeld by bonds to sulfur atoms in the R groups of cysteine [B1]",
      "year": "June 2019",
@@ -958,8 +958,8 @@
      "marks": 4,
      "prompt": "Compare globular and fibrous proteins. (4)",
      "hints": [
-      "Shape and solubility.",
-      "Roles."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: shape and solubility; roles."
      ],
      "solution": "Globular proteins are compact and spherical; fibrous are long strands [B1]\nGlobular are usually soluble; fibrous are insoluble [B1]\nGlobular have metabolic roles (enzymes, haemoglobin, hormones); fibrous have structural roles (collagen, keratin) [B1]\nFibrous have repetitive amino acid sequences; globular are less regular [B1]",
      "year": "June 2019",
@@ -1023,8 +1023,8 @@
      "marks": 3,
      "prompt": "Explain how the density of water and ice helps aquatic organisms survive. (3)",
      "hints": [
-      "Ice floats.",
-      "Insulation."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ice floats; insulation."
      ],
      "solution": "Ice is less dense than liquid water, so it floats [B1]\nForms an insulating layer on top [B1]\nWater underneath does not freeze, so organisms survive [B1]\nWater is dense enough to support / provide buoyancy for organisms [B1]\nAny 3 — max 3 marks.",
      "year": "June 2019",
@@ -1088,8 +1088,8 @@
      "marks": 2,
      "prompt": "Explain how lipids help aquatic animals stay buoyant. (2)",
      "hints": [
-      "Density.",
-      "Blubber."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: density; blubber."
      ],
      "solution": "Lipids are less dense than water [B1]\nSo stores of fat / blubber help animals float / reduce energy needed to stay up [B1]",
      "year": "June 2019",
@@ -1101,8 +1101,8 @@
      "marks": 6,
      "prompt": "Describe six roles of lipids in living organisms. (6)",
      "hints": [
-      "Energy, membranes, insulation.",
-      "Hormones, waterproofing, protection."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: energy, membranes, insulation; hormones, waterproofing, protection."
      ],
      "solution": "Energy store (triglycerides) — more energy per gram than carbohydrates [B1]\nPhospholipids form cell membranes [B1]\nThermal insulation (subcutaneous fat / blubber) [B1]\nProtection of organs (cushioning) [B1]\nWaterproofing (waxy cuticle) [B1]\nSteroid hormones / cholesterol in membranes / myelin sheath insulation [B1]",
      "year": "June 2019",
@@ -1127,8 +1127,8 @@
      "marks": 6,
      "prompt": "Compare the structures and properties of triglycerides, phospholipids and cholesterol. (6)",
      "hints": [
-      "Components.",
-      "Polarity."
+      "A triglyceride is glycerol joined to three fatty acids by condensation. Saturated means no C=C bonds in the fatty acid tails.",
+      "Key ideas to use: components; polarity."
      ],
      "solution": "Triglyceride: glycerol + 3 fatty acids, ester bonds [B1]\nNon-polar / hydrophobic — energy storage [B1]\nPhospholipid: glycerol + 2 fatty acids + phosphate [B1]\nHydrophilic head and hydrophobic tails — forms bilayers [B1]\nCholesterol: four-ring steroid, mostly hydrophobic with an OH group [B1]\nAll are insoluble in water [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -1140,8 +1140,8 @@
      "marks": 2,
      "prompt": "Using a triglyceride as an example, explain what is meant by hydrolysis. (2)",
      "hints": [
-      "Water is used.",
-      "Ester bonds break."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: water is used; ester bonds break."
      ],
      "solution": "Breaking a bond by adding water [B1]\nEster bonds broken, releasing glycerol and three fatty acids (catalysed by lipase) [B1]",
      "year": "June 2019",
@@ -1153,8 +1153,8 @@
      "marks": 2,
      "prompt": "Using a dipeptide as an example, explain what is meant by a condensation reaction. (2)",
      "hints": [
-      "Water released.",
-      "Peptide bond."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: water released; peptide bond."
      ],
      "solution": "Two molecules join, releasing a molecule of water [B1]\nAmine group of one amino acid reacts with the carboxyl group of another, forming a peptide bond [B1]",
      "year": "June 2019",
@@ -1166,8 +1166,8 @@
      "marks": 2,
      "prompt": "Explain why unsaturated fats are liquid at room temperature while saturated fats are solid. (2)",
      "hints": [
-      "Kinks.",
-      "Packing."
+      "A triglyceride is glycerol joined to three fatty acids by condensation. Saturated means no C=C bonds in the fatty acid tails.",
+      "Key ideas to use: kinks; packing."
      ],
      "solution": "C=C double bonds in unsaturated fatty acids cause kinks in the chains [B1]\nSo molecules can't pack closely together, lowering the melting point [B1]",
      "year": "June 2019",
@@ -1179,8 +1179,8 @@
      "marks": 1,
      "prompt": "Give one function of cholesterol in animal cells. (1)",
      "hints": [
-      "Membranes.",
-      "Hormones."
+      "For each part, link its structure to its job. Bacterial cells have no nucleus and no membrane-bound organelles, and their DNA is a loop.",
+      "Key ideas to use: membranes; hormones."
      ],
      "solution": "Regulates membrane fluidity / precursor of steroid hormones, vitamin D or bile [B1]",
      "year": "June 2022",
@@ -1218,8 +1218,8 @@
      "marks": 6,
      "prompt": "Outline the properties of water, other than its thermal properties, that are essential for life. (6)",
      "hints": [
-      "Solvent, cohesion, density.",
-      "Reactant."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: solvent, cohesion, density; reactant."
      ],
      "solution": "Polar molecule — good solvent for ions and polar molecules, allowing transport and reactions [B1]\nCohesion between molecules (hydrogen bonds) — continuous columns in xylem [B1]\nSurface tension — habitat for small organisms [B1]\nIce less dense than water — floats and insulates water below [B1]\nTransparent — light reaches aquatic plants [B1]\nReactant in photosynthesis and hydrolysis; incompressible — hydrostatic skeletons / turgor [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -1231,8 +1231,8 @@
      "marks": 6,
      "prompt": "Explain how hydrogen bonding gives water properties that are important to living things. (6)",
      "hints": [
-      "Polarity.",
-      "Heat and cohesion."
+      "Water molecules are polar, so they form hydrogen bonds with each other. Link each property to those bonds and then to a benefit for living things.",
+      "Key ideas to use: polarity; heat and cohesion."
      ],
      "solution": "Water is polar — δ− oxygen, δ+ hydrogens [B1]\nHydrogen bonds form between neighbouring molecules [B1]\nHigh specific heat capacity — stable aquatic temperatures [B1]\nHigh latent heat of vaporisation — cooling by sweating / transpiration [B1]\nCohesion — transpiration stream [B1]\nLiquid at room temperature — transport medium [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -1244,8 +1244,8 @@
      "marks": 6,
      "prompt": "Explain the importance of water as a solvent in living organisms, with examples. (6)",
      "hints": [
-      "Metabolic reactions.",
-      "Transport."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: metabolic reactions; transport."
      ],
      "solution": "Polar water molecules surround ions and polar molecules, dissolving them [B1]\nMetabolic reactions take place in solution in the cytoplasm [B1]\nBlood plasma transports dissolved glucose, amino acids, ions, urea [B1]\nPhloem sap carries dissolved sucrose [B1]\nWaste products (urea) excreted in solution [B1]\nNon-polar molecules don't dissolve, so membranes form barriers [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -1309,8 +1309,8 @@
      "marks": 3,
      "prompt": "Describe the structure of haemoglobin. (3)",
      "hints": [
-      "Quaternary.",
-      "Haem."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: quaternary; haem."
      ],
      "solution": "Four polypeptide chains — two α and two β (quaternary structure) [B1]\nEach with a haem prosthetic group containing Fe²⁺ [B1]\nGlobular, with hydrophilic R groups on the outside so it is soluble [B1]",
      "year": "June 2022",
@@ -1322,8 +1322,8 @@
      "marks": 3,
      "prompt": "Explain how the shape of a protein is determined by its amino acid sequence. (3)",
      "hints": [
-      "R groups.",
-      "Bonds."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: R groups; bonds."
      ],
      "solution": "The sequence determines where R groups are [B1]\nR groups interact (hydrogen, ionic, disulfide, hydrophobic) [B1]\nDetermining how the polypeptide folds into a specific 3D shape [B1]",
      "year": "June 2022",
@@ -1335,8 +1335,8 @@
      "marks": 5,
      "prompt": "(i) Outline how to use a colorimeter and biuret reagent to find the protein concentration of a sample. (4)\n(ii) State one alternative method. (1)",
      "hints": [
-      "Calibration curve.",
-      "Absorbance."
+      "For a food test give three things: the reagent, whether you heat it, and the colour change. Benedict's is the one that needs heating.",
+      "Key ideas to use: calibration curve; absorbance."
      ],
      "solution": "(i) Make protein solutions of known concentration (e.g. using serial dilution) [B1]\nAdd the same volume of biuret reagent to each and the unknown [B1]\nMeasure absorbance with a colorimeter, zeroed with a blank, using a suitable filter [B1]\nPlot a calibration curve and read the unknown's concentration [B1]\n(ii) Biosensor / chromatography / Kjeldahl method / Bradford assay [B1]",
      "year": "June 2022",
@@ -1348,8 +1348,8 @@
      "marks": 5,
      "prompt": "Describe how thin layer chromatography can be used to identify the amino acids in a protein. (5)",
      "hints": [
-      "Hydrolyse first.",
-      "Rf values."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: hydrolyse first; rf values."
      ],
      "solution": "Hydrolyse the protein into amino acids (acid / protease) [B1]\nSpot onto a pencil origin line on a TLC plate [B1]\nRun in a solvent; remove before it reaches the top [B1]\nSpray with ninhydrin to show amino acids [B1]\nCalculate Rf values and compare with known amino acids [B1]",
      "year": "June 2022",
@@ -1361,8 +1361,8 @@
      "marks": 5,
      "prompt": "Describe how a biosensor measures blood glucose concentration. (5)",
      "hints": [
-      "Enzyme.",
-      "Electrical signal."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: enzyme; electrical signal."
      ],
      "solution": "Immobilised glucose oxidase on an electrode [B1]\nEnzyme is specific to glucose [B1]\nGlucose oxidised, producing an electric current [B1]\nCurrent is proportional to glucose concentration [B1]\nGives a quick, accurate digital reading [B1]",
      "year": "June 2022",
@@ -1387,8 +1387,8 @@
      "marks": 5,
      "prompt": "Compare the structures of glucose, ribose and deoxyribose. (5)",
      "hints": [
-      "Hexose vs pentose.",
-      "Missing oxygen."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: hexose vs pentose; missing oxygen."
      ],
      "solution": "Glucose is a hexose (6 C) [B1]\nRibose and deoxyribose are pentoses (5 C) [B1]\nDeoxyribose has one less oxygen than ribose (H instead of OH on carbon 2) [B1]\nRibose is in RNA / ATP; deoxyribose in DNA [B1]\nAll are monosaccharides with ring structures and OH groups [B1]",
      "year": "June 2023",
@@ -1400,8 +1400,8 @@
      "marks": 5,
      "prompt": "Explain why sucrose rather than glucose is transported in the phloem of plants. (5)",
      "hints": [
-      "Non-reducing.",
-      "Less reactive."
+      "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+      "Key ideas to use: non-reducing; less reactive."
      ],
      "solution": "Sucrose is a disaccharide of glucose and fructose [B1]\nIt is non-reducing, so less reactive [B1]\nNot used in respiration on the way [B1]\nHighly soluble, so can be transported in solution [B1]\nHydrolysed by invertase at the sink to release monosaccharides [B1]",
      "year": "June 2023",
@@ -1620,8 +1620,8 @@
      "marks": 6,
      "prompt": "Students measured oxygen released when potato cylinders were added to hydrogen peroxide at 2, 8 and 20 a.u.\n\n(i) Identify the independent variable. (1)\n(ii) Describe how to make 10 cm³ of 8 a.u. solution from a 20 a.u. stock. (2)\n(iii) Suggest two reasons for using potato rather than liver. (2)\n(iv) Suggest one precaution when preparing potato cylinders. (1)",
      "hints": [
-      "Concentration of H₂O₂.",
-      "Ethics and rate."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: concentration of H₂O₂; ethics and rate."
      ],
      "solution": "(i) Concentration of hydrogen peroxide [B1]\n(ii) 4 cm³ of stock [B1]\n+ 6 cm³ distilled water [B1]\n(iii) Liver has very high catalase activity — reaction too fast to measure [B1]\nPotato is cheaper / ethical / easier to cut into equal pieces [B1]\n(iv) Same length / diameter / surface area, from the same potato [B1]",
      "year": "June 2023",
@@ -1633,8 +1633,8 @@
      "marks": 6,
      "prompt": "Describe how to measure the rate of oxygen production by catalase using a gas syringe or inverted measuring cylinder. (6)",
      "hints": [
-      "Collection method.",
-      "Controls."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: collection method; controls."
      ],
      "solution": "Set up a conical flask with a bung connected to a gas syringe / delivery tube into an inverted measuring cylinder of water [B1]\nAdd a fixed volume and concentration of H₂O₂ [B1]\nAdd potato pieces of the same mass / surface area and immediately close the bung [B1]\nRecord volume of oxygen every 30 s [B1]\nKeep temperature and pH constant (water bath, buffer) [B1]\nRepeat and calculate the initial rate from the gradient [B1]",
      "year": "June 2023",
@@ -1646,8 +1646,8 @@
      "marks": 6,
      "prompt": "Explain why catalase is important in cells and why it works so fast. (6)",
      "hints": [
-      "Toxic hydrogen peroxide.",
-      "Turnover number."
+      "An enzyme only works if the substrate fits its active site. More kinetic energy means more collisions, but too much heat or the wrong pH changes the active site's shape.",
+      "Key ideas to use: toxic hydrogen peroxide; turnover number."
      ],
      "solution": "Hydrogen peroxide is a toxic by-product of metabolism [B1]\nCatalase breaks it into water and oxygen [B1]\nIt is found in peroxisomes / most cells [B1]\nVery high turnover number [B1]\nActive site has a low activation energy for this reaction [B1]\nIron-containing haem group (prosthetic group / cofactor) [B1]",
      "year": "June 2023",
@@ -1659,8 +1659,8 @@
      "marks": 3,
      "prompt": "Catalase was added to a solution of hydrogen peroxide and the oxygen given off was collected. The volume of oxygen rose rapidly for 90 s, then levelled off at 120 cm³.\n\nExplain these results. (3)",
      "hints": [
-      "Substrate used up.",
-      "Final volume."
+      "An enzyme only works if the substrate fits its active site. More kinetic energy means more collisions, but too much heat or the wrong pH changes the active site's shape.",
+      "Key ideas to use: substrate used up; final volume."
      ],
      "solution": "Initially many substrate molecules, so many enzyme–substrate complexes — fast rate [B1]\nAs H₂O₂ is used up, fewer collisions, so rate slows [B1]\nLevels off when all substrate is broken down — final volume depends on substrate amount [B1]",
      "year": "June 2023",
@@ -1672,8 +1672,8 @@
      "marks": 3,
      "prompt": "Explain why increasing substrate concentration increases the rate of reaction only up to a point. (3)",
      "hints": [
-      "Active sites.",
-      "Saturation."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: active sites; saturation."
      ],
      "solution": "More substrate gives more collisions / enzyme–substrate complexes [B1]\nAt high concentration all active sites are occupied (saturated) [B1]\nEnzyme concentration becomes the limiting factor, so rate levels off (Vmax) [B1]",
      "year": "June 2023",
@@ -1711,8 +1711,8 @@
      "marks": 3,
      "prompt": "Explain why immobilised enzymes are often more stable at high temperatures. (3)",
      "hints": [
-      "Matrix.",
-      "Movement."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: matrix; movement."
      ],
      "solution": "The matrix holds the enzyme in place [B1]\nRestricts movement / unfolding of the polypeptide [B1]\nSo the tertiary structure is less easily denatured [B1]",
      "year": "June 2023",
@@ -1756,8 +1756,8 @@
      "marks": 4,
      "prompt": "Describe the fluid mosaic model of membrane structure. (4)",
      "hints": [
-      "Bilayer.",
-      "Proteins, cholesterol, glycocalyx."
+      "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+      "Key ideas to use: bilayer; proteins, cholesterol, glycocalyx."
      ],
      "solution": "Phospholipid bilayer with hydrophilic heads outwards [B1]\nIntrinsic proteins span the bilayer; extrinsic proteins on the surface [B1]\nCholesterol between phospholipids regulates fluidity [B1]\nGlycoproteins and glycolipids act as receptors / recognition sites; components move freely [B1]",
      "year": "June 2018",
@@ -1769,8 +1769,8 @@
      "marks": 4,
      "prompt": "Describe endocytosis and exocytosis. (4)",
      "hints": [
-      "Vesicles.",
-      "Energy needed."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: vesicles; energy needed."
      ],
      "solution": "Endocytosis: membrane surrounds material, forming a vesicle that enters the cell [B1]\ne.g. phagocytosis of bacteria / pinocytosis of liquids [B1]\nExocytosis: vesicles fuse with the cell membrane, releasing contents [B1]\nBoth require ATP (bulk transport), e.g. secretion of hormones / enzymes [B1]",
      "year": "June 2018",
@@ -1808,8 +1808,8 @@
      "marks": 5,
      "prompt": "Explain the effect of increasing temperature and of ethanol on cell membranes. (5)",
      "hints": [
-      "Proteins denature.",
-      "Lipids dissolve."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: proteins denature; lipids dissolve."
      ],
      "solution": "Higher temperature gives phospholipids more kinetic energy, increasing fluidity / gaps [B1]\nMembrane proteins denature, leaving gaps [B1]\nSo permeability increases and pigment leaks out [B1]\nEthanol dissolves the phospholipids / is a lipid solvent [B1]\nHigher ethanol concentration causes more damage [B1]",
      "year": "June 2018",
@@ -1834,8 +1834,8 @@
      "marks": 2,
      "prompt": "Explain what is meant by water potential, and why pure water has a water potential of zero. (2)",
      "hints": [
-      "Tendency to move.",
-      "Solutes lower it."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: tendency to move; solutes lower it."
      ],
      "solution": "Water potential is the tendency of water molecules to move from one area to another (kPa) [B1]\nPure water has the highest water potential (0); adding solutes makes it negative [B1]",
      "year": "June 2019",
@@ -1847,8 +1847,8 @@
      "marks": 2,
      "prompt": "Explain the difference between diffusion and facilitated diffusion. (2)",
      "hints": [
-      "Protein involvement.",
-      "Which molecules?"
+      "Fast diffusion needs a large surface area, a short distance and a steep concentration gradient. Link each feature to one of these.",
+      "Key ideas to use: protein involvement; which molecules?."
      ],
      "solution": "Diffusion is passive net movement down a concentration gradient directly through the bilayer (small / non-polar molecules) [B1]\nFacilitated diffusion is also passive but uses channel or carrier proteins (large / polar molecules / ions) [B1]",
      "year": "June 2019",
@@ -1860,8 +1860,8 @@
      "marks": 3,
      "prompt": "Explain the importance of osmosis in supporting non-woody plants. (3)",
      "hints": [
-      "Turgor.",
-      "Wilting."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: turgor; wilting."
      ],
      "solution": "Water enters cells by osmosis, as the cytoplasm / vacuole has a lower water potential [B1]\nCells become turgid, with the cytoplasm pushing against the cell wall [B1]\nTurgid cells press against each other, supporting the stem and leaves; without water plants wilt [B1]",
      "year": "June 2019",
@@ -1886,8 +1886,8 @@
      "marks": 3,
      "prompt": "Explain why it is important that the water potential of blood plasma is kept constant. (3)",
      "hints": [
-      "Red blood cells.",
-      "Haemolysis and crenation."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: red blood cells; haemolysis and crenation."
      ],
      "solution": "If plasma water potential is too high, water enters cells by osmosis and they may burst (haemolysis) [B1]\nIf too low, water leaves cells and they shrink (crenation) [B1]\nAnimal cells have no cell wall, so cells can't function properly [B1]",
      "year": "June 2019",
@@ -1925,8 +1925,8 @@
      "marks": 7,
      "prompt": "(i) Describe how to make 10 cm³ of 0.2, 0.4 and 0.6 mol dm⁻³ sucrose solutions from a 1.0 mol dm⁻³ stock. (3)\n(ii) Explain why the cylinders were blotted before weighing. (2)\n(iii) Explain why the experiment should be repeated. (2)",
      "hints": [
-      "C₁V₁ = C₂V₂.",
-      "Surface solution."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: C₁V₁ = C₂V₂; surface solution."
      ],
      "solution": "(i) 0.2: 2 cm³ stock + 8 cm³ water [B1]\n0.4: 4 cm³ stock + 6 cm³ water [B1]\n0.6: 6 cm³ stock + 4 cm³ water [B1]\n(ii) To remove surface liquid [B1]\nSo only the change in water inside the cells is measured [B1]\n(iii) To identify anomalies [B1]\nAnd calculate a mean, improving reliability [B1]",
      "year": "June 2019",
@@ -1938,8 +1938,8 @@
      "marks": 3,
      "prompt": "(i) Potato cylinders in 0.6 mol dm⁻³ sucrose changed length by −4 %, −5 %, +3 % and −5 %. Identify the anomalous result. (1)\n(ii) Give one variable to control in this experiment and a reason. (2)",
      "hints": [
-      "Different sign.",
-      "Temperature, time, size."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: different sign; temperature, time, size."
      ],
      "solution": "(i) +3 % [B1]\n(ii) e.g. temperature / time in solution / initial cylinder size / same potato [B1]\nReason, e.g. temperature affects the rate of osmosis [B1]",
      "year": "June 2022",
@@ -1951,8 +1951,8 @@
      "marks": 3,
      "prompt": "Explain why potato cylinders got longer in distilled water and shorter in 0.8 mol dm⁻³ sucrose. (3)",
      "hints": [
-      "Water potential gradients.",
-      "Turgor."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: water potential gradients; turgor."
      ],
      "solution": "In distilled water, water potential outside was higher, so water entered by osmosis — cells became turgid and longer [B1]\nIn 0.8 mol dm⁻³ sucrose, water potential outside was lower, so water left cells [B1]\nCells became flaccid / plasmolysed, so cylinders shortened [B1]",
      "year": "June 2022",
@@ -1964,8 +1964,8 @@
      "marks": 3,
      "prompt": "Give three ways to improve the reliability of a potato cylinder osmosis experiment. (3)",
      "hints": [
-      "Repeats.",
-      "Same source."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: repeats; same source."
      ],
      "solution": "Repeat each concentration at least three times and calculate a mean [B1]\nCut all cylinders from the same potato with the same cork borer [B1]\nBlot each cylinder the same way / measure mass rather than length / leave longer [B1]",
      "year": "June 2022",
@@ -2022,8 +2022,8 @@
      "marks": 1,
      "prompt": "Give one source of stem cells for medical use that avoids destroying embryos. (1)",
      "hints": [
-      "Babies.",
-      "Adults."
+      "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+      "Key ideas to use: babies; adults."
      ],
      "solution": "Umbilical cord blood / adult bone marrow / induced pluripotent stem cells [B1]",
      "year": "June 2019",
@@ -2165,8 +2165,8 @@
      "marks": 3,
      "prompt": "Compare skeletal, cardiac and involuntary (smooth) muscle. (3)",
      "hints": [
-      "Control, nuclei, branching.",
-      "Speed of contraction."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: control, nuclei, branching; speed of contraction."
      ],
      "solution": "Skeletal: voluntary (conscious control), multinucleate, contracts rapidly [B1]\nCardiac: myogenic, branched interconnected fibres with intercalated discs [B1]\nInvoluntary: single nucleus per cell, spindle-shaped, slow sustained contraction, no striations [B1]",
      "year": "June 2022",
@@ -2178,8 +2178,8 @@
      "marks": 3,
      "prompt": "Explain why cardiac muscle cells are connected by intercalated discs. (3)",
      "hints": [
-      "Gap junctions.",
-      "Coordinated contraction."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: gap junctions; coordinated contraction."
      ],
      "solution": "Intercalated discs contain gap junctions [B1]\nAllow ions / impulses to pass rapidly between cells [B1]\nSo the heart contracts in a coordinated way [B1]",
      "year": "June 2022",
@@ -2191,8 +2191,8 @@
      "marks": 3,
      "prompt": "Describe the structure of a skeletal muscle fibre. (3)",
      "hints": [
-      "Sarcolemma, sarcoplasm.",
-      "Myofibrils."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: sarcolemma, sarcoplasm; myofibrils."
      ],
      "solution": "Long multinucleate cell surrounded by the sarcolemma, with T-tubules [B1]\nContains many myofibrils made of actin and myosin, arranged in sarcomeres [B1]\nMany mitochondria and extensive sarcoplasmic reticulum storing Ca²⁺ [B1]",
      "year": "June 2022",
@@ -2217,8 +2217,8 @@
      "marks": 7,
      "prompt": "Discuss the potential uses and ethical issues of stem cells in medicine. (7)",
      "hints": [
-      "Diseases treated.",
-      "Embryos."
+      "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+      "Key ideas to use: diseases treated; embryos."
      ],
      "solution": "Can replace damaged cells, e.g. for type 1 diabetes, Parkinson's, spinal injury [B1]\nBone marrow transplants already treat leukaemia [B1]\nDrug testing on stem-cell-derived tissues [B1]\nEmbryonic stem cells involve destroying embryos — ethical objection [B1]\nAdult / umbilical / iPS cells reduce ethical concerns [B1]\nRisks: rejection, tumour formation [B1]\nCost and availability [B1]",
      "year": "June 2022",
@@ -2230,8 +2230,8 @@
      "marks": 7,
      "prompt": "Describe the differentiation of stem cells into erythrocytes and neutrophils, and explain how each is adapted to its function. (7)",
      "hints": [
-      "Bone marrow.",
-      "Structure vs function."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: bone marrow; structure vs function."
      ],
      "solution": "Both arise from multipotent stem cells in bone marrow [B1]\nDifferent genes switched on in each [B1]\nErythrocytes lose their nucleus and organelles — more space for haemoglobin [B1]\nBiconcave shape gives large SA for oxygen diffusion [B1]\nNeutrophils have a lobed nucleus, allowing them to squeeze through capillary walls [B1]\nMany lysosomes for digesting pathogens [B1]\nCan change shape to engulf pathogens [B1]",
      "year": "June 2022",
@@ -2269,8 +2269,8 @@
      "marks": 5,
      "prompt": "Describe how the cell cycle is regulated by checkpoints. (5)",
      "hints": [
-      "G1, G2, metaphase.",
-      "What is checked?"
+      "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+      "Key ideas to use: G1, G2, metaphase; what is checked?."
      ],
      "solution": "G1 checkpoint: checks cell size, nutrients, DNA damage before replication [B1]\nG2 checkpoint: checks DNA has replicated correctly / is undamaged [B1]\nMetaphase (spindle) checkpoint: checks chromosomes are attached to spindle [B1]\nIf problems are found, the cycle stops / DNA repaired / apoptosis triggered [B1]\nPrevents uncontrolled division — failure can lead to cancer [B1]",
      "year": "June 2023",
@@ -2288,8 +2288,8 @@
      "marks": 3,
      "prompt": "A spirometer trace of a pregnant woman showed that oxygen was used at 0.016 dm³ s⁻¹. The normal value for women is about 0.020 dm³ s⁻¹. A student claimed pregnancy reduces oxygen uptake by up to 20 %.\n\nEvaluate the claim. (3)",
      "hints": [
-      "Calculate the decrease.",
-      "One person."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: calculate the decrease; one person."
      ],
      "solution": "Decrease = 0.004 ÷ 0.020 × 100 = 20 % — consistent with the claim [B1]\nBut only one woman measured — not representative [B1]\nNormal value is approximate / no repeats / other factors (fitness, size) not controlled [B1]",
      "year": "June 2018",
@@ -2301,8 +2301,8 @@
      "marks": 3,
      "prompt": "Describe how a spirometer trace is used to measure tidal volume, breathing rate and vital capacity. (3)",
      "hints": [
-      "Peaks and troughs.",
-      "Deepest breath."
+      "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+      "Key ideas to use: peaks and troughs; deepest breath."
      ],
      "solution": "Tidal volume — difference between a peak and trough during normal breathing [B1]\nBreathing rate — number of peaks per minute [B1]\nVital capacity — height of the largest breath (maximum inhale to maximum exhale) [B1]",
      "year": "June 2018",
@@ -2314,8 +2314,8 @@
      "marks": 3,
      "prompt": "Explain why the spirometer trace slopes downwards over time when soda lime is used. (3)",
      "hints": [
-      "CO₂ absorbed.",
-      "O₂ used."
+      "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+      "Key ideas to use: CO₂ absorbed; O₂ used."
      ],
      "solution": "Oxygen is used in respiration [B1]\nExhaled CO₂ is absorbed by soda lime [B1]\nSo the total volume of gas in the chamber falls [B1]",
      "year": "June 2018",
@@ -2327,8 +2327,8 @@
      "marks": 3,
      "prompt": "Describe the roles of cartilage, smooth muscle, elastic fibres and ciliated epithelium in the airways. (3)",
      "hints": [
-      "Support, constriction, recoil.",
-      "Mucus."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: support, constriction, recoil; mucus."
      ],
      "solution": "Cartilage keeps the trachea / bronchi open [B1]\nSmooth muscle can contract to narrow airways; elastic fibres recoil to help exhale [B1]\nCiliated epithelium and goblet cells trap and remove pathogens / dust in mucus [B1]",
      "year": "June 2018",
@@ -2398,8 +2398,8 @@
      "marks": 1,
      "prompt": "Which way does the oxygen dissociation curve shift at high CO₂ concentration? (1)",
      "hints": [
-      "Bohr effect.",
-      "Lower affinity."
+      "Think about what each part of the blood carries or does. Haemoglobin loads oxygen where there is plenty and releases it where respiring tissue has used it up.",
+      "Key ideas to use: Bohr effect; lower affinity."
      ],
      "solution": "To the right (lower affinity, more oxygen released) [B1]",
      "year": "June 2019",
@@ -2411,8 +2411,8 @@
      "marks": 1,
      "prompt": "Explain why the oxygen dissociation curve of haemoglobin is S-shaped. (1)",
      "hints": [
-      "Cooperative binding.",
-      "Shape change."
+      "Think about what each part of the blood carries or does. Haemoglobin loads oxygen where there is plenty and releases it where respiring tissue has used it up.",
+      "Key ideas to use: cooperative binding; shape change."
      ],
      "solution": "Binding of the first O₂ changes the shape of haemoglobin, making it easier for further O₂ molecules to bind (cooperative binding) [B1]",
      "year": "June 2019",
@@ -2450,8 +2450,8 @@
      "marks": 4,
      "prompt": "Explain why the pressure in the aorta never falls to zero during the cardiac cycle. (4)",
      "hints": [
-      "Elastic walls.",
-      "Semilunar valve."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: elastic walls; semilunar valve."
      ],
      "solution": "Aorta walls contain elastic tissue [B1]\nThey stretch when blood is forced in during ventricular systole [B1]\nRecoil during diastole, maintaining pressure [B1]\nSemilunar valve closes, preventing backflow into the ventricle [B1]",
      "year": "June 2019",
@@ -2515,8 +2515,8 @@
      "marks": 6,
      "prompt": "Compare open and closed circulatory systems, using insects and mammals as examples. (6)",
      "hints": [
-      "Haemolymph.",
-      "Vessels."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: haemolymph; vessels."
      ],
      "solution": "Insects have an open system; blood (haemolymph) is not always in vessels [B1]\nHaemolymph bathes organs directly in the body cavity (haemocoel) [B1]\nPumped by a tube-like heart at low pressure [B1]\nMammals have a closed system — blood always in vessels [B1]\nHigher pressure and faster flow, so substances delivered quickly [B1]\nInsects don't carry oxygen in blood — tracheal system instead [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -2554,8 +2554,8 @@
      "marks": 2,
      "prompt": "Describe how most carbon dioxide is transported in the blood. (2)",
      "hints": [
-      "Carbonic anhydrase.",
-      "Hydrogencarbonate."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: carbonic anhydrase; hydrogencarbonate."
      ],
      "solution": "CO₂ enters red blood cells and combines with water to form carbonic acid, catalysed by carbonic anhydrase [B1]\nDissociates into H⁺ and HCO₃⁻; HCO₃⁻ diffuses into plasma (chloride shift) [B1]",
      "year": "June 2019",
@@ -2567,8 +2567,8 @@
      "marks": 2,
      "prompt": "Explain the role of haemoglobin as a buffer in red blood cells. (2)",
      "hints": [
-      "H⁺ ions.",
-      "Haemoglobinic acid."
+      "Think about what each part of the blood carries or does. Haemoglobin loads oxygen where there is plenty and releases it where respiring tissue has used it up.",
+      "Key ideas to use: H⁺ ions; haemoglobinic acid."
      ],
      "solution": "Haemoglobin accepts H⁺ ions released from carbonic acid, forming haemoglobinic acid [B1]\nPrevents the pH of the blood falling / encourages oxygen release [B1]",
      "year": "June 2019",
@@ -2580,8 +2580,8 @@
      "marks": 3,
      "prompt": "Explain why the blood vessels visible under the skin of the arm are likely to be veins. (3)",
      "hints": [
-      "Arteries are deeper.",
-      "Wall and pressure."
+      "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+      "Key ideas to use: arteries are deeper; wall and pressure."
      ],
      "solution": "Veins are near the surface; arteries are deeper and protected [B1]\nVeins have thin walls and wide lumens; blood is dark red (deoxygenated) [B1]\nNo pulse can be felt / blood flows towards the heart [B1]",
      "year": "June 2019",
@@ -2593,8 +2593,8 @@
      "marks": 3,
      "prompt": "Explain how blood is returned to the heart in the veins of the legs. (3)",
      "hints": [
-      "Valves.",
-      "Muscles."
+      "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+      "Key ideas to use: valves; muscles."
      ],
      "solution": "Valves prevent backflow [B1]\nContraction of skeletal muscles squeezes veins, pushing blood towards the heart [B1]\nBreathing movements lower pressure in the thorax, helping return [B1]",
      "year": "June 2019",
@@ -2606,8 +2606,8 @@
      "marks": 3,
      "prompt": "Describe the structure of an arteriole and explain how it controls blood flow. (3)",
      "hints": [
-      "Smooth muscle.",
-      "Vasoconstriction."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: smooth muscle; vasoconstriction."
      ],
      "solution": "Arteriole wall has a high proportion of smooth muscle [B1]\nContraction narrows the lumen (vasoconstriction), reducing blood flow to capillaries [B1]\nRelaxation widens it (vasodilation), increasing flow [B1]",
      "year": "June 2019",
@@ -2619,8 +2619,8 @@
      "marks": 4,
      "prompt": "Describe how ECG traces would differ for a person with tachycardia, bradycardia, and atrial fibrillation. (4)",
      "hints": [
-      "Rate and rhythm.",
-      "P waves."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: rate and rhythm; P waves."
      ],
      "solution": "Tachycardia: heart rate above 100 bpm — waves closer together [B1]\nBradycardia: heart rate below 60 bpm — waves further apart [B1]\nAtrial fibrillation: no clear P waves / irregular small waves [B1]\nAnd irregular QRS complexes / irregular rhythm [B1]",
      "year": "June 2019",
@@ -2632,8 +2632,8 @@
      "marks": 4,
      "prompt": "Explain why very fit athletes often have a low resting heart rate. (4)",
      "hints": [
-      "Larger heart.",
-      "Stroke volume."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: larger heart; stroke volume."
      ],
      "solution": "Training makes cardiac muscle larger / stronger [B1]\nSo stroke volume increases [B1]\nThe same cardiac output can be maintained with fewer beats [B1]\nGreater parasympathetic (vagal) activity [B1]",
      "year": "June 2019",
@@ -2645,8 +2645,8 @@
      "marks": 4,
      "prompt": "Describe what each part of a normal ECG represents. (4)",
      "hints": [
-      "P, QRS, T.",
-      "Depolarisation and repolarisation."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: P, QRS, T; depolarisation and repolarisation."
      ],
      "solution": "P wave — atrial depolarisation (atrial systole) [B1]\nQRS complex — ventricular depolarisation (ventricular systole) [B1]\nT wave — ventricular repolarisation (diastole) [B1]\nPR interval — delay at the AVN [B1]",
      "year": "June 2019",
@@ -2658,8 +2658,8 @@
      "marks": 4,
      "prompt": "In week 20 of pregnancy, a woman's stroke volume was 80 cm³ and heart rate 85 bpm.\n\n(i) Calculate her cardiac output, with units. (3)\n(ii) Suggest one advantage of the increase in cardiac output in pregnancy. (1)",
      "hints": [
-      "SV × HR.",
-      "Supplying the fetus."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: SV × HR; supplying the fetus."
      ],
      "solution": "(i) 80 × 85 [M1]\n= 6800 [A1]\ncm³ min⁻¹ (6.8 dm³ min⁻¹) [B1]\n(ii) More oxygen and nutrients delivered to the placenta / fetus [B1]",
      "year": "June 2023",
@@ -2684,8 +2684,8 @@
      "marks": 4,
      "prompt": "Explain how heart rate is increased during exercise. (4)",
      "hints": [
-      "Chemoreceptors.",
-      "Medulla and SAN."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: chemoreceptors; medulla and SAN."
      ],
      "solution": "Chemoreceptors in the carotid / aortic bodies detect rising CO₂ / falling pH [B1]\nImpulses sent to the cardiovascular centre in the medulla [B1]\nMore impulses along sympathetic nerves to the SAN [B1]\nSAN fires more frequently; adrenaline also increases rate [B1]",
      "year": "June 2023",
@@ -2710,8 +2710,8 @@
      "marks": 3,
      "prompt": "Explain why blood pressure falls as blood moves from arteries to capillaries to veins. (3)",
      "hints": [
-      "Distance from heart.",
-      "Total cross-sectional area."
+      "Link structure to pressure: arteries have thick elastic walls, veins have valves, and capillaries are one cell thick for exchange.",
+      "Key ideas to use: distance from heart; total cross-sectional area."
      ],
      "solution": "Further from the heart, so less pressure from ventricular contraction [B1]\nArterioles and capillaries have a huge total cross-sectional area [B1]\nFriction / resistance and loss of fluid as tissue fluid reduce pressure [B1]",
      "year": "June 2023",
@@ -2723,8 +2723,8 @@
      "marks": 3,
      "prompt": "Explain how vasoconstriction of arterioles affects blood pressure and blood flow to tissues. (3)",
      "hints": [
-      "Smooth muscle.",
-      "Resistance."
+      "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+      "Key ideas to use: smooth muscle; resistance."
      ],
      "solution": "Smooth muscle in arteriole walls contracts, narrowing the lumen [B1]\nIncreases resistance, so blood pressure rises upstream [B1]\nLess blood flows to the tissues supplied by those arterioles [B1]",
      "year": "June 2023",
@@ -2775,8 +2775,8 @@
      "marks": 4,
      "prompt": "(i) Describe where the oxygen dissociation curve of fetal haemoglobin lies relative to maternal haemoglobin. (1)\n(ii) Explain how the different affinities allow oxygen transfer to the fetus. (3)",
      "hints": [
-      "Higher affinity.",
-      "Placenta pO₂."
+      "Think about what each part of the blood carries or does. Haemoglobin loads oxygen where there is plenty and releases it where respiring tissue has used it up.",
+      "Key ideas to use: higher affinity; placenta pO₂."
      ],
      "solution": "(i) To the left of the maternal curve [B1]\n(ii) Fetal haemoglobin has a higher affinity for oxygen [B1]\nAt the low pO₂ in the placenta, maternal haemoglobin releases oxygen [B1]\nFetal haemoglobin picks it up / becomes more saturated at the same pO₂ [B1]",
      "year": "June 2023",
@@ -2788,8 +2788,8 @@
      "marks": 4,
      "prompt": "Explain how carbon monoxide poisoning reduces oxygen delivery to tissues. (4)",
      "hints": [
-      "Binds haemoglobin.",
-      "Permanently."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: binds haemoglobin; permanently."
      ],
      "solution": "CO binds to haem in haemoglobin [B1]\nWith a much higher affinity than oxygen / almost irreversibly [B1]\nForms carboxyhaemoglobin, so fewer sites for O₂ [B1]\nLess oxygen carried and delivered; tissues respire anaerobically [B1]",
      "year": "June 2023",
@@ -2820,8 +2820,8 @@
      "marks": 6,
      "prompt": "Plan an investigation to compare the rate of transpiration of two plant species using a potometer. (6)",
      "hints": [
-      "Same conditions.",
-      "Per leaf area."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: same conditions; per leaf area."
      ],
      "solution": "Use shoots of similar size from each species, cut under water [B1]\nKeep light, temperature, humidity and air movement constant [B1]\nAllow the shoot to acclimatise before recording [B1]\nMeasure the distance moved by the bubble in a set time; repeat several times [B1]\nCalculate volume (πr²l) and divide by leaf surface area (trace leaves on graph paper) [B1]\nCompare means statistically (t-test) [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2018",
@@ -2859,8 +2859,8 @@
      "marks": 3,
      "prompt": "Explain, with examples of transported substances, why multicellular plants need transport systems. (3)",
      "hints": [
-      "Size and SA:V.",
-      "Water, minerals, sugars."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: size and SA:V; water, minerals, sugars."
      ],
      "solution": "Large plants have a small surface area to volume ratio, so diffusion is too slow [B1]\nWater and mineral ions must be moved from roots to leaves [B1]\nSugars (sucrose) / amino acids must be moved from leaves to other parts (roots, fruits) [B1]",
      "year": "June 2022",
@@ -2872,8 +2872,8 @@
      "marks": 3,
      "prompt": "Describe the distribution of xylem and phloem in a root, stem and leaf of a dicotyledonous plant. (3)",
      "hints": [
-      "Central in root.",
-      "Bundles in stem."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: central in root; bundles in stem."
      ],
      "solution": "Root: central vascular cylinder with xylem in an X shape, phloem between the arms [B1]\nStem: vascular bundles around the edge, xylem inside, phloem outside [B1]\nLeaf: vascular bundles in veins / midrib, xylem above phloem [B1]",
      "year": "June 2022",
@@ -2885,8 +2885,8 @@
      "marks": 3,
      "prompt": "Explain why the arrangement of vascular tissue in a root helps it resist pulling forces, while in a stem it resists bending. (3)",
      "hints": [
-      "Central vs peripheral.",
-      "Mechanical forces."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: central vs peripheral; mechanical forces."
      ],
      "solution": "Root: central xylem acts like a cable, resisting pulling / tension as the plant moves [B1]\nStem: bundles around the outside give support / scaffolding [B1]\nResists bending in wind [B1]",
      "year": "June 2022",
@@ -2924,8 +2924,8 @@
      "marks": 3,
      "prompt": "Explain how the palisade mesophyll is adapted for photosynthesis. (3)",
      "hints": [
-      "Position and shape.",
-      "Chloroplasts."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: position and shape; chloroplasts."
      ],
      "solution": "Near the upper surface where light is brightest [B1]\nTall, column-shaped cells packed closely [B1]\nMany chloroplasts that can move towards light [B1]",
      "year": "June 2022",
@@ -2937,8 +2937,8 @@
      "marks": 4,
      "prompt": "Explain how the structure of xylem vessels is adapted to their function. (4)",
      "hints": [
-      "Dead, empty.",
-      "Lignin."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: dead, empty; lignin."
      ],
      "solution": "Dead, with no cytoplasm or end walls, so a continuous tube with little resistance [B1]\nLignin strengthens walls, preventing collapse under tension [B1]\nLignin waterproofs the walls [B1]\nPits allow water to move sideways between vessels [B1]",
      "year": "June 2022",
@@ -2950,8 +2950,8 @@
      "marks": 4,
      "prompt": "Explain how the structure of phloem is adapted to its function. (4)",
      "hints": [
-      "Sieve tube elements.",
-      "Companion cells."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: sieve tube elements; companion cells."
      ],
      "solution": "Sieve tube elements have few organelles, so less resistance to flow [B1]\nSieve plates with pores join elements end to end [B1]\nCompanion cells have many mitochondria for active loading of sucrose [B1]\nPlasmodesmata link companion cells and sieve tubes [B1]",
      "year": "June 2022",
@@ -2963,8 +2963,8 @@
      "marks": 4,
      "prompt": "Describe the mass flow hypothesis for translocation in phloem. (4)",
      "hints": [
-      "Source and sink.",
-      "Hydrostatic pressure."
+      "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+      "Key ideas to use: source and sink; hydrostatic pressure."
      ],
      "solution": "Sucrose actively loaded into sieve tubes at the source (via companion cells, H⁺ co-transport) [B1]\nLowers water potential, so water enters from xylem by osmosis [B1]\nHydrostatic pressure rises at the source [B1]\nAt the sink sucrose is removed, water leaves; pressure gradient drives mass flow from source to sink [B1]",
      "year": "June 2022",
@@ -2989,8 +2989,8 @@
      "marks": 3,
      "prompt": "Describe the pathways water takes across the root to the xylem. (3)",
      "hints": [
-      "Apoplast and symplast.",
-      "Casparian strip."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: apoplast and symplast; casparian strip."
      ],
      "solution": "Apoplast pathway through cell walls [B1]\nSymplast pathway through cytoplasm and plasmodesmata [B1]\nAt the endodermis, the Casparian strip blocks the apoplast, so water must enter the symplast [B1]",
      "year": "June 2022",
@@ -3002,8 +3002,8 @@
      "marks": 3,
      "prompt": "Explain how root pressure is generated. (3)",
      "hints": [
-      "Endodermis pumps minerals.",
-      "Water follows."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: endodermis pumps minerals; water follows."
      ],
      "solution": "Endodermis cells actively transport mineral ions into the xylem [B1]\nLowering the water potential in the xylem [B1]\nWater moves in by osmosis, pushing water up the xylem [B1]",
      "year": "June 2022",
@@ -3015,8 +3015,8 @@
      "marks": 5,
      "prompt": "(i) Describe what is meant by the transpiration stream. (2)\n(ii) Scientists injected dye into a borehole in a tree trunk and then sealed it with tape. Suggest why. (1)\n(iii) Suggest how a student could observe the route of water in a sunflower stem using food dye. (2)",
      "hints": [
-      "Root to leaf.",
-      "Air entering xylem."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: root to leaf; air entering xylem."
      ],
      "solution": "(i) Movement of water from roots to leaves through the xylem [B1]\nDriven by evaporation of water from leaves (transpiration) and cohesion–tension [B1]\n(ii) To stop air entering the xylem / prevent dye leaking / stop the hole drying out [B1]\n(iii) Stand cut stem in dye solution for some time [B1]\nCut thin cross-sections at intervals and view under a microscope to see stained xylem [B1]",
      "year": "June 2023",
@@ -3028,8 +3028,8 @@
      "marks": 5,
      "prompt": "Explain how water moves up the xylem by the cohesion–tension mechanism. (5)",
      "hints": [
-      "Evaporation from leaves.",
-      "Hydrogen bonds."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: evaporation from leaves; hydrogen bonds."
      ],
      "solution": "Water evaporates from mesophyll cells and diffuses out through stomata [B1]\nWater moves from the xylem to replace it [B1]\nCreates tension (negative pressure) in the xylem [B1]\nWater molecules are cohesive (hydrogen bonds), so a continuous column is pulled up [B1]\nAdhesion to xylem walls also helps [B1]",
      "year": "June 2023",
@@ -3041,8 +3041,8 @@
      "marks": 5,
      "prompt": "Describe how to use a potometer to measure the rate of water uptake by a shoot. (5)",
      "hints": [
-      "Cut underwater.",
-      "Air bubble."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: cut underwater; air bubble."
      ],
      "solution": "Cut the shoot underwater at a slant to prevent air entering the xylem [B1]\nAssemble the potometer underwater; seal joints with petroleum jelly [B1]\nDry the leaves; allow the shoot to acclimatise [B1]\nIntroduce an air bubble and measure distance moved in a set time [B1]\nCalculate volume = πr² × distance; reset with the reservoir and repeat [B1]",
      "year": "June 2023",
@@ -3067,8 +3067,8 @@
      "marks": 7,
      "prompt": "Explain how each of these affects the rate of transpiration: light intensity, temperature, humidity, air movement. (7)",
      "hints": [
-      "Stomata and gradients.",
-      "Kinetic energy."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: stomata and gradients; kinetic energy."
      ],
      "solution": "Light: stomata open in light, increasing transpiration [B1]\nTemperature: water molecules have more kinetic energy, so evaporation and diffusion are faster [B1]\nWarm air also holds more water vapour, so the gradient is steeper [B1]\nHumidity: high humidity reduces the water potential gradient, so transpiration decreases [B1]\nAir movement: wind removes humid air around the leaf [B1]\nMaintaining a steep water potential gradient, so transpiration increases [B1]\nRate depends on whichever factor is limiting [B1]",
      "year": "June 2023",
@@ -3190,8 +3190,8 @@
      "marks": 1,
      "prompt": "Give two ways a fungal tree disease could spread between countries. (1)",
      "hints": [
-      "Wind.",
-      "Trade."
+      "Think about how the pathogen gets from one host to the next. Anything that breaks that route, such as hygiene, isolation or killing the vector, slows the spread.",
+      "Key ideas to use: wind; trade."
      ],
      "solution": "Spores carried on the wind and import of infected young trees / soil [B1]",
      "year": "June 2022",
@@ -3255,8 +3255,8 @@
      "marks": 2,
      "prompt": "Explain how mucous membranes make it harder for influenza virus to enter the body. (2)",
      "hints": [
-      "Mucus traps.",
-      "Cilia move it."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: mucus traps; cilia move it."
      ],
      "solution": "Mucus traps pathogens [B1]\nCilia waft mucus to the throat to be swallowed; mucus contains lysozyme / phagocytes [B1]",
      "year": "June 2023",
@@ -3268,8 +3268,8 @@
      "marks": 2,
      "prompt": "Explain how the skin acts as a barrier to pathogens. (2)",
      "hints": [
-      "Keratin.",
-      "Skin flora."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: keratin; skin flora."
      ],
      "solution": "Outer layer of dead keratinised cells is a physical barrier [B1]\nSebum is acidic / contains antimicrobial chemicals; skin flora outcompete pathogens [B1]",
      "year": "June 2023",
@@ -3307,8 +3307,8 @@
      "marks": 5,
      "prompt": "Compare the primary and secondary immune responses. (5)",
      "hints": [
-      "Speed and size.",
-      "Memory cells."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: speed and size; memory cells."
      ],
      "solution": "Primary response is slower — lag of several days [B1]\nLower antibody concentration [B1]\nSecondary response is faster and larger [B1]\nBecause memory cells already exist [B1]\nPathogen destroyed before symptoms appear; antibodies remain longer [B1]",
      "year": "June 2023",
@@ -3333,8 +3333,8 @@
      "marks": 4,
      "prompt": "Snakebite antivenom contains Fab fragments — the antigen-binding arms of sheep antibodies, without the constant region.\n\n(i) Name the type of immunity given. (1)\n(ii) Give two similarities and one difference between a Fab fragment and a whole antibody. (3)",
      "hints": [
-      "Artificial passive.",
-      "Variable region."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: artificial passive; variable region."
      ],
      "solution": "(i) Artificial passive immunity [B1]\n(ii) Similarity: both have variable regions / antigen-binding sites [B1]\nSimilarity: both contain heavy and light chains held by disulfide bridges [B1]\nDifference: Fab has one binding site / no constant region / no hinge [B1]",
      "year": "June 2023",
@@ -3346,8 +3346,8 @@
      "marks": 4,
      "prompt": "Describe four ways in which antibodies help destroy pathogens. (4)",
      "hints": [
-      "Opsonins, agglutinins.",
-      "Antitoxins."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: opsonins, agglutinins; antitoxins."
      ],
      "solution": "Act as opsonins, marking pathogens for phagocytosis [B1]\nAgglutination — clumping pathogens together [B1]\nNeutralise toxins (antitoxins) [B1]\nBlock binding sites so pathogens can't enter cells [B1]",
      "year": "June 2023",
@@ -3372,8 +3372,8 @@
      "marks": 3,
      "prompt": "Explain why many pathogenic bacteria are now resistant to several antibiotics. (3)",
      "hints": [
-      "Mutation and selection.",
-      "Plasmids."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: mutation and selection; plasmids."
      ],
      "solution": "Random mutations produce resistance alleles [B1]\nOveruse / misuse of antibiotics selects for resistant bacteria, which survive and reproduce [B1]\nResistance genes on plasmids are passed between bacteria (horizontal transfer), combining resistances [B1]",
      "year": "June 2023",
@@ -3398,8 +3398,8 @@
      "marks": 3,
      "prompt": "Explain why patients in hospital are more at risk of infection by MRSA. (3)",
      "hints": [
-      "Weakened immunity.",
-      "Antibiotic use."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: weakened immunity; antibiotic use."
      ],
      "solution": "Many patients have weakened immune systems / open wounds [B1]\nHeavy antibiotic use selects for resistant strains [B1]\nClose contact with staff and patients spreads bacteria [B1]",
      "year": "June 2023",
@@ -3411,8 +3411,8 @@
      "marks": 2,
      "prompt": "Outline how synthetic biology can help provide new medicines. (2)",
      "hints": [
-      "Engineering organisms.",
-      "New pathways."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: engineering organisms; new pathways."
      ],
      "solution": "Designing and building new biological systems / modifying organisms [B1]\ne.g. engineered bacteria or yeast produce drugs (insulin, artemisinin) / design new antibiotics [B1]",
      "year": "June 2023",
@@ -3495,8 +3495,8 @@
      "marks": 3,
      "prompt": "In a coppiced area, a survey found 12 bluebells, 8 primroses, 6 wood anemones and 4 violets.\n\nCalculate Simpson's Index of Diversity, D = 1 − Σ(n/N)². (3)",
      "hints": [
-      "N = 30.",
-      "Square each proportion."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: N = 30; square each proportion."
      ],
      "solution": "N = 30; proportions 0.4, 0.267, 0.2, 0.133 [M1]\nΣ(n/N)² = 0.16 + 0.071 + 0.04 + 0.018 = 0.289 [M1]\nD = 1 − 0.289 = 0.711 [A1]",
      "year": "June 2019",
@@ -3508,8 +3508,8 @@
      "marks": 3,
      "prompt": "Two habitats have Simpson's index values of 0.49 and 0.71. Explain what these values show. (3)",
      "hints": [
-      "Range 0–1.",
-      "Higher = ?"
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: range 0–1; higher = ?."
      ],
      "solution": "Simpson's index ranges from 0 to 1 [B1]\nHigher value shows greater biodiversity [B1]\nSo the 0.71 habitat has more species and / or a more even spread of individuals [B1]",
      "year": "June 2019",
@@ -3521,8 +3521,8 @@
      "marks": 3,
      "prompt": "A habitat contains 50 individuals of species A and nothing else. Calculate Simpson's Index of Diversity and explain the result. (3)",
      "hints": [
-      "n/N = 1.",
-      "1 − 1."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: n/N = 1; 1 − 1."
      ],
      "solution": "Σ(n/N)² = 1² = 1 [M1]\nD = 1 − 1 = 0 [A1]\nZero diversity — only one species present [B1]",
      "year": "June 2019",
@@ -3534,8 +3534,8 @@
      "marks": 3,
      "prompt": "Explain how biodiversity can be considered at three different levels. (3)",
      "hints": [
-      "Habitats, species, genes.",
-      "Explain each."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: habitats, species, genes; explain each."
      ],
      "solution": "Habitat diversity — the number of different habitats in an area [B1]\nSpecies diversity — species richness and evenness [B1]\nGenetic diversity — the variety of alleles within a species [B1]",
      "year": "June 2019",
@@ -3573,8 +3573,8 @@
      "marks": 1,
      "prompt": "An ancient woodland has a Simpson's Index of Diversity of 0.85. What does this show? (1)",
      "hints": [
-      "Range 0–1.",
-      "Close to 1."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: range 0–1; close to 1."
      ],
      "solution": "High biodiversity — many species with fairly even numbers [B1]",
      "year": "June 2022",
@@ -3586,8 +3586,8 @@
      "marks": 1,
      "prompt": "What would a Simpson's Index of Diversity of 0.1 suggest about a habitat? (1)",
      "hints": [
-      "Low.",
-      "Dominated."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: low; dominated."
      ],
      "solution": "Low biodiversity — few species / dominated by one species [B1]",
      "year": "June 2022",
@@ -3599,8 +3599,8 @@
      "marks": 1,
      "prompt": "Explain why a high Simpson's index is linked to a stable ecosystem. (1)",
      "hints": [
-      "Many species.",
-      "Food webs."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: many species; food webs."
      ],
      "solution": "Many species with complex food webs, so the loss of one species has less effect [B1]",
      "year": "June 2022",
@@ -3625,8 +3625,8 @@
      "marks": 3,
      "prompt": "Explain why maintaining genetic diversity in wild relatives of crop plants is important. (3)",
      "hints": [
-      "Alleles.",
-      "Future breeding."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: alleles; future breeding."
      ],
      "solution": "Wild relatives contain alleles not found in crop varieties [B1]\ne.g. for disease resistance, drought tolerance [B1]\nThese alleles can be bred into crops to adapt to future challenges [B1]",
      "year": "June 2022",
@@ -3638,8 +3638,8 @@
      "marks": 3,
      "prompt": "Explain how loss of biodiversity can affect the stability of an ecosystem. (3)",
      "hints": [
-      "Food webs.",
-      "Nutrient cycling."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: food webs; nutrient cycling."
      ],
      "solution": "Fewer species mean simpler food webs [B1]\nLoss of one species has a greater effect on others [B1]\nLess able to resist / recover from disturbance (e.g. disease, climate change) [B1]",
      "year": "June 2022",
@@ -3664,8 +3664,8 @@
      "marks": 5,
      "prompt": "Habitat X: 10 of species A, 10 of B, 10 of C. Habitat Y: 28 of A, 1 of B, 1 of C.\n\nCalculate D for each and explain the difference. (5)",
      "hints": [
-      "Same N.",
-      "Evenness."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: same N; evenness."
      ],
      "solution": "X: Σ(n/N)² = 3 × (1/3)² = 0.333; D = 0.667 [M1 A1]\nY: (28/30)² + 2 × (1/30)² = 0.871 + 0.002 = 0.873; D = 0.127 [M1 A1]\nSame richness, but X is more even so has higher diversity [B1]",
      "year": "June 2022",
@@ -3677,8 +3677,8 @@
      "marks": 5,
      "prompt": "Explain why identifying species accurately matters when calculating Simpson's index, and how students can ensure accuracy. (5)",
      "hints": [
-      "Misidentification.",
-      "Keys."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: misidentification; keys."
      ],
      "solution": "Misidentifying species changes species richness [B1]\nAnd changes the numbers of each species, affecting evenness [B1]\nSo D would be inaccurate [B1]\nUse identification keys / guides [B1]\nCheck with an expert / photograph uncertain specimens [B1]",
      "year": "June 2022",
@@ -3806,8 +3806,8 @@
      "marks": 4,
      "prompt": "Describe the organisation of the human nervous system. (4)",
      "hints": [
-      "Central and peripheral.",
-      "Somatic and autonomic."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: central and peripheral; somatic and autonomic."
      ],
      "solution": "Central nervous system — brain and spinal cord [B1]\nPeripheral nervous system — all other neurones [B1]\nPNS split into somatic (voluntary) and autonomic (involuntary) [B1]\nAutonomic split into sympathetic and parasympathetic [B1]",
      "year": "June 2018",
@@ -3858,8 +3858,8 @@
      "marks": 2,
      "prompt": "Acetylcholine is made in a squid's nervous system but can affect its skin cells. Explain how. (2)",
      "hints": [
-      "Released at synapses.",
-      "Receptors."
+      "An electrical impulse can't cross a synapse. A chemical is released, diffuses across the gap and binds to receptors on the next neurone.",
+      "Key ideas to use: released at synapses; receptors."
      ],
      "solution": "Acetylcholine is released from nerve endings near skin cells / diffuses or travels to them [B1]\nBinds to complementary receptors on skin cells, causing a response (e.g. colour change) [B1]",
      "year": "June 2019",
@@ -3871,8 +3871,8 @@
      "marks": 2,
      "prompt": "Compare nervous and hormonal communication. (2)",
      "hints": [
-      "Speed.",
-      "Duration."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: speed; duration."
      ],
      "solution": "Nervous: electrical impulses along neurones, fast, short-lived, localised [B1]\nHormonal: chemicals in the blood, slower, longer-lasting, widespread [B1]",
      "year": "June 2019",
@@ -3962,8 +3962,8 @@
      "marks": 3,
      "prompt": "Describe three physiological responses of an endotherm to a fall in environmental temperature. (3)",
      "hints": [
-      "Skin and muscles.",
-      "Hormones."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: skin and muscles; hormones."
      ],
      "solution": "Vasoconstriction of arterioles in the skin [B1]\nShivering [B1]\nHair erection / reduced sweating / increased metabolic rate (thyroxine) [B1]",
      "year": "June 2023",
@@ -3975,8 +3975,8 @@
      "marks": 6,
      "prompt": "Discuss two statements: (1) ectotherms cannot control their body temperature; (2) only ectotherms use behavioural responses to control temperature. (6)",
      "hints": [
-      "Basking and burrowing.",
-      "Endotherms behave too."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: basking and burrowing; endotherms behave too."
      ],
      "solution": "Statement 1 is wrong — ectotherms control temperature by behaviour [B1]\ne.g. lizards bask in the sun / orientate body to the sun [B1]\ne.g. move to shade / burrows; some can change heart rate / colour [B1]\nStatement 2 is wrong — endotherms also use behaviour [B1]\ne.g. humans wear clothes, seek shade; dogs pant; elephants flap ears [B1]\nAnimals huddle / hibernate / migrate [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2023",
@@ -3988,8 +3988,8 @@
      "marks": 6,
      "prompt": "Explain how the body responds to a rise in core temperature. (6)",
      "hints": [
-      "Hypothalamus.",
-      "Effectors."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: hypothalamus; effectors."
      ],
      "solution": "Thermoreceptors in the hypothalamus detect the rise [B1]\nSweat glands secrete more sweat — evaporation cools [B1]\nArterioles in skin dilate — more heat lost by radiation [B1]\nHairs lie flat — less insulation [B1]\nMetabolic rate reduced [B1]\nNegative feedback restores the set point [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2023",
@@ -4001,8 +4001,8 @@
      "marks": 6,
      "prompt": "Explain how negative feedback maintains blood glucose concentration. (6)",
      "hints": [
-      "Insulin and glucagon.",
-      "Liver."
+      "Hormones travel in the blood to target organs, so they act more slowly than nerves but last longer. Negative feedback brings a level back to normal.",
+      "Key ideas to use: insulin and glucagon; liver."
      ],
      "solution": "Rise in blood glucose detected by β cells; insulin released [B1]\nInsulin increases glucose uptake and glycogenesis [B1]\nBlood glucose falls back to normal [B1]\nFall in blood glucose detected by α cells; glucagon released [B1]\nGlucagon stimulates glycogenolysis and gluconeogenesis in the liver [B1]\nBlood glucose rises back to normal — response reverses the change [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2023",
@@ -4027,8 +4027,8 @@
      "marks": 4,
      "prompt": "Aspirin inhibits the enzyme COX-2, which makes PGE₂. Explain how aspirin reduces fever. (4)",
      "hints": [
-      "No PGE₂.",
-      "Set point."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no PGE₂; set point."
      ],
      "solution": "Aspirin inhibits COX-2 [B1]\nSo less PGE₂ is made [B1]\nLess PGE₂ binds to receptors in the hypothalamus [B1]\nSet point returns to normal, so temperature falls (sweating, vasodilation) [B1]",
      "year": "June 2023",
@@ -4085,8 +4085,8 @@
      "marks": 1,
      "prompt": "Name the channel proteins that ADH causes to be inserted in collecting duct cell membranes. (1)",
      "hints": [
-      "Water channels.",
-      "A..."
+      "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+      "Key ideas to use: water channels; A."
      ],
      "solution": "Aquaporins [B1]",
      "year": "June 2019",
@@ -4150,8 +4150,8 @@
      "marks": 4,
      "prompt": "Describe how haemodialysis treats kidney failure. (4)",
      "hints": [
-      "Partially permeable membrane.",
-      "Countercurrent."
+      "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+      "Key ideas to use: partially permeable membrane; countercurrent."
      ],
      "solution": "Blood passes through a dialyser with a partially permeable membrane [B1]\nDialysis fluid flows the other way (countercurrent), maintaining gradients [B1]\nUrea and excess ions diffuse out of the blood [B1]\nDialysis fluid has the right concentration of glucose and ions, so useful substances are kept [B1]",
      "year": "June 2023",
@@ -4163,8 +4163,8 @@
      "marks": 4,
      "prompt": "Compare kidney transplants with dialysis as treatments for kidney failure. (4)",
      "hints": [
-      "Freedom vs rejection.",
-      "Cost and availability."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: freedom vs rejection; cost and availability."
      ],
      "solution": "Transplant: patient free from regular dialysis sessions; better quality of life [B1]\nTransplant: risk of rejection; immunosuppressant drugs for life increase infection risk [B1]\nDialysis: available without waiting for a donor [B1]\nDialysis: time-consuming, diet restrictions; long-term cheaper option is transplant [B1]",
      "year": "June 2023",
@@ -4176,8 +4176,8 @@
      "marks": 2,
      "prompt": "(i) Explain why ammonia is converted into urea in mammals. (1)\n(ii) Name the process that removes the amine group from excess amino acids. (1)",
      "hints": [
-      "Toxicity and solubility.",
-      "D..."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: toxicity and solubility; D."
      ],
      "solution": "(i) Ammonia is very toxic and very soluble; urea is less toxic [B1]\n(ii) Deamination [B1]",
      "year": "June 2023",
@@ -4202,8 +4202,8 @@
      "marks": 2,
      "prompt": "Describe the ornithine cycle. (2)",
      "hints": [
-      "Ammonia + CO₂.",
-      "Urea released."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: ammonia + CO₂; urea released."
      ],
      "solution": "Ammonia combines with CO₂ and ornithine to form citrulline, then arginine [B1]\nArginine is broken down to urea and ornithine, which is reused [B1]",
      "year": "June 2023",
@@ -4241,8 +4241,8 @@
      "marks": 5,
      "prompt": "Describe five functions of the liver. (5)",
      "hints": [
-      "Detoxification.",
-      "Storage and synthesis."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: detoxification; storage and synthesis."
      ],
      "solution": "Deamination of amino acids and urea formation [B1]\nDetoxification of alcohol (ethanol → ethanal → acetate) and drugs [B1]\nStoring glycogen and controlling blood glucose [B1]\nMaking bile / breaking down haemoglobin [B1]\nMaking plasma proteins / cholesterol; storing vitamins [B1]",
      "year": "June 2023",
@@ -4254,8 +4254,8 @@
      "marks": 6,
      "prompt": "(i) Name the part of the nephron where blood is at the highest hydrostatic pressure, and the part where ADH acts. (3)\n(ii) Outline how the loop of Henle increases solute concentration in the medulla. (3)",
      "hints": [
-      "Glomerulus.",
-      "Countercurrent multiplier."
+      "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+      "Key ideas to use: glomerulus; countercurrent multiplier."
      ],
      "solution": "(i) Highest pressure: glomerulus (afferent arteriole wider than efferent) [B1]\nADH acts on the collecting duct (and distal convoluted tubule) [B1]\nMineral ions reabsorbed actively in the PCT / ascending limb [B1]\n(ii) Na⁺ and Cl⁻ actively transported out of the ascending limb, which is impermeable to water [B1]\nWater leaves the descending limb by osmosis, so filtrate becomes concentrated at the bottom [B1]\nCountercurrent multiplier builds up a high solute concentration deep in the medulla [B1]",
      "year": "June 2023",
@@ -4280,8 +4280,8 @@
      "marks": 6,
      "prompt": "Explain how the body produces a small volume of concentrated urine after heavy sweating. (6)",
      "hints": [
-      "Osmoreceptors.",
-      "ADH and aquaporins."
+      "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+      "Key ideas to use: osmoreceptors; ADH and aquaporins."
      ],
      "solution": "Sweating lowers the water potential of the blood [B1]\nOsmoreceptors in the hypothalamus shrink and are stimulated [B1]\nPosterior pituitary releases more ADH [B1]\nADH binds to receptors on collecting duct cells, triggering cAMP [B1]\nVesicles with aquaporins fuse with the membrane [B1]\nMore water reabsorbed by osmosis into the medulla — less, concentrated urine [B1]",
      "year": "June 2023",
@@ -4306,8 +4306,8 @@
      "marks": 2,
      "prompt": "Explain how a urine test can detect pregnancy. (2)",
      "hints": [
-      "hCG.",
-      "Monoclonal antibodies."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: hCG; monoclonal antibodies."
      ],
      "solution": "Pregnant women produce hCG, which is small enough to enter the urine [B1]\nMonoclonal antibodies on the test stick bind hCG and give a coloured line [B1]",
      "year": "June 2023",
@@ -4325,8 +4325,8 @@
      "marks": 6,
      "prompt": "Tetrodotoxin (TTX) binds to voltage-gated sodium channels and stops them opening.\n\n(i) Explain how TTX affects the activity of neurones. (4)\n(ii) Explain how paralysis of the diaphragm could lead to suffocation. (2)",
      "hints": [
-      "No depolarisation.",
-      "Ventilation stops."
+      "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+      "Key ideas to use: no depolarisation; ventilation stops."
      ],
      "solution": "(i) Na⁺ can't diffuse into the axon [B1]\nMembrane can't depolarise / threshold not reached [B1]\nNo action potentials generated or propagated [B1]\nNo neurotransmitter released at synapses / neuromuscular junctions [B1]\n(ii) Diaphragm can't contract, so thorax volume can't increase / air can't be drawn into lungs [B1]\nNo ventilation, so no oxygen reaches alveoli / CO₂ builds up [B1]",
      "year": "June 2018",
@@ -4364,8 +4364,8 @@
      "marks": 3,
      "prompt": "TTX slows conduction in Purkyne fibres. Suggest and explain the effect on the heartbeat. (3)",
      "hints": [
-      "Ventricles contract later.",
-      "Coordination."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ventricles contract later; coordination."
      ],
      "solution": "Impulses spread more slowly through the ventricles [B1]\nVentricles contract less synchronously / not from the apex upwards [B1]\nLess forceful contraction / reduced stroke volume / irregular or slower heartbeat [B1]",
      "year": "June 2018",
@@ -4377,8 +4377,8 @@
      "marks": 3,
      "prompt": "Explain why transmission of action potentials is slower along unmyelinated axons. (3)",
      "hints": [
-      "Saltatory conduction.",
-      "Whole membrane depolarises."
+      "Think about which ion is moving and which channels are open: sodium in for depolarisation, potassium out for repolarisation.",
+      "Key ideas to use: saltatory conduction; whole membrane depolarises."
      ],
      "solution": "No myelin sheath, so depolarisation must occur along the whole length of the axon [B1]\nNo saltatory conduction between nodes of Ranvier [B1]\nMore time needed for many successive depolarisations [B1]",
      "year": "June 2018",
@@ -4429,8 +4429,8 @@
      "marks": 1,
      "prompt": "Explain why impulses can only pass in one direction across a synapse. (1)",
      "hints": [
-      "Where are vesicles?",
-      "Where are receptors?"
+      "An electrical impulse can't cross a synapse. A chemical is released, diffuses across the gap and binds to receptors on the next neurone.",
+      "Key ideas to use: where are vesicles?; where are receptors?."
      ],
      "solution": "Vesicles of neurotransmitter are only in the presynaptic knob and receptors only on the postsynaptic membrane [B1]",
      "year": "June 2019",
@@ -4442,8 +4442,8 @@
      "marks": 4,
      "prompt": "(i) Name the gap between two neurones at a synapse. (1)\n(ii) Give one feature visible in an electron micrograph that shows which neurone is presynaptic. (1)\n(iii) Name the type of feedback involved in the rapid opening of sodium channels during depolarisation, and the term for the reversal of membrane polarity. (2)",
      "hints": [
-      "Cleft.",
-      "Vesicles."
+      "An electrical impulse can't cross a synapse. A chemical is released, diffuses across the gap and binds to receptors on the next neurone.",
+      "Key ideas to use: cleft; vesicles."
      ],
      "solution": "(i) Synaptic cleft [B1]\n(ii) Presynaptic neurone contains synaptic vesicles / many mitochondria [B1]\n(iii) Positive feedback [B1]\nDepolarisation [B1]",
      "year": "June 2023",
@@ -4455,8 +4455,8 @@
      "marks": 4,
      "prompt": "Explain how a Pacinian corpuscle converts pressure into a generator potential. (4)",
      "hints": [
-      "Stretch-mediated channels.",
-      "Threshold."
+      "Think about which ion is moving and which channels are open: sodium in for depolarisation, potassium out for repolarisation.",
+      "Key ideas to use: stretch-mediated channels; threshold."
      ],
      "solution": "Pressure deforms the layers of connective tissue (lamellae) [B1]\nStretch-mediated Na⁺ channels in the neurone membrane open [B1]\nNa⁺ diffuses in, producing a generator potential [B1]\nIf threshold is reached, an action potential is triggered [B1]",
      "year": "June 2023",
@@ -4500,8 +4500,8 @@
      "marks": 4,
      "prompt": "Compare type 1 and type 2 diabetes. (4)",
      "hints": [
-      "Cause and onset.",
-      "Treatment."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: cause and onset; treatment."
      ],
      "solution": "Type 1: β cells destroyed by autoimmune response, so no insulin made [B1]\nType 1 usually develops in childhood; treated with insulin injections [B1]\nType 2: cells become resistant to insulin / β cells make less [B1]\nType 2 linked to obesity / lifestyle; treated with diet, exercise, drugs [B1]",
      "year": "June 2018",
@@ -4526,8 +4526,8 @@
      "marks": 2,
      "prompt": "Suggest why anabolic steroids can be effective when applied to the skin. (2)",
      "hints": [
-      "Lipid-soluble.",
-      "Absorption."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lipid-soluble; absorption."
      ],
      "solution": "Steroids are lipid-soluble, so diffuse through the phospholipid bilayers of skin cells [B1]\nEnter the blood and reach target cells [B1]",
      "year": "June 2019",
@@ -4539,8 +4539,8 @@
      "marks": 2,
      "prompt": "Explain how testosterone affects its target cells. (2)",
      "hints": [
-      "Inside the cell.",
-      "Transcription."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: inside the cell; transcription."
      ],
      "solution": "Testosterone diffuses into the cell and binds to a receptor in the cytoplasm [B1]\nHormone–receptor complex acts as a transcription factor, switching on genes [B1]",
      "year": "June 2019",
@@ -4552,8 +4552,8 @@
      "marks": 2,
      "prompt": "Describe how urine samples can be tested for anabolic steroids. (2)",
      "hints": [
-      "Separation.",
-      "Identification."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: separation; identification."
      ],
      "solution": "Gas chromatography separates substances in the sample [B1]\nMass spectrometry identifies them by their mass / compared with known standards [B1]",
      "year": "June 2019",
@@ -4591,8 +4591,8 @@
      "marks": 3,
      "prompt": "Describe the structure of the adrenal gland. (3)",
      "hints": [
-      "Two regions.",
-      "Capsule."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: two regions; capsule."
      ],
      "solution": "Outer capsule [B1]\nCortex — outer region, divided into layers, secretes steroid hormones [B1]\nMedulla — inner region, secretes adrenaline and noradrenaline [B1]",
      "year": "June 2019",
@@ -4604,8 +4604,8 @@
      "marks": 3,
      "prompt": "(i) Describe what is meant by an endocrine gland. (2)\n(ii) Explain why the cells of the pancreas that make digestive enzymes are exocrine. (1)",
      "hints": [
-      "Ductless.",
-      "Secretions into ducts."
+      "Large insoluble molecules must be broken into small soluble ones before they can be absorbed. Match the enzyme to its substrate and product.",
+      "Key ideas to use: ductless; secretions into ducts."
      ],
      "solution": "(i) A ductless gland [B1]\nThat secretes hormones directly into the blood [B1]\n(ii) They secrete enzymes into a duct (pancreatic duct), not the blood [B1]",
      "year": "June 2022",
@@ -4617,8 +4617,8 @@
      "marks": 3,
      "prompt": "Describe the histology of the pancreas. (3)",
      "hints": [
-      "Acini.",
-      "Islets."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: acini; islets."
      ],
      "solution": "Mostly exocrine acini — groups of cells secreting digestive enzymes into ducts [B1]\nIslets of Langerhans scattered between them [B1]\nIslets contain α cells (glucagon) and β cells (insulin) [B1]",
      "year": "June 2022",
@@ -4669,8 +4669,8 @@
      "marks": 2,
      "prompt": "Explain why hormones can have widespread effects while only affecting target cells. (2)",
      "hints": [
-      "Transported in blood.",
-      "Receptors."
+      "Hormones travel in the blood to target organs, so they act more slowly than nerves but last longer. Negative feedback brings a level back to normal.",
+      "Key ideas to use: transported in blood; receptors."
      ],
      "solution": "Hormones travel in the blood to all parts of the body [B1]\nOnly cells with complementary receptors respond [B1]",
      "year": "June 2022",
@@ -4695,8 +4695,8 @@
      "marks": 5,
      "prompt": "Describe how the hypothalamus, pituitary and adrenal glands work together in the response to long-term stress. (5)",
      "hints": [
-      "CRH, ACTH.",
-      "Cortisol."
+      "Hormones travel in the blood to target organs, so they act more slowly than nerves but last longer. Negative feedback brings a level back to normal.",
+      "Key ideas to use: CRH, ACTH; cortisol."
      ],
      "solution": "Hypothalamus releases CRH [B1]\nCRH stimulates the anterior pituitary to release ACTH [B1]\nACTH travels in the blood to the adrenal cortex [B1]\nAdrenal cortex releases cortisol [B1]\nCortisol raises blood glucose / suppresses inflammation; negative feedback on the hypothalamus [B1]",
      "year": "June 2022",
@@ -4708,8 +4708,8 @@
      "marks": 5,
      "prompt": "Describe the fight or flight response. (5)",
      "hints": [
-      "Sympathetic and adrenaline.",
-      "Effects."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: sympathetic and adrenaline; effects."
      ],
      "solution": "Hypothalamus activates the sympathetic nervous system [B1]\nAdrenal medulla releases adrenaline [B1]\nHeart rate and breathing rate increase [B1]\nBlood glucose rises (glycogenolysis); blood diverted to muscles [B1]\nPupils dilate; airways dilate [B1]",
      "year": "June 2022",
@@ -4740,8 +4740,8 @@
      "marks": 5,
      "prompt": "Describe the knee-jerk reflex and explain why it is useful. (5)",
      "hints": [
-      "Stretch receptors.",
-      "Spinal reflex."
+      "The pathway is stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response. A reflex is fast because it skips the thinking part of the brain.",
+      "Key ideas to use: stretch receptors; spinal reflex."
      ],
      "solution": "Tapping below the kneecap stretches the quadriceps [B1]\nStretch receptors send impulses along a sensory neurone to the spinal cord [B1]\nSynapses directly with a motor neurone (no relay) [B1]\nQuadriceps contracts, leg kicks forward [B1]\nHelps maintain posture and balance; used to test nervous function [B1]",
      "year": "June 2018",
@@ -4753,8 +4753,8 @@
      "marks": 5,
      "prompt": "Describe the functions of the cerebrum, cerebellum, medulla oblongata, hypothalamus and pituitary gland. (5)",
      "hints": [
-      "Five regions.",
-      "One function each."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: five regions; one function each."
      ],
      "solution": "Cerebrum — conscious thought, memory, voluntary actions [B1]\nCerebellum — coordination of movement and balance [B1]\nMedulla — automatic control of heart rate and breathing [B1]\nHypothalamus — temperature and water balance [B1]\nPituitary — secretes hormones controlling other glands [B1]",
      "year": "June 2018",
@@ -4792,8 +4792,8 @@
      "marks": 1,
      "prompt": "Explain why auxin causes shoots and roots to respond differently to gravity. (1)",
      "hints": [
-      "Concentration effects differ.",
-      "Inhibition in roots."
+      "Auxin moves to the shaded side of a shoot and makes those cells grow longer, so the shoot bends. In roots, more auxin slows growth instead.",
+      "Key ideas to use: concentration effects differ; inhibition in roots."
      ],
      "solution": "Auxin builds up on the lower side; it stimulates elongation in shoots (bend up) but inhibits elongation in roots (bend down) [B1]",
      "year": "June 2019",
@@ -5000,8 +5000,8 @@
      "marks": 3,
      "prompt": "(i) Explain why higher concentrations of auxin result in fewer side shoots. (1)\n(ii) Give two commercial uses of auxins. (2)",
      "hints": [
-      "Apical dominance.",
-      "Rooting powder, weedkillers."
+      "Auxin moves to the shaded side of a shoot and makes those cells grow longer, so the shoot bends. In roots, more auxin slows growth instead.",
+      "Key ideas to use: apical dominance; rooting powder, weedkillers."
      ],
      "solution": "(i) Auxin inhibits the growth of lateral buds (apical dominance) [B1]\n(ii) Two of: rooting powder for cuttings; selective weedkillers; seedless fruit (parthenocarpy); preventing fruit drop [B1 B1]",
      "year": "June 2019",
@@ -5026,8 +5026,8 @@
      "marks": 3,
      "prompt": "Explain how rooting powder helps cuttings grow into new plants. (3)",
      "hints": [
-      "Contains auxin.",
-      "Root formation."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: contains auxin; root formation."
      ],
      "solution": "Rooting powder contains auxin [B1]\nStimulates root growth at the cut end [B1]\nSo the cutting can absorb water and minerals and survive [B1]",
      "year": "June 2019",
@@ -5065,8 +5065,8 @@
      "marks": 5,
      "prompt": "Describe the events from an impulse arriving at the neuromuscular junction to the formation of actin–myosin cross-bridges. (5)",
      "hints": [
-      "ACh, depolarisation.",
-      "Calcium release."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: ACh, depolarisation; calcium release."
      ],
      "solution": "Acetylcholine released and binds to receptors on the sarcolemma [B1]\nSarcolemma depolarises; depolarisation spreads down T-tubules [B1]\nCa²⁺ released from the sarcoplasmic reticulum [B1]\nCa²⁺ binds troponin, which moves tropomyosin off the binding sites on actin [B1]\nMyosin heads bind to actin, forming cross-bridges [B1]",
      "year": "June 2022",
@@ -5091,8 +5091,8 @@
      "marks": 2,
      "prompt": "Explain why ATP is also needed for muscle relaxation. (2)",
      "hints": [
-      "Calcium.",
-      "Active transport."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: calcium; active transport."
      ],
      "solution": "ATP is used to actively transport Ca²⁺ back into the sarcoplasmic reticulum [B1]\nSo tropomyosin blocks binding sites again and the muscle relaxes [B1]",
      "year": "June 2022",
@@ -5104,8 +5104,8 @@
      "marks": 2,
      "prompt": "Explain the role of ATP hydrolysis in the power stroke of a myosin head. (2)",
      "hints": [
-      "Re-cocking.",
-      "Energy."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: Re-cocking; energy."
      ],
      "solution": "Hydrolysis of ATP releases energy that returns (re-cocks) the myosin head to its upright position [B1]\nSo it can bind further along the actin and pull again [B1]",
      "year": "June 2022",
@@ -5117,8 +5117,8 @@
      "marks": 4,
      "prompt": "Mustard seeds were placed on damp paper in Petri dishes containing different IAA concentrations, standing vertically in the dark.\n\n(i) Explain why the dishes were vertical and in the dark. (2)\n(ii) Explain the purpose of a dish with distilled water only. (2)",
      "hints": [
-      "Gravity and light.",
-      "Control."
+      "Auxin moves to the shaded side of a shoot and makes those cells grow longer, so the shoot bends. In roots, more auxin slows growth instead.",
+      "Key ideas to use: gravity and light; control."
      ],
      "solution": "(i) Vertical so roots and shoots grow in straight lines for measuring / gravity acts equally [B1]\nDark so phototropism doesn't affect growth / only IAA affects growth [B1]\n(ii) A control to show growth without IAA [B1]\nSo the effect of IAA can be compared / calculated [B1]",
      "year": "June 2023",
@@ -5130,8 +5130,8 @@
      "marks": 4,
      "prompt": "Explain why low concentrations of auxin stimulate root growth, while high concentrations inhibit it. (4)",
      "hints": [
-      "Sensitivity differs.",
-      "Roots vs shoots."
+      "Auxin moves to the shaded side of a shoot and makes those cells grow longer, so the shoot bends. In roots, more auxin slows growth instead.",
+      "Key ideas to use: sensitivity differs; roots vs shoots."
      ],
      "solution": "Roots are much more sensitive to auxin than shoots [B1]\nVery low concentrations stimulate cell elongation in roots [B1]\nHigher concentrations inhibit root elongation [B1]\nThe same high concentrations promote shoot elongation [B1]",
      "year": "June 2023",
@@ -5175,8 +5175,8 @@
      "marks": 5,
      "prompt": "Explain the difference between an absorption spectrum and an action spectrum, and what their similarity shows. (5)",
      "hints": [
-      "Absorbed vs used.",
-      "Peaks match."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: absorbed vs used; peaks match."
      ],
      "solution": "Absorption spectrum shows the wavelengths of light absorbed by a pigment [B1]\nAction spectrum shows the rate of photosynthesis at each wavelength [B1]\nBoth peak in blue and red light [B1]\nThe close match shows that absorbed light is used in photosynthesis [B1]\nGreen light is mostly reflected, so little photosynthesis at green wavelengths [B1]",
      "year": "June 2018",
@@ -5201,8 +5201,8 @@
      "marks": 2,
      "prompt": "Seedlings took up oxygen at light intensities below 1500 lux but released oxygen above it. Explain why. (2)",
      "hints": [
-      "Respiration vs photosynthesis.",
-      "Compensation point."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: respiration vs photosynthesis; compensation point."
      ],
      "solution": "Below 1500 lux, respiration rate is greater than photosynthesis, so net O₂ uptake [B1]\nAbove it, photosynthesis exceeds respiration, so net O₂ release — about 1500 lux is the compensation point [B1]",
      "year": "June 2018",
@@ -5214,8 +5214,8 @@
      "marks": 2,
      "prompt": "Explain why shade plants have a lower compensation point than sun plants. (2)",
      "hints": [
-      "Respiration rate.",
-      "Light capture."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: respiration rate; light capture."
      ],
      "solution": "Shade plants have lower respiration rates [B1]\nAnd more efficient light capture (more chlorophyll / larger leaves), so photosynthesis matches respiration at lower light [B1]",
      "year": "June 2018",
@@ -5227,8 +5227,8 @@
      "marks": 2,
      "prompt": "Explain why plants cannot grow if kept at their compensation point. (2)",
      "hints": [
-      "Net gain.",
-      "Biomass."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: net gain; biomass."
      ],
      "solution": "All glucose made is used in respiration [B1]\nNo net gain in carbohydrate / biomass for growth [B1]",
      "year": "June 2018",
@@ -5331,8 +5331,8 @@
      "marks": 3,
      "prompt": "Explain why measuring oxygen production underestimates the rate of photosynthesis. (3)",
      "hints": [
-      "Respiration uses oxygen.",
-      "Dissolving."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: respiration uses oxygen; dissolving."
      ],
      "solution": "The plant respires, using some oxygen [B1]\nSome oxygen dissolves in the water [B1]\nSo the measured rate is net, not gross photosynthesis [B1]",
      "year": "June 2019",
@@ -5357,8 +5357,8 @@
      "marks": 3,
      "prompt": "Describe cyclic photophosphorylation and explain how it differs from non-cyclic photophosphorylation. (3)",
      "hints": [
-      "Photosystem I only.",
-      "Products."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: photosystem I only; products."
      ],
      "solution": "Only photosystem I is involved; excited electrons return to PSI via the electron transport chain [B1]\nATP is made, but no reduced NADP and no oxygen [B1]\nNon-cyclic involves PSI and PSII, photolysis of water, producing ATP, reduced NADP and O₂ [B1]",
      "year": "June 2019",
@@ -5370,8 +5370,8 @@
      "marks": 3,
      "prompt": "Describe how ATP is made by chemiosmosis in chloroplasts. (3)",
      "hints": [
-      "Proton gradient.",
-      "ATP synthase."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: proton gradient; ATP synthase."
      ],
      "solution": "Energy from electrons passing along the ETC pumps H⁺ into the thylakoid space [B1]\nH⁺ also come from photolysis, creating a concentration gradient [B1]\nH⁺ diffuse back through ATP synthase into the stroma, producing ATP [B1]",
      "year": "June 2019",
@@ -5383,8 +5383,8 @@
      "marks": 4,
      "prompt": "Describe the location and function of each of these parts of a chloroplast: envelope, stroma, intergranal lamellae, starch grains. (4)",
      "hints": [
-      "Outer, inner fluid.",
-      "Connecting membranes."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: outer, inner fluid; connecting membranes."
      ],
      "solution": "Envelope — double outer membrane controlling what enters and leaves [B1]\nStroma — fluid site of the light-independent reactions [B1]\nIntergranal lamellae — thylakoid membranes linking grana [B1]\nStarch grains — store carbohydrate made in photosynthesis [B1]",
      "year": "June 2022",
@@ -5396,8 +5396,8 @@
      "marks": 4,
      "prompt": "Describe the structure of a photosystem. (4)",
      "hints": [
-      "Antenna complex.",
-      "Reaction centre."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: antenna complex; reaction centre."
      ],
      "solution": "Found in the thylakoid membranes [B1]\nLight-harvesting (antenna) complex of many pigment molecules [B1]\nAbsorb light and pass energy to the reaction centre [B1]\nReaction centre contains chlorophyll a, which releases excited electrons [B1]",
      "year": "June 2022",
@@ -5467,8 +5467,8 @@
      "marks": 4,
      "prompt": "(i) Name a tissue, other than skeletal muscle, that takes up glucose in response to insulin. (1)\n(ii) Explain why glucose is needed for muscle contraction. (3)",
      "hints": [
-      "Liver or fat.",
-      "ATP."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: liver or fat; ATP."
      ],
      "solution": "(i) Liver / adipose tissue [B1]\n(ii) Glucose is used in respiration to make ATP [B1]\nATP needed for myosin heads to detach from actin and re-cock [B1]\nATP needed to pump Ca²⁺ back into the sarcoplasmic reticulum [B1]",
      "year": "June 2018",
@@ -5480,8 +5480,8 @@
      "marks": 4,
      "prompt": "Explain how glycogen in muscle cells is used during exercise. (4)",
      "hints": [
-      "Glycogenolysis.",
-      "Glycolysis."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: glycogenolysis; glycolysis."
      ],
      "solution": "Glycogen is hydrolysed to glucose (glycogenolysis) [B1]\nStimulated by adrenaline [B1]\nGlucose used in glycolysis and respiration [B1]\nProducing ATP for contraction [B1]",
      "year": "June 2018",
@@ -5493,8 +5493,8 @@
      "marks": 4,
      "prompt": "Explain the role of creatine phosphate in muscles. (4)",
      "hints": [
-      "Quick ATP regeneration.",
-      "Short bursts."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: quick ATP regeneration; short bursts."
      ],
      "solution": "Creatine phosphate donates a phosphate group to ADP [B1]\nRegenerating ATP very quickly [B1]\nWithout needing oxygen [B1]\nSupplies ATP for short bursts of intense exercise (a few seconds); replenished during rest [B1]",
      "year": "June 2018",
@@ -5532,8 +5532,8 @@
      "marks": 3,
      "prompt": "Explain why lipids release more energy per gram than carbohydrates or proteins. (3)",
      "hints": [
-      "Hydrogen atoms.",
-      "NADH."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: hydrogen atoms; NADH."
      ],
      "solution": "Lipids contain more hydrogen atoms per gram [B1]\nMore reduced NAD / FAD formed [B1]\nSo more ATP made in oxidative phosphorylation [B1]",
      "year": "June 2018",
@@ -5558,8 +5558,8 @@
      "marks": 6,
      "prompt": "Some chemicals make the inner mitochondrial membrane permeable to H⁺. Explain the effect on ATP production and body temperature. (6)",
      "hints": [
-      "Gradient lost.",
-      "Energy as heat."
+      "Respiration releases energy from glucose in every living cell, all the time. Say what the energy is used for, or which stage makes the ATP.",
+      "Key ideas to use: gradient lost; energy as heat."
      ],
      "solution": "H⁺ leak back across the membrane without passing through ATP synthase [B1]\nProton gradient is reduced [B1]\nLess ATP is produced [B1]\nElectron transport continues, so oxygen is still used [B1]\nEnergy is released as heat, so body temperature rises [B1]\nCells respire more substrate to compensate — weight loss / fatigue [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2018",
@@ -5597,8 +5597,8 @@
      "marks": 6,
      "prompt": "Explain how a respirometer can be used to measure the rate of anaerobic respiration in yeast. (6)",
      "hints": [
-      "No soda lime.",
-      "CO₂ produced."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: no soda lime; CO₂ produced."
      ],
      "solution": "Use yeast in glucose solution with no oxygen (layer of oil / nitrogen gas) [B1]\nDon't use soda lime, so CO₂ produced increases the volume [B1]\nLiquid moves away from the yeast [B1]\nMeasure distance in a set time [B1]\nVolume = πr²l [B1]\nControl tube with boiled yeast; keep temperature constant [B1]",
      "year": "June 2018",
@@ -5610,8 +5610,8 @@
      "marks": 6,
      "prompt": "Give three sources of error when using a simple respirometer and how to reduce each. (6)",
      "hints": [
-      "Temperature, leaks, pressure.",
-      "Equilibration."
+      "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+      "Key ideas to use: temperature, leaks, pressure; equilibration."
      ],
      "solution": "Temperature changes affect gas volume [B1]\nUse a water bath / thermostatic control [B1]\nLeaks in the apparatus [B1]\nSeal joints with petroleum jelly / test with a known volume [B1]\nAtmospheric pressure changes [B1]\nUse a control tube / differential respirometer [B1]",
      "year": "June 2018",
@@ -5753,8 +5753,8 @@
      "marks": 6,
      "prompt": "Describe glycolysis and the link reaction. (6)",
      "hints": [
-      "Phosphorylation, splitting, oxidation.",
-      "Acetyl CoA."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: phosphorylation, splitting, oxidation; acetyl CoA."
      ],
      "solution": "Glucose phosphorylated by 2 ATP to hexose bisphosphate [B1]\nSplit into two triose phosphate (TP) molecules [B1]\nTP oxidised to pyruvate; NAD reduced; 4 ATP made (net 2) [B1]\nPyruvate enters the mitochondrial matrix by active transport [B1]\nLink reaction: pyruvate decarboxylated and dehydrogenated (reduced NAD formed) [B1]\nAcetyl group combines with coenzyme A to form acetyl CoA [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -5766,8 +5766,8 @@
      "marks": 6,
      "prompt": "Describe oxidative phosphorylation. (6)",
      "hints": [
-      "Electron transport chain.",
-      "Chemiosmosis."
+      "Respiration releases energy from glucose in every living cell, all the time. Say what the energy is used for, or which stage makes the ATP.",
+      "Key ideas to use: electron transport chain; chemiosmosis."
      ],
      "solution": "Reduced NAD and FAD release H atoms, which split into H⁺ and electrons [B1]\nElectrons pass along carriers in the inner mitochondrial membrane [B1]\nEnergy released pumps H⁺ into the intermembrane space [B1]\nH⁺ diffuse back through ATP synthase (chemiosmosis), making ATP [B1]\nOxygen is the final electron acceptor, forming water [B1]\nProduces most ATP in aerobic respiration [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -5779,8 +5779,8 @@
      "marks": 7,
      "prompt": "Oxygen consumption of a fish was measured using a chamber with water flowing through, with oxygen probes at the inlet and outlet linked to a computer.\n\n(i) Suggest two modifications to investigate the effect of temperature on respiration. (2)\n(ii) Give one advantage of using a computer to collect data. (1)\n(iii) Explain one reason, other than continuous monitoring, why a constant water flow is needed. (2)\n(iv) Suggest and explain one other precaution to ensure valid results. (2)",
      "hints": [
-      "Water bath.",
-      "Fish behaviour."
+      "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+      "Key ideas to use: water bath; fish behaviour."
      ],
      "solution": "(i) Place chamber in a thermostatically controlled water bath [B1]\nUse water at several different temperatures; allow time to acclimatise [B1]\n(ii) Readings at regular, frequent intervals with no human error / data stored automatically [B1]\n(iii) Keeps oxygen supplied / removes CO₂ and waste [B1]\nSo oxygen doesn't become limiting / fish isn't stressed [B1]\n(iv) Fish should be inactive / not fed beforehand / same fish mass [B1]\nBecause activity and digestion increase respiration rate [B1]",
      "year": "June 2022",
@@ -5792,8 +5792,8 @@
      "marks": 7,
      "prompt": "Describe how a simple respirometer can be used to measure the rate of oxygen uptake by germinating peas. (7)",
      "hints": [
-      "Soda lime.",
-      "Coloured liquid."
+      "Breathing in happens when the chest gets bigger, so the pressure inside falls. Ventilation rate = volume of each breath × breaths per minute.",
+      "Key ideas to use: soda lime; coloured liquid."
      ],
      "solution": "Place peas in a tube with soda lime (to absorb CO₂) [B1]\nConnect to a capillary tube containing coloured liquid [B1]\nSet up a control tube with glass beads of the same volume [B1]\nPlace in a water bath at constant temperature; allow to equilibrate [B1]\nOxygen uptake reduces the volume, so liquid moves towards the peas [B1]\nMeasure distance moved in a set time; volume = πr² × distance [B1]\nRepeat and calculate rate per gram of peas [B1]",
      "year": "June 2022",
@@ -5831,8 +5831,8 @@
      "marks": 6,
      "prompt": "Explain why the respiration rate of ectothermic fish increases with water temperature, and why it falls at very high temperatures. (6)",
      "hints": [
-      "Enzymes.",
-      "Oxygen solubility."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: enzymes; oxygen solubility."
      ],
      "solution": "Fish are ectotherms, so body temperature follows water temperature [B1]\nRespiratory enzymes have more kinetic energy [B1]\nMore enzyme–substrate complexes form [B1]\nRate roughly doubles per 10 °C (Q₁₀ ≈ 2) [B1]\nAt very high temperatures enzymes denature [B1]\nLess oxygen dissolves in warm water [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -5844,8 +5844,8 @@
      "marks": 6,
      "prompt": "The rate of respiration of yeast was 12 units at 15 °C, 26 units at 25 °C and 50 units at 35 °C.\n\nCalculate Q₁₀ between 15 and 25 °C, and between 25 and 35 °C, and explain the results. (6)",
      "hints": [
-      "Divide each pair.",
-      "Compare with 2."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: divide each pair; compare with 2."
      ],
      "solution": "26 ÷ 12 = 2.17 [M1 A1]\n50 ÷ 26 = 1.92 [M1 A1]\nBoth about 2 — rate roughly doubles per 10 °C, typical of enzyme-controlled reactions [B1]\nSlightly lower Q₁₀ at higher temperature as enzymes approach their optimum [B1]",
      "year": "June 2022",
@@ -5902,8 +5902,8 @@
      "marks": 1,
      "prompt": "Two homeoboxes of 180 bp differ in 3 base pairs. What is the minimum number of amino acids that could differ? (1)",
      "hints": [
-      "Silent mutations.",
-      "Degenerate code."
+      "A nucleotide is a phosphate, a sugar and a base. In DNA, A pairs with T and C with G, held by hydrogen bonds.",
+      "Key ideas to use: silent mutations; degenerate code."
      ],
      "solution": "0 [B1]",
      "year": "June 2019",
@@ -5941,8 +5941,8 @@
      "marks": 5,
      "prompt": "In sickle cell anaemia, a codon in the β-globin mRNA changes from GAG to GUG.\n\n(i) Using the genetic code (GAG = glutamic acid, GUG = valine), describe the effect on the protein. (1)\n(ii) Outline the role of RNA polymerase in making mRNA. (2)\n(iii) Give the anticodon of the tRNA that brings valine to the codon GUG. (1)\n(iv) What type of mutation causes this change? (1)",
      "hints": [
-      "Complementary bases.",
-      "Substitution."
+      "Follow the information: DNA is copied to mRNA in the nucleus, and ribosomes read mRNA three bases at a time while tRNA brings the matching amino acids.",
+      "Key ideas to use: complementary bases; substitution."
      ],
      "solution": "(i) Glutamic acid replaced by valine [B1]\n(ii) RNA polymerase binds to the promoter and moves along the template strand [B1]\nJoins free RNA nucleotides complementary to the template, forming phosphodiester bonds [B1]\n(iii) CAC [B1]\n(iv) Substitution (point) mutation [B1]",
      "year": "June 2022",
@@ -5967,8 +5967,8 @@
      "marks": 5,
      "prompt": "Describe the process of transcription. (5)",
      "hints": [
-      "Unwinding and template.",
-      "Pre-mRNA and splicing."
+      "Follow the information: DNA is copied to mRNA in the nucleus, and ribosomes read mRNA three bases at a time while tRNA brings the matching amino acids.",
+      "Key ideas to use: unwinding and template; pre-mRNA and splicing."
      ],
      "solution": "DNA helicase / RNA polymerase unwinds the gene, breaking hydrogen bonds [B1]\nOne strand acts as the template [B1]\nFree RNA nucleotides pair with complementary bases (U with A) [B1]\nRNA polymerase joins them, forming pre-mRNA [B1]\nIntrons removed by splicing; mRNA leaves the nucleus via a nuclear pore [B1]",
      "year": "June 2022",
@@ -5993,8 +5993,8 @@
      "marks": 6,
      "prompt": "Describe the different types of gene mutation and their possible effects on proteins. (6)",
      "hints": [
-      "Substitution, insertion, deletion.",
-      "Silent, missense, nonsense."
+      "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+      "Key ideas to use: substitution, insertion, deletion; silent, missense, nonsense."
      ],
      "solution": "Substitution: one base replaced by another [B1]\nMay be silent (same amino acid), missense (different amino acid) or nonsense (stop codon) [B1]\nInsertion or deletion of a base causes a frameshift [B1]\nAll following codons change, usually giving a non-functional protein [B1]\nInsertions / deletions of three bases add / remove one amino acid [B1]\nEffects range from beneficial to harmful to neutral [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -6006,8 +6006,8 @@
      "marks": 6,
      "prompt": "Describe how genes can be regulated at the transcriptional, post-transcriptional and post-translational levels. (6)",
      "hints": [
-      "Transcription factors, operons.",
-      "Splicing; cAMP."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: transcription factors, operons; splicing; cAMP."
      ],
      "solution": "Transcriptional: transcription factors bind promoters to switch genes on or off [B1]\ne.g. lac operon in E. coli — repressor and lactose [B1]\nPost-transcriptional: splicing of pre-mRNA to remove introns [B1]\nAlternative splicing produces different proteins [B1]\nPost-translational: proteins activated by modification, e.g. phosphorylation by kinases [B1]\ncAMP activates protein kinase A [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -6019,8 +6019,8 @@
      "marks": 6,
      "prompt": "(i) Name the type of gene that controls the body plan of multicellular organisms. (1)\n(ii) Describe apoptosis and explain its role in development. (5)",
      "hints": [
-      "Homeobox.",
-      "Programmed cell death."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: homeobox; programmed cell death."
      ],
      "solution": "(i) Homeobox (Hox) genes [B1]\n(ii) Apoptosis is programmed cell death [B1]\nEnzymes break down the cytoskeleton; the cell shrinks and DNA is broken down [B1]\nCell breaks into vesicles that are engulfed by phagocytes [B1]\nRemoves unwanted cells, e.g. tissue between fingers, excess neurones [B1]\nControlled by genes / signals; balances mitosis [B1]",
      "year": "June 2022",
@@ -6032,8 +6032,8 @@
      "marks": 6,
      "prompt": "Explain how Hox genes control body plan development. (6)",
      "hints": [
-      "Homeobox sequence.",
-      "Transcription factors."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: homeobox sequence; transcription factors."
      ],
      "solution": "Hox genes contain a homeobox — a 180 bp sequence [B1]\nCode for a homeodomain protein (60 amino acids) [B1]\nWhich acts as a transcription factor, binding DNA [B1]\nSwitching on / off genes that control development of body segments [B1]\nHox genes are arranged in the order of the body parts they control [B1]\nHighly conserved across animals [B1]",
      "year": "June 2022",
@@ -6103,8 +6103,8 @@
      "marks": 1,
      "prompt": "Wingspan of albatrosses varies from 2.5 m to 3.5 m. Is this intraspecific or interspecific variation, and is it caused by genes, the environment or both? (1)",
      "hints": [
-      "One species.",
-      "Continuous variation."
+      "Differences come from genes, the environment, or both. Ask which could have caused this one, and what evidence would separate them.",
+      "Key ideas to use: one species; continuous variation."
      ],
      "solution": "Intraspecific; caused by both genes and environment [B1]",
      "year": "June 2019",
@@ -6142,8 +6142,8 @@
      "marks": 1,
      "prompt": "In a school, 12 % of students cannot roll their tongues (recessive). Use the Hardy-Weinberg equation to calculate the percentage who are heterozygous. (1)",
      "hints": [
-      "q² = 0.12.",
-      "2pq."
+      "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+      "Key ideas to use: q² = 0.12; 2pq."
      ],
      "solution": "q = 0.346, p = 0.654; 2pq = 0.453 = 45 % [B1]",
      "year": "June 2019",
@@ -6181,8 +6181,8 @@
      "marks": 2,
      "prompt": "The gametes of a frog contain 10 chromosomes. Calculate the number of genetically different gametes that can be produced by independent assortment alone. (2)",
      "hints": [
-      "n = 10.",
-      "2ⁿ."
+      "Meiosis has two divisions and makes four genetically different cells, each with half the chromosomes. Fertilisation then restores the full number.",
+      "Key ideas to use: n = 10; 2ⁿ."
      ],
      "solution": "2¹⁰ [M1]\n= 1024 [A1]",
      "year": "June 2023",
@@ -6194,8 +6194,8 @@
      "marks": 2,
      "prompt": "Humans have 23 pairs of chromosomes. Calculate the number of possible combinations of chromosomes in gametes from independent assortment, in standard form. (2)",
      "hints": [
-      "2²³.",
-      "Over 8 million."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 2²³; over 8 million."
      ],
      "solution": "2²³ [M1]\n= 8.4 × 10⁶ [A1]",
      "year": "June 2023",
@@ -6226,8 +6226,8 @@
      "marks": 1,
      "prompt": "Give one valid concern about growing genetically modified herbicide-resistant crops. (1)",
      "hints": [
-      "Superweeds.",
-      "Cross-pollination."
+      "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+      "Key ideas to use: superweeds; cross-pollination."
      ],
      "solution": "Herbicide-resistance genes may spread to wild relatives, producing superweeds / reduced biodiversity [B1]",
      "year": "June 2019",
@@ -6239,8 +6239,8 @@
      "marks": 1,
      "prompt": "Give one benefit of genetically modified pest-resistant crops. (1)",
      "hints": [
-      "Insecticides.",
-      "Yield."
+      "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+      "Key ideas to use: insecticides; yield."
      ],
      "solution": "Higher yields / less insecticide sprayed [B1]",
      "year": "June 2019",
@@ -6278,8 +6278,8 @@
      "marks": 5,
      "prompt": "Explain why each of these is added in DNA extraction: salt, a water bath at 60 °C, then ice. Also explain why pineapple juice is a poor source of protease. (5)",
      "hints": [
-      "Salt clumps DNA.",
-      "Heat denatures DNases."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: salt clumps DNA; heat denatures DNases."
      ],
      "solution": "Salt causes DNA to clump / neutralises its charge [B1]\n60 °C denatures DNase enzymes that would break down DNA [B1]\nIce stops further denaturation / slows enzyme activity [B1]\nPineapple juice also contains other substances / enzymes / variable protease activity [B1]\nSo the DNA would be impure [B1]",
      "year": "June 2019",
@@ -6304,8 +6304,8 @@
      "marks": 3,
      "prompt": "Give three differences between somatic and germ line gene therapy. (3)",
      "hints": [
-      "Which cells?",
-      "Inherited or not?"
+      "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+      "Key ideas to use: which cells?; inherited or not?."
      ],
      "solution": "Somatic targets body cells; germ line targets gametes / embryos [B1]\nSomatic changes aren't inherited; germ line changes are passed to offspring [B1]\nSomatic effects are temporary and need repeating; germ line is permanent [B1]",
      "year": "June 2019",
@@ -6317,8 +6317,8 @@
      "marks": 3,
      "prompt": "Describe how gene therapy could be used to treat cystic fibrosis. (3)",
      "hints": [
-      "Vectors.",
-      "Lung cells."
+      "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+      "Key ideas to use: vectors; lung cells."
      ],
      "solution": "Normal CFTR allele inserted into a vector (liposome / modified virus) [B1]\nDelivered to airway epithelial cells, e.g. by inhaler / nasal spray [B1]\nCells express the normal allele, making functional CFTR protein [B1]",
      "year": "June 2019",
@@ -6330,8 +6330,8 @@
      "marks": 3,
      "prompt": "Give three problems with gene therapy. (3)",
      "hints": [
-      "Delivery.",
-      "Immune response."
+      "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+      "Key ideas to use: delivery; immune response."
      ],
      "solution": "Difficult to get the gene into enough target cells [B1]\nViral vectors may cause immune responses / infections [B1]\nEffects are short-lived and need repeating [B1]\nInserted gene may disrupt other genes, e.g. causing cancer [B1]\nAny 3 — max 3 marks.",
      "year": "June 2019",
@@ -6356,8 +6356,8 @@
      "marks": 3,
      "prompt": "Explain how CRISPR-Cas9 could be used to correct a faulty allele. (3)",
      "hints": [
-      "Guide RNA.",
-      "Cut and repair."
+      "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+      "Key ideas to use: guide RNA; cut and repair."
      ],
      "solution": "Guide RNA complementary to the target sequence directs Cas9 to the faulty allele [B1]\nCas9 cuts both DNA strands at that point [B1]\nA template of the correct sequence is used by the cell to repair the cut [B1]",
      "year": "June 2019",
@@ -6395,8 +6395,8 @@
      "marks": 1,
      "prompt": "Explain why restriction enzymes cut DNA only at particular sites. (1)",
      "hints": [
-      "Recognition sequence.",
-      "Active site."
+      "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+      "Key ideas to use: recognition sequence; active site."
      ],
      "solution": "Their active site is complementary to a specific base sequence (recognition site) [B1]",
      "year": "June 2022",
@@ -6466,8 +6466,8 @@
      "marks": 4,
      "prompt": "In frog cloning, the nucleus of an egg cell is destroyed and replaced with the nucleus of a tadpole intestine cell.\n\n(i) Describe how the egg nucleus can be removed. (2)\n(ii) Give one difference between this and the method used to clone Dolly the sheep. (1)\n(iii) Suggest why the cloned frog is not a complete clone of the donor tadpole. (1)",
      "hints": [
-      "UV or micropipette.",
-      "Mitochondrial DNA."
+      "Clones have identical genes because they come from one parent's body cells. Say where the genetic information comes from at each step.",
+      "Key ideas to use: UV or micropipette; mitochondrial DNA."
      ],
      "solution": "(i) Egg nucleus destroyed by UV light / removed with a micropipette (enucleation) [B1]\nUnder a microscope [B1]\n(ii) Dolly: whole adult body cell fused with the enucleated egg using an electric current; embryo implanted in a surrogate [B1]\n(iii) Mitochondrial DNA comes from the egg, not the tadpole [B1]",
      "year": "June 2019",
@@ -6492,8 +6492,8 @@
      "marks": 4,
      "prompt": "Describe how somatic cell nuclear transfer is carried out. (4)",
      "hints": [
-      "Body cell nucleus.",
-      "Electric shock."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: body cell nucleus; electric shock."
      ],
      "solution": "Nucleus removed from an egg cell [B1]\nBody (somatic) cell from the animal to be cloned is fused with the empty egg using an electric current [B1]\nStimulated to divide; embryo develops [B1]\nImplanted into a surrogate mother [B1]",
      "year": "June 2019",
@@ -6518,8 +6518,8 @@
      "marks": 5,
      "prompt": "Suggest why cloned animals made from adult cells might age faster. (5)",
      "hints": [
-      "Telomeres shorten.",
-      "Mutations accumulate."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: telomeres shorten; mutations accumulate."
      ],
      "solution": "Telomeres shorten each time a cell divides [B1]\nAdult donor cells have already divided many times [B1]\nSo clones start life with shorter telomeres [B1]\nCells reach their division limit sooner [B1]\nAdult cells may also carry accumulated mutations [B1]",
      "year": "June 2019",
@@ -6583,8 +6583,8 @@
      "marks": 4,
      "prompt": "Describe micropropagation (tissue culture) of plants. (4)",
      "hints": [
-      "Explants.",
-      "Sterile."
+      "Clones have identical genes because they come from one parent's body cells. Say where the genetic information comes from at each step.",
+      "Key ideas to use: explants; sterile."
      ],
      "solution": "Small pieces (explants) taken from meristem tissue [B1]\nSterilised and placed on a nutrient medium with plant hormones [B1]\nUnder aseptic conditions, cells divide to form a callus [B1]\nCallus divided; transferred to media with different hormone ratios to grow shoots and roots [B1]",
      "year": "June 2019",
@@ -6596,8 +6596,8 @@
      "marks": 4,
      "prompt": "Describe two ways in which plants clone themselves naturally. (4)",
      "hints": [
-      "Runners, bulbs.",
-      "Tubers, suckers."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: runners, bulbs; tubers, suckers."
      ],
      "solution": "Runners (strawberries) — horizontal stems that root to form new plants [B1]\nBulbs / tubers / rhizomes store food and grow new plants [B1]\nSuckers from roots (elm) [B1]\nAll produce genetically identical offspring by mitosis [B1]",
      "year": "June 2019",
@@ -6609,8 +6609,8 @@
      "marks": 3,
      "prompt": "Give three advantages of vegetative propagation in agriculture. (3)",
      "hints": [
-      "Identical.",
-      "Speed."
+      "Sterilising stops unwanted microbes growing. When you calculate colony or zone area, use πr² with half the diameter.",
+      "Key ideas to use: identical; speed."
      ],
      "solution": "Offspring are genetically identical, so desirable traits are kept [B1]\nFaster than growing from seed / plants mature quickly [B1]\nCan propagate plants that are sterile or don't produce seeds easily [B1]",
      "year": "June 2019",
@@ -6648,8 +6648,8 @@
      "marks": 3,
      "prompt": "(i) Explain why bacteria must be cultured using aseptic technique. (1)\n(ii) Give two aseptic precautions when preparing a culture. (2)",
      "hints": [
-      "Contamination and safety.",
-      "Flame, sterilising."
+      "Sterilising stops unwanted microbes growing. When you calculate colony or zone area, use πr² with half the diameter.",
+      "Key ideas to use: contamination and safety; flame, sterilising."
      ],
      "solution": "(i) To prevent contamination by unwanted microorganisms, and to stop cultured bacteria escaping [B1]\n(ii) Two of: sterilise the inoculating loop in a Bunsen flame; work near a Bunsen; flame the neck of bottles; sterilise media by autoclaving; disinfect surfaces; lift lids only slightly [B1 B1]",
      "year": "June 2022",
@@ -6661,8 +6661,8 @@
      "marks": 3,
      "prompt": "Explain why agar plates are incubated at 25 °C rather than 37 °C in school laboratories, and why lids are taped but not sealed. (3)",
      "hints": [
-      "Human pathogens.",
-      "Anaerobic bacteria."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: human pathogens; anaerobic bacteria."
      ],
      "solution": "37 °C would favour the growth of human pathogens [B1]\nTaping stops the lid being removed accidentally [B1]\nNot sealed so oxygen can enter, preventing growth of anaerobic pathogens [B1]",
      "year": "June 2022",
@@ -6674,8 +6674,8 @@
      "marks": 3,
      "prompt": "Describe how to prepare a streak plate to obtain single colonies. (3)",
      "hints": [
-      "Inoculating loop.",
-      "Spread in sections."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: inoculating loop; spread in sections."
      ],
      "solution": "Flame loop, cool, dip into culture [B1]\nStreak across one section of the agar, then flame loop and streak from the end of the first streak into a new section [B1]\nRepeat; incubate — single colonies appear in the last section [B1]",
      "year": "June 2022",
@@ -6726,8 +6726,8 @@
      "marks": 9,
      "prompt": "The viable population of a culture fell from 2.4 × 10⁹ at 40 h to 6.0 × 10⁸ at 48 h.\n\n(i) Explain why a logarithmic scale is used for bacterial populations. (2)\n(ii) Calculate the percentage decrease to 3 significant figures. (3)\n(iii) Explain the decrease. (4)",
      "hints": [
-      "Range of numbers.",
-      "Death phase."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: range of numbers; death phase."
      ],
      "solution": "(i) Numbers increase over several orders of magnitude [B1]\nA log scale fits all values / shows exponential growth as a straight line [B1]\n(ii) Change = 1.8 × 10⁹ [M1]\n1.8 × 10⁹ ÷ 2.4 × 10⁹ × 100 [M1]\n= 75.0 % [A1]\n(iii) Death phase — death rate exceeds reproduction rate [B1]\nNutrients used up [B1]\nToxic waste products build up / pH falls [B1]\nOxygen becomes limiting in a closed culture [B1]",
      "year": "June 2022",
@@ -6752,8 +6752,8 @@
      "marks": 9,
      "prompt": "Compare batch and continuous culture in industrial fermentation. (9)",
      "hints": [
-      "Closed vs open.",
-      "Products."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: closed vs open; products."
      ],
      "solution": "Batch: microorganisms grown in a closed vessel for a set time [B1]\nNutrients added at the start; product removed at the end [B1]\nPasses through all growth phases [B1]\nUsed for secondary metabolites, e.g. penicillin, made in the stationary phase [B1]\nContinuous: nutrients added and products removed continuously [B1]\nCulture kept in the log phase [B1]\nUsed for primary metabolites, e.g. insulin, mycoprotein [B1]\nContinuous is more productive but harder to control / more risk of contamination [B1]\nBatch is easier to manage; if contaminated, only one batch is lost [B1]",
      "year": "June 2022",
@@ -6765,8 +6765,8 @@
      "marks": 6,
      "prompt": "(i) Give two advantages of using microorganisms to produce food. (2)\n(ii) Explain how lactic acid made by bacteria extends the shelf life of yoghurt. (2)\n(iii) Name the product of casein breakdown and the type of reaction. (2)",
      "hints": [
-      "Fast growth.",
-      "Low pH."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: fast growth; low pH."
      ],
      "solution": "(i) Two of: fast growth; cheap substrates / waste; high protein; no welfare issues; independent of climate [B1 B1]\n(ii) Lactic acid lowers pH [B1]\nInhibits / denatures enzymes of spoilage microorganisms [B1]\n(iii) Amino acids / peptides [B1]\nHydrolysis [B1]",
      "year": "June 2022",
@@ -6778,8 +6778,8 @@
      "marks": 6,
      "prompt": "Describe the roles of microorganisms in making bread, cheese and yoghurt. (6)",
      "hints": [
-      "Yeast, bacteria.",
-      "Gases and acids."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: yeast, bacteria; gases and acids."
      ],
      "solution": "Bread: yeast respires sugars, producing CO₂ [B1]\nCO₂ makes dough rise; ethanol evaporates when baked [B1]\nYoghurt: bacteria ferment lactose to lactic acid [B1]\nLow pH makes milk proteins coagulate / thicken [B1]\nCheese: bacteria make lactic acid; rennet coagulates milk into curds [B1]\nFungi / bacteria ripen cheese, adding flavour [B1]",
      "year": "June 2022",
@@ -6791,8 +6791,8 @@
      "marks": 6,
      "prompt": "Discuss the advantages and disadvantages of using microorganisms to produce single-cell protein (e.g. mycoprotein). (6)",
      "hints": [
-      "Growth, land, waste.",
-      "Taste, purification."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: growth, land, waste; taste, purification."
      ],
      "solution": "Advantage: grow rapidly, high protein yield [B1]\nAdvantage: little land; can use waste substrates [B1]\nAdvantage: low fat; no animal welfare issues [B1]\nDisadvantage: may contaminate with toxins / need to be purified [B1]\nDisadvantage: people may dislike the idea / texture / taste [B1]\nDisadvantage: high nucleic acid content must be reduced; sterile conditions needed [B1]",
      "year": "June 2022",
@@ -6817,8 +6817,8 @@
      "marks": 5,
      "prompt": "Explain how conditions are controlled in an industrial fermenter. (5)",
      "hints": [
-      "Temperature, pH, oxygen.",
-      "Mixing, sterility."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: temperature, pH, oxygen; mixing, sterility."
      ],
      "solution": "Temperature controlled by a water jacket [B1]\npH monitored with probes and adjusted with acid / alkali [B1]\nOxygen supplied by sterile air for aerobic respiration [B1]\nPaddles / stirring mix nutrients and microorganisms evenly [B1]\nSteam sterilisation prevents contamination [B1]",
      "year": "June 2022",
@@ -6830,8 +6830,8 @@
      "marks": 5,
      "prompt": "Explain why penicillin is produced by batch fermentation. (5)",
      "hints": [
-      "Secondary metabolite.",
-      "Stationary phase."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: secondary metabolite; stationary phase."
      ],
      "solution": "Penicillin is a secondary metabolite [B1]\nMade mainly during the stationary phase, not during rapid growth [B1]\nBatch culture allows the culture to reach the stationary phase [B1]\nProduct separated at the end [B1]\nIf contaminated, only one batch is lost [B1]",
      "year": "June 2022",
@@ -6856,8 +6856,8 @@
      "marks": 6,
      "prompt": "Describe therapeutic cloning and discuss its benefits and drawbacks. (6)",
      "hints": [
-      "Patient's own nucleus.",
-      "Embryonic stem cells."
+      "Stem cells are unspecialised: they can divide and turn into other types of cell. Think about where they come from, and the benefits, risks and ethical issues.",
+      "Key ideas to use: patient's own nucleus; embryonic stem cells."
      ],
      "solution": "Nucleus from a patient's body cell inserted into an enucleated egg [B1]\nStimulated to develop into an early embryo [B1]\nEmbryonic stem cells harvested and differentiated into required tissue [B1]\nBenefit: tissue is genetically matched, so no rejection [B1]\nDrawback: embryos destroyed — ethical objection [B1]\nDrawback: low efficiency, expensive, risk of tumours [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2023",
@@ -6869,8 +6869,8 @@
      "marks": 6,
      "prompt": "Evaluate the use of micropropagation to produce banana plants commercially. (6)",
      "hints": [
-      "Bananas are sterile.",
-      "Disease and diversity."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: bananas are sterile; disease and diversity."
      ],
      "solution": "Commercial bananas are seedless, so must be propagated asexually [B1]\nMicropropagation produces large numbers of identical plants quickly [B1]\nDisease-free plants produced from meristem tissue [B1]\nPlants have uniform characteristics — good for harvesting / marketing [B1]\nBut all plants genetically identical — a single disease (e.g. Panama disease) could destroy the crop [B1]\nExpensive, requires sterile labs and skilled workers [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2023",
@@ -6966,8 +6966,8 @@
      "marks": 1,
      "prompt": "Name the bacteria that convert nitrite ions into nitrate ions. (1)",
      "hints": [
-      "Nitrification step 2.",
-      "N..."
+      "Moving a substance from low to high concentration needs energy from respiration and carrier proteins. That is why cells that do this have many mitochondria.",
+      "Key ideas to use: nitrification step 2; N."
      ],
      "solution": "Nitrobacter [B1]",
      "year": "June 2022",
@@ -7031,8 +7031,8 @@
      "marks": 3,
      "prompt": "Explain how you would decide how many quadrats to use in a survey. (3)",
      "hints": [
-      "Running mean.",
-      "Levels off."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: running mean; levels off."
      ],
      "solution": "Calculate a running mean as more quadrats are added [B1]\nPlot running mean against number of quadrats [B1]\nEnough quadrats when the running mean stops changing significantly [B1]",
      "year": "June 2022",
@@ -7044,8 +7044,8 @@
      "marks": 2,
      "prompt": "(i) Give one advantage of the ACFOR scale for a moorland survey. (1)\n(ii) Give one limitation of ACFOR compared with quadrat counts. (1)",
      "hints": [
-      "Quick.",
-      "Subjective."
+      "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+      "Key ideas to use: quick; subjective."
      ],
      "solution": "(i) Quick / covers a large area / no special equipment [B1]\n(ii) Subjective / qualitative, so less accurate and hard to compare between observers [B1]",
      "year": "June 2022",
@@ -7057,8 +7057,8 @@
      "marks": 2,
      "prompt": "Give two methods for sampling invertebrates and the type of animal each collects. (2)",
      "hints": [
-      "Traps and nets.",
-      "Ground, air, trees."
+      "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+      "Key ideas to use: traps and nets; ground, air, trees."
      ],
      "solution": "Pitfall traps — ground-dwelling invertebrates; sweep nets — insects in long grass [B1]\nPooter — small insects; tree beating — invertebrates in trees; kick sampling — freshwater invertebrates [B1]",
      "year": "June 2022",
@@ -7070,8 +7070,8 @@
      "marks": 2,
      "prompt": "Explain why percentage cover is used rather than counting individuals for some plants. (2)",
      "hints": [
-      "Grasses, mosses.",
-      "Speed."
+      "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+      "Key ideas to use: grasses, mosses; speed."
      ],
      "solution": "Individual plants (grasses, mosses) are hard to distinguish [B1]\nPercentage cover is quicker [B1]",
      "year": "June 2022",
@@ -7083,8 +7083,8 @@
      "marks": 7,
      "prompt": "Wolves were reintroduced to a national park in 1993. The deer population fell from 18 000 to 6 000 by 2005 and then stayed fairly stable. Wolf numbers rose from 21 in 1995 to 170 in 2003, then fell to about 100.\n\n(i) Describe the changes in the deer population. (3)\n(ii) Calculate the percentage increase in wolves between 1995 and 2003. (2)\n(iii) Suggest a reason for the fall in wolves after 2003, given no disease or climate change. (2)",
      "hints": [
-      "Use figures.",
-      "Food supply."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: use figures; food supply."
      ],
      "solution": "(i) Deer fell sharply after wolves were reintroduced [B1]\nFrom 18 000 to 6 000 — a 67 % decrease [B1]\nThen levelled off / fluctuated around 6 000 [B1]\n(ii) (170 − 21) ÷ 21 × 100 [M1]\n= 710 % [A1]\n(iii) Fewer deer meant less food for wolves [B1]\nSo increased intraspecific competition / fewer pups survived / wolves killed each other in territory disputes [B1]",
      "year": "June 2023",
@@ -7096,8 +7096,8 @@
      "marks": 7,
      "prompt": "Explain the typical cycles seen in predator and prey populations. (7)",
      "hints": [
-      "Lag.",
-      "Food availability."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lag; food availability."
      ],
      "solution": "Prey population increases when food is plentiful [B1]\nMore food for predators, so predator numbers increase [B1]\nMore prey eaten, so prey numbers fall [B1]\nLess food for predators, so predator numbers fall [B1]\nFewer predators, so prey numbers recover [B1]\nPredator peaks lag behind prey peaks [B1]\nOther factors (disease, food for prey, weather) also affect the cycles [B1]",
      "year": "June 2023",
@@ -7109,8 +7109,8 @@
      "marks": 7,
      "prompt": "Describe and explain the shape of a sigmoid population growth curve. (7)",
      "hints": [
-      "Lag, log, stationary.",
-      "Carrying capacity."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lag, log, stationary; carrying capacity."
      ],
      "solution": "Lag phase: slow growth as few individuals breed / acclimatise [B1]\nLog phase: rapid exponential growth [B1]\nPlenty of resources, few limiting factors [B1]\nStationary phase: population levels off at the carrying capacity [B1]\nLimiting factors (food, space, predation, disease) [B1]\nBirth rate equals death rate [B1]\nPopulation fluctuates around the carrying capacity [B1]",
      "year": "June 2023",
@@ -7200,8 +7200,8 @@
      "marks": 2,
      "prompt": "Explain why plants grow poorly in waterlogged, low-oxygen soil. (2)",
      "hints": [
-      "Denitrification.",
-      "Nitrification needs oxygen."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: denitrification; nitrification needs oxygen."
      ],
      "solution": "Denitrifying bacteria (anaerobic) convert nitrates to N₂, so nitrates are lost [B1]\nNitrifying bacteria (aerobic) can't make nitrate; roots respire less, so less active uptake [B1]",
      "year": "June 2023",
@@ -7213,8 +7213,8 @@
      "marks": 2,
      "prompt": "Explain why farmers add nitrate fertilisers to fields. (2)",
      "hints": [
-      "Crops removed.",
-      "Proteins."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: crops removed; proteins."
      ],
      "solution": "Crops are harvested, so nitrogen is not returned to the soil by decomposition [B1]\nPlants need nitrates to make amino acids / proteins / nucleic acids for growth [B1]",
      "year": "June 2023",
@@ -7226,8 +7226,8 @@
      "marks": 2,
      "prompt": "Explain how fertiliser runoff can cause fish to die in rivers. (2)",
      "hints": [
-      "Algal bloom.",
-      "Bacterial decomposition."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: algal bloom; bacterial decomposition."
      ],
      "solution": "Nitrates cause algal growth that blocks light; plants die [B1]\nDecomposers respire aerobically, using oxygen, so fish suffocate [B1]",
      "year": "June 2023",
@@ -7245,8 +7245,8 @@
      "marks": 2,
      "prompt": "Explain one way in which tourism can increase biodiversity in an area. (2)",
      "hints": [
-      "Money.",
-      "Conservation."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: money; conservation."
      ],
      "solution": "Tourists' money funds conservation / habitat management [B1]\nGives local people an incentive to protect habitats and species [B1]",
      "year": "June 2019",
@@ -7258,8 +7258,8 @@
      "marks": 2,
      "prompt": "Explain one way in which tourism can reduce biodiversity. (2)",
      "hints": [
-      "Trampling.",
-      "Disturbance."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: trampling; disturbance."
      ],
      "solution": "Trampling damages vegetation / erodes soil [B1]\nDisturbs breeding animals / litter / pollution from vehicles [B1]",
      "year": "June 2019",
@@ -7284,8 +7284,8 @@
      "marks": 3,
      "prompt": "(i) A map shows 24 of 160 squares are woodland. Estimate the percentage of land that is woodland. (1)\n(ii) Explain how timber can be produced sustainably even when clear felling is used. (2)",
      "hints": [
-      "24 ÷ 160.",
-      "Small areas, replanting."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 24 ÷ 160; small areas, replanting."
      ],
      "solution": "(i) 15 % [B1]\n(ii) Fell only small areas at a time / in rotation [B1]\nReplant with native trees so the forest regrows; leave wildlife corridors [B1]",
      "year": "June 2019",
@@ -7310,8 +7310,8 @@
      "marks": 3,
      "prompt": "Describe three methods used to make fishing more sustainable. (3)",
      "hints": [
-      "Quotas.",
-      "Net size."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: quotas; net size."
      ],
      "solution": "Fishing quotas limit the number caught [B1]\nMinimum mesh sizes let young fish escape and breed [B1]\nClosed seasons / no-take zones / fish farming [B1]",
      "year": "June 2019",
@@ -7336,8 +7336,8 @@
      "marks": 6,
      "prompt": "Explain the difference between conservation and preservation, and why conservation sometimes involves active management. (6)",
      "hints": [
-      "Use vs untouched.",
-      "Succession."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: use vs untouched; succession."
      ],
      "solution": "Preservation protects areas from human interference / leaves them untouched [B1]\nConservation allows sustainable use while maintaining biodiversity [B1]\nConservation often involves managing succession (e.g. grazing, coppicing, mowing) [B1]\nTo maintain habitats that would otherwise change to woodland [B1]\nReasons: economic (ecotourism, resources), ethical, aesthetic [B1]\ne.g. Lake District / Masai Mara management [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -7349,8 +7349,8 @@
      "marks": 6,
      "prompt": "Discuss how human activities in an environmentally sensitive area such as the Galápagos Islands have been controlled. (6)",
      "hints": [
-      "Invasive species.",
-      "Tourism and fishing."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: invasive species; tourism and fishing."
      ],
      "solution": "Introduced species (goats, rats) eradicated / controlled [B1]\nStrict quarantine on visitors and imports [B1]\nTourist numbers and routes limited; guides required [B1]\nMarine reserve with fishing restrictions [B1]\nCaptive breeding of tortoises and reintroduction [B1]\nPopulation growth / pressures from residents remain a challenge [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -7362,8 +7362,8 @@
      "marks": 2,
      "prompt": "A wildebeest population fell from 120 000 in 1975 to 30 000 in 2007.\n\nCalculate the mean rate of change in animals per year. (2)",
      "hints": [
-      "Change ÷ years.",
-      "32 years."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: change ÷ years; 32 years."
      ],
      "solution": "−90 000 ÷ 32 [M1]\n= −2810 animals per year [A1]",
      "year": "June 2022",
@@ -7375,8 +7375,8 @@
      "marks": 2,
      "prompt": "A cattle population rose from 40 000 in 1980 to 98 000 in 2010. Calculate the mean annual rate of increase. (2)",
      "hints": [
-      "Change ÷ time.",
-      "30 years."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: change ÷ time; 30 years."
      ],
      "solution": "58 000 ÷ 30 [M1]\n= 1930 per year [A1]",
      "year": "June 2022",
@@ -7401,8 +7401,8 @@
      "marks": 6,
      "prompt": "In an East African grassland from 1975 to 2007, the human population rose. Wildebeest, gazelle and zebra populations fell, while cattle, sheep and goat numbers rose.\n\nEvaluate the claim that the rising human population is harming biodiversity. (6)",
      "hints": [
-      "Support with data.",
-      "Other explanations."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: support with data; other explanations."
      ],
      "solution": "Wild herbivore populations fell as human population rose — supports the claim [B1]\nLivestock numbers rose — competition for grazing with wild species [B1]\nLand converted to farmland / settlements — habitat loss [B1]\nHunting / poaching may reduce numbers [B1]\nBut correlation does not show causation — drought / disease could also cause declines [B1]\nOnly a few species considered; biodiversity index not measured; estimates may be inaccurate [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -7427,8 +7427,8 @@
      "marks": 6,
      "prompt": "Discuss how the Maasai Mara can be managed to balance the needs of local people with conservation. (6)",
      "hints": [
-      "Grazing.",
-      "Tourism and income."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: grazing; tourism and income."
      ],
      "solution": "Conservancies where local people lease land for wildlife, earning income [B1]\nControlled grazing of cattle, so wildlife isn't outcompeted [B1]\nEcotourism provides jobs [B1]\nAnti-poaching patrols / protected areas [B1]\nWildlife corridors for migration [B1]\nEducation; compensation for crop damage [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -7479,8 +7479,8 @@
      "marks": 3,
      "prompt": "(i) Explain why reintroducing beavers to Britain is an example of conservation. (2)\n(ii) Suggest one situation where habitat preservation, rather than conservation, would be needed. (1)",
      "hints": [
-      "Active management.",
-      "Untouched habitats."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: active management; untouched habitats."
      ],
      "solution": "(i) Active management / human intervention to maintain biodiversity [B1]\nRestores a native species / improves wetland habitats for other species [B1]\n(ii) An area of untouched habitat with rare / endemic species, e.g. ancient woodland, Antarctica, coral reef [B1]",
      "year": "June 2023",
@@ -7505,8 +7505,8 @@
      "marks": 3,
      "prompt": "Explain how beavers increase biodiversity. (3)",
      "hints": [
-      "Dams.",
-      "Wetlands."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: dams; wetlands."
      ],
      "solution": "Dams create ponds and wetlands [B1]\nNew habitats for fish, amphibians, insects, birds [B1]\nCoppicing of trees lets light in; dead wood provides habitats [B1]",
      "year": "June 2023",
