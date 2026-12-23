@@ -210,6 +210,32 @@
         "subtopic": "Boolean logic",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 1 – Principles of Computer Science – Topic 1: Computational thinking family 05",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-trace",
+        "marks": 5,
+        "prompt": "Study this Python program.\n\nvalues = [4, 9, 2, 7]\nbig = values[0]\ncount = 0\nfor num in values:\n    if num > big:\n        big = num\n    elif num < big:\n        count = count + 1\nprint(big, count)\n\n(a) State the values of big and count after each item in the list has been processed. (4)\n(b) State what is displayed. (1)",
+        "hints": [
+          "big starts with the first item, which is then compared with itself.",
+          "elif is only checked when the if condition is false."
+        ],
+        "solution": "(a) After 4: big = 4, count = 0 [B1]\nAfter 9: big = 9, count = 0 [B1]\nAfter 2: big = 9, count = 1 [B1]\nAfter 7: big = 9, count = 2 [B1]\n(b) 9 2 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Tracing Python with nested selection"
+      },
+      {
+        "id": "gcse-cs-edx-bs-truth",
+        "marks": 6,
+        "prompt": "A greenhouse fan runs (F = 1) when the temperature is high (T = 1) and the door is closed (D = 0), or when the manual switch is on (M = 1).\n(a) Write a logic expression for F. (3)\n(b) State the value of F when:\n   (i) T = 1, D = 1, M = 0\n   (ii) T = 0, D = 1, M = 1\n   (iii) T = 1, D = 0, M = 0 (3)",
+        "hints": [
+          "Closed is D = 0, so the expression needs NOT D.",
+          "Work out the bracket first, then OR it with M."
+        ],
+        "solution": "(a) NOT D [B1]\nT AND (NOT D) [B1]\nF = (T AND (NOT D)) OR M [B1]\n(b)(i) 0 [B1]\n(ii) 1 [B1]\n(iii) 1 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Truth tables and logical operators"
       }
     ]
   },
@@ -384,6 +410,45 @@
         "subtopic": "Compression",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 1 – Principles of Computer Science – Topic 2: Data family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-twos",
+        "marks": 5,
+        "prompt": "(a) Convert −45 to 8-bit two's complement. (2)\n(b) Convert the 8-bit two's complement number 1110 0110 to denary. (2)\n(c) State the range of numbers that can be stored in 8-bit two's complement. (1)",
+        "hints": [
+          "Write +45 in binary, flip every bit, then add 1.",
+          "In two's complement the leftmost bit is worth −128."
+        ],
+        "solution": "(a) +45 = 0010 1101, flipped to 1101 0010 [M1]\nAdd 1: 1101 0011 [A1]\n(b) −128 + 64 + 32 + 4 + 2 [M1]\n= −26 [A1]\n(c) −128 to +127 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Two's complement"
+      },
+      {
+        "id": "gcse-cs-edx-bs-shifts",
+        "marks": 6,
+        "prompt": "An 8-bit register holds the two's complement number 1110 1000.\n(a) Give the denary value of this number. (1)\n(b) Show the result of an arithmetic shift right by 2 places and give its denary value. (2)\n(c) Show the result of a logical shift right by 2 places on the original number, and explain why it is not suitable for dividing a negative number. (3)",
+        "hints": [
+          "The leftmost bit is worth −128.",
+          "An arithmetic shift right copies the sign bit into the empty places. A logical shift fills them with zeros."
+        ],
+        "solution": "(a) −128 + 64 + 32 + 8 = −24 [B1]\n(b) 1111 1010 [B1]\n−6 [B1]\n(c) 0011 1010 [B1]\nThe empty places are filled with zeros, so the sign bit changes from 1 to 0 [B1]\nThe result is a positive number (58) instead of −6 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Logical and arithmetic shifts"
+      },
+      {
+        "id": "gcse-cs-edx-bs-units",
+        "marks": 5,
+        "prompt": "A bitmap image is 1024 pixels wide and 512 pixels high, with a colour depth of 24 bits.\n(a) Construct an expression to calculate the file size in mebibytes (MiB). You do not need to do the calculation. (4)\n(b) State how many colours can be represented with 24 bits. Leave your answer as a power of 2. (1)",
+        "hints": [
+          "Find the size in bits first, then convert to bytes.",
+          "1 KiB = 1024 bytes and 1 MiB = 1024 KiB."
+        ],
+        "solution": "(a) 1024 × 512 [B1]\n× 24 [B1]\n÷ 8 to convert to bytes [B1]\n÷ (1024 × 1024) to convert to MiB [B1]\nComplete expression: (1024 × 512 × 24) ÷ (8 × 1024 × 1024), which is 1.5 MiB\n(b) 2²⁴ [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Binary units and file sizes"
       }
     ]
   },
@@ -581,6 +646,32 @@
         "subtopic": "Translators and languages",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 1 – Principles of Computer Science – Topic 3: Computers family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-fde",
+        "marks": 6,
+        "prompt": "Describe how the CPU fetches an instruction from main memory and executes it. Refer to the control bus, address bus and data bus in your answer. (6)",
+        "hints": [
+          "Which bus carries the location, which carries the instruction and which carries the signal to read?",
+          "Finish with what happens in the decode and execute stages."
+        ],
+        "solution": "The address of the next instruction is placed on the address bus [B1]\nThe control unit sends a read signal along the control bus [B1]\nThe instruction stored at that address travels to the CPU along the data bus [B1]\nThe instruction is held in a register in the CPU [B1]\nThe control unit decodes the instruction [B1]\nThe instruction is executed, e.g. the ALU carries out a calculation, and the cycle repeats [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "The fetch–decode–execute cycle and buses"
+      },
+      {
+        "id": "gcse-cs-edx-bs-robust",
+        "marks": 5,
+        "prompt": "A company writes software for hospitals.\n(a) Describe how a code review can help to find security vulnerabilities before the software is released. (2)\n(b) Describe what an audit trail records and how it helps after a security incident. (3)",
+        "hints": [
+          "Who looks at the code in a review, and what are they looking for?",
+          "An audit trail is a log of activity."
+        ],
+        "solution": "(a) Other programmers read through the code [B1]\nto spot bad practices or errors that could be exploited, e.g. input that is not validated [B1]\n(b) It records who did what and when, e.g. log-ins, files opened and changes made [B1]\nInvestigators can see which account was used and what was changed [B1]\nso the weakness can be found and fixed, or damaged data restored [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Audit trails and code reviews"
       }
     ]
   },
@@ -805,6 +896,32 @@
         "subtopic": "Threats and social engineering",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 1 – Principles of Computer Science – Topic 4: Networks family 05",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-packets",
+        "marks": 6,
+        "prompt": "An email is sent across the internet from Leeds to Lisbon.\nExplain how the TCP/IP protocol stack is used to send the email and rebuild it at the other end. (6)",
+        "hints": [
+          "Work down through the four layers when sending, then back up when receiving.",
+          "Packets may take different routes. How can they be put in the right order?"
+        ],
+        "solution": "The application layer uses an email protocol, e.g. SMTP, to prepare the message for sending [B1]\nThe transport layer splits the data into packets and numbers them [B1]\nThe internet layer adds the source and destination IP addresses [B1]\nThe link layer sends the packets across the physical network [B1]\nRouters pass the packets towards the destination, possibly by different routes [B1]\nAt the destination the transport layer checks the packets, requests any that are missing and puts them back in order [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "TCP/IP layers and packets"
+      },
+      {
+        "id": "gcse-cs-edx-bs-speed",
+        "marks": 5,
+        "prompt": "A 45 MiB video file is sent over a connection with a speed of 30 megabits per second (Mbps).\n(a) Construct an expression to calculate the transmission time in seconds. You do not need to do the calculation. (4)\n(b) Give one reason why the real transmission time is likely to be longer. (1)",
+        "hints": [
+          "File sizes in MiB use powers of 1024, but network speeds use powers of 1000.",
+          "Convert the file size to bits."
+        ],
+        "solution": "(a) 45 × 1024 × 1024 to convert to bytes [B1]\n× 8 to convert to bits [B1]\n30 × 1000 × 1000 bits per second [B1]\nTime = (45 × 1024 × 1024 × 8) ÷ (30 × 1000 × 1000) [B1]\n(b) Any one from: other users share the bandwidth, extra data such as packet headers must be sent, errors mean that packets are sent again [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Transmission time expressions"
       }
     ]
   },
@@ -937,6 +1054,32 @@
         "subtopic": "Environmental impacts",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 1 – Principles of Computer Science – Topic 5: Issues and impact family 03",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-ai",
+        "marks": 5,
+        "prompt": "A company uses a machine learning system to choose which job applicants to interview. It was trained on data about people the company hired over the last 20 years, most of whom were men.\n(a) Explain how the system could become biased. (3)\n(b) Describe two actions the company could take to make its use of the system fairer. (2)",
+        "hints": [
+          "The system learns patterns from its training data, including unfair ones.",
+          "Think about the data, testing and human involvement."
+        ],
+        "solution": "(a) The system looks for patterns in the training data [B1]\nMost past employees in the data were men, so it may link features common among men with being a good applicant [B1]\nSo it may reject suitable women and repeat past unfairness [B1]\n(b) Use training data that represents all groups fairly [B1]\nTest the results for bias regularly, or have a person check the decisions [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Algorithmic bias and accountability"
+      },
+      {
+        "id": "gcse-cs-edx-bs-ewaste",
+        "marks": 6,
+        "prompt": "A school replaces 200 laptops every three years.\nDiscuss the environmental effects of the manufacture, use and disposal of the laptops, and suggest how the school could reduce them. (6)",
+        "hints": [
+          "Cover all three stages: manufacture, use and disposal.",
+          "Suggest changes the school itself could make."
+        ],
+        "solution": "Manufacture uses finite raw materials such as rare metals, and mining damages habitats [B1]\nMaking and transporting laptops uses energy, which releases carbon dioxide if it comes from fossil fuels [B1]\nUsing and charging the laptops uses electricity every day [B1]\nLaptops in landfill can leak toxic substances such as lead into soil and water [B1]\nThe school could keep laptops for longer by repairing or upgrading them [B1]\nIt could donate working laptops or use a licensed recycling company, and turn on power-saving settings [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Environmental impact across the life cycle"
       }
     ]
   },
@@ -1225,6 +1368,71 @@
         "subtopic": "Test data",
         "inspiredBy": "Pearson Edexcel 1CP2 Paper 2 – Application of Computational Thinking – Topic 6: Problem solving with programming family 06",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-edx-bs-file",
+        "marks": 8,
+        "prompt": "A file called scores.txt has one record on each line: a name, a comma and a whole number score. For example:\nPriya,74\nTom,58\nWrite a Python program that reads the file and displays the name of each student who scored 60 or more, then displays the mean score of all the students. (8)",
+        "hints": [
+          "Use strip() and split(\",\") on each line.",
+          "The score is read as a string. Keep a running total and a count."
+        ],
+        "solution": "Opens the file for reading [B1]\nLoops through each line of the file [B1]\nRemoves the line feed and splits the line at the comma [B1]\nConverts the score to an integer [B1]\nUses score >= 60 to decide whether to display the name [B1]\nKeeps a running total and a count of the students [B1]\nCloses the file [B1]\nCalculates and displays the mean after the loop [B1]\n\nExample:\ntotal = 0\ncount = 0\nfile = open(\"scores.txt\", \"r\")\nfor line in file:\n    record = line.strip().split(\",\")\n    score = int(record[1])\n    if score >= 60:\n        print(record[0])\n    total = total + score\n    count = count + 1\nfile.close()\nprint(\"Mean:\", total / count)",
+        "year": "",
+        "paper": "",
+        "subtopic": "Reading a text file in Python"
+      },
+      {
+        "id": "gcse-cs-edx-bs-format",
+        "marks": 6,
+        "prompt": "A shop stores its stock as a list of records:\nstock = [[\"Pen\", 1.2, 40], [\"Folder\", 2.75, 12], [\"Stapler\", 6.5, 5]]\nEach record holds a name, a price and a quantity.\nWrite a Python program that displays each name and the total value of that item in stock to 2 decimal places, then displays the value of all the stock. (6)",
+        "hints": [
+          "Value = price × quantity. The indexes in each record are 0, 1 and 2.",
+          "A format string such as \"{:.2f}\" shows two decimal places."
+        ],
+        "solution": "Initialises a total to 0 [B1]\nLoops through every record in the list [B1]\nMultiplies the price (index 1) by the quantity (index 2) [B1]\nDisplays the name and the value to 2 decimal places [B1]\nAdds the value to the total inside the loop [B1]\nDisplays the total after the loop [B1]\n\nExample:\ntotal = 0\nfor item in stock:\n    value = item[1] * item[2]\n    print(\"{} {:.2f}\".format(item[0], value))\n    total = total + value\nprint(\"Total {:.2f}\".format(total))",
+        "year": "",
+        "paper": "",
+        "subtopic": "Formatted output and records"
+      },
+      {
+        "id": "gcse-cs-edx-bs-function",
+        "marks": 7,
+        "prompt": "Write a Python function called isValidCode that takes a string as a parameter. It returns True only if the string:\n• has exactly 6 characters\n• starts with an uppercase letter\n• has digits for the other 5 characters.\nThen write code that asks the user for a code, calls the function and displays \"Valid\" or \"Invalid\". (7)",
+        "hints": [
+          "len(), isupper() and isdigit() are useful here.",
+          "code[1:] gives every character after the first."
+        ],
+        "solution": "Defines a function called isValidCode with one parameter [B1]\nChecks that the length is 6 [B1]\nChecks that the first character is an uppercase letter [B1]\nChecks that the remaining characters are all digits [B1]\nReturns True or False correctly in every case [B1]\nGets the user's input and passes it to the function [B1]\nDisplays the correct message using the value returned [B1]\n\nExample:\ndef isValidCode(code):\n    if len(code) != 6:\n        return False\n    return code[0].isupper() and code[1:].isdigit()\n\nentry = input(\"Enter code: \")\nif isValidCode(entry):\n    print(\"Valid\")\nelse:\n    print(\"Invalid\")",
+        "year": "",
+        "paper": "",
+        "subtopic": "Writing and calling a function"
+      },
+      {
+        "id": "gcse-cs-edx-bs-errors",
+        "marks": 6,
+        "prompt": "This program should display the times table for a number, from 1 to 12. It has three errors.\n\n1  number = input(\"Enter a number: \")\n2  for count in range(1, 12)\n3      answer = number * count\n4      print(count, \"x\", number, \"=\", answer)\n\nFor each error, give the line number, name the type of error, and write the corrected line. (6)",
+        "hints": [
+          "One error stops the program from running at all.",
+          "What type of value does input() return? What is the last value that range(1, 12) gives?"
+        ],
+        "solution": "Line 2 is missing a colon, which is a syntax error [B1]\nLine 2 stops at 11 instead of 12, which is a logic error [B1]\nCorrected line 2 has a colon: for count in range(1, 13): [B1]\nCorrected line 2 uses 13 as the end value [B1]\nLine 1 does not convert the input to an integer, so the string is repeated instead of multiplied, which is a logic error [B1]\nCorrected line 1: number = int(input(\"Enter a number: \")) [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Finding errors in Python code"
+      },
+      {
+        "id": "gcse-cs-edx-bs-search",
+        "marks": 7,
+        "prompt": "names is a list of names in alphabetical order. A linear search can stop early if it reaches a name that comes after the target.\nWrite a Python program that asks for a target name and searches the list one item at a time. It must stop as soon as the name is found, or as soon as it is clear that the name is not in the list, and then display a suitable message. (7)",
+        "hints": [
+          "Use a while loop with a Boolean variable to control when it stops.",
+          "Strings can be compared using > and < in Python."
+        ],
+        "solution": "Gets the target name from the user [B1]\nInitialises an index and a Boolean variable for found [B1]\nUses a while loop that stops at the end of the list [B1]\nThe loop also stops when the name is found [B1]\nThe loop also stops when the current name is greater than the target [B1]\nMoves to the next index only when needed [B1]\nDisplays the correct message after the loop [B1]\n\nExample:\ntarget = input(\"Name: \")\nindex = 0\nfound = False\npassed = False\nwhile index < len(names) and not found and not passed:\n    if names[index] == target:\n        found = True\n    elif names[index] > target:\n        passed = True\n    else:\n        index = index + 1\nif found:\n    print(\"Found at position\", index)\nelse:\n    print(\"Not in the list\")",
+        "year": "",
+        "paper": "",
+        "subtopic": "Linear search in a sorted structure"
       }
     ]
   }

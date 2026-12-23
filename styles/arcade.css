@@ -1,0 +1,49 @@
+/* "Neon Arcade" shop style: an 80s arcade with a glitching signal. Loaded only while it is switched on (see applyShopTheme).
+   Nothing flashes: the glitch only shifts colour fringes by a few pixels, and it stops while answering or when less motion is asked for. */
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Press+Start+2P&display=swap");
+:root[data-style="arcade"]{
+  --font:"Chakra Petch","Lexend",sans-serif; --read:"Lexend",-apple-system,"Segoe UI",sans-serif; --pixel:"Press Start 2P","Chakra Petch",monospace;
+  --bg:#ead4fb; --panel:#fdf8ff; --panel-2:#f3e8ff; --ink:#22093f; --sub:#472c66; --line:rgba(110,40,170,.3); --accent:#8a0f78; --accent-ink:#fff;
+  --good:#12692f; --warn:#8a4b00; --bad:#b3152f; --glass:rgba(250,242,255,.94); --glass-border:#b44fd0;
+  --pink:#ff5fc4; --cyan:#19bfe0; --edge2:#b44fd0; --scan:rgba(120,40,170,.05); --scene:url("scenes/arcade-light.svg"); --crit:url("scenes/critters-light.svg"); --glow:0 0 0 transparent;
+  --shadow-sm:none; --shadow-md:none;
+}
+:root[data-style="arcade"][data-dark]{
+  --bg:#0b0418; --panel:#140a28; --panel-2:#20103c; --ink:#f6f0ff; --sub:#d0c2ea; --line:rgba(190,120,255,.34); --accent:#4be8ff; --accent-ink:#04222a;
+  --good:#5cf08e; --warn:#ffd23f; --bad:#ff8398; --glass:rgba(16,7,34,.95); --glass-border:#a02ac0;
+  --pink:#ff2fae; --cyan:#12e2ff; --edge2:#a02ac0; --scan:rgba(0,0,0,.24); --scene:url("scenes/arcade-dark.svg"); --crit:url("scenes/critters-dark.svg"); --glow:0 0 16px rgba(255,47,174,.32);
+}
+[data-style="arcade"] body:not(.printing-paper)::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(var(--scan) 0 2px,transparent 2px 4px),var(--scene) 50% 100%/cover no-repeat;}
+/* A squad shuffles from side to side in steps in each margin, as on an old cabinet. Only where there are margins to fill. */
+@media (min-width:1200px){ [data-style="arcade"] body:not(.printing-paper)::after{content:"";position:fixed;inset:0 1vw;z-index:-1;pointer-events:none;background:var(--crit) 0 24%/8.5vw auto no-repeat,var(--crit) 100% 40%/8.5vw auto no-repeat;animation:ar-march 9s steps(6) infinite alternate;} }
+@keyframes ar-march{from{transform:translateX(-12px);}to{transform:translateX(12px);}}
+/* Pixel headings with a split colour signal */
+[data-style="arcade"] :is(h1,.shelf-name,.coin-big):not(.paper-doc *){font-family:var(--pixel);font-weight:400;letter-spacing:0;line-height:1.45;}
+[data-style="arcade"] h1:not(.paper-doc *){font-size:clamp(1.1rem,4vw,1.5rem);} [data-style="arcade"] .shelf-name{font-size:1.05rem;} [data-style="arcade"] .coin-big{font-size:1.5rem;}
+[data-style="arcade"] :is(h1,.shelf-name,.coin-big):not(.paper-doc *){text-shadow:2px 0 var(--pink),-2px 0 var(--cyan);animation:ar-glitch 7s steps(1) infinite;}
+[data-style="arcade"]:not([data-dark]) :is(h1,.shelf-name,.coin-big):not(.cover *,.hero *,.paper-doc *){text-shadow:2px 0 rgba(255,95,196,.6),-2px 0 rgba(25,191,224,.6);}
+[data-style="arcade"] :is(.cover,.hero) h1{text-shadow:2px 0 rgba(255,47,174,.75),-2px 0 rgba(18,226,255,.75);}
+@keyframes ar-glitch{ 0%,90%,100%{transform:none;} 91%{transform:translateX(-3px) skewX(-7deg);} 92.5%{transform:translateX(3px);} 94%{transform:skewX(5deg);} 95.5%{transform:translateX(-1px);} 97%{transform:none;} }
+/* A halo in the panel colour keeps loose text clear of the picture behind it */
+[data-style="arcade"] :is(.sub,.qmeta,.acct-bar,.site-footer,.toprow label):not(.paper-doc *,.cover *,.hero *){text-shadow:0 0 2px var(--panel),0 0 4px var(--panel),0 0 9px var(--panel);}
+/* Questions, answers and long text stay in the easy-to-read font */
+[data-style="arcade"] :is(.sub,.ans-help,.style-info p,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.ans-input,textarea):not(.paper-doc *){font-family:var(--read);}
+[data-style="arcade"] .pill:not(.paper-doc *){background:var(--panel-2);text-shadow:none;}
+/* Cabinet panels: square corners and a neon tube edge */
+[data-style="arcade"] :is(.card,.jump,.heat,.shop-card,.book,.topic-pane,.road-week,.folder,.coin-pill,.work-side,.topic-tile,.cover,.hero,.deck-tile,.stamp,.toast,.seg,.auth-tabs,.seg>button,.auth-tabs>button,.btn-primary,.btn-ghost,.browse-btn,.nav-link,.cat-chip,.book-option,.hintbox,.solbox,input:not([type=checkbox]),select,textarea):not(.paper-doc *){border-radius:3px;}
+[data-style="arcade"] :is(.card,.jump,.heat,.shop-card,.book,.topic-pane,.road-week,.folder,.coin-pill):not(.paper-doc *){border:2px solid var(--edge2);box-shadow:var(--glow);}
+@media (min-width:1000px){ [data-style="arcade"] .work-side{border:2px solid var(--edge2);border-radius:3px;box-shadow:var(--glow);} }
+[data-style="arcade"] .shop-card.active{border-color:var(--cyan);}
+[data-style="arcade"] :is(.cover,.hero,.pane-head,.book header,.deck-tile){background-image:repeating-linear-gradient(rgba(0,0,0,.16) 0 2px,transparent 2px 4px);}
+/* Buttons are chunky and press down */
+[data-style="arcade"] .btn-primary:not(.paper-doc *){background:#a3127f;color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.05em;box-shadow:0 4px 0 #5b0647,var(--glow);}
+[data-style="arcade"] .btn-primary:not(.paper-doc *):active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #5b0647;}
+[data-style="arcade"] :is(.btn-ghost,.browse-btn,.nav-link):not(.paper-doc *,.cover *,.hero *){background:var(--panel-2);border:1.5px solid var(--accent);}
+[data-style="arcade"] :is(.btn-ghost,.browse-btn,.btn-primary,.topic-tile,.book-option):hover:not(:disabled,.paper-doc *){box-shadow:-3px 0 0 var(--cyan),3px 0 0 var(--pink);}
+[data-style="arcade"] :is(.seg,.auth-tabs){background:var(--panel-2);border:1.5px solid var(--edge2);}
+[data-style="arcade"] :is(input:not([type=checkbox],[type=color]),select,textarea):not(.paper-doc *){background-color:var(--panel-2);border:1.5px solid var(--line);}
+[data-style="arcade"] :is(.road-bar,.tile-bar) i{background:repeating-linear-gradient(90deg,var(--accent) 0 8px,transparent 8px 10px);} [data-style="arcade"] .road-bar{border-radius:0;height:12px;}
+[data-style="arcade"] .shelf-name::after{height:4px;background:linear-gradient(90deg,var(--pink),var(--cyan));}
+[data-style="arcade"] body.practising::after{display:none;} [data-style="arcade"] body.practising :is(h1,.shelf-name){animation:none;}
+@media (prefers-reduced-motion:reduce){ [data-style="arcade"] :is(h1,.shelf-name,.coin-big),[data-style="arcade"] body::after{animation:none !important;} }
+@media print{ [data-style="arcade"] body::before,[data-style="arcade"] body::after{display:none !important;} }

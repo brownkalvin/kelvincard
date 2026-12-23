@@ -82,6 +82,53 @@
           "year": "2024",
           "paper": "OCR MEI H640/03",
           "subtopic": "Irrationality of a logarithm"
+        },
+        {
+          "id": "math-ocrb-n26-01",
+          "marks": 4,
+          "prompt": "Prove that the sum of the squares of any three consecutive odd numbers is always one less than a multiple of 12. (4)",
+          "hints": [
+            "Write the middle odd number as $2k + 1$, so the others are $2k - 1$ and $2k + 3$.",
+            "Expand and collect terms, then try to write the total as $12(\\ldots) - 1$."
+          ],
+          "solution": "Let the numbers be $2k - 1$, $2k + 1$ and $2k + 3$, where $k$ is an integer. [M1]\n$(2k - 1)^2 + (2k + 1)^2 + (2k + 3)^2 = 12k^2 + 12k + 11$ [M1 A1]\n$= 12(k^2 + k + 1) - 1$, and $k^2 + k + 1$ is an integer, so the sum is one less than a multiple of 12. [A1]",
+          "alt": [
+            {
+              "title": "Using the middle number",
+              "steps": "Let the middle odd number be $m$, so the numbers are $m - 2$, $m$ and $m + 2$.\nThe sum of squares is $3m^2 + 8$.\nAn odd number squared is one more than a multiple of 4 (in fact $m^2 = 4j + 1$), so $3m^2 + 8 = 12j + 11 = 12(j + 1) - 1$."
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-02",
+          "marks": 3,
+          "prompt": "Use proof by contradiction to show that there are no integers $a$ and $b$ for which $14a + 35b = 100$. (3)",
+          "hints": [
+            "Start by assuming that such integers do exist.",
+            "Look for a common factor of 14 and 35. What does it tell you about the left-hand side?"
+          ],
+          "solution": "Assume there are integers $a$ and $b$ with $14a + 35b = 100$. [B1]\nThen $7(2a + 5b) = 100$, so 7 would be a factor of 100. [M1]\nBut $100 = 7 \\times 14 + 2$, so 7 is not a factor of 100. This is a contradiction, so no such integers exist. [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-03",
+          "marks": 5,
+          "prompt": "$p$ is a prime number greater than 3.\n(a) Explain why $p$ can be written as $3k + 1$ or $3k + 2$, where $k$ is a positive integer. (1)\n(b) Hence prove that $p^2 + 2$ is never prime. (4)",
+          "hints": [
+            "Every integer is $3k$, $3k + 1$ or $3k + 2$. Which of these can't be a prime greater than 3?",
+            "Take the two cases separately and look for a factor of 3 each time.",
+            "Finish by saying why having a factor of 3 means the number can't be prime here."
+          ],
+          "solution": "(a) Any integer is $3k$, $3k + 1$ or $3k + 2$. If $p = 3k$ with $p > 3$ then 3 is a factor of $p$, so $p$ is not prime. [B1]\n(b) If $p = 3k + 1$: $p^2 + 2 = 9k^2 + 6k + 3 = 3(3k^2 + 2k + 1)$ [M1]\nIf $p = 3k + 2$: $p^2 + 2 = 9k^2 + 12k + 6 = 3(3k^2 + 4k + 2)$ [M1]\nIn both cases 3 is a factor of $p^2 + 2$. [A1]\nSince $p^2 + 2 > 3$, it has a factor other than 1 and itself, so it is not prime. [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-04",
+          "marks": 4,
+          "prompt": "Prove by contradiction that $\\log_6 10$ is irrational. (4)",
+          "hints": [
+            "Assume $\\log_6 10 = \\dfrac{m}{n}$ where $m$ and $n$ are positive integers, then write this without logs.",
+            "Compare the prime factors on each side."
+          ],
+          "solution": "Assume $\\log_6 10 = \\dfrac{m}{n}$, where $m$ and $n$ are positive integers (the value is positive because $10 > 1$). [M1]\nThen $6^{m/n} = 10$, so $6^m = 10^n$. [M1]\nThe left side has 3 as a factor because $m \\geq 1$, but the only prime factors of $10^n$ are 2 and 5. [M1]\nThis is a contradiction, so $\\log_6 10$ is irrational. [A1]"
         }
       ]
     },
@@ -153,6 +200,33 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Binomial expansion for negative fractional index"
+        },
+        {
+          "id": "math-ocrb-n26-05",
+          "marks": 8,
+          "prompt": "$f(x) = 2x^3 + ax^2 + bx - 12$, where $a$ and $b$ are constants. Both $(x + 3)$ and $(x - 4)$ are factors of $f(x)$.\n(a) Find the values of $a$ and $b$. (4)\n(b) Factorise $f(x)$ completely. (1)\n(c) Hence solve the inequality $f(x) > 0$. (3)",
+          "hints": [
+            "Use the factor theorem twice: $f(-3) = 0$ and $f(4) = 0$ give two equations in $a$ and $b$.",
+            "The third factor must multiply with the others to give $2x^3$ and $-12$.",
+            "Sketch the cubic, mark where it crosses the $x$-axis and read off where it is above the axis."
+          ],
+          "solution": "(a) $f(-3) = -54 + 9a - 3b - 12 = 0$, so $3a - b = 22$ [M1]\n$f(4) = 128 + 16a + 4b - 12 = 0$, so $4a + b = -29$ [M1]\nAdding gives $7a = -7$ [M1]\n$a = -1$, $b = -25$ [A1]\n(b) $f(x) = (x + 3)(x - 4)(2x + 1)$ [B1]\n(c) The roots are $-3$, $-\\frac{1}{2}$ and $4$. [B1]\nThe coefficient of $x^3$ is positive, so the curve is above the axis between the first two roots and after the third. [M1]\n$-3 < x < -\\frac{1}{2}$ or $x > 4$ [A1]",
+          "alt": [
+            {
+              "title": "Finding the third factor first",
+              "steps": "Let the third factor be $(2x + c)$, since the $x^3$ term is $2x^3$.\nThe constant term gives $3 \\times (-4) \\times c = -12$, so $c = 1$.\nExpanding $(x + 3)(x - 4)(2x + 1)$ gives $2x^3 - x^2 - 25x - 12$, so $a = -1$ and $b = -25$."
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-06",
+          "marks": 5,
+          "prompt": "The line $y = kx - 5$ does not meet the curve $y = x^2 - 3x + 4$. Find the set of possible values of $k$. (5)",
+          "hints": [
+            "Set the two expressions for $y$ equal and collect everything on one side.",
+            "No intersection means the quadratic has no real roots, so what must be true of the discriminant?"
+          ],
+          "solution": "$x^2 - 3x + 4 = kx - 5$, so $x^2 - (3 + k)x + 9 = 0$ [M1 A1]\nNo real roots: $(3 + k)^2 - 36 < 0$ [M1]\n$-6 < 3 + k < 6$ [M1]\n$-9 < k < 3$ [A1]"
         }
       ]
     },
@@ -224,6 +298,97 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Modulus graphs and intersections"
+        },
+        {
+          "id": "math-ocrb-n26-07",
+          "marks": 8,
+          "prompt": "$f(x) = \\dfrac{3x + 1}{x - 2}$, $x > 2$.\n(a) Find $f^{-1}(x)$ and state its domain. (4)\n(b) Solve $f(x) = x$, giving your answer in exact form. (3)\n(c) Explain why your answer to part (b) is also a solution of $f(x) = f^{-1}(x)$. (1)",
+          "hints": [
+            "Write $y = f(x)$, multiply up, and gather the $x$ terms on one side.",
+            "The domain of $f^{-1}$ is the range of $f$. What does $f(x)$ approach as $x$ gets large?",
+            "Remember $f$ is only defined for $x > 2$, so one root of the quadratic must be rejected."
+          ],
+          "solution": "(a) $y(x - 2) = 3x + 1$ [M1]\n$x(y - 3) = 2y + 1$ [M1]\n$f^{-1}(x) = \\dfrac{2x + 1}{x - 3}$ [A1]\nThe range of $f$ is $f(x) > 3$, so the domain is $x > 3$. [B1]\n(b) $3x + 1 = x^2 - 2x$, so $x^2 - 5x - 1 = 0$ [M1]\n$x = \\dfrac{5 \\pm \\sqrt{29}}{2}$ [A1]\n$x > 2$, so $x = \\dfrac{5 + \\sqrt{29}}{2}$ [A1]\n(c) The graphs of $f$ and $f^{-1}$ are reflections of each other in $y = x$, so any point of $f$ on $y = x$ is also on $f^{-1}$. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-08",
+          "marks": 7,
+          "prompt": "(a) Sketch the graph of $y = |2x - 7|$, showing where it meets the axes. (2)\n(b) Solve the inequality $|2x - 7| < x + 1$. (3)\n(c) Find the values of $k$ for which $|2x - 7| = k - x$ has exactly two solutions. (2)",
+          "hints": [
+            "The graph is a V shape with its point on the $x$-axis.",
+            "For (b), solve $2x - 7 = x + 1$ and $-(2x - 7) = x + 1$, then use your sketch.",
+            "For (c), think of the line $y = k - x$ sliding up. When does it first touch the V?"
+          ],
+          "solution": "(a) V shape with its vertex on the $x$-axis at $(3.5, 0)$ [B1]\nCrosses the $y$-axis at $(0, 7)$ [B1]\n(b) $2x - 7 = x + 1$ gives $x = 8$ [M1]\n$7 - 2x = x + 1$ gives $x = 2$ [M1]\n$2 < x < 8$ [A1]\n(c) The line has gradient $-1$, which is less steep than either arm of the V, so it first touches at the vertex: $0 = k - 3.5$. [M1]\nTwo solutions when $k > 3.5$ [A1]",
+          "alt": [
+            {
+              "title": "Squaring both sides for part (b)",
+              "steps": "When $|2x - 7| < x + 1$, the right side is positive, so we can square: $(2x - 7)^2 < (x + 1)^2$.\n$3x^2 - 30x + 48 < 0$, so $x^2 - 10x + 16 < 0$.\n$(x - 2)(x - 8) < 0$, giving $2 < x < 8$."
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-09",
+          "marks": 6,
+          "prompt": "The curve $y = f(x)$ has one stationary point, a maximum at $(3, 8)$, and crosses the $y$-axis at $(0, 2)$.\nWrite down the coordinates of the stationary point and the point where the curve crosses the $y$-axis for\n(a) $y = f(2x) - 5$ (2)\n(b) $y = 3f(-x)$ (2)\n(c) $y = |f(x) - 10|$, and state whether its stationary point is a maximum or a minimum. (2)",
+          "hints": [
+            "Changes inside the bracket affect $x$; changes outside affect $y$.",
+            "In (c), $f(x) - 10$ is always negative because the largest value of $f(x)$ is 8."
+          ],
+          "solution": "(a) Stationary point $(1.5, 3)$ [B1]\nCrosses the $y$-axis at $(0, -3)$ [B1]\n(b) Stationary point $(-3, 24)$ [B1]\nCrosses the $y$-axis at $(0, 6)$ [B1]\n(c) $f(x) - 10$ has a maximum at $(3, -2)$ and passes through $(0, -8)$. The modulus reflects the whole curve in the $x$-axis: it crosses the $y$-axis at $(0, 8)$. [B1]\nThe stationary point is $(3, 2)$, now a minimum. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-10",
+          "marks": 8,
+          "prompt": "The points $A(-2, 5)$ and $B(6, -1)$ are the ends of a diameter of a circle.\n(a) Find an equation of the circle. (3)\n(b) Find an equation of the tangent to the circle at $B$, in the form $ax + by + c = 0$ where $a$, $b$ and $c$ are integers. (3)\n(c) The tangent at $B$ crosses the $x$-axis at $T$. Find the exact length of $BT$. (2)",
+          "hints": [
+            "The centre is the midpoint of the diameter.",
+            "A tangent is perpendicular to the radius at the point where it touches.",
+            "For $BT$, find $T$ by putting $y = 0$ and then use Pythagoras."
+          ],
+          "solution": "(a) Centre $(2, 2)$ [B1]\nRadius $= \\sqrt{(6 - 2)^2 + (-1 - 2)^2} = 5$ [M1]\n$(x - 2)^2 + (y - 2)^2 = 25$ [A1]\n(b) Gradient of the radius to $B$ is $\\dfrac{-1 - 2}{6 - 2} = -\\dfrac{3}{4}$, so the tangent has gradient $\\dfrac{4}{3}$. [M1]\n$y + 1 = \\frac{4}{3}(x - 6)$ [M1]\n$4x - 3y - 27 = 0$ [A1]\n(c) $T$ is $\\left(\\frac{27}{4}, 0\\right)$ [M1]\n$BT = \\sqrt{\\left(\\frac{3}{4}\\right)^2 + 1^2} = \\dfrac{5}{4}$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-11",
+          "marks": 6,
+          "prompt": "Circle $C_1$ has equation $(x - 1)^2 + (y - 3)^2 = 16$. Circle $C_2$ has equation $x^2 + y^2 - 20x - 30y + 204 = 0$.\n(a) Find the centre and radius of $C_2$. (2)\n(b) Show that the circles touch each other. (2)\n(c) Find the coordinates of the point where they touch. (2)",
+          "hints": [
+            "Complete the square in $x$ and in $y$.",
+            "Compare the distance between the centres with the two radii.",
+            "The point of contact lies on the line joining the centres, 4 units from the centre of $C_1$."
+          ],
+          "solution": "(a) $(x - 10)^2 + (y - 15)^2 = 100 + 225 - 204 = 121$ [M1]\nCentre $(10, 15)$, radius 11 [A1]\n(b) Distance between centres $= \\sqrt{9^2 + 12^2} = 15$ [M1]\nThis equals $4 + 11$, the sum of the radii, so the circles touch (externally). [A1]\n(c) The point is $\\frac{4}{15}$ of the way from $(1, 3)$ to $(10, 15)$. [M1]\n$\\left(1 + \\frac{4}{15} \\times 9,\\; 3 + \\frac{4}{15} \\times 12\\right) = (3.4, 6.2)$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-12",
+          "marks": 8,
+          "prompt": "A curve has parametric equations $x = 3\\cos t$, $y = 2\\sin 2t$, for $0 \\leq t \\leq \\dfrac{\\pi}{2}$.\n(a) Find the gradient of the curve at the point where $t = \\dfrac{\\pi}{6}$. (4)\n(b) Show that a Cartesian equation of the curve is $81y^2 = 16x^2(9 - x^2)$. (4)",
+          "hints": [
+            "Differentiate $x$ and $y$ with respect to $t$, then divide.",
+            "For (b), replace $\\sin 2t$ with $2\\sin t\\cos t$ and square, so that you can use $\\sin^2 t = 1 - \\cos^2 t$."
+          ],
+          "solution": "(a) $\\dfrac{dx}{dt} = -3\\sin t$, $\\dfrac{dy}{dt} = 4\\cos 2t$ [M1 A1]\n$\\dfrac{dy}{dx} = \\dfrac{4\\cos 2t}{-3\\sin t}$ [M1]\nAt $t = \\frac{\\pi}{6}$: $\\dfrac{4 \\times \\frac{1}{2}}{-3 \\times \\frac{1}{2}} = -\\dfrac{4}{3}$ [A1]\n(b) $y = 4\\sin t\\cos t$ [M1]\n$y^2 = 16\\sin^2 t\\cos^2 t = 16(1 - \\cos^2 t)\\cos^2 t$ [M1]\n$\\cos t = \\dfrac{x}{3}$, so $y^2 = 16\\left(1 - \\dfrac{x^2}{9}\\right)\\dfrac{x^2}{9}$ [M1]\n$= \\dfrac{16x^2(9 - x^2)}{81}$, so $81y^2 = 16x^2(9 - x^2)$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-13",
+          "marks": 7,
+          "prompt": "A curve is given by $x = t^2 + 1$, $y = t^3 - 3t$, where $t$ is any real number.\n(a) Find the coordinates of the two points where the curve meets the $x$-axis. (3)\n(b) The curve crosses itself at one of these points. Find the acute angle between the two tangents there. (4)",
+          "hints": [
+            "On the $x$-axis $y = 0$. Factorise to find every value of $t$.",
+            "A curve crosses itself where two different values of $t$ give the same point.",
+            "Gradient $= \\tan(\\text{angle with the } x\\text{-axis})$."
+          ],
+          "solution": "(a) $t(t^2 - 3) = 0$ [M1]\n$t = 0$ or $t = \\pm\\sqrt{3}$ [A1]\nPoints $(1, 0)$ and $(4, 0)$ [A1]\n(b) The curve crosses itself at $(4, 0)$, where $t = \\pm\\sqrt{3}$. $\\dfrac{dy}{dx} = \\dfrac{3t^2 - 3}{2t}$ [M1]\nGradients $\\dfrac{6}{2\\sqrt{3}} = \\sqrt{3}$ and $-\\sqrt{3}$ [A1]\nThese make angles of $60^\\circ$ and $-60^\\circ$ with the $x$-axis, so the angle between them is $120^\\circ$. [M1]\nThe acute angle is $60^\\circ$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-14",
+          "marks": 6,
+          "prompt": "A curve has parametric equations $x = \\ln(t + 1)$, $y = \\dfrac{6}{t + 2}$, for $t \\geq 0$. The region $R$ is bounded by the curve, the $x$-axis, the $y$-axis and the line $x = \\ln 3$.\nShow that the area of $R$ is $6\\ln\\left(\\dfrac{3}{2}\\right)$. (6)",
+          "hints": [
+            "Area $= \\displaystyle\\int y\\,\\dfrac{dx}{dt}\\,dt$. Change the limits from $x$ to $t$ first.",
+            "You will need partial fractions for $\\dfrac{1}{(t + 1)(t + 2)}$."
+          ],
+          "solution": "$\\dfrac{dx}{dt} = \\dfrac{1}{t + 1}$ [B1]\n$x = 0$ gives $t = 0$ and $x = \\ln 3$ gives $t = 2$ [B1]\nArea $= \\displaystyle\\int_0^2 \\dfrac{6}{(t + 2)(t + 1)}\\,dt$ [M1]\n$= \\displaystyle\\int_0^2 \\left(\\dfrac{6}{t + 1} - \\dfrac{6}{t + 2}\\right)dt$ [M1]\n$= \\Big[6\\ln(t + 1) - 6\\ln(t + 2)\\Big]_0^2 = 6\\ln\\dfrac{3}{4} - 6\\ln\\dfrac{1}{2}$ [A1]\n$= 6\\ln\\left(\\dfrac{3}{2}\\right)$ [A1]"
         }
       ]
     },
@@ -295,6 +460,46 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Financial modelling with geometric series"
+        },
+        {
+          "id": "math-ocrb-n26-15",
+          "marks": 6,
+          "prompt": "An outdoor cinema puts 18 chairs in the front row and 3 more chairs in each row than in the row in front.\n(a) Altogether there are 930 chairs. Find the number of rows. (4)\n(b) The first 5 rows are removed to make space for a stage. How many chairs are left? (2)",
+          "hints": [
+            "This is an arithmetic series with first term 18 and common difference 3.",
+            "Use $S_n = \\frac{n}{2}(2a + (n - 1)d)$ and solve the quadratic, keeping only the sensible root."
+          ],
+          "solution": "(a) $\\dfrac{n}{2}(36 + 3(n - 1)) = 930$ [M1]\n$3n^2 + 33n - 1860 = 0$, so $n^2 + 11n - 620 = 0$ [A1]\n$(n - 20)(n + 31) = 0$ [M1]\n$n = 20$ rows, as $n$ must be positive [A1]\n(b) $S_5 = \\frac{5}{2}(36 + 12) = 120$ [M1]\n$930 - 120 = 810$ chairs [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-16",
+          "marks": 7,
+          "prompt": "A geometric series has second term 9 and sum to infinity 48.\n(a) Show that the common ratio $r$ satisfies $16r^2 - 16r + 3 = 0$. (3)\n(b) Find the two possible values of $r$ and the first term for each. (3)\n(c) For the larger value of $r$, find the smallest $n$ for which the $n$th term is less than 0.1. (1)",
+          "hints": [
+            "Write both facts in terms of $a$ and $r$, then eliminate $a$.",
+            "For (c), test values on your calculator or use logs. Remember the $n$th term has power $n - 1$."
+          ],
+          "solution": "(a) $ar = 9$ and $\\dfrac{a}{1 - r} = 48$ [B1]\n$a = 48(1 - r)$, so $48r(1 - r) = 9$ [M1]\n$48r - 48r^2 = 9$, so $16r^2 - 16r + 3 = 0$ [A1]\n(b) $(4r - 1)(4r - 3) = 0$ [M1]\n$r = \\frac{1}{4}$ or $r = \\frac{3}{4}$ [A1]\n$a = 36$ when $r = \\frac{1}{4}$, and $a = 12$ when $r = \\frac{3}{4}$ [A1]\n(c) $12\\left(\\frac{3}{4}\\right)^{n - 1} < 0.1$ gives $n - 1 > 16.6...$, so $n = 18$ [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-17",
+          "marks": 8,
+          "prompt": "(a) Find the first three terms, in ascending powers of $x$, of the binomial expansion of $\\sqrt{4 + 3x}$. (4)\n(b) State the values of $x$ for which the expansion is valid. (1)\n(c) Use $x = 0.1$ in your expansion to estimate $\\sqrt{4.3}$, giving 5 decimal places, and find the percentage error in your estimate. (3)",
+          "hints": [
+            "Take out the 4 first: $\\sqrt{4 + 3x} = 2\\left(1 + \\frac{3x}{4}\\right)^{1/2}$.",
+            "The expansion of $(1 + X)^n$ is valid when $|X| < 1$."
+          ],
+          "solution": "(a) $(4 + 3x)^{1/2} = 2\\left(1 + \\dfrac{3x}{4}\\right)^{1/2}$ [B1]\n$= 2\\left(1 + \\dfrac{1}{2}\\left(\\dfrac{3x}{4}\\right) + \\dfrac{\\frac{1}{2} \\times -\\frac{1}{2}}{2}\\left(\\dfrac{3x}{4}\\right)^2 + \\ldots\\right)$ [M1 A1]\n$= 2 + \\dfrac{3}{4}x - \\dfrac{9}{64}x^2 + \\ldots$ [A1]\n(b) $|x| < \\dfrac{4}{3}$ [B1]\n(c) $2 + 0.075 - 0.00140625 = 2.07359$ [M1 A1]\nPercentage error $= \\dfrac{|2.07359 - 2.07364|}{2.07364} \\times 100 = 0.002\\%$ (1 s.f.) [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-18",
+          "marks": 6,
+          "prompt": "A sequence is defined by $u_1 = 3$ and $u_{n+1} = \\dfrac{1}{1 - u_n}$.\n(a) Find $u_2$, $u_3$ and $u_4$. (2)\n(b) Describe the behaviour of the sequence. (1)\n(c) Find the exact value of $\\displaystyle\\sum_{n=1}^{50} u_n$. (3)",
+          "hints": [
+            "Work carefully with fractions, and watch what happens at $u_4$.",
+            "Split 50 terms into complete cycles plus the terms left over."
+          ],
+          "solution": "(a) $u_2 = -\\frac{1}{2}$, $u_3 = \\frac{2}{3}$ [B1]\n$u_4 = 3$ [B1]\n(b) It is periodic with order (period) 3. [B1]\n(c) Each cycle adds up to $3 - \\frac{1}{2} + \\frac{2}{3} = \\frac{19}{6}$ [M1]\n$50 = 16 \\times 3 + 2$, so the sum is $16 \\times \\frac{19}{6} + 3 - \\frac{1}{2}$ [M1]\n$= \\dfrac{319}{6}$ [A1]"
         }
       ]
     },
@@ -379,6 +584,69 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Radians, sectors and segments"
+        },
+        {
+          "id": "math-ocrb-n26-19",
+          "marks": 10,
+          "prompt": "The depth of water in a harbour, $d$ metres, $t$ hours after midnight is modelled by\n$$d = 6 + 1.5\\cos(30t)^\\circ + 2\\sin(30t)^\\circ, \\quad 0 \\leq t < 12$$\n(a) Write $1.5\\cos\\theta + 2\\sin\\theta$ in the form $R\\cos(\\theta - \\alpha)$, where $R > 0$ and $0 < \\alpha < 90^\\circ$. Give $\\alpha$ to 2 decimal places. (3)\n(b) Find the greatest depth and the time at which it first happens, to the nearest minute. (3)\n(c) A ferry can only stay in the harbour while the water is at least 7.25 m deep. It is in the harbour at 01:00. By what time must it leave? (4)",
+          "hints": [
+            "Expand $R\\cos(\\theta - \\alpha)$ and match the coefficients of $\\cos\\theta$ and $\\sin\\theta$.",
+            "The greatest value of $R\\cos(\\ldots)$ is $R$, when the bracket is $0^\\circ$.",
+            "For (c), solve $d = 7.25$. Which solution comes after 01:00?"
+          ],
+          "solution": "(a) $R\\cos\\alpha = 1.5$ and $R\\sin\\alpha = 2$ [M1]\n$R = \\sqrt{1.5^2 + 2^2} = 2.5$ [B1]\n$\\tan\\alpha = \\dfrac{2}{1.5}$, so $\\alpha = 53.13^\\circ$ [A1]\n(b) Greatest depth $= 6 + 2.5 = 8.5$ m [B1]\n$30t = 53.13$, so $t = 1.771$ hours [M1]\n01:46 [A1]\n(c) $6 + 2.5\\cos(30t - 53.13)^\\circ = 7.25$ [M1]\n$\\cos(30t - 53.13)^\\circ = 0.5$ [A1]\n$30t - 53.13 = 60$, so $t = 3.771$ [M1]\nIt must leave by 03:46 [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-20",
+          "marks": 6,
+          "prompt": "(a) Show that $\\dfrac{1 - \\cos 2x}{\\sin 2x} \\equiv \\tan x$, where $\\sin 2x \\neq 0$. (3)\n(b) Hence find the exact value of $\\tan 15^\\circ$, simplifying your answer. (2)\n(c) State why the identity can't be used with $x = 90^\\circ$. (1)",
+          "hints": [
+            "Choose the version of $\\cos 2x$ that makes the 1 cancel.",
+            "Put $x = 15^\\circ$, so that $2x = 30^\\circ$ and you know the exact values."
+          ],
+          "solution": "(a) $1 - \\cos 2x = 1 - (1 - 2\\sin^2 x) = 2\\sin^2 x$ [M1]\n$\\dfrac{2\\sin^2 x}{2\\sin x\\cos x}$ [M1]\n$= \\dfrac{\\sin x}{\\cos x} = \\tan x$ [A1]\n(b) $\\tan 15^\\circ = \\dfrac{1 - \\cos 30^\\circ}{\\sin 30^\\circ} = \\dfrac{1 - \\frac{\\sqrt{3}}{2}}{\\frac{1}{2}}$ [M1]\n$= 2 - \\sqrt{3}$ [A1]\n(c) $\\sin 180^\\circ = 0$, so the left side would mean dividing by zero ($\\tan 90^\\circ$ is also undefined). [B1]",
+          "alt": [
+            {
+              "title": "Using the compound angle formula for part (b)",
+              "steps": "$\\tan 15^\\circ = \\tan(45^\\circ - 30^\\circ) = \\dfrac{1 - \\frac{1}{\\sqrt{3}}}{1 + \\frac{1}{\\sqrt{3}}} = \\dfrac{\\sqrt{3} - 1}{\\sqrt{3} + 1}$\nRationalising gives $\\dfrac{(\\sqrt{3} - 1)^2}{2} = 2 - \\sqrt{3}$. This is a good check, but the question says \"hence\"."
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-21",
+          "marks": 6,
+          "prompt": "Solve $2\\operatorname{cosec}^2\\theta = 5\\cot\\theta$ for $0 \\leq \\theta < 360^\\circ$, giving your answers to 1 decimal place. (6)",
+          "hints": [
+            "Use $\\operatorname{cosec}^2\\theta = 1 + \\cot^2\\theta$ to get an equation in $\\cot\\theta$ only.",
+            "Once you have $\\cot\\theta$, turn it into $\\tan\\theta$. Tan repeats every $180^\\circ$."
+          ],
+          "solution": "$2(1 + \\cot^2\\theta) = 5\\cot\\theta$ [M1]\n$2\\cot^2\\theta - 5\\cot\\theta + 2 = 0$ [A1]\n$(2\\cot\\theta - 1)(\\cot\\theta - 2) = 0$ [M1]\n$\\tan\\theta = 2$ or $\\tan\\theta = \\frac{1}{2}$ [A1]\n$\\theta = 63.4^\\circ, 243.4^\\circ$ [A1]\n$\\theta = 26.6^\\circ, 206.6^\\circ$ [A1]",
+          "alt": [
+            {
+              "title": "Turning it into $\\sin 2\\theta$",
+              "steps": "Multiply by $\\sin^2\\theta$: $2 = 5\\sin\\theta\\cos\\theta = \\frac{5}{2}\\sin 2\\theta$, so $\\sin 2\\theta = 0.8$.\n$2\\theta = 53.13^\\circ, 126.87^\\circ, 413.13^\\circ, 486.87^\\circ$\n$\\theta = 26.6^\\circ, 63.4^\\circ, 206.6^\\circ, 243.4^\\circ$"
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-22",
+          "marks": 3,
+          "prompt": "When $\\theta$ is small and measured in radians, find the constant that $\\dfrac{1 - \\cos 4\\theta}{\\theta\\sin 2\\theta}$ is approximately equal to. (3)",
+          "hints": [
+            "Use $\\cos X \\approx 1 - \\frac{X^2}{2}$ with $X = 4\\theta$, and $\\sin X \\approx X$ with $X = 2\\theta$.",
+            "Square the whole of $4\\theta$, not just $\\theta$."
+          ],
+          "solution": "$1 - \\cos 4\\theta \\approx \\dfrac{(4\\theta)^2}{2} = 8\\theta^2$ [M1]\n$\\theta\\sin 2\\theta \\approx \\theta \\times 2\\theta = 2\\theta^2$ [M1]\n$\\dfrac{8\\theta^2}{2\\theta^2} = 4$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-23",
+          "marks": 6,
+          "prompt": "A sector of a circle has perimeter 30 cm and area 50 cm². Its radius is $r$ cm and its angle is $\\theta$ radians.\n(a) Show that $r^2 - 15r + 50 = 0$. (3)\n(b) The sector is a minor sector, with $\\theta < \\pi$. Find $r$ and $\\theta$. (3)",
+          "hints": [
+            "The perimeter is two radii plus the arc $r\\theta$.",
+            "Make $r\\theta$ the subject of one equation and put it in the area formula."
+          ],
+          "solution": "(a) $2r + r\\theta = 30$ and $\\frac{1}{2}r^2\\theta = 50$ [B1]\n$r\\theta = 30 - 2r$, so $\\frac{1}{2}r(30 - 2r) = 50$ [M1]\n$15r - r^2 = 50$, so $r^2 - 15r + 50 = 0$ [A1]\n(b) $(r - 5)(r - 10) = 0$, so $r = 5$ or $r = 10$ [M1]\n$r = 5$ gives $\\theta = 4$, which is more than $\\pi$; $r = 10$ gives $\\theta = 1$ [M1]\n$r = 10$, $\\theta = 1$ [A1]"
         }
       ]
     },
@@ -463,6 +731,37 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Exponential equations with different bases"
+        },
+        {
+          "id": "math-ocrb-n26-24",
+          "marks": 6,
+          "prompt": "(a) Solve $2\\log_3(x - 1) - \\log_3(x + 5) = 1$. (5)\n(b) Explain why one of the values you found has to be rejected. (1)",
+          "hints": [
+            "Bring the 2 inside as a power, then combine the logs into one.",
+            "$\\log_3 A = 1$ means $A = 3$."
+          ],
+          "solution": "(a) $\\log_3(x - 1)^2 - \\log_3(x + 5) = 1$ [M1]\n$\\log_3\\dfrac{(x - 1)^2}{x + 5} = 1$, so $(x - 1)^2 = 3(x + 5)$ [M1 A1]\n$x^2 - 5x - 14 = 0$, so $(x - 7)(x + 2) = 0$ [M1]\n$x = 7$ [A1]\n(b) $x = -2$ would need $\\log_3(-3)$, and you can't take the log of a negative number. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-25",
+          "marks": 8,
+          "prompt": "Weed is spreading over a pond. The area covered, $A$ m², $t$ days after it was first noticed is modelled by $A = ab^t$. A graph of $\\log_{10}A$ against $t$ is a straight line through $(0, 1.2)$ and $(10, 1.7)$.\n(a) Find an equation for the line. (2)\n(b) Find the values of $a$ and $b$ to 3 significant figures. (3)\n(c) Find the number of days the model predicts until 100 m² is covered. (2)\n(d) Give one reason why the model can't be right for large values of $t$. (1)",
+          "hints": [
+            "Taking logs of $A = ab^t$ gives $\\log_{10}A = \\log_{10}a + t\\log_{10}b$. Compare this with $y = c + mx$.",
+            "The gradient tells you $\\log_{10}b$, not $b$ itself.",
+            "$\\log_{10}100 = 2$."
+          ],
+          "solution": "(a) Gradient $= \\dfrac{1.7 - 1.2}{10} = 0.05$ [M1]\n$\\log_{10}A = 0.05t + 1.2$ [A1]\n(b) $a = 10^{1.2}$ and $b = 10^{0.05}$ [M1]\n$a = 15.8$ [A1]\n$b = 1.12$ [A1]\n(c) $2 = 0.05t + 1.2$ [M1]\n$t = 16$ days [A1]\n(d) e.g. the area can't grow forever: it is limited by the size of the pond. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-26",
+          "marks": 4,
+          "prompt": "Find the exact solutions of $e^x + 10e^{-x} = 7$. (4)",
+          "hints": [
+            "Multiply every term by $e^x$ to get rid of the negative power.",
+            "You now have a quadratic in $e^x$."
+          ],
+          "solution": "$e^{2x} + 10 = 7e^x$ [M1]\n$e^{2x} - 7e^x + 10 = 0$, so $(e^x - 2)(e^x - 5) = 0$ [M1]\n$e^x = 2$ or $e^x = 5$ [A1]\n$x = \\ln 2$ or $x = \\ln 5$ [A1]"
         }
       ]
     },
@@ -547,6 +846,56 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Connected rates of change"
+        },
+        {
+          "id": "math-ocrb-n26-30",
+          "marks": 8,
+          "prompt": "A greenhouse is a cuboid with a square base of side $x$ metres and height $h$ metres. The four walls and the roof are glass; the floor is not. Its volume is 32 m³.\n(a) Show that the area of glass, $G$ m², is $G = x^2 + \\dfrac{128}{x}$. (3)\n(b) Use calculus to find the value of $x$ that makes $G$ as small as possible, and the area of glass needed. (4)\n(c) Show that this value of $x$ gives a minimum. (1)",
+          "hints": [
+            "Write $h$ in terms of $x$ using the volume, then add up the areas of the five pieces of glass.",
+            "Write $\\frac{128}{x}$ as $128x^{-1}$ before differentiating."
+          ],
+          "solution": "(a) $x^2h = 32$, so $h = \\dfrac{32}{x^2}$ [M1]\n$G = x^2 + 4xh$ [M1]\n$= x^2 + 4x \\times \\dfrac{32}{x^2} = x^2 + \\dfrac{128}{x}$ [A1]\n(b) $\\dfrac{dG}{dx} = 2x - \\dfrac{128}{x^2}$ [M1]\n$2x = \\dfrac{128}{x^2}$, so $x^3 = 64$ [M1]\n$x = 4$ [A1]\n$G = 16 + 32 = 48$ m² [A1]\n(c) $\\dfrac{d^2G}{dx^2} = 2 + \\dfrac{256}{x^3} = 6 > 0$ when $x = 4$, so it is a minimum. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-31",
+          "marks": 7,
+          "prompt": "A curve has equation $x^2 + xy + 2y^2 = 28$.\n(a) Find $\\dfrac{dy}{dx}$ in terms of $x$ and $y$. (4)\n(b) Find an equation of the normal to the curve at the point $(2, 3)$. (3)",
+          "hints": [
+            "Differentiate each term with respect to $x$. The term $xy$ needs the product rule.",
+            "The normal is perpendicular to the tangent, so use the negative reciprocal of the gradient."
+          ],
+          "solution": "(a) $2x + \\left(y + x\\dfrac{dy}{dx}\\right) + 4y\\dfrac{dy}{dx} = 0$ [M1 A1]\n$(x + 4y)\\dfrac{dy}{dx} = -(2x + y)$ [M1]\n$\\dfrac{dy}{dx} = -\\dfrac{2x + y}{x + 4y}$ [A1]\n(b) At $(2, 3)$ the gradient is $-\\dfrac{7}{14} = -\\dfrac{1}{2}$ [M1]\nThe normal has gradient 2: $y - 3 = 2(x - 2)$ [M1]\n$y = 2x - 1$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-32",
+          "marks": 6,
+          "prompt": "A paper cup is an upside-down cone with top radius 3 cm and height 9 cm. Water is poured in at a constant 4 cm³ per second. After $t$ seconds the water is $h$ cm deep.\n(a) Show that the volume of water in the cup is $V = \\dfrac{\\pi h^3}{27}$. (2)\n(b) Find the rate at which the depth is increasing when the water is 6 cm deep. (4)",
+          "hints": [
+            "The water makes a smaller cone that is similar to the cup, so its radius is always a third of its depth.",
+            "Link the rates with the chain rule: $\\dfrac{dh}{dt} = \\dfrac{dh}{dV} \\times \\dfrac{dV}{dt}$."
+          ],
+          "solution": "(a) By similar triangles the water's surface has radius $r = \\dfrac{h}{3}$ [M1]\n$V = \\dfrac{1}{3}\\pi\\left(\\dfrac{h}{3}\\right)^2h = \\dfrac{\\pi h^3}{27}$ [A1]\n(b) $\\dfrac{dV}{dh} = \\dfrac{\\pi h^2}{9}$ [B1]\n$\\dfrac{dh}{dt} = \\dfrac{dV}{dt} \\div \\dfrac{dV}{dh} = 4 \\times \\dfrac{9}{\\pi h^2}$ [M1]\nWhen $h = 6$: $\\dfrac{36}{36\\pi}$ [M1]\n$= \\dfrac{1}{\\pi} \\approx 0.318$ cm per second [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-33",
+          "marks": 8,
+          "prompt": "A curve has equation $y = xe^{-2x}$.\n(a) Find the exact coordinates of its stationary point. (4)\n(b) Show that $\\dfrac{d^2y}{dx^2} = 4(x - 1)e^{-2x}$. (2)\n(c) Find the $x$-coordinate of the point of inflection, justifying your answer. (2)",
+          "hints": [
+            "Use the product rule, and take out $e^{-2x}$ as a factor. It is never zero.",
+            "At a point of inflection the second derivative is zero and changes sign."
+          ],
+          "solution": "(a) $\\dfrac{dy}{dx} = e^{-2x} - 2xe^{-2x}$ [M1 A1]\n$(1 - 2x)e^{-2x} = 0$, so $x = \\dfrac{1}{2}$ [M1]\n$\\left(\\dfrac{1}{2}, \\dfrac{1}{2e}\\right)$ [A1]\n(b) $\\dfrac{d^2y}{dx^2} = -2e^{-2x} - 2(1 - 2x)e^{-2x}$ [M1]\n$= (4x - 4)e^{-2x} = 4(x - 1)e^{-2x}$ [A1]\n(c) $4(x - 1)e^{-2x} = 0$ gives $x = 1$ [M1]\nThe second derivative is negative for $x < 1$ and positive for $x > 1$, so it changes sign and $x = 1$ is a point of inflection. [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-34",
+          "marks": 4,
+          "prompt": "Prove, from first principles, that the derivative of $2x^2 - 5x$ is $4x - 5$. (4)",
+          "hints": [
+            "Write down $\\dfrac{f(x + h) - f(x)}{h}$ and expand the brackets carefully.",
+            "Simplify before you let $h$ tend to 0. Keep writing \"limit\" until the last step."
+          ],
+          "solution": "$f'(x) = \\displaystyle\\lim_{h \\to 0} \\dfrac{2(x + h)^2 - 5(x + h) - (2x^2 - 5x)}{h}$ [M1]\n$= \\displaystyle\\lim_{h \\to 0} \\dfrac{4xh + 2h^2 - 5h}{h}$ [M1]\n$= \\displaystyle\\lim_{h \\to 0} (4x + 2h - 5)$ [A1]\nAs $h \\to 0$ this tends to $4x - 5$, so $f'(x) = 4x - 5$. [A1]"
         }
       ]
     },
@@ -631,6 +980,85 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Area between curves"
+        },
+        {
+          "id": "math-ocrb-n26-35",
+          "marks": 5,
+          "prompt": "Find the exact value of $\\displaystyle\\int_1^3 x^2\\ln x\\,dx$. (5)",
+          "hints": [
+            "Use integration by parts. Make $\\ln x$ the part you differentiate.",
+            "$\\ln 1 = 0$, but the other term isn't zero at the lower limit."
+          ],
+          "solution": "$u = \\ln x$, $\\dfrac{dv}{dx} = x^2$, so $\\dfrac{du}{dx} = \\dfrac{1}{x}$, $v = \\dfrac{x^3}{3}$ [M1]\n$\\displaystyle\\int x^2\\ln x\\,dx = \\dfrac{x^3}{3}\\ln x - \\int \\dfrac{x^2}{3}\\,dx$ [A1]\n$= \\dfrac{x^3}{3}\\ln x - \\dfrac{x^3}{9}$ [A1]\nLimits: $(9\\ln 3 - 3) - \\left(0 - \\dfrac{1}{9}\\right)$ [M1]\n$= 9\\ln 3 - \\dfrac{26}{9}$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-36",
+          "marks": 7,
+          "prompt": "(a) Express $\\dfrac{5x + 7}{(x + 1)(x + 2)}$ in partial fractions. (3)\n(b) Hence show that $\\displaystyle\\int_0^2 \\dfrac{5x + 7}{(x + 1)(x + 2)}\\,dx = \\ln 72$. (4)",
+          "hints": [
+            "Write it as $\\dfrac{A}{x + 1} + \\dfrac{B}{x + 2}$ and choose values of $x$ that make one bracket zero.",
+            "Combine logs at the end with $a\\ln b = \\ln b^a$ and $\\ln p + \\ln q = \\ln pq$."
+          ],
+          "solution": "(a) $5x + 7 = A(x + 2) + B(x + 1)$ [M1]\n$x = -1$: $A = 2$ [A1]\n$x = -2$: $B = 3$ [A1]\n(b) $\\Big[2\\ln(x + 1) + 3\\ln(x + 2)\\Big]_0^2$ [M1 A1]\n$= 2\\ln 3 + 3\\ln 4 - 3\\ln 2 = 2\\ln 3 + 3\\ln 2$ [M1]\n$= \\ln(9 \\times 8) = \\ln 72$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-37",
+          "marks": 7,
+          "prompt": "Use the substitution $u = 1 + \\sqrt{x}$ to show that $\\displaystyle\\int_0^9 \\dfrac{1}{1 + \\sqrt{x}}\\,dx = p + q\\ln 2$, where $p$ and $q$ are integers to be found. (7)",
+          "hints": [
+            "Rearrange to $x = (u - 1)^2$ first. It makes finding $dx$ easier.",
+            "Change the limits as well: what is $u$ when $x = 0$ and when $x = 9$?",
+            "Divide each term of $2(u - 1)$ by $u$ before integrating."
+          ],
+          "solution": "$x = (u - 1)^2$, so $dx = 2(u - 1)\\,du$ [M1 A1]\n$x = 0$ gives $u = 1$; $x = 9$ gives $u = 4$ [B1]\n$\\displaystyle\\int_1^4 \\dfrac{2(u - 1)}{u}\\,du = \\int_1^4 \\left(2 - \\dfrac{2}{u}\\right)du$ [M1]\n$= \\Big[2u - 2\\ln u\\Big]_1^4$ [A1]\n$= (8 - 2\\ln 4) - 2$ [M1]\n$= 6 - 4\\ln 2$, so $p = 6$ and $q = -4$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-38",
+          "marks": 6,
+          "prompt": "Find the area of the finite region enclosed by the curve $y = 6x - x^2$ and the line $y = x + 4$. (6)",
+          "hints": [
+            "Find where they meet first. These are your limits.",
+            "Between those points the curve is above the line, so integrate (curve − line)."
+          ],
+          "solution": "$6x - x^2 = x + 4$, so $x^2 - 5x + 4 = 0$ [M1]\n$x = 1$ and $x = 4$ [A1]\nArea $= \\displaystyle\\int_1^4 (5x - x^2 - 4)\\,dx$ [M1]\n$= \\left[\\dfrac{5x^2}{2} - \\dfrac{x^3}{3} - 4x\\right]_1^4$ [A1]\n$= \\left(40 - \\dfrac{64}{3} - 16\\right) - \\left(\\dfrac{5}{2} - \\dfrac{1}{3} - 4\\right)$ [M1]\n$= \\dfrac{9}{2}$ [A1]",
+          "alt": [
+            {
+              "title": "Subtracting a trapezium",
+              "steps": "The area under the curve from 1 to 4 is $\\left[3x^2 - \\frac{x^3}{3}\\right]_1^4 = 45 - 21 = 24$.\nUnder the line is a trapezium with parallel sides 5 and 8 and width 3: $\\frac{1}{2}(5 + 8) \\times 3 = 19.5$.\n$24 - 19.5 = 4.5$"
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-39",
+          "marks": 9,
+          "prompt": "Water leaks from a hole in the bottom of a tank. The depth of water, $h$ cm, after $t$ minutes satisfies $\\dfrac{dh}{dt} = -k\\sqrt{h}$, where $k$ is a positive constant. The depth is 100 cm at the start and 81 cm after 5 minutes.\n(a) Solve the differential equation to show that $\\sqrt{h} = 10 - 0.2t$. (6)\n(b) Find how long the tank takes to empty. (1)\n(c) Find the rate at which the depth is falling when $t = 20$. (2)",
+          "hints": [
+            "Separate the variables, writing $\\frac{1}{\\sqrt{h}}$ as $h^{-1/2}$.",
+            "You have two unknowns, $k$ and the constant of integration, and two facts to find them with.",
+            "For (c), find $h$ at $t = 20$ first."
+          ],
+          "solution": "(a) $\\displaystyle\\int h^{-1/2}\\,dh = \\int -k\\,dt$ [M1]\n$2\\sqrt{h} = -kt + c$ [A1]\n$t = 0$, $h = 100$: $c = 20$ [M1]\n$t = 5$, $h = 81$: $18 = -5k + 20$ [M1]\n$k = 0.4$ [A1]\n$2\\sqrt{h} = 20 - 0.4t$, so $\\sqrt{h} = 10 - 0.2t$ [A1]\n(b) $h = 0$ when $t = 50$, so 50 minutes [B1]\n(c) $\\sqrt{h} = 10 - 4 = 6$ [M1]\n$\\dfrac{dh}{dt} = -0.4 \\times 6 = -2.4$, so it is falling at 2.4 cm per minute [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-40",
+          "marks": 5,
+          "prompt": "Given that $y = 3$ when $x = 0$, solve $\\dfrac{dy}{dx} = 2x(y + 1)$, giving $y$ in terms of $x$. (5)",
+          "hints": [
+            "Divide by $(y + 1)$ so that all the $y$ terms are on one side.",
+            "Find the constant before you rearrange, or write it as a multiplier $Ae^{x^2}$."
+          ],
+          "solution": "$\\displaystyle\\int \\dfrac{1}{y + 1}\\,dy = \\int 2x\\,dx$ [M1]\n$\\ln|y + 1| = x^2 + c$ [A1]\n$x = 0$, $y = 3$: $c = \\ln 4$ [M1]\n$y + 1 = 4e^{x^2}$ [M1]\n$y = 4e^{x^2} - 1$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-41",
+          "marks": 9,
+          "prompt": "A rumour spreads through a village of 1000 people. After $t$ days, $P$ hundred people have heard it, and\n$$\\dfrac{dP}{dt} = \\dfrac{P(10 - P)}{50}$$\nAt the start 200 people have heard the rumour.\n(a) Express $\\dfrac{50}{P(10 - P)}$ in partial fractions. (2)\n(b) Show that $\\dfrac{P}{10 - P} = \\dfrac{1}{4}e^{t/5}$. (4)\n(c) Find how long it takes until 800 people have heard it. (2)\n(d) How many people have heard the rumour in the long term? (1)",
+          "hints": [
+            "$P$ is in hundreds, so the starting value is $P = 2$.",
+            "When you integrate $\\frac{1}{10 - P}$, watch the sign.",
+            "For (c), put $P = 8$ into the result from part (b)."
+          ],
+          "solution": "(a) $\\dfrac{50}{P(10 - P)} = \\dfrac{A}{P} + \\dfrac{B}{10 - P}$, so $50 = A(10 - P) + BP$ [M1]\n$= \\dfrac{5}{P} + \\dfrac{5}{10 - P}$ [A1]\n(b) $\\displaystyle\\int \\left(\\dfrac{5}{P} + \\dfrac{5}{10 - P}\\right)dP = \\int dt$ [M1]\n$5\\ln P - 5\\ln(10 - P) = t + c$ [A1]\n$t = 0$, $P = 2$: $c = 5\\ln\\dfrac{1}{4}$ [M1]\n$\\ln\\dfrac{4P}{10 - P} = \\dfrac{t}{5}$, so $\\dfrac{P}{10 - P} = \\dfrac{1}{4}e^{t/5}$ [A1]\n(c) $\\dfrac{8}{2} = \\dfrac{1}{4}e^{t/5}$, so $e^{t/5} = 16$ [M1]\n$t = 5\\ln 16 \\approx 13.9$ days [A1]\n(d) As $t \\to \\infty$, $P \\to 10$, so all 1000 people. [B1]"
         }
       ]
     },
@@ -715,6 +1143,37 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Upper and lower Riemann bounds"
+        },
+        {
+          "id": "math-ocrb-n26-27",
+          "marks": 8,
+          "prompt": "$f(x) = \\ln(x + 4) - x$, $x > -4$.\n(a) Show that $f(x) = 0$ has a root $\\alpha$ between 1.7 and 1.8. (2)\n(b) Use the iteration $x_{n+1} = \\ln(x_n + 4)$ with $x_1 = 1.7$ to find $x_2$, $x_3$ and $x_4$, each to 4 decimal places. (3)\n(c) Show that $\\alpha = 1.749$ correct to 3 decimal places. (2)\n(d) By considering the gradient of $y = \\ln(x + 4)$ near $\\alpha$, explain why the iteration converges. (1)",
+          "hints": [
+            "Look for a change of sign, and remember to say that $f$ is continuous.",
+            "For (c), test the ends of the interval of numbers that round to 1.749.",
+            "An iteration $x_{n+1} = g(x_n)$ converges when the size of $g'(x)$ near the root is less than 1."
+          ],
+          "solution": "(a) $f(1.7) = 0.040...$ and $f(1.8) = -0.042...$ [M1]\nThere is a change of sign and $f$ is continuous on $[1.7, 1.8]$, so there is a root in this interval. [A1]\n(b) $x_2 = \\ln 5.7$ [M1]\n$x_2 = 1.7405$, $x_3 = 1.7475$ [A1]\n$x_4 = 1.7488$ [A1]\n(c) $f(1.7485) = 0.0004...$ and $f(1.7495) = -0.0003...$ [M1]\nThere is a change of sign, so $1.7485 < \\alpha < 1.7495$ and $\\alpha = 1.749$ to 3 d.p. [A1]\n(d) The gradient is $\\dfrac{1}{x + 4}$, which is about 0.17 near $\\alpha$. This is between $-1$ and 1, so the iteration converges. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-28",
+          "marks": 7,
+          "prompt": "$f(x) = x^3 - 4x - 2$. The equation $f(x) = 0$ has one positive root.\n(a) Starting with $x_1 = 2$, use the Newton–Raphson method twice to find $x_2$ and $x_3$, giving $x_3$ to 4 decimal places. (4)\n(b) A student decides to start with $x_1 = \\dfrac{2}{\\sqrt{3}}$. Show, with the help of a sketch or a calculation, why the method fails. (2)\n(c) What would happen if the starting value were very close to, but not equal to, $\\dfrac{2}{\\sqrt{3}}$? (1)",
+          "hints": [
+            "$x_{n+1} = x_n - \\dfrac{f(x_n)}{f'(x_n)}$. Work out $f(2)$ and $f'(2)$ separately.",
+            "Newton–Raphson follows the tangent to the $x$-axis. When does a tangent never reach the axis?"
+          ],
+          "solution": "(a) $f'(x) = 3x^2 - 4$ [B1]\n$x_2 = 2 - \\dfrac{-2}{8} = 2.25$ [M1 A1]\n$x_3 = 2.25 - \\dfrac{0.390625}{11.1875} = 2.2151$ [A1]\n(b) $f'\\left(\\dfrac{2}{\\sqrt{3}}\\right) = 3 \\times \\dfrac{4}{3} - 4 = 0$ [M1]\nThis is a stationary point, so the tangent is horizontal and never meets the $x$-axis (the formula divides by 0). [A1]\n(c) The tangent is nearly flat, so the next value is a very long way from the root. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-29",
+          "marks": 5,
+          "prompt": "(a) Use the trapezium rule with 4 strips to estimate $\\displaystyle\\int_0^2 \\sqrt{1 + x^3}\\,dx$, giving your answer to 3 decimal places. (4)\n(b) The curve $y = \\sqrt{1 + x^3}$ is convex for $0 \\leq x \\leq 2$. State, with a reason, whether your answer is too big or too small. (1)",
+          "hints": [
+            "Four strips from 0 to 2 means each strip is 0.5 wide and you need five $y$-values.",
+            "Think about where the straight tops of the trapezia lie compared with a curve that bends upwards."
+          ],
+          "solution": "(a) $h = 0.5$ [B1]\n$y$-values: 1, 1.06066, 1.41421, 2.09165, 3 [M1]\n$\\dfrac{0.5}{2}\\big(1 + 3 + 2(1.06066 + 1.41421 + 2.09165)\\big)$ [M1]\n$= 3.283$ [A1]\n(b) Too big, because the tops of the trapezia (chords) lie above a convex curve. [B1]"
         }
       ]
     },
@@ -786,6 +1245,27 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Section formula in 3D"
+        },
+        {
+          "id": "math-ocrb-n26-42",
+          "marks": 8,
+          "prompt": "$ABCD$ is a parallelogram with $A(2, -1, 4)$, $B(5, 1, -2)$ and $C(7, 6, 0)$.\n(a) Find the coordinates of $D$. (2)\n(b) Show that $ABCD$ is not a rhombus. (2)\n(c) Find the size of angle $ABC$, to 1 decimal place. (4)",
+          "hints": [
+            "In a parallelogram $\\overrightarrow{AD} = \\overrightarrow{BC}$. A quick sketch helps you get the order right.",
+            "A rhombus has four equal sides, so compare two sides that meet.",
+            "Find the third side of triangle $ABC$ and use the cosine rule."
+          ],
+          "solution": "(a) $\\overrightarrow{BC} = \\begin{pmatrix} 2 \\\\ 5 \\\\ 2 \\end{pmatrix}$ [M1]\n$D = (4, 4, 6)$ [A1]\n(b) $|\\overrightarrow{AB}| = \\sqrt{3^2 + 2^2 + (-6)^2} = 7$ [M1]\n$|\\overrightarrow{BC}| = \\sqrt{2^2 + 5^2 + 2^2} = \\sqrt{33} \\neq 7$, so the sides are not all equal and it is not a rhombus. [A1]\n(c) $\\overrightarrow{AC} = \\begin{pmatrix} 5 \\\\ 7 \\\\ -4 \\end{pmatrix}$, so $AC^2 = 90$ [B1]\n$\\cos ABC = \\dfrac{49 + 33 - 90}{2 \\times 7 \\times \\sqrt{33}}$ [M1 A1]\nAngle $ABC = 95.7^\\circ$ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-43",
+          "marks": 6,
+          "prompt": "In triangle $OAB$, $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OB} = \\mathbf{b}$. The point $P$ lies on $OA$ with $OP : PA = 2 : 1$, and $Q$ is the midpoint of $OB$. The lines $AQ$ and $BP$ cross at $X$.\nFind $\\overrightarrow{OX}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$. (6)",
+          "hints": [
+            "Write $\\overrightarrow{OX}$ in two ways: going part of the way along $AQ$, and part of the way along $BP$.",
+            "Compare the amounts of $\\mathbf{a}$ and $\\mathbf{b}$ in your two answers. They must match."
+          ],
+          "solution": "$\\overrightarrow{AQ} = \\frac{1}{2}\\mathbf{b} - \\mathbf{a}$ and $\\overrightarrow{BP} = \\frac{2}{3}\\mathbf{a} - \\mathbf{b}$ [B1]\n$\\overrightarrow{OX} = \\mathbf{a} + \\lambda\\left(\\frac{1}{2}\\mathbf{b} - \\mathbf{a}\\right) = (1 - \\lambda)\\mathbf{a} + \\frac{1}{2}\\lambda\\mathbf{b}$ [M1]\n$\\overrightarrow{OX} = \\mathbf{b} + \\mu\\left(\\frac{2}{3}\\mathbf{a} - \\mathbf{b}\\right) = \\frac{2}{3}\\mu\\mathbf{a} + (1 - \\mu)\\mathbf{b}$ [M1]\nComparing: $1 - \\lambda = \\frac{2}{3}\\mu$ and $\\frac{1}{2}\\lambda = 1 - \\mu$ [M1]\n$\\mu = \\frac{3}{4}$, $\\lambda = \\frac{1}{2}$ [A1]\n$\\overrightarrow{OX} = \\frac{1}{2}\\mathbf{a} + \\frac{1}{4}\\mathbf{b}$ [A1]"
         }
       ]
     },
@@ -857,6 +1337,16 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Data cleaning and bivariate transformation"
+        },
+        {
+          "id": "math-ocrb-n26-46",
+          "marks": 8,
+          "prompt": "A cyclist records the times, $x$ minutes, of 12 rides to work: $\\sum x = 156$ and $\\sum x^2 = 2460$.\n(a) Find the mean and standard deviation. (3)\n(b) One ride took 26 minutes because of a puncture. An outlier is any value more than 2 standard deviations from the mean. Show that this ride is an outlier. (2)\n(c) The cyclist removes the 26-minute ride. Find the new mean and standard deviation. (3)",
+          "hints": [
+            "Standard deviation $= \\sqrt{\\dfrac{\\sum x^2}{n} - \\bar{x}^2}$.",
+            "When you remove a value, change all three of $n$, $\\sum x$ and $\\sum x^2$."
+          ],
+          "solution": "(a) $\\bar{x} = \\dfrac{156}{12} = 13$ minutes [B1]\n$\\sigma = \\sqrt{\\dfrac{2460}{12} - 13^2}$ [M1]\n$= 6$ minutes [A1]\n(b) $13 + 2 \\times 6 = 25$ [M1]\n$26 > 25$, so it is an outlier. [A1]\n(c) New totals: $n = 11$, $\\sum x = 130$, $\\sum x^2 = 2460 - 676 = 1784$ [M1]\nMean $= \\dfrac{130}{11} = 11.8$ minutes [A1]\nStandard deviation $= \\sqrt{\\dfrac{1784}{11} - \\left(\\dfrac{130}{11}\\right)^2} = 4.74$ minutes [A1]"
         }
       ]
     },
@@ -941,6 +1431,33 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Discrete distributions"
+        },
+        {
+          "id": "math-ocrb-n26-44",
+          "marks": 7,
+          "prompt": "Events $A$ and $B$ are such that $P(A) = 0.4$, $P(B) = 0.35$ and $P(A \\cup B) = 0.61$.\n(a) Find $P(A \\cap B)$. (2)\n(b) Determine whether $A$ and $B$ are independent. (2)\n(c) Find $P(A \\mid B')$ and explain how your answer fits with part (b). (3)",
+          "hints": [
+            "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+            "Independent events satisfy $P(A \\cap B) = P(A) \\times P(B)$.",
+            "$A$ happening without $B$ has probability $P(A) - P(A \\cap B)$."
+          ],
+          "solution": "(a) $0.61 = 0.4 + 0.35 - P(A \\cap B)$ [M1]\n$P(A \\cap B) = 0.14$ [A1]\n(b) $P(A) \\times P(B) = 0.4 \\times 0.35 = 0.14$ [M1]\nThis equals $P(A \\cap B)$, so they are independent. [A1]\n(c) $P(A \\mid B') = \\dfrac{0.4 - 0.14}{1 - 0.35}$ [M1]\n$= 0.4$ [A1]\nThis is the same as $P(A)$: knowing that $B$ didn't happen doesn't change the chance of $A$, as you'd expect for independent events. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-45",
+          "marks": 7,
+          "prompt": "A garden centre buys 70% of its sunflower seeds from Alder and the rest from Birch. 90% of Alder's seeds germinate, but only 80% of Birch's do. A seed is chosen at random and planted.\n(a) Find the probability that it germinates. (2)\n(b) The seed does not germinate. Find the probability that it came from Birch. (3)\n(c) Two seeds are chosen at random from the large stock. Find the probability that exactly one of them germinates. (2)",
+          "hints": [
+            "A tree diagram with the supplier first and germination second makes this clearer.",
+            "\"Given that it doesn't germinate\" means you divide by the probability of not germinating."
+          ],
+          "solution": "(a) $0.7 \\times 0.9 + 0.3 \\times 0.8$ [M1]\n$= 0.87$ [A1]\n(b) $P(\\text{Birch and doesn't germinate}) = 0.3 \\times 0.2 = 0.06$ [B1]\n$\\dfrac{0.06}{1 - 0.87}$ [M1]\n$= \\dfrac{6}{13} \\approx 0.462$ [A1]\n(c) $2 \\times 0.87 \\times 0.13$ [M1]\n$= 0.226$ (3 s.f.) [A1]",
+          "alt": [
+            {
+              "title": "Using 1000 seeds",
+              "steps": "Out of 1000 seeds, 700 are Alder's (70 fail) and 300 are Birch's (60 fail).\n130 seeds fail altogether and 60 of them are Birch's, so the probability is $\\frac{60}{130} = \\frac{6}{13}$."
+            }
+          ]
         }
       ]
     },
@@ -1025,6 +1542,26 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Sampling distribution of the mean"
+        },
+        {
+          "id": "math-ocrb-n26-47",
+          "marks": 7,
+          "prompt": "A machine fills jars with honey. The mass in a jar is normally distributed with mean $\\mu$ grams and standard deviation 3 grams. The label says 250 g, and 2% of jars contain less than this.\n(a) Find $\\mu$ to 1 decimal place. (3)\n(b) A box holds 10 jars. Find the probability that at most one of them contains less than 250 g. (3)\n(c) The company wants fewer underweight jars without using more honey on average. What should it change about the machine? (1)",
+          "hints": [
+            "Find the $z$-value with 2% below it. It will be negative.",
+            "In (b) you are counting jars, so which distribution do you need now?"
+          ],
+          "solution": "(a) $P(Z < z) = 0.02$ gives $z = -2.0537$ [B1]\n$\\dfrac{250 - \\mu}{3} = -2.0537$ [M1]\n$\\mu = 256.2$ [A1]\n(b) $Y \\sim B(10, 0.02)$ [B1]\n$P(Y \\leq 1) = 0.98^{10} + 10 \\times 0.02 \\times 0.98^9$ [M1]\n$= 0.984$ [A1]\n(c) Make the masses less spread out (reduce the standard deviation), keeping the mean the same. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-48",
+          "marks": 7,
+          "prompt": "On one rail line 15% of trains are late. A commuter catches 20 trains in a month.\n(a) State a suitable distribution for the number of late trains, and find the probability that exactly 3 are late. (3)\n(b) Find the probability that at least 5 are late. (2)\n(c) Give two reasons, in context, why the distribution may not be suitable. (2)",
+          "hints": [
+            "There is a fixed number of trains and each one is either late or not.",
+            "\"At least 5\" is 1 − P(at most 4)."
+          ],
+          "solution": "(a) $X \\sim B(20, 0.15)$ [B1]\n$P(X = 3) = \\binom{20}{3} \\times 0.15^3 \\times 0.85^{17}$ [M1]\n$= 0.243$ [A1]\n(b) $1 - P(X \\leq 4) = 1 - 0.8298$ [M1]\n$= 0.170$ [A1]\n(c) Trains may not be late independently: one delay often causes others. [B1]\nThe chance of being late may not stay the same, e.g. it may be higher in bad weather or at rush hour. [B1]"
         }
       ]
     },
@@ -1109,6 +1646,27 @@
           "year": "2024",
           "paper": "OCR MEI H640/02",
           "subtopic": "Interpreting p-values and conclusions"
+        },
+        {
+          "id": "math-ocrb-n26-49",
+          "marks": 8,
+          "prompt": "A bakery says its loaves have a mean mass of 800 g. The masses are normally distributed with standard deviation 12 g. An inspector weighs a random sample of 36 loaves and finds a mean of 796.1 g.\n(a) Test, at the 5% level of significance, whether the mean mass is different from 800 g. (6)\n(b) Without doing more calculations, explain whether the conclusion would change if the inspector had tested for a mean mass lower than 800 g. (2)",
+          "hints": [
+            "\"Different from\" means a two-tailed test, so each tail gets 2.5%.",
+            "The sample mean has standard deviation $\\dfrac{12}{\\sqrt{36}}$.",
+            "In a one-tailed test all 5% is in one tail. What does that do to the critical value?"
+          ],
+          "solution": "(a) $H_0: \\mu = 800$, $H_1: \\mu \\neq 800$ [B1]\n$\\bar{X} \\sim N\\left(800, \\dfrac{12^2}{36}\\right)$, so the standard deviation is 2 g [M1]\n$z = \\dfrac{796.1 - 800}{2} = -1.95$ [M1 A1]\nThe critical values are $\\pm 1.96$, and $-1.95$ is not in the critical region. (Or $p = 2 \\times 0.0256 = 0.051 > 0.05$.) [M1]\nDo not reject $H_0$: there is not enough evidence that the mean mass is different from 800 g. [A1]\n(b) A one-tailed test at 5% has critical value $-1.645$. [B1]\n$-1.95 < -1.645$, so the result would be significant and the conclusion would change. [B1]"
+        },
+        {
+          "id": "math-ocrb-n26-50",
+          "marks": 6,
+          "prompt": "A café owner thinks that hot-drink sales go down as the temperature goes up. For a random sample of 20 days the product moment correlation coefficient between temperature and hot-drink sales is $r = -0.47$.\nThe critical values for $n = 20$ (one-tailed) are 0.3783 at the 5% level and 0.5155 at the 1% level.\n(a) State the hypotheses for a test of the owner's belief. (2)\n(b) Carry out the test at the 5% level. (2)\n(c) Would the conclusion be the same at the 1% level? (1)\n(d) The owner says this proves that warm weather makes people stop buying hot drinks. Comment on this. (1)",
+          "hints": [
+            "Use $\\rho$ for the population correlation coefficient. The owner expects negative correlation.",
+            "Compare the size of $r$ with the critical value, keeping track of the sign."
+          ],
+          "solution": "(a) $H_0: \\rho = 0$ [B1]\n$H_1: \\rho < 0$ [B1]\n(b) $-0.47 < -0.3783$, so $r$ is in the critical region and $H_0$ is rejected. [M1]\nThere is evidence of negative correlation between temperature and hot-drink sales. [A1]\n(c) No: $-0.47 > -0.5155$, so the result is not significant at the 1% level. [B1]\n(d) Correlation doesn't show that one thing causes the other, and a test gives evidence, not proof. [B1]"
         }
       ]
     },
@@ -1193,6 +1751,55 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Constant-velocity vector collision"
+        },
+        {
+          "id": "math-ocrb-n26-51",
+          "marks": 9,
+          "prompt": "A particle moves in a straight line. Its velocity, $v$ m s⁻¹, at time $t$ seconds is $v = 3t^2 - 14t + 8$, for $0 \\leq t \\leq 5$. It starts at the point $O$.\n(a) Find the times when the particle is at rest. (2)\n(b) Find its displacement from $O$ when $t = 5$. (3)\n(c) Find the total distance it travels in the 5 seconds. (4)",
+          "hints": [
+            "At rest means $v = 0$.",
+            "Integrate velocity to get displacement.",
+            "The particle turns round at the times in (a), so find the displacement at each turning point and add up the separate stages."
+          ],
+          "solution": "(a) $(3t - 2)(t - 4) = 0$ [M1]\n$t = \\frac{2}{3}$ and $t = 4$ [A1]\n(b) $s = t^3 - 7t^2 + 8t$ [M1 A1]\nAt $t = 5$: $125 - 175 + 40 = -10$ m [A1]\n(c) $s\\left(\\frac{2}{3}\\right) = 2.519$ and $s(4) = -16$ [M1 A1]\nDistance $= 2.519 + (2.519 + 16) + (16 - 10)$ [M1]\n$= 27.0$ m (3 s.f.) [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-52",
+          "marks": 6,
+          "prompt": "At time $t$ seconds a remote-controlled boat has position vector $\\mathbf{r} = (t^2 - 4t)\\mathbf{i} + (2t + 1)\\mathbf{j}$ metres, where $\\mathbf{i}$ and $\\mathbf{j}$ point east and north.\n(a) Find the distance of the boat from the origin when $t = 3$. (2)\n(b) Find the time when the boat is travelling due north, and its speed at that moment. (4)",
+          "hints": [
+            "Put $t = 3$ into $\\mathbf{r}$, then use Pythagoras.",
+            "The direction of travel comes from the velocity, not the position. Due north means no $\\mathbf{i}$ component."
+          ],
+          "solution": "(a) $\\mathbf{r} = -3\\mathbf{i} + 7\\mathbf{j}$ [M1]\nDistance $= \\sqrt{58} = 7.62$ m [A1]\n(b) $\\mathbf{v} = (2t - 4)\\mathbf{i} + 2\\mathbf{j}$ [M1 A1]\n$2t - 4 = 0$, so $t = 2$ [A1]\n$\\mathbf{v} = 2\\mathbf{j}$, so the speed is 2 m s⁻¹ [A1]"
+        },
+        {
+          "id": "math-ocrb-n26-55",
+          "marks": 8,
+          "prompt": "A ball is kicked from level ground at 20 m s⁻¹, at an angle $\\alpha$ above the horizontal where $\\tan\\alpha = \\frac{3}{4}$. A wall 3 m high stands 24 m away. Take $g = 9.8$ m s⁻².\n(a) Show that the ball passes over the wall. (5)\n(b) Find the speed of the ball as it passes over the wall. (3)",
+          "hints": [
+            "$\\tan\\alpha = \\frac{3}{4}$ comes from a 3-4-5 triangle, so $\\sin\\alpha = \\frac{3}{5}$ and $\\cos\\alpha = \\frac{4}{5}$.",
+            "Use the horizontal motion to find the time, then the vertical motion to find the height.",
+            "Speed combines both components of velocity."
+          ],
+          "solution": "(a) Horizontal component $20 \\times \\frac{4}{5} = 16$; vertical component $20 \\times \\frac{3}{5} = 12$ [B1]\nTime to reach the wall $= \\dfrac{24}{16} = 1.5$ s [M1]\nHeight $= 12 \\times 1.5 - 4.9 \\times 1.5^2$ [M1]\n$= 6.975$ m [A1]\n$6.975 > 3$, so the ball passes over the wall. [A1]\n(b) Vertical velocity $= 12 - 9.8 \\times 1.5 = -2.7$ m s⁻¹ [M1]\nSpeed $= \\sqrt{16^2 + 2.7^2}$ [M1]\n$= 16.2$ m s⁻¹ [A1]",
+          "alt": [
+            {
+              "title": "Using energy for part (b)",
+              "steps": "Only gravity does work, so $\\frac{1}{2}v^2 = \\frac{1}{2} \\times 20^2 - 9.8 \\times 6.975$.\n$v^2 = 400 - 136.71 = 263.29$\n$v = 16.2$ m s⁻¹"
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-56",
+          "marks": 7,
+          "prompt": "A stone is thrown horizontally from the top of a vertical cliff 44.1 m high and lands in the sea 36 m from the foot of the cliff. Take $g = 9.8$ m s⁻².\n(a) Find the time the stone is in the air. (2)\n(b) Find the speed at which it was thrown. (1)\n(c) Find the angle to the horizontal at which the stone is moving when it hits the sea. (3)\n(d) Air resistance has been ignored. How would including it change your answer to part (b)? (1)",
+          "hints": [
+            "Thrown horizontally means the starting vertical velocity is zero.",
+            "The angle comes from the vertical and horizontal velocities at impact.",
+            "For (d), the stone still has to land 36 m away."
+          ],
+          "solution": "(a) $44.1 = \\frac{1}{2} \\times 9.8t^2$ [M1]\n$t = 3$ s [A1]\n(b) $\\dfrac{36}{3} = 12$ m s⁻¹ [B1]\n(c) Vertical velocity $= 9.8 \\times 3 = 29.4$ m s⁻¹ [B1]\n$\\tan\\theta = \\dfrac{29.4}{12}$ [M1]\n$\\theta = 67.8^\\circ$ [A1]\n(d) It would be larger: air resistance slows the stone horizontally, so it would have to be thrown faster to travel 36 m. [B1]"
         }
       ]
     },
@@ -1224,7 +1831,13 @@
           "solution": "(a) $5g - T = 5a$ and $T - 2g = 2a$. [M1 M1]\nAdding: $3g = 7a \\implies a = \\frac{3}{7}(9.8) = 4.2\\text{ m s}^{-2}$. [M1 A1]\n$T = 2(9.8 + 4.2) = 28\\text{ N}$. [A1]\n(b) Force on pulley $= 2T = 56\\text{ N}$ vertically downwards. [M1 A1]",
           "year": "2022",
           "paper": "OCR MEI H640/01",
-          "subtopic": "Atwood machine pulley"
+          "subtopic": "Atwood machine pulley",
+          "alt": [
+            {
+              "title": "Treating the system as one object",
+              "steps": "The heavier weight pulls one way and the lighter one the other: $5g - 2g = (5 + 2)a$\n$a = \\dfrac{3g}{7} = 4.2$ m s⁻². Then use either particle for the tension"
+            }
+          ]
         },
         {
           "id": "math-ocrb-force-03",
@@ -1264,6 +1877,33 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Variable force and Newton's second law"
+        },
+        {
+          "id": "math-ocrb-n26-53",
+          "marks": 9,
+          "prompt": "A car of mass 1200 kg pulls a trailer of mass 400 kg along a straight horizontal road with a light, inextensible tow rope that is parallel to the road. The driving force is 3000 N. The resistance to motion is 500 N on the car and 300 N on the trailer.\n(a) Find the acceleration of the car. (3)\n(b) Find the tension in the rope. (2)\n(c) The rope breaks when the speed is 12 m s⁻¹. Find how far the trailer travels after this before it stops, assuming that the resistance stays the same. (4)",
+          "hints": [
+            "Treat the car and trailer as one object to find the acceleration. The tension cancels out.",
+            "For the tension, look at the trailer on its own.",
+            "Once the rope breaks, resistance is the only horizontal force on the trailer."
+          ],
+          "solution": "(a) $3000 - 500 - 300 = 1600a$ [M1 A1]\n$a = 1.375$ m s⁻² [A1]\n(b) Trailer: $T - 300 = 400 \\times 1.375$ [M1]\n$T = 850$ N [A1]\n(c) $-300 = 400a$, so $a = -0.75$ m s⁻² [M1 A1]\n$0 = 12^2 - 2 \\times 0.75s$ [M1]\n$s = 96$ m [A1]",
+          "alt": [
+            {
+              "title": "Using energy for part (c)",
+              "steps": "All the trailer's kinetic energy is lost as work done against the resistance.\n$\\frac{1}{2} \\times 400 \\times 12^2 = 300s$\n$28\\,800 = 300s$, so $s = 96$ m"
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-54",
+          "marks": 9,
+          "prompt": "A box of mass 5 kg is on a rough plane inclined at $\\alpha$ to the horizontal, where $\\sin\\alpha = \\frac{3}{5}$. The coefficient of friction is 0.25. A rope parallel to the plane pulls the box up the slope with force $P$ newtons. Take $g = 9.8$ m s⁻².\n(a) Find the smallest value of $P$ that stops the box from sliding down. (5)\n(b) Find the value of $P$ that makes the box accelerate up the plane at 0.5 m s⁻². (4)",
+          "hints": [
+            "Resolve at right angles to the plane to get the reaction, then use friction $= \\mu R$ at its limit.",
+            "Friction always acts against the way the box moves or is about to move. Its direction is different in (a) and (b)."
+          ],
+          "solution": "(a) $\\cos\\alpha = \\frac{4}{5}$, so $R = 5 \\times 9.8 \\times 0.8 = 39.2$ N [M1]\nMaximum friction $= 0.25 \\times 39.2 = 9.8$ N [A1]\nThe box is about to slide down, so friction acts up the plane: $P + 9.8 = 5 \\times 9.8 \\times 0.6$ [M1 A1]\n$P = 19.6$ [A1]\n(b) The box moves up, so friction acts down the plane: $P - 29.4 - 9.8 = 5 \\times 0.5$ [M1 A1]\n$P = 29.4 + 9.8 + 2.5$ [M1]\n$P = 41.7$ [A1]"
         }
       ]
     },
@@ -1299,7 +1939,13 @@
           "solution": "Moments about $C$: $3R_D = 12g(1.5) + 8g(3.5) = 18g + 28g = 46g$. [M1 M1]\n$R_D = \\frac{46(9.8)}{3} \\approx 150.3\\text{ N}$. [A1]\nVertically: $R_C = 20(9.8) - 150.27 = 45.7\\text{ N}$. [M1 M1 A1]",
           "year": "2023",
           "paper": "OCR MEI H640/01",
-          "subtopic": "Uniform beam on two supports"
+          "subtopic": "Uniform beam on two supports",
+          "alt": [
+            {
+              "title": "Taking moments about D",
+              "steps": "$3R_C + 8g \\times 0.5 = 12g \\times 1.5$\n$R_C = \\dfrac{14g}{3} = 45.7$ N, then $R_D = 20g - R_C = 150.3$ N"
+            }
+          ]
         },
         {
           "id": "math-ocrb-mom-02",
@@ -1352,6 +1998,34 @@
           "year": "2024",
           "paper": "OCR MEI H640/01",
           "subtopic": "Balanced seesaw"
+        },
+        {
+          "id": "math-ocrb-n26-57",
+          "marks": 8,
+          "prompt": "A uniform plank $AB$ of length 6 m and mass 30 kg rests horizontally on two supports, one at $A$ and one at $C$, where $AC = 5$ m. A painter of mass 70 kg stands on the plank at a distance $x$ m from $A$.\n(a) Find $x$ when the forces from the two supports are equal. (4)\n(b) Find the greatest value of $x$ for which the plank stays horizontal. (3)\n(c) State how you have used the fact that the plank is uniform. (1)",
+          "hints": [
+            "Equal forces means each support carries half of the total weight.",
+            "Take moments about $A$, so the force at $A$ doesn't appear.",
+            "When the plank is about to tip about $C$, the force from the support at $A$ is zero."
+          ],
+          "solution": "(a) Each force is $\\dfrac{100g}{2} = 50g$ [B1]\nMoments about $A$: $30g \\times 3 + 70g \\times x = 50g \\times 5$ [M1 A1]\n$x = \\dfrac{160}{70} = 2.29$ [A1]\n(b) About to tip, so the force at $A$ is 0. Moments about $C$: $70g(x - 5) = 30g \\times 2$ [M1 A1]\n$x = 5.86$ [A1]\n(c) The weight of the plank acts at its midpoint, 3 m from $A$. [B1]",
+          "alt": [
+            {
+              "title": "Taking moments about $C$ for part (a)",
+              "steps": "$50g \\times 5 = 30g \\times 2 + 70g(5 - x)$\n$250 = 60 + 350 - 70x$, so $70x = 160$ and $x = 2.29$"
+            }
+          ]
+        },
+        {
+          "id": "math-ocrb-n26-58",
+          "marks": 8,
+          "prompt": "A uniform ladder of length 5 m and mass 20 kg rests with its top against a smooth vertical wall and its foot on rough horizontal ground, 3 m from the wall. Take $g = 9.8$ m s⁻².\n(a) Find the force that the wall exerts on the ladder. (4)\n(b) Find the smallest possible value of the coefficient of friction between the ladder and the ground. (3)\n(c) Explain how the answer to part (b) would be affected if a person stood near the top of the ladder. (1)",
+          "hints": [
+            "The ladder, wall and ground make a 3-4-5 triangle.",
+            "Take moments about the foot, so friction and the ground's normal reaction don't appear.",
+            "Then resolve horizontally and vertically."
+          ],
+          "solution": "(a) The top of the ladder is $\\sqrt{5^2 - 3^2} = 4$ m up the wall. [B1]\nMoments about the foot: $N \\times 4 = 20 \\times 9.8 \\times 1.5$ [M1 A1]\n$N = 73.5$ N [A1]\n(b) Horizontally, friction $= 73.5$ N; vertically, $R = 196$ N [B1]\n$73.5 \\leq \\mu \\times 196$ [M1]\nSmallest $\\mu = 0.375$ [A1]\n(c) It would be larger: a weight near the top has a big moment about the foot, so the wall pushes harder and more friction is needed compared with $R$. [B1]"
         }
       ]
     },

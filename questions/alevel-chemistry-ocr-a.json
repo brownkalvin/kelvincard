@@ -62,8 +62,8 @@
      "marks": 7,
      "prompt": "(i) Describe how to make up a 250.0 cm³ standard solution from a solid. (4)\n(ii) Explain why a trial titration is done. (1)\n(iii) Explain why the burette is rinsed with the solution it will contain. (1)\n(iv) Give one reason to swirl the flask. (1)",
      "hints": [
-      "Volumetric flask.",
-      "Approximate end point."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: volumetric flask; approximate end point."
      ],
      "solution": "(i) Weigh solid accurately; dissolve in a beaker of distilled water [B1]\nTransfer to a 250.0 cm³ volumetric flask with washings [B1]\nMake up to the mark with bottom of meniscus on the line [B1]\nInvert to mix [B1]\n(ii) To find the approximate end point [B1]\n(iii) So the solution isn't diluted by water [B1]\n(iv) To mix reactants so the end point is sharp [B1]",
      "year": "June 2022",
@@ -114,8 +114,8 @@
      "marks": 5,
      "prompt": "5.00 g of Na₂CO₃·xH₂O is heated to give 1.85 g of anhydrous Na₂CO₃ (Mr 106.0).\n(i) Calculate x. (3)\n(ii) Explain how to make sure all water is removed. (2)",
      "hints": [
-      "Mole ratio.",
-      "Constant mass."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: mole ratio; constant mass."
      ],
      "solution": "(i) n(Na₂CO₃) = 0.01745 [M1]\nn(H₂O) = 3.15 / 18.0 = 0.175 [M1]\nx = 10 [A1]\n(ii) Heat, cool, weigh, repeat [B1]\nUntil constant mass [B1]",
      "year": "June 2022",
@@ -140,8 +140,8 @@
      "marks": 6,
      "prompt": "0.250 g of a volatile liquid gives 132 cm³ of vapour at 100 °C and 101 kPa.\n(i) Calculate Mr. (4)\n(ii) Its composition is C 62.1 %, H 10.3 %, O 27.6 %. Deduce the molecular formula. (2)",
      "hints": [
-      "n = pV/RT.",
-      "Empirical formula first."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: n = pV/RT; empirical formula first."
      ],
      "solution": "(i) n = 101 000 × 1.32 × 10⁻⁴ / (8.314 × 373) [M1]\n= 4.30 × 10⁻³ mol [M1]\nMr = 0.250 / 4.30 × 10⁻³ [M1]\n= 58 [A1]\n(ii) Empirical formula C₃H₆O (Mr 58) [M1]\nMolecular formula C₃H₆O [A1]",
      "year": "June 2022",
@@ -179,8 +179,8 @@
      "marks": 3,
      "prompt": "(i) Calculate Ar of copper from ⁶³Cu 69.2 % and ⁶⁵Cu 30.8 %. (2)\n(ii) Give the protons, neutrons and electrons in ⁶⁵Cu²⁺. (1)",
      "hints": [
-      "Weighted mean.",
-      "Z = 29."
+      "The atomic number is the number of protons, and the mass number is protons plus neutrons. In an ion, only the number of electrons has changed.",
+      "Key ideas to use: weighted mean; Z = 29."
      ],
      "solution": "(i) (63 × 69.2 + 65 × 30.8) / 100 [M1]\n= 63.62 [A1]\n(ii) 29 p, 36 n, 27 e [B1]",
      "year": "June 2022",
@@ -192,8 +192,8 @@
      "marks": 3,
      "prompt": "(i) Define relative isotopic mass. (1)\n(ii) Explain why the Ar of Zn in a sample may differ from the data value. (1)\n(iii) Give the mass of one ⁶⁴Zn atom in g. (1)",
      "hints": [
-      "vs ¹²C.",
-      "Natural variation."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: vs ¹²C; natural variation."
      ],
      "solution": "(i) Mass of an atom of an isotope relative to 1/12 the mass of ¹²C [B1]\n(ii) Isotope abundances vary between sources [B1]\n(iii) 64 / 6.02 × 10²³ = 1.06 × 10⁻²² g [B1]",
      "year": "June 2022",
@@ -205,13 +205,44 @@
      "marks": 4,
      "prompt": "(i) 1.74 g of a manganese oxide is reduced by H₂ to 1.10 g of Mn. Deduce the formula. (2)\n(ii) Calculate the concentrations of ions after mixing 20.0 cm³ of 0.100 mol dm⁻³ HCl with 30.0 cm³ of 0.100 mol dm⁻³ NaOH. (2)",
      "hints": [
-      "Mass of O.",
-      "Excess OH⁻."
+      "Moles = concentration × volume in dm³. Divide cm³ by 1000 first.",
+      "Key ideas to use: mass of O; excess OH⁻."
      ],
      "solution": "(i) n(Mn) = 0.0200; n(O) = 0.64 / 16.0 = 0.0400 [M1]\nMnO₂ [A1]\n(ii) [Na⁺] = 0.0600; [Cl⁻] = 0.0400 [B1]\n[OH⁻] = 1.00 × 10⁻³ / 0.0500 = 0.0200 mol dm⁻³ [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Section A",
      "subtopic": "Moles and formulae"
+    },
+    {
+     "id": "chem-ocra-vis-titre",
+     "marks": 7,
+     "prompt": "25.0 cm³ portions of sodium hydroxide solution were titrated with 0.0450 mol dm⁻³ sulfuric acid. The burette readings are shown in the table.\n2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O\n(a) Calculate the mean titre, using only concordant results (within 0.10 cm³). (2)\n(b) Calculate the concentration of the sodium hydroxide solution. (3)\n(c) Each burette reading has an uncertainty of ±0.05 cm³. Calculate the percentage uncertainty in the titre from titration 1. (2)",
+     "hints": [
+      "Work out each titre first (final − initial), then see which agree.",
+      "Two moles of NaOH react with each mole of acid. A titre comes from two burette readings."
+     ],
+     "solution": "(a) Concordant titres: 26.10 and 26.20 cm³ (titrations 1 and 3) [M1]\nMean = 26.15 cm³ [A1]\n(b) n(H₂SO₄) = 0.0450 × 26.15 ÷ 1000 = 1.177 × 10⁻³ mol [M1]\nn(NaOH) = 2 × 1.177 × 10⁻³ = 2.354 × 10⁻³ mol [M1]\nConcentration = 2.354 × 10⁻³ ÷ 0.0250 = 0.0941 mol dm⁻³ [A1]\n(c) Uncertainty = 2 × 0.05 = 0.10 cm³ [M1]\n0.10 ÷ 26.10 × 100 = 0.38% [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Titration results",
+     "table": "Titration | Rough | 1 | 2 | 3\nFinal reading / cm³ | 26.85 | 26.45 | 27.75 | 26.70\nInitial reading / cm³ | 0.00 | 0.35 | 1.20 | 0.50"
+    },
+    {
+     "id": "chem-ocra-vis-massspec",
+     "marks": 6,
+     "prompt": "The diagram shows the mass spectrum of a sample of an element. All the ions have a 1+ charge.\n(a) Calculate the relative atomic mass of the element to 1 decimal place. (2)\n(b) Suggest the identity of the element. (1)\n(c) Explain why the isotopes have the same chemical properties. (1)\n(d) State the number of neutrons in the most abundant isotope. (2)",
+     "hints": [
+      "Multiply each m/z value by its percentage abundance, add, then divide by 100.",
+      "Use a periodic table to find the atomic number."
+     ],
+     "solution": "(a) (50 × 4.3 + 52 × 83.8 + 53 × 9.5 + 54 × 2.4) ÷ 100 [M1]\n= 52.1 [A1]\n(b) Chromium [B1]\n(c) They have the same number of electrons (the same electron configuration) [B1]\n(d) Chromium has atomic number 24 [M1]\n52 − 24 = 28 neutrons [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Mass spectra and relative atomic mass",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">49</text><line x1=\"112.7\" y1=\"16\" x2=\"112.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"112.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">50</text><line x1=\"167.3\" y1=\"16\" x2=\"167.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"167.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">51</text><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">52</text><line x1=\"276.7\" y1=\"16\" x2=\"276.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"276.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">53</text><line x1=\"331.3\" y1=\"16\" x2=\"331.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"331.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">54</text><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">55</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">80</text><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><line x1=\"112.7\" y1=\"242\" x2=\"112.7\" y2=\"232.3\" stroke-width=\"7\"/><text x=\"112.7\" y=\"226.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4.3%</text><line x1=\"222\" y1=\"242\" x2=\"222\" y2=\"52.6\" stroke-width=\"7\"/><text x=\"222\" y=\"46.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">83.8%</text><line x1=\"276.7\" y1=\"242\" x2=\"276.7\" y2=\"220.5\" stroke-width=\"7\"/><text x=\"276.7\" y=\"214.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">9.5%</text><line x1=\"331.3\" y1=\"242\" x2=\"331.3\" y2=\"236.6\" stroke-width=\"7\"/><text x=\"331.3\" y=\"230.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2.4%</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">m/z</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Relative abundance / %</text></svg>",
+      "alt": "Mass spectrum with peaks at m/z 50 (4.3%), m/z 52 (83.8%), m/z 53 (9.5%), m/z 54 (2.4%)."
+     }
     }
    ]
   },
@@ -263,8 +294,8 @@
      "marks": 4,
      "prompt": "(i) Explain which of CO₂, H₂O, BF₃ and NH₃ are polar. (2)\n(ii) Explain why all molecular solids have London forces. (1)\n(iii) Give the shape of ClF₃. (1)",
      "hints": [
-      "Symmetry cancels dipoles.",
-      "Electron fluctuations."
+      "First decide which forces act between the molecules: London forces always, dipoles if the molecule is polar, hydrogen bonds with N, O or F joined to H. Stronger forces need more energy to overcome.",
+      "Key ideas to use: symmetry cancels dipoles; electron fluctuations."
      ],
      "solution": "(i) H₂O and NH₃ are polar [B1]\nCO₂ and BF₃ are symmetrical, dipoles cancel [B1]\n(ii) All molecules have electrons that form instantaneous dipoles [B1]\n(iii) T-shaped [B1]",
      "year": "June 2023",
@@ -308,8 +339,8 @@
      "marks": 9,
      "prompt": "(i) Explain the trend in melting points across Period 2 from Li to Ne. (5)\n(ii) Explain why atomic radius decreases across a period. (2)\n(iii) Define periodicity. (1)\n(iv) Explain why graphite conducts. (1)",
      "hints": [
-      "Giant covalent C.",
-      "Repeating trend."
+      "Ask what has to be overcome to melt or boil it. In simple molecules it is the weak forces between molecules, not the strong covalent bonds inside them.",
+      "Key ideas to use: giant covalent C; repeating trend."
      ],
      "solution": "(i) Li, Be: metallic, Be higher (more electrons, 2+) [B1]\nB, C: giant covalent — very high [B1]\nStrong covalent bonds broken [B1]\nN₂, O₂, F₂: simple molecules — weak London forces [B1]\nNe: monatomic, lowest [B1]\n(ii) Nuclear charge increases [B1]\nSame shell, similar shielding [B1]\n(iii) Repeating trend in properties across periods [B1]\n(iv) Delocalised electrons between layers [B1]",
      "year": "June 2022",
@@ -328,6 +359,26 @@
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q16",
      "subtopic": "Ionisation trends"
+    },
+    {
+     "id": "chem-ocra-n26-per1",
+     "marks": 5,
+     "prompt": "The first ionisation energies of the Period 3 elements generally increase from sodium to argon, but there are two dips.\n(i) Explain the general increase. (2)\n(ii) Name the two elements whose values are lower than the element before them, and explain one of the dips. (3)",
+     "hints": [
+      "What happens to the number of protons across the period, and what stays the same about the shielding?",
+      "Look at which sub-shell the outer electron comes from, and whether it is paired."
+     ],
+     "solution": "(i) The nuclear charge increases across the period [B1]\nShielding is similar and the outer electrons are in the same shell, so they are held more strongly [B1]\n(ii) Aluminium and sulfur [B1]\nEither Al: its outer electron is in the 3p sub-shell, which is higher in energy than 3s. Or S: one 3p orbital contains a pair of electrons [M1]\nAl: so less energy is needed to remove it. S: so the paired electrons repel and one is easier to remove [A1]"
+    },
+    {
+     "id": "chem-ocra-n26-per2",
+     "marks": 5,
+     "prompt": "The melting points of four Period 3 elements are: magnesium 650 °C, silicon 1414 °C, phosphorus 44 °C and sulfur 115 °C.\n(i) Explain why silicon has a much higher melting point than phosphorus. (3)\n(ii) Explain why sulfur melts at a higher temperature than phosphorus, although both are made of small molecules. (2)",
+     "hints": [
+      "Start by naming the structure of each element. What has to be broken when it melts?",
+      "Phosphorus is P₄ and sulfur is S₈. How does this affect the forces between the molecules?"
+     ],
+     "solution": "(i) Silicon has a giant covalent (macromolecular) structure [B1]\nMany strong covalent bonds must be broken, which needs a lot of energy [B1]\nPhosphorus is simple molecular, so only weak van der Waals (London) forces between molecules are overcome [B1]\n(ii) S₈ molecules are bigger and have more electrons than P₄ [B1]\nSo the van der Waals (London) forces between the molecules are stronger [B1]"
     }
    ]
   },
@@ -353,8 +404,8 @@
      "marks": 8,
      "prompt": "(i) Write an ionic equation for Ba(OH)₂(aq) with dilute H₂SO₄, with state symbols. (2)\n(ii) Explain the trend in reactivity down Group 2. (3)\n(iii) Give two uses of Group 2 compounds as bases. (2)\n(iv) Explain why Group 2 hydroxide solutions become more alkaline down the group. (1)",
      "hints": [
-      "Precipitate and water.",
-      "Solubility."
+      "Group 2 atoms lose two outer electrons. Going down the group these are further away and more shielded, so reactions get faster.",
+      "Key ideas to use: precipitate and water; solubility."
      ],
      "solution": "(i) Ba²⁺(aq) + 2OH⁻(aq) + 2H⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) + 2H₂O(l) [B1 B1]\n(ii) Increases [B1]\nFirst and second IE decrease [B1]\nOuter electrons further away, more shielding [B1]\n(iii) Ca(OH)₂ to neutralise acidic soil [B1]\nMg(OH)₂ / CaCO₃ as antacids [B1]\n(iv) Hydroxides more soluble down the group, giving more OH⁻ [B1]",
      "year": "June 2022",
@@ -392,8 +443,8 @@
      "marks": 6,
      "prompt": "(i) Write the equation for Cl₂ with water and give the oxidation numbers. (3)\n(ii) Give one benefit and one risk of chlorinating water. (2)\n(iii) Write the equation for Cl₂ with cold dilute NaOH. (1)",
      "hints": [
-      "HCl + HClO.",
-      "Chlorinated hydrocarbons."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: HCl + HClO; chlorinated hydrocarbons."
      ],
      "solution": "(i) Cl₂ + H₂O → HCl + HClO [B1]\nCl: 0 → −1 [B1]\nand 0 → +1 [B1]\n(ii) Kills bacteria [B1]\nToxic / chlorinated hydrocarbons may be carcinogenic [B1]\n(iii) Cl₂ + 2NaOH → NaCl + NaClO + H₂O [B1]",
      "year": "June 2022",
@@ -437,8 +488,8 @@
      "marks": 4,
      "prompt": "A solution of Na₂CO₃ and NaCl is tested.\n(i) Give the observation with dilute HNO₃. (1)\n(ii) Give the observation when AgNO₃ is then added. (1)\n(iii) Explain why HNO₃ is added first. (1)\n(iv) Give the test for NH₄⁺. (1)",
      "hints": [
-      "Fizz.",
-      "White precipitate."
+      "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+      "Key ideas to use: fizz; white precipitate."
      ],
      "solution": "(i) Effervescence (CO₂) [B1]\n(ii) White precipitate (AgCl) [B1]\n(iii) Removes carbonate, which would also precipitate with Ag⁺ [B1]\n(iv) Warm with NaOH; gas turns damp red litmus blue [B1]",
      "year": "June 2023",
@@ -450,13 +501,34 @@
      "marks": 5,
      "prompt": "Describe tests, with observations, for: (i) NH₄⁺ (2), (ii) Cu²⁺ (1), (iii) Fe²⁺ and Fe³⁺ (2). (5)",
      "hints": [
-      "Warm with NaOH.",
-      "Coloured hydroxides."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: warm with NaOH; coloured hydroxides."
      ],
      "solution": "(i) Warm with NaOH(aq) [B1]\nGas turns damp red litmus blue [B1]\n(ii) NaOH: blue precipitate [B1]\n(iii) Fe²⁺: green precipitate with NaOH [B1]\nFe³⁺: orange-brown precipitate [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Section A",
      "subtopic": "Cation tests"
+    },
+    {
+     "id": "chem-ocra-n26-qual1",
+     "marks": 7,
+     "prompt": "A student tests four solutions, W, X, Y and Z. They are sodium carbonate, ammonium sulfate, potassium bromide and magnesium chloride, but not in that order.\nW: fizzes when dilute nitric acid is added.\nX: gives a cream precipitate with acidified silver nitrate.\nY: gives a white precipitate with acidified barium chloride.\n(i) Identify W, X, Y and Z. (3)\n(ii) Give the ionic equation, with state symbols, for the reaction of X with silver nitrate. (2)\n(iii) Describe a further test that would confirm the cation in Y. (2)",
+     "hints": [
+      "Match each test with the ion it finds: carbonate, halide or sulfate.",
+      "The colour of a silver halide tells you which halide it is.",
+      "For (iii), the gas made when you warm the solution with an alkali turns damp red litmus paper blue."
+     ],
+     "solution": "(i) W is sodium carbonate [B1]\nX is potassium bromide [B1]\nY is ammonium sulfate, which leaves Z as magnesium chloride [B1]\n(ii) Ag⁺ + Br⁻ → AgBr [M1]\nAg⁺(aq) + Br⁻(aq) → AgBr(s) [A1]\n(iii) Add sodium hydroxide solution and warm [B1]\nAmmonia is given off, which turns damp red litmus paper blue [B1]"
+    },
+    {
+     "id": "chem-ocra-n26-qual2",
+     "marks": 5,
+     "prompt": "A label has fallen off a bottle that contains either sodium chloride, sodium bromide or sodium iodide solution. Adding silver nitrate gives a pale precipitate, but the student isn't sure whether it is white, cream or yellow.\n(i) Explain why dilute nitric acid should be added before the silver nitrate. (1)\n(ii) Describe how ammonia solution can be used to decide between the three, giving the result for each. (3)\n(iii) Suggest why hydrochloric acid can't be used in place of nitric acid. (1)",
+     "hints": [
+      "Which other ions would also give a precipitate with silver ions?",
+      "You need two different concentrations of ammonia."
+     ],
+     "solution": "(i) It removes carbonate (or hydroxide) ions, which would also form a precipitate with silver ions [B1]\n(ii) Silver chloride dissolves in dilute ammonia [B1]\nSilver bromide dissolves only in concentrated ammonia [B1]\nSilver iodide doesn't dissolve in either [B1]\n(iii) It contains chloride ions, which would give a white precipitate of silver chloride whatever was in the bottle [B1]"
     }
    ]
   },
@@ -495,8 +567,8 @@
      "marks": 8,
      "prompt": "CH₄ + 2O₂ → CO₂ + 2H₂O(g). C–H 435, O=O 498, C=O 805, O–H 464 kJ mol⁻¹.\n(i) Calculate ΔH. (3)\n(ii) Define average bond enthalpy. (2)\n(iii) Explain why ΔcH from data books differs. (2)\n(iv) Explain why the reaction is exothermic. (1)",
      "hints": [
-      "Broken − formed.",
-      "Water liquid."
+      "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+      "Key ideas to use: broken − formed; water liquid."
      ],
      "solution": "(i) Broken: 4(435) + 2(498) = 2736 [M1]\nFormed: 2(805) + 4(464) = 3466 [M1]\nΔH = −730 kJ mol⁻¹ [A1]\n(ii) Energy to break one mole of a bond in gaseous molecules [B1]\nAveraged over different compounds [B1]\n(iii) Water is liquid under standard conditions [B1]\nAverage values used [B1]\n(iv) More energy released forming bonds than taken in breaking them [B1]",
      "year": "June 2022",
@@ -521,8 +593,8 @@
      "marks": 11,
      "prompt": "(i) Burning 0.133 g of heptane (Mr 100.2) heats 150 g of water by 10.5 °C. Calculate ΔcH. (3)\n(ii) C₉H₂₀ → C₅H₁₂ + 2C₂H₄, ΔH = +186 kJ mol⁻¹. ΔcH: C₉H₂₀ −6171, C₂H₄ −1411. Calculate ΔcH of C₅H₁₂. (2)\n(iii) Predict the sign of ΔS for C₂H₅OH(g) → C₂H₄(g) + H₂O(g). (1)\n(iv) For this reaction, ΔG falls from +20 kJ mol⁻¹ at 300 K to −28 kJ mol⁻¹ at 600 K, linearly. Find ΔS, the minimum feasible T and ΔH. (5)",
      "hints": [
-      "Cycle via combustion.",
-      "Gradient = −ΔS."
+      "Use ΔG = ΔH − TΔS with entropy in kJ, so divide J by 1000. A reaction is feasible when ΔG is zero or negative.",
+      "Key ideas to use: cycle via combustion; gradient = −ΔS."
      ],
      "solution": "(i) q = 150 × 4.18 × 10.5 = 6584 J; n = 1.33 × 10⁻³ [M1]\nΔcH = −6.584 / 1.33 × 10⁻³ [M1]\n= −4960 kJ mol⁻¹ [A1]\n(ii) 186 = −6171 − (x − 2822) [M1]\nx = −3535 kJ mol⁻¹ [A1]\n(iii) Positive — 1 mol gas → 2 mol gas [B1]\n(iv) Gradient = −48 / 300 = −0.16 kJ K⁻¹ mol⁻¹ [M1]\nΔS = +160 J K⁻¹ mol⁻¹ [A1]\nΔH = ΔG + TΔS = 20 + 300 × 0.16 = +68 kJ mol⁻¹ [M1]\nT = 68 / 0.16 = 425 K [M1]\nFeasible above 425 K [A1]",
      "year": "June 2023",
@@ -534,8 +606,8 @@
      "marks": 11,
      "prompt": "(i) Describe how to find ΔcH of an alcohol using a spirit burner. (5)\n(ii) Give three sources of error and improvements. (6)",
      "hints": [
-      "Mass loss, ΔT.",
-      "Heat loss."
+      "Put the steps in order and aim for 11 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: mass loss, ΔT; heat loss."
      ],
      "solution": "(i) Measure 100 cm³ water into a copper can; record temperature [B1]\nWeigh spirit burner with cap [B1]\nLight and heat water, stirring, until ~20 °C rise [B1]\nExtinguish, reweigh, record max temperature [B1]\nCalculate q = mcΔT and ÷ moles burned [B1]\n(ii) Heat loss to surroundings [B1]\nUse draught shields / insulation [B1]\nIncomplete combustion [B1]\nEnsure good air supply [B1]\nEvaporation of alcohol from wick [B1]\nKeep cap on when weighing [B1]",
      "year": "June 2023",
@@ -547,13 +619,30 @@
      "marks": 11,
      "prompt": "(i) Sketch an enthalpy profile for an exothermic reaction, labelling ΔH and Ea. (3)\n(ii) Define standard conditions. (2)\n(iii) Explain why bond breaking is endothermic and bond making exothermic. (2)\n(iv) 2H₂ + O₂ → 2H₂O(g). H–H 436, O=O 498, O–H 464 kJ mol⁻¹. Calculate ΔH. (3)\n(v) Explain why ΔH from bond enthalpies is approximate. (1)",
      "hints": [
-      "Products lower.",
-      "Average values."
+      "Breaking bonds takes energy in; making bonds gives energy out. Compare the two totals, or use q = mcΔT if you have temperatures.",
+      "Key ideas to use: products lower; average values."
      ],
      "solution": "(i) Reactants higher than products [B1]\nΔH arrow down [B1]\nEa from reactants to the peak [B1]\n(ii) 100 kPa [B1]\n298 K (and 1 mol dm⁻³ for solutions) [B1]\n(iii) Energy needed to overcome attraction between nuclei and shared electrons [B1]\nEnergy released when bonds form [B1]\n(iv) Broken: 2(436) + 498 = 1370 [M1]\nFormed: 4(464) = 1856 [M1]\nΔH = −486 kJ mol⁻¹ [A1]\n(v) Average bond enthalpies used [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q18",
      "subtopic": "Enthalpy profiles"
+    },
+    {
+     "id": "chem-ocra-vis-calor",
+     "marks": 8,
+     "prompt": "Excess zinc powder was added at 3 minutes to 50.0 cm³ of 0.30 mol dm⁻³ copper(II) sulfate solution in a polystyrene cup. The graph shows the temperature readings.\nZn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)\n(a) Use the graph to find the temperature rise, corrected for heat loss. (2)\n(b) Calculate the enthalpy change of the reaction in kJ mol⁻¹. (specific heat capacity = 4.18 J g⁻¹ K⁻¹; density of solution = 1.00 g cm⁻³) (4)\n(c) Explain why the highest measured temperature is not used. (2)",
+     "hints": [
+      "Extend the cooling line back to 3 minutes, when the zinc was added.",
+      "Use q = mcΔT, then divide by the moles of copper(II) sulfate. Give the correct sign."
+     ],
+     "solution": "(a) Extrapolating the cooling line back to 3 minutes gives 36.0 °C [M1]\nΔT = 36.0 − 21.0 = 15.0 °C (allow ±0.5) [A1]\n(b) q = 50.0 × 4.18 × 15.0 = 3135 J [M1]\nn(CuSO₄) = 0.0500 × 0.30 = 0.0150 mol [M1]\n3.135 ÷ 0.0150 = 209 [M1]\nΔH = −209 kJ mol⁻¹ [A1]\n(c) The mixture loses heat to the surroundings while the reaction is still taking place [B1]\nSo the highest reading is lower than the temperature that would be reached with no heat loss [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Calorimetry with extrapolation",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"90.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1</text><line x1=\"107.2\" y1=\"16\" x2=\"107.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"123.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"156.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3</text><line x1=\"172.8\" y1=\"16\" x2=\"172.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"189.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"205.6\" y1=\"16\" x2=\"205.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"238.4\" y1=\"16\" x2=\"238.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"254.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"271.2\" y1=\"16\" x2=\"271.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"287.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">7</text><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"320.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"336.8\" y1=\"16\" x2=\"336.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"353.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">9</text><line x1=\"369.6\" y1=\"16\" x2=\"369.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">16</text><line x1=\"58\" y1=\"233.9\" x2=\"386\" y2=\"233.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"225.9\" x2=\"386\" y2=\"225.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"217.8\" x2=\"386\" y2=\"217.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"209.7\" x2=\"386\" y2=\"209.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"213.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"201.6\" x2=\"386\" y2=\"201.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"193.6\" x2=\"386\" y2=\"193.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"177.4\" x2=\"386\" y2=\"177.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"181.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">24</text><line x1=\"58\" y1=\"169.4\" x2=\"386\" y2=\"169.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"161.3\" x2=\"386\" y2=\"161.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"153.2\" x2=\"386\" y2=\"153.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"145.1\" x2=\"386\" y2=\"145.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"149.1\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">28</text><line x1=\"58\" y1=\"137.1\" x2=\"386\" y2=\"137.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"120.9\" x2=\"386\" y2=\"120.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"112.9\" x2=\"386\" y2=\"112.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"116.9\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">32</text><line x1=\"58\" y1=\"104.8\" x2=\"386\" y2=\"104.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"96.7\" x2=\"386\" y2=\"96.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"88.6\" x2=\"386\" y2=\"88.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"80.6\" x2=\"386\" y2=\"80.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"84.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">36</text><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"64.4\" x2=\"386\" y2=\"64.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"56.4\" x2=\"386\" y2=\"56.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"48.3\" x2=\"386\" y2=\"48.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"52.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"40.2\" x2=\"386\" y2=\"40.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"32.1\" x2=\"386\" y2=\"32.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"24.1\" x2=\"386\" y2=\"24.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">44</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,201.6 148.2,201.6\" /><polyline points=\"205.6,86.6 386,108.8\" /><line x1=\"54\" y1=\"197.6\" x2=\"62\" y2=\"205.6\" /><line x1=\"54\" y1=\"205.6\" x2=\"62\" y2=\"197.6\" /><line x1=\"86.8\" y1=\"197.6\" x2=\"94.8\" y2=\"205.6\" /><line x1=\"86.8\" y1=\"205.6\" x2=\"94.8\" y2=\"197.6\" /><line x1=\"119.6\" y1=\"197.6\" x2=\"127.6\" y2=\"205.6\" /><line x1=\"119.6\" y1=\"205.6\" x2=\"127.6\" y2=\"197.6\" /><line x1=\"185.2\" y1=\"96.8\" x2=\"193.2\" y2=\"104.8\" /><line x1=\"185.2\" y1=\"104.8\" x2=\"193.2\" y2=\"96.8\" /><line x1=\"218\" y1=\"84.6\" x2=\"226\" y2=\"92.6\" /><line x1=\"218\" y1=\"92.6\" x2=\"226\" y2=\"84.6\" /><line x1=\"250.8\" y1=\"88.7\" x2=\"258.8\" y2=\"96.7\" /><line x1=\"250.8\" y1=\"96.7\" x2=\"258.8\" y2=\"88.7\" /><line x1=\"283.6\" y1=\"92.7\" x2=\"291.6\" y2=\"100.7\" /><line x1=\"283.6\" y1=\"100.7\" x2=\"291.6\" y2=\"92.7\" /><line x1=\"316.4\" y1=\"96.8\" x2=\"324.4\" y2=\"104.8\" /><line x1=\"316.4\" y1=\"104.8\" x2=\"324.4\" y2=\"96.8\" /><line x1=\"349.2\" y1=\"100.8\" x2=\"357.2\" y2=\"108.8\" /><line x1=\"349.2\" y1=\"108.8\" x2=\"357.2\" y2=\"100.8\" /><line x1=\"382\" y1=\"104.8\" x2=\"390\" y2=\"112.8\" /><line x1=\"382\" y1=\"112.8\" x2=\"390\" y2=\"104.8\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / min</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Temperature / °C</text></svg>",
+      "alt": "Temperature steady at 21 °C until 3 minutes, then a cooling line from 35 °C at 5 minutes to 32.5 °C at 10 minutes."
+     }
     }
    ]
   },
@@ -605,13 +694,51 @@
      "marks": 8,
      "prompt": "(i) Explain how a catalyst increases rate, using a Boltzmann distribution. (3)\n(ii) Explain why catalysts are important for sustainability. (2)\n(iii) Distinguish homogeneous and heterogeneous catalysts with examples. (3)",
      "hints": [
-      "Lower Ea.",
-      "Phase."
+      "Aim for 8 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lower Ea; phase."
      ],
      "solution": "(i) Alternative route with lower Ea [B1]\nEa marked further left on the distribution [B1]\nLarger proportion of molecules have E ≥ Ea [B1]\n(ii) Lower temperature needed — less energy [B1]\nLess fossil fuel / CO₂ [B1]\n(iii) Homogeneous: same phase, e.g. H₂SO₄ in esterification [B1]\nHeterogeneous: different phase, e.g. Fe in Haber process [B1]\nHeterogeneous adsorb reactants on the surface [B1]",
      "year": "June 2022",
      "paper": "OCR A Paper 3 Q4",
      "subtopic": "Rates and catalysts"
+    },
+    {
+     "id": "chem-ocra-vis-boltz",
+     "marks": 6,
+     "prompt": "The graph shows the distribution of molecular energies in a gas at a fixed temperature. Ea is the activation energy without a catalyst and Ec is the activation energy with a catalyst.\n(a) State what the total area under the curve represents. (1)\n(b) Explain why the curve starts at the origin. (1)\n(c) Use the graph to explain how a catalyst increases the rate of reaction. (4)",
+     "hints": [
+      "Only molecules with at least the activation energy can react when they collide.",
+      "Compare the area to the right of Ec with the area to the right of Ea."
+     ],
+     "solution": "(a) The total number of molecules [B1]\n(b) No molecules have zero energy [B1]\n(c) The catalyst provides an alternative route with a lower activation energy [B1]\nThe area under the curve beyond Ec is greater than the area beyond Ea [B1]\nSo a greater proportion of molecules have enough energy to react [B1]\nThere are more successful collisions per second [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Maxwell–Boltzmann distribution",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"221.5\" x2=\"386\" y2=\"221.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"200.9\" x2=\"386\" y2=\"200.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"180.4\" x2=\"386\" y2=\"180.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"159.8\" x2=\"386\" y2=\"159.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"139.3\" x2=\"386\" y2=\"139.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"118.7\" x2=\"386\" y2=\"118.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"98.2\" x2=\"386\" y2=\"98.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"77.6\" x2=\"386\" y2=\"77.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"57.1\" x2=\"386\" y2=\"57.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"36.5\" x2=\"386\" y2=\"36.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 62.1,224.9 66.2,207.9 70.3,191.3 74.4,175 78.5,159.2 82.6,144.2 86.7,129.9 90.8,116.4 94.9,103.9 99,92.5 103.1,82.2 107.2,73 111.3,65 115.4,58.3 119.5,52.7 123.6,48.4 127.7,45.3 131.8,43.4 135.9,42.6 140,43 144.1,44.3 148.2,46.6 152.3,49.8 156.4,53.9 160.5,58.6 164.6,64 168.7,70 172.8,76.5 176.9,83.3 181,90.5 185.1,97.8 189.2,105.4 193.3,113 197.4,120.6 201.5,128.2 205.6,135.7 209.7,143.1 213.8,150.2 217.9,157.1 222,163.8 226.1,170.2 230.2,176.3 234.3,182 238.4,187.5 242.5,192.6 246.6,197.3 250.7,201.8 254.8,205.9 258.9,209.7 263,213.2 267.1,216.4 271.2,219.3 275.3,221.9 279.4,224.3 283.5,226.4 287.6,228.4 291.7,230.1 295.8,231.6 299.9,233 304,234.2 308.1,235.3 312.2,236.2 316.3,237 320.4,237.8 324.5,238.4 328.6,238.9 332.7,239.4 336.8,239.8 340.9,240.1 345,240.4 349.1,240.7 353.2,240.9 357.3,241.1 361.4,241.2 365.5,241.4 369.6,241.5 373.7,241.6 377.8,241.7 381.9,241.7 386,241.8\" /><line x1=\"215.4\" y1=\"28\" x2=\"215.4\" y2=\"242\" stroke-dasharray=\"5 4\"/><text x=\"215.4\" y=\"24\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Ec</text><line x1=\"264.6\" y1=\"28\" x2=\"264.6\" y2=\"242\" stroke-dasharray=\"5 4\"/><text x=\"264.6\" y=\"24\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Ea</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Energy</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Number of molecules</text></svg>",
+      "alt": "Maxwell–Boltzmann curve with activation energies Ec and Ea marked, Ec being lower."
+     }
+    },
+    {
+     "id": "chem-ocra-n26-eq1",
+     "marks": 7,
+     "prompt": "Methanol is made in this reaction, which is exothermic in the forward direction:\nCO(g) + 2H₂(g) ⇌ CH₃OH(g)\nA mixture of 1.00 mol of CO and 2.00 mol of H₂ is left to reach equilibrium in a 5.00 dm³ container. The equilibrium mixture contains 0.400 mol of CH₃OH.\n(i) Calculate the amounts of CO and H₂ at equilibrium. (2)\n(ii) Calculate Kc and give its units. (4)\n(iii) State the effect, if any, on Kc of raising the temperature. (1)",
+     "hints": [
+      "For every mole of methanol made, how many moles of CO and H₂ are used up?",
+      "Divide each amount by the volume before you put it in the Kc expression.",
+      "[H₂] is squared. This affects the units as well."
+     ],
+     "solution": "(i) CO: $1.00 - 0.400 = 0.600$ mol [B1]\nH₂: $2.00 - 2(0.400) = 1.20$ mol [B1]\n(ii) Kc = [CH₃OH] ÷ ([CO][H₂]²) [B1]\nConcentrations: CH₃OH 0.0800, CO 0.120, H₂ 0.240 mol dm⁻³ [M1]\nKc $= 0.0800 \\div (0.120 \\times 0.240^2) = 11.6$ [A1]\nmol⁻² dm⁶ [B1]\n(iii) Kc gets smaller, because the equilibrium moves in the endothermic (backward) direction [B1]"
+    },
+    {
+     "id": "chem-ocra-n26-eq2",
+     "marks": 6,
+     "prompt": "Nitrogen dioxide is brown and dinitrogen tetroxide is colourless. They are in equilibrium in a sealed gas syringe:\n2NO₂(g) ⇌ N₂O₄(g)  ΔH = −57 kJ mol⁻¹\n(i) The syringe is put in hot water. Predict and explain the change in colour. (3)\n(ii) The plunger is pushed in quickly at constant temperature. The gas goes darker at first and then slowly becomes a little paler. Explain both observations. (3)",
+     "hints": [
+      "Which direction is endothermic?",
+      "In (ii), separate what happens at once to the concentration from what happens as the equilibrium shifts."
+     ],
+     "solution": "(i) The gas becomes darker brown [B1]\nThe equilibrium moves in the endothermic direction to oppose the rise in temperature [B1]\nThis is the backward direction, which makes more NO₂ [B1]\n(ii) Darker at first: the same number of NO₂ molecules is squeezed into a smaller volume, so the concentration rises [B1]\nThen paler: the pressure has increased, so the equilibrium moves to the side with fewer moles of gas [B1]\nwhich is to the right, making colourless N₂O₄ [B1]"
     }
    ]
   },
@@ -637,8 +764,8 @@
      "marks": 10,
      "prompt": "(i) Define structural isomers. (1)\n(ii) Define stereoisomers. (1)\n(iii) Draw cis and trans isomers of 4-methylpent-2-ene. (2)\n(iv) Draw the optical isomers of 3-methylpent-1-ene. (2)\n(v) D and E are C₆H₁₂. D: 1 ¹H peak, 1 ¹³C peak, no C=C IR. E: 1 ¹H peak, 2 ¹³C peaks, C=C IR peak. Identify D and E. (4)",
      "hints": [
-      "Same molecular formula.",
-      "Highly symmetrical."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: same molecular formula; highly symmetrical."
      ],
      "solution": "(i) Same molecular formula, different structural formula [B1]\n(ii) Same structural formula, different arrangement of atoms in space [B1]\n(iii) cis: CH₃ and CH(CH₃)₂ same side; trans: opposite [B1 B1]\n(iv) Chiral C3 with H, CH₃, C₂H₅, CH=CH₂; mirror images in 3D [B1 B1]\n(v) D: cyclohexane — all C and H equivalent; no C=C [B1]\nConsistent with 1 ¹H and 1 ¹³C peak [B1]\nE: 2,3-dimethylbut-2-ene, (CH₃)₂C=C(CH₃)₂ [B1]\n4 equivalent CH₃ (one ¹H peak); two C environments; C=C [B1]",
      "year": "June 2022",
@@ -663,13 +790,30 @@
      "marks": 10,
      "prompt": "(i) Explain why E/Z isomerism occurs. (2)\n(ii) Explain why cis/trans can't name all E/Z isomers. (1)\n(iii) Name the isomers of CH₃CH=C(Cl)CH₃ using CIP rules. (3)\n(iv) Explain why hex-1-ene has no E/Z isomers. (2)\n(v) Draw the E isomer of pent-2-ene. (2)",
      "hints": [
-      "Restricted rotation.",
-      "Priority."
+      "Aim for 10 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: restricted rotation; priority."
      ],
      "solution": "(i) Restricted rotation about C=C [B1]\nTwo different groups on each carbon [B1]\n(ii) Needs H on each carbon; CIP used when there are no identical groups [B1]\n(iii) Cl > CH₃ on C3; CH₃ > H on C2 [B1]\nZ: CH₃ (C2) and Cl same side [B1]\nE: opposite sides [B1]\n(iv) C1 has two H atoms [B1]\nIdentical groups on one carbon [B1]\n(v) CH₃ and C₂H₅ on opposite sides of C=C [B1 B1]",
      "year": "June 2022",
      "paper": "OCR A Paper 2 Q16(b)",
      "subtopic": "E/Z isomerism"
+    },
+    {
+     "id": "chem-ocra-vis-skeletal",
+     "marks": 7,
+     "prompt": "The diagram shows the skeletal formula of an organic compound.\n(a) Give the molecular formula of the compound. (1)\n(b) Name the two functional groups present. (2)\n(c) State whether the alcohol is primary, secondary or tertiary, giving a reason. (2)\n(d) State what is seen when the compound is shaken with bromine water. (1)\n(e) State what is seen when the compound is warmed with acidified potassium dichromate(VI). (1)",
+     "hints": [
+      "Each corner and each line end is a carbon atom. Add hydrogens so every carbon has four bonds.",
+      "Count the carbon atoms attached to the carbon that carries the OH group."
+     ],
+     "solution": "(a) C₅H₁₀O (the compound is 2-methylbut-3-en-1-ol) [B1]\n(b) Alkene (C=C) [B1]\nAlcohol / hydroxyl (OH) [B1]\n(c) Primary [B1]\nThe carbon bonded to the OH group is attached to one other carbon atom [B1]\n(d) The orange bromine water is decolourised [B1]\n(e) The colour changes from orange to green [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Interpreting skeletal formulae",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 320 160\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:400px\"><line x1=\"60\" y1=\"95\" x2=\"102\" y2=\"70\" /><line x1=\"64\" y1=\"87\" x2=\"99\" y2=\"62\" /><line x1=\"102\" y1=\"70\" x2=\"144\" y2=\"95\" /><line x1=\"144\" y1=\"95\" x2=\"186\" y2=\"70\" /><line x1=\"144\" y1=\"95\" x2=\"144\" y2=\"127\" /><line x1=\"186\" y1=\"70\" x2=\"216\" y2=\"88\" /><text x=\"220\" y=\"94\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">OH</text></svg>",
+      "alt": "Skeletal formula containing a carbon–carbon double bond at one end of the chain and an OH group on a primary carbon."
+     }
     }
    ]
   },
@@ -695,8 +839,8 @@
      "marks": 4,
      "prompt": "(i) Give the major product of propene with HBr. (1)\n(ii) Explain using carbocation stability. (3)",
      "hints": [
-      "Secondary carbocation.",
-      "Inductive effect."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: secondary carbocation; inductive effect."
      ],
      "solution": "(i) 2-bromopropane [B1]\n(ii) Secondary carbocation formed [B1]\nMore stable than primary [B1]\nTwo alkyl groups release electrons [B1]",
      "year": "June 2022",
@@ -747,8 +891,8 @@
      "marks": 3,
      "prompt": "(i) Give an equation for incomplete combustion of hexane to CO. (1)\n(ii) Give two pollutants from vehicle engines and their effects. (2)",
      "hints": [
-      "Less O₂.",
-      "NO, CO."
+      "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+      "Key ideas to use: less O₂; NO, CO."
      ],
      "solution": "(i) C₆H₁₄ + 6½O₂ → 6CO + 7H₂O [B1]\n(ii) CO: toxic [B1]\nNO / NO₂: acid rain / smog [B1]",
      "year": "June 2022",
@@ -773,8 +917,8 @@
      "marks": 4,
      "prompt": "2,2-dimethylbutane (50 °C), 2-methylpentane (60 °C), hexane (69 °C). State and explain the trend. (4)",
      "hints": [
-      "Surface contact.",
-      "London forces."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: surface contact; london forces."
      ],
      "solution": "Boiling point increases with less branching [B1]\nStraight chains have more surface contact [B1]\nStronger London forces [B1]\nMore energy needed to overcome [B1]",
      "year": "June 2023",
@@ -786,8 +930,8 @@
      "marks": 4,
      "prompt": "(i) Explain why alkanes are unreactive. (2)\n(ii) Explain why bond angles in alkanes are 109.5°. (2)",
      "hints": [
-      "Non-polar, strong bonds.",
-      "Four bonding pairs."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: non-polar, strong bonds; four bonding pairs."
      ],
      "solution": "(i) C–C and C–H bonds are strong [B1]\nAnd non-polar [B1]\n(ii) Four bonding pairs around each C [B1]\nRepel equally — tetrahedral [B1]",
      "year": "June 2023",
@@ -799,8 +943,8 @@
      "marks": 4,
      "prompt": "(i) Explain why branched alkanes are used in petrol. (1)\n(ii) Give the equation for complete combustion of 2-methylpentane. (1)\n(iii) Explain why incomplete combustion is dangerous. (2)",
      "hints": [
-      "Efficient burning.",
-      "CO."
+      "Work out where each gas comes from: incomplete burning gives carbon monoxide and soot, sulfur impurities give SO₂, and hot engines join nitrogen and oxygen.",
+      "Key ideas to use: efficient burning; CO."
      ],
      "solution": "(i) Burn more efficiently / prevent knocking [B1]\n(ii) C₆H₁₄ + 9½O₂ → 6CO₂ + 7H₂O [B1]\n(iii) CO forms [B1]\nToxic — binds haemoglobin [B1]",
      "year": "June 2023",
@@ -825,8 +969,8 @@
      "marks": 11,
      "prompt": "(i) Outline the mechanism for methane with chlorine, naming each stage. (5)\n(ii) Give two limitations of radical substitution in synthesis. (2)\n(iii) Give the number of monochloro isomers of 2-methylbutane. (2)\n(iv) Explain the term homolytic fission. (2)",
      "hints": [
-      "Further substitution.",
-      "Each H environment."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: further substitution; each H environment."
      ],
      "solution": "(i) Initiation: Cl₂ → 2Cl• (UV) [B1]\nPropagation: CH₄ + Cl• → CH₃• + HCl [B1]\nCH₃• + Cl₂ → CH₃Cl + Cl• [B1]\nTermination: CH₃• + Cl• → CH₃Cl [B1]\nTermination: 2CH₃• → C₂H₆ [B1]\n(ii) Further substitution gives a mixture [B1]\nSubstitution at different positions on the chain [B1]\n(iii) 4 [B1 B1]\n(iv) Covalent bond breaks [B1]\nEach atom takes one electron, forming radicals [B1]",
      "year": "June 2023",
@@ -838,8 +982,8 @@
      "marks": 11,
      "prompt": "(i) Give an equation for cracking decane into an alkane and two molecules of ethene. (1)\n(ii) Explain the bonding in a C=C bond. (3)\n(iii) Explain why alkenes are more reactive than alkanes. (2)\n(iv) Outline the mechanism for ethene with HBr. (3)\n(v) Name the product. (2)",
      "hints": [
-      "σ + π.",
-      "Electron-rich π."
+      "Cracking breaks long hydrocarbon chains into shorter, more useful ones. The carbons and hydrogens on each side must balance.",
+      "Key ideas to use: σ + π; electron-rich π."
      ],
      "solution": "(i) C₁₀H₂₂ → C₆H₁₄ + 2C₂H₄ [B1]\n(ii) σ bond from head-on overlap [B1]\nπ bond from sideways overlap of p orbitals [B1]\nAbove and below the plane [B1]\n(iii) π bond has low bond enthalpy [B1]\nElectron density exposed to electrophiles [B1]\n(iv) Arrow from C=C to H of H–Br; H–Br bond breaks [B1]\nCarbocation [B1]\nBr⁻ attacks [B1]\n(v) Bromoethane [B1 B1]",
      "year": "June 2023",
@@ -896,8 +1040,8 @@
      "marks": 6,
      "prompt": "(i) Outline the mechanism for 1-bromobutane with OH⁻. (3)\n(ii) Explain why CFCs damage the ozone layer, with equations. (3)",
      "hints": [
-      "Nucleophilic substitution.",
-      "Cl• radical."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: nucleophilic substitution; Cl• radical."
      ],
      "solution": "(i) OH⁻ attacks δ+ C [B1]\nC–Br breaks heterolytically [B1]\nButan-1-ol + Br⁻ [B1]\n(ii) UV breaks C–Cl, forming Cl• [B1]\nCl• + O₃ → ClO• + O₂ [B1]\nClO• + O → Cl• + O₂; Cl• regenerated [B1]",
      "year": "June 2022",
@@ -922,8 +1066,8 @@
      "marks": 14,
      "prompt": "(i) Outline the mechanism for 2-bromopropane with aqueous NaOH. (3)\n(ii) Give the conditions for elimination instead. (2)\n(iii) Give the product of 1-bromopropane with KCN and its use. (2)\n(iv) Give the product with excess NH₃. (1)\n(v) Explain the order of hydrolysis rate RI > RBr > RCl. (2)\n(vi) Describe an experiment to compare rates. (4)",
      "hints": [
-      "Nucleophilic substitution.",
-      "AgNO₃ in ethanol."
+      "Compare two experiments where only one concentration changes. See what happens to the rate: no change is order 0, doubling is order 1, four times is order 2.",
+      "Key ideas to use: nucleophilic substitution; agNO₃ in ethanol."
      ],
      "solution": "(i) OH⁻ attacks δ+ C [B1]\nC–Br breaks heterolytically [B1]\nPropan-2-ol + Br⁻ [B1]\n(ii) Ethanolic KOH [B1]\nHeat [B1]\n(iii) Butanenitrile [B1]\nIncreases chain length [B1]\n(iv) Propylamine [B1]\n(v) C–I bond weakest [B1]\nBreaks most easily [B1]\n(vi) Add each haloalkane to ethanol + AgNO₃(aq) [B1]\nAt the same temperature (water bath) [B1]\nTime until precipitate appears [B1]\nAgI forms fastest [B1]",
      "year": "June 2023",
@@ -935,8 +1079,8 @@
      "marks": 14,
      "prompt": "(i) Explain why alcohols are less volatile than alkanes of similar Mr. (2)\n(ii) Explain why short-chain alcohols are soluble in water. (2)\n(iii) Give the products of propan-1-ol oxidised by distilling and by reflux. (4)\n(iv) Explain the colour change. (1)\n(v) Give the product of propan-1-ol with HBr. (1)\n(vi) Outline the dehydration of propan-2-ol. (4)",
      "hints": [
-      "H bonds.",
-      "Orange → green."
+      "Match the reaction to its pattern: acid + metal gives salt + hydrogen, acid + base gives salt + water, and carbonates also give carbon dioxide. The acid decides the salt's name.",
+      "Key ideas to use: H bonds; orange → green."
      ],
      "solution": "(i) Alcohols form hydrogen bonds [B1]\nStronger than London forces [B1]\n(ii) OH forms hydrogen bonds with water [B1]\nShort non-polar chain [B1]\n(iii) Distil: propanal [B1]\nCH₃CH₂CH₂OH + [O] → CH₃CH₂CHO + H₂O [B1]\nReflux: propanoic acid [B1]\nCH₃CH₂CH₂OH + 2[O] → CH₃CH₂COOH + H₂O [B1]\n(iv) Orange to green [B1]\n(v) 1-bromopropane [B1]\n(vi) Heat with conc. H₃PO₄ [B1]\nOH protonated, water lost [B1]\nCarbocation loses H⁺ [B1]\nGives propene [B1]",
      "year": "June 2023",
@@ -1025,8 +1169,8 @@
      "marks": 5,
      "prompt": "The mass spectrum of an alcohol has M⁺ at m/z 60 and a large peak at m/z 31.\n(i) Give the molecular formula. (1)\n(ii) Identify the fragment at 31 and the alcohol. (2)\n(iii) Explain what the M+1 peak is. (1)\n(iv) Write an equation for the fragmentation forming the m/z 31 ion. (1)",
      "hints": [
-      "C₃H₈O.",
-      "CH₂OH⁺."
+      "Relative atomic mass is a weighted mean: multiply each isotope's mass by its abundance, add them up, then divide by the total abundance.",
+      "Key ideas to use: C₃H₈O; CH₂OH⁺."
      ],
      "solution": "(i) C₃H₈O [B1]\n(ii) CH₂OH⁺ [B1]\nPropan-1-ol [B1]\n(iii) Molecules containing a ¹³C atom [B1]\n(iv) [CH₃CH₂CH₂OH]⁺ → CH₂OH⁺ + •CH₂CH₃ [B1]",
      "year": "June 2023",
@@ -1038,8 +1182,8 @@
      "marks": 5,
      "prompt": "Compound P has 64.9 % C, 13.5 % H and 21.6 % O. M⁺ is at 74. IR shows a broad peak at 3350 cm⁻¹ and no C=O. P isn't oxidised by acidified dichromate.\nIdentify P, explaining each piece of evidence. (5)",
      "hints": [
-      "C₄H₁₀O.",
-      "Tertiary alcohol."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: C₄H₁₀O; tertiary alcohol."
      ],
      "solution": "Empirical C₄H₁₀O; Mr 74, so molecular formula C₄H₁₀O [B1]\n3350 cm⁻¹: O–H of an alcohol [B1]\nNo C=O, so not a carbonyl [B1]\nNot oxidised, so a tertiary alcohol [B1]\nP is 2-methylpropan-2-ol [B1]",
      "year": "June 2023",
@@ -1051,8 +1195,8 @@
      "marks": 4,
      "prompt": "(i) Name the compound used for proton exchange in NMR. (1)\n(ii) Give the ester most likely to show a peak at m/z 43: methyl ethanoate, ethyl methanoate or methyl propanoate. (1)\n(iii) Give the IR evidence for an alcohol and for a carboxylic acid. (2)",
      "hints": [
-      "D₂O.",
-      "CH₃CO⁺."
+      "Look for the –OH group. Alcohols burn, can be oxidised to carboxylic acids, and can be made from sugar by fermentation or from ethene and steam.",
+      "Key ideas to use: D₂O; CH₃CO⁺."
      ],
      "solution": "(i) D₂O [B1]\n(ii) Methyl ethanoate (CH₃CO⁺) [B1]\n(iii) Alcohol: broad O–H 3200–3600 cm⁻¹ [B1]\nAcid: very broad O–H 2500–3300 and C=O 1630–1820 cm⁻¹ [B1]",
      "year": "June 2023",
@@ -1109,8 +1253,8 @@
      "marks": 8,
      "prompt": "N₂ + 3H₂ ⇌ 2NH₃, ΔH = −92 kJ mol⁻¹. 1.20 mol N₂ and 3.60 mol H₂ in 8.00 dm³ at 550 °C give 0.160 mol NH₃.\n(i) Calculate Kc with units. (4)\n(ii) Explain why industry doesn't use the conditions giving maximum yield. (2)\n(iii) Fe₃O₄(s) + 4H₂(g) ⇌ 3Fe(s) + 4H₂O(g): Kp falls as temperature falls. Deduce whether the forward reaction is exo- or endothermic. (1)\n(iv) Explain the effect of pressure on this equilibrium. (1)",
      "hints": [
-      "Divide by 8.00.",
-      "Equal gas moles."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: divide by 8.00; equal gas moles."
      ],
      "solution": "(i) N₂ 1.12, H₂ 3.36 mol at equilibrium [M1]\n[N₂] 0.140, [H₂] 0.420, [NH₃] 0.0200 [M1]\nKc = 0.0200² / (0.140 × 0.420³) = 0.0386 [M1]\ndm⁶ mol⁻² [A1]\n(ii) Low temperature too slow; high pressure expensive / dangerous [B1]\nCompromise conditions [B1]\n(iii) Endothermic [B1]\n(iv) No effect — 4 mol gas on each side [B1]",
      "year": "June 2022",
@@ -1122,8 +1266,8 @@
      "marks": 8,
      "prompt": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g). At equilibrium: 0.20 mol SO₂, 0.10 mol O₂, 1.70 mol SO₃; total pressure 200 kPa.\n(i) Calculate partial pressures. (3)\n(ii) Calculate Kp with units. (3)\n(iii) Explain the effect of temperature on Kp (ΔH negative). (2)",
      "hints": [
-      "Total 2.00 mol.",
-      "kPa⁻¹."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: total 2.00 mol; kPa⁻¹."
      ],
      "solution": "(i) x: 0.10, 0.05, 0.85 [M1]\np(SO₂) 20, p(O₂) 10 [M1]\np(SO₃) 170 kPa [A1]\n(ii) Kp = 170² / (20² × 10) [M1]\n= 7.23 [A1]\nkPa⁻¹ [B1]\n(iii) Increasing T decreases Kp [B1]\nExothermic forward reaction [B1]",
      "year": "June 2022",
@@ -1174,8 +1318,8 @@
      "marks": 13,
      "prompt": "2NO₂ ⇌ N₂O₄, ΔH = −57.4 kJ mol⁻¹. 6.00 mol NO₂ gives 5.40 mol NO₂ at equilibrium; total pressure 5.00 atm.\n(i) Calculate Kp with units. (5)\n(ii) Explain why the effect of raising both temperature and pressure on [N₂O₄] is hard to predict. (3)\n(iii) N₂O₄ with O₂ gives oxide A; 0.280 g of A occupies 74.0 cm³ at 75.0 °C and 101 kPa. Find its formula. (5)",
      "hints": [
-      "0.30 mol N₂O₄.",
-      "Opposing effects."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: 0.30 mol N₂O₄; opposing effects."
      ],
      "solution": "(i) n(N₂O₄) = 0.30; total = 5.70 mol [M1]\np(NO₂) = 5.40 / 5.70 × 5.00 = 4.74 atm [M1]\np(N₂O₄) = 0.263 atm [M1]\nKp = p(N₂O₄) / p(NO₂)² = 0.0117 [M1]\natm⁻¹ [A1]\n(ii) Higher T shifts left (endothermic direction) [B1]\nHigher pressure shifts right (fewer moles) [B1]\nEffects oppose, so net result depends on size of each [B1]\n(iii) n = 101 000 × 7.40 × 10⁻⁵ / (8.314 × 348) [M1]\n= 2.58 × 10⁻³ mol [M1]\nM = 0.280 / 2.58 × 10⁻³ = 108 [M1]\nN₂Oₓ: 28 + 16x = 108 [M1]\nN₂O₅ [A1]",
      "year": "June 2023",
@@ -1200,13 +1344,61 @@
      "marks": 13,
      "prompt": "PCl₅ ⇌ PCl₃ + Cl₂. 1.00 mol PCl₅ dissociates 40 % at 250 °C and 150 kPa.\n(i) Calculate equilibrium moles and mole fractions. (4)\n(ii) Calculate Kp with units. (3)\n(iii) Explain the effect of increasing pressure on the percentage dissociation. (2)\n(iv) The reaction is endothermic. Explain the effect of temperature on Kp. (2)\n(v) Explain why a catalyst has no effect on Kp. (2)",
      "hints": [
-      "Total 1.40.",
-      "kPa."
+      "Ask how the system can oppose the change. Raising pressure favours the side with fewer gas molecules, and raising temperature favours the endothermic direction.",
+      "Key ideas to use: total 1.40; kPa."
      ],
      "solution": "(i) PCl₅ 0.60; PCl₃ 0.40; Cl₂ 0.40 [M1]\nTotal 1.40 [M1]\nx(PCl₅) 0.429 [M1]\nx(PCl₃) = x(Cl₂) = 0.286 [A1]\n(ii) p(PCl₃) = p(Cl₂) = 42.9; p(PCl₅) = 64.3 kPa [M1]\nKp = 42.9² / 64.3 = 28.6 [M1]\nkPa [A1]\n(iii) Decreases [B1]\nEquilibrium shifts to fewer gas moles [B1]\n(iv) Kp increases [B1]\nEndothermic forward direction favoured [B1]\n(v) Speeds forward and reverse equally [B1]\nEquilibrium composition unchanged [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q19",
      "subtopic": "Kp from data"
+    },
+    {
+     "id": "chem-ocra-vis-halflife",
+     "marks": 7,
+     "prompt": "The graph shows how the concentration of reactant X changes with time as it decomposes at constant temperature.\n(a) Use two successive half-lives to show that the reaction is first order with respect to X. (3)\n(b) Calculate the rate constant and give its units. (2)\n(c) Calculate the rate of reaction at t = 0. Include units. (2)",
+     "hints": [
+      "Find the time taken for the concentration to halve, then to halve again.",
+      "For a first-order reaction, k = ln 2 ÷ half-life and rate = k[X]."
+     ],
+     "solution": "(a) 1.6 to 0.80 mol dm⁻³ takes about 20 s [B1]\n0.80 to 0.40 mol dm⁻³ takes about another 20 s [B1]\nThe half-life is constant, so the reaction is first order [B1]\n(b) k = ln 2 ÷ 20 = 0.0347 [M1]\ns⁻¹ [A1]\n(c) Rate = k[X] = 0.0347 × 1.6 = 0.0555 [M1]\nmol dm⁻³ s⁻¹ [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "First-order half-life",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"107.2\" y1=\"16\" x2=\"107.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"172.8\" y1=\"16\" x2=\"172.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"205.6\" y1=\"16\" x2=\"205.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">40</text><line x1=\"238.4\" y1=\"16\" x2=\"238.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"271.2\" y1=\"16\" x2=\"271.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">60</text><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"336.8\" y1=\"16\" x2=\"336.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"369.6\" y1=\"16\" x2=\"369.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">80</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.0</text><line x1=\"58\" y1=\"227.9\" x2=\"386\" y2=\"227.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"213.8\" x2=\"386\" y2=\"213.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"217.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.2</text><line x1=\"58\" y1=\"199.6\" x2=\"386\" y2=\"199.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"189.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.4</text><line x1=\"58\" y1=\"171.4\" x2=\"386\" y2=\"171.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"157.3\" x2=\"386\" y2=\"157.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"161.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.6</text><line x1=\"58\" y1=\"143.1\" x2=\"386\" y2=\"143.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.8</text><line x1=\"58\" y1=\"114.9\" x2=\"386\" y2=\"114.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"100.8\" x2=\"386\" y2=\"100.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"104.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1.0</text><line x1=\"58\" y1=\"86.6\" x2=\"386\" y2=\"86.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"76.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1.2</text><line x1=\"58\" y1=\"58.4\" x2=\"386\" y2=\"58.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"44.3\" x2=\"386\" y2=\"44.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"48.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1.4</text><line x1=\"58\" y1=\"30.1\" x2=\"386\" y2=\"30.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1.6</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,16 63.5,26.2 68.9,36 74.4,45.3 79.9,54.1 85.3,62.6 90.8,70.7 96.3,78.5 101.7,85.8 107.2,92.9 112.7,99.6 118.1,106.1 123.6,112.2 129.1,118.1 134.5,123.7 140,129 145.5,134.1 150.9,139 156.4,143.6 161.9,148.1 167.3,152.3 172.8,156.4 178.3,160.2 183.7,163.9 189.2,167.4 194.7,170.8 200.1,174 205.6,177.1 211.1,180 216.5,182.8 222,185.5 227.5,188.1 232.9,190.5 238.4,192.8 243.9,195 249.3,197.2 254.8,199.2 260.3,201.1 265.7,203 271.2,204.7 276.7,206.4 282.1,208 287.6,209.5 293.1,211 298.5,212.4 304,213.8 309.5,215 314.9,216.2 320.4,217.4 325.9,218.5 331.3,219.6 336.8,220.6 342.3,221.6 347.7,222.5 353.2,223.4 358.7,224.2 364.1,225 369.6,225.8 375.1,226.5 380.5,227.2 386,227.9\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / s</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">[X] / mol dm⁻³</text></svg>",
+      "alt": "Concentration falls exponentially from 1.6 mol/dm³ and halves every 20 s."
+     }
+    },
+    {
+     "id": "chem-ocra-vis-initrates",
+     "marks": 7,
+     "prompt": "P and Q react together in solution. The table shows initial rates measured at constant temperature.\n(a) Deduce the order of reaction with respect to P and with respect to Q, explaining your reasoning. (4)\n(b) Write the rate equation. (1)\n(c) Calculate the rate constant, including units. (2)",
+     "hints": [
+      "Compare two experiments in which only one concentration changes.",
+      "Substitute one row of data into your rate equation. Work out the units from the overall order."
+     ],
+     "solution": "(a) Experiments 1 and 2: [P] doubles, [Q] is constant and the rate increases by a factor of 2 [M1]\nSo the reaction is first order with respect to P [A1]\nExperiments 2 and 3: [Q] triples, [P] is constant and the rate increases by a factor of 3 [M1]\nSo the reaction is first order with respect to Q [A1]\n(b) rate = k[P][Q] [B1]\n(c) k = 3.50 × 10⁻⁴ ÷ (0.10 × 0.10) = 0.035 [M1]\ndm³ mol⁻¹ s⁻¹ [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Orders from initial rates",
+     "table": "Experiment | [P] / mol dm⁻³ | [Q] / mol dm⁻³ | Initial rate / mol dm⁻³ s⁻¹\n1 | 0.10 | 0.10 | 3.50 × 10⁻⁴\n2 | 0.20 | 0.10 | 7.00 × 10⁻⁴\n3 | 0.20 | 0.30 | 2.10 × 10⁻³"
+    },
+    {
+     "id": "chem-ocra-vis-arrhenius",
+     "marks": 7,
+     "prompt": "The rate constant k for a reaction was measured at several temperatures. The graph shows ln k plotted against 1/T.\n(a) Determine the gradient of the line. Include units. (3)\n(b) Calculate the activation energy in kJ mol⁻¹. (R = 8.31 J K⁻¹ mol⁻¹) (2)\n(c) A catalyst is added and the experiment repeated. State and explain how the gradient would change. (2)",
+     "hints": [
+      "ln k = −Ea/RT + ln A, so the gradient is −Ea/R.",
+      "The 1/T axis is in units of 10⁻³ K⁻¹. Convert joules to kilojoules at the end."
+     ],
+     "solution": "(a) Gradient = (−6.1 − (−2.5)) ÷ ((3.4 − 3.0) × 10⁻³) [M1]\n= −9000 [A1]\nK [B1]\n(b) Ea = −gradient × R = 9000 × 8.31 = 74800 J mol⁻¹ [M1]\n= 74.8 kJ mol⁻¹ [A1]\n(c) The gradient would be less steep (less negative) [B1]\nA catalyst provides a route with a lower activation energy, and the gradient is −Ea/R [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Arrhenius plots",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.0</text><line x1=\"99\" y1=\"16\" x2=\"99\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.1</text><line x1=\"181\" y1=\"16\" x2=\"181\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.2</text><line x1=\"263\" y1=\"16\" x2=\"263\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.3</text><line x1=\"345\" y1=\"16\" x2=\"345\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.4</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−7</text><line x1=\"58\" y1=\"234.5\" x2=\"386\" y2=\"234.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"226.9\" x2=\"386\" y2=\"226.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"211.9\" x2=\"386\" y2=\"211.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"204.3\" x2=\"386\" y2=\"204.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"208.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−6</text><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"189.3\" x2=\"386\" y2=\"189.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"181.7\" x2=\"386\" y2=\"181.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"166.7\" x2=\"386\" y2=\"166.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"170.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−5</text><line x1=\"58\" y1=\"159.1\" x2=\"386\" y2=\"159.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"144.1\" x2=\"386\" y2=\"144.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"136.5\" x2=\"386\" y2=\"136.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−4</text><line x1=\"58\" y1=\"121.5\" x2=\"386\" y2=\"121.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"113.9\" x2=\"386\" y2=\"113.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"98.9\" x2=\"386\" y2=\"98.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"91.3\" x2=\"386\" y2=\"91.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"95.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−3</text><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"76.3\" x2=\"386\" y2=\"76.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"68.7\" x2=\"386\" y2=\"68.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"53.7\" x2=\"386\" y2=\"53.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"57.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−2</text><line x1=\"58\" y1=\"46.1\" x2=\"386\" y2=\"46.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"31.1\" x2=\"386\" y2=\"31.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"23.5\" x2=\"386\" y2=\"23.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−1</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,72.5 386,208.1\" /><line x1=\"54\" y1=\"68.5\" x2=\"62\" y2=\"76.5\" /><line x1=\"54\" y1=\"76.5\" x2=\"62\" y2=\"68.5\" /><line x1=\"136\" y1=\"102.4\" x2=\"144\" y2=\"110.4\" /><line x1=\"136\" y1=\"110.4\" x2=\"144\" y2=\"102.4\" /><line x1=\"218\" y1=\"136.3\" x2=\"226\" y2=\"144.3\" /><line x1=\"218\" y1=\"144.3\" x2=\"226\" y2=\"136.3\" /><line x1=\"300\" y1=\"170.2\" x2=\"308\" y2=\"178.2\" /><line x1=\"300\" y1=\"178.2\" x2=\"308\" y2=\"170.2\" /><line x1=\"382\" y1=\"204.1\" x2=\"390\" y2=\"212.1\" /><line x1=\"382\" y1=\"212.1\" x2=\"390\" y2=\"204.1\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1/T / 10⁻³ K⁻¹</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">ln k</text></svg>",
+      "alt": "Straight line from (3.0, -2.5) to (3.4, -6.1)."
+     }
     }
    ]
   },
@@ -1297,8 +1489,8 @@
      "marks": 8,
      "prompt": "(i) Calculate the pH of water at 40 °C (Kw = 2.92 × 10⁻¹⁴). (2)\n(ii) Explain why water is neutral at both 25 and 40 °C. (1)\n(iii) Write the equation for Sr with water. (1)\n(iv) 0.145 g of Sr(OH)₂ (Mr 121.6) is in 250.0 cm³ at 40 °C. Calculate the pH. (4)",
      "hints": [
-      "√Kw.",
-      "2 OH⁻."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: √Kw; 2 OH⁻."
      ],
      "solution": "(i) [H⁺] = √(2.92 × 10⁻¹⁴) = 1.71 × 10⁻⁷ [M1]\npH = 6.77 [A1]\n(ii) [H⁺] = [OH⁻] at each temperature [B1]\n(iii) Sr + 2H₂O → Sr(OH)₂ + H₂ [B1]\n(iv) n = 1.19 × 10⁻³; [Sr(OH)₂] = 4.77 × 10⁻³ [M1]\n[OH⁻] = 9.54 × 10⁻³ [M1]\n[H⁺] = 2.92 × 10⁻¹⁴ / 9.54 × 10⁻³ = 3.06 × 10⁻¹² [M1]\npH = 11.51 [A1]",
      "year": "June 2023",
@@ -1310,8 +1502,8 @@
      "marks": 8,
      "prompt": "(i) Define strong and weak acid. (2)\n(ii) Explain what monobasic means. (1)\n(iii) Calculate the % dissociation of 0.100 mol dm⁻³ methanoic acid (Ka 1.78 × 10⁻⁴). (3)\n(iv) Calculate the pH of 0.0250 mol dm⁻³ H₂SO₄, assuming full dissociation. (2)",
      "hints": [
-      "Full vs partial.",
-      "One H⁺."
+      "pH measures hydrogen ion concentration: ten times more H⁺ lowers the pH by 1. A strong acid is fully ionised and a weak acid only partly.",
+      "Key ideas to use: full vs partial; one H⁺."
      ],
      "solution": "(i) Strong: fully dissociates [B1]\nWeak: partially dissociates [B1]\n(ii) Releases one H⁺ per molecule [B1]\n(iii) [H⁺] = √(1.78 × 10⁻⁵) = 4.22 × 10⁻³ [M1]\n% = 4.22 × 10⁻³ / 0.100 × 100 [M1]\n= 4.2 % [A1]\n(iv) [H⁺] = 0.0500 [M1]\npH = 1.30 [A1]",
      "year": "June 2023",
@@ -1336,8 +1528,8 @@
      "marks": 5,
      "prompt": "Calculate the mass of sodium ethanoate (Mr 82.0) to add to 500 cm³ of 0.200 mol dm⁻³ ethanoic acid (Ka 1.75 × 10⁻⁵) to make a pH 5.00 buffer. (5)",
      "hints": [
-      "[A⁻] = Ka[HA]/[H⁺].",
-      "× volume."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: [A⁻] = Ka[HA]/[H⁺]; × volume."
      ],
      "solution": "[H⁺] = 1.00 × 10⁻⁵ [M1]\n[A⁻] = 1.75 × 10⁻⁵ × 0.200 / 1.00 × 10⁻⁵ = 0.350 [M1]\nn = 0.350 × 0.500 = 0.175 [M1]\nMass = 0.175 × 82.0 [M1]\n= 14.4 g [A1]",
      "year": "June 2023",
@@ -1349,13 +1541,30 @@
      "marks": 5,
      "prompt": "(i) Explain how an ethanoic acid / sodium ethanoate buffer responds to added acid and alkali. (4)\n(ii) Explain why a buffer has a limited capacity. (1)",
      "hints": [
-      "Equilibrium shifts.",
-      "Reservoir runs out."
+      "Match the reaction to its pattern: acid + metal gives salt + hydrogen, acid + base gives salt + water, and carbonates also give carbon dioxide. The acid decides the salt's name.",
+      "Key ideas to use: equilibrium shifts; reservoir runs out."
      ],
      "solution": "(i) CH₃COOH ⇌ H⁺ + CH₃COO⁻ [B1]\nAdded H⁺ reacts with CH₃COO⁻; equilibrium shifts left [B1]\nAdded OH⁻ reacts with H⁺; CH₃COOH dissociates, shifting right [B1]\nRatio changes little, so pH nearly constant [B1]\n(ii) Once the acid or salt is used up it can't resist further change [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q20(e)–(f)",
      "subtopic": "Buffer action"
+    },
+    {
+     "id": "chem-ocra-vis-curve",
+     "marks": 8,
+     "prompt": "25.0 cm³ of methanoic acid was titrated with 0.100 mol dm⁻³ sodium hydroxide. The graph shows how the pH changed.\n(a) State the volume of sodium hydroxide at the equivalence point. (1)\n(b) Calculate the initial concentration of the acid. (2)\n(c) Use the pH at half-equivalence to determine Ka for the acid. (3)\n(d) Methyl orange changes colour between pH 3.1 and 4.4, and phenolphthalein between pH 8.3 and 10.0. State and explain which is suitable for this titration. (2)",
+     "hints": [
+      "The equivalence point is in the middle of the steep section.",
+      "At half-equivalence [HA] = [A⁻], so pH = pKa."
+     ],
+     "solution": "(a) 30.0 cm³ [B1]\n(b) n(NaOH) = 0.100 × 30.0 ÷ 1000 = 3.00 × 10⁻³ mol = n(acid) [M1]\nConcentration = 3.00 × 10⁻³ ÷ 0.0250 = 0.120 mol dm⁻³ [A1]\n(c) Half-equivalence is at 15.0 cm³ [M1]\nHere pH ≈ 3.8 = pKa [M1]\nKa = 10^(−3.8) = 1.6 × 10⁻⁴ mol dm⁻³ (allow values from pH 3.7 to 3.9) [A1]\n(d) Phenolphthalein [B1]\nIts colour change lies within the steep part of the curve, but methyl orange would change before the equivalence point [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Titration curves and Ka",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"90.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"107.2\" y1=\"16\" x2=\"107.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"123.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"156.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"172.8\" y1=\"16\" x2=\"172.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"189.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">16</text><line x1=\"205.6\" y1=\"16\" x2=\"205.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"238.4\" y1=\"16\" x2=\"238.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"254.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">24</text><line x1=\"271.2\" y1=\"16\" x2=\"271.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"287.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">28</text><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"320.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">32</text><line x1=\"336.8\" y1=\"16\" x2=\"336.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"353.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">36</text><line x1=\"369.6\" y1=\"16\" x2=\"369.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">40</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"233.9\" x2=\"386\" y2=\"233.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"225.9\" x2=\"386\" y2=\"225.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"217.8\" x2=\"386\" y2=\"217.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"209.7\" x2=\"386\" y2=\"209.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"213.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2</text><line x1=\"58\" y1=\"201.6\" x2=\"386\" y2=\"201.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"193.6\" x2=\"386\" y2=\"193.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"177.4\" x2=\"386\" y2=\"177.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"181.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4</text><line x1=\"58\" y1=\"169.4\" x2=\"386\" y2=\"169.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"161.3\" x2=\"386\" y2=\"161.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"153.2\" x2=\"386\" y2=\"153.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"145.1\" x2=\"386\" y2=\"145.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"149.1\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">6</text><line x1=\"58\" y1=\"137.1\" x2=\"386\" y2=\"137.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"120.9\" x2=\"386\" y2=\"120.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"112.9\" x2=\"386\" y2=\"112.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"116.9\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">8</text><line x1=\"58\" y1=\"104.8\" x2=\"386\" y2=\"104.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"96.7\" x2=\"386\" y2=\"96.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"88.6\" x2=\"386\" y2=\"88.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"80.6\" x2=\"386\" y2=\"80.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"84.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"64.4\" x2=\"386\" y2=\"64.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"56.4\" x2=\"386\" y2=\"56.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"48.3\" x2=\"386\" y2=\"48.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"52.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">12</text><line x1=\"58\" y1=\"40.2\" x2=\"386\" y2=\"40.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"32.1\" x2=\"386\" y2=\"32.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"24.1\" x2=\"386\" y2=\"24.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">14</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,204.2 58.8,203.8 59.6,203.5 60.5,203.2 61.3,202.9 62.1,202.5 62.9,202.2 63.7,201.9 64.6,201.6 65.4,201.3 66.2,201 67,200.7 67.8,200.4 68.7,200.1 69.5,199.8 70.3,199.5 71.1,199.3 71.9,199 72.8,198.7 73.6,198.5 74.4,198.2 75.2,198 76,197.7 76.9,197.5 77.7,197.2 78.5,197 79.3,196.8 80.1,196.6 81,196.3 81.8,196.1 82.6,195.9 83.4,195.7 84.2,195.5 85.1,195.3 85.9,195.1 86.7,194.9 87.5,194.7 88.3,194.5 89.2,194.3 90,194.2 90.8,194 91.6,193.8 92.4,193.6 93.3,193.5 94.1,193.3 94.9,193.1 95.7,193 96.5,192.8 97.4,192.6 98.2,192.5 99,192.3 99.8,192.2 100.6,192 101.5,191.9 102.3,191.7 103.1,191.6 103.9,191.4 104.7,191.3 105.6,191.2 106.4,191 107.2,190.9 108,190.7 108.8,190.6 109.7,190.5 110.5,190.3 111.3,190.2 112.1,190.1 112.9,189.9 113.8,189.8 114.6,189.7 115.4,189.6 116.2,189.4 117,189.3 117.9,189.2 118.7,189.1 119.5,189 120.3,188.8 121.1,188.7 122,188.6 122.8,188.5 123.6,188.4 124.4,188.3 125.2,188.1 126.1,188 126.9,187.9 127.7,187.8 128.5,187.7 129.3,187.6 130.2,187.5 131,187.4 131.8,187.3 132.6,187.1 133.4,187 134.3,186.9 135.1,186.8 135.9,186.7 136.7,186.6 137.5,186.5 138.4,186.4 139.2,186.3 140,186.2 140.8,186.1 141.6,186 142.5,185.9 143.3,185.8 144.1,185.7 144.9,185.6 145.7,185.5 146.6,185.4 147.4,185.3 148.2,185.2 149,185.1 149.8,185 150.7,184.9 151.5,184.8 152.3,184.7 153.1,184.6 153.9,184.5 154.8,184.4 155.6,184.3 156.4,184.2 157.2,184.1 158,184 158.9,183.9 159.7,183.8 160.5,183.7 161.3,183.6 162.1,183.5 163,183.5 163.8,183.4 164.6,183.3 165.4,183.2 166.2,183.1 167.1,183 167.9,182.9 168.7,182.8 169.5,182.7 170.3,182.6 171.2,182.5 172,182.4 172.8,182.3 173.6,182.2 174.4,182.1 175.3,182 176.1,182 176.9,181.9 177.7,181.8 178.5,181.7 179.4,181.6 180.2,181.5 181,181.4 181.8,181.3 182.6,181.2 183.5,181.1 184.3,181 185.1,180.9 185.9,180.8 186.7,180.7 187.6,180.7 188.4,180.6 189.2,180.5 190,180.4 190.8,180.3 191.7,180.2 192.5,180.1 193.3,180 194.1,179.9 194.9,179.8 195.8,179.7 196.6,179.6 197.4,179.5 198.2,179.4 199,179.3 199.9,179.2 200.7,179.1 201.5,179.1 202.3,179 203.1,178.9 204,178.8 204.8,178.7 205.6,178.6 206.4,178.5 207.2,178.4 208.1,178.3 208.9,178.2 209.7,178.1 210.5,178 211.3,177.9 212.2,177.8 213,177.7 213.8,177.6 214.6,177.5 215.4,177.4 216.3,177.3 217.1,177.2 217.9,177.1 218.7,177 219.5,176.9 220.4,176.8 221.2,176.7 222,176.6 222.8,176.5 223.6,176.4 224.5,176.2 225.3,176.1 226.1,176 226.9,175.9 227.7,175.8 228.6,175.7 229.4,175.6 230.2,175.5 231,175.4 231.8,175.3 232.7,175.1 233.5,175 234.3,174.9 235.1,174.8 235.9,174.7 236.8,174.6 237.6,174.5 238.4,174.3 239.2,174.2 240,174.1 240.9,174 241.7,173.9 242.5,173.7 243.3,173.6 244.1,173.5 245,173.3 245.8,173.2 246.6,173.1 247.4,173 248.2,172.8 249.1,172.7 249.9,172.6 250.7,172.4 251.5,172.3 252.3,172.1 253.2,172 254,171.9 254.8,171.7 255.6,171.6 256.4,171.4 257.3,171.3 258.1,171.1 258.9,171 259.7,170.8 260.5,170.6 261.4,170.5 262.2,170.3 263,170.2 263.8,170 264.6,169.8 265.5,169.6 266.3,169.5 267.1,169.3 267.9,169.1 268.7,168.9 269.6,168.7 270.4,168.5 271.2,168.3 272,168.1 272.8,167.9 273.7,167.7 274.5,167.5 275.3,167.2 276.1,167 276.9,166.8 277.8,166.5 278.6,166.3 279.4,166 280.2,165.8 281,165.5 281.9,165.2 282.7,164.9 283.5,164.6 284.3,164.3 285.1,164 286,163.7 286.8,163.3 287.6,162.9 288.4,162.6 289.2,162.1 290.1,161.7 290.9,161.3 291.7,160.8 292.5,160.3 293.3,159.7 294.2,159.2 295,158.5 295.8,157.8 296.6,157.1 297.4,156.2 298.3,155.3 299.1,154.2 299.9,152.9 300.7,151.3 301.5,149.2 302.4,146.4 303.2,141.5 304,108.9 304.8,76.4 305.6,71.5 306.5,68.7 307.3,66.7 308.1,65.2 308.9,63.9 309.7,62.8 310.6,61.9 311.4,61.1 312.2,60.4 313,59.7 313.8,59.1 314.7,58.6 315.5,58.1 316.3,57.6 317.1,57.1 317.9,56.7 318.8,56.3 319.6,56 320.4,55.6 321.2,55.3 322,55 322.9,54.7 323.7,54.4 324.5,54.1 325.3,53.9 326.1,53.6 327,53.4 327.8,53.1 328.6,52.9 329.4,52.7 330.2,52.5 331.1,52.3 331.9,52.1 332.7,51.9 333.5,51.7 334.3,51.5 335.2,51.3 336,51.2 336.8,51 337.6,50.8 338.4,50.7 339.3,50.5 340.1,50.4 340.9,50.2 341.7,50.1 342.5,50 343.4,49.8 344.2,49.7 345,49.6 345.8,49.4 346.6,49.3 347.5,49.2 348.3,49.1 349.1,49 349.9,48.8 350.7,48.7 351.6,48.6 352.4,48.5 353.2,48.4 354,48.3 354.8,48.2 355.7,48.1 356.5,48 357.3,47.9 358.1,47.8 358.9,47.7 359.8,47.6 360.6,47.5 361.4,47.4 362.2,47.3 363,47.3 363.9,47.2 364.7,47.1 365.5,47 366.3,46.9 367.1,46.8 368,46.8 368.8,46.7 369.6,46.6 370.4,46.5 371.2,46.5 372.1,46.4 372.9,46.3 373.7,46.2 374.5,46.2 375.3,46.1 376.2,46 377,46 377.8,45.9 378.6,45.8 379.4,45.8 380.3,45.7 381.1,45.6 381.9,45.6 382.7,45.5 383.5,45.4 384.4,45.4 385.2,45.3 386,45.3\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Volume of NaOH added / cm³</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">pH</text></svg>",
+      "alt": "Weak acid–strong base titration curve with its equivalence point at 30 cm³ and pH about 3.8 at 15 cm³."
+     }
     }
    ]
   },
@@ -1394,8 +1603,8 @@
      "marks": 6,
      "prompt": "(i) State the signs of ΔH and ΔS when NH₃(g) condenses. (2)\n(ii) Calculate the temperature where ΔG = 0 for a reaction with ΔH = +58 kJ mol⁻¹ and ΔS = +177 J K⁻¹ mol⁻¹. (2)\n(iii) State whether it is feasible above or below this temperature. (2)",
      "hints": [
-      "Gas to liquid.",
-      "T = ΔH/ΔS."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: gas to liquid; T = ΔH/ΔS."
      ],
      "solution": "(i) ΔH negative [B1]\nΔS negative [B1]\n(ii) 58 / 0.177 [M1]\n= 328 K [A1]\n(iii) Above 328 K [B1]\n−TΔS outweighs ΔH [B1]",
      "year": "June 2022",
@@ -1433,8 +1642,8 @@
      "marks": 10,
      "prompt": "Data (kJ mol⁻¹): ΔfH BaI₂ −602; EA I −296; IE1 Ba +503; IE2 Ba +965; atomisation I +107; atomisation Ba +180.\n(i) Write the equations for the atomisation of iodine and the first EA of iodine. (4)\n(ii) Calculate the lattice enthalpy. (2)\n(iii) Explain why IE1 of Mg (738) is greater than that of Sr (550). (2)\n(iv) Explain why IE2 of Sr (1064) is greater than IE1. (2)",
      "hints": [
-      "½I₂(s) → I(g).",
-      "Two I."
+      "Draw the energy cycle and go round it both ways: the totals are equal. Smaller ions with bigger charges attract more strongly.",
+      "Key ideas to use: ½I₂(s) → I(g); two I."
      ],
      "solution": "(i) ½I₂(s) → I(g) [B1 B1]\nI(g) + e⁻ → I⁻(g) [B1 B1]\n(ii) −602 = 180 + 503 + 965 + 2(107) + 2(−296) + LE [M1]\nLE = −1872 kJ mol⁻¹ [A1]\n(iii) Sr outer electron further from nucleus [B1]\nMore shielding, less attraction [B1]\n(iv) Electron removed from a positive ion [B1]\nGreater attraction / less repulsion [B1]",
      "year": "June 2023",
@@ -1446,13 +1655,27 @@
      "marks": 10,
      "prompt": "Data (kJ mol⁻¹) for KF: ΔfH −567; atomisation K +89; IE K +419; atomisation F +79; EA F −328.\n(i) Calculate the lattice enthalpy. (3)\n(ii) Explain the trend in lattice enthalpy from KF to KI. (3)\n(iii) Explain why LE can't be measured directly. (1)\n(iv) Define first electron affinity. (3)",
      "hints": [
-      "Single F.",
-      "Ionic radius."
+      "Draw the energy cycle and go round it both ways: the totals are equal. Smaller ions with bigger charges attract more strongly.",
+      "Key ideas to use: single F; ionic radius."
      ],
      "solution": "(i) −567 = 89 + 419 + 79 − 328 + LE [M1]\n= 259 + LE [M1]\nLE = −826 kJ mol⁻¹ [A1]\n(ii) Less exothermic from KF to KI [B1]\nHalide ion radius increases [B1]\nWeaker attraction between ions [B1]\n(iii) Gaseous ions can't be combined directly in practice [B1]\n(iv) Enthalpy change when each atom in 1 mol of gaseous atoms [B1]\nGains one electron [B1]\nTo form 1 mol of gaseous 1− ions [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q16",
      "subtopic": "Lattice enthalpy"
+    },
+    {
+     "id": "chem-ocra-vis-solution",
+     "marks": 7,
+     "prompt": "Use the data in the table to answer the questions about LiCl. Lattice enthalpy here is the enthalpy change when one mole of the solid forms from its gaseous ions.\n(a) Define the enthalpy change of hydration of an ion. (2)\n(b) Calculate the enthalpy change of solution of LiCl. (3)\n(c) Explain why the enthalpy change of hydration of Li⁺ is more exothermic than that of K⁺. (2)",
+     "hints": [
+      "Dissolving can be split into two steps: separating the ions, then hydrating them.",
+      "Compare the size and charge of the ions and think about how strongly they attract water."
+     ],
+     "solution": "(a) The enthalpy change when one mole of gaseous ions [B1]\ndissolves in water to form an infinitely dilute solution (one mole of aqueous ions) [B1]\n(b) Total hydration = −519 + (−364) = −883 kJ mol⁻¹ [M1]\nΔH(solution) = −ΔH(lattice) + ΔH(hydration) = 848 − 883 [M1]\n= −35 kJ mol⁻¹ [A1]\n(c) Li⁺ is a smaller ion with the same charge, so it has a higher charge density [B1]\nIt attracts the δ− oxygen atoms of water molecules more strongly [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Enthalpy of solution",
+     "table": "Enthalpy change | Value / kJ mol⁻¹\nLattice enthalpy of LiCl | −848\nHydration of Li⁺ | −519\nHydration of Cl⁻ | −364\nHydration of K⁺ | −321"
     }
    ]
   },
@@ -1465,8 +1688,8 @@
      "marks": 5,
      "prompt": "(i) Write the ionic equation for the green precipitate when NaOH(aq) is added to FeSO₄(aq). (1)\n(ii) Fe(OH)₃/Fe(OH)₂ E° = −0.56 V; O₂/OH⁻ E° = +0.40 V. Explain why the precipitate turns brown in air and write the equation. (4)",
      "hints": [
-      "Fe(OH)₂.",
-      "E°cell positive."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: Fe(OH)₂; E°cell positive."
      ],
      "solution": "(i) Fe²⁺(aq) + 2OH⁻(aq) → Fe(OH)₂(s) [B1]\n(ii) O₂ has the more positive E° [B1]\nE°cell = 0.40 − (−0.56) = 0.96 V, so feasible [B1]\nFe(OH)₂ oxidised to brown Fe(OH)₃ [B1]\n4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃ [B1]",
      "year": "June 2022",
@@ -1491,8 +1714,8 @@
      "marks": 5,
      "prompt": "An iron(II) salt solution: 25.0 cm³ needs 23.40 cm³ of 0.0200 mol dm⁻³ KMnO₄.\n(i) Write the equation. (2)\n(ii) Calculate [Fe²⁺]. (3)",
      "hints": [
-      "1 : 5.",
-      "n ÷ V."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 1 : 5; n ÷ V."
      ],
      "solution": "(i) MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺ [B1 B1]\n(ii) n(MnO₄⁻) = 4.68 × 10⁻⁴ [M1]\nn(Fe²⁺) = 2.34 × 10⁻³ [M1]\n[Fe²⁺] = 0.0936 mol dm⁻³ [A1]",
      "year": "June 2022",
@@ -1504,8 +1727,8 @@
      "marks": 7,
      "prompt": "CH₃CHO + 2H⁺ + 2e⁻ ⇌ C₂H₅OH (−0.197 V); Cr₂O₇²⁻ + 14H⁺ + 6e⁻ ⇌ 2Cr³⁺ + 7H₂O (+1.33 V); FeO₄²⁻ + 8H⁺ + 3e⁻ ⇌ Fe³⁺ + 4H₂O (+2.20 V).\n(i) Explain how chromium ions can act as oxidising or reducing agents, with equations. (5)\n(ii) H₂S reacts with acidified MnO₄⁻ to give Mn²⁺ and sulfur. Construct the equation. (2)",
      "hints": [
-      "Compare E° values.",
-      "S²⁻ → S."
+      "Aim for 7 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: compare E° values; S²⁻ → S."
      ],
      "solution": "(i) Cr₂O₇²⁻ is a stronger oxidant than CH₃CHO (1.33 > −0.197) [B1]\nCr₂O₇²⁻ + 8H⁺ + 3C₂H₅OH → 2Cr³⁺ + 7H₂O + 3CH₃CHO [B1]\nFeO₄²⁻ has a more positive E° than Cr₂O₇²⁻ [B1]\nSo Cr³⁺ acts as a reducing agent: equilibrium shifts left [B1]\n2FeO₄²⁻ + 2Cr³⁺ + H₂O → 2Fe³⁺ + Cr₂O₇²⁻ + 2H⁺ [B1]\n(ii) 2MnO₄⁻ + 5H₂S + 6H⁺ → 2Mn²⁺ + 5S + 8H₂O [B1 B1]",
      "year": "June 2022",
@@ -1543,8 +1766,8 @@
      "marks": 10,
      "prompt": "25.0 cm³ portions of river water are titrated with 0.00250 mol dm⁻³ KMnO₄. Burette readings (final/initial): 12.65/0.00; 25.60/12.65; 38.35/25.60.\n(i) Give the colour change at the end point. (1)\n(ii) Calculate the titres and mean. (2)\n(iii) Calculate [Fe²⁺]. (3)\n(iv) To find total iron, excess Zn is added, warmed, cooled and filtered before titrating. E°: Zn²⁺/Zn −0.76; Fe³⁺/Fe²⁺ +0.77; MnO₄⁻/Mn²⁺ +1.51 V. Explain these steps. (4)",
      "hints": [
-      "Pink end point.",
-      "Zn reduces Fe³⁺."
+      "Find the moles of the solution you know everything about, use the equation's ratio, then find the other solution. Average only the concordant titres.",
+      "Key ideas to use: pink end point; zn reduces Fe³⁺."
      ],
      "solution": "(i) Colourless to pale pink [B1]\n(ii) 12.65, 12.95, 12.75 [B1]\nMean of concordant 12.65 and 12.75 = 12.70 cm³ [B1]\n(iii) n(MnO₄⁻) = 3.18 × 10⁻⁵ [M1]\nn(Fe²⁺) = 1.59 × 10⁻⁴ [M1]\n[Fe²⁺] = 6.35 × 10⁻³ mol dm⁻³ [A1]\n(iv) Zn reduces Fe³⁺ to Fe²⁺ (E° Zn more negative) [B1]\nSo all iron is titrated as Fe²⁺ [B1]\nExcess Zn removed by filtering [B1]\nOtherwise Zn would react with MnO₄⁻ and increase the titre [B1]",
      "year": "June 2023",
@@ -1569,13 +1792,31 @@
      "marks": 10,
      "prompt": "(i) Lithium-ion cells: Li⁺ + e⁻ ⇌ Li (−3.04 V); Li⁺ + CoO₂ + e⁻ ⇌ LiCoO₂ (+0.56 V). Calculate the EMF and write the overall reaction. (3)\n(ii) Explain why the cell can be recharged. (1)\n(iii) Write the half-equations for an acidic hydrogen fuel cell. (2)\n(iv) Give two advantages and two disadvantages of hydrogen fuel cells. (4)",
      "hints": [
-      "0.56 − (−3.04).",
-      "Reversible."
+      "The bigger the difference between the two electrodes, the bigger the voltage. For E° values, EMF = positive electrode − negative electrode.",
+      "Key ideas to use: 0.56 − (−3.04); reversible."
      ],
      "solution": "(i) EMF = 3.60 V [B1]\nLi + CoO₂ → LiCoO₂ [B1 B1]\n(ii) Reactions are reversible when current applied [B1]\n(iii) H₂ → 2H⁺ + 2e⁻ [B1]\nO₂ + 4H⁺ + 4e⁻ → 2H₂O [B1]\n(iv) Only product is water [B1]\nMore efficient than combustion [B1]\nH₂ flammable and hard to store [B1]\nH₂ often made using fossil fuels [B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 1 Q21",
      "subtopic": "Storage and fuel cells"
+    },
+    {
+     "id": "chem-ocra-vis-cell",
+     "marks": 7,
+     "prompt": "The diagram shows an electrochemical cell under standard conditions. The table gives the standard electrode potentials.\n(a) State which electrode is the positive electrode. (1)\n(b) Calculate the standard cell potential. (1)\n(c) Write the overall equation for the reaction when the cell supplies a current. (2)\n(d) State the direction of electron flow in the external circuit. (1)\n(e) Describe the function of the salt bridge. (1)\n(f) State the concentration of the metal ions under standard conditions. (1)",
+     "hints": [
+      "The half-cell with the more positive electrode potential is reduced.",
+      "Balance the electrons before adding the two half-equations."
+     ],
+     "solution": "(a) Cu [B1]\n(b) +0.34 − (−0.44) = +0.78 V [B1]\n(c) Correct species on each side: Fe is oxidised and Cu²⁺ is reduced [M1]\nFe + Cu²⁺ → Fe²⁺ + Cu [A1]\n(d) From Fe to Cu [B1]\n(e) It completes the circuit by letting ions move between the solutions [B1]\n(f) 1.00 mol dm⁻³ [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Electrochemical cells",
+     "table": "Half-equation | E° / V\nFe²⁺ + 2e⁻ ⇌ Fe | −0.44\nCu²⁺ + 2e⁻ ⇌ Cu | +0.34",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:450px\"><line x1=\"40\" y1=\"90\" x2=\"40\" y2=\"190\" /><line x1=\"40\" y1=\"190\" x2=\"140\" y2=\"190\" /><line x1=\"140\" y1=\"90\" x2=\"140\" y2=\"190\" /><line x1=\"40\" y1=\"115\" x2=\"140\" y2=\"115\" stroke-width=\"1\"/><line x1=\"220\" y1=\"90\" x2=\"220\" y2=\"190\" /><line x1=\"220\" y1=\"190\" x2=\"320\" y2=\"190\" /><line x1=\"320\" y1=\"90\" x2=\"320\" y2=\"190\" /><line x1=\"220\" y1=\"115\" x2=\"320\" y2=\"115\" stroke-width=\"1\"/><rect x=\"62\" y=\"70\" width=\"14\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.2\"/><rect x=\"284\" y=\"70\" width=\"14\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.2\"/><line x1=\"69\" y1=\"70\" x2=\"69\" y2=\"30\" /><line x1=\"69\" y1=\"30\" x2=\"164\" y2=\"30\" /><line x1=\"196\" y1=\"30\" x2=\"291\" y2=\"30\" /><line x1=\"291\" y1=\"30\" x2=\"291\" y2=\"70\" /><circle cx=\"180\" cy=\"30\" r=\"16\" /><text x=\"180\" y=\"35\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">V</text><path d=\"M112 160 V80 H248 V160\" stroke-width=\"7\" stroke-opacity=\"0.35\"/><text x=\"180\" y=\"72\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">salt bridge</text><text x=\"52\" y=\"85\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">Fe</text><text x=\"312\" y=\"85\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">Cu</text><text x=\"90\" y=\"208\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Fe²⁺(aq)</text><text x=\"270\" y=\"208\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Cu²⁺(aq)</text></svg>",
+      "alt": "Fe electrode in Fe²⁺ solution and Cu electrode in Cu²⁺ solution, joined by a salt bridge and a voltmeter."
+     }
     }
    ]
   },
@@ -1601,8 +1842,8 @@
      "marks": 5,
      "prompt": "(i) Draw cis- and trans-[Pt(NH₃)₂Cl₂]. (2)\n(ii) Explain why cisplatin is used as an anticancer drug. (2)\n(iii) Give the shape and bond angle. (1)",
      "hints": [
-      "Square planar.",
-      "Binds DNA."
+      "Count the bonding pairs and lone pairs around the central atom. Pairs repel to get as far apart as possible, and lone pairs repel more.",
+      "Key ideas to use: square planar; binds DNA."
      ],
      "solution": "(i) cis: Cl adjacent; trans: Cl opposite [B1 B1]\n(ii) Cisplatin binds to DNA (guanine N) [B1]\nPrevents replication of cancer cells [B1]\n(iii) Square planar, 90° [B1]",
      "year": "June 2022",
@@ -1666,8 +1907,8 @@
      "marks": 6,
      "prompt": "(i) Give the H–N–H bond angle in H₂NCH₂COONa and in HOOCCH₂NH₃Cl, and explain. (3)\n(ii) Glycine reacts with copper(II) ethanoate to form Cu(H₂NCH₂COO)₂ and ethanoic acid. Write the equation and describe the two square planar isomers. (3)",
      "hints": [
-      "Lone pair.",
-      "cis and trans."
+      "Metals lose electrons and non-metals gain them until the outer shells are full. The opposite charges then attract strongly in every direction.",
+      "Key ideas to use: lone pair; cis and trans."
      ],
      "solution": "(i) NH₂: 107°; NH₃⁺: 109.5° [B1]\nNH₂ has a lone pair [B1]\nLone pairs repel more than bond pairs [B1]\n(ii) 2H₂NCH₂COOH + Cu(CH₃COO)₂ → Cu(H₂NCH₂COO)₂ + 2CH₃COOH [B1]\nEach glycinate is bidentate (N and O) [B1]\ncis (N atoms adjacent) and trans (N atoms opposite) [B1]",
      "year": "June 2022",
@@ -1679,8 +1920,8 @@
      "marks": 6,
      "prompt": "Give the shape and bond angle of: (i) [Cu(H₂O)₆]²⁺ (2), (ii) [CuCl₄]²⁻ (2), (iii) [Pt(NH₃)₂Cl₂] (2). (6)",
      "hints": [
-      "Coordination number.",
-      "Pt square planar."
+      "Count the bonding pairs and lone pairs around the central atom. Pairs repel to get as far apart as possible, and lone pairs repel more.",
+      "Key ideas to use: coordination number; pt square planar."
      ],
      "solution": "(i) Octahedral [B1]\n90° [B1]\n(ii) Tetrahedral [B1]\n109.5° [B1]\n(iii) Square planar [B1]\n90° [B1]",
      "year": "June 2022",
@@ -1705,8 +1946,8 @@
      "marks": 14,
      "prompt": "(i) Explain d-block element and transition element, and why Sc and Zn are not transition elements. (6)\n(ii) Describe precipitation reactions of Cu²⁺ and Cr³⁺ with NaOH, with equations. (2)\n(iii) Describe ligand substitution of [Cu(H₂O)₆]²⁺ with NH₃. (2)\n(iv) A Co(III) complex has two C₂O₄²⁻ and two H₂O ligands. Give its charge and coordination number. (2)\n(v) Write the equation for Cr₂O₇²⁻ with V³⁺ in acid, forming Cr³⁺ and VO₂⁺. (2)",
      "hints": [
-      "Incomplete d sub-shell.",
-      "Ions."
+      "Transition metals have partly filled d sub-shells. That gives them several oxidation states, coloured compounds and catalytic activity.",
+      "Key ideas to use: incomplete d sub-shell; ions."
      ],
      "solution": "(i) d-block: highest-energy electron in a d sub-shell [B1]\nTransition element: forms an ion with an incomplete d sub-shell [B1]\nSc forms only Sc³⁺: [Ar] 3d⁰ [B1]\nZn forms only Zn²⁺: [Ar] 3d¹⁰ [B1]\nSo neither has a partly-filled d sub-shell ion [B1]\ne.g. Fe²⁺ [Ar] 3d⁶ is a transition metal ion [B1]\n(ii) Cu²⁺ + 2OH⁻ → Cu(OH)₂ (blue) [B1]\nCr³⁺ + 3OH⁻ → Cr(OH)₃ (green) [B1]\n(iii) [Cu(H₂O)₆]²⁺ + 4NH₃ → [Cu(NH₃)₄(H₂O)₂]²⁺ + 4H₂O [B1]\nDeep blue solution [B1]\n(iv) 1− [B1]\n6 [B1]\n(v) Cr₂O₇²⁻ + 3V³⁺ + 2H⁺ → 2Cr³⁺ + 3VO₂⁺ + H₂O [B1 B1]",
      "year": "June 2023",
@@ -1763,8 +2004,8 @@
      "marks": 8,
      "prompt": "(i) Explain why phenols react with Cl₂ much more readily than benzene. (3)\n(ii) Give the product of phenol with bromine water. (2)\n(iii) Explain directing effects of OH and NO₂ groups. (3)",
      "hints": [
-      "Lone pair.",
-      "2,4- vs 3-."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: lone pair; 2,4- vs 3-."
      ],
      "solution": "(i) O lone pair delocalised into ring [B1]\nIncreased electron density [B1]\nPolarises Cl₂ / attracts electrophiles more [B1]\n(ii) 2,4,6-tribromophenol [B1]\nWhite precipitate [B1]\n(iii) OH is 2,4-directing (activating) [B1]\nNO₂ is 3-directing (deactivating) [B1]\nElectron-donating vs withdrawing [B1]",
      "year": "June 2022",
@@ -1802,8 +2043,8 @@
      "marks": 11,
      "prompt": "12.5 cm³ of nitrobenzene (density 1.20 g cm⁻³, Mr 123.0) is nitrated to 1,3-dinitrobenzene (Mr 168.0); 15.0 g of pure product is obtained.\n(i) Outline the mechanism, including how H₂SO₄ acts as a catalyst. (5)\n(ii) Calculate the percentage yield. (3)\n(iii) Describe how to purify the crystals. (3)",
      "hints": [
-      "NO₂⁺.",
-      "Recrystallisation."
+      "Percentage yield = actual mass ÷ maximum theoretical mass × 100. Think about where product could be lost.",
+      "Key ideas to use: NO₂⁺; recrystallisation."
      ],
      "solution": "(i) HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O [B1]\nRing electrons attack NO₂⁺ [B1]\nIntermediate with + charge [B1]\nC–H electrons back into ring; H⁺ lost [B1]\nH⁺ + HSO₄⁻ → H₂SO₄ (catalyst regenerated) [B1]\n(ii) Mass = 15.0 g; n = 0.122 [M1]\nTheoretical = 20.5 g [M1]\nYield = 73.2 % [A1]\n(iii) Dissolve in minimum hot solvent (ethanol) [B1]\nCool to crystallise [B1]\nFilter under reduced pressure, wash with cold solvent, dry [B1]",
      "year": "June 2023",
@@ -1815,8 +2056,8 @@
      "marks": 11,
      "prompt": "Give reagents and conditions for:\n(i) brominating benzene (2)\n(ii) alkylating benzene with chloroethane (2)\n(iii) acylating benzene with ethanoyl chloride (2)\n(iv) Outline the acylation mechanism. (4)\n(v) Give one use of acylation. (1)",
      "hints": [
-      "Halogen carrier.",
-      "CH₃CO⁺."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: halogen carrier; CH₃CO⁺."
      ],
      "solution": "(i) Br₂ with FeBr₃ [B1]\nRoom temperature [B1]\n(ii) C₂H₅Cl with AlCl₃ [B1]\nReflux [B1]\n(iii) CH₃COCl with AlCl₃ [B1]\nReflux [B1]\n(iv) CH₃COCl + AlCl₃ → CH₃CO⁺ + AlCl₄⁻ [B1]\nRing attacks CH₃CO⁺ [B1]\nIntermediate with + [B1]\nH⁺ lost, AlCl₃ regenerated [B1]\n(v) Making aromatic ketones (e.g. for pharmaceuticals) [B1]",
      "year": "June 2023",
@@ -1828,8 +2069,8 @@
      "marks": 11,
      "prompt": "(i) Predict the main products of nitrating phenol, methylbenzene and nitrobenzene. (3)\n(ii) Explain directing effects. (4)\n(iii) Explain why phenol nitrates with dilute HNO₃ at room temperature. (2)\n(iv) Give the product of phenol with NaOH. (2)",
      "hints": [
-      "2,4 vs 3.",
-      "Activation."
+      "Aim for 11 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: 2,4 vs 3; activation."
      ],
      "solution": "(i) Phenol: 2- and 4-nitrophenol [B1]\nMethylbenzene: 2- and 4-nitromethylbenzene [B1]\nNitrobenzene: 1,3-dinitrobenzene [B1]\n(ii) OH, NH₂, alkyl are electron-donating [B1]\n2,4-directing, activating [B1]\nNO₂ is electron-withdrawing [B1]\n3-directing, deactivating [B1]\n(iii) O lone pair increases ring electron density [B1]\nRing is activated [B1]\n(iv) Sodium phenoxide [B1]\n+ water [B1]",
      "year": "June 2023",
@@ -1860,8 +2101,8 @@
      "marks": 12,
      "prompt": "(i) Outline the mechanism for NaBH₄ reducing propanone. (4)\n(ii) Give the reagent and product for oxidising propanal. (2)\n(iii) Outline the mechanism for NaCN/H⁺ with ethanal. (4)\n(iv) Name the product of (iii). (2)",
      "hints": [
-      "H⁻ nucleophile.",
-      "CN⁻ nucleophile."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: H⁻ nucleophile; CN⁻ nucleophile."
      ],
      "solution": "(i) H⁻ attacks δ+ C [B1]\nC=O π electrons to O [B1]\nO⁻ intermediate [B1]\nProtonated by water — propan-2-ol [B1]\n(ii) K₂Cr₂O₇/H₂SO₄, reflux [B1]\nPropanoic acid [B1]\n(iii) CN⁻ attacks δ+ C [B1]\nπ electrons to O [B1]\nO⁻ intermediate [B1]\nTakes H⁺ [B1]\n(iv) 2-hydroxypropanenitrile [B1 B1]",
      "year": "June 2022",
@@ -1886,8 +2127,8 @@
      "marks": 14,
      "prompt": "(i) Describe the 2,4-DNP test and how it identifies a carbonyl. (4)\n(ii) Describe Tollens' test, including the reaction. (4)\n(iii) Give a test to distinguish propanone from propanal other than Tollens'. (2)\n(iv) Give the half-equation for Ag⁺ in Tollens'. (1)\n(v) Explain why propanone gives a positive 2,4-DNP but negative Tollens'. (3)",
      "hints": [
-      "Orange precipitate.",
-      "Silver mirror."
+      "For each test, give what you add and exactly what you see, such as the colour of the flame, gas test or precipitate.",
+      "Key ideas to use: orange precipitate; silver mirror."
      ],
      "solution": "(i) Add 2,4-DNP [B1]\nOrange precipitate shows C=O [B1]\nRecrystallise, measure melting point [B1]\nCompare with known values [B1]\n(ii) Warm with Tollens' (ammoniacal AgNO₃) [B1]\nAldehyde oxidised to carboxylic acid [B1]\nAg⁺ reduced to Ag [B1]\nSilver mirror [B1]\n(iii) Acidified dichromate [B1]\nPropanal turns it green [B1]\n(iv) Ag⁺ + e⁻ → Ag [B1]\n(v) Both have C=O [B1]\nKetones can't be oxidised [B1]\nNo H on carbonyl carbon [B1]",
      "year": "June 2023",
@@ -1899,8 +2140,8 @@
      "marks": 14,
      "prompt": "(i) Outline the mechanism for NaBH₄ reducing propanal. (4)\n(ii) Give the products of NaBH₄ with butanone and with cyclohexanone. (2)\n(iii) Explain why NaBH₄ doesn't reduce C=C. (2)\n(iv) Explain why the product from butanone is racemic. (3)\n(v) Give the equation for butanone reduction using [H]. (2)\n(vi) Name the mechanism. (1)",
      "hints": [
-      "H⁻ nucleophile.",
-      "Planar C=O."
+      "Oxidation is loss of electrons and reduction is gain (OIL RIG). A more reactive element takes the place of a less reactive one.",
+      "Key ideas to use: H⁻ nucleophile; planar C=O."
      ],
      "solution": "(i) H⁻ attacks δ+ C [B1]\nπ electrons to O [B1]\nO⁻ intermediate [B1]\nProtonated by water — propan-1-ol [B1]\n(ii) Butan-2-ol [B1]\nCyclohexanol [B1]\n(iii) C=C non-polar / electron-rich [B1]\nRepels the H⁻ nucleophile [B1]\n(iv) C=O is planar [B1]\nH⁻ attacks from either side equally [B1]\nEqual amounts of both enantiomers [B1]\n(v) CH₃COCH₂CH₃ + 2[H] → CH₃CH(OH)CH₂CH₃ [B1 B1]\n(vi) Nucleophilic addition [B1]",
      "year": "June 2023",
@@ -1931,8 +2172,8 @@
      "marks": 8,
      "prompt": "(i) Give the reagent to make ethanoyl chloride from ethanoic acid. (1)\n(ii) Give the products of ethanoyl chloride with water, ethanol, NH₃ and CH₃NH₂. (4)\n(iii) Write the equation for benzoic anhydride with butan-2-ol. (2)\n(iv) Give one advantage of acid anhydrides over acyl chlorides. (1)",
      "hints": [
-      "SOCl₂.",
-      "Acid by-product."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: SOCl₂; acid by-product."
      ],
      "solution": "(i) SOCl₂ [B1]\n(ii) Ethanoic acid [B1]\nEthyl ethanoate [B1]\nEthanamide [B1]\nN-methylethanamide [B1]\n(iii) (C₆H₅CO)₂O + CH₃CH(OH)C₂H₅ → C₆H₅COOCH(CH₃)C₂H₅ + C₆H₅COOH [B1 B1]\n(iv) Less vigorous / no HCl fumes [B1]",
      "year": "June 2022",
@@ -1970,8 +2211,8 @@
      "marks": 10,
      "prompt": "(i) Give the equation for making aspirin from salicylic acid and ethanoic anhydride. (2)\n(ii) Explain why the anhydride is used rather than ethanoyl chloride. (2)\n(iii) 2.00 g of salicylic acid (Mr 138.0) gives 1.85 g of aspirin (Mr 180.0). Calculate the % yield. (3)\n(iv) Describe how to show the product is pure. (3)",
      "hints": [
-      "Ester formed.",
-      "Melting point."
+      "Percentage yield = actual mass ÷ maximum theoretical mass × 100. Think about where product could be lost.",
+      "Key ideas to use: ester formed; melting point."
      ],
      "solution": "(i) HOC₆H₄COOH + (CH₃CO)₂O → CH₃COOC₆H₄COOH + CH₃COOH [B1 B1]\n(ii) Less vigorous [B1]\nNo HCl fumes; cheaper [B1]\n(iii) n = 0.01449 [M1]\nTheoretical = 2.61 g [M1]\nYield = 70.9 % [A1]\n(iv) Measure melting point [B1]\nSharp, matches data [B1]\nOr TLC shows one spot [B1]",
      "year": "June 2023",
@@ -1983,8 +2224,8 @@
      "marks": 10,
      "prompt": "(i) Rank ethanol, phenol and ethanoic acid in acidity and explain. (4)\n(ii) Give tests to distinguish phenol from ethanoic acid. (2)\n(iii) Give equations for phenol and ethanoic acid with NaOH. (2)\n(iv) Explain why phenol doesn't react with Na₂CO₃. (2)",
      "hints": [
-      "Anion stability.",
-      "Too weak."
+      "Benzene's delocalised electrons make it very stable, so it prefers substitution, which keeps the ring, over addition.",
+      "Key ideas to use: anion stability; too weak."
      ],
      "solution": "(i) Ethanoic acid > phenol > ethanol [B1]\nCarboxylate charge delocalised over two O atoms [B1]\nPhenoxide charge partly delocalised into the ring [B1]\nEthoxide charge localised on O [B1]\n(ii) Na₂CO₃: fizzing with ethanoic acid only [B1]\nBromine water: white precipitate with phenol only [B1]\n(iii) C₆H₅OH + NaOH → C₆H₅ONa + H₂O [B1]\nCH₃COOH + NaOH → CH₃COONa + H₂O [B1]\n(iv) Phenol is a weaker acid than carbonic acid [B1]\nCan't release CO₂ [B1]",
      "year": "June 2023",
@@ -2002,8 +2243,8 @@
      "marks": 7,
      "prompt": "(i) Write the equation for oxidising 2-phenylethanol under reflux, using [O]. (2)\n(ii) Give reagents for nitrating it and then reducing the nitro group. (2)\n(iii) Complete the equation for reduction using [H]. (1)\n(iv) Explain why phenylamine is a weaker base than ethylamine. (2)",
      "hints": [
-      "Acid.",
-      "Sn/HCl."
+      "Find the functional group first. It tells you which reagents work, which conditions to use and what the product is.",
+      "Key ideas to use: acid; Sn/HCl."
      ],
      "solution": "(i) C₆H₅CH₂CH₂OH + 2[O] → C₆H₅CH₂COOH + H₂O [B1 B1]\n(ii) Conc. HNO₃ + conc. H₂SO₄ [B1]\nSn and conc. HCl, then NaOH [B1]\n(iii) RNO₂ + 6[H] → RNH₂ + 2H₂O [B1]\n(iv) N lone pair delocalised into ring [B1]\nLess available to accept H⁺ [B1]",
      "year": "June 2022",
@@ -2028,8 +2269,8 @@
      "marks": 7,
      "prompt": "(i) Give the products of ethanoyl chloride with phenylamine. (2)\n(ii) Draw the zwitterion of alanine. (1)\n(iii) Give the products of alanine with NaOH and with HCl. (2)\n(iv) Explain why alanine is optically active. (2)",
      "hints": [
-      "N-phenylethanamide.",
-      "Chiral C."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: N-phenylethanamide; chiral C."
      ],
      "solution": "(i) N-phenylethanamide [B1]\n+ HCl [B1]\n(ii) H₃N⁺CH(CH₃)COO⁻ [B1]\n(iii) H₂NCH(CH₃)COO⁻Na⁺ [B1]\nH₃N⁺CH(CH₃)COOH Cl⁻ [B1]\n(iv) Chiral carbon [B1]\nFour different groups [B1]",
      "year": "June 2022",
@@ -2041,8 +2282,8 @@
      "marks": 9,
      "prompt": "(i) Explain optical isomerism. (1)\n(ii) Give the systematic name of valine (R = CH(CH₃)₂). (1)\n(iii) Draw its optical isomers. (2)\n(iv) A tripeptide has three chiral centres. Give the number of optical isomers. (1)\n(v) Give the products of hydrolysing the tripeptide Gly–Ala–Val with dilute HCl. (4)",
      "hints": [
-      "Non-superimposable.",
-      "Protonated amino acids."
+      "Draw out the structures. For optical isomers look for a carbon with four different groups; for E/Z look for a C=C with different groups at both ends.",
+      "Key ideas to use: non-superimposable; protonated amino acids."
      ],
      "solution": "(i) Mirror-image isomers that are non-superimposable [B1]\n(ii) 2-amino-3-methylbutanoic acid [B1]\n(iii) 3D tetrahedral mirror images about C2 [B1 B1]\n(iv) 8 [B1]\n(v) H₃N⁺CH₂COOH [B1]\nH₃N⁺CH(CH₃)COOH [B1]\nH₃N⁺CH(CH(CH₃)₂)COOH [B1]\nAs chloride salts [B1]",
      "year": "June 2023",
@@ -2054,8 +2295,8 @@
      "marks": 9,
      "prompt": "(i) Draw the amide from ethanoyl chloride and ethylamine. (2)\n(ii) Name it. (1)\n(iii) Give the products of hydrolysing it with NaOH. (2)\n(iv) Explain why amides are not basic. (2)\n(v) Classify CH₃CONH₂ and CH₃CONHCH₃. (2)",
      "hints": [
-      "N-ethyl.",
-      "Lone pair delocalised."
+      "Aim for 9 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: N-ethyl; lone pair delocalised."
      ],
      "solution": "(i) CH₃CONHC₂H₅ [B1 B1]\n(ii) N-ethylethanamide [B1]\n(iii) Sodium ethanoate [B1]\nEthylamine [B1]\n(iv) N lone pair delocalised onto C=O [B1]\nNot available to accept H⁺ [B1]\n(v) Primary amide [B1]\nSecondary amide [B1]",
      "year": "June 2023",
@@ -2067,13 +2308,23 @@
      "marks": 9,
      "prompt": "(i) Explain why amines are bases. (1)\n(ii) Rank ammonia, ethylamine and phenylamine by base strength and explain. (4)\n(iii) Give the equation for ethylamine with water. (2)\n(iv) Give the product of phenylamine with HCl. (2)",
      "hints": [
-      "Lone pair.",
-      "Inductive vs delocalisation."
+      "Aim for 9 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lone pair; inductive vs delocalisation."
      ],
      "solution": "(i) Lone pair on N accepts H⁺ [B1]\n(ii) Ethylamine > ammonia > phenylamine [B1]\nEthyl group pushes electrons to N [B1]\nPhenylamine's lone pair is delocalised into the ring [B1]\nLess available [B1]\n(iii) C₂H₅NH₂ + H₂O ⇌ C₂H₅NH₃⁺ + OH⁻ [B1 B1]\n(iv) Phenylammonium chloride [B1 B1]",
      "year": "June 2023",
      "paper": "OCR A Paper 2 Q21",
      "subtopic": "Amine basicity"
+    },
+    {
+     "id": "chem-ocra-n26-opt1",
+     "marks": 6,
+     "prompt": "Butan-2-ol, CH₃CH(OH)CH₂CH₃, is made by reacting butanone with NaBH₄.\n(i) Explain why butan-2-ol shows optical isomerism. (1)\n(ii) Describe how the two enantiomers could be told apart. (2)\n(iii) The butan-2-ol made in this reaction has no effect on plane-polarised light. Explain why, using the shape of the carbonyl group. (3)",
+     "hints": [
+      "Look for a carbon atom with four different groups attached.",
+      "In (iii), think about the directions from which the nucleophile can attack."
+     ],
+     "solution": "(i) Carbon 2 is attached to four different groups: H, OH, CH₃ and C₂H₅ [B1]\n(ii) Shine plane-polarised light through a solution of each [B1]\nThey rotate the plane by equal amounts in opposite directions [B1]\n(iii) The C=O group is planar [B1]\nThe hydride ion, H⁻, can attack from either side with equal chance [B1]\nAn equal mixture of both enantiomers (a racemic mixture) forms, so the rotations cancel out [B1]"
     }
    ]
   },
@@ -2099,8 +2350,8 @@
      "marks": 8,
      "prompt": "(i) Compare addition and condensation polymerisation. (2)\n(ii) Draw the repeat unit of the polyester from ethane-1,2-diol and benzene-1,4-dicarboxylic acid. (2)\n(iii) Explain how condensation polymers can be broken down. (2)\n(iv) Give the products of acid hydrolysis of nylon-6,6. (2)",
      "hints": [
-      "Small molecule lost.",
-      "Hydrolysis."
+      "For addition polymers, open up the C=C. For condensation polymers, look for two different functional groups that join and lose a small molecule.",
+      "Key ideas to use: small molecule lost; hydrolysis."
      ],
      "solution": "(i) Addition: C=C monomers, single product [B1]\nCondensation: two functional groups, small molecule (H₂O / HCl) lost [B1]\n(ii) –OCH₂CH₂O–OC–C₆H₄–CO– [B1 B1]\n(iii) Hydrolysis of ester / amide links [B1]\nBy acid or base [B1]\n(iv) Hexanedioic acid [B1]\nHexane-1,6-diammonium salt [B1]",
      "year": "June 2022",
@@ -2112,13 +2363,34 @@
      "marks": 8,
      "prompt": "(i) Give the monomer of –CH₂–CH(CN)–. (1)\n(ii) Give the monomers of –NH(CH₂)₆NH–CO(CH₂)₈CO–. (2)\n(iii) Give the monomer of –O–CH(CH₃)–CO– (poly(lactic acid)). (1)\n(iv) Explain why poly(lactic acid) is biodegradable. (2)\n(v) Give two disadvantages of addition polymers. (2)",
      "hints": [
-      "Reverse the reaction.",
-      "Ester links."
+      "For addition polymers, open up the C=C. For condensation polymers, look for two different functional groups that join and lose a small molecule.",
+      "Key ideas to use: reverse the reaction; ester links."
      ],
      "solution": "(i) CH₂=CHCN [B1]\n(ii) H₂N(CH₂)₆NH₂ [B1]\nHOOC(CH₂)₈COOH [B1]\n(iii) CH₃CH(OH)COOH [B1]\n(iv) Ester links [B1]\nHydrolysed by water / microorganisms [B1]\n(v) Non-biodegradable [B1]\nToxic gases when burned [B1]",
      "year": "June 2022",
      "paper": "OCR A Paper 2 Q19(c)–(d)",
      "subtopic": "Monomers from polymers"
+    },
+    {
+     "id": "chem-ocra-n26-pol1",
+     "marks": 6,
+     "prompt": "Poly(propene) and a polyester are both used to make clothing.\n(i) Draw or describe the repeating unit of poly(propene). (1)\n(ii) The polyester is made from ethane-1,2-diol and benzene-1,4-dicarboxylic acid. Name the type of polymerisation and the small molecule that is also made. (2)\n(iii) Explain why the polyester can be broken down by hydrolysis but poly(propene) cannot. (3)",
+     "hints": [
+      "Compare how the two polymers form. Does anything else get made?",
+      "Which bonds in the polymer chain are polar? What can attack them?"
+     ],
+     "solution": "(i) –[CH₂–CH(CH₃)]– with bonds shown at both ends [B1]\n(ii) Condensation polymerisation [B1]\nWater [B1]\n(iii) The polyester has polar C=O (ester) bonds in its chain [B1]\nThe δ+ carbon can be attacked by nucleophiles such as water or OH⁻ [B1]\nPoly(propene) has a chain of strong, non-polar C–C bonds, so nucleophiles don't attack it [B1]"
+    },
+    {
+     "id": "chem-ocra-n26-pol2",
+     "marks": 6,
+     "prompt": "A polyamide is made from the monomers H₂N(CH₂)₄NH₂ and HOOC(CH₂)₄COOH.\n(i) Draw or describe the repeating unit of the polyamide. (2)\n(ii) Explain, in terms of intermolecular forces, why this polyamide makes strong fibres. (2)\n(iii) A sample has an average relative molecular mass of 15 840. Calculate the average number of repeating units in a chain. (2)",
+     "hints": [
+      "One water molecule is lost each time an amide link forms.",
+      "The amide link contains N–H and C=O. What force can form between neighbouring chains?",
+      "Work out the relative mass of one repeating unit by counting atoms: C₁₀H₁₈N₂O₂."
+     ],
+     "solution": "(i) An amide link, –CO–NH–, is shown [M1]\n–[NH(CH₂)₄NHCO(CH₂)₄CO]– with bonds at both ends [A1]\n(ii) Hydrogen bonds form between chains [B1]\nbetween N–H on one chain and the lone pair on O of C=O on another, and there are many of them along the chain [B1]\n(iii) Relative mass of a repeating unit $= 120 + 18 + 28 + 32 = 198$ [M1]\n$15\\,840 \\div 198 = 80$ [A1]"
     }
    ]
   },
@@ -2144,8 +2416,8 @@
      "marks": 6,
      "prompt": "Describe two ways of forming C–C bonds in aliphatic compounds, with mechanisms. (6)",
      "hints": [
-      "Nitrile from haloalkane.",
-      "Hydroxynitrile from carbonyl."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: nitrile from haloalkane; hydroxynitrile from carbonyl."
      ],
      "solution": "Haloalkane + KCN (ethanol, reflux) → nitrile [B1]\nNucleophilic substitution; CN⁻ attacks δ+ C, halide leaves [B1]\nAldehyde/ketone + NaCN/H⁺ → hydroxynitrile [B1]\nNucleophilic addition; CN⁻ attacks C=O carbon [B1]\nO⁻ intermediate protonated [B1]\nNitriles can be hydrolysed to acids / reduced to amines [B1]",
      "year": "June 2022",
@@ -2203,6 +2475,26 @@
      "year": "June 2023",
      "paper": "OCR A Paper 2 Q19",
      "subtopic": "Practical organic techniques"
+    },
+    {
+     "id": "chem-ocra-n26-syn1",
+     "marks": 7,
+     "prompt": "A chemist wants to make propylamine, CH₃CH₂CH₂NH₂, starting from bromoethane, CH₃CH₂Br.\n(i) Explain why the first step must use cyanide ions rather than ammonia. (1)\n(ii) Give the reagent and conditions for each of the two steps, and the structure of the compound made in between. (5)\n(iii) Suggest one safety precaution that is needed for the first step, with a reason. (1)",
+     "hints": [
+      "Count the carbon atoms in the starting material and the product.",
+      "The compound in between contains a C≡N group. What type of reaction turns this into –CH₂NH₂?"
+     ],
+     "solution": "(i) The product has one more carbon atom than the starting material, and CN⁻ adds a carbon to the chain [B1]\n(ii) Step 1: KCN (or NaCN) [B1]\nin aqueous ethanol, warm / under reflux [B1]\nIntermediate: CH₃CH₂CN, propanenitrile [B1]\nStep 2: H₂ with a nickel catalyst [B1]\nheat and pressure (or LiAlH₄ in dry ether instead of hydrogen and nickel, for both marks) [B1]\n(iii) Use a fume cupboard and gloves, because cyanide is very toxic (or because it gives poisonous HCN with acid) [B1]"
+    },
+    {
+     "id": "chem-ocra-n26-syn2",
+     "marks": 6,
+     "prompt": "Ethyl ethanoate can be made in the laboratory using ethanol as the only organic starting material.\n(i) Outline a two-stage method. Give the reagents and conditions for each stage. (4)\n(ii) The mixture made in the second stage contains unreacted ethanoic acid. Describe how to remove the acid and separate the ester. (2)",
+     "hints": [
+      "An ester needs an alcohol and a carboxylic acid. How can some of the ethanol be turned into the acid?",
+      "For (ii), which solution reacts with an acid but not with an ester?"
+     ],
+     "solution": "(i) Stage 1: oxidise some of the ethanol with excess acidified potassium dichromate(VI) [B1]\nHeat under reflux, to make ethanoic acid [B1]\nStage 2: react the ethanoic acid with more ethanol, with concentrated sulfuric acid as a catalyst [B1]\nHeat (under reflux) [B1]\n(ii) Shake with sodium carbonate (or hydrogencarbonate) solution in a separating funnel, releasing the gas pressure, and run off the lower aqueous layer [B1]\nDry the ester with an anhydrous salt, then distil it and collect the fraction at its boiling point [B1]"
     }
    ]
   },
@@ -2215,8 +2507,8 @@
      "marks": 12,
      "prompt": "(i) Explain the M⁺ and M+1 peaks. (2)\n(ii) Give the fragments for butanone peaks at 72, 57, 43, 29. (4)\n(iii) Predict the ¹H NMR of propanal: shifts, splitting, areas. (6)",
      "hints": [
-      "¹³C.",
-      "n + 1."
+      "Aim for 12 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: ¹³C; n + 1."
      ],
      "solution": "(i) M⁺ gives Mr [B1]\nM+1 from ¹³C atoms [B1]\n(ii) 72 CH₃COC₂H₅⁺ [B1]\n57 C₂H₅CO⁺ [B1]\n43 CH₃CO⁺ [B1]\n29 C₂H₅⁺ [B1]\n(iii) CHO: δ 9.7, triplet [B1]\n1H [B1]\nCH₂: δ 2.4, multiplet [B1]\n2H [B1]\nCH₃: δ 1.1, triplet [B1]\n3H [B1]",
      "year": "June 2022",
@@ -2228,8 +2520,8 @@
      "marks": 4,
      "prompt": "For butanoic acid, CH₃CH₂CH₂COOH:\n(i) Predict the splitting for each environment. (2)\n(ii) Explain why the CH₂ next to COOH is at δ 2.5 but a CH₂ next to O in an ester would be at δ 3.6–4.1. (2)",
      "hints": [
-      "n + 1.",
-      "Electronegative O."
+      "Take each piece of data in turn. Shift tells you the type of environment, the ratio tells you how many hydrogens, and splitting tells you how many neighbours.",
+      "Key ideas to use: n + 1; electronegative O."
      ],
      "solution": "(i) CH₃ triplet; CH₂ (middle) sextet/multiplet [B1]\nCH₂COOH triplet; COOH singlet [B1]\n(ii) Neighbouring O deshields the protons [B1]\nDirectly bonded O has more effect than C=O one carbon away [B1]",
      "year": "June 2022",
@@ -2241,8 +2533,8 @@
      "marks": 4,
      "prompt": "(i) Explain how D₂O identifies an O–H peak. (2)\n(ii) Explain why the O–H peak is a singlet. (1)\n(iii) Explain why TMS is the standard. (1)",
      "hints": [
-      "Exchange.",
-      "Rapid exchange."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: exchange; rapid exchange."
      ],
      "solution": "(i) D replaces H on O–H [B1]\nO–H peak disappears [B1]\n(ii) O–H proton exchanges rapidly, so no splitting [B1]\n(iii) Single peak at δ 0, inert, volatile [B1]",
      "year": "June 2022",
@@ -2300,6 +2592,23 @@
      "year": "June 2023",
      "paper": "OCR A Paper 2 Q23",
      "subtopic": "¹³C and ¹H NMR"
+    },
+    {
+     "id": "chem-ocra-vis-tlc",
+     "marks": 7,
+     "prompt": "A mixture and three pure compounds, P, Q and R, were separated by thin-layer chromatography. The diagram shows the plate with a scale in centimetres.\n(a) Calculate the Rf value of each spot in the mixture. (2)\n(b) Identify the compounds in the mixture. (1)\n(c) Explain why the compounds in the mixture travel different distances. (2)\n(d) Explain why the solvent level must be below the baseline at the start. (1)\n(e) The spots are colourless. Suggest how they could be located. (1)",
+     "hints": [
+      "Rf = distance moved by the spot ÷ distance moved by the solvent front.",
+      "Think about adsorption to the stationary phase and solubility in the mobile phase."
+     ],
+     "solution": "(a) Lower spot: 1.6 ÷ 8.0 = 0.20 [B1]\nUpper spot: 6.0 ÷ 8.0 = 0.75 (allow ±0.02 for each) [B1]\n(b) P and R [B1]\n(c) They have different affinities for (are adsorbed differently by) the stationary phase [B1]\nand different solubilities in the mobile phase [B1]\n(d) Otherwise the samples would dissolve in the solvent in the tank instead of moving up the plate [B1]\n(e) View under UV light, or use a locating agent such as iodine [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Thin-layer chromatography",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 360 245\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:450px\"><rect x=\"60\" y=\"56\" width=\"210\" height=\"184\" /><line x1=\"60\" y1=\"215\" x2=\"270\" y2=\"215\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"71\" x2=\"270\" y2=\"71\" stroke-width=\"1\"/><line x1=\"46\" y1=\"215\" x2=\"52\" y2=\"215\" stroke-width=\"1\"/><text x=\"42\" y=\"219\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"46\" y1=\"197\" x2=\"52\" y2=\"197\" stroke-width=\"1\"/><text x=\"42\" y=\"201\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1</text><line x1=\"46\" y1=\"179\" x2=\"52\" y2=\"179\" stroke-width=\"1\"/><text x=\"42\" y=\"183\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2</text><line x1=\"46\" y1=\"161\" x2=\"52\" y2=\"161\" stroke-width=\"1\"/><text x=\"42\" y=\"165\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">3</text><line x1=\"46\" y1=\"143\" x2=\"52\" y2=\"143\" stroke-width=\"1\"/><text x=\"42\" y=\"147\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4</text><line x1=\"46\" y1=\"125\" x2=\"52\" y2=\"125\" stroke-width=\"1\"/><text x=\"42\" y=\"129\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5</text><line x1=\"46\" y1=\"107\" x2=\"52\" y2=\"107\" stroke-width=\"1\"/><text x=\"42\" y=\"111\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">6</text><line x1=\"46\" y1=\"89\" x2=\"52\" y2=\"89\" stroke-width=\"1\"/><text x=\"42\" y=\"93\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">7</text><line x1=\"46\" y1=\"71\" x2=\"52\" y2=\"71\" stroke-width=\"1\"/><text x=\"42\" y=\"75\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">8</text><line x1=\"49\" y1=\"206\" x2=\"52\" y2=\"206\" stroke-width=\"1\"/><line x1=\"49\" y1=\"188\" x2=\"52\" y2=\"188\" stroke-width=\"1\"/><line x1=\"49\" y1=\"170\" x2=\"52\" y2=\"170\" stroke-width=\"1\"/><line x1=\"49\" y1=\"152\" x2=\"52\" y2=\"152\" stroke-width=\"1\"/><line x1=\"49\" y1=\"134\" x2=\"52\" y2=\"134\" stroke-width=\"1\"/><line x1=\"49\" y1=\"116\" x2=\"52\" y2=\"116\" stroke-width=\"1\"/><line x1=\"49\" y1=\"98\" x2=\"52\" y2=\"98\" stroke-width=\"1\"/><line x1=\"49\" y1=\"80\" x2=\"52\" y2=\"80\" stroke-width=\"1\"/><ellipse cx=\"90\" cy=\"186.2\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.45\"/><ellipse cx=\"90\" cy=\"107.0\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"90\" y=\"232\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">mix</text><ellipse cx=\"140\" cy=\"186.2\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"140\" y=\"232\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">P</text><ellipse cx=\"190\" cy=\"135.8\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"190\" y=\"232\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Q</text><ellipse cx=\"240\" cy=\"107.0\" rx=\"8\" ry=\"5\" fill=\"currentColor\" fill-opacity=\"0.45\"/><text x=\"240\" y=\"232\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R</text><text x=\"276\" y=\"75\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">solvent front</text><text x=\"276\" y=\"219\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">baseline</text><text transform=\"translate(16 143) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Distance / cm</text></svg>",
+      "alt": "TLC plate. Solvent front 8 cm. Mixture spots at 1.6 and 6 cm; P at 1.6 cm, Q at 4.4 cm, R at 6 cm."
+     }
     }
    ]
   },
@@ -2325,8 +2634,8 @@
      "marks": 10,
      "prompt": "(i) Explain the use of a separating funnel, including how to tell which layer is which. (3)\n(ii) Explain why the organic layer is shaken with NaHCO₃(aq). (2)\n(iii) Explain how a drying agent is used and how you know it's dry. (2)\n(iv) Explain why redistillation is used and what temperature range to collect. (3)",
      "hints": [
-      "Density.",
-      "Cloudy → clear."
+      "Aim for 10 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: density; cloudy → clear."
      ],
      "solution": "(i) Immiscible layers separate [B1]\nDenser layer at the bottom [B1]\nAdd water — layer that grows is aqueous [B1]\n(ii) Removes acidic impurities [B1]\nReleasing CO₂ — vent the funnel [B1]\n(iii) Add anhydrous MgSO₄ / CaCl₂, swirl [B1]\nLiquid turns clear; drying agent no longer clumps [B1]\n(iv) Separates product from organic impurities [B1]\nWith different boiling points [B1]\nCollect within ±2 °C of the bp [B1]",
      "year": "June 2022",
@@ -2345,6 +2654,17 @@
      "year": "June 2022",
      "paper": "OCR A Paper 3 Q3",
      "subtopic": "Safety and errors"
+    },
+    {
+     "id": "chem-ocra-n26-prac1",
+     "marks": 6,
+     "prompt": "A student makes a standard solution by dissolving 2.65 g of anhydrous sodium carbonate, Na₂CO₃ (Mr = 106.0), in water and making it up to 250 cm³ in a volumetric flask.\n(i) Calculate the concentration of the solution. (2)\n(ii) The student weighed the solid in a weighing boat, tipped it into a beaker and did not reweigh the boat. Explain how this could affect the concentration. (2)\n(iii) The student filled the flask above the line and took some solution out with a pipette until it reached the line. Explain why this is wrong and what the student should do instead. (2)",
+     "hints": [
+      "Moles = mass ÷ Mr, then divide by the volume in dm³.",
+      "Would the true mass in the flask be more or less than 2.65 g?",
+      "In (iii), think about what is in the liquid that was removed."
+     ],
+     "solution": "(i) $2.65 \\div 106.0 = 0.0250$ mol [M1]\n$0.0250 \\div 0.250 = 0.100$ mol dm⁻³ [A1]\n(ii) Some solid may be left on the weighing boat [B1]\nSo less dissolves than was weighed, and the true concentration is lower than calculated [B1]\n(iii) The solution removed contains some of the dissolved sodium carbonate, so the concentration is wrong [B1]\nThrow the solution away and start again [B1]"
     }
    ]
   }

@@ -83,8 +83,8 @@
     "marks": 3,
     "prompt": "Calculate the kinetic energy of a 70 kg runner moving at 6.0 m/s. (3)",
     "hints": [
-     "Eₖ = ½mv².",
-     "J."
+     "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+     "Key ideas to use: eₖ = ½mv²; J."
     ],
     "solution": "Eₖ = ½mv² [B1]\n= 0.5 × 70 × 6.0² [B1]\n= 1260 J [B1]",
     "year": "Specification-aligned practice",
@@ -98,8 +98,8 @@
     "marks": 3,
     "prompt": "A 0.050 kg ball has 10 J of kinetic energy. Calculate its speed. (3)",
     "hints": [
-     "Rearrange.",
-     "v = √(2Eₖ/m)."
+     "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+     "Key ideas to use: rearrange; v = √(2Eₖ/m)."
     ],
     "solution": "v² = 2 × 10 ÷ 0.050 = 400 [B1]\nv = √400 [B1]\n= 20 m/s [B1]",
     "year": "Specification-aligned practice",
@@ -113,8 +113,8 @@
     "marks": 3,
     "prompt": "Calculate the gain in GPE when a 60 kg person climbs 12 m (g = 9.8 N/kg). (3)",
     "hints": [
-     "Eₚ = mgh.",
-     "J."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: eₚ = mgh; J."
     ],
     "solution": "Eₚ = mgh [B1]\n= 60 × 9.8 × 12 [B1]\n= 7056 J (≈ 7.1 × 10³ J) [B1]",
     "year": "Specification-aligned practice",
@@ -128,8 +128,8 @@
     "marks": 4,
     "prompt": "A 2.0 kg object falls 5.0 m from rest. Calculate its speed just before hitting the ground, ignoring air resistance (g = 9.8 N/kg). (4)",
     "hints": [
-     "GPE → KE.",
-     "Equate."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: GPE → KE; equate."
     ],
     "solution": "GPE lost = 2.0 × 9.8 × 5.0 = 98 J [B1]\nKE gained = 98 J [B1]\nv² = 2 × 98 ÷ 2.0 = 98 [B1]\nv = 9.9 m/s [B1]",
     "year": "Specification-aligned practice",
@@ -143,8 +143,8 @@
     "marks": 3,
     "prompt": "Calculate the energy stored in a spring of constant 40 N/m stretched by 0.15 m. (3)",
     "hints": [
-     "Eₑ = ½ke².",
-     "J."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: eₑ = ½ke²; J."
     ],
     "solution": "Eₑ = ½ke² [B1]\n= 0.5 × 40 × 0.15² [B1]\n= 0.45 J [B1]",
     "year": "Specification-aligned practice",
@@ -177,8 +177,8 @@
     "marks": 3,
     "prompt": "21 000 J raises the temperature of 0.50 kg of a liquid by 10 °C. Calculate its specific heat capacity. (3)",
     "hints": [
-     "c = E/mΔθ.",
-     "Units."
+     "Energy to warm something = mass × specific heat capacity × temperature change. Check the mass is in kg, and think about where energy is lost.",
+     "Key ideas to use: c = E/mΔθ; units."
     ],
     "solution": "c = E ÷ (mΔθ) [B1]\n= 21 000 ÷ (0.50 × 10) [B1]\n= 4200 J/kg °C [B1]",
     "year": "Specification-aligned practice",
@@ -192,8 +192,8 @@
     "marks": 3,
     "prompt": "A motor lifts a 50 kg load through 4.0 m in 8.0 s. Calculate its useful power output (g = 9.8 N/kg). (3)",
     "hints": [
-     "Work = mgh.",
-     "P = W/t."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: work = mgh; P = W/t."
     ],
     "solution": "Work = 50 × 9.8 × 4.0 = 1960 J [B1]\nP = 1960 ÷ 8.0 [B1]\n= 245 W [B1]",
     "year": "Specification-aligned practice",
@@ -207,8 +207,8 @@
     "marks": 2,
     "prompt": "Explain why one kettle boils water faster than another of the same volume. (2)",
     "hints": [
-     "Power.",
-     "Rate of transfer."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: power; rate of transfer."
     ],
     "solution": "It has a higher power [B1]\nTransfers energy at a greater rate [B1]",
     "year": "Specification-aligned practice",
@@ -222,8 +222,8 @@
     "marks": 3,
     "prompt": "A 30 N force pushes a box 4.5 m. Calculate the work done and state the energy transfer. (3)",
     "hints": [
-     "W = Fs.",
-     "Friction."
+     "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+     "Key ideas to use: W = Fs; friction."
     ],
     "solution": "W = 30 × 4.5 [B1]\n= 135 J [B1]\nEnergy transferred to kinetic and thermal stores (friction) [B1]",
     "year": "Specification-aligned practice",
@@ -237,8 +237,8 @@
     "marks": 3,
     "prompt": "A motor is 40% efficient and has an input power of 500 W. Calculate its useful output power and wasted power. (3)",
     "hints": [
-     "× 0.40.",
-     "Remainder."
+     "Efficiency = useful output ÷ total input. It can never be more than 1 (or 100%), because some energy is always wasted.",
+     "Key ideas to use: × 0.40; remainder."
     ],
     "solution": "Useful = 0.40 × 500 [B1]\n= 200 W [B1]\nWasted = 300 W [B1]",
     "year": "Specification-aligned practice",
@@ -267,8 +267,8 @@
     "marks": 3,
     "prompt": "Explain how the thickness and thermal conductivity of walls affect a house's heat loss. (3)",
     "hints": [
-     "Thicker.",
-     "Conductivity."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: thicker; conductivity."
     ],
     "solution": "Higher thermal conductivity means faster energy transfer [B1]\nThicker walls reduce the rate of transfer [B1]\nSo thick walls of low conductivity lose least energy [B1]",
     "year": "Specification-aligned practice",
@@ -297,8 +297,8 @@
     "marks": 4,
     "prompt": "Compare wind and coal as energy resources. (4)",
     "hints": [
-     "Renewable?",
-     "Reliability."
+     "Compare the resources on reliability, running cost, start-up cost and effect on the environment. Give a point for each that the question asks about.",
+     "Key ideas to use: renewable?; reliability."
     ],
     "solution": "Wind is renewable; coal is non-renewable [B1]\nWind produces no CO₂ during operation; coal releases CO₂ [B1]\nCoal is reliable; wind depends on weather [B1]\nWind turbines can be noisy/visual impact; coal causes acid rain [B1]",
     "year": "Specification-aligned practice",
@@ -312,8 +312,8 @@
     "marks": 3,
     "prompt": "Explain why nuclear power is reliable but controversial. (3)",
     "hints": [
-     "Constant output.",
-     "Waste."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: constant output; waste."
     ],
     "solution": "Produces large constant amounts of energy without CO₂ [B1]\nRadioactive waste is dangerous for a long time [B1]\nRisk of major accidents; expensive to decommission [B1]",
     "year": "Specification-aligned practice",
@@ -342,8 +342,8 @@
     "marks": 2,
     "prompt": "Explain why hydroelectric power can respond quickly to demand. (2)",
     "hints": [
-     "Water stored.",
-     "Release."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: water stored; release."
     ],
     "solution": "Water stored behind a dam [B1]\nCan be released to turn turbines quickly when needed [B1]",
     "year": "Specification-aligned practice",
@@ -372,8 +372,8 @@
     "marks": 3,
     "prompt": "A 0.20 kg ball is thrown upwards at 8.0 m/s. Calculate the maximum height (g = 9.8 N/kg). (3)",
     "hints": [
-     "KE → GPE.",
-     "h = v²/2g."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: KE → GPE; h = v²/2g."
     ],
     "solution": "KE = 0.5 × 0.20 × 64 = 6.4 J [B1]\nh = 6.4 ÷ (0.20 × 9.8) [B1]\n= 3.3 m [B1]",
     "year": "Specification-aligned practice",
@@ -387,8 +387,8 @@
     "marks": 3,
     "prompt": "A 1000 kg car slows from 20 m/s to 10 m/s. Calculate the kinetic energy transferred by the brakes. (3)",
     "hints": [
-     "Before − after.",
-     "½mv²."
+     "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+     "Key ideas to use: before − after; ½mv²."
     ],
     "solution": "Before: ½ × 1000 × 400 = 200 000 J [B1]\nAfter: ½ × 1000 × 100 = 50 000 J [B1]\nTransferred = 150 000 J [B1]",
     "year": "Specification-aligned practice",
@@ -402,8 +402,8 @@
     "marks": 3,
     "prompt": "A pumped-storage station lifts 2.0 × 10⁶ kg of water through 300 m. Calculate the energy stored (g = 9.8 N/kg). (3)",
     "hints": [
-     "mgh.",
-     "Standard form."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mgh; standard form."
     ],
     "solution": "E = 2.0 × 10⁶ × 9.8 × 300 [B1]\n= 5.88 × 10⁹ [B1]\nJ [B1]",
     "year": "Specification-aligned practice",
@@ -417,8 +417,8 @@
     "marks": 4,
     "prompt": "A 60 kg skateboarder starts at rest at the top of a 2.5 m ramp and reaches 6.0 m/s at the bottom. Calculate the energy wasted (g = 9.8 N/kg). (4)",
     "hints": [
-     "GPE lost.",
-     "KE gained."
+     "Light nuclei join to make a heavier one and release energy. They are both positive, so they need very high temperature and pressure to get close enough.",
+     "Key ideas to use: GPE lost; KE gained."
     ],
     "solution": "GPE lost = 60 × 9.8 × 2.5 = 1470 J [B1]\nKE gained = ½ × 60 × 36 = 1080 J [B1]\nWasted = 1470 − 1080 [B1]\n= 390 J [B1]",
     "year": "Specification-aligned practice",
@@ -432,8 +432,8 @@
     "marks": 3,
     "prompt": "A 3.0 kW kettle heats 1.5 kg of water from 20 °C to 100 °C. Calculate the minimum time (c = 4200 J/kg °C). (3)",
     "hints": [
-     "mcΔθ.",
-     "t = E/P."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mcΔθ; t = E/P."
     ],
     "solution": "E = 1.5 × 4200 × 80 = 504 000 J [B1]\nt = 504 000 ÷ 3000 [B1]\n= 168 s [B1]",
     "year": "Specification-aligned practice",
@@ -447,8 +447,8 @@
     "marks": 3,
     "prompt": "A power station burns fuel releasing 2000 MJ and produces 700 MJ of electrical energy. Calculate its efficiency and the energy wasted. (3)",
     "hints": [
-     "Useful ÷ total.",
-     "Subtract."
+     "Efficiency = useful output ÷ total input. It can never be more than 1 (or 100%), because some energy is always wasted.",
+     "Key ideas to use: useful ÷ total; subtract."
     ],
     "solution": "700 ÷ 2000 = 0.35 [B1]\n= 35% [B1]\nWasted = 1300 MJ [B1]",
     "year": "Specification-aligned practice",
@@ -462,8 +462,8 @@
     "marks": 3,
     "prompt": "A 70 kg student runs up 4.0 m of stairs in 5.0 s. Calculate the power (g = 9.8 N/kg). (3)",
     "hints": [
-     "Work = mgh.",
-     "P = W/t."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: work = mgh; P = W/t."
     ],
     "solution": "Work = 70 × 9.8 × 4.0 = 2744 J [B1]\nP = 2744 ÷ 5.0 [B1]\n= 550 W [B1]",
     "year": "Specification-aligned practice",
@@ -477,8 +477,8 @@
     "marks": 3,
     "prompt": "Explain why double glazing reduces energy loss from a house. (3)",
     "hints": [
-     "Air/vacuum gap.",
-     "Conduction."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: air/vacuum gap; conduction."
     ],
     "solution": "Gap between panes filled with air or gas [B1]\nLow thermal conductivity [B1]\nReduces energy transfer by conduction [B1]",
     "year": "Specification-aligned practice",
@@ -492,8 +492,8 @@
     "marks": 3,
     "prompt": "Explain why solar panels may not be suitable as the only energy source for a home. (3)",
     "hints": [
-     "Night.",
-     "Weather."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: night; weather."
     ],
     "solution": "Don't work at night [B1]\nOutput lower in cloudy weather / winter [B1]\nNeed batteries or another supply [B1]",
     "year": "Specification-aligned practice",
@@ -507,8 +507,8 @@
     "marks": 2,
     "prompt": "Explain why geothermal power isn't used much in the UK. (2)",
     "hints": [
-     "Location.",
-     "Hot rocks."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: location; hot rocks."
     ],
     "solution": "Needs hot rocks near the surface [B1]\nOnly available in volcanic areas [B1]",
     "year": "Specification-aligned practice",
@@ -522,8 +522,8 @@
     "marks": 3,
     "prompt": "A spring stores 0.50 J when stretched 10 cm. Calculate its spring constant. (3)",
     "hints": [
-     "E = ½ke².",
-     "Rearrange."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: E = ½ke²; rearrange."
     ],
     "solution": "0.50 = ½ × k × 0.10² [B1]\nk = 1.0 ÷ 0.010 [B1]\n= 100 N/m [B1]",
     "year": "Specification-aligned practice",
@@ -541,8 +541,8 @@
     "marks": 3,
     "prompt": "A cyclist works at 200 W for 1800 s. Calculate the work done. (3)",
     "hints": [
-     "W = Pt.",
-     "Joules."
+     "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+     "Key ideas to use: W = Pt; joules."
     ],
     "solution": "W = P × t [M1]\n200 × 1800 [M1]\n= 360 000 J [A1]",
     "year": "June 2018",
@@ -556,8 +556,8 @@
     "marks": 3,
     "prompt": "2.3 × 10⁴ m³ of air (density 1.2 kg/m³) passes a turbine each second. Calculate the mass of air per second. (3)",
     "hints": [
-     "m = ρV.",
-     "kg."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: m = ρV; kg."
     ],
     "solution": "m = ρ × V [M1]\n1.2 × 2.3 × 10⁴ [M1]\n= 2.8 × 10⁴ kg [A1]",
     "year": "June 2018",
@@ -586,8 +586,8 @@
     "marks": 3,
     "prompt": "A transformer system has efficiency 0.992 and an input of 34.2 GJ. Calculate the useful output in GJ. (3)",
     "hints": [
-     "Multiply.",
-     "Efficiency × input."
+     "Efficiency = useful output ÷ total input. It can never be more than 1 (or 100%), because some energy is always wasted.",
+     "Key ideas to use: multiply; efficiency × input."
     ],
     "solution": "Useful = efficiency × input [M1]\n0.992 × 34.2 [M1]\n= 33.9 GJ [A1]",
     "year": "June 2023",
@@ -605,8 +605,8 @@
     "marks": 3,
     "prompt": "A 500 MW power station runs for 3600 s. Calculate the energy output in J. (3)",
     "hints": [
-     "MW → W.",
-     "E = Pt."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: MW → W; E = Pt."
     ],
     "solution": "500 × 10⁶ × 3600 [M1]\n= 1.8 × 10¹² [A1]\nJ [B1]",
     "year": "June 2024",
@@ -620,8 +620,8 @@
     "marks": 2,
     "prompt": "A power station generated electricity for 92% of a 365-day year. Calculate the number of days. (2)",
     "hints": [
-     "Percentage.",
-     "Decimal."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: percentage; decimal."
     ],
     "solution": "0.92 × 365 [M1]\n= 336 days [A1]",
     "year": "June 2024",
@@ -650,8 +650,8 @@
     "marks": 2,
     "prompt": "A student found 4410 J/kg °C for water; the true value is 4200 J/kg °C. Calculate the percentage difference. (2)",
     "hints": [
-     "Difference ÷ true.",
-     "× 100."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: difference ÷ true; × 100."
     ],
     "solution": "210 ÷ 4200 × 100 [M1]\n= 5% [A1]",
     "year": "June 2025",
@@ -695,8 +695,8 @@
     "marks": 2,
     "prompt": "A 0.040 kg brake pad (c = 480 J/kg °C) warms by 50 °C. Calculate the change in thermal energy. (2)",
     "hints": [
-     "mcΔθ.",
-     "Joules."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: mcΔθ; joules."
     ],
     "solution": "0.040 × 480 × 50 [M1]\n= 960 J [A1]",
     "year": "June 2018",
@@ -710,8 +710,8 @@
     "marks": 2,
     "prompt": "Explain one environmental problem caused by burning coal for electricity. (2)",
     "hints": [
-     "Gases.",
-     "Effect."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gases; effect."
     ],
     "solution": "Releases carbon dioxide / sulfur dioxide [B1]\nCauses global warming / acid rain [B1]",
     "year": "June 2019",
@@ -725,8 +725,8 @@
     "marks": 3,
     "prompt": "Give three factors that affect a person's kinetic energy at the bottom of a zip wire. (3)",
     "hints": [
-     "Mass.",
-     "Height and friction."
+     "Kinetic energy = ½ × mass × speed². Square only the speed, and check the mass is in kg.",
+     "Key ideas to use: mass; height and friction."
     ],
     "solution": "Mass of the person [B1]\nHeight of the tower [B1]\nFriction / air resistance [B1]",
     "year": "June 2019",
@@ -740,8 +740,8 @@
     "marks": 2,
     "prompt": "2 500 000 kg of water falls 15.0 m. Calculate the decrease in gravitational potential energy. (g = 9.8 N/kg) (2)",
     "hints": [
-     "mgh.",
-     "Joules."
+     "Gravitational potential energy = mgh. If nothing is wasted, the energy lost from one store equals the energy gained by another.",
+     "Key ideas to use: mgh; joules."
     ],
     "solution": "2 500 000 × 9.8 × 15.0 [M1]\n= 3.675 × 10⁸ J [A1]",
     "year": "June 2023",
@@ -755,8 +755,8 @@
     "marks": 3,
     "prompt": "A 3000 W generator runs for 60 minutes. Calculate the energy transferred. (3)",
     "hints": [
-     "min → s.",
-     "E = Pt."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: min → s; E = Pt."
     ],
     "solution": "t = 3600 s [B1]\n3000 × 3600 [M1]\n= 1.08 × 10⁷ J [A1]",
     "year": "June 2023",
@@ -824,6 +824,35 @@
     "subtopic": "Thermal conductivity",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Energy"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-shc-f",
+    "marks": 6,
+    "prompt": "Describe how a student could find the specific heat capacity of a metal block using an electric heater. Include the measurements needed and how to use them. (6)",
+    "hints": [
+     "Which quantities are in ΔE = mcΔθ?",
+     "How can the energy supplied be found, and how can energy losses be reduced?"
+    ],
+    "solution": "Measure the mass of the block using a balance [B1]\nPut the heater and a thermometer in the holes in the block, and wrap the block in insulation [B1]\nRecord the starting temperature, switch on for a set time (e.g. 10 minutes), then record the highest temperature [B1]\nMeasure the energy supplied with a joulemeter (or use E = VIt with a voltmeter, ammeter and stopwatch) [B1]\nCalculate the temperature change [B1]\nSpecific heat capacity = energy supplied ÷ (mass × temperature change) [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Specific heat capacity",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-wind-f",
+    "marks": 6,
+    "prompt": "A country needs a new power station. The table compares a gas-fired power station with a wind farm.\nEvaluate the two choices. Use the table and your own knowledge. (6)",
+    "hints": [
+     "Compare reliability and environmental effects as well as the figures.",
+     "Finish with a judgement that follows from your points."
+    ],
+    "solution": "Gas is reliable and can generate electricity at any time to meet demand [B1]\nWind is unreliable because output depends on the wind speed [B1]\nBurning gas releases carbon dioxide, which contributes to global warming, but wind turbines release none while operating [B1]\nGas is a non-renewable resource that will run out, but wind is renewable [B1]\nMany turbines are needed to match one gas power station (about 160, from 800 MW ÷ 5 MW), taking up space [B1]\nA justified conclusion, e.g. use wind farms to cut emissions with gas as a back-up when there is little wind [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Comparing energy resources",
+    "tier": "Foundation",
+    "table": "Feature | Gas-fired power station | Wind farm\nMaximum power output | 800 MW | 5 MW per turbine\nFuel needed | Natural gas | None\nCarbon dioxide released in use | High | None\nStart-up time | Short | Depends on the wind"
    }
   ]
  },
@@ -938,8 +967,8 @@
     "marks": 3,
     "prompt": "A charge of 120 C flows through a lamp in 1 minute. Calculate the current. (3)",
     "hints": [
-     "Q = It.",
-     "Seconds."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: Q = It; seconds."
     ],
     "solution": "I = Q ÷ t [B1]\n= 120 ÷ 60 [B1]\n= 2.0 A [B1]",
     "year": "Specification-aligned practice",
@@ -953,8 +982,8 @@
     "marks": 3,
     "prompt": "A current of 0.25 A flows for 8 minutes. Calculate the charge. (3)",
     "hints": [
-     "Seconds.",
-     "Q = It."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: seconds; Q = It."
     ],
     "solution": "t = 480 s [B1]\nQ = 0.25 × 480 [B1]\n= 120 C [B1]",
     "year": "Specification-aligned practice",
@@ -968,8 +997,8 @@
     "marks": 3,
     "prompt": "Calculate the potential difference across a 15 Ω resistor carrying 0.40 A. (3)",
     "hints": [
-     "V = IR.",
-     "Volts."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: V = IR; volts."
     ],
     "solution": "V = IR [B1]\n= 0.40 × 15 [B1]\n= 6.0 V [B1]",
     "year": "Specification-aligned practice",
@@ -983,8 +1012,8 @@
     "marks": 3,
     "prompt": "Calculate the total resistance of 4 Ω, 6 Ω and 10 Ω in series and the current from a 12 V supply. (3)",
     "hints": [
-     "Add.",
-     "I = V/R."
+     "In series, the same current flows through everything, the voltages share out, and the resistances add up.",
+     "Key ideas to use: add; I = V/R."
     ],
     "solution": "Total = 20 Ω [B1]\nI = 12 ÷ 20 [B1]\n= 0.60 A [B1]",
     "year": "Specification-aligned practice",
@@ -1002,8 +1031,8 @@
     "marks": 3,
     "prompt": "Explain why adding resistors in parallel decreases total resistance. (3)",
     "hints": [
-     "More paths.",
-     "Current."
+     "In parallel, every branch gets the full supply voltage and the currents add up. Adding a branch gives the current another route.",
+     "Key ideas to use: more paths; current."
     ],
     "solution": "Each resistor adds another path for current [B1]\nTotal current increases for the same p.d. [B1]\nSo total resistance decreases [B1]",
     "year": "Specification-aligned practice",
@@ -1021,8 +1050,8 @@
     "marks": 3,
     "prompt": "Two lamps are in parallel across 6.0 V. One has 0.30 A, the other 0.20 A. Find the supply current and the p.d. across each lamp. (3)",
     "hints": [
-     "Currents add.",
-     "Same p.d."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: currents add; same p.d."
     ],
     "solution": "Total current = 0.50 A [B1]\np.d. across each = 6.0 V [B1]\nSame p.d. across parallel branches [B1]",
     "year": "Specification-aligned practice",
@@ -1040,8 +1069,8 @@
     "marks": 4,
     "prompt": "Describe how to investigate how the length of a wire affects its resistance. (4)",
     "hints": [
-     "Ammeter, voltmeter.",
-     "Crocodile clips."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: ammeter, voltmeter; crocodile clips."
     ],
     "solution": "Connect wire to circuit with ammeter in series and voltmeter in parallel [B1]\nMeasure V and I at different lengths using a crocodile clip [B1]\nCalculate R = V ÷ I [B1]\nKeep current low to avoid heating; repeat [B1]",
     "year": "Specification-aligned practice",
@@ -1059,8 +1088,8 @@
     "marks": 3,
     "prompt": "Describe the I–V graph of a diode. (3)",
     "hints": [
-     "Direction.",
-     "Threshold."
+     "A diode only lets current through easily one way, and only once the pd across it is big enough.",
+     "Key ideas to use: direction; threshold."
     ],
     "solution": "Current flows in one direction only [B1]\nVery high resistance in reverse [B1]\nCurrent only flows above a small forward p.d. [B1]",
     "year": "Specification-aligned practice",
@@ -1074,8 +1103,8 @@
     "marks": 3,
     "prompt": "Explain how the resistance of a thermistor and an LDR change, and give a use for each. (3)",
     "hints": [
-     "Temperature.",
-     "Light."
+     "Remember which way each one changes: a thermistor's resistance falls as it gets hotter, and an LDR's falls as it gets brighter.",
+     "Key ideas to use: temperature; light."
     ],
     "solution": "Thermistor resistance decreases as temperature increases – thermostats [B1]\nLDR resistance decreases as light intensity increases [B1]\nLDR used in automatic night lights [B1]",
     "year": "Specification-aligned practice",
@@ -1093,8 +1122,8 @@
     "marks": 3,
     "prompt": "Calculate the power of a kettle with a current of 10 A at 230 V. (3)",
     "hints": [
-     "P = VI.",
-     "W."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: P = VI; W."
     ],
     "solution": "P = VI [B1]\n= 230 × 10 [B1]\n= 2300 W [B1]",
     "year": "Specification-aligned practice",
@@ -1108,8 +1137,8 @@
     "marks": 3,
     "prompt": "A 6.0 Ω heater carries 4.0 A. Calculate its power. (3)",
     "hints": [
-     "P = I²R.",
-     "Square."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: P = I²R; square."
     ],
     "solution": "P = I²R [B1]\n= 4.0² × 6.0 [B1]\n= 96 W [B1]",
     "year": "Specification-aligned practice",
@@ -1123,8 +1152,8 @@
     "marks": 3,
     "prompt": "Calculate the energy transferred when 50 C passes through a p.d. of 12 V. (3)",
     "hints": [
-     "E = QV.",
-     "J."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: E = QV; J."
     ],
     "solution": "E = QV [B1]\n= 50 × 12 [B1]\n= 600 J [B1]",
     "year": "Specification-aligned practice",
@@ -1138,8 +1167,8 @@
     "marks": 3,
     "prompt": "Describe the UK mains supply. (3)",
     "hints": [
-     "a.c.",
-     "Values."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: a.c; values."
     ],
     "solution": "Alternating current [B1]\nFrequency 50 Hz [B1]\nPotential difference about 230 V [B1]",
     "year": "Specification-aligned practice",
@@ -1168,8 +1197,8 @@
     "marks": 2,
     "prompt": "Explain why touching the live wire is dangerous even if a switch is off. (2)",
     "hints": [
-     "Potential.",
-     "Body."
+     "Think about what each wire does: live carries the alternating pd, neutral completes the circuit, and earth only carries current if there is a fault.",
+     "Key ideas to use: potential; body."
     ],
     "solution": "Live wire is at 230 V [B1]\nBody is at 0 V so current flows through you [B1]",
     "year": "Specification-aligned practice",
@@ -1183,8 +1212,8 @@
     "marks": 4,
     "prompt": "Explain why the National Grid uses step-up and step-down transformers. (4)",
     "hints": [
-     "High p.d.",
-     "Low current."
+     "In a transformer the pd ratio equals the turns ratio. Power in equals power out if it is 100% efficient, so a higher pd means a lower current.",
+     "Key ideas to use: high p.d; low current."
     ],
     "solution": "Step-up transformers increase p.d. for transmission [B1]\nThis reduces the current [B1]\nLess energy lost as heat in cables, so more efficient [B1]\nStep-down transformers reduce p.d. to safe levels for homes [B1]",
     "year": "Specification-aligned practice",
@@ -1202,8 +1231,8 @@
     "marks": 3,
     "prompt": "Explain how rubbing a balloon on hair charges it. (3)",
     "hints": [
-     "Electrons.",
-     "Friction."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: electrons; friction."
     ],
     "solution": "Friction transfers electrons [B1]\nElectrons move from hair to the balloon [B1]\nBalloon becomes negative, hair positive [B1]",
     "year": "Specification-aligned practice",
@@ -1217,8 +1246,8 @@
     "marks": 2,
     "prompt": "Explain why two charged balloons repel. (2)",
     "hints": [
-     "Same charge.",
-     "Force."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: same charge; force."
     ],
     "solution": "Both have the same type of charge [B1]\nLike charges repel [B1]",
     "year": "Specification-aligned practice",
@@ -1232,8 +1261,8 @@
     "marks": 2,
     "prompt": "Explain how electric fields can cause sparking. (2)",
     "hints": [
-     "Strong field.",
-     "Air."
+     "Between parallel plates the field is uniform, E = V ÷ d. Around a point charge it follows an inverse square law, so distance matters a lot.",
+     "Key ideas to use: strong field; air."
     ],
     "solution": "Strong field near a charged object [B1]\nAir ionised, allowing a spark [B1]",
     "year": "Specification-aligned practice",
@@ -1262,8 +1291,8 @@
     "marks": 4,
     "prompt": "A 6 Ω and a 12 Ω resistor are in parallel, in series with a 2 Ω resistor and a 12 V supply. The parallel pair has resistance 4 Ω. Calculate the supply current and the p.d. across the 2 Ω resistor. (4)",
     "hints": [
-     "Total R.",
-     "V = IR."
+     "In parallel, every branch gets the full supply voltage and the currents add up. Adding a branch gives the current another route.",
+     "Key ideas to use: total R; V = IR."
     ],
     "solution": "Total = 4 + 2 = 6 Ω [B1]\nI = 12 ÷ 6 = 2.0 A [B1]\nV = 2.0 × 2 [B1]\n= 4.0 V [B1]",
     "year": "Specification-aligned practice",
@@ -1281,8 +1310,8 @@
     "marks": 3,
     "prompt": "Explain, in terms of electrons and ions, why a longer wire has more resistance. (3)",
     "hints": [
-     "Collisions.",
-     "Distance."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: collisions; distance."
     ],
     "solution": "Electrons collide with ions in the lattice [B1]\nLonger wire means more collisions [B1]\nSo more resistance [B1]",
     "year": "Specification-aligned practice",
@@ -1296,8 +1325,8 @@
     "marks": 3,
     "prompt": "A thermistor has 2000 Ω at 20 °C and 500 Ω at 60 °C. With 6.0 V across it, calculate the current at each temperature. (3)",
     "hints": [
-     "I = V/R.",
-     "Both."
+     "Remember which way each one changes: a thermistor's resistance falls as it gets hotter, and an LDR's falls as it gets brighter.",
+     "Key ideas to use: I = V/R; both."
     ],
     "solution": "6.0 ÷ 2000 = 0.0030 A [B1]\n6.0 ÷ 500 = 0.012 A [B1]\nCurrent increases as temperature rises [B1]",
     "year": "Specification-aligned practice",
@@ -1315,8 +1344,8 @@
     "marks": 3,
     "prompt": "Explain why a 13 A fuse is suitable for a 2.8 kW kettle on 230 V. (3)",
     "hints": [
-     "Current.",
-     "Just above."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: current; just above."
     ],
     "solution": "I = 2800 ÷ 230 = 12.2 A [B1]\nFuse must be just above the normal current [B1]\n13 A fuse is suitable [B1]",
     "year": "Specification-aligned practice",
@@ -1330,8 +1359,8 @@
     "marks": 3,
     "prompt": "A 9.0 V battery transfers 2700 J. Calculate the charge that flowed and the current if this took 5 minutes. (3)",
     "hints": [
-     "Q = E/V.",
-     "I = Q/t."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: Q = E/V; I = Q/t."
     ],
     "solution": "Q = 2700 ÷ 9.0 = 300 C [B1]\nt = 300 s [B1]\nI = 1.0 A [B1]",
     "year": "Specification-aligned practice",
@@ -1345,8 +1374,8 @@
     "marks": 3,
     "prompt": "Explain why aircraft refuelling hoses are earthed. (3)",
     "hints": [
-     "Friction.",
-     "Sparks."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: friction; sparks."
     ],
     "solution": "Fuel flowing causes friction, building up charge [B1]\nCould cause a spark [B1]\nEarthing lets charge flow away safely [B1]",
     "year": "Specification-aligned practice",
@@ -1360,8 +1389,8 @@
     "marks": 2,
     "prompt": "Explain why some appliances don't need an earth wire. (2)",
     "hints": [
-     "Double insulated.",
-     "Plastic case."
+     "Think about what each wire does: live carries the alternating pd, neutral completes the circuit, and earth only carries current if there is a fault.",
+     "Key ideas to use: double insulated; plastic case."
     ],
     "solution": "They are double insulated [B1]\nCase is non-conducting, so can't become live [B1]",
     "year": "Specification-aligned practice",
@@ -1375,8 +1404,8 @@
     "marks": 2,
     "prompt": "Describe the electric field around a negatively charged sphere. (2)",
     "hints": [
-     "Radial.",
-     "Inwards."
+     "Between parallel plates the field is uniform, E = V ÷ d. Around a point charge it follows an inverse square law, so distance matters a lot.",
+     "Key ideas to use: radial; inwards."
     ],
     "solution": "Radial field lines [B1]\nPointing towards the sphere [B1]",
     "year": "Specification-aligned practice",
@@ -1390,8 +1419,8 @@
     "marks": 2,
     "prompt": "Explain why lights in a house are wired in parallel. (2)",
     "hints": [
-     "Independent.",
-     "Full p.d."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: independent; full p.d."
     ],
     "solution": "Each light can be switched independently [B1]\nEach gets the full mains p.d. [B1]",
     "year": "Specification-aligned practice",
@@ -1428,8 +1457,8 @@
     "marks": 3,
     "prompt": "A coffee machine is 2.53 kW on 230 V mains. Calculate the current. (3)",
     "hints": [
-     "P = VI.",
-     "kW → W."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: P = VI; kW → W."
     ],
     "solution": "I = P ÷ V [M1]\n2530 ÷ 230 [M1]\n= 11 A [A1]",
     "year": "June 2018",
@@ -1443,8 +1472,8 @@
     "marks": 1,
     "prompt": "Why is it dangerous if a live wire touches a metal case? (1)",
     "hints": [
-     "Case becomes live.",
-     "Shock."
+     "Think about what each wire does: live carries the alternating pd, neutral completes the circuit, and earth only carries current if there is a fault.",
+     "Key ideas to use: case becomes live; shock."
     ],
     "solution": "The case would be at 230 V, so touching it could give a shock [B1]",
     "year": "June 2018",
@@ -1458,8 +1487,8 @@
     "marks": 2,
     "prompt": "A student touching a charged dome has hair standing on end. Describe the force on the hairs. (2)",
     "hints": [
-     "Like charges.",
-     "Non-contact."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: like charges; non-contact."
     ],
     "solution": "Each hair has the same charge [B1]\nThey repel each other [B1]",
     "year": "June 2019",
@@ -1473,8 +1502,8 @@
     "marks": 1,
     "prompt": "Define an electric field. (1)",
     "hints": [
-     "Region.",
-     "Force."
+     "Between parallel plates the field is uniform, E = V ÷ d. Around a point charge it follows an inverse square law, so distance matters a lot.",
+     "Key ideas to use: region; force."
     ],
     "solution": "A region where a charge experiences a force [B1]",
     "year": "June 2024",
@@ -1488,8 +1517,8 @@
     "marks": 1,
     "prompt": "Why might a filament melt when first switched on? (1)",
     "hints": [
-     "Cold resistance.",
-     "Surge."
+     "A bigger current makes the filament hotter. Think about what the vibrating metal ions then do to the moving electrons.",
+     "Key ideas to use: cold resistance; surge."
     ],
     "solution": "Low resistance when cold gives a large current surge [B1]",
     "year": "June 2018",
@@ -1512,25 +1541,6 @@
     "subtopic": "Series circuits",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
-   },
-   {
-    "id": "gcse-phys-aqa-p1-t02-n060-f",
-    "marks": 2,
-    "prompt": "Two resistors are moved from series to parallel. How does the total resistance change? Give a reason. (2)",
-    "hints": [
-     "Decreases.",
-     "Paths."
-    ],
-    "solution": "Total resistance decreases [B1]\nMore paths for current [B1]",
-    "year": "June 2018",
-    "paper": "AQA Physics Paper 1F Q03",
-    "subtopic": "Parallel circuits",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity",
-    "diagram": {
-     "svg": "<svg viewBox=\"0 0 340 200\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M40 30 H150 M170 30 H300 V170 H40 V30 M40 100 H300\"/><path d=\"M150 18 V42 M162 12 V48\" stroke-width=\"3\"/><rect x=\"145\" y=\"88\" width=\"50\" height=\"24\" fill=\"var(--bg,#fff)\"/><rect x=\"145\" y=\"158\" width=\"50\" height=\"24\" fill=\"var(--bg,#fff)\"/><circle cx=\"70\" cy=\"30\" r=\"13\" fill=\"var(--bg,#fff)\"/><text x=\"70\" y=\"35\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"170\" y=\"82\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R₁</text><text x=\"170\" y=\"196\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R₂</text><text x=\"156\" y=\"10\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">cell</text></svg>",
-     "alt": "Parallel circuit: two resistors on separate branches connected across a cell, with an ammeter in the main line."
-    }
    },
    {
     "id": "gcse-phys-aqa-p1-t02-n063-f",
@@ -1556,8 +1566,8 @@
     "marks": 2,
     "prompt": "A spark transfers 0.000 002 C across 300 000 V. Calculate the energy transferred. (2)",
     "hints": [
-     "E = QV.",
-     "Joules."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: E = QV; joules."
     ],
     "solution": "0.000 002 × 300 000 [M1]\n= 0.6 J [A1]",
     "year": "June 2024",
@@ -1595,6 +1605,38 @@
     "subtopic": "Power",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Electricity"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-iv-f",
+    "marks": 6,
+    "prompt": "The diagram shows a circuit used to investigate a filament lamp.\nDescribe how to use the circuit to obtain a current–potential difference graph for the lamp. Describe the shape of the graph and explain it. (6)",
+    "hints": [
+     "What does the variable resistor allow you to change?",
+     "What happens to the temperature and resistance of the filament as the current increases?"
+    ],
+    "solution": "Record the current and the potential difference from the ammeter and voltmeter [B1]\nAdjust the variable resistor to change the current, and record more pairs of readings [B1]\nReverse the connections to the supply to get negative values, then plot current against potential difference [B1]\nThe graph is a curve through the origin that gets less steep at higher potential differences [B1]\nAs the current increases, the filament gets hotter [B1]\nSo its resistance increases [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "I–V characteristics",
+    "tier": "Foundation",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 320 215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:400px\"><line x1=\"40\" y1=\"40\" x2=\"125\" y2=\"40\" /><line x1=\"125\" y1=\"28\" x2=\"125\" y2=\"52\" /><line x1=\"135\" y1=\"32\" x2=\"135\" y2=\"48\" stroke-width=\"5\"/><line x1=\"135\" y1=\"40\" x2=\"280\" y2=\"40\" /><line x1=\"280\" y1=\"40\" x2=\"280\" y2=\"65\" /><rect x=\"271\" y=\"65\" width=\"18\" height=\"40\" /><line x1=\"262\" y1=\"100\" x2=\"300\" y2=\"72\" /><path d=\"M292 72 L300 72 L297 80\"/><line x1=\"280\" y1=\"105\" x2=\"280\" y2=\"130\" /><text x=\"255\" y=\"90\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">variable</text><text x=\"255\" y=\"103\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">resistor</text><line x1=\"40\" y1=\"40\" x2=\"40\" y2=\"70\" /><circle cx=\"40\" cy=\"85\" r=\"15\" /><text x=\"40\" y=\"90\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"130\" /><line x1=\"40\" y1=\"130\" x2=\"130\" y2=\"130\" /><circle cx=\"150\" cy=\"130\" r=\"20\" /><line x1=\"136\" y1=\"116\" x2=\"164\" y2=\"144\" /><line x1=\"164\" y1=\"116\" x2=\"136\" y2=\"144\" /><line x1=\"170\" y1=\"130\" x2=\"280\" y2=\"130\" /><line x1=\"100\" y1=\"130\" x2=\"100\" y2=\"185\" /><line x1=\"200\" y1=\"130\" x2=\"200\" y2=\"185\" /><line x1=\"100\" y1=\"185\" x2=\"135\" y2=\"185\" /><circle cx=\"150\" cy=\"185\" r=\"15\" /><line x1=\"165\" y1=\"185\" x2=\"200\" y2=\"185\" /><text x=\"150\" y=\"190\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">V</text><circle cx=\"100\" cy=\"130\" r=\"3\" fill=\"currentColor\"/><circle cx=\"200\" cy=\"130\" r=\"3\" fill=\"currentColor\"/></svg>",
+     "alt": "Circuit with a battery, a variable resistor, an ammeter and a filament lamp in series, and a voltmeter across the lamp."
+    }
+   },
+   {
+    "id": "gcse-phys-aqa-lr-plug-f",
+    "marks": 6,
+    "prompt": "A metal kettle is connected to the mains with a three-core cable.\nDescribe the job of each of the three wires. Explain how the earth wire and the fuse protect the user if the live wire touches the metal case. (6)",
+    "hints": [
+     "Give the potential difference of the live wire.",
+     "What happens to the size of the current if the live wire touches the earthed case?"
+    ],
+    "solution": "The live wire carries the alternating potential difference from the supply (about 230 V) [B1]\nThe neutral wire completes the circuit and is at or close to 0 V [B1]\nThe earth wire is a safety wire at 0 V that only carries a current if there is a fault [B1]\nIf the live wire touches the case, a large current flows through the earth wire to the ground [B1]\nThe large current melts the fuse [B1]\nThis disconnects the live wire, so the case is not live and the user does not get a shock [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Mains electricity and safety",
+    "tier": "Foundation"
    }
   ]
  },
@@ -1727,8 +1769,8 @@
     "marks": 4,
     "prompt": "Describe how to measure the density of an irregular object. (4)",
     "hints": [
-     "Displacement.",
-     "Mass."
+     "Density = mass ÷ volume. For an awkward shape, find the volume from the water it displaces.",
+     "Key ideas to use: displacement; mass."
     ],
     "solution": "Measure mass with a balance [B1]\nPut object in a eureka can filled with water [B1]\nCollect displaced water and measure its volume [B1]\nDensity = mass ÷ volume [B1]",
     "year": "Specification-aligned practice",
@@ -1742,8 +1784,8 @@
     "marks": 3,
     "prompt": "A gold ring has a mass of 9.65 g and density 19.3 g/cm³. Calculate its volume. (3)",
     "hints": [
-     "V = m/ρ.",
-     "cm³."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: V = m/ρ; cm³."
     ],
     "solution": "V = m ÷ ρ [B1]\n= 9.65 ÷ 19.3 [B1]\n= 0.50 cm³ [B1]",
     "year": "Specification-aligned practice",
@@ -1757,8 +1799,8 @@
     "marks": 3,
     "prompt": "Explain, using particles, why gases have much lower densities than solids. (3)",
     "hints": [
-     "Spacing.",
-     "Mass per volume."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: spacing; mass per volume."
     ],
     "solution": "Particles in a gas are far apart [B1]\nFewer particles in the same volume [B1]\nSo less mass per unit volume [B1]",
     "year": "Specification-aligned practice",
@@ -1772,8 +1814,8 @@
     "marks": 3,
     "prompt": "Describe the arrangement and movement of particles in solids, liquids and gases. (3)",
     "hints": [
-     "Arrangement.",
-     "Movement."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: arrangement; movement."
     ],
     "solution": "Solid: close, regular, vibrate [B1]\nLiquid: close, random, move past each other [B1]\nGas: far apart, random, move quickly [B1]",
     "year": "Specification-aligned practice",
@@ -1787,8 +1829,8 @@
     "marks": 3,
     "prompt": "Explain why the temperature stays constant while ice melts. (3)",
     "hints": [
-     "Energy.",
-     "Bonds."
+     "During a change of state the temperature stays the same. The energy goes into breaking or making the bonds between particles: E = mL.",
+     "Key ideas to use: energy; bonds."
     ],
     "solution": "Energy is still being supplied [B1]\nUsed to break bonds between particles [B1]\nSo kinetic energy (temperature) doesn't increase [B1]",
     "year": "Specification-aligned practice",
@@ -1802,8 +1844,8 @@
     "marks": 2,
     "prompt": "Explain why changes of state are physical changes. (2)",
     "hints": [
-     "Reversible.",
-     "Mass."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reversible; mass."
     ],
     "solution": "They're reversible [B1]\nMaterial keeps its properties and mass is conserved [B1]",
     "year": "Specification-aligned practice",
@@ -1832,8 +1874,8 @@
     "marks": 3,
     "prompt": "Calculate the temperature rise when 42 000 J heats 2.0 kg of water (c = 4200 J/kg °C). (3)",
     "hints": [
-     "Δθ = E/mc.",
-     "°C."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: δθ = E/mc; °C."
     ],
     "solution": "Δθ = E ÷ (mc) [B1]\n= 42 000 ÷ (2.0 × 4200) [B1]\n= 5.0 °C [B1]",
     "year": "Specification-aligned practice",
@@ -1847,8 +1889,8 @@
     "marks": 2,
     "prompt": "Explain the difference between specific heat capacity and specific latent heat. (2)",
     "hints": [
-     "Temperature.",
-     "State."
+     "Energy to warm something = mass × specific heat capacity × temperature change. Check the mass is in kg, and think about where energy is lost.",
+     "Key ideas to use: temperature; state."
     ],
     "solution": "SHC: energy to raise 1 kg by 1 °C [B1]\nSLH: energy to change state of 1 kg without temperature change [B1]",
     "year": "Specification-aligned practice",
@@ -1862,8 +1904,8 @@
     "marks": 3,
     "prompt": "It takes 1.13 × 10⁶ J to boil 0.50 kg of water at 100 °C. Calculate the specific latent heat of vaporisation. (3)",
     "hints": [
-     "L = E/m.",
-     "J/kg."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: L = E/m; J/kg."
     ],
     "solution": "L = E ÷ m [B1]\n= 1.13 × 10⁶ ÷ 0.50 [B1]\n= 2.26 × 10⁶ J/kg [B1]",
     "year": "Specification-aligned practice",
@@ -1877,8 +1919,8 @@
     "marks": 3,
     "prompt": "Describe a heating curve for ice heated from −20 °C to steam at 100 °C. (3)",
     "hints": [
-     "Flat regions.",
-     "Rising regions."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: flat regions; rising regions."
     ],
     "solution": "Temperature rises to 0 °C [B1]\nFlat while melting, then rises to 100 °C [B1]\nFlat while boiling [B1]",
     "year": "Specification-aligned practice",
@@ -1892,8 +1934,8 @@
     "marks": 3,
     "prompt": "Explain why a balloon expands when warmed. (3)",
     "hints": [
-     "Speed.",
-     "Collisions."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: speed; collisions."
     ],
     "solution": "Particles move faster [B1]\nCollide with the walls more often and harder [B1]\nPressure increases, so volume increases until pressures balance [B1]",
     "year": "Specification-aligned practice",
@@ -1907,8 +1949,8 @@
     "marks": 3,
     "prompt": "A 3.0 cm cube has mass 72.9 g. Calculate its density. (3)",
     "hints": [
-     "Volume = side³.",
-     "m/V."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: volume = side³; m/V."
     ],
     "solution": "V = 27 cm³ [B1]\nρ = 72.9 ÷ 27 [B1]\n= 2.7 g/cm³ [B1]",
     "year": "Specification-aligned practice",
@@ -1922,8 +1964,8 @@
     "marks": 2,
     "prompt": "Explain why evaporation cools a liquid. (2)",
     "hints": [
-     "Fastest particles escape.",
-     "Average KE."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: fastest particles escape; average KE."
     ],
     "solution": "The most energetic particles escape [B1]\nAverage kinetic energy of the remaining particles falls [B1]",
     "year": "Specification-aligned practice",
@@ -1952,8 +1994,8 @@
     "marks": 2,
     "prompt": "Explain why water is used in central heating systems. (2)",
     "hints": [
-     "High SHC.",
-     "Energy stored."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: high SHC; energy stored."
     ],
     "solution": "Water has a high specific heat capacity [B1]\nStores a lot of energy per kg per °C [B1]",
     "year": "Specification-aligned practice",
@@ -1967,8 +2009,8 @@
     "marks": 3,
     "prompt": "A 0.0020 m³ block has density 8900 kg/m³. Calculate its mass and weight (g = 9.8 N/kg). (3)",
     "hints": [
-     "m = ρV.",
-     "W = mg."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: m = ρV; W = mg."
     ],
     "solution": "m = 8900 × 0.0020 = 17.8 kg [B1]\nW = 17.8 × 9.8 [B1]\n= 174 N [B1]",
     "year": "Specification-aligned practice",
@@ -1982,8 +2024,8 @@
     "marks": 3,
     "prompt": "A 500 W heater warms 2.0 kg of oil by 25 °C in 200 s. Calculate the specific heat capacity of the oil. (3)",
     "hints": [
-     "E = Pt.",
-     "c = E/mΔθ."
+     "Energy to warm something = mass × specific heat capacity × temperature change. Check the mass is in kg, and think about where energy is lost.",
+     "Key ideas to use: E = Pt; c = E/mΔθ."
     ],
     "solution": "E = 500 × 200 = 100 000 J [B1]\nc = 100 000 ÷ (2.0 × 25) [B1]\n= 2000 J/kg °C [B1]",
     "year": "Specification-aligned practice",
@@ -1997,8 +2039,8 @@
     "marks": 4,
     "prompt": "Calculate the energy to change 0.50 kg of water at 40 °C into steam at 100 °C (c = 4200 J/kg °C, L = 2.26 × 10⁶ J/kg). (4)",
     "hints": [
-     "Heat then boil.",
-     "Add."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: heat then boil; add."
     ],
     "solution": "Heating: 0.50 × 4200 × 60 = 126 000 J [B1]\nBoiling: 0.50 × 2.26 × 10⁶ = 1 130 000 J [B1]\nTotal [B1]\n= 1.26 × 10⁶ J [B1]",
     "year": "Specification-aligned practice",
@@ -2012,8 +2054,8 @@
     "marks": 3,
     "prompt": "Explain, in terms of particles, why reducing the volume of a gas at constant temperature increases its pressure. (3)",
     "hints": [
-     "Same speed.",
-     "More collisions."
+     "Think about the particles hitting the walls. How often do they hit, and how hard? In gas calculations the temperature must be in kelvin.",
+     "Key ideas to use: same speed; more collisions."
     ],
     "solution": "Particles have the same average speed [B1]\nSmaller volume means more frequent collisions with walls [B1]\nLarger force per unit area [B1]",
     "year": "Specification-aligned practice",
@@ -2027,8 +2069,8 @@
     "marks": 2,
     "prompt": "Explain why the mass of water doesn't change when it freezes. (2)",
     "hints": [
-     "Particles.",
-     "Conserved."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: particles; conserved."
     ],
     "solution": "Number of particles stays the same [B1]\nOnly the arrangement changes [B1]",
     "year": "Specification-aligned practice",
@@ -2042,8 +2084,8 @@
     "marks": 2,
     "prompt": "Explain why heating a substance doesn't always raise its temperature. (2)",
     "hints": [
-     "Change of state.",
-     "Potential energy."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: change of state; potential energy."
     ],
     "solution": "During a change of state [B1]\nEnergy increases potential energy of particles, not kinetic [B1]",
     "year": "Specification-aligned practice",
@@ -2057,8 +2099,8 @@
     "marks": 3,
     "prompt": "A measuring cylinder reads 40 cm³ of water. After adding a 52 g stone, it reads 60 cm³. Calculate the stone's density. (3)",
     "hints": [
-     "Volume displaced.",
-     "m/V."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: volume displaced; m/V."
     ],
     "solution": "V = 20 cm³ [B1]\nρ = 52 ÷ 20 [B1]\n= 2.6 g/cm³ [B1]",
     "year": "Specification-aligned practice",
@@ -2102,8 +2144,8 @@
     "marks": 2,
     "prompt": "Compare the particle spacing and density of steam with liquid water. (2)",
     "hints": [
-     "Further apart.",
-     "Lower."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: further apart; lower."
     ],
     "solution": "Steam particles are further apart [B1]\nSteam has a lower density [B1]",
     "year": "June 2019",
@@ -2126,6 +2168,38 @@
     "subtopic": "Density",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Particle model of matter"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-density-f",
+    "marks": 6,
+    "prompt": "Describe how a student could find the density of an irregularly shaped stone. Include how to make the result as accurate as possible. (6)",
+    "hints": [
+     "Which two quantities are needed to calculate density?",
+     "The volume can be found from the water the stone displaces."
+    ],
+    "solution": "Measure the mass of the dry stone using a balance [B1]\nFill a displacement (eureka) can with water up to the spout [B1]\nLower the stone in gently on a thread and collect the displaced water [B1]\nMeasure the volume of the displaced water with a measuring cylinder; this equals the volume of the stone [B1]\nDensity = mass ÷ volume [B1]\nImprove accuracy, e.g. read the cylinder at eye level, or repeat and calculate a mean [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Measuring density",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-heating-f",
+    "marks": 6,
+    "prompt": "The graph shows how the temperature of a substance changes as it is heated steadily from a solid.\nDescribe what is happening in each section of the graph, and explain the shape in terms of particles and energy. (6)",
+    "hints": [
+     "Decide which sections are changes of state.",
+     "Internal energy has two parts: the kinetic energy and the potential energy of the particles."
+    ],
+    "solution": "From P to Q the substance is a solid getting hotter [B1]\nFrom Q to R it is melting, at a constant temperature of 50 °C [B1]\nFrom R to S it is a liquid getting hotter [B1]\nWhen the temperature rises, the kinetic energy of the particles increases [B1]\nWhile it melts, the energy supplied increases the potential energy of the particles (or overcomes the forces between them), not their kinetic energy [B1]\nSo the temperature does not change during melting (the energy needed is the latent heat) [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Changes of state",
+    "tier": "Foundation",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"81.4\" y1=\"16\" x2=\"81.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"104.9\" y1=\"16\" x2=\"104.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"104.9\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"128.3\" y1=\"16\" x2=\"128.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"151.7\" y1=\"16\" x2=\"151.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"151.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"175.1\" y1=\"16\" x2=\"175.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"198.6\" y1=\"16\" x2=\"198.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"198.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"245.4\" y1=\"16\" x2=\"245.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"245.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"268.9\" y1=\"16\" x2=\"268.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"292.3\" y1=\"16\" x2=\"292.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"292.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"315.7\" y1=\"16\" x2=\"315.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"339.1\" y1=\"16\" x2=\"339.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"339.1\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"362.6\" y1=\"16\" x2=\"362.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">14</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">80</text><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,196.8 128.3,129 245.4,129 362.6,38.6\" /><text x=\"62.7\" y=\"178.7\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">P</text><text x=\"121.3\" y=\"117.7\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">Q</text><text x=\"245.4\" y=\"147.1\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">R</text><text x=\"362.6\" y=\"29.6\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / minutes</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Temperature / °C</text></svg>",
+     "alt": "Temperature rises from 20 °C at P to 50 °C at Q, stays at 50 °C until R, then rises to 90 °C at S."
+    }
    }
   ]
  },
@@ -2244,8 +2318,8 @@
     "marks": 3,
     "prompt": "Describe the structure of an atom. (3)",
     "hints": [
-     "Nucleus.",
-     "Electrons."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: nucleus; electrons."
     ],
     "solution": "Small, dense, positive nucleus of protons and neutrons [B1]\nElectrons orbit at different energy levels [B1]\nRadius about 1 × 10⁻¹⁰ m; nucleus about 1/10 000 of that [B1]",
     "year": "Specification-aligned practice",
@@ -2259,8 +2333,8 @@
     "marks": 4,
     "prompt": "Explain how the alpha scattering experiment led to the nuclear model. (4)",
     "hints": [
-     "Observations.",
-     "Conclusions."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: observations; conclusions."
     ],
     "solution": "Most alphas passed straight through – atom mostly empty space [B1]\nSome deflected – nucleus positively charged [B1]\nVery few bounced back – nucleus small and massive [B1]\nReplaced the plum pudding model [B1]",
     "year": "Specification-aligned practice",
@@ -2278,8 +2352,8 @@
     "marks": 3,
     "prompt": "Carbon-12 and carbon-14 are isotopes. Compare their nuclei. (3)",
     "hints": [
-     "Protons.",
-     "Neutrons."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: protons; neutrons."
     ],
     "solution": "Both have 6 protons [B1]\nC-12 has 6 neutrons, C-14 has 8 [B1]\nDifferent mass numbers [B1]",
     "year": "Specification-aligned practice",
@@ -2293,8 +2367,8 @@
     "marks": 2,
     "prompt": "Explain how an atom becomes a positive ion. (2)",
     "hints": [
-     "Electrons.",
-     "Lose."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: electrons; lose."
     ],
     "solution": "Loses one or more outer electrons [B1]\nNow more protons than electrons [B1]",
     "year": "Specification-aligned practice",
@@ -2308,8 +2382,8 @@
     "marks": 2,
     "prompt": "Explain what happens when an electron absorbs electromagnetic radiation. (2)",
     "hints": [
-     "Higher level.",
-     "Emission."
+     "A good absorber is also a good emitter: dark and matt beats light and shiny. Temperature stays steady when absorption and emission are equal.",
+     "Key ideas to use: higher level; emission."
     ],
     "solution": "Moves to a higher energy level [B1]\nEmits radiation when returning to a lower level [B1]",
     "year": "Specification-aligned practice",
@@ -2368,8 +2442,8 @@
     "marks": 3,
     "prompt": "Activity falls from 1200 Bq to 150 Bq in 24 days. Calculate the half-life. (3)",
     "hints": [
-     "Number of halvings.",
-     "Time ÷ n."
+     "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+     "Key ideas to use: number of halvings; time ÷ n."
     ],
     "solution": "1200 → 600 → 300 → 150: 3 half-lives [B1]\n24 ÷ 3 [B1]\n= 8 days [B1]",
     "year": "Specification-aligned practice",
@@ -2387,8 +2461,8 @@
     "marks": 3,
     "prompt": "Explain the difference between contamination and irradiation. (3)",
     "hints": [
-     "Exposure.",
-     "Source on/in."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: exposure; source on/in."
     ],
     "solution": "Irradiation: exposure to radiation from an outside source [B1]\nContamination: radioactive atoms on or inside an object [B1]\nContamination lasts until the material is removed / decays [B1]",
     "year": "Specification-aligned practice",
@@ -2402,8 +2476,8 @@
     "marks": 3,
     "prompt": "Describe three precautions when handling radioactive sources. (3)",
     "hints": [
-     "Distance.",
-     "Time, shielding."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: distance; time, shielding."
     ],
     "solution": "Use tongs, hold at arm's length [B1]\nMinimise exposure time [B1]\nStore in lead-lined containers / wear protective clothing [B1]",
     "year": "Specification-aligned practice",
@@ -2417,8 +2491,8 @@
     "marks": 3,
     "prompt": "Explain why alpha sources are most dangerous inside the body. (3)",
     "hints": [
-     "Ionising.",
-     "Range."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: ionising; range."
     ],
     "solution": "Alpha is the most ionising [B1]\nOutside, it's stopped by skin [B1]\nInside, it damages nearby cells [B1]",
     "year": "Specification-aligned practice",
@@ -2432,8 +2506,8 @@
     "marks": 3,
     "prompt": "Explain why a gamma emitter with a short half-life is used as a medical tracer. (3)",
     "hints": [
-     "Penetrate.",
-     "Half-life."
+     "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+     "Key ideas to use: penetrate; half-life."
     ],
     "solution": "Gamma passes out of the body to be detected [B1]\nLeast ionising, so less damage [B1]\nShort half-life reduces dose to patient [B1]",
     "year": "Specification-aligned practice",
@@ -2451,8 +2525,8 @@
     "marks": 3,
     "prompt": "Explain why beta radiation is used to monitor paper thickness. (3)",
     "hints": [
-     "Partly absorbed.",
-     "Detector."
+     "Compare the three: alpha is a helium nucleus, beta is a fast electron from the nucleus, gamma is a wave. The more ionising the radiation, the less it penetrates.",
+     "Key ideas to use: partly absorbed; detector."
     ],
     "solution": "Beta is partly absorbed by paper [B1]\nAlpha would be completely absorbed; gamma pass through [B1]\nChanges in count rate show changes in thickness [B1]",
     "year": "Specification-aligned practice",
@@ -2466,8 +2540,8 @@
     "marks": 3,
     "prompt": "Give three sources of background radiation. (3)",
     "hints": [
-     "Natural.",
-     "Man-made."
+     "Radioactive decay is random, so you can predict the average for a large number of nuclei but not when one nucleus will decay. Take off background counts where they matter.",
+     "Key ideas to use: natural; man-made."
     ],
     "solution": "Rocks and building materials (radon gas) [B1]\nCosmic rays [B1]\nNuclear weapons testing / accidents / medical [B1]",
     "year": "Specification-aligned practice",
@@ -2481,8 +2555,8 @@
     "marks": 2,
     "prompt": "Give two factors that affect a person's radiation dose. (2)",
     "hints": [
-     "Occupation.",
-     "Location."
+     "Radioactive decay is random, so you can predict the average for a large number of nuclei but not when one nucleus will decay. Take off background counts where they matter.",
+     "Key ideas to use: occupation; location."
     ],
     "solution": "Location (e.g. type of rocks) [B1]\nOccupation (e.g. pilots, radiographers) [B1]",
     "year": "Specification-aligned practice",
@@ -2530,8 +2604,8 @@
     "marks": 3,
     "prompt": "Explain why gamma radiation is used for treating tumours deep inside the body but alpha isn't. (3)",
     "hints": [
-     "Penetration.",
-     "Range."
+     "Compare the three: alpha is a helium nucleus, beta is a fast electron from the nucleus, gamma is a wave. The more ionising the radiation, the less it penetrates.",
+     "Key ideas to use: penetration; range."
     ],
     "solution": "Gamma is penetrating, reaching deep tumours [B1]\nAlpha has very short range [B1]\nWould be stopped by skin [B1]",
     "year": "Specification-aligned practice",
@@ -2545,8 +2619,8 @@
     "marks": 3,
     "prompt": "Explain why a radioactive source for detecting leaks in underground pipes should emit gamma and have a short half-life. (3)",
     "hints": [
-     "Through soil.",
-     "Safety."
+     "Halve the starting amount again and again, and count how many halvings you need. Each halving takes one half-life.",
+     "Key ideas to use: through soil; safety."
     ],
     "solution": "Gamma passes through soil to detectors [B1]\nShort half-life – doesn't stay radioactive long [B1]\nLong enough to complete the test [B1]",
     "year": "Specification-aligned practice",
@@ -2564,8 +2638,8 @@
     "marks": 3,
     "prompt": "Explain why radon gas is a hazard in some homes. (3)",
     "hints": [
-     "Alpha.",
-     "Inhaled."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: alpha; inhaled."
     ],
     "solution": "Radon is radioactive and emits alpha particles [B1]\nIt's inhaled into the lungs [B1]\nAlpha damages lung cells, increasing cancer risk [B1]",
     "year": "Specification-aligned practice",
@@ -2579,8 +2653,8 @@
     "marks": 2,
     "prompt": "Explain why medical radiation is used despite the risks. (2)",
     "hints": [
-     "Benefits.",
-     "Risk."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: benefits; risk."
     ],
     "solution": "Benefits (diagnosis/treatment) outweigh the small risk [B1]\nDoses kept as low as possible [B1]",
     "year": "Specification-aligned practice",
@@ -2594,8 +2668,8 @@
     "marks": 2,
     "prompt": "Explain Chadwick's role in the development of the atomic model. (2)",
     "hints": [
-     "Neutron.",
-     "Evidence."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: neutron; evidence."
     ],
     "solution": "Discovered the neutron [B1]\nExplained the extra mass of the nucleus [B1]",
     "year": "Specification-aligned practice",
@@ -2609,8 +2683,8 @@
     "marks": 2,
     "prompt": "Granite has activity 1250 Bq per kg. Calculate the activity of a 180 kg worktop. (2)",
     "hints": [
-     "Multiply.",
-     "Bq."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: multiply; bq."
     ],
     "solution": "1250 × 180 [M1]\n= 225 000 Bq [A1]",
     "year": "June 2018",
@@ -2654,8 +2728,8 @@
     "marks": 2,
     "prompt": "An alpha particle has radius 1.7 fm. A gold nucleus is 4.2 times larger. Calculate its radius. (2)",
     "hints": [
-     "Multiply.",
-     "fm."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: multiply; fm."
     ],
     "solution": "1.7 × 4.2 [M1]\n= 7.1 fm [A1]",
     "year": "June 2023",
@@ -2693,6 +2767,38 @@
     "subtopic": "Fission and fusion",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 1 style · Atomic structure"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-radiation-f",
+    "marks": 6,
+    "prompt": "A teacher has three radioactive sources. One emits alpha, one emits beta and one emits gamma radiation.\nDescribe how the teacher could use paper, aluminium, lead and a detector to work out which source is which. Include safety precautions. (6)",
+    "hints": [
+     "Which material stops each type of radiation?",
+     "Background radiation also gives a reading on the detector."
+    ],
+    "solution": "Measure the background count first (and subtract it from the readings) [B1]\nPlace each source at the same distance from the detector and put the materials in between one at a time [B1]\nThe source whose count falls to background with paper is alpha [B1]\nThe source that passes through paper but is stopped by a few millimetres of aluminium is beta [B1]\nThe source that passes through aluminium and is only reduced by thick lead is gamma [B1]\nA safety precaution, e.g. use long tongs, keep the sources away from people or keep the exposure time short [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Properties of nuclear radiation",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-halflife-f",
+    "marks": 6,
+    "prompt": "The graph shows how the activity of a radioactive source changes with time. The source is used in a hospital.\nUse the graph to find the half-life of the source. Compare the hazards of being irradiated by the source and being contaminated by it. (6)",
+    "hints": [
+     "Find the time taken for the activity to halve. Check with a second pair of values.",
+     "Contamination means that radioactive material is on or inside the body."
+    ],
+    "solution": "The activity falls from 800 Bq to 400 Bq [B1]\nSo the half-life is 6 hours [B1]\nIrradiation is being exposed to radiation from a source outside the body [B1]\nThe exposure stops when the person moves away or the source is shielded [B1]\nContamination is having radioactive atoms on or inside the body [B1]\nThe atoms keep emitting radiation until they decay or are removed, so cells are exposed for longer [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Half-life, irradiation and contamination",
+    "tier": "Foundation",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"71.7\" y1=\"16\" x2=\"71.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"85.3\" y1=\"16\" x2=\"85.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"99\" y1=\"16\" x2=\"99\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"112.7\" y1=\"16\" x2=\"112.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"126.3\" y1=\"16\" x2=\"126.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"153.7\" y1=\"16\" x2=\"153.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"167.3\" y1=\"16\" x2=\"167.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"181\" y1=\"16\" x2=\"181\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"194.7\" y1=\"16\" x2=\"194.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"208.3\" y1=\"16\" x2=\"208.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"235.7\" y1=\"16\" x2=\"235.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"249.3\" y1=\"16\" x2=\"249.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"263\" y1=\"16\" x2=\"263\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"276.7\" y1=\"16\" x2=\"276.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"290.3\" y1=\"16\" x2=\"290.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">18</text><line x1=\"317.7\" y1=\"16\" x2=\"317.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"331.3\" y1=\"16\" x2=\"331.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"345\" y1=\"16\" x2=\"345\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"358.7\" y1=\"16\" x2=\"358.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"372.3\" y1=\"16\" x2=\"372.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">24</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"227.9\" x2=\"386\" y2=\"227.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"213.8\" x2=\"386\" y2=\"213.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"217.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"199.6\" x2=\"386\" y2=\"199.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"189.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">200</text><line x1=\"58\" y1=\"171.4\" x2=\"386\" y2=\"171.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"157.3\" x2=\"386\" y2=\"157.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"161.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">300</text><line x1=\"58\" y1=\"143.1\" x2=\"386\" y2=\"143.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">400</text><line x1=\"58\" y1=\"114.9\" x2=\"386\" y2=\"114.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"100.8\" x2=\"386\" y2=\"100.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"104.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">500</text><line x1=\"58\" y1=\"86.6\" x2=\"386\" y2=\"86.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"76.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">600</text><line x1=\"58\" y1=\"58.4\" x2=\"386\" y2=\"58.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"44.3\" x2=\"386\" y2=\"44.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"48.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">700</text><line x1=\"58\" y1=\"30.1\" x2=\"386\" y2=\"30.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">800</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,16 63.5,26.2 68.9,36 74.4,45.3 79.9,54.1 85.3,62.6 90.8,70.7 96.3,78.5 101.7,85.8 107.2,92.9 112.7,99.6 118.1,106.1 123.6,112.2 129.1,118.1 134.5,123.7 140,129 145.5,134.1 150.9,139 156.4,143.6 161.9,148.1 167.3,152.3 172.8,156.4 178.3,160.2 183.7,163.9 189.2,167.4 194.7,170.8 200.1,174 205.6,177.1 211.1,180 216.5,182.8 222,185.5 227.5,188.1 232.9,190.5 238.4,192.8 243.9,195 249.3,197.2 254.8,199.2 260.3,201.1 265.7,203 271.2,204.7 276.7,206.4 282.1,208 287.6,209.5 293.1,211 298.5,212.4 304,213.8 309.5,215 314.9,216.2 320.4,217.4 325.9,218.5 331.3,219.6 336.8,220.6 342.3,221.6 347.7,222.5 353.2,223.4 358.7,224.2 364.1,225 369.6,225.8 375.1,226.5 380.5,227.2 386,227.9\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / hours</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Activity / Bq</text></svg>",
+     "alt": "Activity falls from 800 Bq to 400 Bq at 6 hours, 200 Bq at 12 hours and 100 Bq at 18 hours."
+    }
    }
   ]
  },
@@ -2788,8 +2894,8 @@
     "marks": 3,
     "prompt": "Explain the difference between scalar and vector quantities, with two examples each. (3)",
     "hints": [
-     "Direction.",
-     "Examples."
+     "Ask whether a direction is needed to describe it fully. A vector has size and direction; a scalar only has size.",
+     "Key ideas to use: direction; examples."
     ],
     "solution": "Vectors have magnitude and direction; scalars only magnitude [B1]\nVectors: force, velocity [B1]\nScalars: speed, mass [B1]",
     "year": "Specification-aligned practice",
@@ -2803,8 +2909,8 @@
     "marks": 3,
     "prompt": "Calculate the weight of a 65 kg astronaut on Earth (9.8 N/kg) and on the Moon (1.6 N/kg). (3)",
     "hints": [
-     "W = mg.",
-     "Both."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: W = mg; both."
     ],
     "solution": "W = mg [B1]\nEarth: 637 N [B1]\nMoon: 104 N [B1]",
     "year": "Specification-aligned practice",
@@ -2818,8 +2924,8 @@
     "marks": 3,
     "prompt": "A 1000 N driving force acts on a car, against 300 N drag and 200 N friction. Calculate the resultant force. (3)",
     "hints": [
-     "Opposing forces.",
-     "Subtract."
+     "Compare the weight with the drag at each moment. Drag grows with speed, so the resultant force shrinks until the two forces balance.",
+     "Key ideas to use: opposing forces; subtract."
     ],
     "solution": "Total resistive = 500 N [B1]\nResultant = 1000 − 500 [B1]\n= 500 N forwards [B1]",
     "year": "Specification-aligned practice",
@@ -2833,8 +2939,8 @@
     "marks": 3,
     "prompt": "A car travels 2.4 km in 2 minutes. Calculate its average speed in m/s. (3)",
     "hints": [
-     "m and s.",
-     "s/t."
+     "Speed = distance ÷ time. Put both in matching units first (metres and seconds for m/s).",
+     "Key ideas to use: m and s; s/t."
     ],
     "solution": "2400 m, 120 s [B1]\n2400 ÷ 120 [B1]\n= 20 m/s [B1]",
     "year": "Specification-aligned practice",
@@ -2863,8 +2969,8 @@
     "marks": 3,
     "prompt": "Explain what the gradient and a flat line show on a distance–time graph. (3)",
     "hints": [
-     "Speed.",
-     "Stationary."
+     "On a distance–time graph the gradient is the speed. A curve means the speed is changing, so use a tangent.",
+     "Key ideas to use: speed; stationary."
     ],
     "solution": "Gradient = speed [B1]\nSteeper means faster [B1]\nFlat line means stationary [B1]",
     "year": "Specification-aligned practice",
@@ -2882,8 +2988,8 @@
     "marks": 3,
     "prompt": "Explain how to find acceleration and distance from a velocity–time graph. (3)",
     "hints": [
-     "Gradient.",
-     "Area."
+     "On a velocity–time graph the gradient is the acceleration and the area underneath is the distance travelled.",
+     "Key ideas to use: gradient; area."
     ],
     "solution": "Gradient = acceleration [B1]\nArea under the graph = distance [B1]\nNegative gradient = deceleration [B1]",
     "year": "Specification-aligned practice",
@@ -2916,8 +3022,8 @@
     "marks": 3,
     "prompt": "State Newton's first law and explain why a car at constant speed still needs a driving force. (3)",
     "hints": [
-     "Balanced forces.",
-     "Resistance."
+     "The third law is about two objects pushing on each other with the same type of force. The first law is about balanced forces on one object.",
+     "Key ideas to use: balanced forces; resistance."
     ],
     "solution": "An object stays at rest or constant velocity unless a resultant force acts [B1]\nFriction and drag oppose motion [B1]\nDriving force balances them, so resultant is zero [B1]",
     "year": "Specification-aligned practice",
@@ -2931,8 +3037,8 @@
     "marks": 3,
     "prompt": "Calculate the resultant force needed to accelerate a 900 kg car at 3.0 m/s². (3)",
     "hints": [
-     "F = ma.",
-     "N."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: F = ma; N."
     ],
     "solution": "F = ma [B1]\n= 900 × 3.0 [B1]\n= 2700 N [B1]",
     "year": "Specification-aligned practice",
@@ -2946,8 +3052,8 @@
     "marks": 2,
     "prompt": "State Newton's third law and give an example. (2)",
     "hints": [
-     "Equal and opposite.",
-     "Pairs."
+     "The third law is about two objects pushing on each other with the same type of force. The first law is about balanced forces on one object.",
+     "Key ideas to use: equal and opposite; pairs."
     ],
     "solution": "When two objects interact, forces are equal and opposite [B1]\ne.g. you push on a wall, wall pushes on you [B1]",
     "year": "Specification-aligned practice",
@@ -2961,8 +3067,8 @@
     "marks": 4,
     "prompt": "Describe how to investigate how force affects the acceleration of a trolley. (4)",
     "hints": [
-     "Light gates.",
-     "Mass constant."
+     "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: light gates; mass constant."
     ],
     "solution": "Trolley pulled by a hanging mass over a pulley [B1]\nMeasure acceleration with light gates [B1]\nMove masses from trolley to hanger to change force, keeping total mass constant [B1]\nPlot acceleration against force [B1]",
     "year": "Specification-aligned practice",
@@ -2976,8 +3082,8 @@
     "marks": 4,
     "prompt": "Explain why a skydiver reaches terminal velocity. (4)",
     "hints": [
-     "Drag increases.",
-     "Balance."
+     "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: drag increases; balance."
     ],
     "solution": "Initially weight > drag, so accelerates [B1]\nDrag increases with speed [B1]\nEventually drag = weight [B1]\nResultant force zero, constant velocity [B1]",
     "year": "Specification-aligned practice",
@@ -2991,8 +3097,8 @@
     "marks": 3,
     "prompt": "Give three factors that increase thinking distance. (3)",
     "hints": [
-     "Reaction time.",
-     "Speed."
+     "Stopping distance is thinking distance plus braking distance. Decide which of the two the factor in the question changes.",
+     "Key ideas to use: reaction time; speed."
     ],
     "solution": "Tiredness [B1]\nDrugs or alcohol / distractions [B1]\nHigher speed [B1]",
     "year": "Specification-aligned practice",
@@ -3021,8 +3127,8 @@
     "marks": 3,
     "prompt": "Explain why braking hard at high speed is dangerous. (3)",
     "hints": [
-     "Large deceleration.",
-     "Heat."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: large deceleration; heat."
     ],
     "solution": "Large deceleration needs a large force [B1]\nBrakes may overheat [B1]\nCar may skid / lose control [B1]",
     "year": "Specification-aligned practice",
@@ -3036,8 +3142,8 @@
     "marks": 3,
     "prompt": "A spring extends 4.0 cm under 2.0 N. Calculate its spring constant. (3)",
     "hints": [
-     "F = ke.",
-     "Metres."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: F = ke; metres."
     ],
     "solution": "e = 0.040 m [B1]\nk = 2.0 ÷ 0.040 [B1]\n= 50 N/m [B1]",
     "year": "Specification-aligned practice",
@@ -3055,8 +3161,8 @@
     "marks": 3,
     "prompt": "Explain how a lever makes it easier to lift a heavy load. (3)",
     "hints": [
-     "Moments.",
-     "Distance."
+     "Moment = force × perpendicular distance from the pivot. For balance, the clockwise moments equal the anticlockwise ones.",
+     "Key ideas to use: moments; distance."
     ],
     "solution": "Force applied further from the pivot [B1]\nLarger moment for the same force [B1]\nSo a small effort can lift a large load [B1]",
     "year": "Specification-aligned practice",
@@ -3074,8 +3180,8 @@
     "marks": 3,
     "prompt": "A 4.0 N force acts east and a 3.0 N force acts north on an object. Use a scale drawing or calculation to find the resultant. (3)",
     "hints": [
-     "Pythagoras.",
-     "Angle."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: Pythagoras; angle."
     ],
     "solution": "R = √(16 + 9) [B1]\n= 5.0 N [B1]\nAt about 37° north of east [B1]",
     "year": "Specification-aligned practice",
@@ -3104,8 +3210,8 @@
     "marks": 3,
     "prompt": "A 1200 kg car accelerates at 2.0 m/s² against 600 N of resistance. Calculate the driving force. (3)",
     "hints": [
-     "F = ma.",
-     "Add resistance."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: F = ma; add resistance."
     ],
     "solution": "Resultant = 1200 × 2.0 = 2400 N [B1]\nDriving force = 2400 + 600 [B1]\n= 3000 N [B1]",
     "year": "Specification-aligned practice",
@@ -3119,8 +3225,8 @@
     "marks": 3,
     "prompt": "Explain why a feather and a hammer fall at the same rate on the Moon. (3)",
     "hints": [
-     "No air.",
-     "Same g."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: no air; same g."
     ],
     "solution": "No atmosphere, so no air resistance [B1]\nOnly gravity acts [B1]\nBoth accelerate at the same rate [B1]",
     "year": "Specification-aligned practice",
@@ -3134,8 +3240,8 @@
     "marks": 3,
     "prompt": "A 200 N weight is 0.50 m from a pivot. Calculate the force needed 2.0 m from the pivot on the other side to balance it. (3)",
     "hints": [
-     "Clockwise = anticlockwise.",
-     "Rearrange."
+     "Moment = force × perpendicular distance from the pivot. For balance, the clockwise moments equal the anticlockwise ones.",
+     "Key ideas to use: clockwise = anticlockwise; rearrange."
     ],
     "solution": "200 × 0.50 = 100 N m [B1]\nF × 2.0 = 100 [B1]\nF = 50 N [B1]",
     "year": "Specification-aligned practice",
@@ -3153,8 +3259,8 @@
     "marks": 3,
     "prompt": "A small gear with 10 teeth drives a large gear with 40 teeth. Explain the effect on speed and turning force. (3)",
     "hints": [
-     "Ratio.",
-     "Trade-off."
+     "Moment = force × perpendicular distance from the pivot. For balance, the clockwise moments equal the anticlockwise ones.",
+     "Key ideas to use: ratio; trade-off."
     ],
     "solution": "Large gear turns 4 times slower [B1]\nTurning effect (moment) is 4 times larger [B1]\nGears transmit rotational effects [B1]",
     "year": "Specification-aligned practice",
@@ -3168,8 +3274,8 @@
     "marks": 3,
     "prompt": "Describe how to tell from a force–extension graph when a spring passes its limit of proportionality. (3)",
     "hints": [
-     "Straight line.",
-     "Curve."
+     "Extension is the new length minus the original length. Force = k × extension, and the energy stored is ½ × k × extension².",
+     "Key ideas to use: straight line; curve."
     ],
     "solution": "Graph is a straight line through the origin at first [B1]\nExtension ∝ force [B1]\nGraph curves beyond the limit [B1]",
     "year": "Specification-aligned practice",
@@ -3311,8 +3417,8 @@
     "marks": 2,
     "prompt": "A truck holds 75 000 kg of coal. Calculate its weight. (g = 9.8 N/kg) (2)",
     "hints": [
-     "W = mg.",
-     "Newtons."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: W = mg; Newtons."
     ],
     "solution": "75 000 × 9.8 [M1]\n= 735 000 N [A1]",
     "year": "June 2025",
@@ -3326,8 +3432,8 @@
     "marks": 2,
     "prompt": "An engine exerts 850 000 N over 80 m. Calculate the work done. (2)",
     "hints": [
-     "W = Fs.",
-     "Joules."
+     "Work done = force × distance moved in the direction of the force. It is the same as the energy transferred.",
+     "Key ideas to use: W = Fs; joules."
     ],
     "solution": "850 000 × 80 [M1]\n= 6.8 × 10⁷ J [A1]",
     "year": "June 2025",
@@ -3335,6 +3441,38 @@
     "subtopic": "Work done",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Forces"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-accel-f",
+    "marks": 6,
+    "prompt": "A trolley on a bench is pulled by a string that passes over a pulley to some hanging masses.\nDescribe how to use this equipment to investigate how the acceleration of the trolley depends on the force acting on it. (6)",
+    "hints": [
+     "How will you change the force, and how will you measure acceleration?",
+     "The total mass of the system must stay the same. How can you do that?"
+    ],
+    "solution": "The weight of the hanging masses provides the force [B1]\nRelease the trolley and measure its acceleration using light gates and a data logger (or a card and a timer) [B1]\nChange the force by moving masses from the trolley to the hanger [B1]\nThis keeps the total mass of the trolley and masses constant [B1]\nReduce the effect of friction, e.g. by tilting the bench slightly or using a smooth track [B1]\nRepeat each reading for a mean, and plot acceleration against force [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating acceleration",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-skydiver-f",
+    "marks": 6,
+    "prompt": "The graph shows how the velocity of a skydiver changes after jumping from an aircraft, before opening the parachute.\nExplain the shape of the graph in terms of the forces acting on the skydiver. (6)",
+    "hints": [
+     "Two forces act on the skydiver. Which one changes?",
+     "Resultant force decides the acceleration. The gradient of the graph shows the acceleration."
+    ],
+    "solution": "At the start the only significant force is weight, so the skydiver accelerates downwards [B1]\nAs velocity increases, air resistance increases [B1]\nSo the resultant force gets smaller [B1]\nThe acceleration decreases, so the graph becomes less steep [B1]\nEventually air resistance equals weight, so the resultant force is zero [B1]\nThe skydiver then falls at a constant (terminal) velocity of about 50 m/s, where the graph is flat [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Terminal velocity",
+    "tier": "Foundation",
+    "diagram": {
+     "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"68.9\" y1=\"16\" x2=\"68.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"79.9\" y1=\"16\" x2=\"79.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"101.7\" y1=\"16\" x2=\"101.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"112.7\" y1=\"16\" x2=\"112.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"112.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"134.5\" y1=\"16\" x2=\"134.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"145.5\" y1=\"16\" x2=\"145.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"167.3\" y1=\"16\" x2=\"167.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"167.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"178.3\" y1=\"16\" x2=\"178.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"200.1\" y1=\"16\" x2=\"200.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"211.1\" y1=\"16\" x2=\"211.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">15</text><line x1=\"232.9\" y1=\"16\" x2=\"232.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"243.9\" y1=\"16\" x2=\"243.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"265.7\" y1=\"16\" x2=\"265.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"276.7\" y1=\"16\" x2=\"276.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"276.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"298.5\" y1=\"16\" x2=\"298.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"309.5\" y1=\"16\" x2=\"309.5\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"331.3\" y1=\"16\" x2=\"331.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"331.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">25</text><line x1=\"342.3\" y1=\"16\" x2=\"342.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"364.1\" y1=\"16\" x2=\"364.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"375.1\" y1=\"16\" x2=\"375.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">30</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"223.2\" x2=\"386\" y2=\"223.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"204.3\" x2=\"386\" y2=\"204.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"208.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"166.7\" x2=\"386\" y2=\"166.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"170.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"147.8\" x2=\"386\" y2=\"147.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">30</text><line x1=\"58\" y1=\"110.2\" x2=\"386\" y2=\"110.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"91.3\" x2=\"386\" y2=\"91.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"95.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"53.7\" x2=\"386\" y2=\"53.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"57.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">50</text><line x1=\"58\" y1=\"34.8\" x2=\"386\" y2=\"34.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 63.5,223.6 68.9,205.6 74.4,188.2 79.9,171.7 85.3,156.5 90.8,142.5 96.3,129.9 101.7,118.6 107.2,108.8 112.7,100.2 118.1,92.8 123.6,86.4 129.1,81 134.5,76.4 140,72.6 145.5,69.4 150.9,66.7 156.4,64.4 161.9,62.5 167.3,61 172.8,59.7 178.3,58.6 183.7,57.8 189.2,57 194.7,56.5 200.1,56 205.6,55.6 211.1,55.2 216.5,54.9 222,54.7 227.5,54.5 232.9,54.4 238.4,54.3 243.9,54.1 249.3,54.1 254.8,54 260.3,53.9 265.7,53.9 271.2,53.8 276.7,53.8 282.1,53.8 287.6,53.8 293.1,53.7 298.5,53.7 304,53.7 309.5,53.7 314.9,53.7 320.4,53.7 325.9,53.7 331.3,53.7 336.8,53.7 342.3,53.7 347.7,53.7 353.2,53.7 358.7,53.7 364.1,53.7 369.6,53.7 375.1,53.7 380.5,53.7 386,53.7\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / s</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Velocity / m/s</text></svg>",
+     "alt": "Velocity rises steeply from zero, then less steeply, and levels off at 50 m/s after about 15 seconds."
+    }
    }
   ]
  },
@@ -3472,8 +3610,8 @@
     "marks": 3,
     "prompt": "Define amplitude, wavelength and frequency. (3)",
     "hints": [
-     "Displacement.",
-     "Per second."
+     "Wave speed = frequency × wavelength, and frequency = 1 ÷ period. Transverse waves vibrate across the direction of travel; longitudinal ones along it.",
+     "Key ideas to use: displacement; per second."
     ],
     "solution": "Amplitude: maximum displacement from rest [B1]\nWavelength: distance from a point on one wave to the same point on the next [B1]\nFrequency: waves passing a point per second [B1]",
     "year": "Specification-aligned practice",
@@ -3487,8 +3625,8 @@
     "marks": 3,
     "prompt": "A wave has period 0.25 s. Calculate its frequency. (3)",
     "hints": [
-     "f = 1/T.",
-     "Hz."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: f = 1/T; hz."
     ],
     "solution": "f = 1 ÷ T [B1]\n= 1 ÷ 0.25 [B1]\n= 4.0 Hz [B1]",
     "year": "Specification-aligned practice",
@@ -3502,8 +3640,8 @@
     "marks": 3,
     "prompt": "Describe how to measure the speed of sound in air using echoes. (3)",
     "hints": [
-     "Distance to wall.",
-     "Time."
+     "For an echo the wave travels there and back, so halve the distance. Sound is longitudinal and needs particles to travel through.",
+     "Key ideas to use: distance to wall; time."
     ],
     "solution": "Stand a measured distance from a wall [B1]\nTime the echo for a clap [B1]\nSpeed = 2 × distance ÷ time [B1]",
     "year": "Specification-aligned practice",
@@ -3517,8 +3655,8 @@
     "marks": 3,
     "prompt": "An echo returns after 0.40 s from a cliff. Sound travels at 340 m/s. Calculate the distance to the cliff. (3)",
     "hints": [
-     "Return trip.",
-     "Halve."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: return trip; halve."
     ],
     "solution": "Total distance = 340 × 0.40 = 136 m [B1]\nHalve for one way [B1]\n= 68 m [B1]",
     "year": "Specification-aligned practice",
@@ -3532,8 +3670,8 @@
     "marks": 4,
     "prompt": "Describe how to measure the wavelength of waves on a string using a vibration generator. (4)",
     "hints": [
-     "Standing wave.",
-     "Measure loops."
+     "Wave speed = frequency × wavelength, and frequency = 1 ÷ period. Transverse waves vibrate across the direction of travel; longitudinal ones along it.",
+     "Key ideas to use: standing wave; measure loops."
     ],
     "solution": "Attach string to vibration generator over a pulley with masses [B1]\nAdjust frequency for a clear standing wave [B1]\nMeasure across several half-wavelengths and divide [B1]\nCalculate v = fλ [B1]",
     "year": "Specification-aligned practice",
@@ -3551,8 +3689,8 @@
     "marks": 3,
     "prompt": "Explain why light refracts when entering glass. (3)",
     "hints": [
-     "Speed change.",
-     "Angle."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: speed change; angle."
     ],
     "solution": "Light slows down in glass [B1]\nIf it enters at an angle, it changes direction [B1]\nBends towards the normal [B1]",
     "year": "Specification-aligned practice",
@@ -3570,8 +3708,8 @@
     "marks": 3,
     "prompt": "Describe how to investigate refraction through a glass block. (3)",
     "hints": [
-     "Ray box.",
-     "Protractor."
+     "Light bends towards the normal when it slows down and away from it when it speeds up. Always measure angles from the normal, not the surface.",
+     "Key ideas to use: ray box; protractor."
     ],
     "solution": "Shine a ray at a glass block at different angles [B1]\nMark incident and refracted rays [B1]\nMeasure angles from the normal with a protractor [B1]",
     "year": "Specification-aligned practice",
@@ -3619,8 +3757,8 @@
     "marks": 3,
     "prompt": "Calculate the wavelength of a radio wave of frequency 100 MHz (speed 3.0 × 10⁸ m/s). (3)",
     "hints": [
-     "λ = v/f.",
-     "Hz."
+     "All electromagnetic waves travel at the same speed in a vacuum. Going from radio to gamma, the frequency and energy rise and the wavelength falls.",
+     "Key ideas to use: λ = v/f; hz."
     ],
     "solution": "100 MHz = 1.0 × 10⁸ Hz [B1]\nλ = 3.0 × 10⁸ ÷ 1.0 × 10⁸ [B1]\n= 3.0 m [B1]",
     "year": "Specification-aligned practice",
@@ -3653,8 +3791,8 @@
     "marks": 3,
     "prompt": "Explain the dangers of ultraviolet, X-rays and gamma rays. (3)",
     "hints": [
-     "Ionising.",
-     "Effects."
+     "Compare the three: alpha is a helium nucleus, beta is a fast electron from the nucleus, gamma is a wave. The more ionising the radiation, the less it penetrates.",
+     "Key ideas to use: ionising; effects."
     ],
     "solution": "UV can cause premature skin ageing and skin cancer [B1]\nX-rays and gamma are ionising [B1]\nCan cause gene mutations and cancer [B1]",
     "year": "Specification-aligned practice",
@@ -3668,8 +3806,8 @@
     "marks": 3,
     "prompt": "Describe how a Leslie cube can show that surfaces emit infrared at different rates. (3)",
     "hints": [
-     "Hot water.",
-     "Detector."
+     "A good absorber is also a good emitter: dark and matt beats light and shiny. Temperature stays steady when absorption and emission are equal.",
+     "Key ideas to use: hot water; detector."
     ],
     "solution": "Fill Leslie cube with hot water [B1]\nMeasure infrared from each face with a detector at the same distance [B1]\nMatt black emits most; shiny silver least [B1]",
     "year": "Specification-aligned practice",
@@ -3683,8 +3821,8 @@
     "marks": 2,
     "prompt": "Explain why a body at constant temperature still emits radiation. (2)",
     "hints": [
-     "Balance.",
-     "Absorbs."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: balance; absorbs."
     ],
     "solution": "It absorbs radiation at the same rate as it emits it [B1]\nSo temperature stays constant [B1]",
     "year": "Specification-aligned practice",
@@ -3698,8 +3836,8 @@
     "marks": 3,
     "prompt": "A converging lens produces a 4.5 cm image of a 1.5 cm object. Calculate the magnification. (3)",
     "hints": [
-     "Image ÷ object.",
-     "No units."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: image ÷ object; no units."
     ],
     "solution": "Magnification = image height ÷ object height [B1]\n= 4.5 ÷ 1.5 [B1]\n= 3 [B1]",
     "year": "Specification-aligned practice",
@@ -3717,8 +3855,8 @@
     "marks": 2,
     "prompt": "Compare the images formed by converging and diverging lenses. (2)",
     "hints": [
-     "Real/virtual.",
-     "Types."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: real/virtual; types."
     ],
     "solution": "Converging lenses can form real or virtual images [B1]\nDiverging lenses always form virtual images [B1]",
     "year": "Specification-aligned practice",
@@ -3732,8 +3870,8 @@
     "marks": 3,
     "prompt": "Explain why a red object looks red in white light and black in blue light. (3)",
     "hints": [
-     "Reflects red.",
-     "Absorbs blue."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: reflects red; absorbs blue."
     ],
     "solution": "Reflects red wavelengths, absorbs others [B1]\nIn blue light there's no red to reflect [B1]\nAbsorbs blue, so looks black [B1]",
     "year": "Specification-aligned practice",
@@ -3747,8 +3885,8 @@
     "marks": 2,
     "prompt": "Explain why sound can't travel through space. (2)",
     "hints": [
-     "Medium.",
-     "Vibrations."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: medium; vibrations."
     ],
     "solution": "Sound needs particles to vibrate [B1]\nSpace is a vacuum [B1]",
     "year": "Specification-aligned practice",
@@ -3762,8 +3900,8 @@
     "marks": 3,
     "prompt": "A wave has speed 1500 m/s in water and frequency 30 kHz. Calculate its wavelength. (3)",
     "hints": [
-     "λ = v/f.",
-     "Hz."
+     "Wave speed = frequency × wavelength, and frequency = 1 ÷ period. Transverse waves vibrate across the direction of travel; longitudinal ones along it.",
+     "Key ideas to use: λ = v/f; hz."
     ],
     "solution": "f = 30 000 Hz [B1]\nλ = 1500 ÷ 30 000 [B1]\n= 0.050 m [B1]",
     "year": "Specification-aligned practice",
@@ -3781,8 +3919,8 @@
     "marks": 3,
     "prompt": "Explain why the human ear can only hear frequencies between 20 Hz and 20 kHz. (3)",
     "hints": [
-     "Ear drum.",
-     "Vibrations."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: ear drum; vibrations."
     ],
     "solution": "Sound waves make the eardrum vibrate [B1]\nVibrations converted to electrical signals [B1]\nOnly works in a limited range of frequencies [B1]",
     "year": "Specification-aligned practice",
@@ -3796,8 +3934,8 @@
     "marks": 3,
     "prompt": "A converging lens forms a real image when the object is beyond the focal point. Describe the image if the object is between F and 2F. (3)",
     "hints": [
-     "Size.",
-     "Orientation."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: size; orientation."
     ],
     "solution": "Real [B1]\nInverted [B1]\nMagnified [B1]",
     "year": "Specification-aligned practice",
@@ -3811,8 +3949,8 @@
     "marks": 2,
     "prompt": "Explain how a magnifying glass produces a magnified image. (2)",
     "hints": [
-     "Inside F.",
-     "Virtual."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: inside F; virtual."
     ],
     "solution": "Object placed closer than the focal point [B1]\nProduces a virtual, upright, magnified image [B1]",
     "year": "Specification-aligned practice",
@@ -3826,8 +3964,8 @@
     "marks": 3,
     "prompt": "Explain how a red filter makes white light look red. (3)",
     "hints": [
-     "Filters absorb.",
-     "Transmit."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: filters absorb; transmit."
     ],
     "solution": "A red filter transmits red light [B1]\nAbsorbs other colours [B1]\nSo only red light passes through [B1]",
     "year": "Specification-aligned practice",
@@ -3841,8 +3979,8 @@
     "marks": 2,
     "prompt": "Calculate the frequency of light with wavelength 600 nm (speed 3.0 × 10⁸ m/s). (2)",
     "hints": [
-     "f = v/λ.",
-     "Convert nm."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: f = v/λ; convert nm."
     ],
     "solution": "f = 3.0 × 10⁸ ÷ 6.0 × 10⁻⁷ [B1]\n= 5.0 × 10¹⁴ Hz [B1]",
     "year": "Specification-aligned practice",
@@ -3860,8 +3998,8 @@
     "marks": 3,
     "prompt": "Explain why hotter objects emit more radiation at shorter wavelengths. (3)",
     "hints": [
-     "Temperature.",
-     "Intensity."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: temperature; intensity."
     ],
     "solution": "All bodies emit radiation [B1]\nHigher temperature means greater intensity [B1]\nPeak shifts to shorter wavelengths [B1]",
     "year": "Specification-aligned practice",
@@ -3879,8 +4017,8 @@
     "marks": 2,
     "prompt": "Explain why a matt black car heats up faster in the sun than a silver car. (2)",
     "hints": [
-     "Absorption.",
-     "Reflection."
+     "A good absorber is also a good emitter: dark and matt beats light and shiny. Temperature stays steady when absorption and emission are equal.",
+     "Key ideas to use: absorption; reflection."
     ],
     "solution": "Matt black absorbs more infrared [B1]\nSilver reflects most of it [B1]",
     "year": "Specification-aligned practice",
@@ -3894,8 +4032,8 @@
     "marks": 2,
     "prompt": "Describe how to measure the frequency of water waves in a ripple tank. (2)",
     "hints": [
-     "Count.",
-     "Timer."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: count; timer."
     ],
     "solution": "Count waves passing a point in 10 s [B1]\nDivide by 10 [B1]",
     "year": "Specification-aligned practice",
@@ -4007,8 +4145,8 @@
     "marks": 1,
     "prompt": "A cube's surfaces gave readings: matt black 68.0 °C, matt white 65.5 °C, shiny black 66.3 °C, shiny silver 28.0 °C. Give one conclusion. (1)",
     "hints": [
-     "Best emitter.",
-     "Hottest reading."
+     "A good absorber is also a good emitter: dark and matt beats light and shiny. Temperature stays steady when absorption and emission are equal.",
+     "Key ideas to use: best emitter; hottest reading."
     ],
     "solution": "Matt black emits the most infrared / shiny silver the least [B1]",
     "year": "June 2019",
@@ -4037,8 +4175,8 @@
     "marks": 2,
     "prompt": "A signal travels at 300 000 000 m/s and takes 0.000 009 s to reach a mast. Calculate the distance. (2)",
     "hints": [
-     "s = vt.",
-     "Metres."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: s = vt; metres."
     ],
     "solution": "300 000 000 × 0.000 009 [M1]\n= 2700 m [A1]",
     "year": "June 2023",
@@ -4076,6 +4214,34 @@
     "subtopic": "Lenses",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Waves"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-ripple-f",
+    "marks": 6,
+    "prompt": "Describe how a student could use a ripple tank to find the speed of water waves. (6)",
+    "hints": [
+     "You need the frequency and the wavelength.",
+     "It is more accurate to measure across several waves than just one."
+    ],
+    "solution": "Use a vibrating bar (motor) to make waves in shallow water [B1]\nShine a lamp above the tank so that the waves show as shadows on a screen or paper below [B1]\nCount the number of waves passing a point in a set time, e.g. 10 seconds, and divide by the time to find the frequency [B1]\nMeasure the length of several waves with a ruler and divide by the number of waves to find the wavelength [B1]\nTake a photo or use a strobe light so that the waves appear still [B1]\nWave speed = frequency × wavelength [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Measuring waves in a ripple tank",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-em-f",
+    "marks": 6,
+    "prompt": "Microwaves, ultraviolet and X-rays are all electromagnetic waves.\nFor each type, describe one use and explain why it is suitable or describe one danger. Then compare the frequencies of the three types. (6)",
+    "hints": [
+     "Give a use for each type first.",
+     "High-frequency waves carry more energy and can be ionising."
+    ],
+    "solution": "Microwaves are used for satellite communications or cooking food [B1]\nThey pass through the atmosphere (or are absorbed by food, heating it; they can also heat body tissue) [B1]\nUltraviolet is used in sun beds, energy-efficient lamps or security marking, but it can cause skin ageing and skin cancer [B1]\nX-rays are used to make images of bones [B1]\nThey pass through soft tissue but are absorbed by bone (or they are ionising, so can cause mutations and cancer) [B1]\nX-rays have the highest frequency, then ultraviolet, and microwaves have the lowest [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Uses and dangers of electromagnetic waves",
+    "tier": "Foundation"
    }
   ]
  },
@@ -4141,8 +4307,8 @@
     "marks": 3,
     "prompt": "Explain the difference between a permanent and an induced magnet. (3)",
     "hints": [
-     "Own field.",
-     "Temporary."
+     "A pd is induced only while the magnetic field through the coil is changing. A faster change, a stronger field or more turns gives a bigger pd.",
+     "Key ideas to use: own field; temporary."
     ],
     "solution": "Permanent magnets produce their own field [B1]\nInduced magnets become magnetic in a field [B1]\nInduced magnets lose most magnetism when removed; always attract [B1]",
     "year": "Specification-aligned practice",
@@ -4156,8 +4322,8 @@
     "marks": 3,
     "prompt": "Describe how to plot the field of a bar magnet using a compass. (3)",
     "hints": [
-     "Compass.",
-     "Dots."
+     "Field lines run from north to south and are closest together where the field is strongest. Like poles repel and unlike poles attract.",
+     "Key ideas to use: compass; dots."
     ],
     "solution": "Place the compass near the magnet and mark where it points [B1]\nMove the compass to that dot and repeat [B1]\nJoin the dots to form field lines from N to S [B1]",
     "year": "Specification-aligned practice",
@@ -4171,8 +4337,8 @@
     "marks": 2,
     "prompt": "Explain how a compass shows Earth has a magnetic field. (2)",
     "hints": [
-     "Points north.",
-     "Core."
+     "Field lines run from north to south and are closest together where the field is strongest. Like poles repel and unlike poles attract.",
+     "Key ideas to use: points north; core."
     ],
     "solution": "Compass needle points north [B1]\nEarth's core produces a magnetic field [B1]",
     "year": "Specification-aligned practice",
@@ -4186,8 +4352,8 @@
     "marks": 3,
     "prompt": "Describe the field around a current-carrying wire and how to increase its strength. (3)",
     "hints": [
-     "Circles.",
-     "Current."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: circles; current."
     ],
     "solution": "Concentric circles around the wire [B1]\nDirection given by right-hand grip rule [B1]\nStronger with larger current / closer to wire [B1]",
     "year": "Specification-aligned practice",
@@ -4201,8 +4367,8 @@
     "marks": 3,
     "prompt": "Describe the magnetic field of a solenoid. (3)",
     "hints": [
-     "Bar magnet.",
-     "Inside."
+     "A current in a coil makes a magnetic field like a bar magnet's. Think about how the current, the number of turns and the core each affect it.",
+     "Key ideas to use: bar magnet; inside."
     ],
     "solution": "Field like a bar magnet outside [B1]\nStrong, uniform field inside [B1]\nIron core increases strength [B1]",
     "year": "Specification-aligned practice",
@@ -4216,8 +4382,8 @@
     "marks": 3,
     "prompt": "Explain how an electric bell works. (3)",
     "hints": [
-     "Electromagnet.",
-     "Contact."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: electromagnet; contact."
     ],
     "solution": "Current magnetises the electromagnet, attracting the armature [B1]\nHammer strikes the bell and breaks the circuit [B1]\nElectromagnet switches off, armature springs back, repeat [B1]",
     "year": "Specification-aligned practice",
@@ -4246,8 +4412,8 @@
     "marks": 2,
     "prompt": "Explain how field lines show where a magnetic field is strongest. (2)",
     "hints": [
-     "Density.",
-     "Poles."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: density; poles."
     ],
     "solution": "Field lines closest together where it's strongest [B1]\nStrongest at the poles [B1]",
     "year": "Specification-aligned practice",
@@ -4261,8 +4427,8 @@
     "marks": 3,
     "prompt": "Explain how a solenoid can be used as a door lock. (3)",
     "hints": [
-     "Electromagnet.",
-     "Iron bolt."
+     "A current in a coil makes a magnetic field like a bar magnet's. Think about how the current, the number of turns and the core each affect it.",
+     "Key ideas to use: electromagnet; iron bolt."
     ],
     "solution": "Current magnetises the solenoid [B1]\nPulls an iron bolt into the coil [B1]\nDoor unlocks; switching off releases the bolt [B1]",
     "year": "Specification-aligned practice",
@@ -4276,8 +4442,8 @@
     "marks": 1,
     "prompt": "Define an induced magnet. (1)",
     "hints": [
-     "Field.",
-     "Temporary."
+     "A pd is induced only while the magnetic field through the coil is changing. A faster change, a stronger field or more turns gives a bigger pd.",
+     "Key ideas to use: field; temporary."
     ],
     "solution": "A material that becomes a magnet when placed in a magnetic field [B1]",
     "year": "June 2023",
@@ -4306,8 +4472,8 @@
     "marks": 3,
     "prompt": "Describe how to change an electromagnet investigation to test whether more current makes it stronger. (3)",
     "hints": [
-     "Variable.",
-     "Control."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: variable; control."
     ],
     "solution": "Keep number of turns the same [B1]\nChange the current with a variable resistor and measure it with an ammeter [B1]\nCount paper clips held at each current [B1]",
     "year": "June 2018",
@@ -4321,8 +4487,8 @@
     "marks": 2,
     "prompt": "An electromagnet with 10, 20, 30 and 40 turns held 3, 6, 9 and 12 paper clips. Describe the pattern. (2)",
     "hints": [
-     "Proportional.",
-     "Ratio."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: proportional; ratio."
     ],
     "solution": "More turns, more clips [B1]\nDirectly proportional / 3 clips per 10 turns [B1]",
     "year": "June 2018",
@@ -4336,8 +4502,8 @@
     "marks": 2,
     "prompt": "Explain why two south poles must not face each other in a magnetic coat fastening. (2)",
     "hints": [
-     "Like poles.",
-     "Repel."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: like poles; repel."
     ],
     "solution": "Like poles repel [B1]\nSo the fastening wouldn't close [B1]",
     "year": "June 2019",
@@ -4351,8 +4517,8 @@
     "marks": 2,
     "prompt": "Describe how to use a plotting compass to show that a current has a magnetic effect. (2)",
     "hints": [
-     "Near the wire.",
-     "Switch on."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: near the wire; switch on."
     ],
     "solution": "Place compass near the wire [B1]\nNeedle deflects when current flows [B1]",
     "year": "June 2024",
@@ -4360,6 +4526,34 @@
     "subtopic": "Electromagnetism",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Magnetism and electromagnetism"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-electromag-f",
+    "marks": 6,
+    "prompt": "Plan an investigation to find out how the number of turns on a coil affects the strength of an electromagnet. (6)",
+    "hints": [
+     "How can you measure the strength using small steel paper clips?",
+     "The current must be kept the same. How will you check it?"
+    ],
+    "solution": "Wrap insulated wire around an iron core and connect it to a d.c. power supply [B1]\nCount the number of turns, e.g. start with 10 [B1]\nSwitch on and measure the strength by counting how many paper clips the electromagnet holds [B1]\nRepeat with different numbers of turns, e.g. 20, 30, 40 and 50 [B1]\nKeep the current the same, using an ammeter and a variable resistor [B1]\nRepeat each test and calculate a mean [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Investigating electromagnets",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-plot-f",
+    "marks": 6,
+    "prompt": "Describe how to use a small plotting compass to draw the magnetic field pattern around a bar magnet. Describe the pattern you would expect to see. (6)",
+    "hints": [
+     "Describe marking dots and moving the compass on.",
+     "Mention the direction of the field lines and where they are closest together."
+    ],
+    "solution": "Place the magnet on paper, draw around it, and put the compass near one pole [B1]\nMark a dot at each end of the compass needle [B1]\nMove the compass so that one end of the needle is at the last dot, and repeat until you reach the other pole [B1]\nJoin the dots to make a field line, then repeat from other starting points [B1]\nThe field lines go from the north pole to the south pole [B1]\nThe lines are closest together at the poles, where the field is strongest [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Magnetic fields",
+    "tier": "Foundation"
    }
   ]
  },
@@ -4462,8 +4656,8 @@
     "marks": 3,
     "prompt": "Describe how the Sun formed. (3)",
     "hints": [
-     "Nebula.",
-     "Gravity."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: nebula; gravity."
     ],
     "solution": "A cloud of dust and gas (nebula) [B1]\nPulled together by gravity [B1]\nTemperature rose until fusion started [B1]",
     "year": "Specification-aligned practice",
@@ -4477,8 +4671,8 @@
     "marks": 3,
     "prompt": "Describe what happens to a star much more massive than the Sun at the end of its life. (3)",
     "hints": [
-     "Supernova.",
-     "Remnant."
+     "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+     "Key ideas to use: supernova; remnant."
     ],
     "solution": "Becomes a red super giant [B1]\nExplodes as a supernova [B1]\nForms a neutron star or black hole [B1]",
     "year": "Specification-aligned practice",
@@ -4492,8 +4686,8 @@
     "marks": 2,
     "prompt": "Explain why a star is stable during its main sequence. (2)",
     "hints": [
-     "Forces.",
-     "Balance."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: forces; balance."
     ],
     "solution": "Outward pressure from fusion [B1]\nBalances inward gravity [B1]",
     "year": "Specification-aligned practice",
@@ -4507,8 +4701,8 @@
     "marks": 2,
     "prompt": "Explain how elements heavier than iron are formed. (2)",
     "hints": [
-     "Supernova.",
-     "Distributed."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: supernova; distributed."
     ],
     "solution": "Formed in supernova explosions [B1]\nDistributed throughout the universe [B1]",
     "year": "Specification-aligned practice",
@@ -4522,8 +4716,8 @@
     "marks": 2,
     "prompt": "Explain why the Moon stays in orbit around Earth. (2)",
     "hints": [
-     "Gravity.",
-     "Direction."
+     "Mass is how much matter there is, and never changes. Weight is the pull of gravity on it: W = mg.",
+     "Key ideas to use: gravity; direction."
     ],
     "solution": "Gravity provides the centripetal force [B1]\nChanges direction, not speed [B1]",
     "year": "Specification-aligned practice",
@@ -4537,8 +4731,8 @@
     "marks": 3,
     "prompt": "A satellite orbits at radius 7.0 × 10⁶ m with period 5800 s. Calculate its speed. (3)",
     "hints": [
-     "Circumference.",
-     "÷ time."
+     "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+     "Key ideas to use: circumference; ÷ time."
     ],
     "solution": "Distance = 2π × 7.0 × 10⁶ = 4.4 × 10⁷ m [B1]\n÷ 5800 [B1]\n= 7.6 × 10³ m/s [B1]",
     "year": "Specification-aligned practice",
@@ -4552,8 +4746,8 @@
     "marks": 3,
     "prompt": "Explain what is meant by red-shift. (3)",
     "hints": [
-     "Wavelength.",
-     "Moving away."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: wavelength; moving away."
     ],
     "solution": "Light from distant galaxies has longer wavelengths than expected [B1]\nShifted towards the red end [B1]\nShows galaxies are moving away [B1]",
     "year": "Specification-aligned practice",
@@ -4567,8 +4761,8 @@
     "marks": 2,
     "prompt": "Describe the Big Bang theory. (2)",
     "hints": [
-     "Small region.",
-     "Expanding."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: small region; expanding."
     ],
     "solution": "Universe began from a very small, extremely hot, dense region [B1]\nIt has been expanding ever since [B1]",
     "year": "Specification-aligned practice",
@@ -4582,8 +4776,8 @@
     "marks": 2,
     "prompt": "Explain why scientists think dark matter exists. (2)",
     "hints": [
-     "Galaxies rotate.",
-     "Mass."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: galaxies rotate; mass."
     ],
     "solution": "Galaxies rotate faster than visible mass explains [B1]\nUnseen mass – dark matter – must be present [B1]",
     "year": "Specification-aligned practice",
@@ -4597,8 +4791,8 @@
     "marks": 2,
     "prompt": "Explain what dark energy may explain. (2)",
     "hints": [
-     "Accelerating.",
-     "Expansion."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: accelerating; expansion."
     ],
     "solution": "Observations of supernovae show expansion is accelerating [B1]\nDark energy may cause this [B1]",
     "year": "Specification-aligned practice",
@@ -4612,8 +4806,8 @@
     "marks": 3,
     "prompt": "Name the eight planets in order from the Sun. (3)",
     "hints": [
-     "Inner.",
-     "Outer."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: inner; outer."
     ],
     "solution": "Mercury, Venus, Earth [B1]\nMars, Jupiter, Saturn [B1]\nUranus, Neptune [B1]",
     "year": "Specification-aligned practice",
@@ -4627,8 +4821,8 @@
     "marks": 2,
     "prompt": "Explain the difference between a planet and a dwarf planet. (2)",
     "hints": [
-     "Clearing orbit.",
-     "Example."
+     "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+     "Key ideas to use: clearing orbit; example."
     ],
     "solution": "Dwarf planets haven't cleared their orbits [B1]\ne.g. Pluto [B1]",
     "year": "Specification-aligned practice",
@@ -4642,8 +4836,8 @@
     "marks": 2,
     "prompt": "Light of 600 nm from a galaxy is observed at 630 nm. State whether the galaxy is moving towards or away and why. (2)",
     "hints": [
-     "Longer.",
-     "Red-shift."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: longer; red-shift."
     ],
     "solution": "Away [B1]\nWavelength increased – red-shift [B1]",
     "year": "Specification-aligned practice",
@@ -4672,8 +4866,8 @@
     "marks": 2,
     "prompt": "Explain how the cosmic microwave background supports the Big Bang. (2)",
     "hints": [
-     "Leftover radiation.",
-     "Predicted."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: leftover radiation; predicted."
     ],
     "solution": "Radiation left over from the early universe [B1]\nPredicted by the Big Bang model [B1]",
     "year": "Specification-aligned practice",
@@ -4687,8 +4881,8 @@
     "marks": 2,
     "prompt": "Explain what a black hole is. (2)",
     "hints": [
-     "Gravity.",
-     "Light."
+     "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+     "Key ideas to use: gravity; light."
     ],
     "solution": "Extremely dense remains of a massive star [B1]\nGravity so strong light can't escape [B1]",
     "year": "Specification-aligned practice",
@@ -4702,8 +4896,8 @@
     "marks": 2,
     "prompt": "Explain why satellites in lower orbits must travel faster. (2)",
     "hints": [
-     "Gravity stronger.",
-     "Centripetal force."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gravity stronger; centripetal force."
     ],
     "solution": "Gravity is stronger closer to Earth [B1]\nA higher speed is needed to stay in a stable orbit [B1]",
     "year": "Specification-aligned practice",
@@ -4717,8 +4911,8 @@
     "marks": 3,
     "prompt": "Explain why a star's core gets hotter as it collapses. (3)",
     "hints": [
-     "Gravity.",
-     "Energy."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: gravity; energy."
     ],
     "solution": "Gravity pulls matter inwards [B1]\nGravitational potential energy converted [B1]\nInto thermal energy, heating the core [B1]",
     "year": "Specification-aligned practice",
@@ -4732,8 +4926,8 @@
     "marks": 2,
     "prompt": "Explain why the Sun won't become a black hole. (2)",
     "hints": [
-     "Mass.",
-     "Too small."
+     "At each stage, compare gravity pulling inwards with the outward pressure from fusion. The star's mass decides which path it takes at the end.",
+     "Key ideas to use: mass; too small."
     ],
     "solution": "The Sun's mass is too small [B1]\nOnly very massive stars collapse into black holes [B1]",
     "year": "Specification-aligned practice",
@@ -4747,8 +4941,8 @@
     "marks": 3,
     "prompt": "The Moon orbits at 3.8 × 10⁸ m from Earth's centre with period 2.4 × 10⁶ s. Calculate its orbital speed. (3)",
     "hints": [
-     "Circumference.",
-     "÷ period."
+     "Gravity is the only force, and it pulls towards the centre. It changes the direction of the velocity, so speed can stay the same while velocity changes.",
+     "Key ideas to use: circumference; ÷ period."
     ],
     "solution": "2π × 3.8 × 10⁸ = 2.4 × 10⁹ m [B1]\n÷ 2.4 × 10⁶ [B1]\n= 1.0 × 10³ m/s [B1]",
     "year": "Specification-aligned practice",
@@ -4762,8 +4956,8 @@
     "marks": 3,
     "prompt": "Two galaxies have red-shifts of 0.01 and 0.03. Explain what this shows about their distances and speeds. (3)",
     "hints": [
-     "Greater red-shift.",
-     "Further."
+     "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: greater red-shift; further."
     ],
     "solution": "The second galaxy has the greater red-shift [B1]\nIt is moving away faster [B1]\nSo it is further away [B1]",
     "year": "Specification-aligned practice",
@@ -4777,8 +4971,8 @@
     "marks": 3,
     "prompt": "Explain why the Big Bang theory is the currently accepted model. (3)",
     "hints": [
-     "Evidence.",
-     "Red-shift, CMB."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: evidence; red-shift, CMB."
     ],
     "solution": "Explains red-shift of galaxies [B1]\nPredicts cosmic microwave background radiation [B1]\nBoth are observed [B1]",
     "year": "Specification-aligned practice",
@@ -4792,8 +4986,8 @@
     "marks": 2,
     "prompt": "Explain why the planets orbit in the same plane. (2)",
     "hints": [
-     "Disc.",
-     "Formation."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: disc; formation."
     ],
     "solution": "Formed from a rotating disc of dust and gas [B1]\nAround the young Sun [B1]",
     "year": "Specification-aligned practice",
@@ -4807,8 +5001,8 @@
     "marks": 2,
     "prompt": "Explain why there's still a lot we don't know about the universe. (2)",
     "hints": [
-     "Dark matter/energy.",
-     "Observations."
+     "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+     "Key ideas to use: dark matter/energy; observations."
     ],
     "solution": "Dark matter and dark energy can't be observed directly [B1]\nMake up most of the universe [B1]",
     "year": "Specification-aligned practice",
@@ -4822,8 +5016,8 @@
     "marks": 2,
     "prompt": "Andromeda is moving towards us. Describe how the wavelength and frequency of its light appear to change. (2)",
     "hints": [
-     "Blue-shift.",
-     "Shorter."
+     "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: blue-shift; shorter."
     ],
     "solution": "Wavelength appears shorter [B1]\nFrequency appears higher [B1]",
     "year": "June 2019",
@@ -4856,8 +5050,8 @@
     "marks": 3,
     "prompt": "Name three types of object in our solar system other than stars and planets. (3)",
     "hints": [
-     "Moons.",
-     "Small bodies."
+     "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+     "Key ideas to use: moons; small bodies."
     ],
     "solution": "Dwarf planets [B1]\nMoons [B1]\nComets / asteroids [B1]",
     "year": "June 2024",
@@ -4871,8 +5065,8 @@
     "marks": 1,
     "prompt": "What does the greatest red-shift suggest about a galaxy's distance? (1)",
     "hints": [
-     "Further.",
-     "Speed."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: further; speed."
     ],
     "solution": "It is the most distant [B1]",
     "year": "June 2025",
@@ -4886,8 +5080,8 @@
     "marks": 1,
     "prompt": "Which galaxy is the Sun in? (1)",
     "hints": [
-     "Our galaxy.",
-     "Spiral."
+     "Light from a galaxy moving away is stretched to a longer wavelength. The further the galaxy, the bigger the red-shift, so the faster it is moving away.",
+     "Key ideas to use: our galaxy; spiral."
     ],
     "solution": "Milky Way [B1]",
     "year": "June 2018",
@@ -4912,21 +5106,6 @@
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
    },
    {
-    "id": "gcse-phys-aqa-p2-t08-n042-f",
-    "marks": 2,
-    "prompt": "What did the Sun form from, and which force caused it to form? (2)",
-    "hints": [
-     "Cloud.",
-     "Pull."
-    ],
-    "solution": "A cloud of dust and gas (nebula) [B1]\nGravity [B1]",
-    "year": "June 2024",
-    "paper": "AQA Physics Paper 2F Q01",
-    "subtopic": "Life cycle of stars",
-    "tier": "Foundation",
-    "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
-   },
-   {
     "id": "gcse-phys-aqa-p2-t08-n043-f",
     "marks": 1,
     "prompt": "Name the process that releases energy inside stars. (1)",
@@ -4940,6 +5119,35 @@
     "subtopic": "Life cycle of stars",
     "tier": "Foundation",
     "inspiredBy": "AQA 8463 Physics Paper 2 style · Space physics"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-star-f",
+    "marks": 6,
+    "prompt": "Describe the life cycle of a star about the same size as the Sun, from its formation to its final stage. Explain why the star is stable during its main sequence. (6)",
+    "hints": [
+     "Start with a cloud of dust and gas.",
+     "Two effects balance in a stable star: one acts inwards and one acts outwards."
+    ],
+    "solution": "A cloud of dust and gas (nebula) is pulled together by gravity to form a protostar [B1]\nThe protostar gets hot enough for hydrogen nuclei to fuse into helium, becoming a main sequence star [B1]\nIt is stable because the inward force of gravity is balanced by the outward pressure from fusion [B1]\nWhen the hydrogen starts to run out, it expands to become a red giant [B1]\nIt then shrinks to become a white dwarf [B1]\nThe white dwarf cools down and becomes a black dwarf [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Life cycle of a star",
+    "tier": "Foundation"
+   },
+   {
+    "id": "gcse-phys-aqa-lr-redshift-f",
+    "marks": 6,
+    "prompt": "The table shows the distance of four galaxies from Earth and the speed at which each is moving away.\nDescribe the pattern in the table. Explain what is meant by red-shift and how observations like these support the Big Bang theory. (6)",
+    "hints": [
+     "Compare distance with speed.",
+     "Think about what the universe must have been like in the past if galaxies are moving apart now."
+    ],
+    "solution": "The further away a galaxy is, the faster it is moving away [B1]\nCorrect use of data, e.g. doubling the distance from 100 to 200 million light years doubles the speed from 2200 to 4400 km/s [B1]\nRed-shift is an increase in the wavelength of light from distant galaxies [B1]\nIt shows that the galaxies are moving away from us [B1]\nThis suggests that space (the universe) is expanding [B1]\nSo the universe must once have been much smaller, starting from a very small, hot and dense region (the Big Bang) [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Red-shift and the Big Bang",
+    "tier": "Foundation",
+    "table": "Galaxy | Distance / million light years | Speed / km/s\nA | 50 | 1100\nB | 100 | 2200\nC | 200 | 4400\nD | 400 | 8800"
    }
   ]
  }

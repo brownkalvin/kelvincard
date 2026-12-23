@@ -179,6 +179,32 @@
         "subtopic": "Decomposition and abstraction",
         "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-merge",
+        "marks": 5,
+        "prompt": "The list [9, 4, 7, 1, 8, 3, 6, 2] is sorted into ascending order using a merge sort.\n(a) Show the list after each stage in which sublists are merged. (3)\n(b) State one advantage and one disadvantage of a merge sort compared with a bubble sort. (2)",
+        "hints": [
+          "The list is first split until each sublist holds one item. Then pairs are merged in order.",
+          "Think about speed on long lists and about memory."
+        ],
+        "solution": "(a) After the first merge: [4, 9] [1, 7] [3, 8] [2, 6] [B1]\nAfter the second merge: [1, 4, 7, 9] [2, 3, 6, 8] [B1]\nAfter the third merge: [1, 2, 3, 4, 6, 7, 8, 9] [B1]\n(b) Advantage: it is much faster for long lists [B1]\nDisadvantage: it uses more memory, because it makes copies of the sublists [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Merge sort"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-trace",
+        "marks": 5,
+        "prompt": "Study this algorithm.\n\nn ← 13\nresult ← ''\nWHILE n > 0\n  IF n MOD 2 = 1 THEN\n    result ← '1' + result\n  ELSE\n    result ← '0' + result\n  ENDIF\n  n ← n DIV 2\nENDWHILE\nOUTPUT result\n\n(a) State the values of n and result at the end of each repetition of the loop. (4)\n(b) State the purpose of the algorithm. (1)",
+        "hints": [
+          "MOD gives the remainder and DIV gives the whole number part of a division.",
+          "The new character is joined to the front of result each time."
+        ],
+        "solution": "(a) First repetition: result = '1', n = 6 [B1]\nSecond: result = '01', n = 3 [B1]\nThird: result = '101', n = 1 [B1]\nFourth: result = '1101', n = 0 [B1]\n(b) It converts a denary (decimal) number into binary [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Trace tables with WHILE loops"
       }
     ]
   },
@@ -368,6 +394,32 @@
         "subtopic": "Testing and debugging",
         "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-twod",
+        "marks": 6,
+        "prompt": "A cinema stores its seats in a two-dimensional array called seats. A value of 1 means booked and 0 means free. Indexing starts at 0, and seats[2][3] is row 2, seat 3. There are 5 rows of 8 seats.\nWrite an algorithm, in pseudo-code or a program language, that:\n• asks the user for a row number\n• counts the free seats in that row\n• outputs the number of free seats, or 'Row full' if there are none. (6)",
+        "hints": [
+          "Use one loop to go through the 8 seats in the chosen row.",
+          "The row stays the same while the seat index changes from 0 to 7."
+        ],
+        "solution": "Gets the row number from the user and stores it as an integer [B1]\nSets a counter to 0 before the loop [B1]\nLoops through all eight seats, 0 to 7 [B1]\nChecks whether seats[row][i] is 0 and adds 1 to the counter if so [B1]\nAfter the loop, tests whether the counter is 0 [B1]\nOutputs 'Row full' or the counter as appropriate [B1]\n\nExample:\nrow ← STRING_TO_INT(USERINPUT)\nfree ← 0\nFOR i ← 0 TO 7\n  IF seats[row][i] = 0 THEN\n    free ← free + 1\n  ENDIF\nENDFOR\nIF free = 0 THEN\n  OUTPUT 'Row full'\nELSE\n  OUTPUT free\nENDIF",
+        "year": "",
+        "paper": "",
+        "subtopic": "Two-dimensional arrays"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-random",
+        "marks": 6,
+        "prompt": "A dice game starts with a score of 0. On each turn the program generates a random whole number from 1 to 6 using RANDOM_INT(1, 6) and adds it to the score. The game ends when the score is 20 or more. The program then outputs the number of turns taken.\n(a) Write an algorithm for the game, in pseudo-code or a program language. (5)\n(b) Explain why indefinite iteration is needed. (1)",
+        "hints": [
+          "Keep two variables: the score and the number of turns.",
+          "Do you know in advance how many turns there will be?"
+        ],
+        "solution": "(a) Initialises both score and turns to 0 [B1]\nUses a loop that continues while score < 20 (or repeats until score ≥ 20) [B1]\nAdds a new random number from 1 to 6 to the score inside the loop [B1]\nAdds 1 to turns inside the loop [B1]\nOutputs turns after the loop has ended [B1]\n(b) The number of turns is not known before the loop starts [B1]\n\nExample:\nscore ← 0\nturns ← 0\nWHILE score < 20\n  score ← score + RANDOM_INT(1, 6)\n  turns ← turns + 1\nENDWHILE\nOUTPUT turns",
+        "year": "",
+        "paper": "",
+        "subtopic": "Random numbers and indefinite iteration"
       }
     ]
   },
@@ -557,6 +609,36 @@
         "subtopic": "Compression",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-huffman",
+        "marks": 6,
+        "prompt": "The diagram shows a Huffman tree for a piece of text that contains only the letters E, S, T and R.\n(a) State the binary code for the letter T. (1)\n(b) Decode the bit pattern 11101010110. (2)\n(c) The text TREES is stored using this tree. Calculate how many bits are saved compared with 7-bit ASCII. (3)",
+        "hints": [
+          "Follow the path from the top of the tree and write down each 0 or 1.",
+          "No code is the start of another code, so decode from left to right."
+        ],
+        "solution": "(a) 110 [B1]\n(b) 111, 0, 10, 10, 110 [M1]\nRESST [A1]\n(c) Huffman: 3 + 3 + 1 + 1 + 2 = 10 bits [B1]\nASCII: 5 × 7 = 35 bits [B1]\n35 − 10 = 25 bits saved [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Huffman coding",
+        "diagram": {
+          "svg": "<svg viewBox=\"0 0 320 215\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:400px\"><line x1=\"150\" y1=\"34\" x2=\"90\" y2=\"78\" /><line x1=\"150\" y1=\"34\" x2=\"210\" y2=\"78\" /><line x1=\"210\" y1=\"102\" x2=\"165\" y2=\"138\" /><line x1=\"210\" y1=\"102\" x2=\"255\" y2=\"138\" /><line x1=\"255\" y1=\"160\" x2=\"225\" y2=\"190\" /><line x1=\"255\" y1=\"160\" x2=\"285\" y2=\"190\" /><circle cx=\"150\" cy=\"24\" r=\"12\" /><circle cx=\"90\" cy=\"90\" r=\"12\" /><circle cx=\"210\" cy=\"90\" r=\"12\" /><circle cx=\"165\" cy=\"149\" r=\"12\" /><circle cx=\"255\" cy=\"149\" r=\"12\" /><text x=\"90\" y=\"94\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">E</text><text x=\"165\" y=\"153\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"224\" y=\"204\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">T</text><text x=\"286\" y=\"204\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R</text><text x=\"112\" y=\"52\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><text x=\"188\" y=\"52\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1</text><text x=\"180\" y=\"116\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><text x=\"240\" y=\"116\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1</text><text x=\"233\" y=\"174\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><text x=\"277\" y=\"174\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1</text></svg>",
+          "alt": "Huffman tree. E is reached by 0, S by 10, T by 110 and R by 111."
+        }
+      },
+      {
+        "id": "gcse-cs-aqa-bs-rle",
+        "marks": 5,
+        "prompt": "One row of a black and white image is stored as this bit pattern:\n0000011111110011\nRun-length encoding (RLE) stores each run as a pair: the number of pixels, then the pixel value.\n(a) Write the RLE frequency/data pairs for this row. (2)\n(b) Each pair is stored using 8 bits. Show whether RLE makes this row smaller. (2)\n(c) Describe the kind of image for which RLE works well. (1)",
+        "hints": [
+          "Count how many times each value repeats before it changes.",
+          "Compare the total number of bits before and after."
+        ],
+        "solution": "(a) 5 0, 7 1 [B1]\n2 0, 2 1 [B1]\n(b) Original: 16 bits. RLE: 4 pairs × 8 = 32 bits [M1]\nRLE makes this row larger, not smaller [A1]\n(c) An image with long runs of pixels of the same colour [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Run-length encoding"
       }
     ]
   },
@@ -785,6 +867,37 @@
         "subtopic": "Boolean logic",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 05",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-xor",
+        "marks": 5,
+        "prompt": "The logic circuit has inputs A, B and C, and output Q.\n(a) Write a Boolean expression for Q. (2)\n(b) State the value of Q for each of these inputs:\n   (i) A = 0, B = 1, C = 0\n   (ii) A = 1, B = 1, C = 0\n   (iii) A = 1, B = 0, C = 1 (3)",
+        "hints": [
+          "Work out the output of the first gate, then follow it into the second gate.",
+          "XOR gives 1 only when its two inputs are different."
+        ],
+        "solution": "(a) A XOR B [B1]\nQ = (A XOR B) AND (NOT C) [B1]\n(b)(i) A XOR B = 1 and NOT C = 1, so Q = 1 [B1]\n(ii) A XOR B = 0, so Q = 0 [B1]\n(iii) NOT C = 0, so Q = 0 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Logic circuits with XOR",
+        "diagram": {
+          "svg": "<svg viewBox=\"0 0 340 170\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:425px\"><text x=\"22\" y=\"34\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"22\" y=\"64\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"22\" y=\"134\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">C</text><line x1=\"32\" y1=\"30\" x2=\"83\" y2=\"30\" /><line x1=\"32\" y1=\"60\" x2=\"83\" y2=\"60\" /><path d=\"M80 27 Q108 27 122 45 Q108 63 80 63 Q91 45 80 27 Z\"/><line x1=\"122\" y1=\"45\" x2=\"132\" y2=\"45\" /><path d=\"M74 27 Q85 45 74 63\"/><line x1=\"132\" y1=\"45\" x2=\"170\" y2=\"45\" /><line x1=\"170\" y1=\"45\" x2=\"170\" y2=\"78\" /><line x1=\"170\" y1=\"78\" x2=\"200\" y2=\"78\" /><line x1=\"32\" y1=\"130\" x2=\"90\" y2=\"130\" /><path d=\"M90 117 L116 130 L90 143 Z\"/><circle cx=\"120\" cy=\"130\" r=\"4\" /><line x1=\"124\" y1=\"130\" x2=\"136\" y2=\"130\" /><line x1=\"136\" y1=\"130\" x2=\"170\" y2=\"130\" /><line x1=\"170\" y1=\"130\" x2=\"170\" y2=\"98\" /><line x1=\"170\" y1=\"98\" x2=\"200\" y2=\"98\" /><path d=\"M200 70 H222 A18 18 0 0 1 222 106 H200 Z\"/><line x1=\"240\" y1=\"88\" x2=\"252\" y2=\"88\" /><line x1=\"252\" y1=\"88\" x2=\"290\" y2=\"88\" /><text x=\"302\" y=\"92\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Q</text></svg>",
+          "alt": "A and B go into an XOR gate. C goes into a NOT gate. Both outputs go into an AND gate whose output is Q."
+        }
+      },
+      {
+        "id": "gcse-cs-aqa-bs-cache",
+        "marks": 6,
+        "prompt": "A school is choosing between two processors.\nDiscuss how the features in the table affect performance, and recommend a processor for editing video in software that can use several cores. (6)",
+        "hints": [
+          "Take each feature in turn and say how it affects performance.",
+          "More cores only help if the software can share out the work."
+        ],
+        "solution": "Clock speed is the number of cycles per second, so a higher clock speed means more instructions can be carried out each second [B1]\nEach core can process instructions independently, so more cores allow more instructions to be processed at the same time [B1]\nExtra cores only help if the software is written to use them [B1]\nCache is faster to access than RAM, so more cache means the CPU waits less often for data [B1]\nProcessor X has the higher clock speed, so it may be better for a task that uses only one core [B1]\nRecommends Y with a reason: video editing can be split across its 8 cores and it has more cache [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "CPU performance",
+        "table": "Feature | Processor X | Processor Y\nClock speed / GHz | 4.2 | 3.4\nCores | 4 | 8\nCache / MB | 8 | 24"
       }
     ]
   },
@@ -967,6 +1080,32 @@
         "subtopic": "Topology and hardware",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 04",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-tcpip",
+        "marks": 5,
+        "prompt": "(a) Name the four layers of the TCP/IP model in order, starting at the top. (2)\n(b) State the layer at which each of these operates:\n   (i) HTTPS\n   (ii) TCP\n   (iii) IP (3)",
+        "hints": [
+          "The layer closest to the user is at the top.",
+          "One protocol splits data into packets and checks delivery, and another adds addresses."
+        ],
+        "solution": "(a) Application, transport [B1]\ninternet, link (accept network for internet) [B1]\n(b)(i) Application layer [B1]\n(ii) Transport layer [B1]\n(iii) Internet layer [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "The four-layer TCP/IP model"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-firewall",
+        "marks": 6,
+        "prompt": "A small company has a network that connects to the internet.\nExplain how each of these helps to protect the network:\n(a) a firewall (2)\n(b) MAC address filtering (2)\n(c) encryption (2)",
+        "hints": [
+          "For each method, say what it does and what that prevents.",
+          "A MAC address identifies a device's network hardware."
+        ],
+        "solution": "(a) It monitors the traffic entering and leaving the network [B1]\nand blocks packets that break its rules, e.g. from a particular address or port [B1]\n(b) Only devices whose MAC address is on an approved list can connect [B1]\nso an unknown device is refused access [B1]\n(c) Data is scrambled using a key before it is sent [B1]\nso anyone who intercepts it cannot understand it without the key [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Network security methods"
       }
     ]
   },
@@ -1099,6 +1238,32 @@
         "subtopic": "Encryption and authentication",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 03",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-pentest",
+        "marks": 5,
+        "prompt": "A bank hires a company to carry out penetration testing.\n(a) State the purpose of penetration testing. (1)\n(b) Describe the difference between a white-box test and a black-box test. (2)\n(c) State which type of attacker each test simulates. (2)",
+        "hints": [
+          "How much does the tester know about the system before starting?",
+          "One test is like an attack from inside the organisation."
+        ],
+        "solution": "(a) To find weaknesses in a system's security so that they can be fixed [B1]\n(b) In a white-box test the tester is given knowledge of the system, and possibly basic login details [B1]\nIn a black-box test the tester has no knowledge of or access to the system beforehand [B1]\n(c) White-box simulates a malicious insider [B1]\nBlack-box simulates an external attacker [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Penetration testing"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-social",
+        "marks": 5,
+        "prompt": "(a) Describe the difference between phishing, pharming and shouldering (shoulder surfing). (3)\n(b) An employee gets an email that seems to be from the IT department. It asks them to click a link and enter their password. Describe two things the employee should check or do. (2)",
+        "hints": [
+          "All three try to get private information, but in different ways.",
+          "Think about the sender's address, the link and who to tell."
+        ],
+        "solution": "(a) Phishing uses fake emails or messages to trick people into giving information [B1]\nPharming redirects a user from a real website address to a fake website [B1]\nShouldering is watching someone enter private information, e.g. a PIN [B1]\n(b) Any two from: check the sender's address, check where the link really goes, do not click the link, contact the IT department in another way, report the email [B2]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Social engineering"
       }
     ]
   },
@@ -1189,6 +1354,33 @@
         "subtopic": "SQL SELECT queries",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 02",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-join",
+        "marks": 6,
+        "prompt": "A sports club uses two tables.\nMember(MemberID, Surname, Town)\nBooking(BookingID, MemberID, Sport, Hours)\n(a) State the foreign key in the Booking table. (1)\n(b) Write an SQL query to list the Surname and Hours for every tennis booking, with the longest booking first. (5)",
+        "hints": [
+          "The two tables are linked by a field that appears in both.",
+          "Use WHERE for both the link and the sport, then ORDER BY."
+        ],
+        "solution": "(a) MemberID [B1]\n(b) SELECT Surname, Hours [B1]\nFROM Member, Booking [B1]\nWHERE Member.MemberID = Booking.MemberID [B1]\nAND Sport = 'Tennis' [B1]\nORDER BY Hours DESC [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "SQL queries on two tables"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-change",
+        "marks": 7,
+        "prompt": "A shop has a table called Product.\n(a) Write an SQL statement to add product 105, a Lamp, with a price of 18.50 and a stock level of 12. (2)\n(b) Write an SQL statement to change the price of product 102 to 7.25. (3)\n(c) Write an SQL statement to delete all products with a stock level of 0. (2)",
+        "hints": [
+          "Each task uses a different command: INSERT INTO, UPDATE or DELETE FROM.",
+          "Without a WHERE clause, a change would affect every record."
+        ],
+        "solution": "(a) INSERT INTO Product (ProductID, Name, Price, Stock) [B1]\nVALUES (105, 'Lamp', 18.50, 12) [B1]\n(b) UPDATE Product [B1]\nSET Price = 7.25 [B1]\nWHERE ProductID = 102 [B1]\n(c) DELETE FROM Product [B1]\nWHERE Stock = 0 [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "INSERT, UPDATE and DELETE",
+        "table": "ProductID | Name | Price | Stock\n101 | Mug | 4.50 | 30\n102 | Clock | 9.00 | 6\n103 | Vase | 12.00 | 0"
       }
     ]
   },
@@ -1321,6 +1513,32 @@
         "subtopic": "Environmental impacts",
         "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 03",
         "year": "Current specification"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-autonomous",
+        "marks": 6,
+        "prompt": "A town plans to replace its bus drivers with autonomous (self-driving) buses.\nDiscuss the ethical and legal issues this raises for the town. (6)",
+        "hints": [
+          "Think about safety, jobs, responsibility and privacy.",
+          "Include at least one benefit as well as concerns."
+        ],
+        "solution": "Drivers may lose their jobs, although new jobs may be created in maintenance and monitoring [B1]\nBuses could be safer, because software does not get tired or distracted [B1]\nIt is unclear who is legally responsible after an accident: the town, the manufacturer or the programmers [B1]\nThe software may have to make decisions that put different people at risk, and people disagree on how it should decide [B1]\nCameras and sensors collect data about the public, which must be stored and used in line with data protection law [B1]\nThe system could be hacked or fail, putting passengers in danger, so it needs strong security and testing [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Autonomous vehicles"
+      },
+      {
+        "id": "gcse-cs-aqa-bs-wearable",
+        "marks": 4,
+        "prompt": "A health insurance company offers customers a free fitness tracker. Customers who share their data and exercise regularly pay less.\nDiscuss the advantages and disadvantages for the customer. (4)",
+        "hints": [
+          "Think about health and money, then about privacy and fairness.",
+          "What could happen if the data were shared, stolen or misunderstood?"
+        ],
+        "solution": "Customers save money and may be encouraged to be more active [B1]\nThe data could warn them early about a health problem [B1]\nThe company holds sensitive personal data that could be stolen or shared with others [B1]\nIt may be unfair to people who cannot exercise because of illness or disability, who would pay more [B1]",
+        "year": "",
+        "paper": "",
+        "subtopic": "Wearable technology and privacy"
       }
     ]
   }

@@ -49,8 +49,8 @@
      "marks": 9,
      "prompt": "Potato slices in 0.6 mol dm⁻³ sucrose had percentage mass changes of −8, −10, −12 and −10.\n\n(i) Calculate the standard deviation using s = √[Σ(x − x̄)² ÷ (n − 1)]. (2)\n(ii) Describe how to plot the mean with an error bar. (2)\n(iii) Explain how sucrose concentration determines the change in mass. (3)\n(iv) Suggest two factors in the method that could cause variation. (2)",
      "hints": [
-      "Mean = −10.",
-      "Water potential."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: mean = −10; water potential."
      ],
      "solution": "(i) Deviations 2, 0, −2, 0; Σ = 8; 8 ÷ 3 = 2.67 [M1]\ns = 1.63 [A1]\n(ii) Plot the mean (−10) at 0.6 mol dm⁻³ [B1]\nError bar from −11.6 to −8.4 (± 1 SD) [B1]\n(iii) Below the isotonic point, the solution has a higher water potential than the potato, so water enters — mass increases [B1]\nAbove it, water leaves by osmosis — mass decreases [B1]\nThe bigger the difference in water potential, the bigger the change [B1]\n(iv) Slices not identical in size / not blotted consistently [B1]\nDifferent times in solution / temperature variation / different potatoes [B1]",
      "year": "June 2019",
@@ -62,8 +62,8 @@
      "marks": 9,
      "prompt": "Describe how to find the water potential of potato tissue. (9)",
      "hints": [
-      "Range of solutions.",
-      "Graph intercept."
+      "Water moves by osmosis from a dilute solution (higher water potential) to a more concentrated one, through a partially permeable membrane. Decide which side is more dilute.",
+      "Key ideas to use: range of solutions; graph intercept."
      ],
      "solution": "Prepare sucrose solutions 0.0–1.0 mol dm⁻³ by dilution [B1]\nCut potato cylinders of equal size with a cork borer [B1]\nBlot and weigh each [B1]\nPlace in solutions for a set time at constant temperature [B1]\nRemove, blot, reweigh [B1]\nCalculate percentage change in mass [B1]\nRepeat at each concentration and calculate means [B1]\nPlot percentage change against concentration [B1]\nFind concentration with zero change; convert to water potential [B1]",
      "year": "June 2019",
@@ -75,8 +75,8 @@
      "marks": 9,
      "prompt": "Explain how error bars and standard deviations help interpret data from an osmosis experiment. (9)",
      "hints": [
-      "Spread.",
-      "Overlap."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: spread; overlap."
      ],
      "solution": "SD shows how spread out repeat values are around the mean [B1]\nSmall SD — data are precise / repeatable [B1]\nError bars plotted as mean ± 1 SD [B1]\nAbout 68 % of values lie within ± 1 SD [B1]\nIf error bars of two means overlap, the difference may not be significant [B1]\nIf they don't overlap, the difference is likely to be significant [B1]\nLarge error bars suggest errors in method [B1]\nStatistical test (t-test) gives a more reliable conclusion [B1]\nAnomalies can be identified as values far from the mean [B1]",
      "year": "June 2019",
@@ -101,8 +101,8 @@
      "marks": 4,
      "prompt": "Describe how to carry out paper chromatography of amino acids. (4)",
      "hints": [
-      "Pencil line.",
-      "Ninhydrin."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: pencil line; ninhydrin."
      ],
      "solution": "Draw a pencil origin line and spot the sample on it, drying between applications [B1]\nPlace in a solvent below the origin line in a sealed container [B1]\nRemove before the solvent reaches the top; mark the solvent front [B1]\nSpray with ninhydrin to show amino acids, then calculate Rf values [B1]",
      "year": "June 2019",
@@ -114,8 +114,8 @@
      "marks": 4,
      "prompt": "Explain why two-way chromatography may be needed to separate amino acids. (4)",
      "hints": [
-      "Similar Rf values.",
-      "Second solvent."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: similar Rf values; second solvent."
      ],
      "solution": "Some amino acids have similar Rf values in one solvent [B1]\nSo their spots overlap [B1]\nThe chromatogram is turned 90° and run in a second solvent [B1]\nAmino acids with different solubilities in the second solvent separate [B1]",
      "year": "June 2019",
@@ -140,8 +140,8 @@
      "marks": 5,
      "prompt": "Compare fresh mass and dry mass as measures of plant growth. (5)",
      "hints": [
-      "Water content.",
-      "Destructive sampling."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: water content; destructive sampling."
      ],
      "solution": "Fresh mass is quick and doesn't kill the plant [B1]\nBut varies with water content, so unreliable [B1]\nDry mass: dry samples in an oven (e.g. 80 °C) until constant mass [B1]\nMore accurate measure of biomass [B1]\nBut plants are killed, so different plants must be used at each time [B1]",
      "year": "June 2022",
@@ -153,8 +153,8 @@
      "marks": 5,
      "prompt": "Explain how random errors and systematic errors affect results, and how each is reduced. (5)",
      "hints": [
-      "Precision vs accuracy.",
-      "Repeats vs calibration."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: precision vs accuracy; repeats vs calibration."
      ],
      "solution": "Random errors cause readings to vary unpredictably [B1]\nReduce precision; reduced by repeats and means [B1]\nSystematic errors shift all readings in the same direction [B1]\nReduce accuracy; reduced by calibration / zeroing equipment [B1]\nRepeats do not reduce systematic errors [B1]",
      "year": "June 2022",
@@ -166,8 +166,8 @@
      "marks": 5,
      "prompt": "A student investigated the effect of temperature on catalase using filter-paper discs soaked in enzyme dropped into hydrogen peroxide, timing how long each disc took to rise.\n\n(i) Name the independent and dependent variables. (2)\n(ii) Give two control variables. (2)\n(iii) Explain how rate is calculated from the time. (1)",
      "hints": [
-      "Rate = 1/time.",
-      "Concentration, volume."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: rate = 1/time; concentration, volume."
      ],
      "solution": "(i) Independent: temperature [B1]\nDependent: time for disc to rise [B1]\n(ii) Concentration / volume of hydrogen peroxide [B1]\nSize of disc / enzyme concentration / pH [B1]\n(iii) Rate = 1 ÷ time [B1]",
      "year": "June 2022",
@@ -192,13 +192,27 @@
      "marks": 5,
      "prompt": "Explain how to control temperature in an enzyme experiment and why pre-incubation matters. (5)",
      "hints": [
-      "Water bath.",
-      "Equilibrate."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: water bath; equilibrate."
      ],
      "solution": "Use a thermostatically controlled water bath [B1]\nCheck the temperature with a thermometer [B1]\nPlace enzyme and substrate in the bath separately first [B1]\nSo both reach the set temperature before mixing [B1]\nOtherwise reaction starts at the wrong temperature [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q3(a)",
      "subtopic": "Temperature control"
+    },
+    {
+     "id": "bio-ocrb-vis-potato",
+     "marks": 7,
+     "prompt": "Cylinders of swede tissue were left in different concentrations of sucrose solution for 2 hours. The table shows the mean percentage change in mass.\n(a) Explain why the percentage change in mass was calculated rather than the change in mass. (1)\n(b) Explain, in terms of water potential, the result in distilled water (0.0 mol dm⁻³). (3)\n(c) Estimate the sucrose concentration that has the same water potential as the tissue. (2)\n(d) State why the cylinders were blotted dry before weighing. (1)",
+     "hints": [
+      "Water moves by osmosis from a higher to a lower water potential.",
+      "Look for where the percentage change would be zero. A calibration graph would help."
+     ],
+     "solution": "(a) The cylinders had different starting masses, so a percentage allows a fair comparison [B1]\n(b) Distilled water has a higher water potential than the cells [B1]\nWater enters the cells by osmosis [B1]\nthrough a partially permeable membrane, so the mass increases [B1]\n(c) There is no net change in mass when the water potentials are equal [M1]\nBetween 0.4 and 0.6 mol dm⁻³ the change passes through zero at about 0.50 mol dm⁻³ (allow ±0.03) [A1]\n(d) To remove surface solution, which would add to the mass [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Water potential of plant tissue",
+     "table": "Sucrose concentration / mol dm⁻³ | Mean change in mass / %\n0.0 | +20.0\n0.2 | +10.0\n0.4 | +5.0\n0.6 | −5.0\n0.8 | −12.0"
     }
    ]
   },
@@ -263,8 +277,8 @@
      "marks": 2,
      "prompt": "Explain how to use a stage micrometer to calibrate an eyepiece graticule. (2)",
      "hints": [
-      "Line up scales.",
-      "Divide."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: line up scales; divide."
      ],
      "solution": "Line up the stage micrometer scale with the eyepiece graticule [B1]\nCount divisions and calculate the length of one eyepiece unit (micrometer length ÷ eyepiece divisions); repeat for each objective [B1]",
      "year": "June 2019",
@@ -276,8 +290,8 @@
      "marks": 2,
      "prompt": "14 stomata were counted in a field of view of area 0.08 mm². Calculate the stomatal density per mm². (2)",
      "hints": [
-      "Divide.",
-      "Units."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: divide; units."
      ],
      "solution": "14 ÷ 0.08 [M1]\n= 175 per mm² [A1]",
      "year": "June 2019",
@@ -289,8 +303,8 @@
      "marks": 6,
      "prompt": "(i) A leucocyte has a nucleus with three lobes and granular cytoplasm. Name it. (1)\n(ii) Give two rules for an annotated biological drawing. (2)\n(iii) Name the apparatus used to calibrate an eyepiece graticule. (1)\n(iv) If 1 eyepiece unit = 2.5 µm and the cell measures 5 eyepiece units, calculate its diameter. (2)",
      "hints": [
-      "Neutrophil.",
-      "Stage micrometer."
+      "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+      "Key ideas to use: neutrophil; stage micrometer."
      ],
      "solution": "(i) Neutrophil [B1]\n(ii) Clear, continuous lines; no shading [B1]\nLabel lines ruled, not crossing; drawing large, in proportion [B1]\n(iii) Stage micrometer [B1]\n(iv) 5 × 2.5 [M1]\n= 12.5 µm (13 µm to 2 s.f.) [A1]",
      "year": "June 2022",
@@ -302,8 +316,8 @@
      "marks": 6,
      "prompt": "Describe the structure and function of neutrophils, lymphocytes and monocytes. (6)",
      "hints": [
-      "Nucleus shape.",
-      "Roles."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: nucleus shape; roles."
      ],
      "solution": "Neutrophils: lobed nucleus, granular cytoplasm [B1]\nPhagocytose pathogens [B1]\nLymphocytes: large round nucleus, little cytoplasm [B1]\nB and T cells — specific immunity [B1]\nMonocytes: large, kidney-shaped nucleus [B1]\nDevelop into macrophages; present antigens [B1]",
      "year": "June 2022",
@@ -315,8 +329,8 @@
      "marks": 6,
      "prompt": "Explain why stains are used in light microscopy and give two examples. (6)",
      "hints": [
-      "Contrast.",
-      "Methylene blue, iodine."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: contrast; methylene blue, iodine."
      ],
      "solution": "Many cell structures are transparent [B1]\nStains increase contrast [B1]\nDifferent stains bind to different structures [B1]\ne.g. methylene blue stains nuclei / animal cells [B1]\ne.g. iodine stains starch in plant cells [B1]\nDifferential staining (e.g. Gram stain) distinguishes cell types [B1]",
      "year": "June 2022",
@@ -360,8 +374,8 @@
      "marks": 1,
      "prompt": "Name the enzyme that hydrolyses triglycerides. (1)",
      "hints": [
-      "Lipid + ase.",
-      "Pancreas."
+      "A triglyceride is glycerol joined to three fatty acids by condensation. Saturated means no C=C bonds in the fatty acid tails.",
+      "Key ideas to use: lipid + ase; pancreas."
      ],
      "solution": "Lipase [B1]",
      "year": "June 2019",
@@ -412,8 +426,8 @@
      "marks": 2,
      "prompt": "(i) Name the bond that joins amino acids in a peptide. (1)\n(ii) Name the reaction that forms it. (1)",
      "hints": [
-      "Peptide bond.",
-      "Water released."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: peptide bond; water released."
      ],
      "solution": "(i) Peptide bond [B1]\n(ii) Condensation [B1]",
      "year": "June 2019",
@@ -425,8 +439,8 @@
      "marks": 2,
      "prompt": "Describe the general structure of an amino acid. (2)",
      "hints": [
-      "Central carbon.",
-      "Four groups."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: central carbon; four groups."
      ],
      "solution": "Central carbon bonded to an amine group (NH₂) and a carboxyl group (COOH) [B1]\nAnd a hydrogen atom and a variable R group [B1]",
      "year": "June 2019",
@@ -438,8 +452,8 @@
      "marks": 2,
      "prompt": "Explain why there are 20 different amino acids in proteins. (2)",
      "hints": [
-      "R groups.",
-      "Properties."
+      "The order of amino acids decides where the chain folds and bonds, which decides the protein's 3D shape and so its job.",
+      "Key ideas to use: R groups; properties."
      ],
      "solution": "Each has a different R group [B1]\nR groups differ in size, charge, polarity — allowing proteins to have many shapes and functions [B1]",
      "year": "June 2019",
@@ -477,8 +491,8 @@
      "marks": 3,
      "prompt": "Explain how the tertiary structure of an enzyme determines its specificity. (3)",
      "hints": [
-      "Active site shape.",
-      "Complementary."
+      "An enzyme only works if the substrate fits its active site. More kinetic energy means more collisions, but too much heat or the wrong pH changes the active site's shape.",
+      "Key ideas to use: active site shape; complementary."
      ],
      "solution": "Folding produces a specifically shaped active site [B1]\nOnly substrates with a complementary shape can bind [B1]\nInduced fit — active site moulds around the substrate [B1]",
      "year": "June 2019",
@@ -503,8 +517,8 @@
      "marks": 2,
      "prompt": "Compare reversible and irreversible inhibitors. (2)",
      "hints": [
-      "Bond type.",
-      "Permanent?"
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: bond type; permanent?."
      ],
      "solution": "Reversible inhibitors bind with weak bonds and can detach [B1]\nIrreversible inhibitors bind with covalent bonds, permanently inactivating the enzyme [B1]",
      "year": "June 2019",
@@ -516,8 +530,8 @@
      "marks": 2,
      "prompt": "Explain end-product inhibition. (2)",
      "hints": [
-      "Negative feedback.",
-      "Pathway."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: negative feedback; pathway."
      ],
      "solution": "The final product of a metabolic pathway inhibits an enzyme earlier in the pathway [B1]\nSo production slows when there is enough product (negative feedback) [B1]",
      "year": "June 2019",
@@ -529,8 +543,8 @@
      "marks": 4,
      "prompt": "Explain the effect of increasing temperature on enzyme activity from 10 °C to 70 °C. (4)",
      "hints": [
-      "Kinetic energy.",
-      "Denaturation."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: kinetic energy; denaturation."
      ],
      "solution": "Up to optimum, more kinetic energy [B1]\nMore collisions and enzyme–substrate complexes [B1]\nAbove optimum, bonds in tertiary structure break [B1]\nActive site changes shape — enzyme denatured, rate falls [B1]",
      "year": "June 2022",
@@ -542,8 +556,8 @@
      "marks": 4,
      "prompt": "The rate of a reaction is 12 units at 20 °C and 21 units at 30 °C.\n\n(i) Calculate Q10. (2)\n(ii) Explain why Q10 is about 2 below the optimum. (2)",
      "hints": [
-      "R30 ÷ R20.",
-      "Kinetic energy."
+      "An enzyme only works if the substrate fits its active site. More kinetic energy means more collisions, but too much heat or the wrong pH changes the active site's shape.",
+      "Key ideas to use: R30 ÷ R20; kinetic energy."
      ],
      "solution": "(i) 21 ÷ 12 [M1]\n= 1.75 [A1]\n(ii) A 10 °C rise roughly doubles the number of successful collisions [B1]\nAs molecules have more kinetic energy [B1]",
      "year": "June 2022",
@@ -555,13 +569,30 @@
      "marks": 4,
      "prompt": "Compare competitive and non-competitive inhibitors. (4)",
      "hints": [
-      "Binding site.",
-      "Substrate concentration."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: binding site; substrate concentration."
      ],
      "solution": "Competitive inhibitors are similar in shape to the substrate and bind the active site [B1]\nTheir effect is reduced by increasing substrate concentration [B1]\nNon-competitive inhibitors bind elsewhere (allosteric site), changing the active site [B1]\nIncreasing substrate does not reverse it [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q3(b)",
      "subtopic": "Enzyme inhibition"
+    },
+    {
+     "id": "bio-ocrb-vis-inhib",
+     "marks": 7,
+     "prompt": "The graph shows the effect of substrate concentration on the rate of an enzyme-controlled reaction, with and without an inhibitor.\n(a) Explain why the rate without the inhibitor begins to level off at high substrate concentrations. (2)\n(b) Calculate the percentage decrease in rate caused by the inhibitor at a substrate concentration of 2.0 mmol dm⁻³. (2)\n(c) Use the graph to deduce whether the inhibitor is competitive or non-competitive. Explain your answer. (3)",
+     "hints": [
+      "Read both curves at the same substrate concentration.",
+      "Ask whether adding more substrate can overcome the effect of the inhibitor."
+     ],
+     "solution": "(a) At high substrate concentrations most active sites are occupied [B1]\nSo enzyme concentration becomes the limiting factor [B1]\n(b) Rates are 25 without and 12.5 with the inhibitor: (25 − 12.5) ÷ 25 × 100 [M1]\n= 50% (allow ±5) [A1]\n(c) Non-competitive [B1]\nThe rate with the inhibitor levels off at a lower maximum, and extra substrate does not overcome this [B1]\nThe inhibitor binds away from the active site and changes its shape, so fewer functional active sites are available [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Enzyme inhibition",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"90.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"107.2\" y1=\"16\" x2=\"107.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"123.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"156.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"172.8\" y1=\"16\" x2=\"172.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"189.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"205.6\" y1=\"16\" x2=\"205.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"238.4\" y1=\"16\" x2=\"238.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"254.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"271.2\" y1=\"16\" x2=\"271.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"287.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">14</text><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"320.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">16</text><line x1=\"336.8\" y1=\"16\" x2=\"336.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"353.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">18</text><line x1=\"369.6\" y1=\"16\" x2=\"369.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"230.7\" x2=\"386\" y2=\"230.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"208.1\" x2=\"386\" y2=\"208.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"162.9\" x2=\"386\" y2=\"162.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"140.3\" x2=\"386\" y2=\"140.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"117.7\" x2=\"386\" y2=\"117.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">30</text><line x1=\"58\" y1=\"95.1\" x2=\"386\" y2=\"95.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"49.9\" x2=\"386\" y2=\"49.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"27.3\" x2=\"386\" y2=\"27.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">50</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 63.5,209.7 68.9,185.5 74.4,166.7 79.9,151.6 85.3,139.3 90.8,129 96.3,120.3 101.7,112.9 107.2,106.4 112.7,100.8 118.1,95.8 123.6,91.3 129.1,87.4 134.5,83.8 140,80.6 145.5,77.6 150.9,75 156.4,72.5 161.9,70.2 167.3,68.2 172.8,66.2 178.3,64.4 183.7,62.8 189.2,61.2 194.7,59.7 200.1,58.4 205.6,57.1 211.1,55.9 216.5,54.7 222,53.7 227.5,52.6 232.9,51.7 238.4,50.8 243.9,49.9 249.3,49.1 254.8,48.3 260.3,47.5 265.7,46.8 271.2,46.1 276.7,45.5 282.1,44.9 287.6,44.3 293.1,43.7 298.5,43.1 304,42.6 309.5,42.1 314.9,41.6 320.4,41.1 325.9,40.7 331.3,40.2 336.8,39.8 342.3,39.4 347.7,39 353.2,38.6 358.7,38.2 364.1,37.9 369.6,37.5 375.1,37.2 380.5,36.9 386,36.5\" /><text x=\"238.4\" y=\"28.2\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">without inhibitor</text><polyline points=\"58,242 63.5,225.9 68.9,213.8 74.4,204.3 79.9,196.8 85.3,190.6 90.8,185.5 96.3,181.2 101.7,177.4 107.2,174.2 112.7,171.4 118.1,168.9 123.6,166.7 129.1,164.7 134.5,162.9 140,161.3 145.5,159.8 150.9,158.5 156.4,157.3 161.9,156.1 167.3,155.1 172.8,154.1 178.3,153.2 183.7,152.4 189.2,151.6 194.7,150.9 200.1,150.2 205.6,149.5 211.1,148.9 216.5,148.4 222,147.8 227.5,147.3 232.9,146.8 238.4,146.4 243.9,145.9 249.3,145.5 254.8,145.1 260.3,144.8 265.7,144.4 271.2,144.1 276.7,143.7 282.1,143.4 287.6,143.1 293.1,142.8 298.5,142.6 304,142.3 309.5,142 314.9,141.8 320.4,141.6 325.9,141.3 331.3,141.1 336.8,140.9 342.3,140.7 347.7,140.5 353.2,140.3 358.7,140.1 364.1,139.9 369.6,139.8 375.1,139.6 380.5,139.4 386,139.3\" stroke-dasharray=\"5 4\"/><text x=\"238.4\" y=\"166.7\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">with inhibitor</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Substrate concentration / mmol dm⁻³</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Rate / arbitrary units</text></svg>",
+      "alt": "Two curves. Without the inhibitor the rate rises towards 50. With the inhibitor it is lower and levels off at about half of this."
+     }
     }
    ]
   },
@@ -574,8 +605,8 @@
      "marks": 1,
      "prompt": "Give one example of facilitated diffusion in a living organism. (1)",
      "hints": [
-      "Channel proteins.",
-      "Down a gradient."
+      "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+      "Key ideas to use: channel proteins; down a gradient."
      ],
      "solution": "Sodium ions entering a neurone through voltage-gated channels / glucose entering red blood cells via carriers [B1]",
      "year": "June 2019",
@@ -665,8 +696,8 @@
      "marks": 6,
      "prompt": "Compare the structure and function of xylem and phloem. (6)",
      "hints": [
-      "Dead vs living.",
-      "Direction and contents."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: dead vs living; direction and contents."
      ],
      "solution": "Xylem transports water and minerals; phloem transports sucrose and amino acids [B1]\nXylem vessels are dead; phloem sieve tubes are living [B1]\nXylem walls lignified; phloem walls cellulose [B1]\nXylem: no end walls; phloem: sieve plates [B1]\nXylem flow is one way (up); phloem flow is in both directions [B1]\nPhloem has companion cells; xylem has pits [B1]",
      "year": "June 2019",
@@ -678,8 +709,8 @@
      "marks": 6,
      "prompt": "Describe evidence for the mass flow hypothesis and one piece of evidence against it. (6)",
      "hints": [
-      "Aphid stylets, ringing.",
-      "Different directions."
+      "Sugars are loaded into the phloem at the source by active transport. Water follows by osmosis, which raises the pressure and pushes the sap to the sink.",
+      "Key ideas to use: aphid stylets, ringing; different directions."
      ],
      "solution": "Aphid stylets inserted in phloem show sap is under pressure [B1]\nRemoving a ring of bark causes swelling above, as sugars accumulate [B1]\nRadioactive ¹⁴CO₂ given to leaves appears in phloem and moves to sinks [B1]\nMetabolic inhibitors stop translocation, showing active loading [B1]\nAgainst: sugars move in different directions in the same tube / different rates for different solutes [B1]\nAgainst: sieve plates would be expected to resist flow strongly [B1]",
      "year": "June 2019",
@@ -691,8 +722,8 @@
      "marks": 2,
      "prompt": "(i) Describe what VO₂ max means. (1)\n(ii) Give one advantage of estimating VO₂ max from heart rates rather than measuring it directly. (1)",
      "hints": [
-      "Maximum oxygen.",
-      "Equipment and safety."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: maximum oxygen; equipment and safety."
      ],
      "solution": "(i) The maximum rate at which the body can take in and use oxygen during intense exercise [B1]\n(ii) Quick / cheap / no specialist equipment / no need for exhausting exercise [B1]",
      "year": "June 2019",
@@ -704,8 +735,8 @@
      "marks": 2,
      "prompt": "A student has a maximum heart rate of 200 bpm and a resting heart rate of 60 bpm. Calculate estimated VO₂ max using VO₂ max = 15 × (HRmax ÷ HRrest). (2)",
      "hints": [
-      "200 ÷ 60.",
-      "× 15."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: 200 ÷ 60; × 15."
      ],
      "solution": "15 × (200 ÷ 60) [M1]\n= 50 cm³ kg⁻¹ min⁻¹ [A1]",
      "year": "June 2019",
@@ -730,8 +761,8 @@
      "marks": 3,
      "prompt": "(i) Explain why VO₂ max decreases immediately at high altitude, even though air still contains 21 % oxygen. (2)\n(ii) Suggest why air temperature at altitude could affect VO₂ max. (1)",
      "hints": [
-      "Partial pressure.",
-      "Cold air."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: partial pressure; cold air."
      ],
      "solution": "(i) Lower atmospheric pressure means lower partial pressure of oxygen [B1]\nSmaller diffusion gradient into the blood / haemoglobin less saturated [B1]\n(ii) Cold air may cause bronchoconstriction / more energy used for heat / affects enzymes [B1]",
      "year": "June 2019",
@@ -743,8 +774,8 @@
      "marks": 3,
      "prompt": "Describe how the body acclimatises to high altitude over several weeks. (3)",
      "hints": [
-      "Red blood cells.",
-      "Breathing."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: red blood cells; breathing."
      ],
      "solution": "More EPO, so more red blood cells / haemoglobin [B1]\nIncreased ventilation rate [B1]\nMore capillaries / myoglobin / mitochondria [B1]",
      "year": "June 2019",
@@ -756,8 +787,8 @@
      "marks": 3,
      "prompt": "Explain why people living at high altitude may have haemoglobin with a higher affinity for oxygen. (3)",
      "hints": [
-      "Low pO₂.",
-      "Loading in lungs."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: low pO₂; loading in lungs."
      ],
      "solution": "Partial pressure of oxygen in the alveoli is low [B1]\nHigher affinity allows haemoglobin to become saturated in the lungs [B1]\nCurve shifted to the left [B1]",
      "year": "June 2019",
@@ -769,8 +800,8 @@
      "marks": 4,
      "prompt": "(i) Give two features of a relaxed sarcomere seen in an electron micrograph. (2)\n(ii) Put these events in order: A: myosin heads bind to actin; B: Ca²⁺ released from sarcoplasmic reticulum; C: action potential reaches the muscle; D: tropomyosin moves; E: power stroke. (2)",
      "hints": [
-      "Wide I band.",
-      "Calcium first."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: wide I band; calcium first."
      ],
      "solution": "(i) Long sarcomere / wide I band / visible H zone [B1]\nLittle overlap of actin and myosin [B1]\n(ii) C, B, D, A, E [B2]",
      "year": "June 2019",
@@ -795,8 +826,8 @@
      "marks": 4,
      "prompt": "Explain the roles of calcium ions and ATP in muscle contraction. (4)",
      "hints": [
-      "Troponin.",
-      "Detachment and re-cocking."
+      "Muscles contract when myosin heads pull actin filaments past them. Calcium ions uncover the binding sites and ATP supplies the energy.",
+      "Key ideas to use: troponin; detachment and re-cocking."
      ],
      "solution": "Ca²⁺ binds to troponin, moving tropomyosin away from binding sites on actin [B1]\nMyosin heads can bind, forming cross-bridges [B1]\nATP binding causes myosin heads to detach [B1]\nATP hydrolysis re-cocks the heads; ATP also pumps Ca²⁺ back into the SR [B1]",
      "year": "June 2019",
@@ -808,8 +839,8 @@
      "marks": 4,
      "prompt": "(i) Name the vessels that supply heart muscle with oxygen. (1)\n(ii) Name the structures in the aortic arch and carotid arteries that detect pH. (1)\n(iii) Name the vessel that carries blood from the right ventricle. (1)\n(iv) Name the brain region containing the cardiovascular centre. (1)",
      "hints": [
-      "Coronary.",
-      "Chemoreceptors."
+      "Coronary arteries supply the heart muscle itself. If they narrow, less oxygen arrives and less energy is released, so the muscle can't contract as well.",
+      "Key ideas to use: coronary; chemoreceptors."
      ],
      "solution": "(i) Coronary arteries [B1]\n(ii) Chemoreceptors (aortic and carotid bodies) [B1]\n(iii) Pulmonary artery [B1]\n(iv) Medulla oblongata [B1]",
      "year": "June 2022",
@@ -821,8 +852,8 @@
      "marks": 4,
      "prompt": "Describe the route of blood through the heart from the vena cava to the aorta. (4)",
      "hints": [
-      "Right side first.",
-      "Lungs."
+      "Follow the blood: body → right side → lungs → left side → body. The left ventricle has the thickest wall because it pumps blood all round the body.",
+      "Key ideas to use: right side first; lungs."
      ],
      "solution": "Vena cava → right atrium → tricuspid valve → right ventricle [B1]\nPulmonary valve → pulmonary artery → lungs [B1]\nPulmonary vein → left atrium → bicuspid valve → left ventricle [B1]\nAortic valve → aorta [B1]",
      "year": "June 2022",
@@ -834,8 +865,8 @@
      "marks": 4,
      "prompt": "Explain why the heart is described as a double pump. (4)",
      "hints": [
-      "Two circulations.",
-      "Pressure."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: two circulations; pressure."
      ],
      "solution": "Right side pumps blood to the lungs (pulmonary circulation) [B1]\nLeft side pumps blood to the body (systemic circulation) [B1]\nBlood passes through the heart twice per circuit [B1]\nAllows high pressure to the body after low pressure in the lungs [B1]",
      "year": "June 2022",
@@ -860,8 +891,8 @@
      "marks": 5,
      "prompt": "Explain how wind speed and humidity affect transpiration rate. (5)",
      "hints": [
-      "Water potential gradient.",
-      "Diffusion shell."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: water potential gradient; diffusion shell."
      ],
      "solution": "Water vapour diffuses out through stomata [B1]\nWind removes humid air near the leaf [B1]\nSteeper water potential gradient, so faster transpiration [B1]\nHigh humidity reduces the gradient [B1]\nSo transpiration slows [B1]",
      "year": "June 2022",
@@ -873,8 +904,8 @@
      "marks": 5,
      "prompt": "Describe how to set up a potometer to give valid results. (5)",
      "hints": [
-      "Underwater.",
-      "Airtight."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: underwater; airtight."
      ],
      "solution": "Cut the shoot underwater [B1]\nTo prevent air entering xylem [B1]\nAssemble apparatus underwater [B1]\nSeal joints with petroleum jelly — airtight [B1]\nDry leaves; let shoot acclimatise before measuring [B1]",
      "year": "June 2022",
@@ -886,8 +917,8 @@
      "marks": 4,
      "prompt": "Explain how water moves up the xylem. (4)",
      "hints": [
-      "Cohesion-tension.",
-      "Hydrogen bonds."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: cohesion-tension; hydrogen bonds."
      ],
      "solution": "Water evaporates from leaves, lowering water potential [B1]\nCreates tension pulling water up [B1]\nWater molecules cohere by hydrogen bonds — continuous column [B1]\nAdhesion to xylem walls; lignin prevents collapse [B1]",
      "year": "June 2022",
@@ -899,8 +930,8 @@
      "marks": 4,
      "prompt": "Describe four adaptations of xerophytes to reduce water loss. (4)",
      "hints": [
-      "Stomata.",
-      "Cuticle."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: stomata; cuticle."
      ],
      "solution": "Thick waxy cuticle [B1]\nSunken stomata / hairs trap humid air [B1]\nRolled leaves [B1]\nReduced leaf area / spines [B1]",
      "year": "June 2022",
@@ -908,17 +939,21 @@
      "subtopic": "Xerophytes"
     },
     {
-     "id": "bio-ocrb-2022-p2-06b-c",
-     "marks": 4,
-     "prompt": "Compare the structure of xylem vessels and phloem sieve tubes. (4)",
+     "id": "bio-ocrb-vis-bohr",
+     "marks": 7,
+     "prompt": "The graph shows oxygen dissociation curves for human haemoglobin at two different partial pressures of carbon dioxide, X and Y.\n(a) State the partial pressure of oxygen at which haemoglobin is 50% saturated for each curve. (2)\n(b) State which curve is for the higher partial pressure of carbon dioxide and name this effect. (2)\n(c) Explain how this effect benefits an actively respiring muscle. (3)",
      "hints": [
-      "Dead vs living.",
-      "Companion cells."
+      "Read across from 50% to each curve.",
+      "Think about what carbon dioxide does to the affinity of haemoglobin for oxygen."
      ],
-     "solution": "Xylem: dead cells, no end walls [B1]\nLignified walls [B1]\nPhloem: living sieve tube elements with sieve plates [B1]\nCompanion cells supply ATP; no lignin [B1]",
-     "year": "June 2022",
-     "paper": "OCR B Paper 2 Q6(b)",
-     "subtopic": "Xylem and phloem"
+     "solution": "(a) X: about 3.6 kPa [B1]\nY: about 5.2 kPa (allow ±0.3 for each) [B1]\n(b) Y [B1]\nThe Bohr effect (Bohr shift) [B1]\n(c) Active muscle respires quickly and releases more carbon dioxide [B1]\nThis lowers the affinity of haemoglobin for oxygen, so oxyhaemoglobin dissociates more readily [B1]\nMore oxygen is released to the muscle at the same partial pressure of oxygen, for aerobic respiration [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Oxygen dissociation curves",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"69.7\" y1=\"16\" x2=\"69.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"81.4\" y1=\"16\" x2=\"81.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"93.1\" y1=\"16\" x2=\"93.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"104.9\" y1=\"16\" x2=\"104.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"104.9\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"116.6\" y1=\"16\" x2=\"116.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"128.3\" y1=\"16\" x2=\"128.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"151.7\" y1=\"16\" x2=\"151.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"151.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"163.4\" y1=\"16\" x2=\"163.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"175.1\" y1=\"16\" x2=\"175.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"186.9\" y1=\"16\" x2=\"186.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"198.6\" y1=\"16\" x2=\"198.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"198.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"210.3\" y1=\"16\" x2=\"210.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"233.7\" y1=\"16\" x2=\"233.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"245.4\" y1=\"16\" x2=\"245.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"245.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"257.1\" y1=\"16\" x2=\"257.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"268.9\" y1=\"16\" x2=\"268.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"280.6\" y1=\"16\" x2=\"280.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"292.3\" y1=\"16\" x2=\"292.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"292.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"315.7\" y1=\"16\" x2=\"315.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"327.4\" y1=\"16\" x2=\"327.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"339.1\" y1=\"16\" x2=\"339.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"339.1\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"350.9\" y1=\"16\" x2=\"350.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"362.6\" y1=\"16\" x2=\"362.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"374.3\" y1=\"16\" x2=\"374.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">14</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"230.7\" x2=\"386\" y2=\"230.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"223.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"208.1\" x2=\"386\" y2=\"208.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"178.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">30</text><line x1=\"58\" y1=\"162.9\" x2=\"386\" y2=\"162.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"140.3\" x2=\"386\" y2=\"140.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">50</text><line x1=\"58\" y1=\"117.7\" x2=\"386\" y2=\"117.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"95.1\" x2=\"386\" y2=\"95.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"87.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">70</text><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">80</text><line x1=\"58\" y1=\"49.9\" x2=\"386\" y2=\"49.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"42.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">90</text><line x1=\"58\" y1=\"27.3\" x2=\"386\" y2=\"27.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">100</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 63.5,241.9 68.9,241.1 74.4,239.3 79.9,236.2 85.3,231.7 90.8,225.6 96.3,218.1 101.7,209.2 107.2,199.2 112.7,188.5 118.1,177.3 123.6,165.9 129.1,154.7 134.5,143.7 140,133.3 145.5,123.5 150.9,114.3 156.4,105.8 161.9,98 167.3,91 172.8,84.5 178.3,78.7 183.7,73.4 189.2,68.6 194.7,64.3 200.1,60.4 205.6,56.9 211.1,53.7 216.5,50.8 222,48.2 227.5,45.8 232.9,43.7 238.4,41.7 243.9,39.9 249.3,38.3 254.8,36.8 260.3,35.5 265.7,34.2 271.2,33.1 276.7,32 282.1,31.1 287.6,30.2 293.1,29.4 298.5,28.6 304,27.9 309.5,27.2 314.9,26.6 320.4,26.1 325.9,25.6 331.3,25.1 336.8,24.6 342.3,24.2 347.7,23.8 353.2,23.4 358.7,23.1 364.1,22.8 369.6,22.4 375.1,22.2 380.5,21.9 386,21.6\" /><text x=\"121.3\" y=\"88.3\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">X</text><polyline points=\"58,242 63.5,241.9 68.9,241.7 74.4,241 79.9,239.8 85.3,238.1 90.8,235.6 96.3,232.5 101.7,228.6 107.2,224 112.7,218.7 118.1,212.8 123.6,206.2 129.1,199.2 134.5,191.9 140,184.2 145.5,176.4 150.9,168.6 156.4,160.7 161.9,153 167.3,145.4 172.8,138 178.3,131 183.7,124.2 189.2,117.7 194.7,111.6 200.1,105.8 205.6,100.4 211.1,95.2 216.5,90.4 222,85.9 227.5,81.7 232.9,77.8 238.4,74.2 243.9,70.7 249.3,67.6 254.8,64.6 260.3,61.8 265.7,59.3 271.2,56.9 276.7,54.6 282.1,52.5 287.6,50.6 293.1,48.8 298.5,47.1 304,45.5 309.5,44 314.9,42.6 320.4,41.3 325.9,40.1 331.3,38.9 336.8,37.8 342.3,36.8 347.7,35.9 353.2,35 358.7,34.1 364.1,33.3 369.6,32.6 375.1,31.9 380.5,31.2 386,30.6\" stroke-dasharray=\"5 4\"/><text x=\"207.9\" y=\"120\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">Y</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Partial pressure of oxygen / kPa</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Saturation of haemoglobin / %</text></svg>",
+      "alt": "Two S-shaped curves. X reaches 50% saturation at 3.6 kPa and Y, further right, at 5.2 kPa."
+     }
     }
    ]
   },
@@ -1009,8 +1044,8 @@
      "marks": 4,
      "prompt": "(i) Explain why meiosis is called a reduction division. (1)\n(ii) Name an event in meiosis that can cause a chromosome mutation. (1)\n(iii) Name a syndrome caused by a chromosome mutation. (1)\n(iv) Suggest why cancers developing late in life are unlikely to be caused by errors in meiosis. (1)",
      "hints": [
-      "Halving.",
-      "Non-disjunction."
+      "Meiosis has two divisions and makes four genetically different cells, each with half the chromosomes. Fertilisation then restores the full number.",
+      "Key ideas to use: halving; non-disjunction."
      ],
      "solution": "(i) Chromosome number is halved, from diploid to haploid [B1]\n(ii) Non-disjunction (or unequal crossing over / translocation) [B1]\n(iii) Down's syndrome / Turner's / Klinefelter's [B1]\n(iv) Meiotic errors would be in every cell from birth; late cancers arise from mutations in body cells during mitosis [B1]",
      "year": "June 2019",
@@ -1022,8 +1057,8 @@
      "marks": 4,
      "prompt": "Explain how non-disjunction causes Down's syndrome. (4)",
      "hints": [
-      "Chromosome 21.",
-      "Fails to separate."
+      "Meiosis has two divisions and makes four genetically different cells, each with half the chromosomes. Fertilisation then restores the full number.",
+      "Key ideas to use: chromosome 21; fails to separate."
      ],
      "solution": "In meiosis, homologous chromosomes or chromatids of chromosome 21 fail to separate [B1]\nOne gamete gets two copies of chromosome 21 [B1]\nFertilisation with a normal gamete gives three copies (trisomy 21) [B1]\nRisk increases with maternal age [B1]",
      "year": "June 2019",
@@ -1035,8 +1070,8 @@
      "marks": 4,
      "prompt": "Describe the main events of meiosis I. (4)",
      "hints": [
-      "Pairing, crossing over.",
-      "Separation of homologues."
+      "Meiosis has two divisions and makes four genetically different cells, each with half the chromosomes. Fertilisation then restores the full number.",
+      "Key ideas to use: pairing, crossing over; separation of homologues."
      ],
      "solution": "Prophase I: homologous chromosomes pair up (bivalents) [B1]\nCrossing over at chiasmata [B1]\nMetaphase I: pairs line up randomly on the equator (independent assortment) [B1]\nAnaphase I: homologous chromosomes separate to opposite poles, halving the chromosome number [B1]",
      "year": "June 2019",
@@ -1061,8 +1096,8 @@
      "marks": 3,
      "prompt": "Explain how monoclonal antibodies can be used to target cancer cells. (3)",
      "hints": [
-      "Specific antigens.",
-      "Drug attached."
+      "Monoclonal antibodies all have the same binding site, so they attach to just one antigen. A label or coloured particle then shows where they are.",
+      "Key ideas to use: specific antigens; drug attached."
      ],
      "solution": "Monoclonal antibodies are complementary to antigens found only on cancer cells [B1]\nA drug / radioactive substance can be attached [B1]\nSo it is delivered directly to cancer cells, reducing harm to healthy cells [B1]",
      "year": "June 2022",
@@ -1074,8 +1109,8 @@
      "marks": 3,
      "prompt": "Explain why chemotherapy causes hair loss and lowers resistance to infection. (3)",
      "hints": [
-      "Rapidly dividing cells.",
-      "Bone marrow."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: rapidly dividing cells; bone marrow."
      ],
      "solution": "Chemotherapy drugs target rapidly dividing cells [B1]\nHair follicle cells divide rapidly, so are also damaged [B1]\nBone marrow cells are damaged, so fewer white blood cells [B1]",
      "year": "June 2022",
@@ -1100,8 +1135,8 @@
      "marks": 6,
      "prompt": "Explain why red light promotes germination and far-red light inhibits it in light-sensitive seeds. (6)",
      "hints": [
-      "Pr and Pfr.",
-      "Gibberellin."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: pr and Pfr; gibberellin."
      ],
      "solution": "Phytochrome exists as Pr and Pfr [B1]\nRed light converts Pr to Pfr [B1]\nPfr is the active form, triggering germination [B1]\nPfr switches on genes for gibberellin synthesis [B1]\nFar-red light converts Pfr back to Pr, inhibiting germination [B1]\nPrevents germination under a leaf canopy, where light is rich in far-red [B1]",
      "year": "June 2022",
@@ -1113,8 +1148,8 @@
      "marks": 6,
      "prompt": "Describe what happens in a barley seed during germination. (6)",
      "hints": [
-      "Water uptake.",
-      "Gibberellin, amylase."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: water uptake; gibberellin, amylase."
      ],
      "solution": "Seed absorbs water (imbibition) [B1]\nEmbryo produces gibberellin [B1]\nGibberellin moves to the aleurone layer [B1]\nSwitches on genes for amylase [B1]\nAmylase hydrolyses starch in the endosperm to maltose / glucose [B1]\nGlucose used for respiration and growth of the embryo [B1]",
      "year": "June 2022",
@@ -1184,8 +1219,8 @@
      "marks": 6,
      "prompt": "Explain how HIV leads to AIDS and how antiretroviral drugs slow this. (6)",
      "hints": [
-      "T helper cells.",
-      "Drug targets."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: T helper cells; drug targets."
      ],
      "solution": "HIV infects T helper (CD4) cells [B1]\nReverse transcriptase makes DNA from viral RNA, which integrates into host DNA [B1]\nNew viruses made and T helper cells destroyed [B1]\nFalling T helper count weakens the immune system — opportunistic infections (AIDS) [B1]\nAntiretrovirals inhibit reverse transcriptase / protease / integrase [B1]\nCombination therapy reduces viral load and the chance of resistance [B1]",
      "year": "June 2019",
@@ -1236,8 +1271,8 @@
      "marks": 2,
      "prompt": "Explain why patient confidentiality is important in testing for infectious diseases. (2)",
      "hints": [
-      "Trust.",
-      "Encourages testing."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: trust; encourages testing."
      ],
      "solution": "People are more likely to be tested and treated if results stay private [B1]\nProtects people from discrimination / stigma [B1]",
      "year": "June 2019",
@@ -1249,8 +1284,8 @@
      "marks": 3,
      "prompt": "Explain why it has been difficult to develop an effective vaccine against HIV. (3)",
      "hints": [
-      "Mutation rate.",
-      "Hides in cells."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: mutation rate; hides in cells."
      ],
      "solution": "HIV mutates rapidly, changing its surface antigens (antigenic variability) [B1]\nIt infects and destroys T helper cells, which are needed for the immune response [B1]\nIt becomes latent / integrates into host DNA, hiding from the immune system [B1]",
      "year": "June 2019",
@@ -1262,8 +1297,8 @@
      "marks": 3,
      "prompt": "Explain how vaccination provides long-term immunity. (3)",
      "hints": [
-      "Antigens.",
-      "Memory cells."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: antigens; memory cells."
      ],
      "solution": "Vaccine contains antigens from a dead / weakened pathogen or purified antigen [B1]\nStimulates a primary immune response; B and T cells activated [B1]\nMemory cells formed, giving a rapid secondary response on infection [B1]",
      "year": "June 2019",
@@ -1275,8 +1310,8 @@
      "marks": 3,
      "prompt": "Compare prophylactic and therapeutic vaccines. (3)",
      "hints": [
-      "Prevention vs treatment.",
-      "Who receives it."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: prevention vs treatment; who receives it."
      ],
      "solution": "Prophylactic vaccines are given before infection to prevent disease [B1]\nTherapeutic vaccines are given to people already infected to boost the immune response [B1]\ne.g. HPV vaccine (prophylactic); experimental HIV / cancer vaccines (therapeutic) [B1]",
      "year": "June 2019",
@@ -1288,8 +1323,8 @@
      "marks": 3,
      "prompt": "(i) Give one advantage of a vaccine made from a purified protein rather than a live attenuated virus. (1)\n(ii) In a trial, CD4 counts were compared over 48 weeks in two dose groups of a protein vaccine. Give two reasons why the vaccine's effectiveness can't be judged from these data. (2)",
      "hints": [
-      "Safety.",
-      "No control."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: safety; no control."
      ],
      "solution": "(i) Cannot cause the disease / cannot revert to a virulent form [B1]\n(ii) No placebo / control group [B1]\nSmall sample / large variation / only one outcome measured / short time [B1]",
      "year": "June 2019",
@@ -1301,8 +1336,8 @@
      "marks": 3,
      "prompt": "Describe three types of vaccine. (3)",
      "hints": [
-      "Live, killed, subunit.",
-      "mRNA."
+      "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+      "Key ideas to use: live, killed, subunit; mRNA."
      ],
      "solution": "Live attenuated — weakened pathogen (e.g. MMR) [B1]\nInactivated / killed pathogen (e.g. flu injection) [B1]\nSubunit / toxoid / mRNA vaccines containing only antigen or instructions for it [B1]",
      "year": "June 2019",
@@ -1314,8 +1349,8 @@
      "marks": 3,
      "prompt": "Explain why a high percentage of a population must be vaccinated to control measles. (3)",
      "hints": [
-      "Highly infectious.",
-      "Herd immunity threshold."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: highly infectious; herd immunity threshold."
      ],
      "solution": "Measles is highly infectious — each case infects many others [B1]\nAbout 95 % must be immune to break chains of transmission [B1]\nProtecting those who can't be vaccinated (herd immunity) [B1]",
      "year": "June 2019",
@@ -1327,8 +1362,8 @@
      "marks": 6,
      "prompt": "(i) Give two consequences of a disease such as TB being notifiable. (2)\n(ii) Name the type of antibiotic that kills bacteria by stopping cell wall synthesis. (1)\n(iii) Outline how a population of Mycobacterium tuberculosis can become antibiotic resistant. (3)",
      "hints": [
-      "Tracing contacts.",
-      "Bactericidal."
+      "Tell the story in order: variation from mutation, a selection pressure, the best adapted survive and breed, and they pass on the helpful alleles.",
+      "Key ideas to use: tracing contacts; bactericidal."
      ],
      "solution": "(i) Cases are reported to public health authorities [B1]\nContacts traced and tested / outbreaks monitored / data on incidence collected [B1]\n(ii) Bactericidal [B1]\n(iii) Random mutation produces an allele for resistance [B1]\nAntibiotic kills susceptible bacteria; resistant ones survive (especially if treatment is not completed) [B1]\nResistant bacteria reproduce, so the resistant allele becomes more common [B1]",
      "year": "June 2019",
@@ -1353,8 +1388,8 @@
      "marks": 6,
      "prompt": "Explain why tuberculosis is treated with a combination of antibiotics over several months, and what DOTS involves. (6)",
      "hints": [
-      "Resistance.",
-      "Observed treatment."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: resistance; observed treatment."
      ],
      "solution": "TB bacteria grow slowly and can hide inside macrophages [B1]\nLong treatment needed to kill all bacteria [B1]\nSeveral antibiotics reduce the chance that a bacterium is resistant to all of them [B1]\nPatients may stop early when they feel better, encouraging resistance [B1]\nDOTS — directly observed treatment, short course [B1]\nHealth workers watch patients take their medication to ensure the course is completed [B1]",
      "year": "June 2019",
@@ -1366,8 +1401,8 @@
      "marks": 6,
      "prompt": "Explain how antimicrobial peptides (defensins) contribute to non-specific defence. (6)",
      "hints": [
-      "Destroy pathogens directly.",
-      "Recruit other defences."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: destroy pathogens directly; recruit other defences."
      ],
      "solution": "Defensins are produced by epithelial cells / neutrophils [B1]\nThey insert into and damage pathogen membranes, killing them [B1]\nThey aggregate pathogens, making them easier to engulf [B1]\nThey stimulate mast cells to release histamine, causing inflammation [B1]\nThey attract (chemotaxis) and activate phagocytes [B1]\nAct against many pathogens — not specific, rapid [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -1379,8 +1414,8 @@
      "marks": 6,
      "prompt": "Describe the inflammatory response and explain how it helps fight infection. (6)",
      "hints": [
-      "Histamine.",
-      "Vasodilation, permeability."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: histamine; vasodilation, permeability."
      ],
      "solution": "Damaged cells and mast cells release histamine [B1]\nArterioles dilate — more blood to the area (redness, heat) [B1]\nCapillaries become more permeable — plasma and proteins leave (swelling) [B1]\nWhite blood cells move into the tissue [B1]\nPhagocytes engulf pathogens [B1]\nHigher temperature reduces pathogen reproduction [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -1392,8 +1427,8 @@
      "marks": 6,
      "prompt": "Compare non-specific and specific immune responses. (6)",
      "hints": [
-      "Speed, memory.",
-      "Cells involved."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: speed, memory; cells involved."
      ],
      "solution": "Non-specific responds in the same way to all pathogens [B1]\nFast-acting — e.g. barriers, inflammation, phagocytosis [B1]\nSpecific response targets particular antigens [B1]\nInvolves lymphocytes (B and T cells) [B1]\nSlower the first time [B1]\nProduces memory cells, giving long-term immunity [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -1405,8 +1440,8 @@
      "marks": 4,
      "prompt": "Daptomycin is an antibiotic with a hydrophilic core and a lipid tail that inserts into the cell membrane of Gram-positive bacteria.\n\n(i) Suggest the type of molecule in the hydrophilic core. (1)\n(ii) Explain how daptomycin could cause cytosol to leak from bacteria. (2)\n(iii) Suggest why it may not work against Gram-negative bacteria. (1)",
      "hints": [
-      "Peptide.",
-      "Outer membrane."
+      "The middle of the phospholipid bilayer is hydrophobic. Small non-polar molecules pass straight through; ions and polar ones need a protein.",
+      "Key ideas to use: peptide; outer membrane."
      ],
      "solution": "(i) Peptide / amino acids [B1]\n(ii) Lipid tail inserts into the phospholipid bilayer [B1]\nForms pores / disrupts the membrane, so ions and cytosol leak out [B1]\n(iii) Outer membrane of Gram-negative bacteria prevents it reaching the cell membrane [B1]",
      "year": "June 2022",
@@ -1418,8 +1453,8 @@
      "marks": 4,
      "prompt": "Compare bactericidal and bacteriostatic antibiotics, with an example of each. (4)",
      "hints": [
-      "Kill vs stop.",
-      "Penicillin, tetracycline."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: kill vs stop; penicillin, tetracycline."
      ],
      "solution": "Bactericidal antibiotics kill bacteria [B1]\ne.g. penicillin — weakens cell walls so bacteria lyse [B1]\nBacteriostatic antibiotics stop bacteria reproducing; immune system then removes them [B1]\ne.g. tetracycline — inhibits protein synthesis at ribosomes [B1]",
      "year": "June 2022",
@@ -1431,8 +1466,8 @@
      "marks": 4,
      "prompt": "Explain why new antibiotics are needed and why few have been developed recently. (4)",
      "hints": [
-      "Resistance.",
-      "Cost and profit."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: resistance; cost and profit."
      ],
      "solution": "Bacteria have evolved resistance to many existing antibiotics [B1]\nMultidrug-resistant infections are increasingly hard to treat [B1]\nDeveloping antibiotics is expensive and takes many years [B1]\nLow profits — short courses / new antibiotics held in reserve [B1]",
      "year": "June 2022",
@@ -1457,8 +1492,8 @@
      "marks": 2,
      "prompt": "Explain what is meant by the minimum inhibitory concentration (MIC) of an antibiotic. (2)",
      "hints": [
-      "Lowest concentration.",
-      "No visible growth."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lowest concentration; no visible growth."
      ],
      "solution": "The lowest concentration of the antibiotic [B1]\nThat prevents visible growth of the bacteria [B1]",
      "year": "June 2022",
@@ -1470,8 +1505,8 @@
      "marks": 2,
      "prompt": "Explain why low doses of antibiotics increase the risk of resistance developing. (2)",
      "hints": [
-      "Partly resistant survive.",
-      "Selection."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: partly resistant survive; selection."
      ],
      "solution": "Low doses kill the most susceptible bacteria but not partly resistant ones [B1]\nPartly resistant bacteria survive and reproduce, selecting for resistance [B1]",
      "year": "June 2022",
@@ -1483,8 +1518,8 @@
      "marks": 5,
      "prompt": "Explain how vaccination provides long-term protection against a virus. (5)",
      "hints": [
-      "Memory cells.",
-      "Secondary response."
+      "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+      "Key ideas to use: memory cells; secondary response."
      ],
      "solution": "Vaccine contains antigens from the virus [B1]\nSpecific B cells / T cells are activated and clone [B1]\nPlasma cells make antibodies [B1]\nMemory cells remain [B1]\nOn infection, rapid secondary response destroys virus before symptoms [B1]",
      "year": "June 2022",
@@ -1496,8 +1531,8 @@
      "marks": 5,
      "prompt": "Explain herd immunity and why a high vaccination rate is needed. (5)",
      "hints": [
-      "Transmission.",
-      "Vulnerable people."
+      "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+      "Key ideas to use: transmission; vulnerable people."
      ],
      "solution": "Enough people immune that the pathogen can't spread easily [B1]\nInfected people are unlikely to meet susceptible people [B1]\nProtects those who can't be vaccinated (infants, immunocompromised) [B1]\nRequired percentage depends on how infectious the disease is [B1]\ne.g. about 95 % for measles [B1]",
      "year": "June 2022",
@@ -1509,8 +1544,8 @@
      "marks": 5,
      "prompt": "Explain why a new influenza vaccine is needed each year. (5)",
      "hints": [
-      "Mutation.",
-      "Antigen shape."
+      "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+      "Key ideas to use: mutation; antigen shape."
      ],
      "solution": "Influenza virus mutates frequently [B1]\nChanging the shape of its surface antigens (antigenic drift) [B1]\nMemory cells / antibodies are no longer complementary [B1]\nSo no secondary response [B1]\nVaccine updated to match predicted strains [B1]",
      "year": "June 2022",
@@ -1522,8 +1557,8 @@
      "marks": 4,
      "prompt": "Describe the structure of an antibody and relate it to its function. (4)",
      "hints": [
-      "Variable region.",
-      "Hinge."
+      "Phagocytes engulf any pathogen. Lymphocytes are specific: each responds to one antigen, then divides to make clones, antibodies and memory cells.",
+      "Key ideas to use: variable region; hinge."
      ],
      "solution": "Four polypeptide chains — two heavy, two light, held by disulfide bonds [B1]\nVariable regions form antigen-binding sites complementary to one antigen [B1]\nConstant region binds phagocyte receptors [B1]\nHinge region gives flexibility to bind two antigens — agglutination [B1]",
      "year": "June 2022",
@@ -1535,8 +1570,8 @@
      "marks": 4,
      "prompt": "Compare active and passive immunity, with an example of each. (4)",
      "hints": [
-      "Own antibodies.",
-      "Duration."
+      "A vaccine contains a dead or weakened pathogen, which triggers white blood cells to make antibodies. Memory cells then respond faster next time.",
+      "Key ideas to use: own antibodies; duration."
      ],
      "solution": "Active: own immune system makes antibodies; memory cells formed [B1]\ne.g. vaccination / infection [B1]\nPassive: antibodies given; no memory cells, short-lived but immediate [B1]\ne.g. antibodies across placenta / in breast milk / antivenom [B1]",
      "year": "June 2022",
@@ -1548,13 +1583,30 @@
      "marks": 4,
      "prompt": "Describe the roles of helper T cells and cytotoxic T cells. (4)",
      "hints": [
-      "Cytokines.",
-      "Infected cells."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: cytokines; infected cells."
      ],
      "solution": "Helper T cells bind antigen presented by APCs [B1]\nRelease cytokines activating B cells and cytotoxic T cells [B1]\nCytotoxic T cells bind infected cells presenting antigen [B1]\nRelease perforin, killing the infected cell [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q5(b)",
      "subtopic": "T cells"
+    },
+    {
+     "id": "bio-ocrb-vis-growth",
+     "marks": 8,
+     "prompt": "The graph shows the growth of a population of bacteria in a closed culture. The population is plotted as log₁₀(number of cells per cm³).\n(a) Name the phases labelled P, Q and R. (3)\n(b) Explain why a logarithmic scale is used. (1)\n(c) Calculate the mean generation time, in minutes, during phase Q. (log₁₀ 2 = 0.301) (3)\n(d) Give one reason why the population stops increasing in phase R. (1)",
+     "hints": [
+      "Read the start and end of the straight, sloping section.",
+      "Number of generations = change in log₁₀(cells) ÷ log₁₀ 2."
+     ],
+     "solution": "(a) P: lag phase [B1]\nQ: log (exponential) phase [B1]\nR: stationary phase [B1]\n(b) The numbers cover a very large range [B1]\n(c) Change in log₁₀ = 8 − 2 = 6 in 8 hours [M1]\nNumber of generations = 6 ÷ 0.301 = 19.9 [M1]\nGeneration time = 480 ÷ 19.9 = 24 minutes [A1]\n(d) Nutrients (or oxygen) are running out, or toxic waste products are building up, so cell death balances cell division [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Bacterial growth curves",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"81.4\" y1=\"16\" x2=\"81.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"104.9\" y1=\"16\" x2=\"104.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"104.9\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"128.3\" y1=\"16\" x2=\"128.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"151.7\" y1=\"16\" x2=\"151.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"151.7\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"175.1\" y1=\"16\" x2=\"175.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"198.6\" y1=\"16\" x2=\"198.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"198.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6</text><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"245.4\" y1=\"16\" x2=\"245.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"245.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8</text><line x1=\"268.9\" y1=\"16\" x2=\"268.9\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"292.3\" y1=\"16\" x2=\"292.3\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"292.3\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"315.7\" y1=\"16\" x2=\"315.7\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"339.1\" y1=\"16\" x2=\"339.1\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"339.1\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">12</text><line x1=\"362.6\" y1=\"16\" x2=\"362.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">14</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"230.7\" x2=\"386\" y2=\"230.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"219.4\" x2=\"386\" y2=\"219.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"223.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">1</text><line x1=\"58\" y1=\"208.1\" x2=\"386\" y2=\"208.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"196.8\" x2=\"386\" y2=\"196.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"200.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2</text><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"174.2\" x2=\"386\" y2=\"174.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"178.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">3</text><line x1=\"58\" y1=\"162.9\" x2=\"386\" y2=\"162.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"151.6\" x2=\"386\" y2=\"151.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"155.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4</text><line x1=\"58\" y1=\"140.3\" x2=\"386\" y2=\"140.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5</text><line x1=\"58\" y1=\"117.7\" x2=\"386\" y2=\"117.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"106.4\" x2=\"386\" y2=\"106.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"110.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">6</text><line x1=\"58\" y1=\"95.1\" x2=\"386\" y2=\"95.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"83.8\" x2=\"386\" y2=\"83.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"87.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">7</text><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"61.2\" x2=\"386\" y2=\"61.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"65.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">8</text><line x1=\"58\" y1=\"49.9\" x2=\"386\" y2=\"49.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"38.6\" x2=\"386\" y2=\"38.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"42.6\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">9</text><line x1=\"58\" y1=\"27.3\" x2=\"386\" y2=\"27.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,196.8 104.9,196.8 292.3,61.2 386,61.2\" /><text x=\"81.4\" y=\"183.2\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"191.5\" y=\"117.7\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">Q</text><text x=\"339.1\" y=\"52.2\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">R</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / hours</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">log₁₀(cells per cm³)</text></svg>",
+      "alt": "Growth curve: level at 2 until 2 h, rising in a straight line to 8 at 10 h, then level."
+     }
     }
    ]
   },
@@ -1645,8 +1697,8 @@
      "marks": 2,
      "prompt": "Give two reasons, other than regenerating ATP and glycogen, why extra oxygen is needed after exercise. (2)",
      "hints": [
-      "Lactate.",
-      "Myoglobin."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lactate; myoglobin."
      ],
      "solution": "To oxidise lactate back to pyruvate / glucose in the liver [B1]\nTo re-oxygenate myoglobin and haemoglobin / support raised metabolic rate and body temperature [B1]",
      "year": "June 2019",
@@ -1658,8 +1710,8 @@
      "marks": 2,
      "prompt": "Explain why lactate is produced during intense exercise. (2)",
      "hints": [
-      "Not enough oxygen.",
-      "NAD regeneration."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: not enough oxygen; NAD regeneration."
      ],
      "solution": "Oxygen demand exceeds supply, so oxidative phosphorylation can't keep up [B1]\nPyruvate is reduced to lactate, regenerating NAD so glycolysis can continue [B1]",
      "year": "June 2019",
@@ -1684,8 +1736,8 @@
      "marks": 3,
      "prompt": "Explain how radioactive tracers can be used to study metabolic pathways. (3)",
      "hints": [
-      "Labelled atoms.",
-      "Follow over time."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: labelled atoms; follow over time."
      ],
      "solution": "A substrate is labelled with a radioactive isotope (e.g. ¹⁴C) [B1]\nSamples taken at intervals and compounds separated (chromatography) [B1]\nOrder in which compounds become radioactive shows the sequence of reactions [B1]",
      "year": "June 2019",
@@ -1697,8 +1749,8 @@
      "marks": 3,
      "prompt": "Explain why Calvin used a thin, flat vessel (\"lollipop\") for algae. (3)",
      "hints": [
-      "Light.",
-      "Even exposure."
+      "Light energy is used to make glucose from carbon dioxide and water. In more detail, the light-dependent stage makes ATP and reduced NADP, and the Calvin cycle uses them.",
+      "Key ideas to use: light; even exposure."
      ],
      "solution": "Large surface area to volume ratio [B1]\nAll algae receive similar light [B1]\nQuick sampling through a tap at the bottom [B1]",
      "year": "June 2019",
@@ -1723,8 +1775,8 @@
      "marks": 4,
      "prompt": "Describe the three stages of the Calvin cycle. (4)",
      "hints": [
-      "Fixation, reduction, regeneration.",
-      "Molecules."
+      "Light energy is used to make glucose from carbon dioxide and water. In more detail, the light-dependent stage makes ATP and reduced NADP, and the Calvin cycle uses them.",
+      "Key ideas to use: fixation, reduction, regeneration; molecules."
      ],
      "solution": "Carbon fixation: CO₂ + RuBP → 2 GP, catalysed by RuBisCO [B1]\nReduction: GP reduced to TP using reduced NADP and ATP [B1]\nRegeneration: most TP converted back to RuBP using ATP [B1]\nRemaining TP used to make glucose, amino acids, lipids [B1]",
      "year": "June 2019",
@@ -1736,8 +1788,8 @@
      "marks": 4,
      "prompt": "Explain why RuBisCO is described as inefficient, and how this affects photosynthesis at high temperatures. (4)",
      "hints": [
-      "Oxygen binding.",
-      "Photorespiration."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: oxygen binding; photorespiration."
      ],
      "solution": "RuBisCO works slowly [B1]\nIt can also bind oxygen instead of CO₂ [B1]\nPhotorespiration wastes energy and releases CO₂ [B1]\nIncreases at high temperature / low CO₂, reducing net photosynthesis [B1]",
      "year": "June 2019",
@@ -1762,8 +1814,8 @@
      "marks": 2,
      "prompt": "Explain how scientific theories change over time. (2)",
      "hints": [
-      "New evidence.",
-      "Peer review."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: new evidence; peer review."
      ],
      "solution": "New evidence from better techniques / experiments may not fit an existing theory [B1]\nTheory is modified or replaced after peer review and repeated experiments [B1]",
      "year": "June 2019",
@@ -1775,8 +1827,8 @@
      "marks": 2,
      "prompt": "Predict what happens to the concentration of RuBP if the CO₂ supply to an illuminated plant is suddenly cut off. (2)",
      "hints": [
-      "Not used.",
-      "Still regenerated."
+      "Put the steps in order and aim for 2 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: not used; still regenerated."
      ],
      "solution": "RuBP rises [B1]\nNot used to fix CO₂, but still regenerated from TP [B1]",
      "year": "June 2019",
@@ -1801,8 +1853,8 @@
      "marks": 3,
      "prompt": "Explain why net photosynthesis is negative in the dark. (3)",
      "hints": [
-      "Respiration only.",
-      "CO₂ release."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: respiration only; CO₂ release."
      ],
      "solution": "No light, so no photosynthesis [B1]\nRespiration continues [B1]\nSo CO₂ is released (net uptake negative) [B1]",
      "year": "June 2019",
@@ -1827,8 +1879,8 @@
      "marks": 4,
      "prompt": "(i) Explain why oxygen is needed for germination. (2)\n(ii) Suggest how germinating seeds take up oxygen from the soil. (1)\n(iii) Suggest why seedlings take in less oxygen from the soil once leaves appear. (1)",
      "hints": [
-      "Aerobic respiration.",
-      "Photosynthesis."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: aerobic respiration; photosynthesis."
      ],
      "solution": "(i) For aerobic respiration [B1]\nTo produce ATP for growth / cell division / enzyme synthesis [B1]\n(ii) Diffusion through the seed coat / root surface from air spaces in the soil [B1]\n(iii) Leaves photosynthesise, producing oxygen [B1]",
      "year": "June 2022",
@@ -1840,8 +1892,8 @@
      "marks": 4,
      "prompt": "Explain why germinating seeds release heat and lose dry mass at first. (4)",
      "hints": [
-      "Respiration.",
-      "No photosynthesis yet."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: respiration; no photosynthesis yet."
      ],
      "solution": "Stored food (starch / lipids) is respired [B1]\nSome energy released as heat [B1]\nCO₂ is lost, so dry mass decreases [B1]\nNo photosynthesis until leaves form, so no new organic matter [B1]",
      "year": "June 2022",
@@ -1879,8 +1931,8 @@
      "marks": 4,
      "prompt": "Compare aerobic and anaerobic respiration in muscle cells. (4)",
      "hints": [
-      "ATP yield.",
-      "Products."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: ATP yield; products."
      ],
      "solution": "Aerobic uses oxygen; anaerobic does not [B1]\nAerobic produces about 30–32 ATP per glucose; anaerobic only 2 [B1]\nAerobic products are CO₂ and water; anaerobic product is lactate [B1]\nAnaerobic occurs only in the cytoplasm; aerobic also in mitochondria [B1]",
      "year": "June 2022",
@@ -1892,8 +1944,8 @@
      "marks": 4,
      "prompt": "Explain why breathing rate stays high after intense exercise has stopped. (4)",
      "hints": [
-      "Lactate removal.",
-      "Liver."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: lactate removal; liver."
      ],
      "solution": "Extra oxygen is needed to repay the oxygen debt [B1]\nLactate is converted back to pyruvate [B1]\nPyruvate is oxidised aerobically or converted to glucose in the liver [B1]\nOxygen also needed to restore myoglobin oxygen and ATP / creatine phosphate stores [B1]",
      "year": "June 2022",
@@ -1912,6 +1964,37 @@
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q1(b)",
      "subtopic": "Sodium bicarbonate and performance"
+    },
+    {
+     "id": "bio-ocrb-vis-respiro",
+     "marks": 7,
+     "prompt": "A respirometer containing 8.0 g of germinating mung beans and potassium hydroxide solution was kept at 20 °C. The table shows how far the coloured liquid moved along a capillary tube with an internal diameter of 1.0 mm.\n(a) Explain why the liquid moves towards the organisms. (3)\n(b) Calculate the mean rate of oxygen uptake in mm³ g⁻¹ min⁻¹. (3)\n(c) Describe a suitable control for this investigation. (1)",
+     "hints": [
+      "Think about which gas is taken in, which is given out and what happens to it.",
+      "Volume = πr² × distance. Use the radius, then divide by the time and by the mass."
+     ],
+     "solution": "(a) The organisms use oxygen in aerobic respiration [B1]\nThe carbon dioxide released is absorbed by the potassium hydroxide [B1]\nThe volume of gas and the pressure in the tube decrease, so the liquid is pushed towards the organisms [B1]\n(b) Volume = π × 0.5² × 35 = 27.5 mm³ in 10 minutes [M1]\n÷ 10 = 2.75 mm³ min⁻¹ [M1]\n÷ 8.0 = 0.344 mm³ g⁻¹ min⁻¹ [A1]\n(c) The same apparatus with an equal volume of glass beads (or boiled, cooled seeds) in place of the organisms [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Respirometers",
+     "table": "Time / min | Distance moved by liquid / mm\n0 | 0\n2 | 7\n4 | 14\n6 | 21\n8 | 28\n10 | 35"
+    },
+    {
+     "id": "bio-ocrb-vis-light",
+     "marks": 7,
+     "prompt": "The graph shows the effect of light intensity on the rate of photosynthesis of a plant at two carbon dioxide concentrations. The temperature was 25 °C throughout.\n(a) State the factor limiting the rate at point X. Give a reason. (2)\n(b) Calculate the percentage increase in the maximum rate when the carbon dioxide concentration was raised from 0.04% to 0.40%. (2)\n(c) Explain, in terms of the light-independent reaction, why the rate is higher at 0.40% carbon dioxide. (3)",
+     "hints": [
+      "If raising a factor raises the rate, that factor was limiting.",
+      "Carbon dioxide combines with RuBP. Follow what happens next."
+     ],
+     "solution": "(a) Light intensity [B1]\nThe rate is increasing as light intensity increases, and both curves are the same here [B1]\n(b) (45 − 20) ÷ 20 × 100 [M1]\n= 125% (allow ±5) [A1]\n(c) More carbon dioxide combines with RuBP, catalysed by rubisco [B1]\nMore glycerate 3-phosphate (GP) is formed and reduced to triose phosphate [B1]\nSo more triose phosphate is available to make glucose and other organic molecules, and to regenerate RuBP [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Limiting factors in photosynthesis",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"74.4\" y1=\"16\" x2=\"74.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"107.2\" y1=\"16\" x2=\"107.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"140\" y1=\"16\" x2=\"140\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"140\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"172.8\" y1=\"16\" x2=\"172.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"205.6\" y1=\"16\" x2=\"205.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"222\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10</text><line x1=\"238.4\" y1=\"16\" x2=\"238.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"271.2\" y1=\"16\" x2=\"271.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"304\" y1=\"16\" x2=\"304\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"304\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">15</text><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"336.8\" y1=\"16\" x2=\"336.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"369.6\" y1=\"16\" x2=\"369.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"224.6\" x2=\"386\" y2=\"224.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"207.2\" x2=\"386\" y2=\"207.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"211.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">10</text><line x1=\"58\" y1=\"189.8\" x2=\"386\" y2=\"189.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"172.5\" x2=\"386\" y2=\"172.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"176.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"155.1\" x2=\"386\" y2=\"155.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"137.7\" x2=\"386\" y2=\"137.7\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"141.7\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">30</text><line x1=\"58\" y1=\"120.3\" x2=\"386\" y2=\"120.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"102.9\" x2=\"386\" y2=\"102.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"106.9\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"85.5\" x2=\"386\" y2=\"85.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"68.2\" x2=\"386\" y2=\"68.2\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"72.2\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">50</text><line x1=\"58\" y1=\"50.8\" x2=\"386\" y2=\"50.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"33.4\" x2=\"386\" y2=\"33.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"37.4\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" /><polyline points=\"58,242 63.5,233.3 68.9,224.7 74.4,216.2 79.9,207.8 85.3,199.6 90.8,191.7 96.3,184 101.7,176.7 107.2,169.7 112.7,163 118.1,156.7 123.6,150.8 129.1,145.3 134.5,140.1 140,135.3 145.5,130.8 150.9,126.6 156.4,122.8 161.9,119.3 167.3,116.1 172.8,113.2 178.3,110.5 183.7,108.1 189.2,105.9 194.7,103.9 200.1,102 205.6,100.4 211.1,98.9 216.5,97.5 222,96.3 227.5,95.2 232.9,94.2 238.4,93.3 243.9,92.5 249.3,91.8 254.8,91.2 260.3,90.6 265.7,90.1 271.2,89.6 276.7,89.2 282.1,88.8 287.6,88.5 293.1,88.1 298.5,87.9 304,87.6 309.5,87.4 314.9,87.2 320.4,87 325.9,86.9 331.3,86.7 336.8,86.6 342.3,86.5 347.7,86.4 353.2,86.3 358.7,86.2 364.1,86.2 369.6,86.1 375.1,86 380.5,86 386,85.9\" /><text x=\"377.8\" y=\"103.3\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.40% CO₂</text><polyline points=\"58,242 63.5,233.4 68.9,225 74.4,217.1 79.9,209.9 85.3,203.4 90.8,197.8 96.3,193.1 101.7,189 107.2,185.7 112.7,183 118.1,180.8 123.6,179.1 129.1,177.7 134.5,176.5 140,175.7 145.5,175 150.9,174.4 156.4,174 161.9,173.7 167.3,173.4 172.8,173.2 178.3,173 183.7,172.9 189.2,172.8 194.7,172.7 200.1,172.7 205.6,172.6 211.1,172.6 216.5,172.6 222,172.5 227.5,172.5 232.9,172.5 238.4,172.5 243.9,172.5 249.3,172.5 254.8,172.5 260.3,172.5 265.7,172.5 271.2,172.5 276.7,172.5 282.1,172.5 287.6,172.5 293.1,172.5 298.5,172.5 304,172.5 309.5,172.5 314.9,172.5 320.4,172.5 325.9,172.5 331.3,172.5 336.8,172.5 342.3,172.5 347.7,172.5 353.2,172.5 358.7,172.5 364.1,172.5 369.6,172.5 375.1,172.5 380.5,172.5 386,172.5\" stroke-dasharray=\"5 4\"/><text x=\"377.8\" y=\"189.8\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.04% CO₂</text><line x1=\"70.4\" y1=\"212.2\" x2=\"78.4\" y2=\"220.2\" /><line x1=\"70.4\" y1=\"220.2\" x2=\"78.4\" y2=\"212.2\" /><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Light intensity / arbitrary units</text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Rate / arbitrary units</text><text x=\"84.4\" y=\"230.16187693163874\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">X</text></svg>",
+      "alt": "Two curves that start together. At 0.04% carbon dioxide the rate levels off at 20; at 0.40% it levels off at 45. X is near the start."
+     }
     }
    ]
   },
@@ -1937,8 +2020,8 @@
      "marks": 1,
      "prompt": "Name the hormone that triggers ovulation. (1)",
      "hints": [
-      "Surge mid-cycle.",
-      "L..."
+      "Put the hormones in order: FSH matures the egg, oestrogen builds the lining, LH triggers egg release, and progesterone keeps the lining in place.",
+      "Key ideas to use: surge mid-cycle; L."
      ],
      "solution": "Luteinising hormone (LH) [B1]",
      "year": "June 2019",
@@ -1989,8 +2072,8 @@
      "marks": 5,
      "prompt": "Describe spermatogenesis. (5)",
      "hints": [
-      "Seminiferous tubules.",
-      "Mitosis then meiosis."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: seminiferous tubules; mitosis then meiosis."
      ],
      "solution": "Takes place in the seminiferous tubules of the testes [B1]\nSpermatogonia (diploid) divide by mitosis [B1]\nSome grow into primary spermatocytes, which undergo meiosis I to form secondary spermatocytes [B1]\nMeiosis II produces haploid spermatids [B1]\nSpermatids differentiate into spermatozoa, nourished by Sertoli cells [B1]",
      "year": "June 2019",
@@ -2015,8 +2098,8 @@
      "marks": 6,
      "prompt": "Explain how the placenta is adapted for exchange between mother and fetus, and why some harmful substances can cross it. (6)",
      "hints": [
-      "Villi.",
-      "Small molecules."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: villi; small molecules."
      ],
      "solution": "Chorionic villi give a large surface area [B1]\nThin barrier between maternal and fetal blood — short diffusion distance [B1]\nCountercurrent-like flow / maternal blood in spaces maintains concentration gradients [B1]\nOxygen, glucose, amino acids, antibodies cross to the fetus; CO₂ and urea cross back [B1]\nSmall or lipid-soluble substances (alcohol, nicotine, drugs) diffuse across [B1]\nSome viruses (e.g. rubella) can cross [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -2028,8 +2111,8 @@
      "marks": 6,
      "prompt": "Explain how smoking during pregnancy can affect the fetus. (6)",
      "hints": [
-      "Carbon monoxide.",
-      "Nicotine."
+      "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+      "Key ideas to use: carbon monoxide; nicotine."
      ],
      "solution": "Carbon monoxide binds to haemoglobin, reducing oxygen carried [B1]\nLess oxygen reaches the fetus [B1]\nNicotine constricts blood vessels, reducing placental blood flow [B1]\nLess glucose and nutrients reach the fetus [B1]\nLow birth mass / premature birth [B1]\nIncreased risk of miscarriage / stillbirth [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -2041,8 +2124,8 @@
      "marks": 4,
      "prompt": "(i) Give one adaptation of maize flowers for wind pollination. (1)\n(ii) Describe the events after a pollen grain lands on the stigma that lead to formation of the embryo and endosperm. (3)",
      "hints": [
-      "Feathery stigmas.",
-      "Double fertilisation."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: feathery stigmas; double fertilisation."
      ],
      "solution": "(i) Large feathery stigmas / anthers hang outside / lots of light pollen [B1]\n(ii) Pollen tube grows down the style, controlled by the tube nucleus [B1]\nEnters the ovule through the micropyle [B1]\nOne male nucleus fuses with the egg (zygote → embryo); the other fuses with the polar nuclei (triploid endosperm) [B1]",
      "year": "June 2019",
@@ -2054,8 +2137,8 @@
      "marks": 4,
      "prompt": "Compare the features of wind-pollinated and insect-pollinated flowers. (4)",
      "hints": [
-      "Petals and scent.",
-      "Pollen."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: petals and scent; pollen."
      ],
      "solution": "Insect-pollinated: large, brightly coloured petals, scent, nectar [B1]\nInsect-pollinated: sticky / spiky pollen, stigmas inside the flower [B1]\nWind-pollinated: small / no petals, no scent or nectar [B1]\nWind-pollinated: lots of light, smooth pollen; feathery stigmas and anthers outside the flower [B1]",
      "year": "June 2019",
@@ -2067,8 +2150,8 @@
      "marks": 4,
      "prompt": "Describe what happens to the ovule and ovary after fertilisation in flowering plants. (4)",
      "hints": [
-      "Seed and fruit.",
-      "Integuments."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: seed and fruit; integuments."
      ],
      "solution": "Zygote develops into the embryo [B1]\nEndosperm forms the food store [B1]\nInteguments become the seed coat (testa); ovule becomes the seed [B1]\nOvary becomes the fruit [B1]",
      "year": "June 2019",
@@ -2093,8 +2176,8 @@
      "marks": 3,
      "prompt": "Explain why FSH levels rise at the menopause. (3)",
      "hints": [
-      "Negative feedback.",
-      "Follicles run out."
+      "Put the hormones in order: FSH matures the egg, oestrogen builds the lining, LH triggers egg release, and progesterone keeps the lining in place.",
+      "Key ideas to use: negative feedback; follicles run out."
      ],
      "solution": "Ovaries run out of follicles [B1]\nLess oestrogen and inhibin produced [B1]\nLess negative feedback on the pituitary, so more FSH is released [B1]",
      "year": "June 2022",
@@ -2119,8 +2202,8 @@
      "marks": 5,
      "prompt": "(i) Explain how benign prostatic hyperplasia (BPH) prevents the bladder emptying completely. (2)\n(ii) Give one other change to the male reproductive system with ageing. (1)\n(iii) Suggest why there is no national screening programme for prostate cancer in the UK. (2)",
      "hints": [
-      "Prostate surrounds urethra.",
-      "PSA test reliability."
+      "Cancer starts when changes in a cell lead to uncontrolled division. Malignant tumours can spread to other tissues in the blood; benign ones stay put.",
+      "Key ideas to use: prostate surrounds urethra; PSA test reliability."
      ],
      "solution": "(i) Prostate enlarges and presses on the urethra [B1]\nNarrowing it, so urine flow is reduced [B1]\n(ii) Lower testosterone / lower sperm count / erectile dysfunction [B1]\n(iii) The PSA test is unreliable — false positives and false negatives [B1]\nMay lead to unnecessary treatment of slow-growing cancers with side effects [B1]",
      "year": "June 2022",
@@ -2145,8 +2228,8 @@
      "marks": 5,
      "prompt": "Describe the roles of testosterone in males. (5)",
      "hints": [
-      "Puberty.",
-      "Sperm production."
+      "Put the steps in order and aim for 5 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: puberty; sperm production."
      ],
      "solution": "Development of male sex organs before birth [B1]\nSecondary sexual characteristics at puberty [B1]\ne.g. deepening voice, facial hair, muscle growth [B1]\nStimulates sperm production [B1]\nMade by interstitial (Leydig) cells under LH control [B1]",
      "year": "June 2022",
@@ -2216,8 +2299,8 @@
      "marks": 6,
      "prompt": "Explain why the death rate falls in Stage 2 of the demographic transition, and the consequences for population structure. (6)",
      "hints": [
-      "Medicine, sanitation, food.",
-      "Population pyramid."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: medicine, sanitation, food; population pyramid."
      ],
      "solution": "Improved sanitation and clean water reduce infectious disease [B1]\nBetter food supply / nutrition [B1]\nVaccines and medicines reduce deaths, especially of children [B1]\nBirth rate remains high, so population grows rapidly [B1]\nPopulation pyramid has a wide base — many young people [B1]\nLater, ageing population gives a narrower base and wider top [B1]",
      "year": "June 2022",
@@ -2229,8 +2312,8 @@
      "marks": 6,
      "prompt": "A country has a birth rate of 32 per 1000 and a death rate of 12 per 1000 per year, and a population of 15 million.\n\n(i) Calculate the natural increase per year. (2)\n(ii) Estimate the population after 1 year. (2)\n(iii) Give two factors, other than birth and death rates, that affect population size. (2)",
      "hints": [
-      "Difference × population.",
-      "Migration."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: difference × population; migration."
      ],
      "solution": "(i) 20 per 1000 = 2 % [M1]\n0.02 × 15 million = 300 000 per year [A1]\n(ii) 15 000 000 + 300 000 [M1]\n= 15.3 million [A1]\n(iii) Immigration [B1]\nEmigration [B1]",
      "year": "June 2022",
@@ -2255,8 +2338,8 @@
      "marks": 6,
      "prompt": "Evaluate the use of fertilisers and pesticides to increase crop yields. (6)",
      "hints": [
-      "Yields vs environment.",
-      "Resistance."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: yields vs environment; resistance."
      ],
      "solution": "Fertilisers supply nitrates / phosphates, increasing growth and yield [B1]\nPesticides reduce crop losses to pests [B1]\nFertiliser run-off causes eutrophication [B1]\nPesticides may kill non-target species / bioaccumulate in food chains [B1]\nPests evolve resistance [B1]\nCost to farmers; integrated pest management / precision farming reduce harm [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -2268,8 +2351,8 @@
      "marks": 6,
      "prompt": "Discuss the advantages and disadvantages of growing genetically modified crops to improve food security. (6)",
      "hints": [
-      "Yield, resistance, nutrition.",
-      "Concerns."
+      "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+      "Key ideas to use: yield, resistance, nutrition; concerns."
      ],
      "solution": "Higher yields — pest resistance / herbicide tolerance [B1]\nDrought / salt tolerance allows farming on poor land [B1]\nImproved nutrition, e.g. Golden Rice with vitamin A [B1]\nConcerns: transfer of genes to wild plants (superweeds) [B1]\nReduced biodiversity / effects on non-target insects [B1]\nCost of seeds and patents for poor farmers; public concerns [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -2281,8 +2364,8 @@
      "marks": 5,
      "prompt": "Divers placed a tape-measure grid over a 100 m² area of coral reef and randomly selected five 1 m² areas to survey.\n\n(i) Comment on the suitability of this random sampling method. (3)\n(ii) 12 colonies of one coral species were found in the five quadrats. Estimate its population density. (2)",
      "hints": [
-      "Bias, sample size.",
-      "Per m²."
+      "Good sampling is random, large enough, and repeated. For population size, scale the sample up to the whole area, or use the marked fraction in the second catch.",
+      "Key ideas to use: bias, sample size; per m²."
      ],
      "solution": "(i) Random selection avoids bias [B1]\nOnly five samples (5 % of the area) — may not be representative [B1]\nSpecies may be clumped; more quadrats needed / check with a running mean [B1]\n(ii) 12 ÷ 5 m² [M1]\n= 2.4 colonies per m² (240 in 100 m²) [A1]",
      "year": "June 2022",
@@ -2294,8 +2377,8 @@
      "marks": 5,
      "prompt": "Describe how you would estimate the population of a mobile animal species in a woodland. (5)",
      "hints": [
-      "Mark-release-recapture.",
-      "Assumptions."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: mark-release-recapture; assumptions."
      ],
      "solution": "Capture a sample using traps, mark them harmlessly and release [B1]\nLeave time for marked animals to mix with the population [B1]\nCapture a second sample and count marked animals [B1]\nPopulation = (first sample × second sample) ÷ number marked in second [B1]\nAssumes no migration, births or deaths; marks don't affect survival [B1]",
      "year": "June 2022",
@@ -2320,8 +2403,8 @@
      "marks": 4,
      "prompt": "Percentage cover of seven species on a reef: 30, 25, 15, 10, 10, 5, 5.\n\n(i) Calculate Simpson's index of diversity, D = 1 − Σ(n/N)². (2)\n(ii) Freshwater run-off from a river reduces the salinity of the water over a nearby reef. Suggest the likely effect on diversity, and why. (2)",
      "hints": [
-      "N = 100.",
-      "Coral stress."
+      "Species richness counts how many species there are. A diversity index also takes account of how many individuals of each there are.",
+      "Key ideas to use: N = 100; coral stress."
      ],
      "solution": "(i) Σ(n/N)² = 0.09 + 0.0625 + 0.0225 + 0.01 + 0.01 + 0.0025 + 0.0025 = 0.20 [M1]\nD = 0.80 [A1]\n(ii) Diversity would fall [B1]\nCorals can't tolerate low salinity / sediment blocks light, so sensitive species die [B1]",
      "year": "June 2022",
@@ -2333,8 +2416,8 @@
      "marks": 4,
      "prompt": "Explain how rising sea temperatures and ocean acidification threaten coral reef biodiversity. (4)",
      "hints": [
-      "Bleaching.",
-      "Calcium carbonate."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: bleaching; calcium carbonate."
      ],
      "solution": "Higher temperatures cause corals to expel symbiotic algae (bleaching) [B1]\nCorals lose their food source and may die [B1]\nCO₂ dissolves in seawater, lowering pH [B1]\nCalcium carbonate skeletons dissolve / grow more slowly, so reef habitats are lost [B1]",
      "year": "June 2022",
@@ -2346,13 +2429,41 @@
      "marks": 4,
      "prompt": "Explain why coral reefs have very high biodiversity. (4)",
      "hints": [
-      "Habitats.",
-      "Productivity."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: habitats; productivity."
      ],
      "solution": "Complex 3D structure provides many habitats / niches [B1]\nWarm, sunny, shallow water — high productivity [B1]\nSymbiotic algae provide energy at the base of the food web [B1]\nMany food sources support many species [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 1 Q36(b)",
      "subtopic": "Biodiversity"
+    },
+    {
+     "id": "bio-ocrb-vis-diversity",
+     "marks": 7,
+     "prompt": "The table shows the number of individuals of four species recorded in two sites of the same area.\n(a) Calculate the index of diversity for site 1 and for site 2, using D = 1 − Σ(n ÷ N)². (4)\n(b) The two sites have the same species richness. Explain why their indices of diversity differ. (2)\n(c) Suggest one way to make sure the samples are representative of each site. (1)",
+     "hints": [
+      "N is the total number of individuals in one site and n is the number of one species.",
+      "An index of diversity takes account of evenness as well as the number of species."
+     ],
+     "solution": "(a) Site 1: N = 50 and Σ(n ÷ N)² = 0.258 [M1]\nIndex = 0.74 [A1]\nSite 2: N = 50 and Σ(n ÷ N)² = 0.655 [M1]\nIndex = 0.34 [A1]\n(b) In site 1 the individuals are spread fairly evenly between the species [B1]\nSite 2 is dominated by one species, so its diversity is lower [B1]\n(c) Place samples at random using random-number coordinates, or take a large number of samples [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Index of diversity",
+     "table": "Species | Site 1 | Site 2\nMayfly nymph | 14 | 40\nFreshwater shrimp | 9 | 3\nCaddis larva | 12 | 5\nWater louse | 15 | 2"
+    },
+    {
+     "id": "bio-ocrb-vis-energy",
+     "marks": 7,
+     "prompt": "The table shows the energy flow through the producers in a heathland ecosystem.\n(a) Calculate the net primary production (NPP) of the producers. (1)\n(b) Calculate the percentage of NPP that is transferred to the biomass of primary consumers. (2)\n(c) Give two reasons why most of the energy in the producers' biomass does not become biomass in primary consumers. (2)\n(d) Explain why the producers do not use all of the light energy that reaches them. (2)",
+     "hints": [
+      "NPP = GPP − respiratory losses.",
+      "For (d), think about what can happen to light when it reaches a leaf."
+     ],
+     "solution": "(a) 41 000 − 22 000 = 19 000 kJ m⁻² year⁻¹ [B1]\n(b) 1 520 ÷ 19 000 × 100 [M1]\n= 8.0% [A1]\n(c) Some parts of the plants are not eaten (or are not digested and are lost in faeces) [B1]\nEnergy is lost from consumers in respiration (or in urine) [B1]\n(d) Some light is reflected, or passes through the leaf without hitting chlorophyll [B1]\nSome is of a wavelength that chlorophyll cannot absorb (or another factor is limiting photosynthesis) [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Productivity and energy transfer",
+     "table": "Energy | Value / kJ m⁻² year⁻¹\nGross primary production (GPP) | 41 000\nRespiratory losses from producers | 22 000\nEnergy in new biomass of primary consumers | 1 520"
     }
    ]
   },
@@ -2365,8 +2476,8 @@
      "marks": 1,
      "prompt": "Explain why a karyotype is prepared from cells in metaphase. (1)",
      "hints": [
-      "Condensed chromosomes.",
-      "Visible."
+      "Mitosis makes two identical cells. Follow the chromosomes: they are copied, line up in the middle, are pulled apart, and then the cell splits.",
+      "Key ideas to use: condensed chromosomes; visible."
      ],
      "solution": "Chromosomes are fully condensed and visible, so can be counted and arranged [B1]",
      "year": "June 2019",
@@ -2417,8 +2528,8 @@
      "marks": 3,
      "prompt": "Explain the difference between sticky ends and blunt ends, and why sticky ends are useful. (3)",
      "hints": [
-      "Staggered cut.",
-      "Base pairing."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: staggered cut; base pairing."
      ],
      "solution": "Sticky ends are produced by a staggered cut, leaving short single-stranded overhangs [B1]\nBlunt ends are produced by a straight cut [B1]\nSticky ends can pair with complementary ends from other DNA cut with the same enzyme, making joining easier [B1]",
      "year": "June 2019",
@@ -2430,8 +2541,8 @@
      "marks": 3,
      "prompt": "Compare Cas9 with restriction enzymes. (3)",
      "hints": [
-      "Guide RNA.",
-      "Recognition sequence."
+      "Go step by step: cut out the gene with an enzyme, join it into a vector, put it into the target cells, then find the cells that took it up.",
+      "Key ideas to use: guide RNA; recognition sequence."
      ],
      "solution": "Both are bacterial nucleases that cut DNA [B1]\nRestriction enzymes recognise a fixed short sequence [B1]\nCas9 is guided by a programmable guide RNA, so can cut almost any sequence [B1]",
      "year": "June 2019",
@@ -2443,8 +2554,8 @@
      "marks": 4,
      "prompt": "Discuss the advantages and disadvantages of CRISPR and RNA interference (RNAi) for studying gene function. (4)",
      "hints": [
-      "Permanent vs temporary.",
-      "Off-target effects."
+      "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+      "Key ideas to use: permanent vs temporary; off-target effects."
      ],
      "solution": "CRISPR permanently knocks out a gene by editing DNA [B1]\nRNAi temporarily silences a gene by destroying its mRNA — reversible / partial knockdown [B1]\nCRISPR may have off-target cuts; knocking out essential genes may be lethal [B1]\nRNAi may not completely silence the gene / off-target effects [B1]",
      "year": "June 2019",
@@ -2456,8 +2567,8 @@
      "marks": 4,
      "prompt": "Explain how RNA interference silences a gene. (4)",
      "hints": [
-      "siRNA.",
-      "Complementary mRNA."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: siRNA; complementary mRNA."
      ],
      "solution": "Double-stranded RNA is cut into short siRNA [B1]\nsiRNA joins a protein complex (RISC) [B1]\nSingle strand pairs with complementary mRNA [B1]\nmRNA is cut / blocked, so not translated [B1]",
      "year": "June 2019",
@@ -2469,8 +2580,8 @@
      "marks": 4,
      "prompt": "Discuss the ethical issues of using CRISPR to edit human embryos. (4)",
      "hints": [
-      "Germ line.",
-      "Designer babies."
+      "Changes that switch a gene on or off act on transcription or on the mRNA. Say whether more or less protein is made, and what that does to the cell.",
+      "Key ideas to use: germ line; designer babies."
      ],
      "solution": "Could prevent serious inherited diseases [B1]\nChanges are inherited by future generations — long-term effects unknown [B1]\nOff-target mutations could cause harm [B1]\nConcerns about designer babies / consent of future people [B1]",
      "year": "June 2019",
@@ -2508,8 +2619,8 @@
      "marks": 3,
      "prompt": "Describe how DNA methylation and histone acetylation control gene expression. (3)",
      "hints": [
-      "Methyl on cytosine.",
-      "Acetyl on histones."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: methyl on cytosine; acetyl on histones."
      ],
      "solution": "Methylation of cytosine prevents transcription factor binding, silencing genes [B1]\nHistone acetylation loosens chromatin, allowing transcription [B1]\nDeacetylation condenses chromatin, preventing transcription [B1]",
      "year": "June 2019",
@@ -2521,8 +2632,8 @@
      "marks": 4,
      "prompt": "(i) Define the terms gene and allele. (2)\n(ii) Iceland was settled by a small number of people, and its population later fell sharply because of plagues and a volcanic eruption. Name the effect of each event on allele frequencies. (2)",
      "hints": [
-      "Founder and bottleneck.",
-      "Sequence of bases."
+      "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+      "Key ideas to use: founder and bottleneck; sequence of bases."
      ],
      "solution": "(i) Gene: a sequence of DNA bases coding for a polypeptide / functional RNA [B1]\nAllele: an alternative form of a gene [B1]\n(ii) Small number of settlers: founder effect [B1]\nPopulation crash: genetic bottleneck [B1]",
      "year": "June 2019",
@@ -2547,8 +2658,8 @@
      "marks": 4,
      "prompt": "Explain how genetic drift can change allele frequencies in a small population. (4)",
      "hints": [
-      "Chance.",
-      "Fixation or loss."
+      "Start with the homozygous recessive group: its frequency is q². Square root to get q, then p = 1 − q, then use p² or 2pq.",
+      "Key ideas to use: chance; fixation or loss."
      ],
      "solution": "Genetic drift is a random change in allele frequency [B1]\nIn small populations, chance determines which individuals reproduce [B1]\nAlleles may be lost or become fixed regardless of advantage [B1]\nReduces genetic diversity [B1]",
      "year": "June 2019",
@@ -2586,8 +2697,8 @@
      "marks": 2,
      "prompt": "Explain why genetic disorders are more common in isolated populations. (2)",
      "hints": [
-      "Shared ancestors.",
-      "Homozygous recessive."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: shared ancestors; homozygous recessive."
      ],
      "solution": "People are more likely to share recessive alleles from common ancestors [B1]\nSo more children inherit two copies and show the disorder [B1]",
      "year": "June 2019",
@@ -2599,8 +2710,8 @@
      "marks": 4,
      "prompt": "Explain how flow cytometry could be used to study blood cells in people at risk of a blood cancer. (4)",
      "hints": [
-      "Fluorescent antibodies.",
-      "Laser."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: fluorescent antibodies; laser."
      ],
      "solution": "Blood cells are labelled with fluorescent antibodies specific to surface proteins [B1]\nCells pass one at a time through a laser beam [B1]\nDetectors measure fluorescence and light scattering of each cell [B1]\nNumbers of each cell type counted rapidly / abnormal cells detected [B1]",
      "year": "June 2019",
@@ -2625,8 +2736,8 @@
      "marks": 4,
      "prompt": "Explain how advances in DNA sequencing have improved understanding of disease. (4)",
      "hints": [
-      "Speed and cost.",
-      "Comparisons."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: speed and cost; comparisons."
      ],
      "solution": "High-throughput sequencing makes sequencing whole genomes fast and cheap [B1]\nGenomes of many people can be compared to find disease-linked mutations [B1]\nPathogen genomes sequenced to track outbreaks / develop vaccines [B1]\nAllows personalised medicine [B1]",
      "year": "June 2019",
@@ -2638,8 +2749,8 @@
      "marks": 3,
      "prompt": "Explain how a single gene mutation causes sickle cell anaemia. (3)",
      "hints": [
-      "Substitution.",
-      "Haemoglobin shape."
+      "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+      "Key ideas to use: substitution; haemoglobin shape."
      ],
      "solution": "A substitution in the β-globin gene changes one codon, replacing glutamic acid with valine [B1]\nHaemoglobin molecules stick together at low oxygen, forming fibres [B1]\nRed blood cells become sickle-shaped, carry less oxygen and block capillaries [B1]",
      "year": "June 2019",
@@ -2651,8 +2762,8 @@
      "marks": 3,
      "prompt": "Explain why the sickle cell allele is common in areas where malaria is widespread. (3)",
      "hints": [
-      "Heterozygote advantage.",
-      "Selection."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: heterozygote advantage; selection."
      ],
      "solution": "Heterozygous people (sickle cell trait) are more resistant to malaria [B1]\nSo they survive and reproduce more than homozygous normal people [B1]\nPassing on the allele — balanced polymorphism [B1]",
      "year": "June 2019",
@@ -2664,8 +2775,8 @@
      "marks": 3,
      "prompt": "Explain why sickle cell anaemia shows codominance. (3)",
      "hints": [
-      "Heterozygote phenotype.",
-      "Both alleles expressed."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: heterozygote phenotype; both alleles expressed."
      ],
      "solution": "Heterozygotes produce both normal and sickle haemoglobin [B1]\nBoth alleles are expressed [B1]\nHeterozygotes have mild symptoms (sickle cell trait) — intermediate phenotype [B1]",
      "year": "June 2019",
@@ -2690,8 +2801,8 @@
      "marks": 4,
      "prompt": "Compare transcription and translation. (4)",
      "hints": [
-      "Where, what, enzyme.",
-      "Products."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: where, what, enzyme; products."
      ],
      "solution": "Transcription occurs in the nucleus; translation on ribosomes in the cytoplasm [B1]\nTranscription uses DNA as a template; translation uses mRNA [B1]\nTranscription uses RNA polymerase; translation uses ribosomes and tRNA [B1]\nTranscription makes mRNA; translation makes a polypeptide [B1]",
      "year": "June 2019",
@@ -2703,8 +2814,8 @@
      "marks": 4,
      "prompt": "Describe the structure and role of tRNA. (4)",
      "hints": [
-      "Clover leaf.",
-      "Anticodon."
+      "Follow the information: DNA is copied to mRNA in the nucleus, and ribosomes read mRNA three bases at a time while tRNA brings the matching amino acids.",
+      "Key ideas to use: clover leaf; anticodon."
      ],
      "solution": "Single strand folded into a clover-leaf shape by hydrogen bonds [B1]\nHas an anticodon complementary to an mRNA codon [B1]\nBinds a specific amino acid at the 3′ end [B1]\nBrings amino acids to the ribosome in the correct order [B1]",
      "year": "June 2019",
@@ -2716,8 +2827,8 @@
      "marks": 2,
      "prompt": "Suggest why red–green colour blindness mostly affects males. (2)",
      "hints": [
-      "X chromosome.",
-      "One copy."
+      "Aim for 2 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: X chromosome; one copy."
      ],
      "solution": "The allele is recessive and on the X chromosome [B1]\nMales have only one X, so one recessive allele causes the condition; females need two [B1]",
      "year": "June 2019",
@@ -2805,10 +2916,10 @@
     {
      "id": "bio-ocrb-2019-p2-07ciii-b",
      "marks": 6,
-     "prompt": "From the previous cross (152 SY, 148 wc, 48 Sc, 52 wY), calculate the recombination frequency and explain what it shows. (6)",
+     "prompt": "In maize, plants heterozygous for seed shape (smooth or wrinkled) and seed colour (yellow or colourless) were test-crossed. The offspring were 152 smooth yellow, 148 wrinkled colourless, 48 smooth colourless and 52 wrinkled yellow. Calculate the recombination frequency and explain what it shows. (6)",
      "hints": [
-      "Recombinants ÷ total.",
-      "Map distance."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: recombinants ÷ total; map distance."
      ],
      "solution": "Recombinants = 48 + 52 = 100 [M1]\n100 ÷ 400 × 100 [M1]\n= 25 % [A1]\nShows the genes are linked but crossing over occurs between them [B1]\nHigher frequency means genes are further apart on the chromosome [B1]\nAbout 25 map units apart [B1]",
      "year": "June 2019",
@@ -2820,8 +2931,8 @@
      "marks": 6,
      "prompt": "Describe the steps in using a χ² test to compare observed and expected results of a genetic cross. (6)",
      "hints": [
-      "Null hypothesis.",
-      "Degrees of freedom."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: null hypothesis; degrees of freedom."
      ],
      "solution": "State a null hypothesis (no difference between observed and expected) [B1]\nCalculate expected numbers from the predicted ratio [B1]\nCalculate χ² = Σ(O − E)² ÷ E [B1]\nDegrees of freedom = number of categories − 1 [B1]\nCompare with the critical value at p = 0.05 [B1]\nIf χ² is greater, reject the null hypothesis; if less, accept it [B1]",
      "year": "June 2019",
@@ -2833,8 +2944,8 @@
      "marks": 5,
      "prompt": "Albinism is caused by a recessive allele a.\n\n(i) Two carriers have a child. Give the probability the child has albinism. (1)\n(ii) Draw a genetic diagram to explain your answer. (3)\n(iii) Explain why the actual ratio in a family may differ. (1)",
      "hints": [
-      "Aa × Aa.",
-      "Chance."
+      "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+      "Key ideas to use: aa × Aa; chance."
      ],
      "solution": "(i) 0.25 / 25 % [B1]\n(ii) Parents Aa × Aa; gametes A, a and A, a [B1]\nOffspring AA, Aa, Aa, aa [B1]\n3 normal : 1 albino [B1]\n(iii) Fertilisation is random; small numbers of offspring [B1]",
      "year": "June 2022",
@@ -2859,8 +2970,8 @@
      "marks": 5,
      "prompt": "Red–green colour blindness is caused by a recessive allele on the X chromosome. A carrier woman and an unaffected man have children.\n\n(i) Give the parents' genotypes. (2)\n(ii) Give the probability a son is colour blind. (1)\n(iii) Explain why daughters cannot be colour blind from this cross. (2)",
      "hints": [
-      "XᴮXᵇ.",
-      "Father's X."
+      "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+      "Key ideas to use: xᴮXᵇ; father's X."
      ],
      "solution": "(i) Mother XᴮXᵇ [B1]\nFather XᴮY [B1]\n(ii) 0.5 [B1]\n(iii) Daughters receive the father's Xᴮ [B1]\nSo have at least one dominant allele [B1]",
      "year": "June 2022",
@@ -2872,8 +2983,8 @@
      "marks": 4,
      "prompt": "Explain how a single base substitution may or may not affect a protein. (4)",
      "hints": [
-      "Degenerate code.",
-      "Tertiary structure."
+      "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+      "Key ideas to use: degenerate code; tertiary structure."
      ],
      "solution": "May code for the same amino acid — code is degenerate (silent) [B1]\nMay code for a different amino acid (missense) [B1]\nChanges R group, bonding and tertiary structure — protein may not function [B1]\nMay produce a stop codon, giving a shortened protein (nonsense) [B1]",
      "year": "June 2022",
@@ -2885,8 +2996,8 @@
      "marks": 4,
      "prompt": "Explain why a deletion of one base usually has a greater effect than a substitution. (4)",
      "hints": [
-      "Reading frame.",
-      "Every codon downstream."
+      "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+      "Key ideas to use: reading frame; every codon downstream."
      ],
      "solution": "Deletion causes a frameshift [B1]\nEvery codon after the mutation changes [B1]\nMany amino acids differ / early stop codon [B1]\nSubstitution changes at most one codon [B1]",
      "year": "June 2022",
@@ -2898,13 +3009,27 @@
      "marks": 4,
      "prompt": "Albinism results from a non-functional tyrosinase enzyme. Explain how a mutation in the tyrosinase gene can prevent melanin production. (4)",
      "hints": [
-      "Pathway.",
-      "Active site."
+      "Follow the change through: a different base may give a different codon, a different amino acid, a different shape and so a protein that may not work.",
+      "Key ideas to use: pathway; active site."
      ],
      "solution": "Mutation changes base sequence and so amino acid sequence [B1]\nTertiary structure / active site shape changes [B1]\nTyrosine can't bind, so no enzyme–substrate complexes [B1]\nMelanin pathway is blocked [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q2(b)",
      "subtopic": "Enzyme deficiency"
+    },
+    {
+     "id": "bio-ocrb-vis-chi",
+     "marks": 7,
+     "prompt": "A geneticist crossed tomato plants and expected the offspring to show a 1 : 1 : 1 : 1 ratio. The table shows the 200 offspring.\n(a) State a null hypothesis for a chi-squared test on these results. (1)\n(b) Calculate the expected number for each phenotype. (1)\n(c) Calculate the value of chi-squared, using χ² = Σ(O − E)² ÷ E. (3)\n(d) The critical value at p = 0.05 with 3 degrees of freedom is 7.815. State what can be concluded. (2)",
+     "hints": [
+      "Share 200 in the ratio 1 : 1 : 1 : 1.",
+      "Work out (O − E)² ÷ E for each row, then add the four values."
+     ],
+     "solution": "(a) There is no significant difference between the observed and expected numbers [B1]\n(b) 50, 50, 50, 50 [B1]\n(c) Correct (O − E)² values: 9, 16, 4, 9 [M1]\nDivided by E: 0.180, 0.320, 0.080, 0.180 [M1]\nχ² = 0.76 [A1]\n(d) 0.76 is less than 7.815, so the null hypothesis is accepted (not rejected) [B1]\nThere is a greater than 5% probability that the difference is due to chance [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Chi-squared test",
+     "table": "Phenotype | Observed number\nTall, red fruit | 47\nTall, yellow fruit | 54\nDwarf, red fruit | 52\nDwarf, yellow fruit | 47"
     }
    ]
   },
@@ -2969,8 +3094,8 @@
      "marks": 2,
      "prompt": "Explain how guard cells open in the light. (2)",
      "hints": [
-      "K⁺ in.",
-      "Turgid."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: K⁺ in; turgid."
      ],
      "solution": "H⁺ pumped out; K⁺ enters guard cells, lowering water potential [B1]\nWater enters by osmosis, guard cells become turgid and the thicker inner walls bend apart [B1]",
      "year": "June 2019",
@@ -3008,8 +3133,8 @@
      "marks": 7,
      "prompt": "Describe how glucagon raises blood glucose using a second messenger. (7)",
      "hints": [
-      "Receptor, adenylyl cyclase.",
-      "Protein kinase."
+      "The pancreas detects blood glucose. Insulin lowers it by moving glucose into cells and storing it as glycogen; glucagon does the opposite.",
+      "Key ideas to use: receptor, adenylyl cyclase; protein kinase."
      ],
      "solution": "Glucagon binds to receptors on liver cell membranes [B1]\nActivates a G protein [B1]\nActivates adenylyl cyclase [B1]\nConverts ATP to cyclic AMP (second messenger) [B1]\ncAMP activates protein kinase A [B1]\nEnzyme cascade activates glycogen phosphorylase — glycogen broken down to glucose [B1]\nGlucose diffuses out of the liver into the blood [B1]",
      "year": "June 2019",
@@ -3073,8 +3198,8 @@
      "marks": 5,
      "prompt": "(i) Explain why winter wheat seeds given a cold treatment can flower when sown in spring. (2)\n(ii) Chrysanthemums flower when nights are at least 12 hours long, but a short flash of light during the night prevents flowering. Explain. (3)",
      "hints": [
-      "Vernalisation.",
-      "Phytochrome."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: vernalisation; phytochrome."
      ],
      "solution": "(i) Cold treatment (vernalisation) replaces the winter cold needed to switch on flowering genes [B1]\nSo flowering genes are activated even without a winter [B1]\n(ii) Long nights allow Pfr to convert to Pr, so Pfr levels are low at dawn [B1]\nLow Pfr triggers flowering in short-day plants [B1]\nA flash of red light converts Pr to Pfr, so Pfr is high and flowering is inhibited [B1]",
      "year": "June 2019",
@@ -3086,8 +3211,8 @@
      "marks": 5,
      "prompt": "Describe the phytochrome system and explain how it controls flowering. (5)",
      "hints": [
-      "Pr and Pfr.",
-      "Day length."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: pr and Pfr; day length."
      ],
      "solution": "Phytochrome exists as Pr and Pfr [B1]\nPr absorbs red light (660 nm) and becomes Pfr [B1]\nPfr absorbs far-red light and slowly converts back to Pr in the dark [B1]\nRatio of Pfr to Pr indicates night length [B1]\nLong-day plants flower when Pfr is high; short-day plants when Pfr is low [B1]",
      "year": "June 2019",
@@ -3099,8 +3224,8 @@
      "marks": 5,
      "prompt": "Explain how growers can make chrysanthemums flower at any time of year. (5)",
      "hints": [
-      "Control night length.",
-      "Black-out and lights."
+      "Aim for 5 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: control night length; black-out and lights."
      ],
      "solution": "Chrysanthemums are short-day (long-night) plants [B1]\nCovering plants with black-out sheets lengthens the night [B1]\nLow Pfr induces flowering [B1]\nNight-break lighting prevents flowering until required [B1]\nSo flowering can be timed for the market [B1]",
      "year": "June 2019",
@@ -3125,8 +3250,8 @@
      "marks": 6,
      "prompt": "Describe the functions of the cornea, lens, iris, retina, fovea and optic nerve. (6)",
      "hints": [
-      "Focus, light, receptors.",
-      "Signal to brain."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: focus, light, receptors; signal to brain."
      ],
      "solution": "Cornea — refracts light [B1]\nLens — fine focusing [B1]\nIris — controls pupil size / amount of light entering [B1]\nRetina — contains photoreceptors [B1]\nFovea — high density of cones, sharp colour vision [B1]\nOptic nerve — carries impulses to the brain [B1]",
      "year": "June 2019",
@@ -3151,8 +3276,8 @@
      "marks": 3,
      "prompt": "(i) Explain why photoreceptors are described as transducers. (1)\n(ii) Describe what happens in a rod cell at rest (dark) and in light. (2)",
      "hints": [
-      "Energy conversion.",
-      "Na⁺ channels."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: energy conversion; Na⁺ channels."
      ],
      "solution": "(i) They convert light energy into electrical energy (nerve impulses) [B1]\n(ii) Dark: Na⁺ channels open, rod depolarised, releases glutamate (inhibiting bipolar cells) [B1]\nLight: rhodopsin bleached, Na⁺ channels close, rod hyperpolarised, glutamate release stops — bipolar cell depolarises [B1]",
      "year": "June 2019",
@@ -3164,8 +3289,8 @@
      "marks": 3,
      "prompt": "Describe the role of rhodopsin in the response of a rod cell to light. (3)",
      "hints": [
-      "Retinal and opsin.",
-      "Bleaching."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: retinal and opsin; bleaching."
      ],
      "solution": "Light changes retinal from cis to trans form [B1]\nRhodopsin splits into retinal and opsin (bleaching) [B1]\nOpsin triggers a cascade that closes Na⁺ channels [B1]",
      "year": "June 2019",
@@ -3190,8 +3315,8 @@
      "marks": 6,
      "prompt": "Compare the actions of the vagus nerve, the sympathetic (accelerator) nerve and adrenaline in controlling heart rate. (6)",
      "hints": [
-      "Neurotransmitters.",
-      "Speed and duration."
+      "Hormones travel in the blood to target organs, so they act more slowly than nerves but last longer. Negative feedback brings a level back to normal.",
+      "Key ideas to use: neurotransmitters; speed and duration."
      ],
      "solution": "Vagus (parasympathetic) nerve releases acetylcholine at the SAN [B1]\nDecreases heart rate [B1]\nSympathetic nerve releases noradrenaline at the SAN [B1]\nIncreases heart rate and force of contraction [B1]\nAdrenaline is a hormone carried in the blood, increasing heart rate and stroke volume [B1]\nNerves act quickly and briefly; adrenaline is slower but longer lasting and widespread [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3203,8 +3328,8 @@
      "marks": 6,
      "prompt": "Explain how heart rate is adjusted during exercise. (6)",
      "hints": [
-      "Receptors, medulla, effectors.",
-      "Stretch receptors."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: receptors, medulla, effectors; stretch receptors."
      ],
      "solution": "Muscles respire faster, producing more CO₂, lowering blood pH [B1]\nChemoreceptors detect the fall in pH [B1]\nStretch receptors in muscles detect movement [B1]\nImpulses to the cardiovascular centre in the medulla [B1]\nMore impulses along the sympathetic nerve to the SAN [B1]\nHeart rate increases; adrenaline also released [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3216,8 +3341,8 @@
      "marks": 6,
      "prompt": "Describe the structure and functions of the autonomic nervous system. (6)",
      "hints": [
-      "Sympathetic and parasympathetic.",
-      "Ganglia."
+      "Put the steps in order and aim for 6 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: sympathetic and parasympathetic; ganglia."
      ],
      "solution": "Part of the peripheral nervous system controlling involuntary activities [B1]\nTwo divisions — sympathetic and parasympathetic [B1]\nSympathetic: prepares for activity (fight or flight), noradrenaline [B1]\nParasympathetic: rest and digest, acetylcholine [B1]\nOften antagonistic — e.g. heart rate, pupil size [B1]\nMotor pathways have two neurones with a ganglion between [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3229,8 +3354,8 @@
      "marks": 4,
      "prompt": "Describe the clotting cascade, naming the enzyme released by platelets, the soluble protein converted to an insoluble one, and the ion required. (4)",
      "hints": [
-      "Thromboplastin.",
-      "Fibrinogen."
+      "Think about what each part of the blood carries or does. Haemoglobin loads oxygen where there is plenty and releases it where respiring tissue has used it up.",
+      "Key ideas to use: thromboplastin; fibrinogen."
      ],
      "solution": "Damaged tissue and activated platelets release thromboplastin [B1]\nThromboplastin converts prothrombin to thrombin, with calcium ions [B1]\nThrombin converts soluble fibrinogen to insoluble fibrin [B1]\nFibrin mesh traps red blood cells and platelets, forming a clot [B1]",
      "year": "June 2022",
@@ -3242,8 +3367,8 @@
      "marks": 4,
      "prompt": "Explain how anticoagulants such as warfarin and heparin reduce the risk of thrombosis. (4)",
      "hints": [
-      "Vitamin K.",
-      "Thrombin."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: vitamin K; thrombin."
      ],
      "solution": "Warfarin blocks the action of vitamin K needed to make clotting factors [B1]\nSo fewer clotting factors are made [B1]\nHeparin inhibits thrombin / activates antithrombin [B1]\nSo fibrin is not formed, reducing clot formation [B1]",
      "year": "June 2022",
@@ -3255,8 +3380,8 @@
      "marks": 4,
      "prompt": "Explain why people with haemophilia bleed for longer, and why it is more common in males. (4)",
      "hints": [
-      "Clotting factor.",
-      "X-linked."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: clotting factor; X-linked."
      ],
      "solution": "Faulty allele means a clotting factor (VIII) isn't made [B1]\nCascade can't proceed, so less fibrin forms [B1]\nThe allele is recessive and on the X chromosome [B1]\nMales have one X, so one faulty allele causes the condition [B1]",
      "year": "June 2022",
@@ -3281,8 +3406,8 @@
      "marks": 3,
      "prompt": "Explain why a person with blood group A cannot receive blood from a group B donor. (3)",
      "hints": [
-      "Antigens and antibodies.",
-      "Agglutination."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: antigens and antibodies; agglutination."
      ],
      "solution": "Group B red cells carry B antigens [B1]\nGroup A plasma contains anti-B antibodies [B1]\nAntibodies bind the antigens, causing agglutination / clotting [B1]",
      "year": "June 2022",
@@ -3294,8 +3419,8 @@
      "marks": 3,
      "prompt": "Explain why donated blood is stored with citrate and kept cool. (3)",
      "hints": [
-      "Calcium.",
-      "Respiration and bacteria."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: calcium; respiration and bacteria."
      ],
      "solution": "Citrate binds calcium ions, preventing clotting [B1]\nCool temperature slows cell metabolism / respiration [B1]\nAnd slows bacterial growth [B1]",
      "year": "June 2022",
@@ -3307,8 +3432,8 @@
      "marks": 5,
      "prompt": "Explain how blood glucose concentration is lowered after a meal. (5)",
      "hints": [
-      "Beta cells.",
-      "GLUT4."
+      "The pancreas detects blood glucose. Insulin lowers it by moving glucose into cells and storing it as glycogen; glucagon does the opposite.",
+      "Key ideas to use: beta cells; GLUT4."
      ],
      "solution": "Rise detected by β cells in the islets of Langerhans [B1]\nInsulin secreted into the blood [B1]\nBinds receptors on liver / muscle cells [B1]\nMore glucose channels (GLUT4) in membranes, so more uptake [B1]\nGlucose converted to glycogen (glycogenesis) and respired [B1]",
      "year": "June 2022",
@@ -3320,8 +3445,8 @@
      "marks": 5,
      "prompt": "Explain how blood glucose is raised during fasting. (5)",
      "hints": [
-      "Alpha cells.",
-      "Second messenger."
+      "The pancreas detects blood glucose. Insulin lowers it by moving glucose into cells and storing it as glycogen; glucagon does the opposite.",
+      "Key ideas to use: alpha cells; second messenger."
      ],
      "solution": "Fall detected by α cells [B1]\nGlucagon secreted [B1]\nBinds liver cell receptors; activates adenylyl cyclase → cAMP [B1]\nActivates enzymes for glycogenolysis [B1]\nAnd gluconeogenesis from amino acids / glycerol [B1]",
      "year": "June 2022",
@@ -3359,8 +3484,8 @@
      "marks": 3,
      "prompt": "Give one example of positive feedback in the body and explain why it is not homeostatic. (3)",
      "hints": [
-      "Childbirth.",
-      "Amplifies."
+      "Hormones travel in the blood to target organs, so they act more slowly than nerves but last longer. Negative feedback brings a level back to normal.",
+      "Key ideas to use: childbirth; amplifies."
      ],
      "solution": "e.g. oxytocin in childbirth / depolarisation of neurones [B1]\nChange causes further change in the same direction [B1]\nMoves away from, not back to, a set point [B1]",
      "year": "June 2022",
@@ -3372,8 +3497,8 @@
      "marks": 3,
      "prompt": "Explain how a blood glucose biosensor works. (3)",
      "hints": [
-      "Glucose oxidase.",
-      "Electric current."
+      "Aim for 3 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: glucose oxidase; electric current."
      ],
      "solution": "Contains immobilised glucose oxidase [B1]\nEnzyme oxidises glucose [B1]\nProduces a current proportional to glucose concentration [B1]",
      "year": "June 2022",
@@ -3385,8 +3510,8 @@
      "marks": 6,
      "prompt": "Describe how the nephron produces urine. (6)",
      "hints": [
-      "Ultrafiltration.",
-      "Reabsorption."
+      "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+      "Key ideas to use: ultrafiltration; reabsorption."
      ],
      "solution": "High pressure in glomerulus forces small molecules into Bowman's capsule [B1]\nBasement membrane acts as filter; proteins and cells stay in blood [B1]\nGlucose reabsorbed in the PCT by co-transport with Na⁺ [B1]\nLoop of Henle creates low water potential in the medulla [B1]\nWater reabsorbed from collecting duct by osmosis [B1]\nControlled by ADH [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3398,8 +3523,8 @@
      "marks": 6,
      "prompt": "Explain how the body responds to dehydration. (6)",
      "hints": [
-      "Osmoreceptors.",
-      "Aquaporins."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: osmoreceptors; aquaporins."
      ],
      "solution": "Blood water potential falls [B1]\nDetected by osmoreceptors in the hypothalamus [B1]\nMore ADH released from posterior pituitary [B1]\nADH binds collecting duct cells [B1]\nMore aquaporins inserted into membranes [B1]\nMore water reabsorbed — small volume of concentrated urine [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3411,8 +3536,8 @@
      "marks": 6,
      "prompt": "Explain how cells of the proximal convoluted tubule are adapted for reabsorption. (6)",
      "hints": [
-      "Microvilli.",
-      "Mitochondria."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: microvilli; mitochondria."
      ],
      "solution": "Microvilli give a large surface area [B1]\nMany mitochondria provide ATP [B1]\nFor active transport of Na⁺ out into the blood [B1]\nCreating a gradient for co-transport of glucose / amino acids [B1]\nClose to capillaries — short diffusion distance [B1]\nWater follows by osmosis [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2022",
@@ -3424,8 +3549,8 @@
      "marks": 4,
      "prompt": "Explain how haemodialysis removes urea but keeps glucose in the blood. (4)",
      "hints": [
-      "Partially permeable.",
-      "Countercurrent."
+      "Aim for 4 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: partially permeable; countercurrent."
      ],
      "solution": "Blood flows past a partially permeable membrane against dialysis fluid [B1]\nDialysis fluid has no urea, so urea diffuses out [B1]\nFluid contains glucose at normal blood concentration [B1]\nSo no net glucose diffusion; countercurrent keeps gradients [B1]",
      "year": "June 2022",
@@ -3437,8 +3562,8 @@
      "marks": 4,
      "prompt": "Compare dialysis and kidney transplant as treatments for kidney failure. (4)",
      "hints": [
-      "Lifestyle.",
-      "Rejection."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: lifestyle; rejection."
      ],
      "solution": "Dialysis: frequent sessions, diet restrictions [B1]\nAvailable without waiting for a donor [B1]\nTransplant: normal life and diet, cheaper long term [B1]\nBut shortage of donors, surgery risk and lifelong immunosuppressants [B1]",
      "year": "June 2022",
@@ -3450,13 +3575,30 @@
      "marks": 4,
      "prompt": "Give causes of kidney failure and explain the effects on the body. (4)",
      "hints": [
-      "Diabetes, hypertension.",
-      "Urea, fluid."
+      "The kidney filters the blood, then takes back all the glucose and the water and ions the body needs. ADH controls how much water is taken back.",
+      "Key ideas to use: diabetes, hypertension; urea, fluid."
      ],
      "solution": "Causes: diabetes / high blood pressure / infection [B1]\nUrea and waste build up in blood [B1]\nFluid builds up — oedema, high blood pressure [B1]\nIon imbalance (e.g. K⁺) affects heart rhythm [B1]",
      "year": "June 2022",
      "paper": "OCR B Paper 2 Q7(b)",
      "subtopic": "Kidney failure"
+    },
+    {
+     "id": "bio-ocrb-vis-action",
+     "marks": 8,
+     "prompt": "The graph shows the changes in membrane potential during an action potential in an axon.\n(a) State the resting potential of this axon and the total change in potential between rest and the peak. (2)\n(b) Explain what causes the change between A and B. (2)\n(c) Explain what causes the change between B and C. (2)\n(d) Explain the importance of the refractory period that follows. (2)",
+     "hints": [
+      "Say which ion moves, which channels open or close and in which direction the ion diffuses.",
+      "For (d), think about direction and about keeping impulses separate."
+     ],
+     "solution": "(a) Resting potential about −60 mV [B1]\nChange = 45 − (−60) = 105 mV (allow ±5) [B1]\n(b) Voltage-gated sodium ion channels open [B1]\nNa⁺ diffuses into the axon down its electrochemical gradient, making the inside more positive (depolarisation) [B1]\n(c) Sodium ion channels close and voltage-gated potassium ion channels open [B1]\nK⁺ diffuses out of the axon, making the inside more negative again (repolarisation) [B1]\n(d) Another action potential cannot be generated straight away, so impulses are separate (which limits their frequency) [B1]\nImpulses pass in one direction only [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Action potentials",
+     "diagram": {
+      "svg": "<svg viewBox=\"0 0 400 290\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:500px\"><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"58\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0</text><line x1=\"90.8\" y1=\"16\" x2=\"90.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"123.6\" y1=\"16\" x2=\"123.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"123.6\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1</text><line x1=\"156.4\" y1=\"16\" x2=\"156.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"189.2\" y1=\"16\" x2=\"189.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"189.2\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2</text><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"254.8\" y1=\"16\" x2=\"254.8\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"254.8\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3</text><line x1=\"287.6\" y1=\"16\" x2=\"287.6\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"320.4\" y1=\"16\" x2=\"320.4\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"320.4\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4</text><line x1=\"353.2\" y1=\"16\" x2=\"353.2\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"386\" y1=\"16\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"386\" y=\"257\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5</text><line x1=\"58\" y1=\"242\" x2=\"386\" y2=\"242\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"246\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−100</text><line x1=\"58\" y1=\"227.9\" x2=\"386\" y2=\"227.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"213.8\" x2=\"386\" y2=\"213.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"217.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−80</text><line x1=\"58\" y1=\"199.6\" x2=\"386\" y2=\"199.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"185.5\" x2=\"386\" y2=\"185.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"189.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−60</text><line x1=\"58\" y1=\"171.4\" x2=\"386\" y2=\"171.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"157.3\" x2=\"386\" y2=\"157.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"161.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−40</text><line x1=\"58\" y1=\"143.1\" x2=\"386\" y2=\"143.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"129\" x2=\"386\" y2=\"129\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"133\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">−20</text><line x1=\"58\" y1=\"114.9\" x2=\"386\" y2=\"114.9\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"100.8\" x2=\"386\" y2=\"100.8\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"104.8\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0</text><line x1=\"58\" y1=\"86.6\" x2=\"386\" y2=\"86.6\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"72.5\" x2=\"386\" y2=\"72.5\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"76.5\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">20</text><line x1=\"58\" y1=\"58.4\" x2=\"386\" y2=\"58.4\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"44.3\" x2=\"386\" y2=\"44.3\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"48.3\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">40</text><line x1=\"58\" y1=\"30.1\" x2=\"386\" y2=\"30.1\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><line x1=\"58\" y1=\"16\" x2=\"386\" y2=\"16\" stroke-width=\"1\" stroke-opacity=\"0.18\"/><text x=\"52\" y=\"20\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">60</text><line x1=\"58\" y1=\"16\" x2=\"58\" y2=\"242\" /><line x1=\"58\" y1=\"100.8\" x2=\"386\" y2=\"100.8\" /><polyline points=\"58,185.5 110.5,185.5 130.2,164.3 149.8,58.4 163,37.2 176.1,54.1 208.9,160.1 228.6,191.2 248.2,198.2 281,194 320.4,185.5 386,185.5\" /><text x=\"120.3\" y=\"162.9\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">A</text><text x=\"169.5\" y=\"32.9\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">B</text><text x=\"225.3\" y=\"168.6\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">C</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"></text><text transform=\"translate(14 129) rotate(-90)\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Membrane potential / mV</text><text x=\"222\" y=\"280\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Time / ms</text></svg>",
+      "alt": "Membrane potential rests at -60 mV (A), rises to 45 mV (B), falls past the resting value (C) and then recovers."
+     }
     }
    ]
   },
@@ -3508,8 +3650,8 @@
      "marks": 3,
      "prompt": "As soil water content fell over 6 days, ABA in leaves rose and stomatal opening fell. Discuss whether these data show that dry soil promotes ABA synthesis, causing stomata to close. (3)",
      "hints": [
-      "Correlation.",
-      "Other variables."
+      "Water evaporates inside the leaf and diffuses out of the stomata, pulling more up the xylem. Heat, wind, light and dry air speed this up.",
+      "Key ideas to use: correlation; other variables."
      ],
      "solution": "Data show a correlation between drying soil, more ABA and stomatal closure [B1]\nBut correlation doesn't prove causation / where ABA was made isn't shown [B1]\nOther factors may change (e.g. leaf water potential); need experiments adding ABA / sample size [B1]",
      "year": "June 2019",
@@ -3521,8 +3663,8 @@
      "marks": 3,
      "prompt": "Describe an experiment to test whether ABA causes stomatal closure. (3)",
      "hints": [
-      "Apply ABA directly.",
-      "Control."
+      "Put the steps in order and aim for 3 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: apply ABA directly; control."
      ],
      "solution": "Apply ABA solution to leaves of well-watered plants; apply water to controls [B1]\nMeasure stomatal aperture (nail varnish peels) or water loss after a set time [B1]\nControl other variables; repeat with several plants and compare statistically [B1]",
      "year": "June 2019",
@@ -3534,8 +3676,8 @@
      "marks": 3,
      "prompt": "Explain the difference between a correlation and a causal relationship. (3)",
      "hints": [
-      "Pattern vs mechanism.",
-      "Controlled experiments."
+      "A correlation shows two things change together, not that one causes the other. Look for other factors, the size of the sample and a possible mechanism.",
+      "Key ideas to use: pattern vs mechanism; controlled experiments."
      ],
      "solution": "A correlation is a relationship where two variables change together [B1]\nA causal relationship means a change in one directly causes the change in the other [B1]\nCausation needs a controlled experiment / known mechanism; a third factor may cause both [B1]",
      "year": "June 2019",
@@ -3547,8 +3689,8 @@
      "marks": 6,
      "prompt": "Outline a method to investigate the effect of a fitness training programme on the estimated VO₂ max of school students. (6)",
      "hints": [
-      "Before and after.",
-      "Control group."
+      "List the values you are given with their units, choose the relationship that links them to what you want, then substitute.",
+      "Key ideas to use: before and after; control group."
      ],
      "solution": "Measure resting and maximum heart rate (e.g. after a bleep test) before the programme [B1]\nCalculate estimated VO₂ max [B1]\nOne group follows the training programme for several weeks; a control group does not [B1]\nGroups matched for age, sex, initial fitness; large sample [B1]\nRepeat measurements at the end under the same conditions [B1]\nCompare change using a paired / unpaired t-test; ethical considerations (consent, health) [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -3560,8 +3702,8 @@
      "marks": 6,
      "prompt": "Explain the physiological changes that increase VO₂ max with endurance training. (6)",
      "hints": [
-      "Heart, lungs, muscles.",
-      "Blood."
+      "Aim for 6 separate points. Say what happens, then add the reason with \"because\" or \"so\".",
+      "Key ideas to use: heart, lungs, muscles; blood."
      ],
      "solution": "Cardiac muscle enlarges — greater stroke volume and cardiac output [B1]\nLower resting heart rate [B1]\nMore capillaries in muscles [B1]\nMore mitochondria and myoglobin in muscle fibres [B1]\nIncreased blood volume / red blood cells [B1]\nStronger respiratory muscles / better ventilation [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -3573,8 +3715,8 @@
      "marks": 6,
      "prompt": "Discuss the ethical issues of carrying out exercise investigations on school students. (6)",
      "hints": [
-      "Consent.",
-      "Safety and data."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: consent; safety and data."
      ],
      "solution": "Informed consent needed — parental consent for under-16s [B1]\nRight to withdraw at any time [B1]\nHealth screening — exclude students with heart or asthma conditions [B1]\nRisk of injury / overexertion — supervision needed [B1]\nConfidentiality of data [B1]\nAvoid pressure on students; activities appropriate for age [B1]\nLevel-marked (5–6 marks).",
      "year": "June 2019",
@@ -3599,8 +3741,8 @@
      "marks": 4,
      "prompt": "Compare cohort studies and case-control studies. (4)",
      "hints": [
-      "Forwards vs backwards.",
-      "Rare diseases."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: forwards vs backwards; rare diseases."
      ],
      "solution": "Cohort: follows a group over time to see who develops the disease [B1]\nGood for showing risk factors, but slow and expensive [B1]\nCase-control: compares people with the disease to matched people without, looking back at exposures [B1]\nQuicker, good for rare diseases, but relies on memory / records — bias [B1]",
      "year": "June 2019",
@@ -3612,8 +3754,8 @@
      "marks": 4,
      "prompt": "Explain how a pedigree can show whether a condition is caused by a dominant or recessive allele. (4)",
      "hints": [
-      "Skipping generations.",
-      "Unaffected parents."
+      "Give each allele a letter, write both parents' genotypes, then use a grid to combine their gametes. A recessive condition only shows with two copies.",
+      "Key ideas to use: skipping generations; unaffected parents."
      ],
      "solution": "Recessive: can skip generations [B1]\nTwo unaffected parents can have an affected child [B1]\nDominant: every affected person has at least one affected parent [B1]\nTwo affected parents can have an unaffected child [B1]",
      "year": "June 2019",
@@ -3625,8 +3767,8 @@
      "marks": 5,
      "prompt": "MMP activity was much higher in grade III (most severe) breast tumours than in other grades (p < 0.0001).\n\n(i) State a null hypothesis. (1)\n(ii) Use \"probability\" and \"chance\" to state the conclusion. (1)\n(iii) Evaluate the hypothesis that MMP activity increases cancer severity. (3)",
      "hints": [
-      "No difference.",
-      "Correlation vs cause."
+      "Cancer starts when changes in a cell lead to uncontrolled division. Malignant tumours can spread to other tissues in the blood; benign ones stay put.",
+      "Key ideas to use: no difference; correlation vs cause."
      ],
      "solution": "(i) There is no difference in MMP activity between grade III tumours and other tumours [B1]\n(ii) The probability that the difference is due to chance is less than 0.01 %, so reject the null hypothesis [B1]\n(iii) Supports a link — higher MMP in more severe tumours [B1]\nBut correlation; severe tumours might produce more MMP rather than MMP causing severity [B1]\nSample size / variation within grades not known; mechanism plausible (MMPs break down ECM, allowing spread) [B1]",
      "year": "June 2019",
@@ -3664,8 +3806,8 @@
      "marks": 4,
      "prompt": "150 women using HRT and 150 not using HRT rated their perceived risk of breast cancer and uterine cancer from 1 to 10. Both groups rated breast cancer risk higher than uterine cancer risk, and HRT users rated both risks lower than non-users.\n\nDraw conclusions and suggest reasons for the differences. (4)",
      "hints": [
-      "Compare groups.",
-      "Bias."
+      "Make each point about both things, using words like \"whereas\" or \"both\", instead of describing one and then the other.",
+      "Key ideas to use: compare groups; bias."
      ],
      "solution": "Both groups perceive breast cancer as a greater risk than uterine cancer [B1]\nHRT users perceive lower risks than non-users [B1]\nUsers may have been informed by doctors / chose HRT because they think risks are low [B1]\nPerceived risk is subjective — may not reflect actual risk; non-users may avoid HRT due to fears [B1]",
      "year": "June 2022",
@@ -3690,8 +3832,8 @@
      "marks": 4,
      "prompt": "Discuss the benefits and risks of hormone replacement therapy. (4)",
      "hints": [
-      "Symptoms and bones.",
-      "Cancer and clots."
+      "Give points on both sides, use figures from the question where there are any, then finish with a clear judgement.",
+      "Key ideas to use: symptoms and bones; cancer and clots."
      ],
      "solution": "Benefit: relieves menopausal symptoms (hot flushes) [B1]\nBenefit: reduces osteoporosis risk [B1]\nRisk: slightly increased risk of breast cancer [B1]\nRisk: increased risk of blood clots / stroke [B1]",
      "year": "June 2022",
@@ -3703,8 +3845,8 @@
      "marks": 4,
      "prompt": "Describe how a trial of sodium bicarbonate on athletic performance should be designed so its results are valid. (4)",
      "hints": [
-      "Placebo.",
-      "Double blind."
+      "Put the steps in order and aim for 4 separate points. Say what happens or what you would do, with detail.",
+      "Key ideas to use: placebo; double blind."
      ],
      "solution": "Use a placebo (e.g. salt solution) for comparison [B1]\nDouble blind so neither athletes nor researchers know who had which [B1]\nCrossover design — same athletes test both, in random order [B1]\nLarge sample; control diet, rest and conditions [B1]",
      "year": "June 2022",
@@ -3716,8 +3858,8 @@
      "marks": 4,
      "prompt": "Mean 400 m times with bicarbonate and placebo differed by 0.5 s, but the standard deviations were about 1.2 s. Evaluate the claim that bicarbonate improves performance. (4)",
      "hints": [
-      "Overlap.",
-      "Statistical test."
+      "Compare the test statistic with the critical value, or P with 0.05. Then say whether the difference or association is likely to be due to chance. Overlapping SDs suggest a difference may not be real.",
+      "Key ideas to use: overlap; statistical test."
      ],
      "solution": "Bicarbonate gave a faster mean time [B1]\nBut SDs are large relative to the difference — data overlap [B1]\nThe difference may not be significant [B1]\nA statistical test (e.g. paired t-test) is needed; small samples reduce confidence [B1]",
      "year": "June 2022",

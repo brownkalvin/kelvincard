@@ -1,0 +1,17 @@
+/* "Summit Sunset" shop style: colours, the mountain picture and the drifting mist. The rest is in scenic.css, which loads first. */
+:root[data-world="summit"]{
+  --bg:#f3cdd3; --panel:#fffaf6; --panel-2:#fbeeea; --ink:#2a1d3d; --sub:#4a3a5c; --line:rgba(90,60,110,.24); --accent:#8a2648; --accent-ink:#fff;
+  --glass:rgba(255,246,241,.9); --glass-border:rgba(90,60,110,.2); --scene:url("scenes/summit-light.svg"); --mist:rgba(255,246,242,.75);
+}
+:root[data-world="summit"][data-dark]{
+  --bg:#221a40; --panel:#271c3b; --panel-2:#33254a; --ink:#fff6ef; --sub:#eadbe4; --line:rgba(255,205,185,.24); --accent:#ffcfa1; --accent-ink:#35130a;
+  --glass:rgba(33,23,52,.92); --glass-border:rgba(255,205,185,.2); --scene:url("scenes/summit-dark.svg"); --mist:rgba(120,62,100,.5);
+}
+/* Two copies of the same mist side by side, so sliding by one copy has no visible join */
+[data-world="summit"] body:not(.printing-paper)::after{
+  content:"";position:fixed;left:0;bottom:8vh;width:400vw;height:24vh;z-index:-1;pointer-events:none;will-change:transform;
+  background:radial-gradient(closest-side,var(--mist),transparent) 0 60%/200vw 60% repeat-x,radial-gradient(closest-side,var(--mist),transparent) 90vw 100%/100vw 45% repeat-x;
+  animation:summit-mist 110s linear infinite;
+}
+[data-world="summit"] body.practising::after{animation-play-state:paused;}
+@keyframes summit-mist{to{transform:translateX(-200vw);}}

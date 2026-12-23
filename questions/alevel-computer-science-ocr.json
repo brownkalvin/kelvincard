@@ -436,7 +436,7 @@
    {
     "id": "cs-ocr-2022-p1-02a-b",
     "marks": 9,
-    "prompt": "Using the same tables:\n(i) Write SQL to list all Premium members who joined after 01/01/2018. (3)\n(ii) Write SQL to change User002's package to Premium. (2)\n(iii) Write SQL to delete User003. (2)\n(iv) Write SQL to add a new package Student, £4.99, with adverts. (2)",
+    "prompt": "A streaming service uses these tables: Membership(Username, FirstName, StartDate, PackageType) and Package(PackageType, CostPerMonth, Adverts).\n(i) Write SQL to list all Premium members who joined after 01/01/2018. (3)\n(ii) Write SQL to change User002's package to Premium. (2)\n(iii) Write SQL to delete User003. (2)\n(iv) Write SQL to add a new package Student, £4.99, with adverts. (2)",
     "hints": [
      "AND conditions.",
      "UPDATE / DELETE / INSERT."
@@ -992,6 +992,17 @@
     "year": "June 2022",
     "paper": "OCR Paper 1 Q4",
     "subtopic": "Monitoring and censorship"
+   },
+   {
+    "id": "cs-ocr-n26-cons1",
+    "marks": 9,
+    "prompt": "A supermarket plans to use cameras with facial recognition to spot people who have been caught shoplifting before.\nDiscuss the legal, ethical and social issues that the supermarket should think about. (9)",
+    "hints": [
+     "Cover both sides. Who benefits, and who could be harmed?",
+     "Use the ideas in data protection law: a clear purpose, only what is needed, kept secure and not kept for too long.",
+     "What happens if the system gets it wrong? Is that equally likely for everyone?"
+    ],
+    "solution": "Any 9 – max 9 marks. Reach a conclusion that your points support.\nLegal: a face scan is biometric data, which data protection law treats as specially sensitive [B1]\nLegal: the shop needs a lawful reason and must tell customers clearly that it is being used [B1]\nLegal: data must be stored securely and deleted when it is no longer needed [B1]\nEthical: every shopper is scanned, though nearly all have done nothing wrong [B1]\nEthical: a false match could lead to an innocent person being accused in public [B1]\nEthical: accuracy can vary between groups if the training data was unbalanced, which is unfair [B1]\nSocial: less theft may keep prices lower and make staff safer [B1]\nSocial: people may feel watched and choose to shop elsewhere, and some have no other shop nearby [B1]\nConclusion: e.g. only justified if a person checks each match, data on non-matches is deleted at once and there is a way to appeal [B1]"
    }
   ]
  },
@@ -1076,6 +1087,26 @@
     "year": "June 2022",
     "paper": "OCR Paper 2 Q4",
     "subtopic": "Thinking concurrently and logically"
+   },
+   {
+    "id": "cs-ocr-n26-comp1",
+    "marks": 7,
+    "prompt": "A sat-nav app has to find a quick route between any two places in the country.\n(i) Explain how abstraction is used in the map that the app stores. (2)\n(ii) Describe how the problem could be broken down into smaller parts. (3)\n(iii) The app keeps a copy of maps for places you have visited recently. Name this technique and give one drawback. (2)",
+    "hints": [
+     "Which details of the real world make no difference to the route?",
+     "List the jobs the app has to do, from typing the address to speaking directions."
+    ],
+    "solution": "(i) Details that don't affect the route are left out, such as buildings and trees [B1]\nRoads and junctions are stored as a graph with distances or times as weights [B1]\n(ii) Any 3 – max 3 marks. Find the user's position [B1]\nTurn an address into a place on the map [B1]\nWork out the shortest route, then show it and give directions [B1]\n(iii) Caching [B1]\nThe stored copy may be out of date (or it uses up storage) [B1]"
+   },
+   {
+    "id": "cs-ocr-n26-comp2",
+    "marks": 6,
+    "prompt": "A pizza kitchen takes 5 minutes to prepare each pizza and 10 minutes to bake it. The oven holds two pizzas and there is one chef. An order for four pizzas comes in.\n(i) Show that the order can be finished in 35 minutes or less. (3)\n(ii) Explain what is meant by thinking concurrently, using the kitchen as an example. (2)\n(iii) Give one reason why adding a second oven might not halve the time. (1)",
+    "hints": [
+     "Draw a timeline. The chef can prepare one pizza while others are in the oven.",
+     "Which stage would hold everything up if there were two ovens?"
+    ],
+    "solution": "(i) Pizzas 1 and 2 are prepared from 0 to 10 minutes [M1]\nBake 1 and 2 from 10 to 20 while 3 and 4 are prepared [M1]\nBake 3 and 4 from 20 to 30, so the order is finished after 30 minutes [A1]\n(ii) Spotting parts of a problem that can be done at the same time [B1]\ne.g. preparing pizzas 3 and 4 while 1 and 2 bake [B1]\n(iii) There is still only one chef, so preparation takes 20 minutes whatever the number of ovens [B1]"
    }
   ]
  },
@@ -1355,6 +1386,27 @@
     "year": "June 2022",
     "paper": "OCR Paper 2 Q8(c)",
     "subtopic": "Inheritance and polymorphism"
+   },
+   {
+    "id": "cs-ocr-n26-prog1",
+    "marks": 7,
+    "prompt": "A function is written in pseudocode:\n\nFUNCTION mystery(n)\n  IF n < 10 THEN\n    RETURN n\n  ELSE\n    RETURN (n MOD 10) + mystery(n DIV 10)\n  ENDIF\nENDFUNCTION\n\n(i) Trace the call mystery(472), showing each call and the value it returns. (4)\n(ii) State what the function works out. (1)\n(iii) Give one advantage and one disadvantage of writing this with recursion instead of a loop. (2)",
+    "hints": [
+     "MOD 10 gives the last digit; DIV 10 removes it.",
+     "Write down each call until you reach the base case, then work back up."
+    ],
+    "solution": "(i) mystery(472) = 2 + mystery(47) [B1]\nmystery(47) = 7 + mystery(4) [B1]\nmystery(4) returns 4 (base case) [B1]\nmystery(47) returns 11 and mystery(472) returns 13 [B1]\n(ii) The sum of the digits of n [B1]\n(iii) Advantage: the code is short and matches the way the problem is defined [B1]\nDisadvantage: each call uses a stack frame, so it needs more memory and could overflow the stack [B1]"
+   },
+   {
+    "id": "cs-ocr-n26-prog2",
+    "marks": 7,
+    "prompt": "A school wants a program to store details of the instruments that it lends out. Each instrument has a name, a serial number and a flag that shows whether it is on loan.\n(i) Describe a class that could be used. Give its attributes and two suitable methods. (3)\n(ii) Explain why the attributes should be private. (2)\n(iii) Some instruments are electric and must be safety-tested each year. Explain how inheritance could be used to deal with these. (2)",
+    "hints": [
+     "A class groups the data about an instrument with the things you can do to it.",
+     "If the attributes are private, how does other code change them?",
+     "An electric instrument is an instrument with something extra."
+    ],
+    "solution": "(i) A class Instrument with attributes name, serialNumber and onLoan [B1]\nA method such as lend(), which sets onLoan to true [B1]\nA second method such as returnItem() or isAvailable() [B1]\n(ii) Other code can only change them through the class's methods (encapsulation) [B1]\nSo checks can be made, e.g. an instrument that is already on loan can't be lent again [B1]\n(iii) Make a subclass ElectricInstrument that inherits everything from Instrument [B1]\nAdd a new attribute such as lastTestDate, and a method to record or check a test [B1]"
    }
   ]
  },
