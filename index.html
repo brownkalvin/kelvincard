@@ -872,20 +872,29 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .road-stop input:checked{background:var(--c);border-color:var(--c);} .road-stop input:checked::after{background:#fff;}
 .deck-q{max-height:3.2em;overflow:hidden;line-height:1.6;}
 /* Home welcome and daily heatmap */
+/* --shade is the picked colour, kept light enough for dark pages and dark enough for light ones */
+:is(.heat,.heat-setting){--shade:var(--heat);}
+@supports (color:oklch(from red l c h)){
+  :is(.heat,.heat-setting){--shade:oklch(from var(--heat) min(l,.72) c h);}
+  :root[data-theme="dark"] :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);}
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);} }
+}
 .home-next{display:flex;align-items:center;flex-wrap:wrap;gap:2px 14px;margin:-6px 0 18px;color:var(--sub);} .home-next .link-btn{padding:6px 0;}
 .heat{padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
-.heat-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top b{color:var(--ink);font-size:.88rem;padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--heat) 26%,var(--panel));}
+.heat-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top b{color:var(--ink);font-size:.88rem;padding:2px 9px;border-radius:7px;background:color-mix(in srgb,var(--shade) 26%,var(--panel));}
 .heat-scroll{overflow-x:auto;scrollbar-width:thin;padding-bottom:4px;}
 .heat-months,.heat-grid{display:grid;grid-template-columns:repeat(53,minmax(12px,1fr));gap:3px;} .heat-months{margin-left:34px;min-width:792px;height:18px;font-size:.72rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
 .heat-body{display:flex;min-width:826px;} .heat-days{flex:0 0 34px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.68rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
 .heat-grid{flex:1;grid-auto-flow:column;grid-template-rows:repeat(7,auto);}
-.heat i{display:block;aspect-ratio:1;border-radius:3px;background:var(--fill);} .heat-grid i:hover{outline:2px solid var(--ink);outline-offset:-1px;}
-.heat i[data-l="1"]{background:color-mix(in srgb,var(--heat) 35%,var(--panel));} .heat i[data-l="2"]{background:color-mix(in srgb,var(--heat) 58%,var(--panel));} .heat i[data-l="3"]{background:color-mix(in srgb,var(--heat) 80%,var(--panel));} .heat i[data-l="4"]{background:var(--heat);}
+.nick-form{display:flex;gap:10px;} .nick-form input[type=text]{flex:1;min-width:0;margin:0;} .nick-form .btn-primary{width:auto;padding-inline:22px;}
+.heat-preview{display:flex;gap:4px;margin-top:16px;} .heat-preview i{width:18px;}
+:is(.heat,.heat-setting) i{display:block;aspect-ratio:1;border-radius:3px;background:var(--fill);} .heat-grid i:hover{outline:2px solid var(--ink);outline-offset:-1px;}
+:is(.heat,.heat-setting) i[data-l="1"]{background:color-mix(in srgb,var(--shade) 35%,var(--panel));} :is(.heat,.heat-setting) i[data-l="2"]{background:color-mix(in srgb,var(--shade) 58%,var(--panel));} :is(.heat,.heat-setting) i[data-l="3"]{background:color-mix(in srgb,var(--shade) 80%,var(--panel));} :is(.heat,.heat-setting) i[data-l="4"]{background:var(--shade);}
 .heat-foot{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font-size:.8rem;color:var(--sub);} .heat-note{flex:1 1 200px;}
 .heat-key{display:inline-flex;align-items:center;gap:3px;} .heat-key i{width:12px;} .heat-key i:first-of-type{margin-left:4px;} .heat-key i:last-of-type{margin-right:4px;}
-.heat-colours{display:inline-flex;align-items:center;gap:7px;} .heat-colours button{width:24px;height:24px;padding:0;border-radius:50%;} .heat-colours [aria-pressed="true"],.heat-any:has([data-on]){box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink);}
-.heat-any{position:relative;width:24px;height:24px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
-@media (max-width:640px){ .heat{padding:14px;} .heat-colours{width:100%;justify-content:space-between;} .heat-colours button,.heat-any{width:30px;height:30px;} }
+.heat-colours{display:flex;flex-wrap:wrap;align-items:center;gap:12px;} .heat-colours button{width:34px;height:34px;padding:0;border-radius:50%;} .heat-colours [aria-pressed="true"],.heat-any:has([data-on]){box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink);}
+.heat-any{position:relative;width:34px;height:34px;border-radius:50%;background:conic-gradient(#e33,#ec0,#3b4,#0bc,#36f,#b3d,#e33);cursor:pointer;} .heat-any input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;} .heat-any:focus-within{outline:2.5px solid var(--accent);outline-offset:3px;}
+@media (max-width:640px){ .heat{padding:14px;} }
 /* Decks that fill themselves */
 .auto-decks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;align-items:start;margin-bottom:28px;}
 .auto-decks .auto-deck{grid-column:auto;} .auto-decks .auto-deck.open{grid-column:1/-1;}
@@ -1083,13 +1092,13 @@ function markReset(){ const m = metaLoad(); m.resetAt = Date.now(); m.stamp.atte
 // ---- merging ----
 function localBlob(){
   return { progress:loadJSON(PROGRESS_KEY,{}), qstate:loadJSON(QSTATE_KEY,{}), attempts:loadJSON(ATTEMPTS_KEY,[]),
-           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), roadmaps:loadJSON(ROADMAP_KEY,{}), shop:loadJSON(SHOP_KEY,{}), meta:metaLoad() };
+           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), roadmaps:loadJSON(ROADMAP_KEY,{}), prefs:loadJSON(PREFS_KEY,{}), shop:loadJSON(SHOP_KEY,{}), meta:metaLoad() };
 }
 function localHasData(){
   const b = localBlob();
   return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
 }
-function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
+function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
 function maxMap(a, b){ const o = {...(a||{})}; for(const k in (b||{})) o[k] = Math.max(o[k]||0, b[k]||0); return o; }
 function deriveProgress(attempts){
   const by = {};
@@ -1210,7 +1219,7 @@ function mergeBlobs(L, R){
   const shop = { active:(la.t||0)>=(ra.t||0) ? la : ra };
   if(!shop.active.id) shop.active = {id:"classic", t:0};
 
-  const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), shop, meta };
+  const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), prefs:((R.prefs||{}).t||0)>((L.prefs||{}).t||0) ? R.prefs : (L.prefs||{}), shop, meta };
   migrateBlob(merged);
   return merged;
 }
@@ -1224,6 +1233,7 @@ function writeLocal(b){
     localStorage.setItem(REPORTS_KEY, JSON.stringify(b.reports));
     localStorage.setItem(DECKS_KEY, JSON.stringify(b.decks||[]));
     localStorage.setItem(ROADMAP_KEY, JSON.stringify(b.roadmaps||{}));
+    localStorage.setItem(PREFS_KEY, JSON.stringify(b.prefs||{}));
     localStorage.setItem(SHOP_KEY, JSON.stringify(b.shop||{}));
     metaSave(b.meta);
   }catch(e){} finally{ applyingRemote = false; }
@@ -1315,7 +1325,7 @@ function setBar(status){
     unavailable:`<span class="err">Log in can't load on this browser or network (an ad blocker or school Wi-Fi filter may be blocking it). Progress is saving on this device.</span> <button class="link-btn" onclick="location.reload()">Try again</button>`
   };
   let right = "";
-  if(user) right = `<span class="acct-who"><button class="link-btn acct-name" data-go-account title="Your account">${user.username ? "@"+esc(user.username) : esc(user.email||"")}</button><button class="link-btn" id="logoutBtn">Log out</button></span>`;
+  if(user) right = `<span class="acct-who"><button class="link-btn acct-name" data-go-account title="Your settings">${user.username ? "@"+esc(user.username) : esc(user.email||"")}</button><button class="link-btn" id="logoutBtn">Log out</button></span>`;
   else if(barStatus==="guest") right = `<button class="link-btn" id="showLoginBtn">Log in or create account</button>`;
   el.innerHTML = `<div class="acct-status">${msgs[barStatus]||""}</div>${right}`;
   const lo = document.getElementById("logoutBtn"); if(lo) lo.onclick = logOut;
@@ -2186,8 +2196,12 @@ function ago(ts){
 }
 // ---- questions answered each day, over the last year ----
 const HEAT_COLOURS = { Green:"#2da44e", Blue:"#2f6fed", Purple:"#8b46d6", Pink:"#d63384", Red:"#d9382b", Orange:"#e8710a", Gold:"#c99700", Teal:"#12908e" };
-const HEAT_KEY = "alevel_maths_heat_colour_v1";
-function heatColour(){ let c = ""; try{ c = localStorage.getItem(HEAT_KEY)||""; }catch(e){} return /^#[0-9a-f]{6}$/i.test(c) ? c : HEAT_COLOURS.Green; }
+// Nickname and heatmap colour, set on the Settings page and saved with the student's progress.
+const PREFS_KEY = "alevel_maths_prefs_v1";
+function loadPrefs(){ return loadJSON(PREFS_KEY, {}) || {}; }
+function savePrefs(change){ const p = { ...loadPrefs(), ...change }; saveJSON(PREFS_KEY, { nickname:p.nickname||"", heat:p.heat||"", t:Date.now() }); }
+function heatColour(){ const c = String(loadPrefs().heat||""); return /^#[0-9a-f]{6}$/i.test(c) ? c : HEAT_COLOURS.Green; }
+function greetingName(){ return String(loadPrefs().nickname||"").trim().slice(0, 30) || (user && user.username) || ""; }
 function dayKey(d){ return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; }
 function heatmapHtml(){
   const perDay = {}, today = new Date(dayStart(Date.now()));
@@ -2203,29 +2217,43 @@ function heatmapHtml(){
     cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
   }
   let streak = 0; for(let n = perDay[dayKey(today)] ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
-  const c = heatColour(), preset = Object.values(HEAT_COLOURS).includes(c);
   const summary = total ? `${plural(total, "question")} answered in the last year, on ${plural(active, "day")}` : "Answer a question and today's square fills in";
-  return `<section class="heat" style="--heat:${c}"><div class="heat-top"><h2>${summary}</h2>${streak>1 ? `<b>${streak}-day streak</b>` : ""}</div>
+  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>${summary}</h2>${streak>1 ? `<b>${streak}-day streak</b>` : ""}</div>
     <div class="heat-scroll" tabindex="0" role="group" aria-label="Questions answered each day"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
       <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
     <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Tap a square to see that day</span>
-      <span class="heat-key" aria-hidden="true">Less ${[0,1,2,3,4].map(l=>`<i data-l="${l}"></i>`).join("")} More</span>
-      <span class="heat-colours" role="group" aria-label="Heatmap colour">${Object.entries(HEAT_COLOURS).map(([n, v])=>`<button type="button" data-heat-colour="${v}" style="background:${v}" aria-label="${n}" title="${n}" aria-pressed="${v===c}"></button>`).join("")}<label class="heat-any" title="Any colour"><input type="color" id="heatAny" value="${c}" aria-label="Pick any colour" ${preset?"":'data-on="1"'}></label></span></div></section>`;
+      <span class="heat-key" aria-hidden="true">Less ${[0,1,2,3,4].map(l=>`<i data-l="${l}"></i>`).join("")} More</span></div></section>`;
+}
+function yourSettingsHtml(){
+  const c = heatColour(), preset = Object.values(HEAT_COLOURS).includes(c);
+  return `<div class="card"><h2 style="font-size:1rem;">Nickname</h2>
+      <div class="sub" style="margin:0 0 10px;">Your home page greets you with this. Only you can see it. Leave it empty to use ${user ? "your username" : "no name"}.</div>
+      <form class="nick-form" id="nickForm"><input type="text" id="nickInput" maxlength="30" autocomplete="nickname" aria-label="Nickname" placeholder="${esc((user && user.username) || "e.g. Sam")}" value="${esc(state.nickDraft ?? loadPrefs().nickname ?? "")}"><button class="btn-primary">Save</button></form></div>
+    <div class="card heat-setting" style="--heat:${c}"><h2 style="font-size:1rem;">Heatmap colour</h2>
+      <div class="sub" style="margin:0 0 12px;">Used for the daily squares on your home page.</div>
+      <div class="heat-colours" role="group" aria-label="Heatmap colour">${Object.entries(HEAT_COLOURS).map(([n, v])=>`<button type="button" data-heat-colour="${v}" style="background:${v}" aria-label="${n}" title="${n}" aria-pressed="${v===c}"></button>`).join("")}<label class="heat-any" title="Any colour"><input type="color" id="heatAny" value="${c}" aria-label="Pick any colour" ${preset?"":'data-on="1"'}></label></div>
+      <div class="heat-preview" aria-hidden="true">${[1,3,0,2,4,1,2,0,3,4,2,1,4,3].map(l=>`<i data-l="${l}"></i>`).join("")}</div></div>`;
+}
+function attachYourSettings(){
+  const form = document.getElementById("nickForm"); if(!form) return;
+  document.getElementById("nickInput").oninput = e=>{ state.nickDraft = e.target.value; };      // kept if the page is redrawn before saving
+  form.onsubmit = e=>{ e.preventDefault(); state.nickDraft = null; savePrefs({ nickname:document.getElementById("nickInput").value.trim().slice(0, 30) }); const n = greetingName(); socialToast(n ? `Saved. Your home page now says “Welcome ${n}”.` : "Saved. Your home page now just says “Welcome”."); };
+  const box = document.querySelector(".heat-setting"), any = document.getElementById("heatAny");
+  const show = c=>{ box.style.setProperty("--heat", c); any.value = c;
+    let preset = false; box.querySelectorAll("[data-heat-colour]").forEach(b=>{ const on = b.dataset.heatColour===c; preset ||= on; b.setAttribute("aria-pressed", String(on)); });
+    any.toggleAttribute("data-on", !preset); };
+  box.querySelectorAll("[data-heat-colour]").forEach(b=>{ b.onclick = ()=>{ show(b.dataset.heatColour); savePrefs({ heat:b.dataset.heatColour }); animateIn(b, [{ transform:"scale(1)" }, { transform:"scale(1.3)" }, { transform:"scale(1)" }], 260, "ease-out"); }; });
+  any.oninput = ()=>show(any.value); any.onchange = ()=>{ show(any.value); savePrefs({ heat:any.value }); };
 }
 function attachHeatmap(){
   const box = document.querySelector(".heat"); if(!box) return;
-  const scroll = box.querySelector(".heat-scroll"), note = document.getElementById("heatNote"), any = document.getElementById("heatAny");
+  const scroll = box.querySelector(".heat-scroll"), note = document.getElementById("heatNote");
   scroll.scrollLeft = scroll.scrollWidth;                   // newest weeks first on narrow screens
   const show = e=>{ const t = e.target.dataset?.heat; if(t) note.textContent = t; };
   scroll.onpointerover = show; scroll.onclick = show;
-  const pick = c=>{ try{ localStorage.setItem(HEAT_KEY, c); }catch(e){} box.style.setProperty("--heat", c); any.value = c;
-    let preset = false; box.querySelectorAll("[data-heat-colour]").forEach(b=>{ const on = b.dataset.heatColour===c; preset ||= on; b.setAttribute("aria-pressed", String(on)); });
-    any.toggleAttribute("data-on", !preset); };
-  box.querySelectorAll("[data-heat-colour]").forEach(b=>{ b.onclick = ()=>{ pick(b.dataset.heatColour); animateIn(b, [{ transform:"scale(1)" }, { transform:"scale(1.3)" }, { transform:"scale(1)" }], 260, "ease-out"); }; });
-  any.oninput = ()=>pick(any.value);
 }
 function renderHome(){
-  const name = user && user.username ? user.username : "";
+  const name = greetingName();
   const attempts = loadAttempts();
   const lastA = attempts.reduce((b,a)=>(!b || (a.ts||0)>(b.ts||0)) ? a : b, null);
   const lastSid = lastA ? subjectOf(lastA) : null;
@@ -2254,7 +2282,7 @@ function renderHome(){
   }).join("");
   return `
     <div class="page-head"><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
-      <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}${coinPillHtml()}</div></div>
+      <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" data-go-account>Settings</button>${coinPillHtml()}</div></div>
     ${cont}
     ${heatmapHtml()}
     ${groups}
@@ -2768,7 +2796,7 @@ function termsAccepted(){ return !!(user && user.user_metadata && user.user_meta
 function contactHtml(){ return CONTACT_EMAIL ? `<a href="mailto:${esc(CONTACT_EMAIL)}">${esc(CONTACT_EMAIL)}</a>` : "the site owner"; }
 function footerHtml(){
   if(state.screen==="practice") return "";
-  return `<footer class="site-footer"><a href="privacy.html" target="_blank" rel="noopener">Privacy</a><span>·</span><a href="terms.html" target="_blank" rel="noopener">Rules</a>${user ? `<span>·</span><button class="link-btn" data-go-account>Account</button>` : ""}${CONTACT_EMAIL ? `<span>·</span><a href="mailto:${esc(CONTACT_EMAIL)}">Contact</a>` : ""}${safeUrl(SUPPORT_URL) ? `<span>·</span><a href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">Support the site</a>` : ""}</footer>`;
+  return `<footer class="site-footer"><a href="privacy.html" target="_blank" rel="noopener">Privacy</a><span>·</span><a href="terms.html" target="_blank" rel="noopener">Rules</a><span>·</span><button class="link-btn" data-go-account>Settings</button>${CONTACT_EMAIL ? `<span>·</span><a href="mailto:${esc(CONTACT_EMAIL)}">Contact</a>` : ""}${safeUrl(SUPPORT_URL) ? `<span>·</span><a href="${esc(SUPPORT_URL)}" target="_blank" rel="noopener">Support the site</a>` : ""}</footer>`;
 }
 
 // ---------- reporting ----------
@@ -2807,7 +2835,7 @@ async function sendReport(btn){
   }catch(e){ btn.disabled = false; socialToast(socialErr(e).replace("social-and-coins-setup.sql", "safety-and-privacy-setup.sql")); }
 }
 async function blockUser(uid, name){
-  if(!confirm(`Block @${name}?\n\nThey won't be able to send you decks, friend requests or group invites, and you'll stop being friends. They won't be told. You can unblock them from your Account page.`)) return;
+  if(!confirm(`Block @${name}?\n\nThey won't be able to send you decks, friend requests or group invites, and you'll stop being friends. They won't be told. You can unblock them from your Settings page.`)) return;
   try{ await rpc("block_user", { p_user:uid }); }
   catch(e){ socialToast(socialErr(e).replace("social-and-coins-setup.sql", "safety-and-privacy-setup.sql")); return; }
   await loadSocial(); loadInbox();
@@ -2824,11 +2852,13 @@ async function loadAccount(){
   account.loaded = true;
   if(state.screen==="account") render();
 }
-function goAccount(){ state.backTo = state.screen; state.screen = "account"; render(); window.scrollTo(0,0); loadAccount(); }
+function goAccount(){ state.nickDraft = null; state.backTo = state.screen; state.screen = "account"; render(); window.scrollTo(0,0); if(user) loadAccount(); }
 function renderAccount(){
-  if(!user) return `<div class="toprow"><h2>Account</h2></div><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>${HELP_BOX}`;
+  if(!user) return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>${yourSettingsHtml()}<h2 class="shelf-name">Account</h2><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>${HELP_BOX}`;
   const since = user.created_at ? new Date(user.created_at).toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"}) : "";
-  return `<div class="toprow"><h2>Account</h2><button class="link-btn" id="accountBackBtn">Back</button></div>
+  return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>
+    ${yourSettingsHtml()}
+    <h2 class="shelf-name">Account</h2>
     <div class="card">
       <div class="social-name">@${esc(user.username||"")}</div>
       <div class="qlist-topic">${esc(user.email||"")}${since ? ` · joined ${since}` : ""}</div>
@@ -4848,6 +4878,7 @@ function render(){
   attachRoadmap();
   attachAutoDecks();
   attachHeatmap();
+  attachYourSettings();
   updateTabBar();
   slideBubbles();
   animatePractice();
