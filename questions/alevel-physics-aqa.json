@@ -4752,6 +4752,45 @@
      "paper": "",
      "subtopic": "Determining g with a pendulum",
      "table": "Length / m | Time for 20 oscillations / s\n0.400 | 25.5\n0.600 | 31.3\n0.800 | 36.1\n1.000 | 40.3"
+    },
+    {
+     "id": "phys-aqa-spec-constantan-resistivity",
+     "marks": 7,
+     "prompt": "A student measures the diameter of a constantan wire at four places. The readings are 0.38 mm, 0.37 mm, 0.39 mm and 0.38 mm. The student then measures the resistance R of different lengths L of the wire. The graph of R against L is a straight line through the origin with gradient 4.30 Ω m⁻¹.\n(a) Calculate the resistivity of constantan. (3)\n(b) The uncertainty in the mean diameter is ±0.01 mm. Calculate the percentage uncertainty in the cross-sectional area. (2)\n(c) Explain why the diameter is measured at several places along the wire. (1)\n(d) Explain why the current is kept small. (1)",
+     "hints": [
+      "R = ρL/A, so the gradient is ρ/A.",
+      "The area depends on the diameter squared."
+     ],
+     "solution": "(a) Mean diameter = 0.38 mm, so A = π × (0.19 × 10⁻³)² = 1.13 × 10⁻⁷ m² [M1]\nρ = gradient × A = 4.30 × 1.13 × 10⁻⁷ [M1]\n= 4.9 × 10⁻⁷ Ω m [A1]\n(b) Percentage uncertainty in the diameter = 0.01 ÷ 0.38 × 100 = 2.6% [M1]\nPercentage uncertainty in the area = 2 × 2.6 = 5.3% [A1]\n(c) The wire may not have the same thickness all the way along, so a mean is more accurate [B1]\n(d) A large current would heat the wire and change its resistance [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Resistivity of a wire"
+    },
+    {
+     "id": "phys-aqa-spec-light-gate-free-fall",
+     "marks": 7,
+     "prompt": "A student drops a steel ball from rest and measures the time t that it takes to fall a distance s. The student repeats this for different distances and plots s on the y-axis against t² on the x-axis. The best-fit line is straight with gradient 4.86 m s⁻².\n(a) Describe how the student could measure t accurately with electronic equipment. (2)\n(b) Use the gradient to calculate a value for g. (2)\n(c) Calculate the percentage difference between this value and 9.81 m s⁻². (1)\n(d) The line crosses the s-axis slightly above the origin. Suggest one cause and state the type of error it shows. (2)",
+     "hints": [
+      "Compare s = ½gt² with y = mx + c.",
+      "What might be wrong with every measurement of s or t by the same amount?"
+     ],
+     "solution": "(a) Hold the ball with an electromagnet, and start the timer when the electromagnet is switched off [B1]\nStop the timer when the ball breaks a light beam or hits a trapdoor switch [B1]\n(b) s = ½gt², so gradient = g/2 [M1]\ng = 2 × 4.86 = 9.72 m s⁻² [A1]\n(c) (9.81 − 9.72) ÷ 9.81 × 100 = 0.92% [B1]\n(d) For example, every distance was measured from the wrong point on the ball, so each value of s is too large by the same amount [B1]\nThis is a systematic error [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Measuring g by free fall"
+    },
+    {
+     "id": "phys-aqa-spec-log-discharge-line",
+     "marks": 6,
+     "prompt": "A capacitor discharges through a 47 kΩ resistor. A student records the potential difference V at different times t and plots ln V against t, where V is in volts. The best-fit line has gradient −0.0455 s⁻¹ and crosses the ln V axis at 2.20.\n(a) Calculate the capacitance. (3)\n(b) Calculate the potential difference at t = 0. (1)\n(c) Calculate the time taken for the potential difference to halve. (2)",
+     "hints": [
+      "Take natural logs of V = V₀e^(−t/RC).",
+      "The intercept is ln V₀."
+     ],
+     "solution": "(a) ln V = ln V₀ − t/RC, so gradient = −1/RC [M1]\nC = 1 ÷ (0.0455 × 47 × 10³) [M1]\n= 4.7 × 10⁻⁴ F [A1]\n(b) V₀ = e^2.20 = 9.0 V [B1]\n(c) t = ln 2 ÷ 0.0455 [M1]\n= 15 s [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Exponential decay"
     }
    ]
   },
@@ -5252,6 +5291,32 @@
      "year": "June 2018",
      "paper": "AQA 7408 Paper 3B Q4",
      "subtopic": "CMB"
+    },
+    {
+     "id": "phys-aqa-spec-refractor-moon",
+     "marks": 7,
+     "prompt": "A refracting telescope in normal adjustment has an objective lens of focal length 1.20 m and diameter 0.15 m, and an eyepiece lens of focal length 25 mm.\n(a) Calculate the angular magnification. (1)\n(b) Calculate the distance between the lenses. (1)\n(c) Calculate the minimum angular resolution for light of wavelength 550 nm. (1)\n(d) The Moon is 3.8 × 10⁸ m away. Calculate the smallest distance between two points on the Moon that the telescope can just resolve. (2)\n(e) Give two reasons why large modern telescopes use mirrors instead of lenses. (2)",
+     "hints": [
+      "In normal adjustment, the focal points of the two lenses are in the same place.",
+      "Use the Rayleigh criterion, θ ≈ λ/D, then the small-angle rule s = rθ."
+     ],
+     "solution": "(a) 1.20 ÷ 0.025 = 48 [B1]\n(b) 1.20 + 0.025 = 1.225 m [B1]\n(c) θ ≈ 550 × 10⁻⁹ ÷ 0.15 = 3.7 × 10⁻⁶ rad [B1]\n(d) s = rθ = 3.8 × 10⁸ × 3.67 × 10⁻⁶ [M1]\n= 1.4 × 10³ m [A1]\n(e) Mirrors do not cause chromatic aberration [B1]\nA mirror can be supported across its whole back, but a large lens can only be held at its edge and bends under its own weight [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Telescopes and resolution"
+    },
+    {
+     "id": "phys-aqa-spec-parallax-white-star",
+     "marks": 8,
+     "prompt": "A star has a parallax angle of 0.0125 arcseconds and an apparent magnitude of 6.4. The peak of its black-body spectrum is at a wavelength of 290 nm. (Wien constant = 2.9 × 10⁻³ m K)\n(a) Calculate the absolute magnitude of the star. (3)\n(b) Calculate the surface temperature of the star. (2)\n(c) State the spectral class of the star. (1)\n(d) Explain why the hydrogen Balmer lines are strong in the spectrum of this star. (2)",
+     "hints": [
+      "Distance in parsecs = 1 ÷ parallax angle in arcseconds.",
+      "Which energy level must the electrons start from to absorb Balmer light?"
+     ],
+     "solution": "(a) d = 1 ÷ 0.0125 = 80 pc [B1]\nM = m − 5 log(d/10) = 6.4 − 5 log 8 [M1]\n= 1.9 [A1]\n(b) T = 2.9 × 10⁻³ ÷ 290 × 10⁻⁹ [M1]\n= 1.0 × 10⁴ K [A1]\n(c) A [B1]\n(d) At this temperature, many hydrogen atoms have electrons in the n = 2 level [B1]\nThese electrons absorb visible light at the Balmer wavelengths as they move to higher levels [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Classifying stars"
     }
    ]
   },

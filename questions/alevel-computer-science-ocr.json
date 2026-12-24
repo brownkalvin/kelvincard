@@ -1107,6 +1107,19 @@
      "Which stage would hold everything up if there were two ovens?"
     ],
     "solution": "(i) Pizzas 1 and 2 are prepared from 0 to 10 minutes [M1]\nBake 1 and 2 from 10 to 20 while 3 and 4 are prepared [M1]\nBake 3 and 4 from 20 to 30, so the order is finished after 30 minutes [A1]\n(ii) Spotting parts of a problem that can be done at the same time [B1]\ne.g. preparing pizzas 3 and 4 while 1 and 2 bake [B1]\n(iii) There is still only one chef, so preparation takes 20 minutes whatever the number of ovens [B1]"
+   },
+   {
+    "id": "cs-ocr-spec-porter-app-thinking",
+    "marks": 7,
+    "prompt": "A hospital wants an app that sends jobs to its porters. Each job has a pick-up point, a destination and a level of urgency.\n(a) Explain what is meant by abstraction, and give one detail about the hospital that the app could leave out. (2)\n(b) Break the problem down into three smaller problems. (3)\n(c) Explain why jobs should be held in a priority queue instead of an ordinary queue. (2)",
+    "hints": [
+     "Which facts about the building do not affect how a job is assigned?",
+     "What should happen when an urgent job arrives after several routine ones?"
+    ],
+    "solution": "(a) Removing details that are not needed to solve the problem [B1]\nFor example, the colour of the walls or the names of patients in rooms that are not part of a job [B1]\n(b) Adding a new job and its urgency [B1]\nChoosing which porter should do the job, for example the nearest free porter [B1]\nTelling the porter about the job and recording when it is finished [B1]\n(c) In an ordinary queue, jobs leave in the order they arrive, so an urgent job would have to wait [B1]\nIn a priority queue, the most urgent job leaves first [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Abstraction and decomposition"
    }
   ]
  },
@@ -1407,6 +1420,32 @@
      "An electric instrument is an instrument with something extra."
     ],
     "solution": "(i) A class Instrument with attributes name, serialNumber and onLoan [B1]\nA method such as lend(), which sets onLoan to true [B1]\nA second method such as returnItem() or isAvailable() [B1]\n(ii) Other code can only change them through the class's methods (encapsulation) [B1]\nSo checks can be made, e.g. an instrument that is already on loan can't be lent again [B1]\n(iii) Make a subclass ElectricInstrument that inherits everything from Instrument [B1]\nAdd a new attribute such as lastTestDate, and a method to record or check a test [B1]"
+   },
+   {
+    "id": "cs-ocr-spec-steps-recursion",
+    "marks": 8,
+    "prompt": "A recursive function is shown below. It is only called with whole numbers that are 1 or more.\nFUNCTION steps(n)\n  IF n = 1 THEN\n    RETURN 0\n  ELSE IF n MOD 2 = 0 THEN\n    RETURN 1 + steps(n DIV 2)\n  ELSE\n    RETURN 1 + steps(3 * n + 1)\n  ENDIF\nENDFUNCTION\n(a) Trace the call steps(5) and state the value returned. (3)\n(b) Identify the base case and explain why a recursive function needs one. (2)\n(c) Write an iterative version of the function in pseudocode. (3)",
+    "hints": [
+     "Write down the value of n in each call until n is 1.",
+     "Use a counter and a loop that stops when n is 1."
+    ],
+    "solution": "(a) steps(5) calls steps(16), which calls steps(8) [M1]\nthen steps(4), steps(2) and steps(1), which returns 0 [M1]\nThere are five calls after the first, so the value returned is 5 [A1]\n(b) The base case is n = 1, which returns 0 [B1]\nWithout a base case the function would keep calling itself until the call stack is full [B1]\n(c) count ← 0, then WHILE n ≠ 1 [B1]\nIF n MOD 2 = 0 THEN n ← n DIV 2, ELSE n ← 3 * n + 1 [B1]\ncount ← count + 1 inside the loop, and RETURN count after ENDWHILE [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Tracing recursion"
+   },
+   {
+    "id": "cs-ocr-spec-parking-space-classes",
+    "marks": 10,
+    "prompt": "A car park system has a class called ParkingSpace. It has the private attributes number and occupied. A new space is given its number when it is created, and it starts empty.\n(a) Write the class in pseudocode or a language you know. Include a constructor, a method park() that returns False if the space is already occupied and otherwise fills it and returns True, and a method leave() that empties the space. (6)\n(b) Explain why the attributes are private. (2)\n(c) ChargingSpace is a subclass of ParkingSpace. Its park() method also starts charging the car. Name and explain the feature of object-oriented programming that this uses. (2)",
+    "hints": [
+     "A constructor sets the starting value of every attribute.",
+     "The subclass has a method with the same name as one in its parent class."
+    ],
+    "solution": "(a) Class definition with private attributes number and occupied [B1]\nConstructor that takes the number as a parameter and stores it [B1]\nConstructor sets occupied to False [B1]\npark() returns False if occupied is True [B1]\nOtherwise park() sets occupied to True and returns True [B1]\nleave() sets occupied to False [B1]\n(b) Other parts of the program cannot change the attributes directly [B1]\nso they can only change through methods that check the action, such as park() [B1]\n(c) Polymorphism (overriding) [B1]\nThe subclass has its own version of park(), which is used instead of the version in the parent class [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Object-oriented programming"
    }
   ]
  },
@@ -1667,6 +1706,60 @@
     "year": "June 2022",
     "paper": "OCR Paper 2 Q5",
     "subtopic": "Graph traversal"
+   },
+   {
+    "id": "cs-ocr-spec-merge-sort-eight",
+    "marks": 7,
+    "prompt": "A merge sort is used to put this list into ascending order.\n42, 17, 63, 8, 29, 51, 12, 35\n(a) Show the contents of the lists after each stage of merging. (3)\n(b) Explain why the time complexity of a merge sort is O(n log n). (2)\n(c) A different list of 5000 items is already almost in order. Explain why an insertion sort may be a better choice for this list. (2)",
+    "hints": [
+     "The list is first split into single items. Then pairs are merged.",
+     "How many merging stages are there, and how much work is done in each one?"
+    ],
+    "solution": "(a) [17, 42] [8, 63] [29, 51] [12, 35] [B1]\n[8, 17, 42, 63] [12, 29, 35, 51] [B1]\n[8, 12, 17, 29, 35, 42, 51, 63] [B1]\n(b) The list is halved repeatedly, so there are about log₂ n merging stages [B1]\nEach stage handles all n items, which gives n × log n [B1]\n(c) Few items need to move, so an insertion sort takes close to O(n) time on this list [B1]\nIt also sorts in place, so it does not need the extra memory that a merge sort uses [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Merge sort"
+   },
+   {
+    "id": "cs-ocr-spec-astar-delivery-robot",
+    "marks": 8,
+    "prompt": "A delivery robot uses the A* algorithm to find the shortest path from S to G. The table shows the connections and their distances. The heuristic values are S = 7, A = 5, B = 5, C = 2 and G = 0.\n(a) S is expanded first. Calculate the f values of A and B at this point. (2)\n(b) Continue the algorithm to find the shortest path from S to G and its length. Show your working. (4)\n(c) State the purpose of the heuristic. (1)\n(d) Explain what may go wrong if a heuristic value is larger than the true distance to G. (1)",
+    "hints": [
+     "f = distance so far + heuristic value.",
+     "Always expand the open node with the lowest f value, and update a node if you find a shorter way to reach it."
+    ],
+    "solution": "(a) f(A) = 4 + 5 = 9 [B1]\nf(B) = 2 + 5 = 7 [B1]\n(b) Expand B: the distance to A through B is 2 + 1 = 3, so f(A) is updated to 8 [M1]\nf(C) = 2 + 7 + 2 = 11 [M1]\nExpand A: f(G) = 3 + 5 + 0 = 8, which is the lowest value [M1]\nThe shortest path is S → B → A → G, with length 8 [A1]\n(c) It estimates the distance left to the goal, so that the search explores the most promising nodes first [B1]\n(d) The algorithm may ignore a node that is on the shortest path, so the path it finds may not be the shortest [B1]",
+    "table": "Connection | Distance\nS–A | 4\nS–B | 2\nA–B | 1\nA–G | 5\nB–C | 7\nC–G | 2",
+    "year": "",
+    "paper": "",
+    "subtopic": "A* algorithm"
+   },
+   {
+    "id": "cs-ocr-spec-ordered-linked-list",
+    "marks": 8,
+    "prompt": "An ordered linked list of plant names is stored in the arrays data and next. The table shows the current contents. The start pointer is 2 and the next free position is 4. A next value of −1 marks the end of the list.\n(a) The name Iris is added so that the list stays in alphabetical order. State every value that changes or is added. (3)\n(b) Explain one advantage of a linked list over an array when items are inserted into an ordered list. (1)\n(c) Write an algorithm in pseudocode that outputs all the names in order. (4)",
+    "hints": [
+     "Follow the pointers from the start to see the current order.",
+     "Which item should point to Iris, and where should Iris point?"
+    ],
+    "solution": "(a) data[4] is set to \"Iris\" [B1]\nnext[4] is set to 3, so that Iris points to Lily [B1]\nnext[0] is changed from 3 to 4, so that Fern points to Iris [B1]\n(b) Only pointers change, so the other items do not have to be moved [B1]\n(c) current ← start [B1]\nWHILE current ≠ −1 [B1]\nOUTPUT data[current] [B1]\ncurrent ← next[current], then ENDWHILE [B1]",
+    "table": "Position | data | next\n0 | Fern | 3\n1 | Rose | −1\n2 | Aster | 0\n3 | Lily | 1\n4 |   |  ",
+    "year": "",
+    "paper": "",
+    "subtopic": "Linked lists"
+   },
+   {
+    "id": "cs-ocr-spec-binary-search-stock",
+    "marks": 9,
+    "prompt": "A sorted array called codes holds these 11 stock codes in positions 0 to 10.\n104, 117, 123, 138, 145, 152, 160, 171, 189, 196, 203\n(a) Show the steps of a binary search for 171. Use mid = (low + high) DIV 2. (3)\n(b) State the greatest number of items that a binary search needs to check in a sorted array of 5000 items. (1)\n(c) Write a binary search algorithm in pseudocode that returns the position of target, or −1 if it is not in the array. (5)",
+    "hints": [
+     "After each comparison, move low or high past mid.",
+     "Find the smallest power of 2 that is greater than 5000."
+    ],
+    "solution": "(a) low = 0, high = 10, mid = 5: 152 < 171, so low = 6 [B1]\nmid = 8: 189 > 171, so high = 7 [B1]\nmid = 6: 160 < 171, so low = 7; then mid = 7: 171 is found [B1]\n(b) 13 [B1]\n(c) low ← 0 and high ← length of codes − 1 [B1]\nWHILE low ≤ high, with mid ← (low + high) DIV 2 inside the loop [B1]\nIF codes[mid] = target THEN RETURN mid [B1]\nELSE IF codes[mid] < target THEN low ← mid + 1, ELSE high ← mid − 1 [B1]\nAfter the loop, RETURN −1 [B1]",
+    "year": "",
+    "paper": "",
+    "subtopic": "Binary search"
    }
   ]
  }

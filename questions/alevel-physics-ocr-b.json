@@ -5212,6 +5212,45 @@
      "paper": "",
      "subtopic": "Determining g with a pendulum",
      "table": "Length / m | Time for 25 oscillations / s\n0.400 | 31.8\n0.600 | 39.0\n0.800 | 45.0\n1.000 | 50.3"
+    },
+    {
+     "id": "phys-ocrb-spec-constantan-resistivity",
+     "marks": 7,
+     "prompt": "A student measures the diameter of a constantan wire at four places. The readings are 0.38 mm, 0.37 mm, 0.39 mm and 0.38 mm. The student then measures the resistance R of different lengths L of the wire. The graph of R against L is a straight line through the origin with gradient 4.30 Ω m⁻¹.\n(a) Calculate the resistivity of constantan. (3)\n(b) The uncertainty in the mean diameter is ±0.01 mm. Calculate the percentage uncertainty in the cross-sectional area. (2)\n(c) Explain why the diameter is measured at several places along the wire. (1)\n(d) Explain why the current is kept small. (1)",
+     "hints": [
+      "R = ρL/A, so the gradient is ρ/A.",
+      "The area depends on the diameter squared."
+     ],
+     "solution": "(a) Mean diameter = 0.38 mm, so A = π × (0.19 × 10⁻³)² = 1.13 × 10⁻⁷ m² [M1]\nρ = gradient × A = 4.30 × 1.13 × 10⁻⁷ [M1]\n= 4.9 × 10⁻⁷ Ω m [A1]\n(b) Percentage uncertainty in the diameter = 0.01 ÷ 0.38 × 100 = 2.6% [M1]\nPercentage uncertainty in the area = 2 × 2.6 = 5.3% [A1]\n(c) The wire may not have the same thickness all the way along, so a mean is more accurate [B1]\n(d) A large current would heat the wire and change its resistance [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Resistivity of a wire"
+    },
+    {
+     "id": "phys-ocrb-spec-light-gate-free-fall",
+     "marks": 7,
+     "prompt": "A student drops a steel ball from rest and measures the time t that it takes to fall a distance s. The student repeats this for different distances and plots s on the y-axis against t² on the x-axis. The best-fit line is straight with gradient 4.86 m s⁻².\n(a) Describe how the student could measure t accurately with electronic equipment. (2)\n(b) Use the gradient to calculate a value for g. (2)\n(c) Calculate the percentage difference between this value and 9.81 m s⁻². (1)\n(d) The line crosses the s-axis slightly above the origin. Suggest one cause and state the type of error it shows. (2)",
+     "hints": [
+      "Compare s = ½gt² with y = mx + c.",
+      "What might be wrong with every measurement of s or t by the same amount?"
+     ],
+     "solution": "(a) Hold the ball with an electromagnet, and start the timer when the electromagnet is switched off [B1]\nStop the timer when the ball breaks a light beam or hits a trapdoor switch [B1]\n(b) s = ½gt², so gradient = g/2 [M1]\ng = 2 × 4.86 = 9.72 m s⁻² [A1]\n(c) (9.81 − 9.72) ÷ 9.81 × 100 = 0.92% [B1]\n(d) For example, every distance was measured from the wrong point on the ball, so each value of s is too large by the same amount [B1]\nThis is a systematic error [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Measuring g by free fall"
+    },
+    {
+     "id": "phys-ocrb-spec-log-discharge-line",
+     "marks": 6,
+     "prompt": "A capacitor discharges through a 47 kΩ resistor. A student records the potential difference V at different times t and plots ln V against t, where V is in volts. The best-fit line has gradient −0.0455 s⁻¹ and crosses the ln V axis at 2.20.\n(a) Calculate the capacitance. (3)\n(b) Calculate the potential difference at t = 0. (1)\n(c) Calculate the time taken for the potential difference to halve. (2)",
+     "hints": [
+      "Take natural logs of V = V₀e^(−t/RC).",
+      "The intercept is ln V₀."
+     ],
+     "solution": "(a) ln V = ln V₀ − t/RC, so gradient = −1/RC [M1]\nC = 1 ÷ (0.0455 × 47 × 10³) [M1]\n= 4.7 × 10⁻⁴ F [A1]\n(b) V₀ = e^2.20 = 9.0 V [B1]\n(c) t = ln 2 ÷ 0.0455 [M1]\n= 15 s [A1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Exponential decay"
     }
    ]
   },
@@ -5569,6 +5608,32 @@
      "year": "November 2021",
      "paper": "OCR H557 Paper 1 Q36",
      "subtopic": "Battery charge"
+    },
+    {
+     "id": "phys-ocrb-spec-ice-sheet-radar",
+     "marks": 8,
+     "prompt": "Read this passage, then answer the questions.\n\"Scientists measure the thickness of an ice sheet from an aircraft. A radar transmitter sends short pulses of radio waves down into the ice. Some of each pulse is reflected where the ice meets the rock below, and the time before the echo returns gives the depth. The waves travel at 1.68 × 10⁸ m s⁻¹ in ice.\"\n(speed of light in air = 3.00 × 10⁸ m s⁻¹)\n(a) An echo from the rock arrives 35.0 μs after the pulse enters the ice. Calculate the thickness of the ice. (2)\n(b) Calculate the refractive index of ice for these waves. (1)\n(c) The waves have a frequency of 60 MHz. Calculate their wavelength in ice. (2)\n(d) Explain why the pulses must be short. (1)\n(e) Give two reasons why the echo is much weaker than the pulse that was sent. (2)",
+     "hints": [
+      "The pulse travels down and back up.",
+      "The frequency does not change when the waves enter the ice."
+     ],
+     "solution": "(a) Distance travelled = 1.68 × 10⁸ × 35.0 × 10⁻⁶ = 5880 m [M1]\nThickness = 5880 ÷ 2 = 2940 m [A1]\n(b) 3.00 × 10⁸ ÷ 1.68 × 10⁸ = 1.79 [B1]\n(c) λ = v/f = 1.68 × 10⁸ ÷ 60 × 10⁶ [M1]\n= 2.8 m [A1]\n(d) So that a pulse has ended before its echo returns, or so that echoes from layers close together do not overlap [B1]\n(e) The waves spread out as they travel [B1]\nSome energy is absorbed by the ice, or only part of the pulse is reflected at the rock [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Reading a physics article"
+    },
+    {
+     "id": "phys-ocrb-spec-solar-sail-craft",
+     "marks": 8,
+     "prompt": "Read this passage, then answer the questions.\n\"A solar sail is a thin mirror that is pushed along by sunlight. Photons carry momentum, so a photon that bounces off the sail gives it a tiny push. The force on a perfectly reflecting sail that faces the Sun is F = 2IA/c, where I is the intensity of the light and A is the area of the sail. The force is very small, but it never needs fuel.\"\nA test craft of mass 5.0 kg has a sail of area 32 m². The intensity of sunlight near the Earth is 1360 W m⁻². (c = 3.00 × 10⁸ m s⁻¹)\n(a) Calculate the force on the sail. (2)\n(b) Calculate the acceleration of the craft caused by this force. (1)\n(c) Calculate the gain in speed after 30 days if the acceleration stays constant. (2)\n(d) Explain why a reflecting sail feels twice the force that a black sail would feel. (2)\n(e) State what happens to the force if the craft moves to twice the distance from the Sun. (1)",
+     "hints": [
+      "Change 30 days into seconds.",
+      "Compare the change in momentum of a photon that bounces back with one that is absorbed."
+     ],
+     "solution": "(a) F = 2 × 1360 × 32 ÷ 3.00 × 10⁸ [M1]\n= 2.9 × 10⁻⁴ N [A1]\n(b) a = 2.9 × 10⁻⁴ ÷ 5.0 = 5.8 × 10⁻⁵ m s⁻² [B1]\n(c) t = 30 × 24 × 3600 = 2.59 × 10⁶ s [M1]\nΔv = 5.8 × 10⁻⁵ × 2.59 × 10⁶ = 150 m s⁻¹ [A1]\n(d) A reflected photon reverses its momentum, so its momentum changes by 2p, but an absorbed photon's momentum changes by p [B1]\nForce is the rate of change of momentum, so the force is doubled [B1]\n(e) It falls to a quarter [B1]",
+     "year": "",
+     "paper": "",
+     "subtopic": "Reading a physics article"
     }
    ]
   }

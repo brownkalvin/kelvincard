@@ -669,6 +669,15 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .ls-doc .pd-q{padding:12px 0 8px;} .ls-doc .pd-total{display:none;}
 .ls-review{break-inside:avoid;page-break-inside:avoid;} .ls-review p{margin:12px 0 26px;border-bottom:1.5px dotted #111;padding-bottom:22px;}
 .ls-hints{font-size:.86rem;color:#444;margin:4px 0 6px;padding-left:18px;}
+.rp-doc{--font:Arial,Helvetica,sans-serif;font-family:Arial,Helvetica,sans-serif;}   /* its small numbers in formulas print clearly */
+.rp-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 32px;margin-bottom:18px;}
+.rp-card h3{margin:0;} .rp-card .sub{margin:2px 0 6px;}
+.rp-list{list-style:none;margin:0;padding:0;}
+.rp-row{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;padding:8px 0;border-top:.5px solid var(--line);}
+.rp-name{flex:1 1 170px;} .rp-name span{display:block;color:var(--sub);font-size:.82rem;}
+.rp-links{display:flex;flex-wrap:wrap;}
+.rp-cover .rp-facts{display:flex;gap:32px;border:solid #111;border-width:1.5px 0;padding:8px 0;margin-top:14px;} .pd-instr p{margin:2px 0 0;}
+.rp-lines{margin-top:8px;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent calc(8.5mm - 1px),#9aa3ad calc(8.5mm - 1px),#9aa3ad 8.5mm);-webkit-print-color-adjust:exact;print-color-adjust:exact;}
 .pd-end{text-align:center;font-weight:800;margin-top:18px;letter-spacing:.03em;}
 .pd-sub{font-size:1rem;margin:18px 0 6px;color:#111;text-transform:none;letter-spacing:0;break-after:avoid;page-break-after:avoid;}
 .pd-qhead,.pd-head{break-after:avoid;page-break-after:avoid;}
@@ -692,6 +701,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   body.printing-paper .wrap{max-width:none;padding:0 !important;margin:0;}
   body.printing-paper::before{display:none !important;}
   body.printing-paper .paper-doc{border:none;padding:0;margin:0;border-radius:0;box-shadow:none;}
+  body.printing-paper .rp-cover{border-bottom:none;break-after:page;page-break-after:always;}
   body.printing-paper .pd-q{border-bottom:1px solid #999;}
   body.printing-paper .al-page{min-height:245mm;border-top:none;margin-top:0;padding-top:0;}
   body.printing-paper .qtable-wrap{overflow:visible;}
@@ -1208,6 +1218,33 @@ function migrateBlob(b){
   }
   return changed;
 }
+// Questions can move to a different topic (the big GCSE science topics were split into smaller ones). Once a subject's
+// questions have loaded, answers saved under an old topic name move to the topic the question is in now, by question id.
+// Marks and ratings don't change. The stamp only just beats an unedited copy, so a rating edited on another device still wins.
+const bankTopics = {};
+function topicInBank(sid, qid){
+  const bank = SUBJECT_BANKS[sid]; if(!bank) return null;
+  if(!bankTopics[sid]) bankTopics[sid] = new Map(bank.flatMap(t=>t.questions.map(q=>[String(q.id), t.topic])));
+  return bankTopics[sid].get(String(qid)) || null;
+}
+function retagBlob(b){
+  const touched = new Set();
+  const attempts = (b.attempts||[]).map(a=>{
+    const now = topicInBank(subjectOf(a), a.qid);
+    if(!now || now===a.topic) return a;
+    touched.add(topicKey(a.subject, a.topic)); touched.add(topicKey(a.subject, now));
+    b.meta.stamp.attempts[a.id] = (b.meta.stamp.attempts[a.id]||0) + 1;
+    return { ...a, topic:now };
+  });
+  if(!touched.size) return false;
+  const progress = deriveProgress(attempts);                       // in the same order as mergeBlobs builds it, so equal data compares equal
+  Object.keys(b.progress||{}).forEach(k=>{ if(!progress[k] && !touched.has(k)) progress[k] = b.progress[k]; });
+  b.attempts = attempts; b.progress = progress;
+  return true;
+}
+function retagLocal(){
+  try{ const b = localBlob(); if(!retagBlob(b)) return; writeLocal(b); state.progress = loadProgress(); cloudSchedule(); }catch(e){ console.error("Couldn't update topic names:", e); }
+}
 function migrateLocalData(){
   try{ const b = localBlob(); if(migrateBlob(b)) writeLocal(b); }catch(e){}
 }
@@ -1286,6 +1323,7 @@ function mergeBlobs(L, R){
 
   const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), prefs:((R.prefs||{}).t||0)>((L.prefs||{}).t||0) ? R.prefs : (L.prefs||{}), shop, meta };
   migrateBlob(merged);
+  retagBlob(merged);
   return merged;
 }
 function writeLocal(b){
@@ -1973,8 +2011,8 @@ function studentTopics(attempts){
   const by = {};
   attempts.forEach(a=>{
     if(!a || !a.topic) return;
-    const sid = a.subject||"alevel-maths", k = sid+"|"+a.topic, m = a.marks||1;
-    const t = by[k] || (by[k] = { subject:sid, topic:String(a.topic), seen:0, possibleMarks:0, earnedPoints:0 });
+    const sid = a.subject||"alevel-maths", name = topicInBank(sid, a.qid) || String(a.topic), k = sid+"|"+name, m = a.marks||1;
+    const t = by[k] || (by[k] = { subject:sid, topic:name, seen:0, possibleMarks:0, earnedPoints:0 });
     t.seen++; t.possibleMarks += m; t.earnedPoints += ratingDelta(a.rating, a.hints, m);
   });
   return Object.values(by).map(t=>({...t, pct:pctFor(t)})).sort((a,b)=>a.pct-b.pct);
@@ -2118,7 +2156,7 @@ function bankStats(sid){
   const bank = SUBJECT_BANKS[sid]; if(!bank) return null;
   const st = { q:0, m:0, topics:0, filled:0, easy:0, medium:0, hard:0, calc:0, noncalc:0, typed:0, diagrams:0, cats:{} };
   bank.forEach(t=>{
-    const cat = t.category || "General";
+    const cat = areaOf(t);
     const c = st.cats[cat] || (st.cats[cat] = { q:0, m:0, topics:[] });
     const qs = t.questions || [];
     const marks = qs.reduce((n,q)=>n+(Math.max(1, parseInt(q.marks)||1)), 0);
@@ -2282,7 +2320,7 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "46";
+const QUESTIONS_VERSION = "48";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -2299,6 +2337,7 @@ function loadSubject(sid){
       if(!Array.isArray(topics)) throw new Error("Invalid question bank format");
       topics.forEach(t=>{ t.questions = Array.isArray(t.questions) ? t.questions : []; t.questions.forEach(q=>{ q.subject = sid; }); });
       SUBJECT_BANKS[sid] = topics; delete bankErrors[sid]; delete bankLoads[sid];
+      retagLocal();
       return topics;
     })
     .catch(e=>{ bankErrors[sid] = location.protocol==="file:" ? "file" : (/^HTTP 404/.test(e.message||"") ? "missing" : "network"); bankErrors[sid+"_detail"] = e.message||String(e); delete bankLoads[sid]; throw e; });
@@ -2382,8 +2421,35 @@ const TOPIC_SYMBOLS = {
   computer:[[/boolean|logic/,"A∧B"],[/functional/,"map"],[/sql|database/,"SQL"],[/data rep|topic 2/,"1010"],[/data struct|data types/,"[ ]"],[/big data/,"TB"],[/security/,"••••"],[/network|communic|exchang/,"IP"],[/ethic|legal|impact|issues|consequences/,"law"],[/memory/,"RAM"],[/architecture|organisation|processor/,"CPU"],[/software/,"OS"],[/theory/,"{ }"],
     [/robust/,"try:"],[/languages/,"IDE"],[/program/,"</>"],[/algorithm/,"if"],[/thinking|problem|systematic/,"1→2"],[/system|computers/,"CPU"]]
 };
+// The small GCSE science topics each have their own symbol, by exact name.
+const TOPIC_STAMPS = Object.fromEntries(`Cell structure=µm;Microscopy=×400;Cell specialisation=axon;Cell division=2n;Stem cells=1→2;Culturing microorganisms=agar;Diffusion=hi→lo;Osmosis=H₂O;Active transport=lo→hi
+Digestion and food tests=pH 2;Enzymes=E+S;The heart and blood vessels=♥;Blood=RBC;The lungs and gas exchange=O₂;Coronary heart disease=stent;Health, lifestyle and cancer=risk;Plant tissues and organs=leaf;Transpiration and translocation=xylem
+Pathogens and how disease spreads=germ;Viral and bacterial diseases=HIV;Fungal and protist diseases=net;Human defence systems=WBC;Vaccination=jab;Antibiotics and painkillers=mg;Developing drugs=dose;Monoclonal antibodies=Y;Plant diseases and defences=TMV
+Photosynthesis=6CO₂;The rate of photosynthesis=1⁄d²;Respiration=6O₂;Response to exercise=bpm;Metabolism=BMR
+Homeostasis=37 °C;The nervous system and reflexes=CNS;Reaction time=0.2 s;The brain and the eye=lens;Hormones and the endocrine system=T₄;Blood glucose and diabetes=mmol;The kidneys and water balance=ADH;The menstrual cycle=28 d;Contraception and fertility=IVF;Plant hormones=IAA
+Reproduction and meiosis=n;DNA and the genome=ATCG;Genetic crosses=Aa;Inherited disorders and sex determination=XY;Variation and natural selection=fit;Fossils, extinction and resistant bacteria=MRSA;Selective breeding=A×B;Genetic engineering and cloning=GM;Classification=genus
+Adaptations=−40°;Communities and competition=vs;Food chains and biomass=10%;Sampling and fieldwork=1 m²;The carbon and water cycles=↻;Decay=rot;Biodiversity=D;Pollution and land use=SO₂;Global warming=+1.5°;Food production=kJ
+Atoms, elements and compounds=NaCl;Mixtures and separation=a+b;The history of the atom=Bohr;Atomic structure and isotopes=¹²C;Electronic structure=2,8,1;The periodic table=1–7,0;Group 1=Na;Group 7=Cl₂;Group 0=Ne;Transition metals=Cu²⁺
+Ionic bonding=Na⁺Cl⁻;Covalent bonding and molecules=H–O;Giant covalent structures=C₆₀;Metallic bonding and alloys=M⁺e⁻;States of matter and properties=s l g;Nanoparticles=nm
+Conservation of mass=m=m;Relative formula mass=Mᵣ;Moles and reacting masses=mol;Concentration of solutions=g⁄dm³;Gas volumes=24;Percentage yield and atom economy=%;Measurements and uncertainty=±
+The reactivity series=K>Na;Extracting metals and redox=e⁻;Acids, alkalis and pH=pH;Making salts=salt;Titrations=25 cm³;Electrolysis=+ −
+Exothermic and endothermic reactions=ΔT;Measuring temperature changes=°C;Reaction profiles=Eₐ;Bond energies=kJ;Cells, batteries and fuel cells=1.5 V
+Rates of reaction=g⁄s;Investigating rates=✕;Collision theory=bang;Catalysts=−Eₐ;Reversible reactions and equilibrium=⇌
+Crude oil and fractional distillation=oil;Alkanes=C–C;Combustion of fuels=+O₂;Cracking=C₁₀→;Alkenes=C=C;Alcohols and carboxylic acids=–OH;Polymers=( )ₙ
+Pure substances and formulations=100%;Chromatography=Rf;Gas tests=pop;Identifying ions=SO₄²⁻;Instrumental analysis=ppm
+The Earth's atmosphere=N₂;The greenhouse effect=CH₄;Climate change=°C↑;Carbon footprints=CO₂;Air pollution=NOₓ
+Recycling and sustainability=reuse;Drinking water and waste water=H₂O;Extracting copper from low-grade ores=Cu;Life cycle assessments=LCA;Corrosion and alloys=Fe₂O₃;Glass, ceramics, polymers and composites=SiO₂;The Haber process and fertilisers=NH₃
+Energy stores and transfers=J;Kinetic, gravitational and elastic energy=½mv²;Specific heat capacity=mcΔθ;Work done and power=W;Efficiency=%;Insulation and thermal conductivity=heat;Energy resources=MW
+Current, charge and circuits=Q=It;Resistance and Ohm's law=V=IR;I–V graphs and components=I–V;Series and parallel circuits=R₁+R₂;Mains electricity and the National Grid=230 V;Electrical power and energy=P=IV;Static electricity and electric fields=+ −
+Density=m⁄V;States of matter and changes of state=s l g;Internal energy=Eₖ+Eₚ;Specific latent heat=mL;Gas pressure=pV
+The history of the atomic model=alpha;Atoms, isotopes and ions=²³⁵U;Types of nuclear radiation=α β γ;Nuclear equations=⁴He;Half-life=t½;Contamination and irradiation=lead;Background radiation and dose=mSv;Uses of radiation=γ;Fission and fusion=n
+Vectors and resultant forces=→;Weight and work done=mg;Springs and Hooke's law=F=ke;Moments, levers and gears=Fd;Pressure in fluids=ρgh;Speed and distance–time graphs=s⁄t;Acceleration and velocity–time graphs=Δv⁄t;Terminal velocity=vₜ;Newton's laws of motion=F=ma;Stopping distances=mph;Momentum=mv
+Wave properties=λ;The wave equation=v=fλ;Measuring waves=Hz;The electromagnetic spectrum=ROYG;Uses and dangers of electromagnetic waves=UV;Infrared and black bodies=IR;Reflection and refraction=i = r;Lenses and colour=RGB;Sound, ultrasound and seismic waves=20 Hz
+Magnets and magnetic fields=N  S;Electromagnets=coil;The motor effect=BIl;Generators and transformers=Vₚ⁄Vₛ
+The solar system=Sun;Orbits=orbit;The life cycle of stars=★;Red-shift and the Big Bang=Δλ`.split(/[;\n]/).map(x=>[x.slice(0, x.indexOf("=")).trim(), x.slice(x.indexOf("=")+1).trim()]));
 TOPIC_SYMBOLS.further = TOPIC_SYMBOLS.maths;
 function topicSymbol(topic, sid){
+  if(/^gcse-/.test(sid || currentSubject()) && TOPIC_STAMPS[topic]) return TOPIC_STAMPS[topic];
   const name = topic.toLowerCase(), hit = TOPIC_SYMBOLS[subjectFamily(sid || currentSubject())].find(([re])=>re.test(name));
   return hit ? hit[1] : topic.replace(/^[\d.\s]+/,"").slice(0,2);
 }
@@ -2484,9 +2550,12 @@ function jumpHtml(recent){
 // Opens the subject with that topic ticked and starts practising it.
 async function jumpInto(sid, topic){
   switchSubject(sid); window.scrollTo(0,0);
+  const asked = loadAttempts().filter(a=>subjectOf(a)===sid && a.topic===topic).pop();
   try{ await loadSubject(sid); }catch(e){ return; }                         // the subject page shows its own error
-  if(state.screen!=="select" || currentSubject()!==sid || !getAllTopics().some(t=>t.topic===topic && t.questions.length)) return;
-  state.selected = [topic]; state.topicCat = getAllTopics().find(t=>t.topic===topic).category || "General";
+  if(asked) topic = topicInBank(sid, asked.qid) || topic;                    // it may have moved to a smaller topic
+  if(state.screen!=="select" || currentSubject()!==sid) return;
+  if(!getAllTopics().some(t=>t.topic===topic && t.questions.length)){ if(getAllTopics().some(t=>areaOf(t)===topic)){ state.topicCat = topic; render(); } return; }
+  state.selected = [topic]; state.topicCat = areaOf(getAllTopics().find(t=>t.topic===topic));
   Object.assign(state, { queue:buildQueue(false), screen:"practice", lastAnswered:null, reviewing:null, practiceOrigin:null, session:{ possibleMarks:0, earnedPoints:0, answered:0 } });
   nextQuestion(); render(); window.scrollTo(0,0);
 }
@@ -3720,6 +3789,70 @@ function paperQuestionFilter(){
   return q => calcAllows(q) && !states[q.id]?.suspended &&
     (!paper.difficulties || paper.difficulties.has(difficultyOf(q.marks, sid, cutoffs).key));
 }
+// Ready-made papers: papers/<subject id>.json lists fixed sets of question ids. The paper and mark scheme
+// are built from the question bank when opened, and saved as a PDF with the same print button as other papers.
+const readyPapers = {};
+function loadReadyPapers(sid){
+  if(readyPapers[sid]) return;
+  readyPapers[sid] = { papers:null };
+  fetch(`papers/${sid}.json?v=${QUESTIONS_VERSION}`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j=>{ readyPapers[sid].papers = j.papers; if(state.screen==="paperSetup" && currentSubject()===sid) render(); })
+    .catch(()=>{ delete readyPapers[sid].papers; });
+}
+function readyPaperDoc(sid, p){
+  const byId = new Map(getAllTopics(sid).flatMap(t=>t.questions.map(q=>[q.id, {...q, topic:t.topic}])));
+  const questions = [], heads = {};
+  p.sections.forEach(x=>{ if(x.name) heads[questions.length] = x; questions.push(...x.ids.map(id=>byId.get(id)).filter(Boolean)); });
+  const total = questions.reduce((n,q)=>n + (q.marks||1), 0);
+  return { subject:sid, category:null, questions, total, target:total, created:0, code:p.key, ready:p, heads,
+           calc:p.calc===undefined ? null : p.calc ? "calc" : "noncalc", topics:[...new Set(questions.map(q=>q.topic))] };
+}
+function readyTime(mins){ const h = Math.floor(mins/60), m = mins%60; return [h ? `${h} hour${h===1?"":"s"}` : "", m ? `${m} minutes` : ""].filter(Boolean).join(" "); }
+function readyPapersHtml(){
+  const sid = currentSubject(); loadReadyPapers(sid);
+  const list = readyPapers[sid]?.papers; if(!list?.length) return "";
+  const row = p=>{
+    const name = esc(p.title), key = esc(p.key);
+    return `<li class="rp-row"><div class="rp-name"><strong>${name}</strong><span>${p.marks} marks · ${readyTime(p.minutes)}</span></div>
+      <div class="rp-links"><button type="button" class="link-btn" data-ready-paper="${key}" data-ready-view="paper" aria-label="Open ${name}">Paper</button><button type="button" class="link-btn" data-ready-paper="${key}" data-ready-view="ms" aria-label="Open the mark scheme for ${name}">Mark scheme</button></div></li>`;
+  };
+  const group = (kind, title, text)=>`<section><h3>${title}</h3><p class="sub">${text}</p><ul class="rp-list">${list.filter(p=>p.kind===kind).map(row).join("")}</ul></section>`;
+  return `<div class="card rp-card">${group("practice","Practice papers","Full papers with the length, timing and topic split of the real exam. Open one to work on screen, print it or save it as a PDF.")}${group("grade","Target grade papers","Shorter papers pitched around one grade. Grades are estimates, and some questions also appear in the practice papers.")}</div>`;
+}
+function readyMaterials(sid, calc){
+  const out = ["black pen", "HB pencil", "eraser", "ruler"];
+  if(sid.startsWith("gcse-maths")) out.push("protractor", "pair of compasses");
+  if(sid.startsWith("alevel") && sid.includes("maths")) out.push("your exam board's formulae booklet");
+  if(sid.includes("physics")) out.push("your exam board's equation sheet");
+  if(sid.includes("chemistry")) out.push("your exam board's periodic table or data sheet");
+  if(calc!=="noncalc" && !sid.includes("computer-science")) out.push("calculator");
+  return out.join(", ") + ".";
+}
+function readyHeaderHtml(doc, kind){
+  const s = subjectInfo(doc.subject), p = doc.ready, scale = (GRADE_SCALES[s.grades] || GRADE_BOUNDARIES).filter(g=>g.grade!=="U");
+  const about = p.kind==="grade"
+    ? `This paper is pitched around grade ${esc(p.grade)}. The level of each question is our estimate.`
+    : "This paper follows the length, timing and topic split of the real exam. Question styles may differ.";
+  const own = "This is a kelvincard practice paper. It is not an exam board paper, and no exam board has approved it.";
+  const used = new Set(doc.questions.flatMap(q=>solutionLines(q.solution).flatMap(l=>l.marks.map(m=>m[0]))));
+  if(kind==="ms") return `<div class="pd-head"><div class="pd-site">kelvincard.co.uk</div><h1>${esc(s.name)}</h1><div class="pd-title">${esc(p.title)}: mark scheme</div>
+    <div class="pd-meta">${doc.questions.length} questions · <strong>Total ${doc.total} marks</strong></div>
+    <div class="pd-key"><strong>Key:</strong> ${Object.entries(MARK_INFO).filter(([k])=>used.has(k)).map(([k,v])=>`<span class="mk mk-${k}">${k}</span> ${esc(v)}`).join(" · ")}. The badge shows the mark earned on that line.</div>
+    ${p.kind==="practice" ? `<h3 class="pd-sub">Estimated grade boundaries</h3><table class="ls-plan"><tr><th>Grade</th>${scale.map(g=>`<td>${esc(g.grade)}</td>`).join("")}</tr><tr><th>Marks out of ${doc.total}</th>${scale.map(g=>`<td>${Math.ceil(doc.total*g.min/100)}</td>`).join("")}</tr></table><p class="pd-meta">These are rough guides. Real boundaries change every year.</p>` : ""}
+    <p class="pd-meta">${own}</p></div>`;
+  const calcText = doc.calc==="noncalc" ? "You must not use a calculator." : doc.calc==="calc" ? "You may use a calculator." : "";
+  return `<div class="pd-head rp-cover"><div class="pd-site">kelvincard.co.uk</div><h1>${esc(s.name)}</h1><div class="pd-title">${esc(p.title)}</div>
+    <div class="rp-facts"><span>Time: <strong>${readyTime(p.minutes)}</strong></span><span>Total: <strong>${doc.total} marks</strong></span></div>
+    <div class="pd-cand"><span>Name ______________________________</span><span>Date ______________</span><span>Score ______ / ${doc.total}</span></div>
+    <div class="pd-instr"><strong>You will need</strong><p>${esc(readyMaterials(doc.subject, doc.calc).replace(/^./, c=>c.toUpperCase()))}</p></div>
+    <div class="pd-instr"><strong>Instructions</strong><ul><li>Answer all the questions in the spaces provided.</li>${calcText ? `<li>${calcText}</li>` : ""}<li>Show all your working.</li><li>Check your answers if you have time at the end.</li></ul></div>
+    <div class="pd-instr"><strong>Information</strong><ul><li>There are ${doc.questions.length} questions. The marks for each one are shown in brackets.</li><li>${about}</li>${p.note ? `<li>${esc(p.note)}</li>` : ""}<li>${own}</li></ul></div></div>`;
+}
+function readySectionHtml(doc, i){ const x = doc.heads?.[i]; return x ? `<div class="ls-head"><div>${esc(x.name)}</div><span>${x.marks} marks</span></div>` : ""; }
+function readyAnswerHtml(q, sid){
+  if(sid.includes("maths")) return answerLinesHtml(q, 34);
+  const m = q.marks||1; return `<div class="rp-lines" style="height:${8.5*Math.min(18, m*2 + (m>1 ? 1 : 0))}mm"></div>`;
+}
 function renderPaperSetup(){
   const topics = paperTopics(), subj = subjectInfo();
   const bands = Object.entries(difficultyBands()).filter(([, label])=>label);
@@ -3751,7 +3884,7 @@ function renderPaperSetup(){
         </div>
       </fieldset>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}`;
-  return subjectHeadHtml() + workHtml(main, options, `<div class="side-count">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks</div>
+  return subjectHeadHtml() + readyPapersHtml() + workHtml(main, options, `<div class="side-count">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks</div>
     ${paper.error ? `<div class="auth-msg err" role="alert">${esc(paper.error)}</div>` : ""}
     <button class="btn-primary" id="paperGoBtn">Generate paper</button>`);
 }
@@ -3847,6 +3980,7 @@ function answerLinesHtml(q, perMark = 30){
   return `<div class="pd-work" style="min-height:${space}px"></div>${lines}`;
 }
 function paperHeaderHtml(doc, kind){
+  if(doc.ready) return readyHeaderHtml(doc, kind);
   const s = subjectInfo(doc.subject);
   const calcText = doc.calc==="calc" ? "Calculator allowed" : doc.calc==="noncalc" ? "Non-calculator: you must not use a calculator" : doc.calc==="mixed" ? "Calculator allowed only for questions marked 🧮" : "";
   return `<div class="pd-head">
@@ -3883,14 +4017,14 @@ function alevelPaperHtml(doc){
   return `<article class="paper-doc al-paper" id="paperDoc">${paperHeaderHtml(doc,"paper")}${pages}</article>`;
 }
 function paperDocHtml(doc){
-  if(!isGcse(doc.subject) && !doc.lesson) return alevelPaperHtml(doc);
-  const qs = doc.questions.map((q,i)=>`${lessonSectionHtml(doc, i, true)}<section class="pd-q" data-ink-group="${esc(paperInkKey(doc, q))}">
-      <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${esc(q.topic)}${isGcseMaths(doc.subject) && typeof q.calculator==="boolean" && doc.calc==="mixed" ? (q.calculator ? " · 🧮 calculator" : " · ✏️ non-calculator") : ""}${doc.lesson ? ` · ${q.marks||1} mark${(q.marks||1)===1?"":"s"}` : ""}</span></div>
+  if(!isGcse(doc.subject) && !doc.lesson && !doc.ready) return alevelPaperHtml(doc);
+  const qs = doc.questions.map((q,i)=>`${lessonSectionHtml(doc, i, true)}${readySectionHtml(doc, i)}<section class="pd-q" data-ink-group="${esc(paperInkKey(doc, q))}">
+      <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${doc.ready ? "" : esc(q.topic)}${isGcseMaths(doc.subject) && typeof q.calculator==="boolean" && doc.calc==="mixed" ? (q.calculator ? " · 🧮 calculator" : " · ✏️ non-calculator") : ""}${doc.lesson ? ` · ${q.marks||1} mark${(q.marks||1)===1?"":"s"}` : ""}</span></div>
       ${inkQuestionHtml(q, "display")}
-      ${inkAreaHtml("working", answerLinesHtml(q, doc.lesson && i<LESSON.starterQuestions ? 18 : 30))}
+      ${inkAreaHtml("working", doc.ready ? readyAnswerHtml(q, doc.subject) : answerLinesHtml(q, doc.lesson && i<LESSON.starterQuestions ? 18 : 30))}
       <div class="pd-total">(Total for Question ${i+1} is ${q.marks||1} mark${(q.marks||1)===1?"":"s"})</div>
     </section>`).join("");
-  return `<article class="paper-doc${doc.lesson ? " ls-doc" : ""}" id="paperDoc">${doc.lesson ? lessonHeaderHtml(doc,"paper") : paperHeaderHtml(doc,"paper")}${qs}${doc.lesson ? lessonReviewHtml(doc) : `<div class="pd-end">TOTAL FOR PAPER IS ${doc.total} MARKS</div>`}</article>`;
+  return `<article class="paper-doc${doc.lesson ? " ls-doc" : doc.ready ? " rp-doc" : ""}" id="paperDoc">${doc.lesson ? lessonHeaderHtml(doc,"paper") : paperHeaderHtml(doc,"paper")}${qs}${doc.lesson ? lessonReviewHtml(doc) : `<div class="pd-end">TOTAL FOR PAPER IS ${doc.total} MARKS</div>`}</article>`;
 }
 function msDocHtml(doc){
   const summary = doc.questions.map((q,i)=>{
@@ -3900,7 +4034,7 @@ function msDocHtml(doc){
   }).join("");
   const qs = doc.questions.map((q,i)=>{
     const tagged = hasMarkTags(q);
-    return `${lessonSectionHtml(doc, i)}<section class="pd-q ms-q">
+    return `${lessonSectionHtml(doc, i)}${readySectionHtml(doc, i)}<section class="pd-q ms-q">
       <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${esc(q.topic)} · ${q.marks||1} mark${(q.marks||1)===1?"":"s"}${q.inspiredBy ? ` · ${esc(q.inspiredBy)}` : ""}</span></div>
       ${doc.lesson ? `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${figureHtml(q)}` : ""}
       ${q.table ? diagramHtml({table:q.table}, "answers") : ""}
@@ -3909,25 +4043,26 @@ function msDocHtml(doc){
       ${tagged ? "" : `<div class="ms-note">Total ${q.marks||1} mark${(q.marks||1)===1?"":"s"}. A line-by-line mark breakdown isn't available for this question yet: award marks for correct method and a correct final answer.</div>`}
     </section>`;
   }).join("");
-  return `<article class="paper-doc" id="msDoc">${doc.lesson ? lessonHeaderHtml(doc,"ms") : paperHeaderHtml(doc,"ms")}
-    <h3 class="pd-sub">Answers at a glance</h3>
-    <div class="qtable-wrap"><table class="qtable pd-summary"><tr><th>Q</th><th>Answer</th><th>Marks</th></tr>${summary}</table></div>
+  const glance = !doc.ready || doc.questions.some(q=>answerSpec(q));
+  return `<article class="paper-doc${doc.ready ? " rp-doc" : ""}" id="msDoc">${doc.lesson ? lessonHeaderHtml(doc,"ms") : paperHeaderHtml(doc,"ms")}
+    ${glance ? `<h3 class="pd-sub">Answers at a glance</h3>
+    <div class="qtable-wrap"><table class="qtable pd-summary"><tr><th>Q</th><th>Answer</th><th>Marks</th></tr>${summary}</table></div>` : ""}
     <h3 class="pd-sub">Worked solutions</h3>${qs}</article>`;
 }
 function renderPaperView(){
   const doc = paper.doc; if(!doc) return renderPaperSetup();
   const short = doc.total < doc.target;
   const what = doc.assigned ? ["Lesson sheet","Answers"] : doc.lesson ? ["Student sheet","Tutor copy"] : ["Question paper","Mark scheme"];
-  return `<div class="toprow no-print"><h2>${doc.lesson ? "Your lesson" : "Your paper"}</h2><button class="link-btn" id="paperEditBtn">${doc.assigned ? "Back" : "Change options"}</button></div>
+  return `<div class="toprow no-print"><h2>${doc.lesson ? "Your lesson" : "Your paper"}</h2><button class="link-btn" id="paperEditBtn">${doc.assigned || doc.ready ? "Back" : "Change options"}</button></div>
     <div class="card no-print">
       <div class="sub" style="margin:0 0 10px;">${doc.questions.length} questions · ${doc.total} marks${short ? ` (the closest to ${doc.target} these topics allow)` : ""}. To make a PDF, press Save and choose <strong>Save as PDF</strong> (on a phone: Print, then Share → Save to Files).</div>
       <div class="auth-tabs"><button type="button" data-paper-view="paper" class="${paper.view==="paper"?"on":""}">${what[0]}</button><button type="button" data-paper-view="ms" class="${paper.view==="ms"?"on":""}">${what[1]}</button></div>
       <div class="btn-row" style="margin-top:0;">
         <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} as PDF</button>
-        ${doc.assigned ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
+        ${doc.assigned || doc.ready ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
       </div>
       ${isAdmin && students.view && doc.lesson && !doc.assigned ? `<div class="btn-row"><button class="btn-primary" id="paperAssignBtn">Set for @${esc(students.view.username)}</button></div>` : ""}
-      ${!isGcse(doc.subject) && !doc.lesson && paper.view==="paper" ? extraPagesToggleHtml() : ""}
+      ${!isGcse(doc.subject) && !doc.lesson && !doc.ready && paper.view==="paper" ? extraPagesToggleHtml() : ""}
       <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save as a deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise on screen</button></div>
     </div>
     <div class="paper-pages">${paper.view==="ms" ? msDocHtml(doc) : paperDocHtml(doc)}</div>`;
@@ -3935,13 +4070,17 @@ function renderPaperView(){
 // Browsers suggest the page title as the PDF's file name.
 function printPaper(){
   const doc = paper.doc, title = document.title;
-  if(doc) document.title = `${subjectInfo(doc.subject).name} ${doc.lesson ? "lesson" : "paper"} ${doc.code} ${paper.view==="ms" ? (doc.lesson ? "tutor copy" : "mark scheme") : (doc.lesson ? "student sheet" : "questions")}`;
+  if(doc) document.title = `${subjectInfo(doc.subject).name} ${doc.lesson ? "lesson" : "paper"} ${doc.ready ? doc.ready.title.replace(/:/g,"") : doc.code} ${paper.view==="ms" ? (doc.lesson ? "tutor copy" : "mark scheme") : (doc.lesson ? "student sheet" : "questions")}`;
   const restore = ()=>{ document.title = title; };
   window.addEventListener("afterprint", restore, {once:true});
   window.print();
 }
 function attachPaperHandlers(){
   if(state.screen==="paperSetup"){
+    document.querySelectorAll("[data-ready-paper]").forEach(b=>{ b.onclick = ()=>{
+      const sid = currentSubject(), p = readyPapers[sid].papers.find(x=>x.key===b.dataset.readyPaper);
+      paper.doc = readyPaperDoc(sid, p); paper.view = b.dataset.readyView; state.screen = "paperView"; render(); window.scrollTo(0,0);
+    }; });
     document.querySelectorAll("[data-paper-difficulty]").forEach(b=>{ b.onchange = ()=>{
       const key = b.dataset.paperDifficulty;
       if(b.checked) paper.difficulties.add(key);
@@ -3980,7 +4119,7 @@ function attachPaperHandlers(){
     const dk = document.getElementById("paperDeckBtn");
     if(dk) dk.onclick = ()=>{
       const decks = loadDecks(), d = paper.doc;
-      decks.push({ id:"deck"+Date.now(), name:`${subjectInfo(d.subject).name} ${d.lesson ? "lesson" : "paper"} ${d.code}`, questionIds:d.questions.map(q=>q.id) });
+      decks.push({ id:"deck"+Date.now(), name:`${subjectInfo(d.subject).name} ${d.ready ? d.ready.title : (d.lesson ? "lesson " : "paper ") + d.code}`, questionIds:d.questions.map(q=>q.id) });
       saveDecksL(decks);
       state.toast = { message:"Saved to your decks.", showUndo:false }; render();
       setTimeout(()=>{ state.toast = null; if(state.screen==="paperView") render(); }, 2500);
@@ -4076,9 +4215,9 @@ function buildLesson(){
   });
   // Still short (some topics only have a few small questions): finish with a mix from related topics.
   if(marksLeft()>=4){
-    const areas = new Set(chosen.map(t=>t.category)), near = shuffleArr(others.filter(t=>areas.has(t.category))), mixed = [];
+    const areas = new Set(chosen.map(areaOf)), near = shuffleArr(others.filter(t=>areas.has(areaOf(t)))), mixed = [];
     const left = ()=>marksLeft() - sum(mixed);
-    for(const t of [...near, ...shuffleArr(others.filter(t=>!areas.has(t.category)))]){
+    for(const t of [...near, ...shuffleArr(others.filter(t=>!areas.has(areaOf(t))))]){
       if(left()<2) break;
       const ids = inLesson(), q = lessonPool([t], used).filter(q=>!ids.has(q.id) && (q.marks||1)<=left() && (q.marks||1)>=Math.min(3, left())).sort((a,b)=>(b.marks||1)-(a.marks||1))[0];
       if(q){ mixed.push(q); markUsed(q, used); }
@@ -4186,7 +4325,7 @@ function plural(n, word){ return `${n} ${word}${n===1?"":"s"}`; }
 function recommendTopics(target){
   const goal = targetGrades().find(g=>g.grade===target) || targetGrades()[0], stats = statsForRange(null);
   const all = getAllTopics().filter(t=>t.questions.length).map(t=>{
-    const s = stats[topicKey(t.subject, t.topic)], pct = pctFor(s), area = t.category || "General";
+    const s = stats[topicKey(t.subject, t.topic)], pct = pctFor(s), area = areaOf(t);
     if(pct===null) return { name:t.topic, area, kind:"untried", why:"Not tried yet" };
     const from = `${pct}% from ${plural(s.seen, "question")}`;
     return pct<goal.min ? { name:t.topic, area, pct, kind:"weak", why:`${from}, below ${goal.grade}` } : { name:t.topic, area, pct, kind:"secure", why:`${from}, on target` };
@@ -4248,7 +4387,7 @@ function usePreset(id){
 function segHtml(label, attr, options, value){
   return `<div class="seg" role="group" aria-label="${esc(label)}">${options.map(([v, l])=>`<button type="button" ${attr}="${esc(v)}" class="${String(v)===String(value)?"on":""}" aria-pressed="${String(v)===String(value)}">${esc(l)}</button>`).join("")}</div>`;
 }
-function areaColours(){ const cats = [...new Set(getAllTopics().map(t=>t.category||"General"))]; return Object.fromEntries(getAllTopics().map(t=>[t.topic, AREA_COLOURS[cats.indexOf(t.category||"General") % AREA_COLOURS.length]])); }
+function areaColours(){ const cats = [...new Set(getAllTopics().map(areaOf))], at = c=>AREA_COLOURS[cats.indexOf(c) % AREA_COLOURS.length]; return Object.fromEntries([...cats.map(c=>[c, at(c)]), ...getAllTopics().map(t=>[t.topic, at(areaOf(t))])]); }
 
 function renderRoadmap(){
   if(!road || road.subject!==currentSubject()) openRoad();
@@ -4401,7 +4540,8 @@ function roadPlanHtml(r){
 }
 function startRoadSession(i){
   const r = currentRoadmap(), s = r && r.sessions[i]; if(!s) return;
-  const names = s.topics.filter(n=>getAllTopics().some(t=>t.topic===n && t.questions.length));
+  // A roadmap made before the GCSE science topics were split names an area, which means every topic in it.
+  const all = getAllTopics().filter(t=>t.questions.length), names = [...new Set(s.topics.flatMap(n=>all.filter(t=>t.topic===n || t.group===n).map(t=>t.topic)))];
   if(s.kind==="paper"){ openSubjectTab("paperSetup"); if(names.length) paper.topics = names; paper.marks = Math.max(20, r.minutes); render(); window.scrollTo(0,0); return; }
   // Borrow the practice page's settings to build the queue, then put the student's own choices back.
   const keep = ["selected","includeEasy","includeMedium","includeHard","targetMarks"].map(k=>[k, state[k]]);
@@ -5317,13 +5457,16 @@ function leavePractice(){
 function getAllTopics(subject){
   const sid = subject || currentSubject();
   const map = {};
-  (SUBJECT_BANKS[sid]||[]).forEach(t=>{ map[t.topic] = { topic:t.topic, category:t.category, subject:sid, questions:[...t.questions] }; });
+  (SUBJECT_BANKS[sid]||[]).forEach(t=>{ map[t.topic] = { topic:t.topic, category:t.category, group:t.group, subject:sid, questions:[...t.questions] }; });
   loadCustom().filter(t=>subjectOf(t)===sid).forEach(t=>{
-    if(!map[t.topic]) map[t.topic] = { topic:t.topic, category:t.category||"General", subject:sid, questions:[] };
+    const area = (SUBJECT_BANKS[sid]||[]).find(x=>x.group===t.topic);          // a student's own questions saved under one of the old, bigger topics
+    if(!map[t.topic]) map[t.topic] = { topic:t.topic, category:area ? area.category : t.category||"General", group:area && area.group, subject:sid, questions:[] };
     map[t.topic].questions.push(...t.questions.map(q=>({...q, subject:sid})));
   });
   return Object.values(map);
 }
+// The area a topic is listed under: its group if it has one (GCSE science, e.g. "Cell biology" in Paper 1), or its category.
+function areaOf(t){ return t.group || t.category || "General"; }
 // Every subject's topics: used to look up a question by id (decks, admin, single-question practice).
 function getEveryTopic(){ return SUBJECTS.flatMap(s=>getAllTopics(s.id)); }
 
@@ -5520,12 +5663,15 @@ function renderToast(){
 // "Select all Pure / Stats / Mechanics" buttons, shown when a subject's topics are split into several folders.
 const CATEGORY_SHORT = { "Ratio, proportion and rates of change":"Ratio & proportion", "Geometry and measures":"Geometry",
   "Pure Maths":"Pure", "Statistics":"Stats", "Mechanics":"Mechanics",
+  "Infection and response":"Infection", "Homeostasis and response":"Homeostasis", "Inheritance, variation and evolution":"Inheritance",
+  "Atomic structure and the periodic table":"Atoms & periodic table", "Bonding, structure, and the properties of matter":"Bonding", "Quantitative chemistry":"Quantitative",
+  "The rate and extent of chemical change":"Rates", "Chemistry of the atmosphere":"Atmosphere", "Particle model of matter":"Particle model", "Magnetism and electromagnetism":"Magnetism",
   "Biological molecules":"Molecules", "Cells":"Cells", "Organisms exchange substances with their environment":"Exchange",
   "Genetic information, variation and relationships between organisms":"Genetics & variation",
   "Energy transfers in and between organisms":"Energy", "Organisms respond to changes in their environments":"Responses",
   "Genetics, populations, evolution and ecosystems":"Populations & evolution", "The control of gene expression":"Gene expression",
   "Maths and practical skills":"Maths & practicals" };
-function categoryTopicNames(cat){ return getAllTopics().filter(t=>(t.category||"General")===cat && t.questions.length>0).map(t=>t.topic); }
+function categoryTopicNames(cat){ return getAllTopics().filter(t=>areaOf(t)===cat && t.questions.length>0).map(t=>t.topic); }
 function categorySelectLabel(cat, names){
   const all = names.every(n=>state.selected.includes(n));
   return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
@@ -5562,13 +5708,13 @@ function openSubjectTab(tab){
 }
 // Topics, one category at a time, with a search box. row(t) returns the inside of a topic's tile.
 function topicPickerHtml(topics, { row, isOn, tools = "", paneTools = ()=>"" }){
-  const cats = [...new Set(topics.map(t=>t.category||"General"))];
-  const count = cat=>topics.filter(t=>(t.category||"General")===cat && isOn(t)).length || "";
+  const cats = [...new Set(topics.map(areaOf))];
+  const count = cat=>topics.filter(t=>areaOf(t)===cat && isOn(t)).length || "";
   const colour = c=>`style="--c:${AREA_COLOURS[cats.indexOf(c) % AREA_COLOURS.length]}"`;
   return `${cats.length>1 ? `<div class="cat-row" role="group" aria-label="Topic areas">${cats.map(c=>`<button type="button" class="cat-chip hue" ${colour(c)} data-cat="${esc(c)}" aria-pressed="false">${esc(CATEGORY_SHORT[c] || c)}<span class="cat-n">${count(c)}</span></button>`).join("")}</div>` : ""}
     <div class="topic-tools"><input type="search" id="topicSearch" placeholder="Search all ${topics.length} topics" aria-label="Search topics" value="${esc(state.topicSearch||"")}">${tools}</div>
-    ${cats.map(c=>{ const ts = topics.filter(t=>(t.category||"General")===c);
-      return `<section class="topic-pane hue" ${colour(c)} data-pane="${esc(c)}"><div class="pane-head"><h2>${esc(cats.length>1 ? c : "All topics")}</h2><span>${ts.length} topic${ts.length===1?"":"s"}</span>${paneTools(c)}</div>
+    ${cats.map(c=>{ const ts = topics.filter(t=>areaOf(t)===c), paper = ts[0].group ? `${ts[0].category}, ` : "";
+      return `<section class="topic-pane hue" ${colour(c)} data-pane="${esc(c)}"><div class="pane-head"><h2>${esc(cats.length>1 ? c : "All topics")}</h2><span>${esc(paper)}${ts.length} topic${ts.length===1?"":"s"}</span>${paneTools(c)}</div>
       <div class="topic-grid">${ts.map(t=>`<div class="topic-tile${t.questions.length ? "" : " soon"}" data-topic-name="${esc(t.topic.toLowerCase())}">${row(t)}</div>`).join("")}</div></section>`; }).join("")}
     <div class="topic-none" id="topicNone" hidden>No topic has that in its name. Try a shorter word, or pick an area above.</div>`;
 }
@@ -5625,7 +5771,7 @@ function renderSelect(){
   };
   const names = topics.filter(t=>t.questions.length>0).map(t=>t.topic);
   if(!names.length) return `${subjectHeadHtml()}<div class="card"><strong>Questions for ${esc(subjectInfo().name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Each topic opens up as soon as it has questions.</div></div>`;
-  const multi = new Set(topics.map(t=>t.category||"General")).size > 1;
+  const multi = new Set(topics.map(areaOf)).size > 1;
   const main = topicPickerHtml(topics, { row, isOn:t=>state.selected.includes(t.topic),
     tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all topics"}</button>`,
     paneTools:c=>multi && categoryTopicNames(c).length ? `<button class="link-btn" data-select-cat="${esc(c)}">${esc(categorySelectLabel(c, categoryTopicNames(c)))}</button>` : "" });
@@ -5654,7 +5800,7 @@ function renderStats(){
       ${gradeBadge(pct)}
       <div>
         <div class="topic-name">${esc(t.topic)}</div>
-        <div class="qlist-topic">${esc(t.category||"General")} · ${pct!==null ? fmtPoints(s.earnedPoints)+"/"+s.possibleMarks+" marks ("+pct+"%)" : "No attempts in this period"}</div>
+        <div class="qlist-topic">${esc(areaOf(t))} · ${pct!==null ? fmtPoints(s.earnedPoints)+"/"+s.possibleMarks+" marks ("+pct+"%)" : "No attempts in this period"}</div>
         <div class="stat-nums" style="margin-top:2px;">${s.seen} attempts · ${s.correct} right · ${s.silly} silly · ${s.wrong} wrong</div>
       </div>
     </div>`;

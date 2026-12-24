@@ -531,6 +531,21 @@
             "55 crates"
           ],
           "solution": "Lower bound of the load limit $= 3450$ kg [B1]\nUpper bound of a crate $= 62.5$ kg [B1]\n$3450 \\div 62.5 = 55.2$ [M1]\n55 crates [A1]"
+        },
+        {
+          "id": "gcse-h-pp-density-bounds",
+          "marks": 5,
+          "prompt": "A metal block has a mass of 270 g, correct to the nearest 10 g, and a volume of $34\\text{ cm}^3$, correct to the nearest $\\text{cm}^3$.\nBy considering bounds, work out the density of the metal to a suitable degree of accuracy. Give a reason for your answer. (5)",
+          "hints": [
+            "Work out the greatest and least possible densities.",
+            "Round both bounds to the same accuracy until they agree."
+          ],
+          "solution": "Mass: 265 g to 275 g. Volume: $33.5\\text{ cm}^3$ to $34.5\\text{ cm}^3$ [B1]\nUpper bound $=\\dfrac{275}{33.5}=8.208\\ldots$ [M1]\nLower bound $=\\dfrac{265}{34.5}=7.681\\ldots$ [M1]\nDensity $=8\\text{ g/cm}^3$ [A1]\nbecause both bounds round to 8 to 1 significant figure [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Bounds and error intervals",
+          "calculator": true,
+          "answer": "8"
         }
       ]
     },
@@ -1216,6 +1231,29 @@
           ],
           "answer": "4",
           "solution": "$\\dfrac{6}{x} = \\dfrac{x + 5}{6}$ [M1]\n$x^2 + 5x - 36 = 0$, so $(x + 9)(x - 4) = 0$ [M1]\n$x = 4$ [A1]"
+        },
+        {
+          "id": "gcse-h-pp-quadratic-term",
+          "marks": 6,
+          "prompt": "Here are the first four terms of a quadratic sequence.\n4,  11,  22,  37\n(a) Work out an expression for the $n$th term. (3)\n(b) One of the terms of the sequence is 466. Work out which term it is. (3)",
+          "hints": [
+            "Halve the second difference to get the coefficient of $n^2$.",
+            "Set your expression equal to 466 and solve the quadratic."
+          ],
+          "solution": "(a) The second difference is 4, so the coefficient of $n^2$ is 2 [M1]\nSubtracting $2n^2$ leaves 2, 3, 4, 5, which is $n+1$ [M1]\n$2n^2+n+1$ [A1]\n(b) $2n^2+n+1=466$, so $2n^2+n-465=0$ [M1]\n$(2n+31)(n-15)=0$ [M1]\n$n=15$, so it is the 15th term [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sequences",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "15",
+                "15th"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1555,6 +1593,30 @@
               "steps": "$4x^2 - 12x + 10 = 10$, so $4x^2 - 12x = 0$\n$4x(x - 3) = 0$, giving $x = 0$ or $x = 3$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-pp-f2x",
+          "marks": 6,
+          "prompt": "$\\mathrm f(x)=x^2-4x+7$\n(a) Work out the minimum value of $\\mathrm f(x)$. (2)\n(b) Solve $\\mathrm f(2x)=\\mathrm f(x)$. (4)",
+          "hints": [
+            "Complete the square for part (a).",
+            "Replace every $x$ in $\\mathrm f(x)$ with $2x$, including the one that is squared."
+          ],
+          "solution": "(a) $\\mathrm f(x)=(x-2)^2+3$ [M1]\nMinimum value $=3$ [A1]\n(b) $\\mathrm f(2x)=4x^2-8x+7$ [M1]\n$4x^2-8x+7=x^2-4x+7$, so $3x^2-4x=0$ [M1]\n$x(3x-4)=0$ [M1]\n$x=0$ or $x=\\frac43$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Functions",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "3"
+            },
+            {
+              "label": "b",
+              "answer": "0, 4/3"
+            }
+          ]
         }
       ]
     },
@@ -1881,6 +1943,21 @@
           "calculator": false,
           "subtopic": "Equation of a circle and tangents",
           "answer": "outside"
+        },
+        {
+          "id": "gcse-h-pp-tangent-triangle",
+          "marks": 5,
+          "prompt": "$P(2,4)$ is a point on the circle $x^2+y^2=20$. The tangent to the circle at $P$ meets the $x$-axis at $A$ and the $y$-axis at $B$. $O$ is the origin.\nWork out the area of triangle $OAB$. (5)",
+          "hints": [
+            "Find the gradient of the radius $OP$ first.",
+            "The tangent is perpendicular to the radius."
+          ],
+          "solution": "Gradient of $OP=\\frac42=2$ [M1]\nGradient of the tangent $=-\\frac12$ [M1]\n$y-4=-\\frac12(x-2)$, so $y=-\\frac12x+5$ [A1]\n$A$ is $(10,0)$ and $B$ is $(0,5)$ [M1]\nArea $=\\frac12\\times10\\times5=25$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Equation of a circle and tangents",
+          "calculator": false,
+          "answer": "25"
         }
       ]
     },
@@ -2445,6 +2522,35 @@
             }
           ],
           "solution": "(a) $750 \\times 0.76 \\times 0.85^2$ [M1]\n$= £411.83$ [A1]\n(b) After 7 years: $570 \\times 0.85^6 = £214.98$ [M1]\nAfter 8 years: £182.73, so 8 years [A1]"
+        },
+        {
+          "id": "gcse-h-pp-colony",
+          "marks": 5,
+          "prompt": "A colony of birds grows by the same percentage each year. There were 5000 birds at the start and 6272 birds after 2 years.\n(a) Work out the percentage increase each year. (3)\n(b) After how many complete years are there first more than 10 000 birds? (2)",
+          "hints": [
+            "Let the yearly multiplier be $m$, so $5000m^2=6272$."
+          ],
+          "solution": "(a) $m^2=\\dfrac{6272}{5000}=1.2544$ [M1]\n$m=1.12$ [M1]\n12% [A1]\n(b) $1.12^6=1.973\\ldots$ and $1.12^7=2.210\\ldots$ [M1]\nMore than double is needed, so after 7 years [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Growth and decay",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "12",
+                "12%"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "7",
+                "7 years"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -2860,6 +2966,31 @@
             }
           ],
           "solution": "(a) Angle at the port $= 115 - 40 = 75^\\circ$ [B1]\n$24^2 + 31^2 - 2 \\times 24 \\times 31 \\times \\cos 75^\\circ = 1151.9$ [M1]\n$33.9$ km [A1]\n(b) $\\frac{1}{2} \\times 24 \\times 31 \\times \\sin 75^\\circ$ [M1]\n$= 359$ km² [A1]"
+        },
+        {
+          "id": "gcse-h-pp-obtuse",
+          "marks": 6,
+          "prompt": "Triangle $PQR$ has $PQ=8$ cm, $PR=10$ cm and an area of $20\\text{ cm}^2$. Angle $QPR$ is obtuse.\n(a) Work out the size of angle $QPR$. (3)\n(b) Work out the length of $QR$. Give your answer to 3 significant figures. (3)",
+          "hints": [
+            "Use area $=\\frac12ab\\sin C$.",
+            "Your calculator gives the acute angle. Which obtuse angle has the same sine?"
+          ],
+          "solution": "(a) $\\frac12\\times8\\times10\\times\\sin P=20$ [M1]\n$\\sin P=0.5$ [A1]\n$P$ is obtuse, so $P=180^\\circ-30^\\circ=150^\\circ$ [A1]\n(b) $QR^2=8^2+10^2-2\\times8\\times10\\times\\cos150^\\circ$ [M1]\n$=302.56\\ldots$ [A1]\n$QR=17.4$ cm (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sine and cosine rules",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "150"
+            },
+            {
+              "label": "b",
+              "answer": "17.4",
+              "tolerance": 0.05
+            }
+          ]
         }
       ]
     },
