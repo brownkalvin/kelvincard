@@ -2386,6 +2386,227 @@
           "subtopic": "Multivariable chain rule"
         }
       ]
+    },
+    {
+      "topic": "Challenge problems (MadAsMaths style)",
+      "category": "Pure Core",
+      "questions": [
+        {
+          "id": "fmo-mam-z4",
+          "marks": 8,
+          "prompt": "(a) Solve $z^4=-4$, giving your answers in the form $a+\\mathrm ib$. (5)\n(b) Hence write $z^4+4$ as a product of two quadratic factors with real coefficients. (3)",
+          "hints": [
+            "Write $-4$ in modulus-argument form.",
+            "The four roots are equally spaced, $\\frac\\pi2$ apart.",
+            "Pair each root with its complex conjugate."
+          ],
+          "solution": "(a) $-4=4e^{\\mathrm i\\pi}$ [B1]\nEach root has modulus $4^{1/4}=\\sqrt2$ [B1]\nThe arguments are $\\dfrac{\\pi+2k\\pi}4$, which are $\\pm\\dfrac\\pi4,\\ \\pm\\dfrac{3\\pi}4$ [M1] [A1]\n$z=1+\\mathrm i,\\ 1-\\mathrm i,\\ -1+\\mathrm i,\\ -1-\\mathrm i$ [A1]\n(b) $(z-1-\\mathrm i)(z-1+\\mathrm i)=(z-1)^2+1=z^2-2z+2$ [M1] [A1]\nThe other pair gives $z^2+2z+2$, so $z^4+4=(z^2-2z+2)(z^2+2z+2)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Complex numbers"
+        },
+        {
+          "id": "fmo-mam-tan4",
+          "marks": 10,
+          "prompt": "(a) Use de Moivre's theorem to show that $\\tan4\\theta=\\dfrac{4t-4t^3}{1-6t^2+t^4}$, where $t=\\tan\\theta$. (5)\n(b) Hence show that the roots of $x^4+4x^3-6x^2-4x+1=0$ are $\\tan\\dfrac\\pi{16},\\ \\tan\\dfrac{5\\pi}{16},\\ \\tan\\dfrac{9\\pi}{16}$ and $\\tan\\dfrac{13\\pi}{16}$. (4)\n(c) Write down the sum of these four roots. (1)",
+          "hints": [
+            "Expand $(\\cos\\theta+\\mathrm i\\sin\\theta)^4$ and compare real and imaginary parts.",
+            "Divide the top and bottom by $\\cos^4\\theta$.",
+            "Rearrange the quartic to look like $\\tan4\\theta=1$."
+          ],
+          "solution": "(a) $\\cos4\\theta+\\mathrm i\\sin4\\theta=(c+\\mathrm is)^4$, where $c=\\cos\\theta$ and $s=\\sin\\theta$ [M1]\n$\\cos4\\theta=c^4-6c^2s^2+s^4$ [A1]\n$\\sin4\\theta=4c^3s-4cs^3$ [A1]\n$\\tan4\\theta=\\dfrac{4c^3s-4cs^3}{c^4-6c^2s^2+s^4}$. Divide the top and bottom by $c^4$. [M1]\n$=\\dfrac{4t-4t^3}{1-6t^2+t^4}$ [A1]\n(b) Let $x=\\tan\\theta$. The equation rearranges to $1-6x^2+x^4=4x-4x^3$ [M1]\nSo $\\tan4\\theta=1$ [A1]\n$4\\theta=\\dfrac\\pi4,\\dfrac{5\\pi}4,\\dfrac{9\\pi}4,\\dfrac{13\\pi}4$ [M1]\n$\\theta=\\dfrac\\pi{16},\\dfrac{5\\pi}{16},\\dfrac{9\\pi}{16},\\dfrac{13\\pi}{16}$. These give four different values of $\\tan\\theta$, and a quartic has at most four roots, so these are all of them. [A1]\n(c) The sum is $-4$ [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "de Moivre’s theorem"
+        },
+        {
+          "id": "fmo-mam-differences",
+          "marks": 8,
+          "prompt": "(a) Show that $\\dfrac1{r^2}-\\dfrac1{(r+1)^2}\\equiv\\dfrac{2r+1}{r^2(r+1)^2}$. (2)\n(b) Hence find $\\displaystyle\\sum_{r=1}^n\\frac{2r+1}{r^2(r+1)^2}$ in terms of $n$. (3)\n(c) Find the least value of $n$ for which this sum is greater than $0.999$. (3)",
+          "hints": [
+            "Use a common denominator.",
+            "Write out the terms and see which ones cancel."
+          ],
+          "solution": "(a) $\\dfrac{(r+1)^2-r^2}{r^2(r+1)^2}$ [M1]\n$=\\dfrac{r^2+2r+1-r^2}{r^2(r+1)^2}=\\dfrac{2r+1}{r^2(r+1)^2}$ [A1]\n(b) $\\left(1-\\frac1{2^2}\\right)+\\left(\\frac1{2^2}-\\frac1{3^2}\\right)+\\ldots+\\left(\\frac1{n^2}-\\frac1{(n+1)^2}\\right)$ [M1] [A1]\n$=1-\\dfrac1{(n+1)^2}$ [A1]\n(c) $\\dfrac1{(n+1)^2}<0.001$ [M1]\n$(n+1)^2>1000$, so $n+1>31.6\\ldots$ [M1]\n$n+1=32$, so the least value is $n=31$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Method of differences"
+        },
+        {
+          "id": "fmo-mam-induction64",
+          "marks": 6,
+          "prompt": "Prove by induction that $3^{2n+2}-8n-9$ is divisible by 64 for all positive integers $n$. (6)",
+          "hints": [
+            "Let $\\mathrm f(k)=64m$ and make $3^{2k+2}$ the subject.",
+            "$3^{2(k+1)+2}=9\\times3^{2k+2}$."
+          ],
+          "solution": "Let $\\mathrm f(n)=3^{2n+2}-8n-9$. $\\mathrm f(1)=81-8-9=64$, so it is true for $n=1$. [B1]\nAssume it is true for $n=k$: $3^{2k+2}-8k-9=64m$ for some integer $m$, so $3^{2k+2}=64m+8k+9$ [M1]\n$\\mathrm f(k+1)=9\\times3^{2k+2}-8(k+1)-9$ [M1]\n$=9(64m+8k+9)-8k-17$ [M1]\n$=576m+64k+64=64(9m+k+1)$, which is divisible by 64 [A1]\nIf it is true for $n=k$ then it is true for $n=k+1$. It is true for $n=1$, so it is true for all positive integers $n$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Proof by induction"
+        },
+        {
+          "id": "fmo-mam-roots-gp",
+          "marks": 6,
+          "prompt": "The roots of the equation $8x^3-42x^2+63x-27=0$ are three consecutive terms of a geometric progression.\nSolve the equation. (6)",
+          "hints": [
+            "Let the roots be $\\dfrac ar,\\ a,\\ ar$.",
+            "The product of the roots gives $a$ straight away.",
+            "Then use the sum of the roots to find $r$."
+          ],
+          "solution": "Let the roots be $\\dfrac ar,\\ a,\\ ar$ [B1]\nProduct: $a^3=\\dfrac{27}8$ [M1]\n$a=\\dfrac32$ [A1]\nSum: $\\dfrac32\\left(\\dfrac1r+1+r\\right)=\\dfrac{42}8$ [M1]\n$2r^2-5r+2=0$, so $r=2$ or $r=\\frac12$ [A1]\nBoth give the same roots: $x=\\dfrac34,\\ \\dfrac32,\\ 3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Roots of polynomials"
+        },
+        {
+          "id": "fmo-mam-sech-area",
+          "marks": 10,
+          "prompt": "(a) Show that $\\mathrm{sech}\\,x=\\dfrac{2e^x}{e^{2x}+1}$. (2)\n(b) Use the substitution $u=e^x$ to show that $\\displaystyle\\int_0^{\\frac12\\ln3}\\mathrm{sech}\\,x\\,dx=\\frac\\pi6$. (5)\n(c) Show that the total area between the curve $y=\\mathrm{sech}\\,x$ and the $x$-axis is $\\pi$. (3)",
+          "hints": [
+            "Write $\\cosh x$ using exponentials, then multiply the top and bottom by $e^x$.",
+            "$du=e^x\\,dx$, and $\\int\\frac1{u^2+1}\\,du=\\arctan u$.",
+            "For (c), look at what $\\arctan(e^x)$ does as $x\\to\\infty$ and as $x\\to-\\infty$."
+          ],
+          "solution": "(a) $\\mathrm{sech}\\,x=\\dfrac2{e^x+e^{-x}}$ [M1]\nMultiply the top and bottom by $e^x$: $\\dfrac{2e^x}{e^{2x}+1}$ [A1]\n(b) $u=e^x$ gives $du=e^x\\,dx$ [B1]\nLimits: $u=1$ and $u=\\sqrt3$ [B1]\n$\\displaystyle\\int_1^{\\sqrt3}\\frac2{u^2+1}\\,du=\\left[2\\arctan u\\right]_1^{\\sqrt3}$ [M1] [A1]\n$=2\\left(\\dfrac\\pi3-\\dfrac\\pi4\\right)=\\dfrac\\pi6$ [A1]\n(c) Area $=\\displaystyle\\lim_{t\\to\\infty}\\left[2\\arctan(e^x)\\right]_{-t}^{t}$ [M1]\nAs $t\\to\\infty$, $\\arctan(e^t)\\to\\dfrac\\pi2$ and $\\arctan(e^{-t})\\to\\arctan0=0$ [M1]\nArea $=2\\times\\dfrac\\pi2-0=\\pi$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Hyperbolic functions"
+        },
+        {
+          "id": "fmo-mam-lemniscate",
+          "marks": 10,
+          "prompt": "A curve has Cartesian equation $(x^2+y^2)^2=8xy$.\n(a) Show that its polar equation is $r^2=4\\sin2\\theta$. (3)\n(b) Find the total area enclosed by the two loops of the curve. (4)\n(c) Find the Cartesian coordinates of the points on the curve that are furthest from the origin. (3)",
+          "hints": [
+            "Use $x=r\\cos\\theta$ and $y=r\\sin\\theta$.",
+            "The curve only exists where $\\sin2\\theta\\ge0$. One loop has $0\\le\\theta\\le\\frac\\pi2$.",
+            "$r$ is greatest when $\\sin2\\theta=1$."
+          ],
+          "solution": "(a) $x^2+y^2=r^2$ and $xy=r^2\\sin\\theta\\cos\\theta$ [M1]\n$r^4=8r^2\\sin\\theta\\cos\\theta$ [A1]\n$r^2=8\\sin\\theta\\cos\\theta=4\\sin2\\theta$ [A1]\n(b) One loop has $0\\le\\theta\\le\\frac\\pi2$: area $=\\dfrac12\\displaystyle\\int_0^{\\pi/2}4\\sin2\\theta\\,d\\theta$ [M1]\n$=\\left[-\\cos2\\theta\\right]_0^{\\pi/2}$ [M1]\n$=2$ [A1]\nThe other loop is identical, so the total area is 4 [A1]\n(c) $r^2$ is greatest when $\\sin2\\theta=1$, giving $r=2$ [M1]\n$\\theta=\\dfrac\\pi4$ and $\\theta=\\dfrac{5\\pi}4$ [A1]\nThe points are $(\\sqrt2,\\sqrt2)$ and $(-\\sqrt2,-\\sqrt2)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Polar coordinates"
+        },
+        {
+          "id": "fmo-mam-matrix-power",
+          "marks": 10,
+          "prompt": "$\\mathbf M=\\begin{pmatrix}3&-1\\\\1&1\\end{pmatrix}$\n(a) Show that $\\mathbf M^2=4\\mathbf M-4\\mathbf I$, and use this to find $\\mathbf M^{-1}$. (5)\n(b) Prove by induction that $\\mathbf M^n=2^{n-1}\\begin{pmatrix}n+2&-n\\\\n&2-n\\end{pmatrix}$ for all positive integers $n$. (5)",
+          "hints": [
+            "To use the equation for the inverse, multiply every term by $\\mathbf M^{-1}$.",
+            "For the inductive step, work out $\\mathbf M^k\\mathbf M$ and take out a factor of 2."
+          ],
+          "solution": "(a) $\\mathbf M^2=\\begin{pmatrix}8&-4\\\\4&0\\end{pmatrix}$ [B1]\n$4\\mathbf M-4\\mathbf I=\\begin{pmatrix}12-4&-4\\\\4&4-4\\end{pmatrix}=\\begin{pmatrix}8&-4\\\\4&0\\end{pmatrix}=\\mathbf M^2$ [B1]\nMultiply by $\\mathbf M^{-1}$: $\\mathbf M=4\\mathbf I-4\\mathbf M^{-1}$ [M1]\n$\\mathbf M^{-1}=\\frac14(4\\mathbf I-\\mathbf M)$ [A1]\n$=\\frac14\\begin{pmatrix}1&1\\\\-1&3\\end{pmatrix}$ [A1]\n(b) $n=1$: $2^0\\begin{pmatrix}3&-1\\\\1&1\\end{pmatrix}=\\mathbf M$, so it is true for $n=1$ [B1]\nAssume it is true for $n=k$. Then $\\mathbf M^{k+1}=2^{k-1}\\begin{pmatrix}k+2&-k\\\\k&2-k\\end{pmatrix}\\begin{pmatrix}3&-1\\\\1&1\\end{pmatrix}$ [M1]\n$=2^{k-1}\\begin{pmatrix}2k+6&-2k-2\\\\2k+2&2-2k\\end{pmatrix}$ [A1]\n$=2^k\\begin{pmatrix}(k+1)+2&-(k+1)\\\\k+1&2-(k+1)\\end{pmatrix}$, which is the result for $n=k+1$ [A1]\nIf it is true for $n=k$ then it is true for $n=k+1$. It is true for $n=1$, so it is true for all positive integers $n$. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Matrices and induction"
+        },
+        {
+          "id": "fmo-mam-de-repeated",
+          "marks": 8,
+          "prompt": "Solve $\\dfrac{d^2y}{dx^2}-4\\dfrac{dy}{dx}+4y=2e^{2x}$, given that $y=1$ and $\\dfrac{dy}{dx}=2$ when $x=0$. (8)",
+          "hints": [
+            "The auxiliary equation has a repeated root.",
+            "$e^{2x}$ and $xe^{2x}$ are both in the complementary function, so try $\\lambda x^2e^{2x}$."
+          ],
+          "solution": "$m^2-4m+4=0$, so $m=2$ (repeated) [M1]\nComplementary function: $(A+Bx)e^{2x}$ [A1]\nTry $y=\\lambda x^2e^{2x}$: $y'=\\lambda(2x+2x^2)e^{2x}$ and $y''=\\lambda(2+8x+4x^2)e^{2x}$ [M1]\nSubstituting: $\\lambda(2+8x+4x^2-8x-8x^2+4x^2)e^{2x}=2\\lambda e^{2x}$, so $\\lambda=1$ [M1] [A1]\n$y=(A+Bx+x^2)e^{2x}$. $y(0)=1$ gives $A=1$ [B1]\n$y'=(B+2x)e^{2x}+2(A+Bx+x^2)e^{2x}$, so $B+2A=2$ and $B=0$ [M1]\n$y=(1+x^2)e^{2x}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Second order differential equations"
+        },
+        {
+          "id": "fmo-mam-improper",
+          "marks": 8,
+          "prompt": "(a) Express $\\dfrac1{x(x^2+1)}$ in partial fractions. (3)\n(b) Hence find the exact value of $\\displaystyle\\int_1^\\infty\\frac1{x(x^2+1)}\\,dx$, showing the limiting process clearly. (5)",
+          "hints": [
+            "Use the form $\\dfrac Ax+\\dfrac{Bx+C}{x^2+1}$.",
+            "Replace $\\infty$ with $t$, then combine the logarithms before letting $t\\to\\infty$."
+          ],
+          "solution": "(a) $1=A(x^2+1)+(Bx+C)x$ [M1]\n$A=1,\\ B=-1,\\ C=0$ [A1]\n$\\dfrac1x-\\dfrac x{x^2+1}$ [A1]\n(b) $\\displaystyle\\int_1^t\\left(\\frac1x-\\frac x{x^2+1}\\right)dx=\\left[\\ln x-\\tfrac12\\ln(x^2+1)\\right]_1^t$ [M1] [A1]\n$=\\ln\\dfrac t{\\sqrt{t^2+1}}+\\tfrac12\\ln2$ [M1]\nAs $t\\to\\infty$, $\\dfrac t{\\sqrt{t^2+1}}=\\dfrac1{\\sqrt{1+1/t^2}}\\to1$, so its logarithm tends to 0 [M1]\nThe integral is $\\tfrac12\\ln2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Improper integrals"
+        },
+        {
+          "id": "fmo-mam-plane-tetra",
+          "marks": 8,
+          "prompt": "The plane $\\Pi$ has equation $2x+3y+6z=12$. It meets the $x$, $y$ and $z$ axes at $A$, $B$ and $C$, and $O$ is the origin.\n(a) Find the volume of the tetrahedron $OABC$. (3)\n(b) Find the shortest distance from $O$ to $\\Pi$. (3)\n(c) Hence find the area of triangle $ABC$. (2)",
+          "hints": [
+            "Find $A$, $B$ and $C$ by setting two coordinates to zero each time.",
+            "The perpendicular from $O$ has the direction of the normal to the plane.",
+            "Write the volume again, this time with $ABC$ as the base."
+          ],
+          "solution": "(a) $A(6,0,0),\\ B(0,4,0),\\ C(0,0,2)$ [B1]\nVolume $=\\frac13\\times\\left(\\frac12\\times6\\times4\\right)\\times2$ [M1]\n$=8$ [A1]\n(b) The line through $O$ perpendicular to $\\Pi$ has general point $(2t,3t,6t)$ [M1]\n$4t+9t+36t=12$, so $t=\\dfrac{12}{49}$ [A1]\nDistance $=\\dfrac{12}{49}\\sqrt{4+9+36}=\\dfrac{12}7$ [A1]\n(c) $\\frac13\\times\\text{area}\\times\\dfrac{12}7=8$ [M1]\nArea of $ABC=14$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Vectors: lines and planes"
+        },
+        {
+          "id": "fmo-mam-maclaurin",
+          "marks": 8,
+          "prompt": "(a) Use standard series to show that $\\ln(\\cos x)=-\\dfrac{x^2}2-\\dfrac{x^4}{12}+\\ldots$ (5)\n(b) By letting $x=\\dfrac\\pi4$, show that $\\ln2\\approx\\dfrac{\\pi^2}{16}+\\dfrac{\\pi^4}{1536}$. (3)",
+          "hints": [
+            "Write $\\cos x=1+u$, where $u=-\\frac{x^2}2+\\frac{x^4}{24}-\\ldots$",
+            "Use $\\ln(1+u)=u-\\frac{u^2}2+\\ldots$ and keep terms up to $x^4$."
+          ],
+          "solution": "(a) $\\cos x=1-\\dfrac{x^2}2+\\dfrac{x^4}{24}-\\ldots$ [B1]\nLet $u=-\\dfrac{x^2}2+\\dfrac{x^4}{24}-\\ldots$, so $\\ln(\\cos x)=u-\\dfrac{u^2}2+\\ldots$ [M1]\n$u^2=\\dfrac{x^4}4+\\ldots$ [A1]\n$\\ln(\\cos x)=-\\dfrac{x^2}2+\\dfrac{x^4}{24}-\\dfrac{x^4}8+\\ldots$ [M1]\n$=-\\dfrac{x^2}2-\\dfrac{x^4}{12}+\\ldots$ [A1]\n(b) $\\ln\\left(\\cos\\frac\\pi4\\right)=\\ln2^{-1/2}=-\\frac12\\ln2$ [B1]\n$-\\frac12\\ln2\\approx-\\dfrac12\\left(\\dfrac\\pi4\\right)^2-\\dfrac1{12}\\left(\\dfrac\\pi4\\right)^4$ [M1]\nMultiply by $-2$: $\\ln2\\approx\\dfrac{\\pi^2}{16}+\\dfrac{\\pi^4}{6\\times256}=\\dfrac{\\pi^2}{16}+\\dfrac{\\pi^4}{1536}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Maclaurin series"
+        },
+        {
+          "id": "fmo-mam-fifth-roots",
+          "marks": 9,
+          "prompt": "Let $\\omega=e^{2\\pi\\mathrm i/5}$, and let $p=\\omega+\\omega^4$ and $q=\\omega^2+\\omega^3$.\n(a) Explain why $1+\\omega+\\omega^2+\\omega^3+\\omega^4=0$. (2)\n(b) Find the values of $p+q$ and $pq$. (3)\n(c) Hence show that $\\cos\\dfrac{2\\pi}5=\\dfrac{\\sqrt5-1}4$. (4)",
+          "hints": [
+            "$\\omega^5=1$, so use the sum of a geometric series.",
+            "Expand $pq$ and reduce the powers using $\\omega^5=1$.",
+            "$\\omega^4$ is the complex conjugate of $\\omega$, so $p$ is real."
+          ],
+          "solution": "(a) The sum is a geometric series equal to $\\dfrac{\\omega^5-1}{\\omega-1}$ [M1]\n$\\omega^5=1$ and $\\omega\\ne1$, so the sum is 0 [A1]\n(b) $p+q=\\omega+\\omega^2+\\omega^3+\\omega^4=-1$ [B1]\n$pq=\\omega^3+\\omega^4+\\omega^6+\\omega^7=\\omega^3+\\omega^4+\\omega+\\omega^2$ [M1]\n$=-1$ [A1]\n(c) $p$ and $q$ are the roots of $x^2+x-1=0$ [M1]\n$x=\\dfrac{-1\\pm\\sqrt5}2$ [A1]\n$\\omega^4=\\omega^*$, so $p=2\\cos\\dfrac{2\\pi}5$ [M1]\n$\\frac{2\\pi}5$ is acute, so $p>0$. $2\\cos\\dfrac{2\\pi}5=\\dfrac{\\sqrt5-1}2$, which gives the result. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Roots of unity"
+        },
+        {
+          "id": "fmo-mam-volume-infinite",
+          "marks": 8,
+          "prompt": "The region $R$ is bounded by the curve $y=\\dfrac1{\\sqrt{x^2+4}}$, the $x$-axis, the $y$-axis and the line $x=k$, where $k>0$. $R$ is rotated through $2\\pi$ radians about the $x$-axis.\n(a) Find the volume generated, in terms of $k$. (4)\n(b) Find the value of $k$ for which the volume is $\\dfrac{\\pi^2}8$. (2)\n(c) Show that the volume never reaches $\\dfrac{\\pi^2}4$, however large $k$ is. (2)",
+          "hints": [
+            "$V=\\pi\\int y^2\\,dx$.",
+            "$\\displaystyle\\int\\frac1{x^2+a^2}\\,dx=\\frac1a\\arctan\\frac xa$."
+          ],
+          "solution": "(a) $V=\\pi\\displaystyle\\int_0^k\\frac1{x^2+4}\\,dx$ [M1]\n$=\\pi\\left[\\frac12\\arctan\\frac x2\\right]_0^k$ [M1] [A1]\n$=\\dfrac\\pi2\\arctan\\dfrac k2$ [A1]\n(b) $\\arctan\\dfrac k2=\\dfrac\\pi4$ [M1]\n$k=2$ [A1]\n(c) $\\arctan\\dfrac k2<\\dfrac\\pi2$ for every value of $k$ [M1]\nSo $V<\\dfrac\\pi2\\times\\dfrac\\pi2=\\dfrac{\\pi^2}4$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Volumes of revolution"
+        },
+        {
+          "id": "fmo-mam-apollonius",
+          "marks": 9,
+          "prompt": "The complex number $z$ satisfies $|z-6|=2|z|$.\n(a) Show that the locus of $z$ is a circle, and find its centre and radius. (5)\n(b) Find the exact value of the complex number $z$ on this locus for which $\\arg z=\\dfrac{3\\pi}4$. (4)",
+          "hints": [
+            "Let $z=x+\\mathrm iy$ and square both sides.",
+            "For (b), $\\arg z=\\frac{3\\pi}4$ means $y=-x$ with $x<0$."
+          ],
+          "solution": "(a) $(x-6)^2+y^2=4(x^2+y^2)$ [M1] [A1]\n$3x^2+3y^2+12x-36=0$, so $x^2+y^2+4x-12=0$ [M1]\n$(x+2)^2+y^2=16$, which is a circle [A1]\nCentre $-2$ (the point $(-2,0)$), radius 4 [A1]\n(b) $y=-x$ with $x<0$ [B1]\n$(x+2)^2+x^2=16$, so $x^2+2x-6=0$ [M1]\n$x=-1\\pm\\sqrt7$, and $x<0$, so $x=-1-\\sqrt7$ [A1]\n$z=-(1+\\sqrt7)+(1+\\sqrt7)\\mathrm i$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Argand diagrams and loci"
+        },
+        {
+          "id": "fmo-mam-arcsin-int",
+          "marks": 9,
+          "prompt": "(a) Given that $y=\\arcsin x$, prove that $\\dfrac{dy}{dx}=\\dfrac1{\\sqrt{1-x^2}}$. (4)\n(b) Hence find the exact value of $\\displaystyle\\int_0^{1/2}\\arcsin x\\,dx$. (5)",
+          "hints": [
+            "Write $x=\\sin y$ and differentiate.",
+            "For the integral, use parts with $1\\times\\arcsin x$."
+          ],
+          "solution": "(a) $x=\\sin y$, so $\\dfrac{dx}{dy}=\\cos y$ [M1]\n$\\cos y=\\pm\\sqrt{1-\\sin^2y}$ [M1]\n$-\\frac\\pi2\\le y\\le\\frac\\pi2$, so $\\cos y\\ge0$ and the positive root is needed [B1]\n$\\dfrac{dy}{dx}=\\dfrac1{\\cos y}=\\dfrac1{\\sqrt{1-x^2}}$ [A1]\n(b) $\\left[x\\arcsin x\\right]_0^{1/2}-\\displaystyle\\int_0^{1/2}\\frac x{\\sqrt{1-x^2}}\\,dx$ [M1] [A1]\n$=\\left[x\\arcsin x+\\sqrt{1-x^2}\\right]_0^{1/2}$ [M1]\n$=\\left(\\frac12\\cdot\\frac\\pi6+\\frac{\\sqrt3}2\\right)-1$ [A1]\n$=\\dfrac\\pi{12}+\\dfrac{\\sqrt3}2-1$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Inverse trigonometric functions"
+        }
+      ]
     }
   ]
 }

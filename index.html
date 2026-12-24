@@ -870,14 +870,23 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .road-week{margin-bottom:12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;}
 .road-week>summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;min-height:54px;padding:10px 16px;cursor:pointer;list-style:none;background:var(--fill-2);} .road-week>summary::-webkit-details-marker{display:none;}
 .road-week h3{margin:0;font-size:1.05rem;text-transform:none;letter-spacing:0;color:var(--ink);} .road-week>summary>span{color:var(--sub);font-size:.88rem;} .road-week>summary b{margin-left:auto;font-size:.88rem;} .road-week em{font-style:normal;font-weight:700;font-size:.78rem;padding:2px 9px;border-radius:7px;background:var(--accent);color:var(--accent-ink);}
-.road-week ol{list-style:none;margin:0;padding:6px 14px 10px;}
-.road-stop{position:relative;display:flex;align-items:center;gap:12px;padding:9px 0;}
-.road-stop:not(:last-child)::after,.road-stop:not(:first-child)::before{content:"";position:absolute;left:54px;width:4px;background:var(--edge);}   /* the road between stops */
-.road-stop::after{top:50%;bottom:0;} .road-stop::before{top:0;bottom:50%;}
-.road-stop .stamp{position:relative;z-index:1;border-radius:50%;} .road-stop.next .stamp,.road-stop.done .stamp{background:var(--c);color:#fff;} .road-stop.next .stamp{box-shadow:0 0 0 4px var(--tint);}
-.road-stop .tile-text{flex:1;} .road-stop .topic-name{display:block;line-height:1.3;} .road-stop .mastery{display:block;text-align:left;font-size:.82rem;margin-top:1px;} .road-stop.done .topic-name{color:var(--sub);text-decoration:line-through;}
-.road-stop .browse-btn{flex:none;min-width:70px;border-radius:10px;background:var(--tint);color:var(--ct);} .road-stop.next .browse-btn,.road-stop .browse-btn:hover{background:var(--c);color:#fff;}
-.road-stop input:checked{background:var(--c);border-color:var(--c);} .road-stop input:checked::after{background:#fff;}
+/* the level path: drawRoadMap() paints the world behind the levels */
+.road-map{position:relative;overflow:hidden;background:#a5dc7c;} :root[data-dark] .road-map{background:#22304a;}
+.road-map canvas{position:absolute;top:0;left:0;image-rendering:pixelated;}
+.road-map ol{position:relative;list-style:none;max-width:640px;margin:0 auto;padding:34px 0 26px;}
+.road-stop{position:relative;display:flex;align-items:center;min-height:132px;--gap:46px;}
+.road-level{position:absolute;left:calc(var(--x)*1%);top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;padding:0;border:0;background:none;color:#fff;cursor:pointer;transition:transform .12s steps(2);}
+.road-level svg{position:absolute;inset:0;width:100%;height:100%;} .road-level .rl-edge{fill:#2b1b2e;} .road-stop.done .rl-edge{fill:#ffd23f;} .road-stop.next .rl-edge{fill:#fff;}
+.road-level b{position:relative;font:800 1.35rem/64px ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;text-shadow:2px 2px 0 rgba(0,0,0,.45);}
+.road-level:hover{transform:translateY(-4px);} .road-level:active{transform:translateY(2px);} .road-level:focus-visible{outline:4px solid var(--accent);outline-offset:3px;}
+.road-level svg.road-star{inset:auto auto -11px 50%;width:33px;height:30px;margin-left:-16.5px;}
+.road-me{position:absolute;left:50%;top:-37px;width:36px;height:36px;margin-left:-18px;border:3px solid #2b1b2e;background:#fff;pointer-events:none;animation:road-hop .9s steps(4) infinite alternate;} .road-me .avatar{display:block;width:100%;height:100%;border-radius:0;} .road-me .avatar svg{position:static;display:block;}
+@keyframes road-hop{to{transform:translateY(-8px);}} @media (prefers-reduced-motion:reduce){ .road-me{animation:none;} .road-level{transition:none;} }
+.road-sign{display:flex;align-items:center;gap:10px;min-width:0;max-width:270px;margin:8px 8px 8px calc(var(--x)*1% + var(--gap));padding:9px 11px;background:var(--panel);color:var(--ink);box-shadow:3px 0 0 #2b1b2e,-3px 0 0 #2b1b2e,0 3px 0 #2b1b2e,0 -3px 0 #2b1b2e;}
+.road-stop.left{justify-content:flex-end;} .road-stop.left .road-sign{margin:8px calc((100 - var(--x))*1% + var(--gap)) 8px 8px;}
+.road-sign .tile-text{flex:1;min-width:0;} .road-sign .topic-name{display:block;font-size:.9rem;line-height:1.25;overflow-wrap:anywhere;} .road-sign .mastery{display:block;text-align:left;font-size:.78rem;line-height:1.3;margin-top:2px;} .road-stop.done .topic-name{color:var(--sub);}
+.road-sign input{flex:none;margin:0;} .road-sign input:checked{background:var(--c);border-color:var(--c);} .road-sign input:checked::after{background:#fff;}
+@media (max-width:520px){ .road-stop{--gap:38px;min-height:140px;} .road-level{width:56px;height:56px;margin:-28px 0 0 -28px;} .road-level b{line-height:56px;font-size:1.2rem;} .road-sign{gap:7px;padding:8px;} .road-sign .topic-name{font-size:.84rem;} }
 .deck-q{max-height:3.2em;overflow:hidden;line-height:1.6;}
 /* Home welcome and daily heatmap */
 /* --shade is the picked colour, kept light enough for dark pages and dark enough for light ones */
@@ -2278,7 +2287,7 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "45";
+const QUESTIONS_VERSION = "46";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -2880,7 +2889,7 @@ function renderInbox(){
       return `<button class="inbox-row" data-inbox-item="${i}">
         <span class="inbox-icon" aria-hidden="true">${it.kind==="lesson" ? "📝" : it.kind==="deck" ? "📚" : "❓"}</span>
         <span class="inbox-text"><span class="social-name">${esc(it.title)}${seen.has(it.item_key) ? "" : ` <span class="new-pill">New</span>`}</span>
-          <span class="qlist-topic">${it.kind==="lesson" ? "1-hour lesson" : it.kind==="deck" ? `Deck · ${n} question${n===1?"":"s"}` : "Question"} · ${src} · ${fmtWhen(it.created_at)}</span></span>
+          <span class="qlist-topic">${it.kind==="lesson" ? "Lesson" : it.kind==="deck" ? `Deck · ${n} question${n===1?"":"s"}` : "Question"} · ${src} · ${fmtWhen(it.created_at)}</span></span>
         <span class="subject-card-go" aria-hidden="true">›</span>
       </button>`;
     }).join("");
@@ -2902,7 +2911,7 @@ function renderSharedItem(){
               it.source==="sent" ? "You sent this" : `Sent by @${esc(it.from_user||"someone")}`;
   if(it.kind==="lesson") return `<div class="toprow"><h2>${esc(it.title)}</h2>${back}</div>
       <div class="card"><div class="qlist-topic" style="margin-bottom:4px;">${src} · ${fmtWhen(it.created_at)}</div>
-        <div class="sub" style="margin:0 0 12px;">A 1-hour lesson with ${(p.questionIds||[]).length} questions, going from easier to harder in each topic.</div>
+        <div class="sub" style="margin:0 0 12px;">A lesson with ${(p.questionIds||[]).length} questions, going from easier to harder in each topic.</div>
         <ul class="plan-list">${(Array.isArray(p.sections) ? p.sections : []).map(s=>`<li><b>${Number(s.from)||0}–${Number(s.to)||0} min</b><span>${esc(plainLabel(s.title,120))} (${(s.ids||[]).length} questions)</span></li>`).join("")}</ul>
         <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise on screen</button></div>
         <button class="skip-link" id="sharedDeleteBtn">Remove from my Shared list</button></div>`;
@@ -3992,7 +4001,9 @@ function attachPaperHandlers(){
 // Plans a one-hour tutoring session: a five-question starter, then two or three topics, each
 // getting harder as it goes, then a short review. It is shown and saved like a paper (paper.doc),
 // with a student sheet and a tutor copy that has timings, prompts and worked solutions.
-const LESSON = { minutes:60, starterQuestions:5, review:5, intro:3, minTopics:2, maxTopics:3 };   // intro: minutes to introduce each topic
+const LESSON = { marks:50, starterQuestions:5, review:5, intro:3, minTopics:2, maxTopics:3 };   // marks: about how many in a lesson, starter included; the minutes follow from it. intro: minutes to introduce each topic
+const MIXED_PRACTICE = "Mixed practice";      // the last section, only used when the chosen topics can't fill the lesson
+function sectionName(s, i){ return !i ? "Starter" : s.title===MIXED_PRACTICE ? s.title : `Topic ${i}: ${s.title}`; }
 const lesson = { subject:null, topics:[], starter:"other", error:"" };
 function openLesson(){
   if(lesson.subject!==currentSubject()){ lesson.subject = currentSubject(); lesson.topics = []; }
@@ -4054,16 +4065,34 @@ function buildLesson(){
   if(starter.length<LESSON.starterQuestions) return { error:"There aren't enough questions for a starter with these settings. Try the Both paper type." };
   const sum = qs=>qs.reduce((n,q)=>n+(q.marks||1),0);
   const starterMinutes = Math.min(20, Math.max(10, Math.round(sum(starter)*perMark/5)*5));
-  const mainMinutes = LESSON.minutes - LESSON.review - starterMinutes;
   const sections = [{ title:"Starter", questions:starter, from:0, to:starterMinutes }];
-  let at = starterMinutes;
+  const inLesson = ()=>new Set(sections.flatMap(s=>s.questions.map(q=>q.id))), marksLeft = ()=>LESSON.marks - sum(sections.flatMap(s=>s.questions));
   for(let i=0; i<chosen.length; i++){
-    const to = starterMinutes + Math.round(mainMinutes*(i+1)/chosen.length);
-    const qs = pickLadder(chosen[i], Math.round((to-at-LESSON.intro)/perMark), used, new Set(sections.flatMap(s=>s.questions.map(q=>q.id))));
+    // Share what's left between the topics still to come. A long starter must not squeeze them out.
+    const qs = pickLadder(chosen[i], Math.max(10, Math.round(marksLeft()/(chosen.length-i))), used, inLesson());
     if(!qs.length) return { error:`There aren't enough ${chosen[i].topic} questions with these settings.` };
-    sections.push({ title:chosen[i].topic, questions:qs, from:at, to });
-    at = to;
+    sections.push({ title:chosen[i].topic, questions:qs });
   }
+  // If a topic ran short, top the lesson up from the others.
+  chosen.forEach((t, i)=>{
+    const left = marksLeft(); if(left<4) return;
+    const more = pickLadder(t, left, used, inLesson()).filter(q=>!inLesson().has(q.id)); if(sum(more)>left+2) return;
+    sections[i+1].questions = [...sections[i+1].questions, ...more].sort((a,b)=>(a.marks||1)-(b.marks||1));
+  });
+  // Still short (some topics only have a few small questions): finish with a mix from related topics.
+  if(marksLeft()>=4){
+    const areas = new Set(chosen.map(t=>t.category)), near = shuffleArr(others.filter(t=>areas.has(t.category))), mixed = [];
+    const left = ()=>marksLeft() - sum(mixed);
+    for(const t of [...near, ...shuffleArr(others.filter(t=>!areas.has(t.category)))]){
+      if(left()<2) break;
+      const ids = inLesson(), q = lessonPool([t], used).filter(q=>!ids.has(q.id) && (q.marks||1)<=left() && (q.marks||1)>=Math.min(3, left())).sort((a,b)=>(b.marks||1)-(a.marks||1))[0];
+      if(q){ mixed.push(q); markUsed(q, used); }
+    }
+    if(mixed.length) sections.push({ title:MIXED_PRACTICE, questions:mixed.sort((a,b)=>(a.marks||1)-(b.marks||1)) });
+  }
+  let at = starterMinutes;
+  sections.slice(1).forEach(s=>{ s.from = at; at = s.to = at + (s.title===MIXED_PRACTICE ? 0 : LESSON.intro) + Math.round(sum(s.questions)*perMark); });
+  sections[sections.length-1].to += (5 - (at + LESSON.review)%5)%5;       // finish on a round number
   const questions = sections.flatMap(s=>s.questions), total = sum(questions);
   let start = 0;
   const plan = sections.map(s=>{ const p = { title:s.title, from:s.from, to:s.to, start, count:s.questions.length, marks:sum(s.questions) }; start += p.count; return p; });
@@ -4082,20 +4111,23 @@ function renderLessonSetup(){
   const options = `<label class="field">Starter questions from</label>
       <div class="seg" role="group" aria-label="Starter questions from">${[["other","Other topics"],["same","These topics"]].map(([v,l])=>`<button type="button" data-lesson-starter="${v}" class="${lesson.starter===v?"on":""}" aria-pressed="${lesson.starter===v}">${l}</button>`).join("")}</div>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
-      <label class="field">What's in the hour</label>
-      <ul class="plan-list"><li><b>Starter</b><span>5 random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
+      <label class="field">What's in the lesson</label>
+      <ul class="plan-list"><li><b>Length</b><span>About ${LESSON.marks} marks, usually ${isGcse(currentSubject()) ? "65 to 75" : "70 to 80"} minutes</span></li><li><b>Starter</b><span>5 random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
   const status = n===0 ? "Pick 2 or 3 topics" : n===1 ? "1 topic picked. Pick 1 or 2 more" : `${n} topics picked${n===LESSON.maxTopics ? "" : ". You can add 1 more"}`;
   return subjectHeadHtml() + workHtml(main, options, `<div class="side-count" aria-live="polite">${status}</div>
     ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
-    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan 1-hour lesson</button>`);
+    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan a ${LESSON.marks}-mark lesson</button>`);
 }
+// Works for lessons set before the length changed too: the review follows the last topic.
+function lessonMinutes(doc){ return doc.lesson.plan[doc.lesson.plan.length-1].to + LESSON.review; }
 function lessonHeaderHtml(doc, kind){
-  const rows = [...doc.lesson.plan.map((s,i)=>[`${s.from}–${s.to}`, i ? `Topic ${i}: ${s.title}` : "Starter: 5 quick questions", s.count===1 ? `Q${s.start+1}` : `Q${s.start+1}–${s.start+s.count}`, s.marks]),
-    [`${LESSON.minutes-LESSON.review}–${LESSON.minutes}`, "Review and next steps", "", ""]];
+  const minutes = lessonMinutes(doc);
+  const rows = [...doc.lesson.plan.map((s,i)=>[`${s.from}–${s.to}`, i ? sectionName(s, i) : "Starter: 5 quick questions", s.count===1 ? `Q${s.start+1}` : `Q${s.start+1}–${s.start+s.count}`, s.marks]),
+    [`${minutes-LESSON.review}–${minutes}`, "Review and next steps", "", ""]];
   return `<div class="pd-head">
     <div class="pd-site">kelvincard.co.uk</div>
     <h1>${esc(subjectInfo(doc.subject).name)}</h1>
-    <div class="pd-title">1-hour lesson: ${kind==="ms" ? "tutor copy" : "student sheet"}</div>
+    <div class="pd-title">${minutes}-minute lesson: ${kind==="ms" ? "tutor copy" : "student sheet"}</div>
     <div class="pd-meta">Lesson ${esc(doc.code)} · ${new Date(doc.created).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})} · ${doc.questions.length} questions · ${doc.total} marks</div>
     ${kind==="ms" ? "" : `<div class="pd-cand"><span>Name ______________________________</span><span>Date ______________</span></div>`}
     <table class="ls-plan"><tr><th>Minutes</th><th>Activity</th><th>Questions</th><th>Marks</th></tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</table>
@@ -4106,7 +4138,7 @@ function lessonSectionHtml(doc, i, student){
   const n = doc.lesson ? doc.lesson.plan.findIndex(s=>s.start===i) : -1;
   if(n<0) return "";
   const s = doc.lesson.plan[n];
-  return `<div class="ls-head${student && n ? " ls-page" : ""}">${n ? `Topic ${n}: ${esc(s.title)}` : "Starter"}<span>${s.to-s.from} minutes · ${s.marks} marks</span></div>`;
+  return `<div class="ls-head${student && n ? " ls-page" : ""}">${esc(sectionName(s, n))}<span>${s.to-s.from} minutes · ${s.marks} marks</span></div>`;
 }
 function lessonReviewHtml(doc){
   return `<section class="ls-review"><div class="ls-head">Review<span>${LESSON.review} minutes</span></div><p>What went well today?</p><p>What should I practise before next time?</p></section>`;
@@ -4275,16 +4307,94 @@ function roadSurveyHtml(){
      <div class="road-nav"><button class="btn-ghost" id="roadBackBtn">Back</button><button class="btn-primary" id="roadMakeBtn" ${n?"":"disabled"}>Make my roadmap</button></div>`, "Your answers");
 }
 const ROAD_KIND = { learn:s=>s.pass ? "Second go, harder questions" : "Learn and practise", recap:()=>"Recap of recent topics", paper:()=>"Practice paper" };
+// ---------- the level path: each week is a pixel world with a winding road between its sessions ----------
+// Everything is drawn in code on a small canvas that is scaled up, so there are no picture files. Sprites are rows of letters: each letter is a colour.
+const ROAD_PX = 4, ROAD_BENDS = [20,36,64,80,64,36];        // how far across each level sits, in %
+const ROAD_COLOURS = { k:"#2b1b2e", g:"#3f9b45", G:"#2c7a3a", l:"#7fd069", b:"#8a5a36", B:"#6a4128", r:"#e8434f", R:"#b52c40", w:"#ffffff", W:"#d8e6f2", y:"#ffd23f", o:"#ff9a3c", p:"#ff7ab8", P:"#d94f93", c:"#5fd3ea", C:"#2f9fc4", v:"#9b6ae0", V:"#7046b8", s:"#a9a3b5", S:"#7d768c" };
+const ROAD_WORLDS = [
+  { ground:["#a5dc7c","#96d06d","#bbe894"], road:["#fff0c4","#f3d891","#8a5a36"], art:[
+    "...ggg...|..glggg..|.glgggGg.|ggggggGGg|gggggGGGg|.gGGGGGg.|...bB....|...bB....|..bbBB...", ".p.|pyp|.p.|.g.|gg.", "..lgg..|.lggggG|ggggGGG", ".y.|yoy|.y.|.g.|.gg"] },
+  { ground:["#ffc9e3","#ffbada","#ffdcee"], road:["#ffffff","#ffe08a","#c23f7d"], art:[
+    "..rrrr..|.rwwwwr.|rwrrrrwr|rwrwwrwr|rwrwrrwr|.rwwwwr.|..rrrr..|...ww...|...wW...|...ww...|...wW...", "..cc..|.cwcc.|ccccCC|cccCCC|cCCCCC", ".rwr.|w...r|r...w|w....|r....|w....|r....", "..vv..|.vwvv.|vvvvVV|vvvVVV|vVVVVV"] },
+  { ground:["#ffe7ae","#fbdc99","#fff2cb"], road:["#c98d55","#b47743","#6a4128"], art:[
+    ".gg..gg..|gGgggGgg.|G.ggGg.Gg|.gGbBgG..|gG.bB.Gg.|G..bb..G.|...bB....|...bb....|....bB...|....bb...", "...r...|...r...|rrrorrr|.rrorr.|..rrr..|.rr.rr.|.r...r.", "..rrwwrr..|.rrwwwwrr.|rrrwwwwrrr|....bb....|....bb....|....bb....", ".pp.|pwPp|pPwP|.PP."] },
+  { ground:["#e6f3ff","#d3e7f9","#ffffff"], road:["#b9d3ec","#9dbedd","#4d6f99"], art:[
+    "....w....|...wgw...|..wggGw..|...gGG...|..wggGw..|.wgggGGw.|..ggGGG..|.wgggGGw.|wggggGGGw|....bB...", "...kkk...|..kkkkk..|..wwwww..|..wkwkw..|..wwoww..|.rrrrrrr.|.wwwwwww.|wwwwkwwwW|wwwwwwwWW|.wwwkwWW.", "..w..|w.c.w|.ccc.|w.c.w|..w.."] },
+  { ground:["#f4b678","#eaa565","#fcc88f"], road:["#ffe9bd","#f7d08d","#93462a"], art:[
+    "...gg....|...gl..g.|g..gg..g.|g..gG..g.|gg.gg.gg.|.ggggGg..|...gG....|...gg....|...gG....", "..sss...|.ssssSS.|sssssSSS|ssSSSSSS", "..ss..ss.|.sSSssSSs|sSSSSSSSS"] },
+  { ground:["#4a3a86","#41327a","#5a48a0"], road:["#c9f3ff","#8edcf2","#1d1440"], art:[
+    "...yyy....|..yoyyy...|..yyyyo...|vvvvvvvvvv|..yoyyy...|..yyyoy...|...yyy....", "..y..|..y..|yywyy|..y..|..y..", "...w...|..www..|..wcw..|..wcw..|..www..|.rwwwr.|rrwwwrr|r..o..r|...y...", ".ss.|ssSs|sSsS|.SS."] }
+];
+const ROAD_FLAG = "kwkwkw|wkwkwk|kwkwkw|wkwkwk|b.....|b.....|b.....|b.....|b.....";
+function roadMix(hex, to, k){ const n = h=>[1,3,5].map(i=>parseInt(h.slice(i, i+2), 16)), a = n(hex), b = n(to); return a.map((v, i)=>Math.round(v+(b[i]-v)*k)); }
+function drawRoadMap(map){
+  const canvas = map.querySelector("canvas"), box = map.getBoundingClientRect(); if(!canvas || !box.width || !box.height) return;
+  const W = Math.ceil(box.width/ROAD_PX), H = Math.ceil(box.height/ROAD_PX), week = +map.dataset.world, world = ROAD_WORLDS[week%ROAD_WORLDS.length], dark = isDarkActive();
+  canvas.width = W; canvas.height = H; canvas.style.width = W*ROAD_PX+"px"; canvas.style.height = H*ROAD_PX+"px";
+  const ctx = canvas.getContext("2d"), img = ctx.createImageData(W, H);
+  const tone = (hex, k)=>dark ? roadMix(hex, "#0a0d26", k) : roadMix(hex, hex, 0);
+  let seed = week*7919+17; const rnd = ()=>{ seed = (seed*1103515245+12345) & 0x7fffffff; return seed/0x7fffffff; };
+  const put = (x, y, c)=>{ if(x<0 || y<0 || x>=W || y>=H) return; const i = (y*W+x)*4; img.data[i] = c[0]; img.data[i+1] = c[1]; img.data[i+2] = c[2]; img.data[i+3] = 255; };
+  // ground: flat colour, soft patches and a few specks
+  const ground = world.ground.map(c=>tone(c, .66)), patches = Array.from({length:Math.ceil(W*H/900)}, ()=>[rnd()*W, rnd()*H, 5+rnd()*11, 3+rnd()*5]);
+  for(let y=0; y<H; y++) for(let x=0; x<W; x++) put(x, y, ground[0]);
+  patches.forEach(([px, py, rx, ry])=>{ for(let y=Math.floor(py-ry); y<=py+ry; y++) for(let x=Math.floor(px-rx); x<=px+rx; x++) if(((x-px)/rx)**2+((y-py)/ry)**2<1) put(x, y, ground[1]); });
+  for(let i=0; i<W*H/70; i++) put(Math.floor(rnd()*W), Math.floor(rnd()*H), ground[2]);
+  // the road: a smooth curve through the levels, leaving each one downwards so it crosses between the signs
+  const at = el=>{ const r = el.getBoundingClientRect(); return [(r.left+r.width/2-box.left)/ROAD_PX, (r.top+r.height/2-box.top)/ROAD_PX]; };
+  const dots = [...map.querySelectorAll(".road-level")], stops = dots.map(at), list = map.querySelector("ol").getBoundingClientRect();
+  const edge = pct=>(list.left-box.left+list.width*pct/100)/ROAD_PX, first = map.dataset.from!=="", last = map.dataset.to!=="";
+  const pts = [...(first ? [[edge(+map.dataset.from), -4]] : []), ...stops, ...(last ? [[edge(+map.dataset.to), H+4]] : [])];
+  const near = new Float32Array(W*H).fill(99), along = new Float32Array(W*H), walkedTo = dots.filter(d=>d.closest(".done")).length;
+  let len = 0, walked = 0, prev = pts[0];
+  for(let i=0; i<pts.length-1; i++){
+    const [a, b] = [pts[i], pts[i+1]], bend = (b[1]-a[1])*.62;
+    for(let k=0; k<=90; k++){
+      const t = k/90, u = 1-t, x = u*u*u*a[0]+3*u*u*t*a[0]+3*u*t*t*b[0]+t*t*t*b[0], y = u*u*u*a[1]+3*u*u*t*(a[1]+bend)+3*u*t*t*(b[1]-bend)+t*t*t*b[1];
+      len += Math.hypot(x-prev[0], y-prev[1]); prev = [x, y];
+      for(let yy=Math.floor(y-7); yy<=y+7; yy++) for(let xx=Math.floor(x-7); xx<=x+7; xx++) if(xx>=0 && yy>=0 && xx<W && yy<H){ const d = Math.hypot(xx-x, yy-y), n = yy*W+xx; if(d<near[n]){ near[n] = d; along[n] = len; } }
+    }
+    if(i+(first ? 0 : 1)<=walkedTo && walkedTo) walked = len;      // gold as far as the next level
+  }
+  const road = world.road.map(c=>tone(c, .3)), gold = [tone("#ffd84d", .12), tone("#ffb52e", .12)], shade = tone(world.ground[1], .82).map(v=>Math.round(v*.86));
+  for(let y=0; y<H; y++) for(let x=0; x<W; x++){
+    const n = y*W+x, d = near[n];
+    if(d<=3.4) put(x, y, (along[n]<=walked ? gold : road)[Math.floor(along[n]/5)%2]);
+    else if(d<=4.6) put(x, y, road[2]);
+    else if(y>1 && near[n-2*W]<=4.6) put(x, y, shade);
+  }
+  // scenery, wherever there is room beside the road and the signs
+  const taken = [...map.querySelectorAll(".road-sign,.road-level")].map(el=>{ const r = el.getBoundingClientRect(); return [(r.left-box.left)/ROAD_PX-2, (r.top-box.top)/ROAD_PX-2, (r.right-box.left)/ROAD_PX+2, (r.bottom-box.top)/ROAD_PX+3]; });
+  const sprite = (art, x, y)=>art.split("|").forEach((row, j)=>[...row].forEach((c, i)=>{ if(c!==".") put(x+i, y+j, tone(ROAD_COLOURS[c], .22)); }));
+  const room = (x, y, w, h)=>{
+    if(x<1 || y<1 || x+w>W-1 || y+h>H-1 || taken.some(t=>x<t[2] && x+w>t[0] && y<t[3] && y+h>t[1])) return false;
+    for(let j=y-1; j<=y+h; j++) for(let i=x-1; i<=x+w; i++) if(near[j*W+i]<6) return false;
+    return true;
+  };
+  const place = (art, tries)=>{ const rows = art.split("|"), w = rows[0].length, h = rows.length; for(let i=0; i<tries; i++){ const x = Math.floor(rnd()*(W-w)), y = Math.floor(rnd()*(H-h)); if(room(x, y, w, h)){ sprite(art, x, y); taken.push([x-1, y-1, x+w+1, y+h+1]); return; } } };
+  for(let i=0; i<W*H/330; i++) place(world.art[i%world.art.length], 12);
+  if(!last && stops.length){ const [x, y] = stops[stops.length-1]; sprite(ROAD_FLAG, Math.round(x)-1, Math.round(y)-17); }
+  ctx.putImageData(img, 0, 0);
+}
+const roadSizes = window.ResizeObserver ? new ResizeObserver(list=>list.forEach(e=>drawRoadMap(e.target))) : null;     // also runs when a week is opened
+new MutationObserver(()=>document.querySelectorAll(".road-map").forEach(drawRoadMap)).observe(document.documentElement, { attributeFilter:["data-dark"] });
+// A round pixel button: outline, colour, shine at the top and shade at the bottom.
+const ROAD_BUTTON = (()=>{ const runs = { edge:"", fill:"", shine:"", low:"" };
+  for(let y=0; y<16; y++) for(let x=0; x<16; x++){ const d = Math.hypot(x-7.5, y-7.5); if(d<=8) runs[d>6.6 ? "edge" : "fill"] += `M${x} ${y}h1v1h-1z`; if(d<=6.6 && d>5 && y>9) runs.low += `M${x} ${y}h1v1h-1z`; if(d<=5.4 && d>4 && y<6 && x<9) runs.shine += `M${x} ${y}h1v1h-1z`; }
+  return `<svg viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path class="rl-edge" d="${runs.edge}"/><path fill="var(--c)" d="${runs.fill}"/><path fill="#000" opacity=".28" d="${runs.low}"/><path fill="#fff" opacity=".6" d="${runs.shine}"/></svg>`; })();
+const ROAD_STAR = `<svg class="road-star" viewBox="0 0 11 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="#7a4300" d="M4 0h3v2h4v3h-1v1h-1v4h-3v-1h-1v1h-3v-4h-1v-1h-1v-3h4z"/><path fill="#ffd23f" d="M5 1h1v2h4v1h-1v1h-1v3h-1v-1h-3v1h-1v-3h-1v-1h-1v-1h4z"/></svg>`;
 function roadPlanHtml(r){
   const done = r.sessions.filter(s=>s.done).length, next = r.sessions.findIndex(s=>!s.done), now = weekNow(r), colours = areaColours();
   const title = s=>s.kind==="paper" ? "Practice paper" : s.kind==="recap" ? "Recap" : s.topics.join(" + ");
   const detail = s=>s.kind==="learn" ? ROAD_KIND.learn(s) : s.kind==="recap" ? s.topics.join(" + ") : `About ${r.minutes} marks on what you've covered so far`;
   const weeks = [...new Set(r.sessions.map(s=>s.week))], openWeek = next>=0 ? r.sessions[next].week : -1, late = next>=0 && openWeek<now;
-  const row = (s, i)=>`<li class="road-stop hue${s.done ? " done" : ""}${i===next ? " next" : ""}" style="--c:${s.kind==="learn" ? colours[s.topics[0]] || "#2456c7" : s.kind==="recap" ? "#0f7285" : "#8a5a00"}">
-      <input type="checkbox" data-road-done="${i}" ${s.done?"checked":""} aria-label="Session ${i+1} done: ${esc(title(s))}">
-      ${stampHtml(s.kind==="learn" ? topicSymbol(s.topics[0]) : s.kind==="recap" ? "↻" : "A4")}
-      <div class="tile-text"><span class="topic-name">${esc(title(s))}</span><span class="mastery">${esc(detail(s))}</span></div>
-      <button class="browse-btn" data-road-go="${i}" aria-label="${s.done ? "Repeat" : "Start"} session ${i+1}: ${esc(title(s))}">${s.done ? "Repeat" : "Start"}</button></li>`;
+  const across = i=>ROAD_BENDS[i%ROAD_BENDS.length], total = r.sessions.length;
+  const row = (s, i)=>`<li class="road-stop hue${across(i)>50 ? " left" : ""}${s.done ? " done" : ""}${i===next ? " next" : ""}" style="--x:${across(i)};--c:${s.kind==="learn" ? colours[s.topics[0]] || "#2456c7" : s.kind==="recap" ? "#0f7285" : "#8a5a00"}">
+      <button class="road-level" data-road-go="${i}" aria-label="${s.done ? "Repeat" : "Start"} level ${i+1}: ${esc(title(s))}">${ROAD_BUTTON}<b aria-hidden="true">${i+1}</b>${s.done ? ROAD_STAR : ""}${i===next ? `<span class="road-me" aria-hidden="true">${avatarHtml(myAvatar())}</span>` : ""}</button>
+      <div class="road-sign"><div class="tile-text"><span class="topic-name">${esc(title(s))}</span><span class="mastery">${esc(detail(s))}</span></div>
+      <input type="checkbox" data-road-done="${i}" ${s.done?"checked":""} aria-label="Level ${i+1} done: ${esc(title(s))}" title="Mark as done"></div></li>`;
+  const map = list=>{ const a = list[0][1], z = list[list.length-1][1], join = i=>(across(i)+across(i+1))/2;       // where the road enters and leaves this week
+    return `<div class="road-map" data-world="${list[0][0].week}" data-from="${a ? join(a-1) : ""}" data-to="${z<total-1 ? join(z) : ""}"><canvas aria-hidden="true"></canvas><ol>${list.map(([s, i])=>row(s, i)).join("")}</ol></div>`; };
   return `<section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c}">
       <div class="hero-text"><p>${esc(r.name)}, aiming for grade ${esc(r.target)}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
         <div class="road-bar" role="img" aria-label="${done} of ${r.sessions.length} sessions done"><i style="width:${100*done/r.sessions.length}%"></i></div><p>${done} of ${plural(r.sessions.length, "session")} done</p></div>
@@ -4292,7 +4402,7 @@ function roadPlanHtml(r){
     ${late ? `<div class="road-note"><span>You're a little behind the dates. That's fine: carry on from the next session, or move the dates.</span><button class="btn-ghost" id="roadShiftBtn">Move dates to today</button></div>` : ""}
     ${r.left && r.left.length ? `<div class="road-note"><span>There wasn't time for ${plural(r.left.length, "topic")}: ${esc(r.left.join("; "))}.</span></div>` : ""}
     ${weeks.map(w=>{ const list = r.sessions.map((s, i)=>[s, i]).filter(([s])=>s.week===w), k = list.filter(([s])=>s.done).length, open = state.roadOpen?.[w] ?? (w===openWeek || w===now);
-      return `<details class="road-week" data-road-week="${w}" ${open?"open":""}><summary><h3>Week ${w+1}</h3><span>${weekDates(r, w)}</span>${w===now ? `<em>This week</em>` : ""}<b>${k===list.length ? "Done" : `${k} of ${list.length}`}</b></summary><ol>${list.map(([s, i])=>row(s, i)).join("")}</ol></details>`; }).join("")}`;
+      return `<details class="road-week" data-road-week="${w}" ${open?"open":""}><summary><h3>Week ${w+1}</h3><span>${weekDates(r, w)}</span>${w===now ? `<em>This week</em>` : ""}<b>${k===list.length ? "Done" : `${k} of ${list.length}`}</b></summary>${map(list)}</details>`; }).join("")}`;
 }
 function startRoadSession(i){
   const r = currentRoadmap(), s = r && r.sessions[i]; if(!s) return;
@@ -4314,7 +4424,9 @@ function finishRoadSession(){
   if(r && r.start===at.start && r.sessions[at.i]){ r.sessions[at.i].done = true; saveRoadmap(r, at.sid); }
 }
 function attachRoadmap(){
+  roadSizes?.disconnect();
   if(state.screen!=="roadmap") return;
+  document.querySelectorAll(".road-map").forEach(m=>{ if(roadSizes) roadSizes.observe(m); else drawRoadMap(m); });
   const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; };
   const each = (attr, fn)=>document.querySelectorAll(`[${attr}]`).forEach(el=>{ el.onclick = ()=>fn(el.getAttribute(attr)); });
   const go = step=>{ const dir = step>road.step ? 40 : -40; road.step = step; render(); window.scrollTo(0,0);

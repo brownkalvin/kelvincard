@@ -2339,6 +2339,350 @@
           "solution": "(a) The top of the ladder is $\\sqrt{5^2 - 3^2} = 4$ m up the wall. [B1]\nMoments about the foot: $N \\times 4 = 20 \\times 9.8 \\times 1.5$ [M1 A1]\n$N = 73.5$ N [A1]\n(b) Horizontally, friction $= 73.5$ N; vertically, $R = 196$ N [B1]\n$73.5 \\leq \\mu \\times 196$ [M1]\nSmallest $\\mu = 0.375$ [A1]\n(c) It would be larger: a weight near the top has a big moment about the foot, so the wall pushes harder and more friction is needed compared with $R$. [B1]"
         }
       ]
+    },
+    {
+      "topic": "Challenge problems (MadAsMaths style)",
+      "category": "Pure Maths",
+      "questions": [
+        {
+          "id": "math-ocra-mam-logs-sim",
+          "marks": 5,
+          "prompt": "Solve the simultaneous equations\n$\\log_2 x + 2\\log_4 y = 5$\n$x + y = 12$ (5)",
+          "hints": [
+            "Change $\\log_4 y$ into a logarithm in base 2.",
+            "$\\log_4 y = \\frac12\\log_2 y$, so the first equation gives the product $xy$."
+          ],
+          "solution": "$\\log_4 y = \\dfrac{\\log_2 y}{\\log_2 4} = \\frac12\\log_2 y$ [M1]\nSo $\\log_2 x + \\log_2 y = 5$, which gives $xy = 32$ [A1]\nSubstitute $y = 12 - x$: $x(12-x) = 32$, so $x^2 - 12x + 32 = 0$ [M1]\n$(x-4)(x-8) = 0$ [M1]\n$x = 4,\\ y = 8$ or $x = 8,\\ y = 4$. Both pairs are positive, so both are valid. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Logarithms and simultaneous equations"
+        },
+        {
+          "id": "math-ocra-mam-int-x3ex2",
+          "marks": 6,
+          "prompt": "Use the substitution $u = x^2$ to find the exact value of $\\displaystyle\\int_0^1 x^3 e^{x^2}\\,dx$. (6)",
+          "hints": [
+            "$du = 2x\\,dx$, so split $x^3$ as $x^2 \\times x$.",
+            "After substituting, use integration by parts on $ue^u$."
+          ],
+          "solution": "$u = x^2$ gives $du = 2x\\,dx$, so $x^3\\,dx = \\frac12 u\\,du$ [M1]\nLimits: $x=0 \\Rightarrow u=0$ and $x=1 \\Rightarrow u=1$ [B1]\nThe integral is $\\frac12\\displaystyle\\int_0^1 ue^u\\,du$ [A1]\nBy parts: $\\frac12\\left(\\left[ue^u\\right]_0^1 - \\displaystyle\\int_0^1 e^u\\,du\\right)$ [M1]\n$= \\frac12\\left[ue^u - e^u\\right]_0^1$ [A1]\n$= \\frac12\\big((e - e) - (0 - 1)\\big) = \\frac12$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Integration by substitution and by parts"
+        },
+        {
+          "id": "math-ocra-mam-int-tan3",
+          "marks": 5,
+          "prompt": "Show that $\\displaystyle\\int_0^{\\pi/4}\\tan^3 x\\,dx = \\tfrac12(1-\\ln 2)$. (5)",
+          "hints": [
+            "Write $\\tan^3 x = \\tan x\\,\\tan^2 x$ and use an identity for $\\tan^2 x$.",
+            "$\\sec^2 x$ is the derivative of $\\tan x$."
+          ],
+          "solution": "$\\tan^3 x = \\tan x(\\sec^2 x - 1) = \\tan x\\sec^2 x - \\tan x$ [M1]\n$\\displaystyle\\int\\tan x\\sec^2 x\\,dx = \\tfrac12\\tan^2 x$ [A1]\n$\\displaystyle\\int\\tan x\\,dx = \\ln|\\sec x|$ [B1]\n$\\left[\\tfrac12\\tan^2 x - \\ln|\\sec x|\\right]_0^{\\pi/4} = \\left(\\tfrac12 - \\ln\\sqrt2\\right) - 0$ [M1]\n$\\ln\\sqrt2 = \\tfrac12\\ln2$, so the value is $\\tfrac12(1-\\ln2)$, as required. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trigonometric integration"
+        },
+        {
+          "id": "math-ocra-mam-gp-squares",
+          "marks": 7,
+          "prompt": "An infinite geometric series has sum 12. The squares of its terms form another geometric series, with sum 48.\n(a) Find the first term and the common ratio of the original series. (5)\n(b) Find the sum to infinity of the series formed by the cubes of its terms. (2)",
+          "hints": [
+            "The squares have first term $a^2$ and common ratio $r^2$.",
+            "Factorise $1-r^2$ and divide one equation by the other.",
+            "The cubes have first term $a^3$ and ratio $r^3$."
+          ],
+          "solution": "(a) $\\dfrac{a}{1-r} = 12$ [B1]\n$\\dfrac{a^2}{1-r^2} = 48$ [B1]\n$1-r^2 = (1-r)(1+r)$, so dividing gives $\\dfrac{a}{1+r} = 4$ [M1]\n$12(1-r) = 4(1+r)$, so $8 = 16r$ [M1]\n$r = \\frac12$ and $a = 6$ [A1]\n(b) $\\dfrac{a^3}{1-r^3} = \\dfrac{216}{1-\\frac18}$ [M1]\n$= \\dfrac{1728}{7}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Geometric series"
+        },
+        {
+          "id": "math-ocra-mam-ap-mult",
+          "marks": 6,
+          "prompt": "Find the sum of all the positive integers up to 1000 that are multiples of 3 but not multiples of 5. (6)",
+          "hints": [
+            "Find the sum of all the multiples of 3 first.",
+            "Then take away the numbers that are multiples of both 3 and 5."
+          ],
+          "solution": "Multiples of 3: $3, 6, \\ldots, 999$, which is 333 terms [B1]\nSum $= \\frac{333}{2}(3 + 999) = 166\\,833$ [M1] [A1]\nMultiples of both 3 and 5 are multiples of 15: $15, 30, \\ldots, 990$, which is 66 terms [B1]\nSum $= \\frac{66}{2}(15 + 990) = 33\\,165$ [M1]\nRequired sum $= 166\\,833 - 33\\,165 = 133\\,668$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Arithmetic series"
+        },
+        {
+          "id": "math-ocra-mam-opt-cone",
+          "marks": 8,
+          "prompt": "A solid cylinder of radius $r$ cm stands inside a hollow cone of base radius 6 cm and height 12 cm. The two bases lie in the same plane and share the same centre, and the top rim of the cylinder touches the cone.\n(a) Show that the volume of the cylinder is $V = 2\\pi(6r^2 - r^3)$. (3)\n(b) Find the maximum volume of the cylinder as $r$ varies, and show that it is a maximum. (5)",
+          "hints": [
+            "Look at a vertical cross-section and use similar triangles.",
+            "The small cone above the cylinder has radius $r$ and is similar to the whole cone.",
+            "Solve $\\frac{dV}{dr}=0$, then check the sign of the second derivative."
+          ],
+          "solution": "(a) Let the cylinder have height $h$. The small cone above it has height $12-h$ and radius $r$. [M1]\nBy similar triangles $\\dfrac{12-h}{r} = \\dfrac{12}{6}$, so $h = 12 - 2r$ [A1]\n$V = \\pi r^2 h = \\pi r^2(12-2r) = 2\\pi(6r^2-r^3)$ [A1]\n(b) $\\dfrac{dV}{dr} = 2\\pi(12r - 3r^2)$ [M1]\n$3r(4-r) = 0$, and $r > 0$, so $r = 4$ [A1]\n$\\dfrac{d^2V}{dr^2} = 2\\pi(12-6r)$ [M1]\nAt $r=4$ this is $-24\\pi < 0$, so the volume is a maximum. [A1]\n$V = 2\\pi(96-64) = 64\\pi\\text{ cm}^3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Optimisation"
+        },
+        {
+          "id": "math-ocra-mam-implicit-box",
+          "marks": 9,
+          "prompt": "A curve has equation $x^2 + xy + y^2 = 12$.\n(a) Show that $\\dfrac{dy}{dx} = -\\dfrac{2x+y}{x+2y}$. (3)\n(b) Find the coordinates of the points where the tangent is parallel to the $x$-axis. (3)\n(c) The four tangents that are parallel to the coordinate axes form a rectangle around the curve. Find its area. (3)",
+          "hints": [
+            "Use the product rule on $xy$.",
+            "The tangent is horizontal when the numerator is zero.",
+            "The tangent is vertical when the denominator is zero. The equation of the curve is symmetrical in $x$ and $y$."
+          ],
+          "solution": "(a) $2x + \\left(y + x\\dfrac{dy}{dx}\\right) + 2y\\dfrac{dy}{dx} = 0$ [M1] [A1]\n$(x+2y)\\dfrac{dy}{dx} = -(2x+y)$, which gives the result [A1]\n(b) $2x + y = 0$, so $y = -2x$ [M1]\n$x^2 - 2x^2 + 4x^2 = 12$, so $x^2 = 4$ [M1]\nThe points are $(2,-4)$ and $(-2,4)$ [A1]\n(c) Vertical tangents need $x + 2y = 0$, so $x=-2y$ [M1]\n$3y^2 = 12$ gives the points $(4,-2)$ and $(-4,2)$ [A1]\nThe tangents are $x = \\pm4$ and $y = \\pm4$, so the area is $8\\times8 = 64$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Implicit differentiation"
+        },
+        {
+          "id": "math-ocra-mam-param-ellipse",
+          "marks": 10,
+          "prompt": "A curve has parametric equations $x=4\\cos\\theta,\\ y=3\\sin\\theta$, for $0<\\theta<\\frac\\pi2$.\n(a) Show that the tangent at the point with parameter $\\theta$ has equation $3x\\cos\\theta+4y\\sin\\theta=12$. (4)\n(b) The tangent meets the axes at $A$ and $B$. Show that the area of triangle $OAB$ is $\\dfrac{12}{\\sin2\\theta}$. (3)\n(c) Find the least possible area of the triangle, and the exact coordinates of the point on the curve where it occurs. (3)",
+          "hints": [
+            "$\\frac{dy}{dx}=\\frac{dy}{d\\theta}\\div\\frac{dx}{d\\theta}$.",
+            "Put $y=0$ and then $x=0$ to find where the tangent meets the axes.",
+            "The area is least when $\\sin2\\theta$ is greatest."
+          ],
+          "solution": "(a) $\\dfrac{dy}{dx}=-\\dfrac{3\\cos\\theta}{4\\sin\\theta}$ [B1]\n$y-3\\sin\\theta=-\\dfrac{3\\cos\\theta}{4\\sin\\theta}(x-4\\cos\\theta)$ [M1]\n$4y\\sin\\theta-12\\sin^2\\theta=-3x\\cos\\theta+12\\cos^2\\theta$ [M1]\n$\\sin^2\\theta+\\cos^2\\theta=1$, so $3x\\cos\\theta+4y\\sin\\theta=12$ [A1]\n(b) $y=0$ gives $x=\\dfrac4{\\cos\\theta}$, and $x=0$ gives $y=\\dfrac3{\\sin\\theta}$ [M1]\nArea $=\\dfrac12\\times\\dfrac4{\\cos\\theta}\\times\\dfrac3{\\sin\\theta}=\\dfrac6{\\sin\\theta\\cos\\theta}$ [M1]\n$\\sin\\theta\\cos\\theta=\\frac12\\sin2\\theta$, so the area is $\\dfrac{12}{\\sin2\\theta}$ [A1]\n(c) The greatest value of $\\sin2\\theta$ is 1, so the least area is 12 [B1]\nThis is when $2\\theta=\\frac\\pi2$, so $\\theta=\\frac\\pi4$ [M1]\nThe point is $\\left(2\\sqrt2,\\dfrac{3\\sqrt2}2\\right)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Parametric equations"
+        },
+        {
+          "id": "math-ocra-mam-de-tangent",
+          "marks": 8,
+          "prompt": "$P(x,y)$ is any point on a curve in the first quadrant. $N$ is the foot of the perpendicular from $P$ to the $x$-axis, and the tangent at $P$ meets the $x$-axis at $T$. For every position of $P$, the origin is the midpoint of $TN$.\n(a) Show that $\\dfrac{dy}{dx}=\\dfrac y{2x}$. (3)\n(b) The curve passes through $(4,6)$. Find its equation in the form $y^2=\\mathrm f(x)$. (5)",
+          "hints": [
+            "What are the coordinates of $N$ and $T$ if the origin is halfway between them?",
+            "The tangent passes through both $T$ and $P$, which gives its gradient.",
+            "Separate the variables and combine the logarithms."
+          ],
+          "solution": "(a) $N$ is $(x,0)$, and the origin is the midpoint of $TN$, so $T$ is $(-x,0)$ [B1]\nGradient of $TP=\\dfrac{y-0}{x-(-x)}$ [M1]\n$TP$ is the tangent, so $\\dfrac{dy}{dx}=\\dfrac y{2x}$ [A1]\n(b) $\\displaystyle\\int\\frac1y\\,dy=\\int\\frac1{2x}\\,dx$ [M1]\n$\\ln y=\\frac12\\ln x+c$ [A1]\n$2\\ln y=\\ln x+2c$, so $y^2=kx$ [M1]\nAt $(4,6)$: $36=4k$, so $k=9$ [M1]\n$y^2=9x$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Differential equations from geometry"
+        },
+        {
+          "id": "math-ocra-mam-tan-fraction",
+          "marks": 10,
+          "prompt": "(a) Prove that $\\dfrac{1-\\cos2\\theta+\\sin2\\theta}{1+\\cos2\\theta+\\sin2\\theta}\\equiv\\tan\\theta$. (4)\n(b) Hence show that $\\tan22.5^\\circ=\\sqrt2-1$. (3)\n(c) Solve $\\dfrac{1-\\cos2\\theta+\\sin2\\theta}{1+\\cos2\\theta+\\sin2\\theta}=2\\sin2\\theta$ for $0^\\circ<\\theta<90^\\circ$. (3)",
+          "hints": [
+            "Choose a version of $\\cos2\\theta$ that removes the 1. The best version is different on the top and the bottom.",
+            "For (b), choose $\\theta$ so that $2\\theta$ is an angle you know.",
+            "For (c), write both sides in terms of $\\sin\\theta$ and $\\cos\\theta$."
+          ],
+          "solution": "(a) Top: $1-\\cos2\\theta=2\\sin^2\\theta$ [M1]\nBottom: $1+\\cos2\\theta=2\\cos^2\\theta$ [M1]\n$\\dfrac{2\\sin^2\\theta+2\\sin\\theta\\cos\\theta}{2\\cos^2\\theta+2\\sin\\theta\\cos\\theta}=\\dfrac{2\\sin\\theta(\\sin\\theta+\\cos\\theta)}{2\\cos\\theta(\\cos\\theta+\\sin\\theta)}$ [M1]\n$=\\dfrac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta$ [A1]\n(b) $\\theta=22.5^\\circ$, and $\\sin45^\\circ=\\cos45^\\circ$, so the top is 1 and the bottom is $1+\\sqrt2$ [M1]\n$\\tan22.5^\\circ=\\dfrac1{1+\\sqrt2}=\\dfrac{\\sqrt2-1}{(\\sqrt2+1)(\\sqrt2-1)}$ [M1]\n$=\\sqrt2-1$ [A1]\n(c) $\\dfrac{\\sin\\theta}{\\cos\\theta}=4\\sin\\theta\\cos\\theta$ [M1]\n$\\sin\\theta\\ne0$ in this range, so $\\cos^2\\theta=\\frac14$ and $\\cos\\theta=\\frac12$ [M1]\n$\\theta=60^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trigonometric identities"
+        },
+        {
+          "id": "math-ocra-mam-binom-root6",
+          "marks": 9,
+          "prompt": "(a) Expand $\\dfrac{1+x}{\\sqrt{1-2x}}$ in ascending powers of $x$, up to and including the term in $x^2$. State the values of $x$ for which the expansion is valid. (5)\n(b) By substituting $x = 0.02$, find an approximation to $\\sqrt6$, giving your answer to 4 decimal places. (4)",
+          "hints": [
+            "Expand $(1-2x)^{-1/2}$ first, then multiply by $(1+x)$.",
+            "When $x = 0.02$, $1-2x = 0.96 = 0.16\\times6$."
+          ],
+          "solution": "(a) $(1-2x)^{-1/2} = 1 + \\left(-\\tfrac12\\right)(-2x) + \\dfrac{\\left(-\\frac12\\right)\\left(-\\frac32\\right)}{2}(-2x)^2 + \\ldots$ [M1]\n$= 1 + x + \\tfrac32x^2 + \\ldots$ [A1]\nMultiply by $(1+x)$: $1 + (x + x) + \\left(\\tfrac32x^2 + x^2\\right) + \\ldots$ [M1]\n$= 1 + 2x + \\tfrac52x^2 + \\ldots$ [A1]\nValid for $|x| < \\tfrac12$ [B1]\n(b) $\\sqrt{0.96} = 0.4\\sqrt6$, so the left side is $\\dfrac{1.02}{0.4\\sqrt6} = \\dfrac{2.55}{\\sqrt6}$ [M1] [A1]\nThe right side is $1 + 0.04 + 0.001 = 1.041$ [B1]\n$\\sqrt6 \\approx \\dfrac{2.55}{1.041} = 2.4496$ (4 d.p.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Binomial expansion"
+        },
+        {
+          "id": "math-ocra-mam-modulus-two",
+          "marks": 6,
+          "prompt": "(a) Solve $|x-1| + |x-4| = 7$. (4)\n(b) Explain why $|x-1| + |x-4| = 2$ has no solutions. (2)",
+          "hints": [
+            "Split the number line at $x = 1$ and $x = 4$.",
+            "Think of $|x-1|$ and $|x-4|$ as distances on a number line."
+          ],
+          "solution": "(a) For $x<1$: $(1-x)+(4-x) = 7$, so $x = -1$, which is in this range [M1] [A1]\nFor $1\\le x\\le4$: $(x-1)+(4-x) = 3 \\ne 7$, so there are no solutions here [B1]\nFor $x>4$: $(x-1)+(x-4) = 7$, so $x = 6$, which is in this range. The solutions are $x=-1$ and $x=6$. [A1]\n(b) The left side is the distance from $x$ to 1 plus the distance from $x$ to 4 [M1]\n1 and 4 are 3 units apart, so this total is never less than 3 and cannot equal 2. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Modulus equations"
+        },
+        {
+          "id": "math-ocra-mam-vec-square",
+          "marks": 7,
+          "prompt": "The points $A(2,1,-1)$, $B(4,2,1)$ and $C(0,3,0)$ are given.\n(a) Show that triangle $ABC$ is right-angled and isosceles. (4)\n(b) $ABDC$ is a square. Find the coordinates of $D$ and of the centre of the square. (3)",
+          "hints": [
+            "Find the lengths of all three sides.",
+            "In the square $ABDC$, $\\overrightarrow{BD} = \\overrightarrow{AC}$."
+          ],
+          "solution": "(a) $\\overrightarrow{AB} = (2,1,2)$ and $\\overrightarrow{AC} = (-2,2,1)$ [M1]\n$AB = \\sqrt{4+1+4} = 3$ and $AC = \\sqrt{4+4+1} = 3$, so the triangle is isosceles [A1]\n$\\overrightarrow{BC} = (-4,1,-1)$, so $BC^2 = 16+1+1 = 18$ [M1]\n$AB^2+AC^2 = 9+9 = 18 = BC^2$, so there is a right angle at $A$ [A1]\n(b) $\\overrightarrow{OD} = \\overrightarrow{OB} + \\overrightarrow{AC} = (4,2,1)+(-2,2,1)$ [M1]\n$D(2,4,2)$ [A1]\nThe centre is the midpoint of $BC$: $\\left(2,\\tfrac52,\\tfrac12\\right)$ [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Vectors in three dimensions"
+        },
+        {
+          "id": "math-ocra-mam-proof-odd-quad",
+          "marks": 6,
+          "prompt": "The integers $a$, $b$ and $c$ are all odd. Prove by contradiction that the equation $ax^2+bx+c=0$ has no rational roots. (6)",
+          "hints": [
+            "Assume there is a root $x=\\frac pq$ in its lowest terms, and clear the fractions.",
+            "$p$ and $q$ cannot both be even. Look at the remaining cases in turn.",
+            "In each case, decide whether the left side is odd or even."
+          ],
+          "solution": "Assume there is a rational root $x=\\dfrac pq$, where $p$ and $q$ are integers with no common factor. [B1]\nSubstitute and multiply by $q^2$: $ap^2+bpq+cq^2=0$ [M1]\n$p$ and $q$ are not both even, because they have no common factor. [B1]\nIf $p$ and $q$ are both odd, all three terms are odd, so their sum is odd. [M1]\nIf exactly one of them is even, $bpq$ is even and exactly one of $ap^2$ and $cq^2$ is odd, so the sum is odd. [M1]\nIn every case the left side is odd, but it equals 0, which is even. This is a contradiction, so there are no rational roots. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Proof by contradiction"
+        },
+        {
+          "id": "math-ocra-mam-log-power",
+          "marks": 4,
+          "prompt": "Solve $x^{\\log_3 x} = 81$, where $x>0$. (4)",
+          "hints": [
+            "Take logarithms in base 3 of both sides.",
+            "Use the power law on the left, then let $u = \\log_3x$."
+          ],
+          "solution": "Take $\\log_3$ of both sides: $(\\log_3x)(\\log_3x) = \\log_3 81$ [M1]\n$(\\log_3x)^2 = 4$ [A1]\n$\\log_3x = \\pm2$ [M1]\n$x = 9$ or $x = \\tfrac19$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Exponentials and logarithms"
+        },
+        {
+          "id": "math-ocra-mam-inverse-exp",
+          "marks": 8,
+          "prompt": "The function f is defined by $\\mathrm f(x) = \\dfrac{e^x - e^{-x}}{2}$ for all real $x$.\n(a) Show that f is an increasing function. (2)\n(b) Find $\\mathrm f^{-1}(x)$, explaining clearly why you reject one of the possible expressions. (6)",
+          "hints": [
+            "Differentiate and decide what sign the result has.",
+            "Set $y = \\mathrm f(x)$ and multiply through by $2e^x$ to get a quadratic in $e^x$.",
+            "$e^x$ is always positive."
+          ],
+          "solution": "(a) $\\mathrm f'(x) = \\dfrac{e^x+e^{-x}}{2}$ [M1]\nBoth exponentials are positive, so $\\mathrm f'(x)>0$ for all $x$ and f is increasing. [A1]\n(b) $2y = e^x - e^{-x}$ [M1]\nMultiply by $e^x$: $(e^x)^2 - 2ye^x - 1 = 0$ [A1]\n$e^x = \\dfrac{2y\\pm\\sqrt{4y^2+4}}{2} = y\\pm\\sqrt{y^2+1}$ [M1] [A1]\n$\\sqrt{y^2+1} > |y|$, so $y-\\sqrt{y^2+1}$ is always negative. $e^x$ is positive, so reject it. [B1]\n$\\mathrm f^{-1}(x) = \\ln\\left(x+\\sqrt{x^2+1}\\right)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Inverse functions"
+        },
+        {
+          "id": "math-ocra-mam-circles-axes",
+          "marks": 7,
+          "prompt": "Two circles each touch both coordinate axes and pass through the point $(2,1)$.\n(a) Find the equations of the two circles. (5)\n(b) Find the equation of the line through the two points where the circles intersect. (2)",
+          "hints": [
+            "Both centres lie in the first quadrant. What are the coordinates of the centre in terms of $r$?",
+            "Put $(2,1)$ into $(x-r)^2+(y-r)^2=r^2$.",
+            "Subtract one circle equation from the other."
+          ],
+          "solution": "(a) $(2,1)$ is in the first quadrant, so each centre is $(r,r)$ where $r$ is the radius [B1]\n$(2-r)^2+(1-r)^2 = r^2$ [M1]\n$r^2-6r+5 = 0$ [A1]\n$r=1$ or $r=5$ [A1]\n$(x-1)^2+(y-1)^2=1$ and $(x-5)^2+(y-5)^2=25$ [A1]\n(b) Expand: $x^2+y^2-2x-2y+1=0$ and $x^2+y^2-10x-10y+25=0$. Subtract: $8x+8y-24=0$ [M1]\n$x+y=3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Circles"
+        },
+        {
+          "id": "math-ocra-mam-int-sinsub",
+          "marks": 8,
+          "prompt": "(a) Use the substitution $x = 2\\sin\\theta$ to show that $\\displaystyle\\int_0^1\\sqrt{4-x^2}\\,dx = \\frac{\\pi}{3}+\\frac{\\sqrt3}{2}$. (6)\n(b) Interpret the two terms $\\dfrac\\pi3$ and $\\dfrac{\\sqrt3}2$ as areas in a sketch of the circle $x^2+y^2=4$. (2)",
+          "hints": [
+            "$\\sqrt{4-4\\sin^2\\theta} = 2\\cos\\theta$. Remember to change $dx$ and the limits.",
+            "Use $\\cos^2\\theta = \\frac12(1+\\cos2\\theta)$.",
+            "Join the origin to the point on the circle where $x=1$."
+          ],
+          "solution": "(a) $dx = 2\\cos\\theta\\,d\\theta$ [B1]\nLimits: $x=0\\Rightarrow\\theta=0$ and $x=1\\Rightarrow\\theta=\\frac\\pi6$ [B1]\n$\\displaystyle\\int_0^{\\pi/6}2\\cos\\theta\\cdot2\\cos\\theta\\,d\\theta = \\int_0^{\\pi/6}4\\cos^2\\theta\\,d\\theta$ [M1]\n$= \\displaystyle\\int_0^{\\pi/6}(2+2\\cos2\\theta)\\,d\\theta$ [M1]\n$= \\left[2\\theta+\\sin2\\theta\\right]_0^{\\pi/6}$ [A1]\n$= \\dfrac\\pi3+\\dfrac{\\sqrt3}2$ [A1]\n(b) The line from $O$ to $(1,\\sqrt3)$ splits the region in two. $\\dfrac\\pi3$ is the sector of radius 2 and angle $\\frac\\pi6$ next to the $y$-axis: $\\frac12(2^2)\\frac\\pi6$. [B1]\n$\\dfrac{\\sqrt3}2$ is the right-angled triangle with base 1 and height $\\sqrt3$. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Integration by substitution"
+        },
+        {
+          "id": "math-ocra-mam-small-angle",
+          "marks": 4,
+          "prompt": "Given that $x$ is small and not zero, find the value that $\\dfrac{\\cos4x-\\cos2x}{x\\tan x}$ approaches as $x\\to0$. (4)",
+          "hints": [
+            "Use $\\cos\\theta\\approx1-\\frac{\\theta^2}{2}$ with $\\theta=4x$ and with $\\theta=2x$.",
+            "$\\tan x\\approx x$."
+          ],
+          "solution": "$\\cos4x\\approx1-\\dfrac{(4x)^2}2 = 1-8x^2$ [M1]\n$\\cos2x\\approx1-2x^2$ [A1]\n$x\\tan x\\approx x^2$ [B1]\n$\\dfrac{(1-8x^2)-(1-2x^2)}{x^2} = \\dfrac{-6x^2}{x^2} = -6$, so the expression approaches $-6$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Small angle approximations"
+        },
+        {
+          "id": "math-ocra-mam-first-prin",
+          "marks": 5,
+          "prompt": "Differentiate $\\dfrac1{x^2}$ from first principles, where $x\\neq0$. (5)",
+          "hints": [
+            "Start with $\\dfrac{\\mathrm f(x+h)-\\mathrm f(x)}{h}$.",
+            "Put the two fractions over a common denominator, then cancel $h$ before you let $h\\to0$."
+          ],
+          "solution": "$\\mathrm f'(x) = \\displaystyle\\lim_{h\\to0}\\frac1h\\left(\\frac1{(x+h)^2}-\\frac1{x^2}\\right)$ [M1]\n$= \\displaystyle\\lim_{h\\to0}\\frac{x^2-(x+h)^2}{hx^2(x+h)^2}$ [M1]\n$= \\displaystyle\\lim_{h\\to0}\\frac{-2xh-h^2}{hx^2(x+h)^2}$ [A1]\n$= \\displaystyle\\lim_{h\\to0}\\frac{-2x-h}{x^2(x+h)^2}$ [M1]\nAs $h\\to0$ this tends to $\\dfrac{-2x}{x^4} = -\\dfrac2{x^3}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Differentiation from first principles"
+        },
+        {
+          "id": "math-ocra-mam-telescope",
+          "marks": 7,
+          "prompt": "(a) Express $\\dfrac1{(2r-1)(2r+1)}$ in partial fractions. (2)\n(b) Hence show that $\\displaystyle\\sum_{r=1}^n\\frac1{(2r-1)(2r+1)} = \\frac n{2n+1}$. (3)\n(c) Find $\\displaystyle\\sum_{r=11}^{20}\\frac1{(2r-1)(2r+1)}$ as a fraction in its simplest form. (2)",
+          "hints": [
+            "Each partial fraction has a numerator of $\\pm\\frac12$.",
+            "Write out the first few terms and the last term. Most of them cancel.",
+            "Take the sum of the first 10 terms from the sum of the first 20."
+          ],
+          "solution": "(a) $1 = A(2r+1)+B(2r-1)$ [M1]\n$A=\\frac12,\\ B=-\\frac12$, giving $\\dfrac12\\left(\\dfrac1{2r-1}-\\dfrac1{2r+1}\\right)$ [A1]\n(b) Sum $= \\frac12\\left[\\left(1-\\frac13\\right)+\\left(\\frac13-\\frac15\\right)+\\ldots+\\left(\\frac1{2n-1}-\\frac1{2n+1}\\right)\\right]$ [M1]\n$= \\frac12\\left(1-\\dfrac1{2n+1}\\right)$, because all the other terms cancel [A1]\n$= \\frac12\\cdot\\dfrac{2n}{2n+1} = \\dfrac n{2n+1}$ [A1]\n(c) $\\dfrac{20}{41}-\\dfrac{10}{21}$ [M1]\n$= \\dfrac{420-410}{861} = \\dfrac{10}{861}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Partial fractions and series"
+        },
+        {
+          "id": "math-ocra-mam-tangent-ln",
+          "marks": 9,
+          "prompt": "The line $L$ passes through the origin and is a tangent to the curve $y=\\ln x$.\n(a) Show that $L$ touches the curve at $(e,1)$, and find the equation of $L$. (4)\n(b) Find the exact area of the region bounded by $L$, the curve and the $x$-axis. (5)",
+          "hints": [
+            "Let the point of contact be $(a,\\ln a)$. Write the gradient of $L$ in two ways.",
+            "The region is a triangle with the area under the curve removed.",
+            "Integrate $\\ln x$ by parts, as $1\\times\\ln x$."
+          ],
+          "solution": "(a) At $(a,\\ln a)$ the gradient of the curve is $\\dfrac1a$ [B1]\nThe line from the origin to this point has gradient $\\dfrac{\\ln a}a$ [M1]\n$\\dfrac{\\ln a}a=\\dfrac1a$, so $\\ln a=1$ and $a=e$. The point is $(e,1)$ [A1]\n$L$ is $y=\\dfrac xe$ [A1]\n(b) The triangle with vertices $O$, $(e,0)$ and $(e,1)$ has area $\\dfrac e2$ [B1]\n$\\displaystyle\\int_1^e\\ln x\\,dx = \\left[x\\ln x-x\\right]_1^e$ [M1] [A1]\n$= (e-e)-(0-1) = 1$ [A1]\nArea $= \\dfrac e2-1$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Areas and tangents"
+        },
+        {
+          "id": "math-ocra-mam-x-to-x",
+          "marks": 8,
+          "prompt": "The curve $C$ has equation $y=x^x$, for $x>0$.\n(a) By taking logarithms, show that $\\dfrac{dy}{dx}=x^x(1+\\ln x)$. (4)\n(b) Find the exact coordinates of the stationary point of $C$ and determine its nature. (4)",
+          "hints": [
+            "$\\ln y = x\\ln x$. Differentiate the left side implicitly.",
+            "$x^x$ is never zero, so only the bracket can be zero.",
+            "Look at the sign of $1+\\ln x$ on each side of the stationary point."
+          ],
+          "solution": "(a) $\\ln y=x\\ln x$ [M1]\n$\\dfrac1y\\dfrac{dy}{dx}=\\ln x+x\\cdot\\dfrac1x$ [M1] [A1]\n$\\dfrac{dy}{dx}=y(1+\\ln x)=x^x(1+\\ln x)$ [A1]\n(b) $x^x>0$, so $1+\\ln x=0$ [M1]\n$x=e^{-1}$, $y=\\left(e^{-1}\\right)^{1/e}=e^{-1/e}$. The point is $\\left(\\dfrac1e,\\,e^{-1/e}\\right)$ [A1]\nFor $x<\\frac1e$, $1+\\ln x<0$. For $x>\\frac1e$, $1+\\ln x>0$. [M1]\nThe gradient changes from negative to positive, so it is a minimum. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Logarithmic differentiation"
+        },
+        {
+          "id": "math-ocra-mam-r-form",
+          "marks": 8,
+          "prompt": "(a) Express $5\\cos x+12\\sin x$ in the form $R\\cos(x-\\alpha)$, where $R>0$ and $0^\\circ<\\alpha<90^\\circ$. (3)\n(b) Hence find the greatest and least values of $\\dfrac{30}{20+5\\cos x+12\\sin x}$. (3)\n(c) Find the value of $x$ between $0^\\circ$ and $360^\\circ$ at which the greatest value occurs. (2)",
+          "hints": [
+            "Compare coefficients: $R\\cos\\alpha=5$ and $R\\sin\\alpha=12$.",
+            "A fraction with a positive denominator is greatest when the denominator is least."
+          ],
+          "solution": "(a) $R=\\sqrt{5^2+12^2}=13$ [B1]\n$\\tan\\alpha=\\frac{12}5$ [M1]\n$\\alpha=67.4^\\circ$ (1 d.p.), so the expression is $13\\cos(x-67.4^\\circ)$ [A1]\n(b) The denominator lies between $20-13=7$ and $20+13=33$ [M1]\nGreatest value $\\dfrac{30}7$ [A1]\nLeast value $\\dfrac{30}{33}=\\dfrac{10}{11}$ [A1]\n(c) $\\cos(x-67.4^\\circ)=-1$, so $x-67.4^\\circ=180^\\circ$ [M1]\n$x=247.4^\\circ$ (1 d.p.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Harmonic form"
+        },
+        {
+          "id": "math-ocra-mam-int-pair",
+          "marks": 6,
+          "prompt": "Let $I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin x}{\\sin x+\\cos x}\\,dx$ and $J=\\displaystyle\\int_0^{\\pi/2}\\frac{\\cos x}{\\sin x+\\cos x}\\,dx$.\n(a) Find $I+J$. (2)\n(b) By considering $J-I$, find the exact value of $I$. (4)",
+          "hints": [
+            "Add the two fractions. They have the same denominator.",
+            "In $J-I$ the numerator is the derivative of the denominator."
+          ],
+          "solution": "(a) $I+J=\\displaystyle\\int_0^{\\pi/2}\\frac{\\sin x+\\cos x}{\\sin x+\\cos x}\\,dx=\\int_0^{\\pi/2}1\\,dx$ [M1]\n$=\\dfrac\\pi2$ [A1]\n(b) $J-I=\\displaystyle\\int_0^{\\pi/2}\\frac{\\cos x-\\sin x}{\\sin x+\\cos x}\\,dx$ [M1]\nThe numerator is the derivative of the denominator, so this is $\\left[\\ln(\\sin x+\\cos x)\\right]_0^{\\pi/2}$ [M1]\n$=\\ln1-\\ln1=0$, so $I=J$ [A1]\n$I=\\dfrac\\pi4$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Integration: a pair of integrals"
+        }
+      ]
     }
   ]
 }

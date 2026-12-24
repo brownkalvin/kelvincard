@@ -9,7 +9,7 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 - Practice questions across GCSE and A-Level subjects and exam boards
 - Hints and worked solutions
 - Printable practice papers with mark schemes
-- One-hour lesson plans for tutors, with a student sheet and a tutor copy
+- 50-mark lesson plans for tutors, with a student sheet and a tutor copy
 - Revision roadmaps, ready-made or from a short survey, with topics suggested from your stats
 - Your own decks, with custom tags to sort them
 - A coin shop with website styles, colour themes, avatars and a bundle
