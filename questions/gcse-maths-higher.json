@@ -4069,6 +4069,395 @@
           "table": "Age group | Under 18 | 18 to 50 | Over 50\nMembers | 72 | 216 | 112"
         }
       ]
+    },
+    {
+      "topic": "Challenge problems (MadAsMaths style)",
+      "category": "Algebra",
+      "questions": [
+        {
+          "id": "gcse-h-mam-surd-sq",
+          "marks": 5,
+          "prompt": "Work out the value of each expression. Each answer is a whole number.\n(a) $(\\sqrt{18}+\\sqrt2)^2$ (3)\n(b) $\\dfrac{\\sqrt{18}+\\sqrt2}{\\sqrt{18}-\\sqrt2}$ (2)",
+          "hints": [
+            "Simplify $\\sqrt{18}$ first.",
+            "$\\sqrt{18}=3\\sqrt2$, so you can collect the surds."
+          ],
+          "solution": "(a) $\\sqrt{18}=3\\sqrt2$ [M1]\n$3\\sqrt2+\\sqrt2=4\\sqrt2$ [M1]\n$(4\\sqrt2)^2=16\\times2=32$ [A1]\n(b) $\\dfrac{4\\sqrt2}{2\\sqrt2}$ [M1]\n$=2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Surds",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "32"
+            },
+            {
+              "label": "b",
+              "answer": "2"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-triangle-quad",
+          "marks": 6,
+          "prompt": "A right-angled triangle has sides of length $x$ cm, $(x+7)$ cm and $(x+8)$ cm.\nWork out the area of the triangle. (6)",
+          "hints": [
+            "The longest side is the hypotenuse.",
+            "Use Pythagoras and collect everything on one side to get a quadratic.",
+            "A length cannot be negative."
+          ],
+          "solution": "$x^2+(x+7)^2=(x+8)^2$ [M1]\n$x^2+x^2+14x+49=x^2+16x+64$ [M1]\n$x^2-2x-15=0$ [A1]\n$(x-5)(x+3)=0$ [M1]\n$x=5$ (reject $x=-3$ because a length is positive) [A1]\nThe shorter sides are 5 cm and 12 cm, so area $=\\frac12\\times5\\times12=30\\text{ cm}^2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratics and Pythagoras",
+          "calculator": false,
+          "answer": "30"
+        },
+        {
+          "id": "gcse-h-mam-circle-square",
+          "marks": 5,
+          "prompt": "A square has sides of length 8 cm. One circle fits exactly inside the square, touching all four sides. A second circle passes through all four corners of the square.\nThe area between the two circles is $k\\pi\\text{ cm}^2$. Work out the value of $k$. (5)",
+          "hints": [
+            "The diameter of the small circle is the side of the square.",
+            "The diameter of the large circle is the diagonal of the square."
+          ],
+          "solution": "Small circle: radius 4 cm, area $16\\pi$ [B1]\nDiagonal of the square $=\\sqrt{8^2+8^2}=\\sqrt{128}$ [M1]\nLarge circle: radius $\\dfrac{\\sqrt{128}}2$, so radius$^2=\\dfrac{128}4=32$ [M1]\nLarge area $=32\\pi$ [A1]\nArea between $=32\\pi-16\\pi=16\\pi$, so $k=16$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Circles and squares",
+          "calculator": true,
+          "answer": "16"
+        },
+        {
+          "id": "gcse-h-mam-index-eq",
+          "marks": 4,
+          "prompt": "Solve $9^{x+1}=3\\times27^{x-1}$. (4)",
+          "hints": [
+            "Write every number as a power of 3.",
+            "When the bases are the same, the powers must be equal."
+          ],
+          "solution": "$9^{x+1}=3^{2(x+1)}=3^{2x+2}$ [M1]\n$3\\times27^{x-1}=3^1\\times3^{3(x-1)}=3^{3x-2}$ [M1]\n$2x+2=3x-2$ [M1]\n$x=4$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Indices",
+          "calculator": false,
+          "answer": "4"
+        },
+        {
+          "id": "gcse-h-mam-sum-squares",
+          "marks": 5,
+          "prompt": "Two numbers $x$ and $y$ satisfy $x+y=7$ and $x^2+y^2=29$.\nWithout finding $x$ and $y$:\n(a) work out the value of $xy$ (3)\n(b) work out the value of $\\dfrac1x+\\dfrac1y$. (2)",
+          "hints": [
+            "Expand $(x+y)^2$.",
+            "Add the fractions using the common denominator $xy$."
+          ],
+          "solution": "(a) $(x+y)^2=x^2+2xy+y^2$ [M1]\n$49=29+2xy$ [M1]\n$xy=10$ [A1]\n(b) $\\dfrac1x+\\dfrac1y=\\dfrac{x+y}{xy}$ [M1]\n$=\\dfrac7{10}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic identities",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "10"
+            },
+            {
+              "label": "b",
+              "answer": "7/10"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-ratio-chain",
+          "marks": 4,
+          "prompt": "$a:b=2:3$ and $b:c=4:5$.\n$a+b+c=105$\nWork out the values of $a$, $b$ and $c$. (4)",
+          "hints": [
+            "Make the number of parts for $b$ the same in both ratios.",
+            "Use 12 parts for $b$."
+          ],
+          "solution": "$a:b=8:12$ and $b:c=12:15$ [M1]\n$a:b:c=8:12:15$ [A1]\n$105\\div(8+12+15)=3$ [M1]\n$a=24,\\ b=36,\\ c=45$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Combining ratios",
+          "calculator": false,
+          "parts": [
+            {
+              "prefix": "a =",
+              "answer": "24"
+            },
+            {
+              "prefix": "b =",
+              "answer": "36"
+            },
+            {
+              "prefix": "c =",
+              "answer": "45"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-best-of-three",
+          "marks": 6,
+          "prompt": "Asha and Ben play a match. The first player to win two games wins the match. The probability that Asha wins any game is 0.6, and no game can be drawn. The results of the games are independent.\n(a) Work out the probability that the match lasts for three games. (3)\n(b) Work out the probability that Asha wins the match. (3)",
+          "hints": [
+            "The match lasts for three games if each player wins one of the first two.",
+            "Asha can win in two games, or in three games in two different orders."
+          ],
+          "solution": "(a) Asha then Ben: $0.6\\times0.4=0.24$ [M1]\nBen then Asha: $0.4\\times0.6=0.24$ [M1]\n$0.24+0.24=0.48$ [A1]\n(b) Asha wins in two games: $0.6\\times0.6=0.36$ [M1]\nAsha wins in three games: $0.48\\times0.6=0.288$ [M1]\n$0.36+0.288=0.648$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Probability",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.48"
+            },
+            {
+              "label": "b",
+              "answer": "0.648"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-four-consecutive",
+          "marks": 6,
+          "prompt": "(a) Work out $1\\times2\\times3\\times4+1$ and $2\\times3\\times4\\times5+1$. What do you notice? (2)\n(b) Prove that one more than the product of any four consecutive positive integers is always a square number. (4)",
+          "hints": [
+            "Let the integers be $n$, $n+1$, $n+2$ and $n+3$.",
+            "Multiply the first and last together, and the middle two together.",
+            "Both products contain $n^2+3n$. Call this $m$."
+          ],
+          "solution": "(a) 25 and 121 [B1]\nBoth are square numbers: $5^2$ and $11^2$ [B1]\n(b) $n(n+3)=n^2+3n$ and $(n+1)(n+2)=n^2+3n+2$ [M1]\nLet $m=n^2+3n$. The product plus one is $m(m+2)+1$ [M1]\n$=m^2+2m+1=(m+1)^2$ [A1]\n$m+1=n^2+3n+1$ is an integer, so this is always a square number. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic proof",
+          "calculator": false
+        },
+        {
+          "id": "gcse-h-mam-walker",
+          "marks": 7,
+          "prompt": "Priya walks 12 km at an average speed of $x$ km/h. If she walked 1 km/h faster, the walk would take 1 hour less.\n(a) Show that $x^2+x-12=0$. (4)\n(b) Work out how long Priya's walk takes, in hours. (3)",
+          "hints": [
+            "Time = distance ÷ speed. Write an expression for each time.",
+            "The first time minus the second time is 1 hour."
+          ],
+          "solution": "(a) The times are $\\dfrac{12}x$ and $\\dfrac{12}{x+1}$ [M1]\n$\\dfrac{12}x-\\dfrac{12}{x+1}=1$ [M1]\n$12(x+1)-12x=x(x+1)$ [M1]\n$12=x^2+x$, so $x^2+x-12=0$ [A1]\n(b) $(x+4)(x-3)=0$ [M1]\n$x=3$, because a speed is positive [A1]\nTime $=12\\div3=4$ hours [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Equations with algebraic fractions",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "4",
+                "4 hours"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-segment",
+          "marks": 5,
+          "prompt": "$OAB$ is a sector of a circle with centre $O$ and radius 12 cm. Angle $AOB=60^\\circ$.\nWork out the area of the segment between the chord $AB$ and the arc $AB$. Give your answer to 3 significant figures. (5)",
+          "hints": [
+            "Segment = sector − triangle.",
+            "Use $\\frac12ab\\sin C$ for the area of the triangle."
+          ],
+          "solution": "Sector area $=\\frac{60}{360}\\times\\pi\\times12^2$ [M1]\n$=24\\pi=75.398\\ldots$ [A1]\nTriangle area $=\\frac12\\times12\\times12\\times\\sin60^\\circ=62.353\\ldots$ [M1]\nSegment $=75.398\\ldots-62.353\\ldots$ [M1]\n$=13.0\\text{ cm}^2$ (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Segments of circles",
+          "calculator": true,
+          "answer": "13.0",
+          "tolerance": 0.05
+        },
+        {
+          "id": "gcse-h-mam-up-down",
+          "marks": 4,
+          "prompt": "A shop increases the price of a coat by 20%. Later it reduces the new price by 20%. The coat now costs £6 less than its original price.\nWork out the original price of the coat. (4)",
+          "hints": [
+            "Write each change as a multiplier.",
+            "Work out the overall percentage change first."
+          ],
+          "solution": "Overall multiplier $=1.2\\times0.8$ [M1]\n$=0.96$, which is a 4% decrease [A1]\n4% of the original price is £6, so the price is $6\\div0.04$ [M1]\n$=£150$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Percentage change",
+          "calculator": true,
+          "answers": [
+            "150",
+            "£150"
+          ]
+        },
+        {
+          "id": "gcse-h-mam-frustum",
+          "marks": 5,
+          "prompt": "A solid cone has base radius 6 cm and height 12 cm. The top of the cone is cut off by a plane parallel to the base, halfway up the cone.\nThe volume of the solid that is left is $k\\pi\\text{ cm}^3$. Work out the value of $k$. (5)",
+          "hints": [
+            "Volume of a cone $=\\frac13\\pi r^2h$.",
+            "The piece cut off is a cone similar to the whole cone, with length scale factor $\\frac12$."
+          ],
+          "solution": "Whole cone: $\\frac13\\times\\pi\\times6^2\\times12$ [M1]\n$=144\\pi$ [A1]\nThe small cone has length scale factor $\\frac12$, so its volume scale factor is $\\left(\\frac12\\right)^3=\\frac18$ [M1]\nSmall cone $=144\\pi\\div8=18\\pi$ [A1]\nLeft over: $144\\pi-18\\pi=126\\pi$, so $k=126$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Similar solids",
+          "calculator": true,
+          "answer": "126"
+        },
+        {
+          "id": "gcse-h-mam-turning-triangle",
+          "marks": 7,
+          "prompt": "The curve $y=x^2+ax+b$ has its minimum point at $(3,-4)$.\n(a) Work out the values of $a$ and $b$. (3)\n(b) The curve crosses the $x$-axis at $P$ and $Q$, and $M$ is the minimum point. Work out the area of triangle $PQM$. (4)",
+          "hints": [
+            "Write the equation in completed square form.",
+            "The base $PQ$ lies on the $x$-axis, and the height is the distance from $M$ to that axis."
+          ],
+          "solution": "(a) $y=(x-3)^2-4$ [M1]\n$=x^2-6x+9-4=x^2-6x+5$ [M1]\n$a=-6,\\ b=5$ [A1]\n(b) $x^2-6x+5=0$, so $(x-1)(x-5)=0$ [M1]\n$x=1$ and $x=5$, so $PQ=4$ [A1]\nThe height is 4, so area $=\\frac12\\times4\\times4$ [M1]\n$=8$ square units [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratic graphs",
+          "calculator": false,
+          "parts": [
+            {
+              "prefix": "a =",
+              "answer": "-6"
+            },
+            {
+              "prefix": "b =",
+              "answer": "5"
+            },
+            {
+              "label": "b",
+              "answer": "8"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-cube-diagonal",
+          "marks": 5,
+          "prompt": "A cube has edges of length 6 cm.\n(a) The longest diagonal of the cube has length $k\\sqrt3$ cm. Work out the value of $k$. (3)\n(b) Work out the angle that this diagonal makes with the base of the cube. Give your answer to 1 decimal place. (2)",
+          "hints": [
+            "Use Pythagoras twice, first across the base.",
+            "The angle is in the right-angled triangle made by the vertical edge, the base diagonal and the long diagonal."
+          ],
+          "solution": "(a) Base diagonal$^2=6^2+6^2=72$ [M1]\nLong diagonal $=\\sqrt{72+36}=\\sqrt{108}$ [M1]\n$=6\\sqrt3$, so $k=6$ [A1]\n(b) $\\sin\\theta=\\dfrac6{\\sqrt{108}}$ [M1]\n$\\theta=35.3^\\circ$ (1 d.p.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "3D trigonometry",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "6"
+            },
+            {
+              "label": "b",
+              "answer": "35.3",
+              "tolerance": 0.05
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-cosine-height",
+          "marks": 7,
+          "prompt": "In triangle $ABC$, $AB=5$ cm, $AC=8$ cm and angle $BAC=60^\\circ$.\n(a) Work out the length of $BC$. (3)\n(b) Work out the shortest distance from $A$ to the line $BC$. Give your answer to 3 significant figures. (4)",
+          "hints": [
+            "You know two sides and the angle between them.",
+            "The shortest distance is perpendicular to $BC$. It is the height of the triangle when $BC$ is the base.",
+            "Find the area in two different ways."
+          ],
+          "solution": "(a) $BC^2=5^2+8^2-2\\times5\\times8\\times\\cos60^\\circ$ [M1]\n$=25+64-40=49$ [M1]\n$BC=7$ cm [A1]\n(b) Area $=\\frac12\\times5\\times8\\times\\sin60^\\circ$ [M1]\n$=17.32\\ldots$ [A1]\n$\\frac12\\times7\\times h=17.32\\ldots$ [M1]\n$h=4.95$ cm (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sine and cosine rules",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "7"
+            },
+            {
+              "label": "b",
+              "answer": "4.95",
+              "tolerance": 0.005
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-pipes",
+          "marks": 6,
+          "prompt": "Pipe A fills an empty tank in 6 hours. Pipe B fills the same tank in 4 hours. A drain empties the full tank in 12 hours. All the rates are constant.\n(a) How many minutes do pipes A and B take to fill the empty tank together, with the drain closed? (3)\n(b) How many hours do they take with the drain open? (3)",
+          "hints": [
+            "Work out the fraction of the tank that each pipe fills in one hour.",
+            "Add the fractions for the pipes. Take away the fraction for the drain."
+          ],
+          "solution": "(a) In one hour they fill $\\frac16+\\frac14$ of the tank [M1]\n$=\\frac5{12}$ [A1]\nTime $=\\frac{12}5$ hours $=2.4\\times60=144$ minutes [A1]\n(b) In one hour the tank gains $\\frac5{12}-\\frac1{12}$ [M1]\n$=\\frac4{12}=\\frac13$ [A1]\nTime $=3$ hours [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rates of work",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "144",
+                "144 minutes"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "3",
+                "3 hours"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-perp-bisector",
+          "marks": 8,
+          "prompt": "$A$ is the point $(0,6)$ and $B$ is the point $(8,2)$. The perpendicular bisector of $AB$ crosses the $x$-axis at $P$.\n(a) Work out the $x$-coordinate of $P$. (5)\n(b) Work out the area of triangle $ABP$. (3)",
+          "hints": [
+            "The perpendicular bisector passes through the midpoint of $AB$.",
+            "Perpendicular gradients multiply to give $-1$.",
+            "Use $AB$ as the base. The height is the distance from $P$ to the midpoint."
+          ],
+          "solution": "(a) The midpoint of $AB$ is $M(4,4)$ [B1]\nGradient of $AB=\\dfrac{2-6}{8-0}=-\\dfrac12$ [M1]\nPerpendicular gradient $=2$ [A1]\n$y-4=2(x-4)$, so $y=2x-4$ [M1]\nAt $y=0$, $x=2$ [A1]\n(b) $AB=\\sqrt{8^2+4^2}=\\sqrt{80}$ [M1]\n$PM=\\sqrt{2^2+4^2}=\\sqrt{20}$ [M1]\nArea $=\\frac12\\times\\sqrt{80}\\times\\sqrt{20}=\\frac12\\times\\sqrt{1600}=20$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Coordinate geometry",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "2"
+            },
+            {
+              "label": "b",
+              "answer": "20"
+            }
+          ]
+        },
+        {
+          "id": "gcse-h-mam-recurring-product",
+          "marks": 6,
+          "prompt": "$x=0.3\\dot6$ and $y=0.\\dot1\\dot8$\nWork out the value of $xy$ as a fraction in its simplest form. (6)",
+          "hints": [
+            "Change each decimal to a fraction first.",
+            "In $x$ only the 6 recurs, so compare $10x$ and $100x$."
+          ],
+          "solution": "$100x=36.666\\ldots$ and $10x=3.666\\ldots$, so $90x=33$ [M1]\n$x=\\frac{33}{90}=\\frac{11}{30}$ [A1]\n$100y=18.1818\\ldots$, so $99y=18$ [M1]\n$y=\\frac{18}{99}=\\frac2{11}$ [A1]\n$xy=\\frac{11}{30}\\times\\frac2{11}$ [M1]\n$=\\frac1{15}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Recurring decimals",
+          "calculator": false,
+          "answer": "1/15",
+          "exact": true
+        }
+      ]
     }
   ]
 }

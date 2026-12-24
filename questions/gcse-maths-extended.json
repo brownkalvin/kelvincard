@@ -18,6 +18,20 @@
           "subtopic": "Number types and sets",
           "inspiredBy": "Extended Maths practice · prime intersection",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-hcf-lcm",
+          "marks": 3,
+          "prompt": "Two numbers have highest common factor 12 and lowest common multiple 180. One of the numbers is 36. Work out the other number. (3)",
+          "hints": [
+            "For two numbers, HCF × LCM = the product of the numbers."
+          ],
+          "solution": "The product of the two numbers is $12\\times180=2160$ [M1]\n$2160\\div36$ [M1]\n$=60$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Number types and sets",
+          "calculator": false,
+          "answer": "60"
         }
       ]
     },
@@ -38,6 +52,26 @@
           "subtopic": "Fractions, decimals and percentages",
           "inspiredBy": "Extended Maths practice · workshop attendance",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-recurring",
+          "marks": 5,
+          "prompt": "(a) Show that $0.\\dot2\\dot7=\\frac3{11}$. (2)\n(b) Hence write $0.4\\dot2\\dot7$ as a fraction in its simplest form. (3)",
+          "hints": [
+            "Let $x=0.\\dot2\\dot7$ and compare $100x$ with $x$.",
+            "$0.4\\dot2\\dot7=0.4+0.0\\dot2\\dot7$."
+          ],
+          "solution": "(a) $x=0.2727\\ldots$ and $100x=27.2727\\ldots$, so $99x=27$ [M1]\n$x=\\frac{27}{99}=\\frac3{11}$ [A1]\n(b) $0.0\\dot2\\dot7=\\frac3{11}\\div10=\\frac3{110}$ [M1]\n$\\frac4{10}+\\frac3{110}=\\frac{44}{110}+\\frac3{110}$ [M1]\n$=\\frac{47}{110}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Fractions, decimals and percentages",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "47/110"
+            }
+          ]
         }
       ]
     },
@@ -58,6 +92,25 @@
           "subtopic": "Powers, roots and standard form",
           "inspiredBy": "Extended Maths practice · particle packages",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-sf-square",
+          "marks": 3,
+          "prompt": "Work out $\\dfrac{(6\\times10^7)^2}{1.2\\times10^{-3}}$. Give your answer in standard form. (3)",
+          "hints": [
+            "Square both the 6 and the $10^7$.",
+            "Dividing by $10^{-3}$ adds 3 to the power."
+          ],
+          "solution": "$(6\\times10^7)^2=36\\times10^{14}$ [M1]\n$\\dfrac{36}{1.2}\\times10^{14-(-3)}=30\\times10^{17}$ [M1]\n$=3\\times10^{18}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Powers, roots and standard form",
+          "calculator": false,
+          "answers": [
+            "3 × 10^18",
+            "3 x 10^18"
+          ],
+          "exact": true
         }
       ]
     },
@@ -79,6 +132,29 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Surds",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q1 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-surd-rectangle",
+          "marks": 5,
+          "prompt": "A rectangle has area $14\\text{ cm}^2$ and width $(4-\\sqrt2)$ cm.\n(a) Show that the length is $(4+\\sqrt2)$ cm. (3)\n(b) Work out the perimeter of the rectangle. (2)",
+          "hints": [
+            "Length = area ÷ width. Then rationalise the denominator.",
+            "Multiply the top and bottom by $4+\\sqrt2$."
+          ],
+          "solution": "(a) Length $=\\dfrac{14}{4-\\sqrt2}$ [M1]\n$=\\dfrac{14(4+\\sqrt2)}{(4-\\sqrt2)(4+\\sqrt2)}=\\dfrac{14(4+\\sqrt2)}{16-2}$ [M1]\n$=4+\\sqrt2$ [A1]\n(b) $2(4+\\sqrt2+4-\\sqrt2)$ [M1]\n$=16$ cm [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Surds",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "16",
+                "16 cm"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -99,6 +175,20 @@
           "subtopic": "Ratio and proportion",
           "inspiredBy": "Extended Maths practice · paint mixture",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-give-away",
+          "marks": 3,
+          "prompt": "Ali and Ben share some marbles in the ratio $5:3$. Ali gives 12 marbles to Ben, and now they have the same number each. Work out the total number of marbles. (3)",
+          "hints": [
+            "Work out how many parts Ali must give away to make the shares equal."
+          ],
+          "solution": "There are 8 parts in total, so equal shares are 4 parts each [M1]\nAli gives away 1 part, so 1 part = 12 [M1]\nTotal $=8\\times12=96$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Ratio and proportion",
+          "calculator": false,
+          "answer": "96"
         }
       ]
     },
@@ -119,6 +209,21 @@
           "subtopic": "Rates and compound measures",
           "inspiredBy": "Extended Maths practice · two leg cycling",
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-alloy",
+          "marks": 4,
+          "prompt": "An alloy is made from $200\\text{ cm}^3$ of metal A and $300\\text{ cm}^3$ of metal B. The density of A is $8\\text{ g/cm}^3$ and the density of B is $3\\text{ g/cm}^3$. Work out the density of the alloy, assuming that no volume is lost. (4)",
+          "hints": [
+            "Mass = density × volume.",
+            "The density of the alloy is its total mass divided by its total volume. It is not the average of 8 and 3."
+          ],
+          "solution": "Mass of A $=200\\times8=1600$ g [M1]\nMass of B $=300\\times3=900$ g [M1]\nDensity $=\\dfrac{2500}{500}$ [M1]\n$=5\\text{ g/cm}^3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rates and compound measures",
+          "calculator": true,
+          "answer": "5"
         }
       ]
     },
@@ -139,6 +244,23 @@
           "subtopic": "Percentages and interest",
           "inspiredBy": "Extended Maths practice · rebuild savings",
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-find-rate",
+          "marks": 3,
+          "prompt": "£5,000 is invested at $r\\%$ compound interest per year. After 2 years the investment is worth £5,618. Work out the value of $r$. (3)",
+          "hints": [
+            "Let the yearly multiplier be $m$, so $5000m^2=5618$."
+          ],
+          "solution": "$5000m^2=5618$, so $m^2=1.1236$ [M1]\n$m=\\sqrt{1.1236}=1.06$ [M1]\n$r=6$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Percentages and interest",
+          "calculator": true,
+          "answers": [
+            "6",
+            "6%"
+          ]
         }
       ]
     },
@@ -160,6 +282,37 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Exponential growth and decay",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q9 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-car-half",
+          "marks": 5,
+          "prompt": "A car costs £24,000 when new. Its value falls by 15% each year.\n(a) Work out its value after 3 years. (2)\n(b) After how many complete years is the car first worth less than half its original price? (3)",
+          "hints": [
+            "The yearly multiplier is 0.85.",
+            "Look for the first whole number $n$ with $0.85^n<0.5$."
+          ],
+          "solution": "(a) $24000\\times0.85^3$ [M1]\n$=£14\\,739$ [A1]\n(b) $0.85^n<0.5$ is needed [M1]\n$0.85^4=0.522\\ldots$ and $0.85^5=0.443\\ldots$ [M1]\nAfter 5 years [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Exponential growth and decay",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "14739",
+                "£14,739"
+              ],
+              "tolerance": 0.5
+            },
+            {
+              "label": "b",
+              "answers": [
+                "5",
+                "5 years"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -180,6 +333,31 @@
           "subtopic": "Bounds and error intervals",
           "inspiredBy": "GCSE Higher crossover practice · board area bounds",
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-speed",
+          "marks": 4,
+          "prompt": "A cyclist travels 240 m, correct to the nearest 10 m, in 30 s, correct to the nearest second. Work out the upper and lower bounds of the average speed, in m/s, to 3 significant figures. (4)",
+          "hints": [
+            "For the greatest speed, use the greatest distance and the least time."
+          ],
+          "solution": "Distance is from 235 m to 245 m, and time is from 29.5 s to 30.5 s [B1]\nUpper bound $=\\dfrac{245}{29.5}$ [M1]\n$=8.31$ m/s [A1]\nLower bound $=\\dfrac{235}{30.5}=7.70$ m/s [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Bounds and error intervals",
+          "calculator": true,
+          "parts": [
+            {
+              "prefix": "Upper =",
+              "answer": "8.31",
+              "tolerance": 0.006
+            },
+            {
+              "prefix": "Lower =",
+              "answer": "7.70",
+              "tolerance": 0.006
+            }
+          ]
         }
       ]
     },
@@ -200,6 +378,24 @@
           "subtopic": "Money and everyday calculations",
           "inspiredBy": "GCSE Higher crossover practice · travel rate comparison",
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-overtime",
+          "marks": 5,
+          "prompt": "Sam is paid £14.50 per hour for the first 38 hours of a week, and time and a half for any extra hours. One week Sam works 44 hours. The first £240 of the week's pay is tax-free, and the rest is taxed at 20%. Work out Sam's pay after tax. (5)",
+          "hints": [
+            "Time and a half means 1.5 × £14.50 per hour.",
+            "Only the pay above £240 is taxed."
+          ],
+          "solution": "Basic pay $=38\\times14.50=£551$ [M1]\nOvertime $=6\\times1.5\\times14.50=£130.50$ [M1]\nTotal pay $=£681.50$ [A1]\nTax $=0.2\\times(681.50-240)=£88.30$ [M1]\nPay after tax $=£593.20$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Money and everyday calculations",
+          "calculator": true,
+          "answers": [
+            "593.20",
+            "£593.20"
+          ]
         }
       ]
     },
@@ -220,6 +416,23 @@
           "subtopic": "Expressions and simplifying",
           "inspiredBy": "Extended Maths practice · distributive cancellation",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-powers",
+          "marks": 4,
+          "prompt": "Simplify fully $\\dfrac{(3x^2y)^2\\times2xy^3}{6x^3y^4}$. (4)",
+          "hints": [
+            "Square everything inside the bracket first, including the 3."
+          ],
+          "solution": "$(3x^2y)^2=9x^4y^2$ [M1]\nNumerator $=9x^4y^2\\times2xy^3=18x^5y^5$ [M1]\n$\\dfrac{18x^5y^5}{6x^3y^4}$: divide the numbers and subtract the powers [M1]\n$=3x^2y$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Expressions and simplifying",
+          "calculator": false,
+          "answers": [
+            "3x^2y",
+            "3x²y"
+          ]
         }
       ]
     },
@@ -241,6 +454,20 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Expanding and factorising",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q4 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-two-types",
+          "marks": 5,
+          "prompt": "Factorise fully\n(a) $12x^2-27y^2$ (3)\n(b) $6x^2-5x-6$ (2)",
+          "hints": [
+            "In (a), take out a common factor first. What is left is a difference of two squares.",
+            "In (b), look for two numbers with product $-36$ and sum $-5$."
+          ],
+          "solution": "(a) $3(4x^2-9y^2)$ [M1]\n$4x^2-9y^2=(2x)^2-(3y)^2$ [M1]\n$3(2x-3y)(2x+3y)$ [A1]\n(b) $6x^2-9x+4x-6=3x(2x-3)+2(2x-3)$ [M1]\n$=(3x+2)(2x-3)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Expanding and factorising",
+          "calculator": false
         }
       ]
     },
@@ -260,6 +487,19 @@
           "paper": "",
           "subtopic": "Algebraic fractions",
           "inspiredBy": "Extended Maths practice · subtract over linear",
+          "calculator": false
+        },
+        {
+          "id": "gcse-e-more-cancel",
+          "marks": 3,
+          "prompt": "Simplify fully $\\dfrac{3x^2-10x-8}{x^2-16}$. (3)",
+          "hints": [
+            "Factorise the numerator and the denominator before you cancel anything."
+          ],
+          "solution": "$3x^2-10x-8=(3x+2)(x-4)$ [M1]\n$x^2-16=(x+4)(x-4)$ [M1]\n$\\dfrac{3x+2}{x+4}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic fractions",
           "calculator": false
         }
       ]
@@ -281,6 +521,20 @@
           "subtopic": "Linear equations and inequalities",
           "inspiredBy": "Extended Maths practice · compound inequality",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-perimeter",
+          "marks": 4,
+          "prompt": "A rectangle has length $(2x+1)$ cm and width $(x+4)$ cm. Its perimeter is greater than 22 cm and less than 40 cm. Given that $x$ is an integer, work out the possible values of $x$. (4)",
+          "hints": [
+            "Write the perimeter in terms of $x$ and simplify it."
+          ],
+          "solution": "Perimeter $=2(2x+1)+2(x+4)=6x+10$ [M1]\n$22<6x+10<40$ [M1]\n$2<x<5$ [A1]\n$x=3$ or $x=4$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Linear equations and inequalities",
+          "calculator": false,
+          "answer": "3, 4"
         }
       ]
     },
@@ -300,6 +554,19 @@
           "paper": "",
           "subtopic": "Simultaneous equations",
           "inspiredBy": "Extended Maths practice · two seed packets",
+          "calculator": false
+        },
+        {
+          "id": "gcse-e-more-line-curve",
+          "marks": 5,
+          "prompt": "Work out the coordinates of the points where the line $y=x+7$ meets the curve $y=x^2-3x+2$. (5)",
+          "hints": [
+            "Both expressions equal $y$, so set them equal to each other."
+          ],
+          "solution": "$x^2-3x+2=x+7$ [M1]\n$x^2-4x-5=0$ [A1]\n$(x-5)(x+1)=0$ [M1]\n$x=5$ or $x=-1$ [A1]\nThe points are $(5,12)$ and $(-1,6)$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Simultaneous equations",
           "calculator": false
         }
       ]
@@ -321,6 +588,23 @@
           "subtopic": "Quadratic equations",
           "inspiredBy": "Extended Maths practice · square form roots",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-rectangle",
+          "marks": 4,
+          "prompt": "The length of a rectangle is 5 cm more than its width. The area is $104\\text{ cm}^2$. Work out the perimeter. (4)",
+          "hints": [
+            "Let the width be $x$ and write an equation for the area."
+          ],
+          "solution": "$x(x+5)=104$, so $x^2+5x-104=0$ [M1]\n$(x-8)(x+13)=0$ [M1]\n$x=8$, because a length is positive [A1]\nPerimeter $=2(8+13)=42$ cm [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratic equations",
+          "calculator": true,
+          "answers": [
+            "42",
+            "42 cm"
+          ]
         }
       ]
     },
@@ -340,6 +624,20 @@
           "paper": "",
           "subtopic": "Rearranging formulae",
           "inspiredBy": "Extended Maths practice · rearrange square root",
+          "calculator": false
+        },
+        {
+          "id": "gcse-e-more-twice",
+          "marks": 5,
+          "prompt": "Make $x$ the subject of $y=\\dfrac{5-2x}{x+3}$. State the value that $y$ cannot take. (5)",
+          "hints": [
+            "Multiply both sides by $x+3$.",
+            "Collect the terms in $x$ on one side, then factorise."
+          ],
+          "solution": "$y(x+3)=5-2x$ [M1]\n$xy+2x=5-3y$ [M1]\n$x(y+2)=5-3y$ [M1]\n$x=\\dfrac{5-3y}{y+2}$ [A1]\n$y$ cannot be $-2$ [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rearranging formulae",
           "calculator": false
         }
       ]
@@ -361,6 +659,33 @@
           "subtopic": "Sequences",
           "inspiredBy": "Extended Maths practice · quadratic pattern",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-cubic-gp",
+          "marks": 4,
+          "prompt": "(a) The first four terms of a sequence are 2, 9, 28 and 65. Work out the 10th term. (2)\n(b) A different sequence begins 5, 10, 20, 40. It continues by doubling. Which term of this sequence is 640? (2)",
+          "hints": [
+            "Compare the terms in (a) with the cube numbers.",
+            "The $n$th term in (b) is $5\\times2^{n-1}$."
+          ],
+          "solution": "(a) Each term is a cube number plus 1, so the $n$th term is $n^3+1$ [M1]\n$10^3+1=1001$ [A1]\n(b) $5\\times2^{n-1}=640$, so $2^{n-1}=128=2^7$ [M1]\n$n=8$, so it is the 8th term [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sequences",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "1001"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "8",
+                "8th"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -381,6 +706,29 @@
           "subtopic": "Direct and inverse proportion",
           "inspiredBy": "Extended Maths practice · flow scaling",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-inverse-root",
+          "marks": 5,
+          "prompt": "$y$ is inversely proportional to $\\sqrt x$. When $x=25$, $y=6$.\n(a) Work out $y$ when $x=4$. (3)\n(b) Work out $x$ when $y=10$. (2)",
+          "hints": [
+            "Write $y=\\dfrac k{\\sqrt x}$ and find $k$ first."
+          ],
+          "solution": "(a) $6=\\dfrac k5$ [M1]\n$k=30$ [A1]\n$y=\\dfrac{30}{\\sqrt4}=15$ [A1]\n(b) $\\sqrt x=\\dfrac{30}{10}=3$ [M1]\n$x=9$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Direct and inverse proportion",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "15"
+            },
+            {
+              "label": "b",
+              "answer": "9"
+            }
+          ]
         }
       ]
     },
@@ -401,6 +749,30 @@
           "subtopic": "Indices",
           "inspiredBy": "Extended Maths practice · fractional negative index",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-equation",
+          "marks": 6,
+          "prompt": "(a) Work out $\\left(\\dfrac{16}{81}\\right)^{-3/4}$. (3)\n(b) Solve $4^x\\times2^{x-1}=32$. (3)",
+          "hints": [
+            "A negative power means use the reciprocal. The 4 in the power means the fourth root.",
+            "Write everything in (b) as a power of 2."
+          ],
+          "solution": "(a) $\\left(\\dfrac{81}{16}\\right)^{3/4}$ [M1]\n$=\\left(\\dfrac32\\right)^3$ [M1]\n$=\\dfrac{27}8$ [A1]\n(b) $2^{2x}\\times2^{x-1}=2^{3x-1}$ [M1]\n$3x-1=5$ [M1]\n$x=2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Indices",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "27/8"
+            },
+            {
+              "label": "b",
+              "answer": "2"
+            }
+          ]
         }
       ]
     },
@@ -420,6 +792,20 @@
           "paper": "",
           "subtopic": "Graphs of functions",
           "inspiredBy": "Extended Maths practice · quadratic intercepts",
+          "calculator": false
+        },
+        {
+          "id": "gcse-e-more-cubic-k",
+          "marks": 5,
+          "prompt": "The curve $y=x^3-12x$ has turning points at $(-2,16)$ and $(2,-16)$.\n(a) Work out where the curve crosses the $x$-axis. Give your answers in exact form. (3)\n(b) The equation $x^3-12x=k$ has exactly three solutions. Write down the range of possible values of $k$. (2)",
+          "hints": [
+            "Factorise $x^3-12x$.",
+            "Picture the horizontal line $y=k$ moving up and down across the sketch."
+          ],
+          "solution": "(a) $x(x^2-12)=0$ [M1]\n$x=0$ [A1]\nor $x=\\pm\\sqrt{12}=\\pm2\\sqrt3$ [A1]\n(b) The line $y=k$ must lie between the two turning points [M1]\n$-16<k<16$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Graphs of functions",
           "calculator": false
         }
       ]
@@ -442,6 +828,20 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Functions (composite and inverse)",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q2 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-self",
+          "marks": 6,
+          "prompt": "$\\mathrm f(x)=\\dfrac3{x+2}$, where $x\\ne-2$.\n(a) Find $\\mathrm f^{-1}(x)$. (3)\n(b) Solve $\\mathrm f(x)=x$. (3)",
+          "hints": [
+            "Write $y=\\frac3{x+2}$ and make $x$ the subject.",
+            "In (b), multiply both sides by $x+2$ to get a quadratic."
+          ],
+          "solution": "(a) $y(x+2)=3$ [M1]\n$x+2=\\dfrac3y$ [M1]\n$\\mathrm f^{-1}(x)=\\dfrac3x-2$ [A1]\n(b) $3=x(x+2)$ [M1]\n$x^2+2x-3=(x+3)(x-1)=0$ [M1]\n$x=1$ or $x=-3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Functions (composite and inverse)",
+          "calculator": false
         }
       ]
     },
@@ -467,6 +867,26 @@
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" style=\"max-width:420px\" role=\"img\"><line x1=\"25\" y1=\"160\" x2=\"335\" y2=\"160\" stroke=\"currentColor\"/><line x1=\"180\" y1=\"20\" x2=\"180\" y2=\"200\" stroke=\"currentColor\"/><path d=\"M45 155 Q110 40 175 155 Q235 245 315 90\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"328\" y=\"178\" font-size=\"13\" fill=\"currentColor\">x</text><text x=\"190\" y=\"28\" font-size=\"13\" fill=\"currentColor\">y</text><text x=\"250\" y=\"55\" font-size=\"13\" fill=\"currentColor\">y=f(x)</text></svg>",
             "alt": "Coordinate axes showing a sketch of y=f(x)."
           }
+        },
+        {
+          "id": "gcse-e-more-open-box",
+          "marks": 8,
+          "prompt": "A square sheet of card has sides of 12 cm. A square of side $x$ cm is cut from each corner, and the sides are folded up to make an open box.\n(a) Show that the volume of the box is $V=4x^3-48x^2+144x$. (3)\n(b) Work out the greatest possible volume of the box. (5)",
+          "hints": [
+            "The base of the box is a square of side $12-2x$.",
+            "Solve $\\frac{dV}{dx}=0$ and decide which solution is possible."
+          ],
+          "solution": "(a) The base is $(12-2x)$ by $(12-2x)$ and the height is $x$ [M1]\n$V=x(144-48x+4x^2)$ [M1]\n$=4x^3-48x^2+144x$ [A1]\n(b) $\\dfrac{dV}{dx}=12x^2-96x+144$ [M1]\n$12(x^2-8x+12)=0$, so $(x-2)(x-6)=0$ [M1]\n$x=6$ leaves no base, so $x=2$ [A1]\n$V=2\\times8^2$ [M1]\n$=128\\text{ cm}^3$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Differentiation",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "128"
+            }
+          ]
         }
       ]
     },
@@ -487,6 +907,20 @@
           "subtopic": "Straight-line graphs",
           "inspiredBy": "Extended Maths practice · two points line",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-collinear",
+          "marks": 3,
+          "prompt": "The points $(1,2)$, $(4,8)$ and $(k,14)$ lie on a straight line. Work out the value of $k$. (3)",
+          "hints": [
+            "The gradient between any two of the points must be the same."
+          ],
+          "solution": "Gradient $=\\dfrac{8-2}{4-1}=2$ [M1]\n$\\dfrac{14-8}{k-4}=2$, so $k-4=3$ [M1]\n$k=7$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Straight-line graphs",
+          "calculator": false,
+          "answer": "7"
         }
       ]
     },
@@ -507,6 +941,25 @@
           "subtopic": "Gradient, midpoint and length",
           "inspiredBy": "Extended Maths practice · diagonal midpoint",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-other-end",
+          "marks": 5,
+          "prompt": "$M(3,-1)$ is the midpoint of $AB$. $A$ is the point $(-2,4)$.\n(a) Work out the coordinates of $B$. (2)\n(b) The length of $AB$ is $k\\sqrt2$. Work out the value of $k$. (3)",
+          "hints": [
+            "The step from $A$ to $M$ is the same as the step from $M$ to $B$."
+          ],
+          "solution": "(a) From $A$ to $M$ is 5 right and 5 down. Do the same again from $M$. [M1]\n$B(8,-6)$ [A1]\n(b) $AB^2=10^2+(-10)^2$ [M1]\n$AB=\\sqrt{200}$ [A1]\n$=10\\sqrt2$, so $k=10$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Gradient, midpoint and length",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "10"
+            }
+          ]
         }
       ]
     },
@@ -528,6 +981,26 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Parallel and perpendicular lines",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q3 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-triangle",
+          "marks": 5,
+          "prompt": "The line $L$ has equation $3x+2y=12$. The line $M$ is parallel to $L$ and passes through $(4,3)$.\n(a) Find the equation of $M$ in the form $3x+2y=c$. (2)\n(b) $M$ crosses the axes at $P$ and $Q$. Work out the area of triangle $OPQ$, where $O$ is the origin. (3)",
+          "hints": [
+            "Parallel lines have the same $x$ and $y$ coefficients in this form.",
+            "Find where $M$ crosses each axis by putting $x=0$ and then $y=0$."
+          ],
+          "solution": "(a) $c=3(4)+2(3)$ [M1]\n$3x+2y=18$ [A1]\n(b) $x=0$ gives $y=9$, and $y=0$ gives $x=6$ [M1]\nArea $=\\frac12\\times6\\times9$ [M1]\n$=27$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Parallel and perpendicular lines",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "27"
+            }
+          ]
         }
       ]
     },
@@ -548,6 +1021,20 @@
           "subtopic": "Angles and polygons",
           "inspiredBy": "Extended Maths practice · two exterior angles",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-eight-times",
+          "marks": 3,
+          "prompt": "Each interior angle of a regular polygon is 8 times the size of each exterior angle. Work out the number of sides. (3)",
+          "hints": [
+            "An interior angle and its exterior angle add up to $180^\\circ$."
+          ],
+          "solution": "$8e+e=180^\\circ$ [M1]\n$e=20^\\circ$ [A1]\nNumber of sides $=360\\div20=18$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Angles and polygons",
+          "calculator": false,
+          "answer": "18"
         }
       ]
     },
@@ -572,6 +1059,29 @@
             "alt": "Cyclic quadrilateral with A at top left, B at top right, C at bottom right and D at bottom left."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-tangents",
+          "marks": 5,
+          "prompt": "$TA$ and $TB$ are tangents to a circle with centre $O$, touching it at $A$ and $B$. Angle $ATB=48^\\circ$. $C$ is a point on the major arc $AB$.\n(a) Work out angle $AOB$, giving reasons. (3)\n(b) Work out angle $ACB$, giving a reason. (2)",
+          "hints": [
+            "$OATB$ is a quadrilateral. Two of its angles are right angles."
+          ],
+          "solution": "(a) Angles $OAT$ and $OBT$ are $90^\\circ$, because a tangent is perpendicular to the radius [B1]\nAngles in a quadrilateral add up to $360^\\circ$: $360-90-90-48$ [M1]\nAngle $AOB=132^\\circ$ [A1]\n(b) The angle at the centre is twice the angle at the circumference [B1]\nAngle $ACB=66^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Circle theorems",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "132"
+            },
+            {
+              "label": "b",
+              "answer": "66"
+            }
+          ]
         }
       ]
     },
@@ -592,6 +1102,30 @@
           "subtopic": "Similarity and congruence",
           "inspiredBy": "Extended Maths practice · similar castings",
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-parallel",
+          "marks": 5,
+          "prompt": "In triangle $ABC$, $D$ is on $AB$ and $E$ is on $AC$, with $DE$ parallel to $BC$. $AD=4$ cm, $DB=6$ cm and $DE=5$ cm.\n(a) Work out the length of $BC$. (2)\n(b) The area of triangle $ADE$ is $8\\text{ cm}^2$. Work out the area of the trapezium $DBCE$. (3)",
+          "hints": [
+            "Triangles $ADE$ and $ABC$ are similar. Compare $AD$ with $AB$, not with $DB$.",
+            "Area scale factor = (length scale factor)²."
+          ],
+          "solution": "(a) Scale factor $=\\dfrac{4+6}4=2.5$ [M1]\n$BC=5\\times2.5=12.5$ cm [A1]\n(b) Area scale factor $=2.5^2=6.25$ [M1]\nArea of $ABC=8\\times6.25=50\\text{ cm}^2$ [A1]\nTrapezium $=50-8=42\\text{ cm}^2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Similarity and congruence",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "12.5"
+            },
+            {
+              "label": "b",
+              "answer": "42"
+            }
+          ]
         }
       ]
     },
@@ -612,6 +1146,26 @@
           "subtopic": "Constructions and symmetry",
           "inspiredBy": "GCSE Higher crossover practice · perpendicular bisector locus",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-right-angle-locus",
+          "marks": 4,
+          "prompt": "$A$ and $B$ are fixed points 10 cm apart. A point $P$ moves so that angle $APB$ is always $90^\\circ$.\n(a) Describe fully the locus of $P$. (2)\n(b) Work out the greatest possible area of triangle $APB$. (2)",
+          "hints": [
+            "Think about the circle theorem for the angle in a semicircle.",
+            "$AB$ is a fixed base, so make the height as large as you can."
+          ],
+          "solution": "(a) A circle [B1]\nwith $AB$ as its diameter (not including the points $A$ and $B$ themselves) [B1]\n(b) The greatest height is the radius, 5 cm [M1]\nArea $=\\frac12\\times10\\times5=25\\text{ cm}^2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Constructions and symmetry",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "25"
+            }
+          ]
         }
       ]
     },
@@ -636,6 +1190,20 @@
             "alt": "Rectangular plate with outside dimensions 14 cm by 9 cm and a centred 5 cm wide, 3 cm deep notch cut from its top edge."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-trapezium",
+          "marks": 3,
+          "prompt": "A trapezium has parallel sides of length $x$ cm and $(x+4)$ cm. They are 6 cm apart. The area is $60\\text{ cm}^2$. Work out the value of $x$. (3)",
+          "hints": [
+            "Area of a trapezium $=\\frac12(a+b)h$."
+          ],
+          "solution": "$\\frac12(x+x+4)\\times6=60$ [M1]\n$2x+4=20$ [M1]\n$x=8$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Perimeter and area",
+          "calculator": false,
+          "answer": "8"
         }
       ]
     },
@@ -656,6 +1224,32 @@
           "subtopic": "Arcs and sectors",
           "inspiredBy": "GCSE Higher crossover practice · sector with boundary",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-from-perimeter",
+          "marks": 5,
+          "prompt": "A sector of a circle has radius 9 cm and perimeter 30 cm.\n(a) Work out the angle of the sector, to 1 decimal place. (3)\n(b) Work out the exact area of the sector. (2)",
+          "hints": [
+            "The perimeter of a sector includes two radii.",
+            "The sector is the same fraction of the circle's area as the arc is of its circumference."
+          ],
+          "solution": "(a) Arc length $=30-9-9=12$ cm [M1]\n$\\dfrac\\theta{360}\\times2\\pi\\times9=12$ [M1]\n$\\theta=76.4^\\circ$ (1 d.p.) [A1]\n(b) The fraction of the circle is $\\dfrac{12}{18\\pi}$, so area $=\\dfrac{12}{18\\pi}\\times81\\pi$ [M1]\n$=54\\text{ cm}^2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Arcs and sectors",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "76.4",
+              "tolerance": 0.05
+            },
+            {
+              "label": "b",
+              "answer": "54",
+              "tolerance": 0.05
+            }
+          ]
         }
       ]
     },
@@ -676,6 +1270,20 @@
           "subtopic": "Surface area and volume",
           "inspiredBy": "GCSE Higher crossover practice · cylinder design",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-melted",
+          "marks": 4,
+          "prompt": "A solid metal sphere of radius 6 cm is melted down and made into solid cones. Each cone has base radius 3 cm and height 8 cm. How many cones can be made? (4)",
+          "hints": [
+            "Sphere: $\\frac43\\pi r^3$. Cone: $\\frac13\\pi r^2h$. Leave both in terms of $\\pi$."
+          ],
+          "solution": "Sphere $=\\frac43\\times\\pi\\times6^3=288\\pi$ [M1]\nCone $=\\frac13\\times\\pi\\times3^2\\times8=24\\pi$ [M1]\n$288\\pi\\div24\\pi$ [M1]\n$=12$ cones [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Surface area and volume",
+          "calculator": true,
+          "answer": "12"
         }
       ]
     },
@@ -696,6 +1304,31 @@
           "subtopic": "Pythagoras' theorem",
           "inspiredBy": "Extended Maths practice · ladder reach",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-isosceles",
+          "marks": 5,
+          "prompt": "An isosceles triangle has sides of 13 cm, 13 cm and 10 cm.\n(a) Work out its area. (3)\n(b) Work out the perpendicular distance from one end of the 10 cm side to the opposite side, to 3 significant figures. (2)",
+          "hints": [
+            "The line of symmetry cuts the 10 cm side in half.",
+            "In (b), use a 13 cm side as the base. The area is the same."
+          ],
+          "solution": "(a) Height $=\\sqrt{13^2-5^2}$ [M1]\n$=12$ cm [A1]\nArea $=\\frac12\\times10\\times12=60\\text{ cm}^2$ [A1]\n(b) $\\frac12\\times13\\times d=60$ [M1]\n$d=9.23$ cm (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Pythagoras' theorem",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "60"
+            },
+            {
+              "label": "b",
+              "answer": "9.23",
+              "tolerance": 0.005
+            }
+          ]
         }
       ]
     },
@@ -720,6 +1353,25 @@
             "alt": "Right triangle for the ramp, with a horizontal run of 5.4 metres and a vertical rise of 0.72 metres. The angle sought is between ramp and ground at the left."
           },
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-two-elevations",
+          "marks": 5,
+          "prompt": "From a point $P$ on level ground, the angle of elevation of the top of a tower is $35^\\circ$. From a point $Q$, 40 m closer to the tower in a straight line, the angle of elevation is $60^\\circ$. Work out the height of the tower to 3 significant figures. (5)",
+          "hints": [
+            "Let the height be $h$. Write the distance from each point to the tower in terms of $h$.",
+            "The two distances differ by 40 m."
+          ],
+          "solution": "Distance from $P=\\dfrac h{\\tan35^\\circ}$ [M1]\nDistance from $Q=\\dfrac h{\\tan60^\\circ}$ [M1]\n$h\\left(\\dfrac1{\\tan35^\\circ}-\\dfrac1{\\tan60^\\circ}\\right)=40$ [M1]\n$h=\\dfrac{40}{0.8507\\ldots}$ [M1]\n$=47.0$ m (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Right-angled trigonometry",
+          "calculator": true,
+          "answers": [
+            "47.0",
+            "47.0 m"
+          ],
+          "tolerance": 0.05
         }
       ]
     },
@@ -741,6 +1393,32 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Sine and cosine rules",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q5 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-largest-angle",
+          "marks": 6,
+          "prompt": "A triangle has sides of 6 cm, 9 cm and 12 cm.\n(a) Work out the size of its largest angle, to 1 decimal place. (4)\n(b) Work out the area of the triangle, to 3 significant figures. (2)",
+          "hints": [
+            "The largest angle is opposite the longest side.",
+            "Use $\\frac12ab\\sin C$ with the two sides next to the angle you found."
+          ],
+          "solution": "(a) The largest angle is opposite the 12 cm side [B1]\n$\\cos C=\\dfrac{6^2+9^2-12^2}{2\\times6\\times9}$ [M1]\n$=-0.25$ [A1]\n$C=104.5^\\circ$ (1 d.p.) [A1]\n(b) $\\frac12\\times6\\times9\\times\\sin104.47\\ldots^\\circ$ [M1]\n$=26.1\\text{ cm}^2$ (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sine and cosine rules",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "104.5",
+              "tolerance": 0.05
+            },
+            {
+              "label": "b",
+              "answer": "26.1",
+              "tolerance": 0.05
+            }
+          ]
         }
       ]
     },
@@ -761,6 +1439,21 @@
           "subtopic": "Trigonometric graphs and equations",
           "inspiredBy": "Extended Maths practice · cosine double angle range",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-sin-squared",
+          "marks": 5,
+          "prompt": "Solve $4\\sin^2x=3$ for $0^\\circ\\le x\\le360^\\circ$. (5)",
+          "hints": [
+            "Take the square root of both sides. There is a positive and a negative root.",
+            "Use the graph of $y=\\sin x$ to find every solution."
+          ],
+          "solution": "$\\sin^2x=\\frac34$ [M1]\n$\\sin x=\\pm\\dfrac{\\sqrt3}2$ [A1]\n$\\sin x=\\dfrac{\\sqrt3}2$ gives $x=60^\\circ,120^\\circ$ [M1] [A1]\n$\\sin x=-\\dfrac{\\sqrt3}2$ gives $x=240^\\circ,300^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Trigonometric graphs and equations",
+          "calculator": false,
+          "answer": "60, 120, 240, 300"
         }
       ]
     },
@@ -785,6 +1478,34 @@
             "alt": "From harbour H travel 8 km east, then 6 km directly north to the boat B. A north arrow is marked at H."
           },
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-two-legs",
+          "marks": 7,
+          "prompt": "A ship sails 10 km from $A$ to $B$ on a bearing of $070^\\circ$. It then sails 7 km from $B$ to $C$ on a bearing of $160^\\circ$.\n(a) Show that angle $ABC=90^\\circ$. (2)\n(b) Work out the distance $AC$, to 3 significant figures. (2)\n(c) Work out the bearing of $C$ from $A$, to the nearest degree. (3)",
+          "hints": [
+            "Work out the bearing of $A$ from $B$ first.",
+            "Find angle $BAC$ and add it to $070^\\circ$."
+          ],
+          "solution": "(a) The bearing of $A$ from $B$ is $070+180=250^\\circ$ [M1]\nAngle $ABC=250-160=90^\\circ$ [A1]\n(b) $AC=\\sqrt{10^2+7^2}$ [M1]\n$=12.2$ km (3 s.f.) [A1]\n(c) $\\tan BAC=\\frac7{10}$ [M1]\nAngle $BAC=34.99\\ldots^\\circ$ [A1]\nBearing $=70+35=105^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Bearings",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "12.2",
+              "tolerance": 0.05
+            },
+            {
+              "label": "c",
+              "answers": [
+                "105",
+                "105°"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -809,6 +1530,31 @@
             "alt": "Cuboid with a 9 cm by 12 cm base and height 8 cm. The space diagonal rises from the lower front-left corner to the upper back-right corner."
           },
           "calculator": true
+        },
+        {
+          "id": "gcse-e-more-pyramid",
+          "marks": 5,
+          "prompt": "A pyramid has a square base with sides of 10 cm. Its top is directly above the centre of the base. Each sloping edge is 13 cm long.\n(a) Work out the vertical height of the pyramid, to 3 significant figures. (3)\n(b) Work out the angle between a sloping edge and the base, to 1 decimal place. (2)",
+          "hints": [
+            "The foot of the height is halfway along a diagonal of the base."
+          ],
+          "solution": "(a) Half the diagonal of the base $=\\frac12\\sqrt{10^2+10^2}=\\sqrt{50}$ [M1]\nHeight $=\\sqrt{13^2-50}=\\sqrt{119}$ [M1]\n$=10.9$ cm (3 s.f.) [A1]\n(b) $\\cos\\theta=\\dfrac{\\sqrt{50}}{13}$ [M1]\n$\\theta=57.0^\\circ$ (1 d.p.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "3D trigonometry",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "10.9",
+              "tolerance": 0.05
+            },
+            {
+              "label": "b",
+              "answer": "57.0",
+              "tolerance": 0.06
+            }
+          ]
         }
       ]
     },
@@ -829,6 +1575,26 @@
           "subtopic": "Transformations",
           "inspiredBy": "GCSE Higher crossover practice · rotation then translation",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-negative-enlargement",
+          "marks": 4,
+          "prompt": "A triangle has a vertex at $(3,2)$ and an area of 5 square units. It is enlarged by scale factor $-2$ with centre $(1,1)$.\n(a) Work out the coordinates of the image of $(3,2)$. (2)\n(b) Work out the area of the image. (2)",
+          "hints": [
+            "Find the vector from the centre to the point and multiply it by $-2$.",
+            "Areas are multiplied by the square of the scale factor."
+          ],
+          "solution": "(a) From the centre to the point is $\\begin{pmatrix}2\\\\1\\end{pmatrix}$, and $-2\\begin{pmatrix}2\\\\1\\end{pmatrix}=\\begin{pmatrix}-4\\\\-2\\end{pmatrix}$ [M1]\nThe image is $(1-4,\\ 1-2)=(-3,-1)$ [A1]\n(b) $5\\times(-2)^2$ [M1]\n$=20$ square units [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Transformations",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "20"
+            }
+          ]
         }
       ]
     },
@@ -850,6 +1616,20 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Vectors",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q8 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-vector-line",
+          "marks": 6,
+          "prompt": "$\\overrightarrow{OA}=\\mathbf a$ and $\\overrightarrow{OB}=\\mathbf b$. $M$ is the midpoint of $OA$. $P$ is the point on $AB$ with $AP:PB=2:1$. $N$ is the point with $\\overrightarrow{ON}=2\\mathbf b$.\n(a) Find $\\overrightarrow{OP}$ in terms of $\\mathbf a$ and $\\mathbf b$. (2)\n(b) Show that $M$, $P$ and $N$ lie on a straight line. (4)",
+          "hints": [
+            "$\\overrightarrow{OP}=\\overrightarrow{OA}+\\frac23\\overrightarrow{AB}$.",
+            "Show that $\\overrightarrow{MN}$ is a multiple of $\\overrightarrow{MP}$."
+          ],
+          "solution": "(a) $\\overrightarrow{OP}=\\mathbf a+\\frac23(\\mathbf b-\\mathbf a)$ [M1]\n$=\\frac13\\mathbf a+\\frac23\\mathbf b$ [A1]\n(b) $\\overrightarrow{MP}=\\frac13\\mathbf a+\\frac23\\mathbf b-\\frac12\\mathbf a=-\\frac16\\mathbf a+\\frac23\\mathbf b$ [M1]\n$\\overrightarrow{MN}=2\\mathbf b-\\frac12\\mathbf a$ [M1]\n$\\overrightarrow{MN}=3\\overrightarrow{MP}$ [A1]\nThe vectors are parallel and share the point $M$, so $M$, $P$ and $N$ lie on a straight line. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Vectors",
+          "calculator": false
         }
       ]
     },
@@ -870,6 +1650,30 @@
           "subtopic": "Basic probability",
           "inspiredBy": "Extended Maths practice · counter complement",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-spinner",
+          "marks": 5,
+          "prompt": "A spinner can land on 1, 2, 3 or 4. The table shows some of the probabilities.\n(a) Work out the value of $x$. (3)\n(b) The spinner is spun 200 times. Work out an estimate for the number of times it lands on 2. (2)",
+          "hints": [
+            "The probabilities add up to 1."
+          ],
+          "solution": "(a) $x+2x+0.25+0.3=1$ [M1]\n$3x=0.45$ [M1]\n$x=0.15$ [A1]\n(b) $200\\times2\\times0.15$ [M1]\n$=60$ [A1]",
+          "table": "Number | 1 | 2 | 3 | 4\nProbability | $x$ | $2x$ | 0.25 | 0.3",
+          "year": "",
+          "paper": "",
+          "subtopic": "Basic probability",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.15"
+            },
+            {
+              "label": "b",
+              "answer": "60"
+            }
+          ]
         }
       ]
     },
@@ -890,6 +1694,32 @@
           "subtopic": "Tree diagrams and combined events",
           "inspiredBy": "Extended Maths practice · counters without replacement",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-late-bus",
+          "marks": 5,
+          "prompt": "The probability that it rains on a school day is 0.3. If it rains, the probability that Mia's bus is late is 0.4. If it does not rain, the probability that the bus is late is 0.1.\n(a) Work out the probability that the bus is late on a school day. (3)\n(b) Work out an estimate for the number of days the bus is late in 190 school days. (2)",
+          "hints": [
+            "There are two ways for the bus to be late. Work out each one and add."
+          ],
+          "solution": "(a) Rain and late: $0.3\\times0.4=0.12$ [M1]\nNo rain and late: $0.7\\times0.1=0.07$ [M1]\n$0.12+0.07=0.19$ [A1]\n(b) $190\\times0.19=36.1$ [M1]\nAbout 36 days [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Tree diagrams and combined events",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.19"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "36",
+                "36.1"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -911,6 +1741,31 @@
           "paper": "Pearson Edexcel Level 2 Extended Mathematics 7M20/01",
           "subtopic": "Conditional probability",
           "inspiredBy": "Pearson Edexcel Level 2 Extended Mathematics, June 2025, Paper 1, Q7 - paper-style practice"
+        },
+        {
+          "id": "gcse-e-more-two-way",
+          "marks": 5,
+          "prompt": "The table shows whether some students play a musical instrument.\n(a) A student is chosen at random from those who play an instrument. Work out the probability that the student is in Year 11. (2)\n(b) Two different students are chosen at random from those who play an instrument. Work out the probability that both are in Year 10. (3)",
+          "hints": [
+            "Only use the \"Plays\" column.",
+            "The second student is chosen from one fewer student."
+          ],
+          "solution": "(a) $18+24=42$ students play an instrument [M1]\n$\\frac{24}{42}=\\frac47$ [A1]\n(b) $\\frac{18}{42}\\times\\frac{17}{41}$ [M1] [M1]\n$=\\frac{306}{1722}=\\frac{51}{287}$ [A1]",
+          "table": "Year group | Plays | Does not play\nYear 10 | 18 | 42\nYear 11 | 24 | 36",
+          "year": "",
+          "paper": "",
+          "subtopic": "Conditional probability",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "4/7"
+            },
+            {
+              "label": "b",
+              "answer": "51/287"
+            }
+          ]
         }
       ]
     },
@@ -935,6 +1790,29 @@
             "alt": "Blank Venn diagram with two intersecting sets, D for drama and M for music, within the universal set of 40 students."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-unknown",
+          "marks": 5,
+          "prompt": "There are 50 students in a year group. 24 study French, 20 study Spanish and $x$ study both. The number who study neither language is $2x$.\n(a) Work out the value of $x$. (3)\n(b) A student is chosen at random. Work out the probability that they study French but not Spanish. (2)",
+          "hints": [
+            "Write the number in each region of a Venn diagram in terms of $x$."
+          ],
+          "solution": "(a) The regions are $24-x$, $x$, $20-x$ and $2x$ [M1]\n$24-x+x+20-x+2x=50$ [M1]\n$44+x=50$, so $x=6$ [A1]\n(b) $24-6=18$ [M1]\n$\\frac{18}{50}=\\frac9{25}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Venn diagrams and set notation",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "6"
+            },
+            {
+              "label": "b",
+              "answer": "9/25"
+            }
+          ]
         }
       ]
     },
@@ -955,6 +1833,21 @@
           "subtopic": "Averages and range",
           "inspiredBy": "GCSE Higher crossover practice · combined mean",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-missing-frequency",
+          "marks": 4,
+          "prompt": "The table shows the number of goals a team scored in some matches. The mean number of goals per match is 1.8. Work out the value of $x$. (4)",
+          "hints": [
+            "Write the total number of goals and the total number of matches in terms of $x$."
+          ],
+          "solution": "Matches: $3+7+x+4+1=15+x$ [M1]\nGoals: $0+7+2x+12+4=23+2x$ [M1]\n$23+2x=1.8(15+x)$, so $23+2x=27+1.8x$ [M1]\n$0.2x=4$, so $x=20$ [A1]",
+          "table": "Goals | 0 | 1 | 2 | 3 | 4\nMatches | 3 | 7 | $x$ | 4 | 1",
+          "year": "",
+          "paper": "",
+          "subtopic": "Averages and range",
+          "calculator": true,
+          "answer": "20"
         }
       ]
     },
@@ -975,6 +1868,29 @@
           "subtopic": "Charts and diagrams",
           "inspiredBy": "GCSE Higher crossover practice · community chart",
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-pie-total",
+          "marks": 4,
+          "prompt": "A pie chart shows how some people travel to work. The sector for cycling has an angle of $84^\\circ$ and represents 35 people.\n(a) Work out the total number of people. (2)\n(b) 54 people travel by train. Work out the angle of the sector for the train. (2)",
+          "hints": [
+            "Work out how many degrees represent one person."
+          ],
+          "solution": "(a) $84\\div35=2.4^\\circ$ for each person [M1]\n$360\\div2.4=150$ people [A1]\n(b) $54\\times2.4$ [M1]\n$=129.6^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Charts and diagrams",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "150"
+            },
+            {
+              "label": "b",
+              "answer": "129.6"
+            }
+          ]
         }
       ]
     },
@@ -999,6 +1915,31 @@
             "alt": "Box plots on a common scale in minutes. Route A: min 10, lower quartile 14, median 18, upper quartile 22, max 30. Route B: min 8, lower quartile 16, median 24, upper quartile 30, max 36."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-from-table",
+          "marks": 7,
+          "prompt": "The cumulative frequency table shows the times, $t$ minutes, that 80 people waited.\n(a) Write down the class interval that contains the median. (1)\n(b) Work out the fraction of people who waited more than 40 minutes, in its simplest form. (2)\n(c) Work out an estimate for the mean waiting time. (4)",
+          "hints": [
+            "The median is about the 40th value.",
+            "For the mean, subtract to get the frequency of each class, then use the midpoints."
+          ],
+          "solution": "(a) $20<t\\le30$ [B1]\n(b) $80-70=10$ people [M1]\n$\\frac{10}{80}=\\frac18$ [A1]\n(c) Frequencies: 6, 16, 28, 20, 10 [M1]\nFrequency × midpoint: $30+240+700+700+450$ [M1]\n$=2120$ [A1]\n$2120\\div80=26.5$ minutes [A1]",
+          "table": "Time (minutes) | $t\\le10$ | $t\\le20$ | $t\\le30$ | $t\\le40$ | $t\\le50$\nCumulative frequency | 6 | 22 | 50 | 70 | 80",
+          "year": "",
+          "paper": "",
+          "subtopic": "Cumulative frequency and box plots",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "1/8"
+            },
+            {
+              "label": "c",
+              "answer": "26.5"
+            }
+          ]
         }
       ]
     },
@@ -1023,6 +1964,31 @@
             "alt": "Histogram. From 0 to 10 minutes the density is 2, from 10 to 15 it is 4, and from 15 to 30 it is 2."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-from-density",
+          "marks": 5,
+          "prompt": "The table gives the frequency densities from a histogram of the masses, $m$ grams, of some apples picked from one young tree.\n(a) Work out the total number of apples. (3)\n(b) Work out an estimate for the number of apples with a mass of more than 120 g. (2)",
+          "hints": [
+            "Frequency = frequency density × class width.",
+            "Only part of the $115<m\\le130$ class is above 120 g."
+          ],
+          "solution": "(a) Frequencies: $10\\times1.2=12$, $5\\times2.4=12$, $15\\times1.6=24$, $20\\times0.6=12$ [M1] [A1]\nTotal $=60$ [A1]\n(b) From 120 to 130: $10\\times1.6=16$ [M1]\n$16+12=28$ apples [A1]",
+          "table": "Mass (g) | Frequency density\n$100<m\\le110$ | 1.2\n$110<m\\le115$ | 2.4\n$115<m\\le130$ | 1.6\n$130<m\\le150$ | 0.6",
+          "year": "",
+          "paper": "",
+          "subtopic": "Histograms",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "60"
+            },
+            {
+              "label": "b",
+              "answer": "28"
+            }
+          ]
         }
       ]
     },
@@ -1047,6 +2013,414 @@
             "alt": "Scatter plot with a drawn increasing trend line through (1,30), (4,60) and (7,90). Observed study times run from 1 to 7 hours."
           },
           "calculator": false
+        },
+        {
+          "id": "gcse-e-more-line-equation",
+          "marks": 5,
+          "prompt": "A scatter graph shows the number of adverts, $x$, and the number of customers, $y$, for some shops. The line of best fit passes through $(12,45)$ and $(20,61)$.\n(a) Work out the equation of the line of best fit. (3)\n(b) Use it to estimate the number of customers for a shop with 15 adverts. (1)\n(c) Explain what the gradient of the line tells you. (1)",
+          "hints": [
+            "Find the gradient from the two points, then substitute one point to find the intercept."
+          ],
+          "solution": "(a) Gradient $=\\dfrac{61-45}{20-12}=2$ [M1]\n$45=2\\times12+c$, so $c=21$ [M1]\n$y=2x+21$ [A1]\n(b) $2\\times15+21=51$ customers [B1]\n(c) Each extra advert goes with about 2 more customers, on average. This does not prove that the adverts cause it. [B1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Scatter graphs",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answer": "51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Challenge problems (MadAsMaths style)",
+      "category": "Algebra and graphs",
+      "questions": [
+        {
+          "id": "gcse-e-mam-surd-sq",
+          "marks": 5,
+          "prompt": "Work out the value of each expression. Each answer is a whole number.\n(a) $(\\sqrt{18}+\\sqrt2)^2$ (3)\n(b) $\\dfrac{\\sqrt{18}+\\sqrt2}{\\sqrt{18}-\\sqrt2}$ (2)",
+          "hints": [
+            "Simplify $\\sqrt{18}$ first.",
+            "$\\sqrt{18}=3\\sqrt2$, so you can collect the surds."
+          ],
+          "solution": "(a) $\\sqrt{18}=3\\sqrt2$ [M1]\n$3\\sqrt2+\\sqrt2=4\\sqrt2$ [M1]\n$(4\\sqrt2)^2=16\\times2=32$ [A1]\n(b) $\\dfrac{4\\sqrt2}{2\\sqrt2}$ [M1]\n$=2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Surds",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "32"
+            },
+            {
+              "label": "b",
+              "answer": "2"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-triangle-quad",
+          "marks": 6,
+          "prompt": "A right-angled triangle has sides of length $x$ cm, $(x+7)$ cm and $(x+8)$ cm.\nWork out the area of the triangle. (6)",
+          "hints": [
+            "The longest side is the hypotenuse.",
+            "Use Pythagoras and collect everything on one side to get a quadratic.",
+            "A length cannot be negative."
+          ],
+          "solution": "$x^2+(x+7)^2=(x+8)^2$ [M1]\n$x^2+x^2+14x+49=x^2+16x+64$ [M1]\n$x^2-2x-15=0$ [A1]\n$(x-5)(x+3)=0$ [M1]\n$x=5$ (reject $x=-3$ because a length is positive) [A1]\nThe shorter sides are 5 cm and 12 cm, so area $=\\frac12\\times5\\times12=30\\text{ cm}^2$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratics and Pythagoras",
+          "calculator": false,
+          "answer": "30"
+        },
+        {
+          "id": "gcse-e-mam-circle-square",
+          "marks": 5,
+          "prompt": "A square has sides of length 8 cm. One circle fits exactly inside the square, touching all four sides. A second circle passes through all four corners of the square.\nThe area between the two circles is $k\\pi\\text{ cm}^2$. Work out the value of $k$. (5)",
+          "hints": [
+            "The diameter of the small circle is the side of the square.",
+            "The diameter of the large circle is the diagonal of the square."
+          ],
+          "solution": "Small circle: radius 4 cm, area $16\\pi$ [B1]\nDiagonal of the square $=\\sqrt{8^2+8^2}=\\sqrt{128}$ [M1]\nLarge circle: radius $\\dfrac{\\sqrt{128}}2$, so radius$^2=\\dfrac{128}4=32$ [M1]\nLarge area $=32\\pi$ [A1]\nArea between $=32\\pi-16\\pi=16\\pi$, so $k=16$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Circles and squares",
+          "calculator": true,
+          "answer": "16"
+        },
+        {
+          "id": "gcse-e-mam-index-eq",
+          "marks": 4,
+          "prompt": "Solve $9^{x+1}=3\\times27^{x-1}$. (4)",
+          "hints": [
+            "Write every number as a power of 3.",
+            "When the bases are the same, the powers must be equal."
+          ],
+          "solution": "$9^{x+1}=3^{2(x+1)}=3^{2x+2}$ [M1]\n$3\\times27^{x-1}=3^1\\times3^{3(x-1)}=3^{3x-2}$ [M1]\n$2x+2=3x-2$ [M1]\n$x=4$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Indices",
+          "calculator": false,
+          "answer": "4"
+        },
+        {
+          "id": "gcse-e-mam-sum-squares",
+          "marks": 5,
+          "prompt": "Two numbers $x$ and $y$ satisfy $x+y=7$ and $x^2+y^2=29$.\nWithout finding $x$ and $y$:\n(a) work out the value of $xy$ (3)\n(b) work out the value of $\\dfrac1x+\\dfrac1y$. (2)",
+          "hints": [
+            "Expand $(x+y)^2$.",
+            "Add the fractions using the common denominator $xy$."
+          ],
+          "solution": "(a) $(x+y)^2=x^2+2xy+y^2$ [M1]\n$49=29+2xy$ [M1]\n$xy=10$ [A1]\n(b) $\\dfrac1x+\\dfrac1y=\\dfrac{x+y}{xy}$ [M1]\n$=\\dfrac7{10}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic identities",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "10"
+            },
+            {
+              "label": "b",
+              "answer": "7/10"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-ratio-chain",
+          "marks": 4,
+          "prompt": "$a:b=2:3$ and $b:c=4:5$.\n$a+b+c=105$\nWork out the values of $a$, $b$ and $c$. (4)",
+          "hints": [
+            "Make the number of parts for $b$ the same in both ratios.",
+            "Use 12 parts for $b$."
+          ],
+          "solution": "$a:b=8:12$ and $b:c=12:15$ [M1]\n$a:b:c=8:12:15$ [A1]\n$105\\div(8+12+15)=3$ [M1]\n$a=24,\\ b=36,\\ c=45$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Combining ratios",
+          "calculator": false,
+          "parts": [
+            {
+              "prefix": "a =",
+              "answer": "24"
+            },
+            {
+              "prefix": "b =",
+              "answer": "36"
+            },
+            {
+              "prefix": "c =",
+              "answer": "45"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-best-of-three",
+          "marks": 6,
+          "prompt": "Asha and Ben play a match. The first player to win two games wins the match. The probability that Asha wins any game is 0.6, and no game can be drawn. The results of the games are independent.\n(a) Work out the probability that the match lasts for three games. (3)\n(b) Work out the probability that Asha wins the match. (3)",
+          "hints": [
+            "The match lasts for three games if each player wins one of the first two.",
+            "Asha can win in two games, or in three games in two different orders."
+          ],
+          "solution": "(a) Asha then Ben: $0.6\\times0.4=0.24$ [M1]\nBen then Asha: $0.4\\times0.6=0.24$ [M1]\n$0.24+0.24=0.48$ [A1]\n(b) Asha wins in two games: $0.6\\times0.6=0.36$ [M1]\nAsha wins in three games: $0.48\\times0.6=0.288$ [M1]\n$0.36+0.288=0.648$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Probability",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.48"
+            },
+            {
+              "label": "b",
+              "answer": "0.648"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-four-consecutive",
+          "marks": 6,
+          "prompt": "(a) Work out $1\\times2\\times3\\times4+1$ and $2\\times3\\times4\\times5+1$. What do you notice? (2)\n(b) Prove that one more than the product of any four consecutive positive integers is always a square number. (4)",
+          "hints": [
+            "Let the integers be $n$, $n+1$, $n+2$ and $n+3$.",
+            "Multiply the first and last together, and the middle two together.",
+            "Both products contain $n^2+3n$. Call this $m$."
+          ],
+          "solution": "(a) 25 and 121 [B1]\nBoth are square numbers: $5^2$ and $11^2$ [B1]\n(b) $n(n+3)=n^2+3n$ and $(n+1)(n+2)=n^2+3n+2$ [M1]\nLet $m=n^2+3n$. The product plus one is $m(m+2)+1$ [M1]\n$=m^2+2m+1=(m+1)^2$ [A1]\n$m+1=n^2+3n+1$ is an integer, so this is always a square number. [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Algebraic proof",
+          "calculator": false
+        },
+        {
+          "id": "gcse-e-mam-walker",
+          "marks": 7,
+          "prompt": "Priya walks 12 km at an average speed of $x$ km/h. If she walked 1 km/h faster, the walk would take 1 hour less.\n(a) Show that $x^2+x-12=0$. (4)\n(b) Work out how long Priya's walk takes, in hours. (3)",
+          "hints": [
+            "Time = distance ÷ speed. Write an expression for each time.",
+            "The first time minus the second time is 1 hour."
+          ],
+          "solution": "(a) The times are $\\dfrac{12}x$ and $\\dfrac{12}{x+1}$ [M1]\n$\\dfrac{12}x-\\dfrac{12}{x+1}=1$ [M1]\n$12(x+1)-12x=x(x+1)$ [M1]\n$12=x^2+x$, so $x^2+x-12=0$ [A1]\n(b) $(x+4)(x-3)=0$ [M1]\n$x=3$, because a speed is positive [A1]\nTime $=12\\div3=4$ hours [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Equations with algebraic fractions",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "4",
+                "4 hours"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-segment",
+          "marks": 5,
+          "prompt": "$OAB$ is a sector of a circle with centre $O$ and radius 12 cm. Angle $AOB=60^\\circ$.\nWork out the area of the segment between the chord $AB$ and the arc $AB$. Give your answer to 3 significant figures. (5)",
+          "hints": [
+            "Segment = sector − triangle.",
+            "Use $\\frac12ab\\sin C$ for the area of the triangle."
+          ],
+          "solution": "Sector area $=\\frac{60}{360}\\times\\pi\\times12^2$ [M1]\n$=24\\pi=75.398\\ldots$ [A1]\nTriangle area $=\\frac12\\times12\\times12\\times\\sin60^\\circ=62.353\\ldots$ [M1]\nSegment $=75.398\\ldots-62.353\\ldots$ [M1]\n$=13.0\\text{ cm}^2$ (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Segments of circles",
+          "calculator": true,
+          "answer": "13.0",
+          "tolerance": 0.05
+        },
+        {
+          "id": "gcse-e-mam-up-down",
+          "marks": 4,
+          "prompt": "A shop increases the price of a coat by 20%. Later it reduces the new price by 20%. The coat now costs £6 less than its original price.\nWork out the original price of the coat. (4)",
+          "hints": [
+            "Write each change as a multiplier.",
+            "Work out the overall percentage change first."
+          ],
+          "solution": "Overall multiplier $=1.2\\times0.8$ [M1]\n$=0.96$, which is a 4% decrease [A1]\n4% of the original price is £6, so the price is $6\\div0.04$ [M1]\n$=£150$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Percentage change",
+          "calculator": true,
+          "answers": [
+            "150",
+            "£150"
+          ]
+        },
+        {
+          "id": "gcse-e-mam-frustum",
+          "marks": 5,
+          "prompt": "A solid cone has base radius 6 cm and height 12 cm. The top of the cone is cut off by a plane parallel to the base, halfway up the cone.\nThe volume of the solid that is left is $k\\pi\\text{ cm}^3$. Work out the value of $k$. (5)",
+          "hints": [
+            "Volume of a cone $=\\frac13\\pi r^2h$.",
+            "The piece cut off is a cone similar to the whole cone, with length scale factor $\\frac12$."
+          ],
+          "solution": "Whole cone: $\\frac13\\times\\pi\\times6^2\\times12$ [M1]\n$=144\\pi$ [A1]\nThe small cone has length scale factor $\\frac12$, so its volume scale factor is $\\left(\\frac12\\right)^3=\\frac18$ [M1]\nSmall cone $=144\\pi\\div8=18\\pi$ [A1]\nLeft over: $144\\pi-18\\pi=126\\pi$, so $k=126$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Similar solids",
+          "calculator": true,
+          "answer": "126"
+        },
+        {
+          "id": "gcse-e-mam-turning-triangle",
+          "marks": 7,
+          "prompt": "The curve $y=x^2+ax+b$ has its minimum point at $(3,-4)$.\n(a) Work out the values of $a$ and $b$. (3)\n(b) The curve crosses the $x$-axis at $P$ and $Q$, and $M$ is the minimum point. Work out the area of triangle $PQM$. (4)",
+          "hints": [
+            "Write the equation in completed square form.",
+            "The base $PQ$ lies on the $x$-axis, and the height is the distance from $M$ to that axis."
+          ],
+          "solution": "(a) $y=(x-3)^2-4$ [M1]\n$=x^2-6x+9-4=x^2-6x+5$ [M1]\n$a=-6,\\ b=5$ [A1]\n(b) $x^2-6x+5=0$, so $(x-1)(x-5)=0$ [M1]\n$x=1$ and $x=5$, so $PQ=4$ [A1]\nThe height is 4, so area $=\\frac12\\times4\\times4$ [M1]\n$=8$ square units [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Quadratic graphs",
+          "calculator": false,
+          "parts": [
+            {
+              "prefix": "a =",
+              "answer": "-6"
+            },
+            {
+              "prefix": "b =",
+              "answer": "5"
+            },
+            {
+              "label": "b",
+              "answer": "8"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-cube-diagonal",
+          "marks": 5,
+          "prompt": "A cube has edges of length 6 cm.\n(a) The longest diagonal of the cube has length $k\\sqrt3$ cm. Work out the value of $k$. (3)\n(b) Work out the angle that this diagonal makes with the base of the cube. Give your answer to 1 decimal place. (2)",
+          "hints": [
+            "Use Pythagoras twice, first across the base.",
+            "The angle is in the right-angled triangle made by the vertical edge, the base diagonal and the long diagonal."
+          ],
+          "solution": "(a) Base diagonal$^2=6^2+6^2=72$ [M1]\nLong diagonal $=\\sqrt{72+36}=\\sqrt{108}$ [M1]\n$=6\\sqrt3$, so $k=6$ [A1]\n(b) $\\sin\\theta=\\dfrac6{\\sqrt{108}}$ [M1]\n$\\theta=35.3^\\circ$ (1 d.p.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "3D trigonometry",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "6"
+            },
+            {
+              "label": "b",
+              "answer": "35.3",
+              "tolerance": 0.05
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-cosine-height",
+          "marks": 7,
+          "prompt": "In triangle $ABC$, $AB=5$ cm, $AC=8$ cm and angle $BAC=60^\\circ$.\n(a) Work out the length of $BC$. (3)\n(b) Work out the shortest distance from $A$ to the line $BC$. Give your answer to 3 significant figures. (4)",
+          "hints": [
+            "You know two sides and the angle between them.",
+            "The shortest distance is perpendicular to $BC$. It is the height of the triangle when $BC$ is the base.",
+            "Find the area in two different ways."
+          ],
+          "solution": "(a) $BC^2=5^2+8^2-2\\times5\\times8\\times\\cos60^\\circ$ [M1]\n$=25+64-40=49$ [M1]\n$BC=7$ cm [A1]\n(b) Area $=\\frac12\\times5\\times8\\times\\sin60^\\circ$ [M1]\n$=17.32\\ldots$ [A1]\n$\\frac12\\times7\\times h=17.32\\ldots$ [M1]\n$h=4.95$ cm (3 s.f.) [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Sine and cosine rules",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "7"
+            },
+            {
+              "label": "b",
+              "answer": "4.95",
+              "tolerance": 0.005
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-pipes",
+          "marks": 6,
+          "prompt": "Pipe A fills an empty tank in 6 hours. Pipe B fills the same tank in 4 hours. A drain empties the full tank in 12 hours. All the rates are constant.\n(a) How many minutes do pipes A and B take to fill the empty tank together, with the drain closed? (3)\n(b) How many hours do they take with the drain open? (3)",
+          "hints": [
+            "Work out the fraction of the tank that each pipe fills in one hour.",
+            "Add the fractions for the pipes. Take away the fraction for the drain."
+          ],
+          "solution": "(a) In one hour they fill $\\frac16+\\frac14$ of the tank [M1]\n$=\\frac5{12}$ [A1]\nTime $=\\frac{12}5$ hours $=2.4\\times60=144$ minutes [A1]\n(b) In one hour the tank gains $\\frac5{12}-\\frac1{12}$ [M1]\n$=\\frac4{12}=\\frac13$ [A1]\nTime $=3$ hours [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Rates of work",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "144",
+                "144 minutes"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "3",
+                "3 hours"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-perp-bisector",
+          "marks": 8,
+          "prompt": "$A$ is the point $(0,6)$ and $B$ is the point $(8,2)$. The perpendicular bisector of $AB$ crosses the $x$-axis at $P$.\n(a) Work out the $x$-coordinate of $P$. (5)\n(b) Work out the area of triangle $ABP$. (3)",
+          "hints": [
+            "The perpendicular bisector passes through the midpoint of $AB$.",
+            "Perpendicular gradients multiply to give $-1$.",
+            "Use $AB$ as the base. The height is the distance from $P$ to the midpoint."
+          ],
+          "solution": "(a) The midpoint of $AB$ is $M(4,4)$ [B1]\nGradient of $AB=\\dfrac{2-6}{8-0}=-\\dfrac12$ [M1]\nPerpendicular gradient $=2$ [A1]\n$y-4=2(x-4)$, so $y=2x-4$ [M1]\nAt $y=0$, $x=2$ [A1]\n(b) $AB=\\sqrt{8^2+4^2}=\\sqrt{80}$ [M1]\n$PM=\\sqrt{2^2+4^2}=\\sqrt{20}$ [M1]\nArea $=\\frac12\\times\\sqrt{80}\\times\\sqrt{20}=\\frac12\\times\\sqrt{1600}=20$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Coordinate geometry",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "2"
+            },
+            {
+              "label": "b",
+              "answer": "20"
+            }
+          ]
+        },
+        {
+          "id": "gcse-e-mam-recurring-product",
+          "marks": 6,
+          "prompt": "$x=0.3\\dot6$ and $y=0.\\dot1\\dot8$\nWork out the value of $xy$ as a fraction in its simplest form. (6)",
+          "hints": [
+            "Change each decimal to a fraction first.",
+            "In $x$ only the 6 recurs, so compare $10x$ and $100x$."
+          ],
+          "solution": "$100x=36.666\\ldots$ and $10x=3.666\\ldots$, so $90x=33$ [M1]\n$x=\\frac{33}{90}=\\frac{11}{30}$ [A1]\n$100y=18.1818\\ldots$, so $99y=18$ [M1]\n$y=\\frac{18}{99}=\\frac2{11}$ [A1]\n$xy=\\frac{11}{30}\\times\\frac2{11}$ [M1]\n$=\\frac1{15}$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Recurring decimals",
+          "calculator": false,
+          "answer": "1/15",
+          "exact": true
         }
       ]
     }

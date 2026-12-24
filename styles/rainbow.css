@@ -4,25 +4,23 @@
   --accent:#5446cf; --accent-ink:#fff; --bg:#f7f4fc;
   --deep:#c4213f,#b34700,#7d6000,#1b7a3c,#0a6ea8,#5548d1,#a02ba8,#c4213f;      /* dark enough for white text on top */
   --glow:var(--deep);
-  --haze:.34;
+  --scene:url("scenes/rainbow-light.png"); --wave:url("scenes/rainbow-wave-light.png");
 }
 :root[data-style="rainbow"][data-dark]{
   --accent:#b9a6ff; --accent-ink:#1a0f3d; --bg:#0b0912;
   --glow:#ff7a85,#ffa53d,#ffe04d,#4fe07c,#45b6ff,#a596ff,#ec7bff,#ff7a85;
-  --haze:.3;
+  --scene:url("scenes/rainbow-dark.png"); --wave:url("scenes/rainbow-wave-dark.png");
 }
-/* Slow coloured light behind the page: a square bigger than the screen, so its edges never show as it turns */
-[data-style="rainbow"] body:not(.printing-paper)::before{
-  content:"";position:fixed;left:calc(50% - 75vmax);top:calc(50vh - 75vmax);width:150vmax;height:150vmax;z-index:-1;pointer-events:none;opacity:var(--haze);will-change:transform;
-  background:radial-gradient(circle at 22% 28%,#ff5f7a,transparent 30%),radial-gradient(circle at 74% 24%,#ffb52e,transparent 24%),radial-gradient(circle at 80% 72%,#35c9ff,transparent 27%),radial-gradient(circle at 26% 76%,#8d6bff,transparent 27%),radial-gradient(circle at 50% 50%,#45dd86,transparent 22%);
-  animation:rb-drift 38s linear infinite;
-}
-[data-style="rainbow"] body.practising::before{opacity:calc(var(--haze)*.4);}      /* calmer while answering */
-@keyframes rb-drift{to{transform:rotate(1turn);}}
+/* A pixel rainbow rolls across the page: one strip that repeats, so sliding by its own width has no visible join */
+[data-style="rainbow"] body:not(.printing-paper)::after{content:"";position:fixed;left:0;bottom:calc(54*var(--px));width:calc(100vw + 320*var(--px));height:calc(92*var(--px));z-index:-1;pointer-events:none;will-change:transform;background:var(--wave) 0 0/calc(320*var(--px)) 100% repeat-x;animation:rb-roll 70s linear infinite;}
+[data-style="rainbow"] body.practising::after{animation-play-state:paused;opacity:.45;}      /* calmer while answering */
+@keyframes rb-roll{to{transform:translateX(calc(-320*var(--px)));}}
 /* Headings */
 [data-style="rainbow"] :is(h1,.shelf-name,.coin-big,.jump>h2,.heat h2,.jump-main b):not(.cover *,.hero *,.paper-doc *){
   background:linear-gradient(90deg,var(--glow)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rb-flow 12s linear infinite;
 }
+/* These letters are see-through, so their outline has to be drawn around them instead of behind them */
+[data-style="rainbow"] :is(h1,.shelf-name,.coin-big,.jump>h2,.heat h2,.jump-main b):not(.cover *,.hero *,.paper-doc *,#none){text-shadow:none;filter:drop-shadow(0 0 1px var(--panel)) drop-shadow(0 0 2px var(--panel)) drop-shadow(0 0 2px var(--panel));}
 [data-style="rainbow"] .shelf-name::after{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--glow)) 0 0/200% 100%;animation:rb-flow 12s linear infinite;}
 /* Buttons, toggles, ticks and progress */
 [data-style="rainbow"] :is(.btn-primary,.nav-link,.seg>.on,.auth-tabs>.on,.tab-bar>.on):not(.paper-doc *){color:#fff;}

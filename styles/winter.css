@@ -1,0 +1,18 @@
+/* "Winter Wonderland" shop style: colours, the snowy picture and the falling snow. The rest is in scenic.css, which loads first. */
+:root[data-world="winter"]{
+  --bg:#d5e7f6; --panel:#fbfdff; --panel-2:#e9f1fa; --ink:#14263f; --sub:#33486a; --line:rgba(40,80,130,.24); --accent:#9b1c31; --accent-ink:#fff;
+  --glass:rgba(247,251,255,.93); --glass-border:rgba(40,80,130,.2); --scene:url("scenes/winter-light.png"); --cap:#fff; --cap-edge:rgba(70,110,160,.35);
+}
+:root[data-world="winter"][data-dark]{
+  --bg:#14224a; --panel:#17233f; --panel-2:#223154; --ink:#f4f8ff; --sub:#ccd8ec; --line:rgba(170,200,245,.24); --accent:#a8dcff; --accent-ink:#06233a;
+  --glass:rgba(17,27,51,.94); --glass-border:rgba(170,200,245,.2); --scene:url("scenes/winter-dark.png"); --cap:#dfe9f8; --cap-edge:transparent;
+}
+/* Two sheets of snow, one near and one far. Each slides by exactly one tile, so the loop has no visible join. */
+:root[data-world="winter"]:not(:has(.printing-paper))::after,[data-world="winter"] body:not(.printing-paper)::after{content:"";position:fixed;z-index:-1;pointer-events:none;will-change:transform;}
+[data-world="winter"] body:not(.printing-paper)::after{inset:-600px 0 0;background:url("scenes/snow-far.svg");animation:snow-far 24s linear infinite;}
+:root[data-world="winter"]:not(:has(.printing-paper))::after{inset:-840px 0 0 -620px;background:url("scenes/snow-near.svg");animation:snow-near 24s linear infinite;}
+@keyframes snow-far{to{transform:translateY(600px);}}
+@keyframes snow-near{to{transform:translate(620px,840px);}}
+:root[data-world="winter"]:has(body.practising)::after{display:none;}      /* calmer while answering: only the far snow falls */
+/* Snow settles along the top of the panels */
+[data-world="winter"] :is(.card,.jump,.heat,.shop-card,.book,.topic-pane,.road-week,.hero):not(.paper-doc *,.bundle-card *){box-shadow:0 -5px 0 -1px var(--cap),0 -6px 0 -1px var(--cap-edge),var(--shadow-sm);}

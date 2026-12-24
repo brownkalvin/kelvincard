@@ -1,0 +1,19 @@
+/* "Hidden Falls" shop style: colours, the waterfall picture and the moving water. The rest is in scenic.css, which loads first. */
+:root[data-world="falls"]{
+  --bg:#d3efec; --panel:#fbfffd; --panel-2:#eaf6f1; --ink:#0f2f30; --sub:#27494a; --line:rgba(20,90,90,.24); --accent:#0a5560; --accent-ink:#fff;
+  --glass:rgba(247,255,252,.94); --glass-border:rgba(20,90,90,.2); --scene:url("scenes/falls-light.png"); --rush:.95; --mist:url("scenes/mist-falls-light.png");
+}
+:root[data-world="falls"][data-dark]{
+  --bg:#0d2a38; --panel:#132f3a; --panel-2:#1c3e4a; --ink:#effcfa; --sub:#c9e2e0; --line:rgba(160,225,225,.24); --accent:#8ff0dc; --accent-ink:#04302b;
+  --glass:rgba(13,36,46,.95); --glass-border:rgba(160,225,225,.2); --scene:url("scenes/falls-dark.png"); --rush:.3; --mist:url("scenes/mist-falls-dark.png");
+}
+/* Streaks run down through a mask cut to the shape of the falls. The mask is sized exactly like the picture, so the two always line up. */
+[data-world="falls"] body:not(.printing-paper)::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:var(--rush);
+  background:url("scenes/falls-streaks.svg") 0 0/calc(48*var(--px)) calc(96*var(--px));-webkit-mask:url("scenes/falls-mask.png") 50% 100%/cover no-repeat;mask:url("scenes/falls-mask.png") 50% 100%/cover no-repeat;animation:falls-run 1.9s linear infinite;
+}
+@keyframes falls-run{to{background-position:0 calc(96*var(--px));}}
+/* Spray drifting over the pool */
+:root[data-world="falls"]:not(:has(.printing-paper))::after{content:"";position:fixed;left:0;bottom:calc(14*var(--px));width:calc(100vw + 320*var(--px));height:calc(20*var(--px));z-index:-1;pointer-events:none;will-change:transform;background:var(--mist) 0 0/calc(320*var(--px)) calc(26*var(--px)) repeat-x;-webkit-mask:linear-gradient(#000,transparent);mask:linear-gradient(#000,transparent);opacity:.7;animation:falls-mist 60s linear infinite;}
+@keyframes falls-mist{to{transform:translateX(calc(-320*var(--px)));}}
+:root[data-world="falls"]:has(body.practising)::after,[data-world="falls"] body.practising::after{animation-play-state:paused;}

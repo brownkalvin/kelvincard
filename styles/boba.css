@@ -1,0 +1,15 @@
+/* "Boba Café" shop style: colours and the bobbing pixel cups. The rest is in scenic.css, which loads first. */
+:root[data-world="boba"]{
+  --bg:#fbead9; --panel:#fffaf3; --panel-2:#faeee0; --ink:#38201a; --sub:#5a3d33; --line:rgba(120,70,45,.26); --accent:#9a2b56; --accent-ink:#fff;
+  --glass:rgba(255,248,238,.95); --glass-border:rgba(120,70,45,.24); --scene:url("scenes/boba-light.png"); --c1:url("scenes/boba-cups-1-light.svg"); --c2:url("scenes/boba-cups-2-light.svg"); --edge2:#7a4a3a;
+}
+:root[data-world="boba"][data-dark]{
+  --bg:#2b1a18; --panel:#38241f; --panel-2:#472f28; --ink:#fff5ea; --sub:#ecd8c8; --line:rgba(255,215,185,.24); --accent:#ffc0cf; --accent-ink:#40101f;
+  --glass:rgba(43,27,24,.96); --glass-border:rgba(255,215,185,.2); --scene:url("scenes/boba-dark.png"); --c1:url("scenes/boba-cups-1-dark.svg"); --c2:url("scenes/boba-cups-2-dark.svg"); --edge2:#120a09;
+}
+/* Two sets of cups that hop in turn, one pixel step at a time */
+:root[data-world="boba"]:not(:has(.printing-paper))::after,[data-world="boba"] body:not(.printing-paper)::after{content:"";position:fixed;inset:-20px 0;z-index:-1;pointer-events:none;will-change:transform;background:var(--c1) 50% 0/720px 580px;animation:boba-hop 1.6s steps(1) infinite;}
+[data-world="boba"] body:not(.printing-paper)::after{background-image:var(--c2);animation-delay:-.8s;}
+@keyframes boba-hop{0%,100%{transform:none;}50%{transform:translateY(-5px);}60%{transform:translateY(-10px);}80%{transform:translateY(-5px);}90%{transform:none;}}
+:root[data-world="boba"]:has(body.practising)::after,[data-world="boba"] body.practising::after{animation-play-state:paused;opacity:.45;}
+@media (max-width:999px){ :root[data-world="boba"]::after,[data-world="boba"] body::after{background-size:504px 406px;} }

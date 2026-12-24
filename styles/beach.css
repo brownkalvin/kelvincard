@@ -1,0 +1,16 @@
+/* "Boracay Beach" shop style: colours, the beach picture, the lapping waves and a passing sailboat. The rest is in scenic.css, which loads first. */
+:root[data-world="beach"]{
+  --bg:#c9eef3; --panel:#fffdf7; --panel-2:#eef8f6; --ink:#12323f; --sub:#2b4d59; --line:rgba(20,100,120,.24); --accent:#0a5a74; --accent-ink:#fff;
+  --glass:rgba(255,253,247,.96); --glass-border:rgba(20,100,120,.2); --scene:url("scenes/beach-light.png"); --foam:url("scenes/beach-foam-light.png"); --boat:url("scenes/beach-boat-light.png");
+}
+:root[data-world="beach"][data-dark]{
+  --bg:#33244f; --panel:#2b1f42; --panel-2:#3b2b55; --ink:#fff5ec; --sub:#ecdae0; --line:rgba(255,205,180,.24); --accent:#ffc48f; --accent-ink:#3a1606;
+  --glass:rgba(38,27,60,.96); --glass-border:rgba(255,205,180,.2); --scene:url("scenes/beach-dark.png"); --foam:url("scenes/beach-foam-dark.png"); --boat:url("scenes/beach-boat-dark.png");
+}
+/* The foam is drawn on a picture the same size as the beach, so it always follows the shoreline */
+[data-world="beach"] body:not(.printing-paper)::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;will-change:transform;background:var(--foam) 50% 100%/cover no-repeat;animation:beach-lap 7s ease-in-out infinite alternate;}
+@keyframes beach-lap{from{transform:translateY(calc(-4*var(--px)));opacity:.6;}to{transform:translateY(calc(3*var(--px)));}}
+:root[data-world="beach"]:not(:has(.printing-paper))::after{content:"";position:fixed;left:0;bottom:calc(74*var(--px));width:calc(24*var(--px));height:calc(15*var(--px));z-index:-1;pointer-events:none;will-change:transform;background:var(--boat) 0 0/100% 100%;animation:beach-sail 90s linear infinite;}
+@keyframes beach-sail{from{transform:translateX(calc(100vw + 2*var(--px)));}to{transform:translateX(calc(-26*var(--px)));}}
+:root[data-world="beach"]:has(body.practising)::after,[data-world="beach"] body.practising::after{animation-play-state:paused;}
+@media (prefers-reduced-motion:reduce){ :root[data-world="beach"]::after{left:calc(50vw + 98*var(--px)) !important;} }
