@@ -1,0 +1,20 @@
+/* The pixel art look shared by every shop style. Loaded first, before the style's own files (see applyShopTheme).
+   A style's picture is 320 by 200 pixels (--scene). It covers the screen and sits on the bottom edge, and --px is the size of one of its pixels,
+   so anything that moves can be placed and sized in picture pixels and always lines up. */
+:root[data-world]{ --px:max(.5vh,.3125vw); --font:"Jersey 10","Lexend",sans-serif; --read:"Lexend",-apple-system,"Segoe UI",sans-serif; }
+[data-world] body:not(.printing-paper)::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--scene) 50% 100%/cover no-repeat;image-rendering:pixelated;}
+:root[data-world]::after,[data-world] body::after{image-rendering:pixelated;}
+/* Questions, answers and long text stay in the easy-to-read font */
+[data-world] :is(p,small,.sub,.ans-help,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.ans-input,textarea):not(.paper-doc *){font-family:var(--read);}
+[data-world] body :not(.paper-doc,.paper-doc *,.ink-layer *){border-radius:0 !important;}
+[data-world] summary::after{font-family:var(--read);}
+/* The pixel font is small for its size, so everything is scaled to match the normal one */
+[data-world]{font-size-adjust:.56;font-synthesis-weight:none;} [data-world] :is(body.printing-paper,.paper-doc,mjx-container){font-size-adjust:none;font-synthesis-weight:auto;}
+[data-world] .avatar:not(.px,.initial){box-shadow:none;}
+/* Text that sits on the picture gets an outline in the panel colour, as in old games. Inside a panel the outline can't be seen. */
+[data-world] :is(h1,h2,h3,.sub,.shelf-name,.acct-bar,.toprow,.page-tools,.qmeta,.site-footer,.sponsor-note,.link-btn):not(:where(.toast *,.paper-doc *,.cover *,.hero *,.pane-head *,.book header *,.deck-tile *)){
+  text-shadow:1px 0 var(--panel),-1px 0 var(--panel),0 1px var(--panel),0 -1px var(--panel),1px 1px var(--panel),-1px 1px var(--panel),1px -1px var(--panel),-1px -1px var(--panel),2px 0 var(--panel),-2px 0 var(--panel),0 2px var(--panel),0 -2px var(--panel),0 0 5px var(--panel);}
+:where([data-world]) :where(button:not(.link-btn),.pill){text-shadow:none;}
+[data-world] .qmeta .pill{background:var(--panel);}
+@media (prefers-reduced-motion:reduce){ :root[data-world]::after,[data-world] body::after{animation:none !important;} }
+@media print{ :root[data-world]::after,[data-world] body::before,[data-world] body::after{display:none !important;} }

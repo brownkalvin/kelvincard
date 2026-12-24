@@ -1,13 +1,12 @@
-/* Shared by the picture styles ("Balloon Meadow" and "Summit Sunset"). Each world's own file sets the colours and what moves.
-   Loaded only while one of them is switched on (see applyShopTheme). Text sits straight on the picture, so every colour in a
+/* Shared by the picture styles (every theme in index.html with base:"scenic"). Each world's own file sets the colours and what moves.
+   The pixel look itself is in pixel.css, which loads first. Text sits straight on the picture, so every colour in a
    light scene is pale enough for dark text, and every colour in a dark scene is deep enough for light text. */
-:root[data-style="scenic"]{ --good:#1d6b2a; --warn:#8a4b00; --bad:#b3261e; --soft:color-mix(in srgb,var(--accent) 13%,var(--panel)); --shadow-sm:0 2px 14px rgba(40,25,60,.12); }
-:root[data-style="scenic"][data-dark]{ --good:#6fdc8c; --warn:#ffc266; --bad:#ff9a90; --shadow-sm:0 2px 16px rgba(0,0,0,.35); }
-[data-style="scenic"] body:not(.printing-paper)::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--scene) 50% 100%/cover no-repeat;}
-[data-style="scenic"] :is(.card,.jump,.heat,.shop-card,.book,.topic-pane,.road-week,.folder,.coin-pill):not(.paper-doc *){box-shadow:var(--shadow-sm);}
-/* A soft halo in the panel colour keeps loose text clear of whatever is behind it, and disappears inside panels */
-[data-style="scenic"] :is(h1,h2,h3,.sub,.shelf-name,.acct-bar,.toprow,.qmeta,.site-footer):not(.paper-doc *,.cover *,.hero *,.pane-head *,.book header *){text-shadow:0 0 2px var(--panel),0 0 4px var(--panel),0 0 9px var(--panel);}
-[data-style="scenic"] :is(button,.pill):not(.link-btn){text-shadow:none;}
+:root[data-style="scenic"]{ --good:#1d6b2a; --warn:#8a4b00; --bad:#b3261e; --soft:color-mix(in srgb,var(--accent) 13%,var(--panel)); --shadow-sm:none; --edge2:color-mix(in srgb,var(--accent) 60%,var(--ink)); }
+:root[data-style="scenic"][data-dark]{ --good:#6fdc8c; --warn:#ffc266; --bad:#ff9a90; --shadow-sm:none; --edge2:color-mix(in srgb,var(--bg) 45%,#000); }
+/* Chunky pixel edges on the panels and buttons */
+[data-style="scenic"] :is(.card,.jump,.heat,.shop-card,.book,.topic-pane,.road-week,.folder,.hero):not(.paper-doc *){border:3px solid var(--edge2);box-shadow:0 5px 0 var(--edge2);}
+[data-style="scenic"] .btn-primary:not(.paper-doc *){box-shadow:0 4px 0 color-mix(in srgb,var(--accent) 62%,#000);}
+[data-style="scenic"] .btn-primary:not(.paper-doc *):active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--accent) 62%,#000);}
 /* Controls that are see-through in the plain look get a solid backing here */
 [data-style="scenic"] :is(.btn-ghost,.browse-btn,.coin-pill,.nav-link,.pill):not(.paper-doc *,.cover *,.hero *){background:var(--soft);}
 [data-style="scenic"] :is(.btn-ghost,.browse-btn):not(.paper-doc *,.cover *,.hero *):hover:not(:disabled){background:color-mix(in srgb,var(--accent) 22%,var(--panel));}
@@ -15,7 +14,5 @@
 [data-style="scenic"] :is(input:not([type=checkbox],[type=color]),select,textarea):not(.paper-doc *){background-color:var(--panel-2);border-color:var(--line);}
 [data-style="scenic"] .shelf-name::after{background:var(--accent);opacity:.45;}
 /* Buttons and headers catch the light from above */
-[data-style="scenic"] .btn-primary:not(.paper-doc *){background-image:linear-gradient(rgba(255,255,255,.1),transparent 60%);}
-[data-style="scenic"] :is(.cover,.hero,.pane-head,.book header){background-image:linear-gradient(115deg,transparent 55%,rgba(0,0,0,.2));}
-@media (prefers-reduced-motion:reduce){ [data-style="scenic"]::after,[data-style="scenic"] body::after{animation:none !important;} }
-@media print{ [data-style="scenic"]::after,[data-style="scenic"] body::before,[data-style="scenic"] body::after{display:none !important;} }
+[data-style="scenic"] .btn-primary:not(.paper-doc *){background-image:linear-gradient(rgba(255,255,255,.22) 3px,transparent 0);}
+[data-style="scenic"] :is(.cover,.hero,.pane-head,.book header){background-image:linear-gradient(transparent calc(100% - 6px),rgba(0,0,0,.24) 0);}

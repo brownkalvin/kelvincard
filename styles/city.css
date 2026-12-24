@@ -1,0 +1,14 @@
+/* "Skyline City" shop style: colours, the city picture and the train. The rest is in scenic.css, which loads first. */
+:root[data-world="city"]{
+  --bg:#c6e2f7; --panel:#fcfdff; --panel-2:#edf2f9; --ink:#1b2440; --sub:#39456a; --line:rgba(50,70,120,.24); --accent:#8a2f45; --accent-ink:#fff;
+  --glass:rgba(250,252,255,.96); --glass-border:rgba(50,70,120,.2); --scene:url("scenes/city-light.png"); --train:url("scenes/city-train-light.svg");
+}
+:root[data-world="city"][data-dark]{
+  --bg:#141a42; --panel:#181d40; --panel-2:#242a54; --ink:#f7f6ff; --sub:#d2d4ee; --line:rgba(190,195,255,.24); --accent:#ffcf70; --accent-ink:#2c1b00;
+  --glass:rgba(18,22,50,.96); --glass-border:rgba(190,195,255,.2); --scene:url("scenes/city-dark.png"); --train:url("scenes/city-train-dark.svg");
+}
+/* The train runs along the raised railway, then the line is quiet for a while */
+[data-world="city"] body:not(.printing-paper)::after{content:"";position:fixed;left:0;bottom:calc(54*var(--px));width:calc(123*var(--px));height:calc(11*var(--px));z-index:-1;pointer-events:none;will-change:transform;background:var(--train) 0 0/100% 100%;animation:city-train 24s linear infinite;}
+@keyframes city-train{from{transform:translateX(calc(-125*var(--px)));}70%,100%{transform:translateX(100vw);}}
+[data-world="city"] body.practising::after{animation-play-state:paused;}
+@media (prefers-reduced-motion:reduce){ [data-world="city"] body::after{left:calc(50vw - 60*var(--px)) !important;} }
