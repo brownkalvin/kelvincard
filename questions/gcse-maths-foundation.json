@@ -850,6 +850,24 @@
           "subtopic": "Money calculations",
           "answer": "£19.50",
           "id": "gcse-f-2017jun-p1-q17a"
+        },
+        {
+          "id": "gcse-f-pp-paint",
+          "marks": 5,
+          "prompt": "A wall is 12.5 m long and 2.4 m high. Amir is going to give the wall two coats of paint. One litre of paint covers $12\\text{ m}^2$.\nPaint is sold in 1 litre tins for £8.20 and in 2.5 litre tins for £18.50.\nWork out the lowest cost of the paint that Amir needs. (5)",
+          "hints": [
+            "Work out the area of the wall, then double it for two coats.",
+            "Compare the cost using large tins with the cost using small tins."
+          ],
+          "solution": "Area $=12.5\\times2.4=30\\text{ m}^2$ [M1]\nTwo coats: $60\\text{ m}^2$ [M1]\n$60\\div12=5$ litres [A1]\nTwo large tins cost $2\\times18.50=£37$, and five small tins cost $5\\times8.20=£41$ [M1]\nThe lowest cost is £37 [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Money problems",
+          "calculator": true,
+          "answers": [
+            "37",
+            "£37"
+          ]
         }
       ]
     },
@@ -2046,6 +2064,21 @@
               "steps": "3 of the 5 parts are blue, so $\\dfrac35$ of the counters are blue\n$\\dfrac35 \\times 30 = 18$"
             }
           ]
+        },
+        {
+          "id": "gcse-f-pp-travel",
+          "marks": 4,
+          "prompt": "There are 240 students in a year group. 35% of them walk to school. The rest travel by bus or by car in the ratio $7:5$.\nWork out how many students travel by bus. (4)",
+          "hints": [
+            "Find how many students do not walk.",
+            "Share that number in the ratio $7:5$."
+          ],
+          "solution": "35% of 240 $=84$ [M1]\n$240-84=156$ [A1]\n$156\\div12=13$ [M1]\n$7\\times13=91$ students [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Ratio",
+          "calculator": true,
+          "answer": "91"
         }
       ]
     },
@@ -2344,6 +2377,36 @@
             {
               "title": "Scaling up to an hour for part (a)",
               "steps": "45 miles in 50 minutes is 9 miles in 10 minutes.\nThere are six lots of 10 minutes in an hour, so $9 \\times 6 = 54$ mph."
+            }
+          ]
+        },
+        {
+          "id": "gcse-f-pp-train",
+          "marks": 5,
+          "prompt": "A train leaves Leeds at 14:35 and arrives at its destination at 16:05. It travels 120 km.\n(a) Work out the average speed of the train in km/h. (3)\n(b) On the way back, the average speed is 60 km/h. How long does the journey back take? (2)",
+          "hints": [
+            "Write the journey time in hours.",
+            "Time = distance ÷ speed."
+          ],
+          "solution": "(a) The journey takes 1 hour 30 minutes, which is 1.5 hours [B1]\n$120\\div1.5$ [M1]\n$=80$ km/h [A1]\n(b) $120\\div60$ [M1]\n$=2$ hours [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Compound measures",
+          "calculator": true,
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "80",
+                "80 km/h"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "2",
+                "2 hours"
+              ]
             }
           ]
         }
@@ -2765,6 +2828,24 @@
             "alt": "A right-angled triangle with labelled sides."
           },
           "id": "gcse-f-2017nov-p1-q26c"
+        },
+        {
+          "id": "gcse-f-pp-triangle-x",
+          "marks": 4,
+          "prompt": "The angles of a triangle are $(x+10)^\\circ$, $2x^\\circ$ and $(3x-10)^\\circ$.\nWork out the size of the largest angle. (4)",
+          "hints": [
+            "The angles in a triangle add up to $180^\\circ$.",
+            "Remember to use your value of $x$ to work out the angles."
+          ],
+          "solution": "$x+10+2x+3x-10=180$ [M1]\n$6x=180$ [M1]\n$x=30$ [A1]\nThe angles are $40^\\circ$, $60^\\circ$ and $80^\\circ$, so the largest is $80^\\circ$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Angles and polygons",
+          "calculator": false,
+          "answers": [
+            "80",
+            "80°"
+          ]
         }
       ]
     },
@@ -3025,6 +3106,23 @@
             "Compare $9^2 + 12^2$ with $14^2$."
           ],
           "solution": "$9^2 + 12^2 = 81 + 144 = 225$ [M1]\n$14^2 = 196$ [M1]\n$225 \\neq 196$, so it is not right-angled (the longest side would have to be 15 cm) [A1]"
+        },
+        {
+          "id": "gcse-f-pp-shortcut",
+          "marks": 4,
+          "prompt": "A park is a rectangle 150 m long and 80 m wide. Lena walks from one corner to the opposite corner. She can walk along two sides of the park, or in a straight line across it.\nHow much shorter is the straight line? (4)",
+          "hints": [
+            "The straight line is the hypotenuse of a right-angled triangle."
+          ],
+          "solution": "$150^2+80^2=28\\,900$ [M1]\n$\\sqrt{28\\,900}=170$ m [A1]\nAlong two sides: $150+80=230$ m [M1]\n$230-170=60$ m shorter [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Pythagoras' theorem",
+          "calculator": true,
+          "answers": [
+            "60",
+            "60 m"
+          ]
         }
       ]
     },
@@ -3860,6 +3958,29 @@
             {
               "title": "Thinking about how much extra is needed",
               "steps": "All 9 plants must average 15 cm. The first 8 are each 0.5 cm short on average, which is $8 \\times 0.5 = 4$ cm in total.\nThe ninth plant must be 15 cm plus those 4 cm: 19 cm."
+            }
+          ]
+        },
+        {
+          "id": "gcse-f-pp-missing-mean",
+          "marks": 4,
+          "prompt": "The mean of five numbers is 12. Four of the numbers are 8, 10, 14 and 15.\n(a) Work out the fifth number. (2)\n(b) A sixth number is included. The mean of the six numbers is 13. Work out the sixth number. (2)",
+          "hints": [
+            "Total = mean × how many numbers there are."
+          ],
+          "solution": "(a) Total $=5\\times12=60$ [M1]\n$60-(8+10+14+15)=13$ [A1]\n(b) New total $=6\\times13=78$ [M1]\n$78-60=18$ [A1]",
+          "year": "",
+          "paper": "",
+          "subtopic": "Averages and range",
+          "calculator": false,
+          "parts": [
+            {
+              "label": "a",
+              "answer": "13"
+            },
+            {
+              "label": "b",
+              "answer": "18"
             }
           ]
         }
