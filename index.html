@@ -1955,11 +1955,12 @@ function studentRowsHtml(){
       <div class="qlist-topic">${u.answers} answer${u.answers===1?"":"s"} · ${u.last_active ? `last active ${fmtWhen(u.last_active)}` : "not started"}</div></div>
       <div class="qlist-actions"><button class="icon-btn accent" data-student="${esc(u.user_id)}">Open</button></div></div>`).join("") || `<div class="sub" style="margin:0;">No one matches that username.</div>`;
 }
+const STUDENTS_OPEN_KEY = "kelvincard_admin_students_open";      // "0" when the list is folded away on this device
 function studentsCardHtml(){
-  return `<div class="card"><h2 style="font-size:1rem;">Students</h2>
-    <div class="sub" style="margin:0 0 10px;">Open a student to see how they're doing and set them a deck or lesson.</div>
+  return `<details class="card about-card" id="studentsCard" ${localStorage.getItem(STUDENTS_OPEN_KEY)==="0" ? "" : "open"}><summary><h2 style="font-size:1rem;margin:0;">Students</h2><span class="about-arrow" aria-hidden="true">›</span></summary>
+    <div class="sub" style="margin:10px 0;">Open a student to see how they're doing and set them a deck or lesson.</div>
     <input id="studentSearch" type="search" placeholder="Search by username" aria-label="Search students by username" value="${esc(students.query)}">
-    <div id="studentRows" class="student-rows">${studentRowsHtml()}</div></div>`;
+    <div id="studentRows" class="student-rows">${studentRowsHtml()}</div></details>`;
 }
 async function openStudent(uid){
   students.view = null; students.loading = true; students.error = ""; state.screen = "adminUser"; render(); window.scrollTo(0,0);
@@ -2050,6 +2051,8 @@ function attachStudentHandlers(){
   if(state.screen==="admin"){
     const box = document.getElementById("studentSearch");
     if(box) box.oninput = ()=>{ students.query = box.value; clearTimeout(students.timer); students.timer = setTimeout(loadStudents, 250); };
+    const card = document.getElementById("studentsCard");
+    if(card) card.ontoggle = ()=>{ try{ localStorage.setItem(STUDENTS_OPEN_KEY, card.open ? "1" : "0"); }catch(e){} };
     const rows = document.getElementById("studentRows");
     if(rows) rows.onclick = e=>{ const b = e.target.closest("[data-student]"); if(b) openStudent(b.dataset.student); };
     if(!students.loaded && !students.asked){ students.asked = true; loadStudents(); }
