@@ -126,6 +126,31 @@
           "subtopic": "BIDMAS",
           "answer": "-7",
           "id": "gcse-f-2017nov-p1-q05a"
+        },
+        {
+          "id": "gcse-f-d26-01",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Work out\n(a) $18 - 2 \\times (3 + 4)$ (1)\n(b) $5^2 - 12 \\div 4$ (1)\n(c) $(20 - 2^3) \\div 6$ (1)",
+          "hints": [
+            "The order is brackets, powers, then multiply and divide, then add and subtract.",
+            "In (c), $2^3$ means $2 \\times 2 \\times 2$, and it is inside the brackets."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "4"
+            },
+            {
+              "label": "b",
+              "answer": "22"
+            },
+            {
+              "label": "c",
+              "answer": "2"
+            }
+          ],
+          "solution": "(a) $18 - 2 \\times 7 = 18 - 14 = 4$ [B1]\n(b) $25 - 3 = 22$ [B1]\n(c) $(20 - 8) \\div 6 = 12 \\div 6 = 2$ [B1]"
         }
       ]
     },
@@ -306,6 +331,50 @@
           ],
           "exact": true,
           "id": "gcse-f-2017jun-p1-q16a"
+        },
+        {
+          "id": "gcse-f-d26-02",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Work out the value of\n(a) $2^5$ (1)\n(b) $\\sqrt[3]{64} + \\sqrt{81}$ (1)\n(c) $3^7 \\div 3^5$ (1)",
+          "hints": [
+            "$2^5$ is not $2 \\times 5$. Multiply five 2s together.",
+            "For the cube root, which number multiplied by itself three times gives 64?",
+            "To divide powers of the same number, subtract the powers."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "32"
+            },
+            {
+              "label": "b",
+              "answer": "13"
+            },
+            {
+              "label": "c",
+              "answers": [
+                "9",
+                "3^2"
+              ]
+            }
+          ],
+          "solution": "(a) $2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$ [B1]\n(b) $4 + 9 = 13$ [B1]\n(c) $3^{7 - 5} = 3^2 = 9$ [B1]"
+        },
+        {
+          "id": "gcse-f-d26-03",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "The Sun is about $1.5 \\times 10^{11}$ metres from Earth. Light travels $3 \\times 10^8$ metres every second.\nWork out how many seconds light takes to travel from the Sun to Earth. Give your answer as an ordinary number. (3)",
+          "hints": [
+            "Time = distance ÷ speed.",
+            "Divide the number parts, then divide the powers of 10 by subtracting the powers."
+          ],
+          "answers": [
+            "500",
+            "500 seconds"
+          ],
+          "solution": "$(1.5 \\times 10^{11}) \\div (3 \\times 10^8)$ [M1]\n$= 0.5 \\times 10^3$ [M1]\n$= 500$ seconds [A1]"
         }
       ]
     },
@@ -599,6 +668,27 @@
             }
           ],
           "solution": "The smallest possible value is 7.38 itself [B1]\nAnything up to, but not including, 7.39 is cut to 7.38: $7.38 \\leq n < 7.39$ [B1]"
+        },
+        {
+          "id": "gcse-f-d26-04",
+          "marks": 2,
+          "calculator": false,
+          "prompt": "There were 23,000 people at a football match, correct to the nearest thousand.\n(a) Write down the smallest possible number of people at the match. (1)\n(b) Write down the largest possible number of people at the match. (1)",
+          "hints": [
+            "Half of 1000 is 500.",
+            "You can only have a whole number of people. What is the last whole number that rounds down to 23,000?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "22500"
+            },
+            {
+              "label": "b",
+              "answer": "23499"
+            }
+          ],
+          "solution": "(a) $23\\,000 - 500 = 22\\,500$ [B1]\n(b) 23,500 would round up to 24,000, so the largest is 23,499 [B1]"
         }
       ]
     },
@@ -1434,6 +1524,45 @@
           "subtopic": "Linear equations",
           "answer": "6",
           "id": "gcse-f-2017jun-p2-q24a"
+        },
+        {
+          "id": "gcse-f-d26-05",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A rectangle is $(2x + 3)$ cm long and $x$ cm wide. Its perimeter is 36 cm.\nWork out the area of the rectangle. (4)",
+          "hints": [
+            "Add up all four sides to write the perimeter in terms of $x$.",
+            "Once you know $x$, work out the length and the width."
+          ],
+          "answers": [
+            "65 cm²",
+            "65"
+          ],
+          "solution": "Perimeter: $2(2x + 3) + 2x = 6x + 6$ [M1]\n$6x + 6 = 36$, so $x = 5$ [M1]\nThe rectangle is $2 \\times 5 + 3 = 13$ cm by 5 cm [A1]\nArea $= 13 \\times 5 = 65$ cm² [A1]"
+        },
+        {
+          "id": "gcse-f-d26-06",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "(a) Solve $3x + 4 \\leq 19$. (2)\n(b) How many positive whole numbers satisfy $3x + 4 \\leq 19$? (1)",
+          "hints": [
+            "Solve it like an equation, but keep the inequality sign.",
+            "Zero is not a positive number. Does $\\leq$ include the end value?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "x≤5",
+                "5≥x"
+              ]
+            },
+            {
+              "label": "b",
+              "answer": "5"
+            }
+          ],
+          "solution": "(a) $3x \\leq 15$ [M1]\n$x \\leq 5$ [A1]\n(b) 1, 2, 3, 4 and 5, so there are 5 [B1]"
         }
       ]
     },
@@ -1615,6 +1744,45 @@
           "subtopic": "Linear sequences",
           "answer": "5n + 4",
           "id": "gcse-f-2017jun-p1-q10b"
+        },
+        {
+          "id": "gcse-f-d26-07",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Patterns are made from matchsticks. Pattern 1 is a square made from 4 matchsticks. Each new pattern adds one more square to the row, using 3 more matchsticks.\n(a) Write an expression for the number of matchsticks in Pattern $n$. (2)\n(b) Tom has 50 matchsticks. What is the number of the biggest pattern he can make? (2)",
+          "hints": [
+            "The numbers of matchsticks are 4, 7, 10, ... They go up in 3s, so the expression starts with $3n$.",
+            "For (b), find the biggest $n$ that needs 50 matchsticks or fewer."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "3n+1",
+                "1+3n"
+              ]
+            },
+            {
+              "label": "b",
+              "answer": "16"
+            }
+          ],
+          "solution": "(a) $3n$ [M1]\n$3n + 1$ [A1]\n(b) $3n + 1 = 50$ gives $3n = 49$, so $n = 16.3...$ [M1]\nThe biggest pattern is Pattern 16, which uses 49 matchsticks [A1]"
+        },
+        {
+          "id": "gcse-f-d26-08",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "In a Fibonacci-type sequence, each term is the sum of the two terms before it.\nThe first term is 4. The second term is $x$. The fifth term is 29.\nWork out the value of $x$. (3)",
+          "hints": [
+            "The third term is $4 + x$. Write the fourth and fifth terms in the same way.",
+            "Set your expression for the fifth term equal to 29."
+          ],
+          "answers": [
+            "7",
+            "x=7"
+          ],
+          "solution": "Third term $4 + x$, fourth term $4 + 2x$ [M1]\nFifth term: $(4 + x) + (4 + 2x) = 8 + 3x$ [M1]\n$8 + 3x = 29$, so $x = 7$ [A1]"
         }
       ]
     },
@@ -1894,6 +2062,21 @@
             }
           ],
           "solution": "(a) P gives $(5 + 3) \\times 2 = 16$ and Q gives $5 \\times 2 + 3 = 13$ [M1]\nDifference $= 3$ [A1]\n(b) Yes: P gives $2(x + 3) = 2x + 6$ and Q gives $2x + 3$, which is always 3 less [B1]"
+        },
+        {
+          "id": "gcse-f-d26-09",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "A number machine multiplies its input by 5 and then subtracts 12.\nFor one number, the output is the same as the input. Work out this number. (3)",
+          "hints": [
+            "Call the input $x$. What is the output in terms of $x$?",
+            "Set the output equal to $x$ and solve."
+          ],
+          "answers": [
+            "3",
+            "x=3"
+          ],
+          "solution": "The output is $5x - 12$ [M1]\n$5x - 12 = x$, so $4x = 12$ [M1]\n$x = 3$ [A1]"
         }
       ]
     },
@@ -1986,6 +2169,21 @@
             }
           ],
           "solution": "(a) $x(x + 3) = 10$, so $x^2 + 3x - 10 = 0$ [B1]\n(b) $(x + 5)(x - 2) = 0$ [M1]\n$x = 2$ ($x = -5$ is impossible for a length), so the width is 2 m [A1]"
+        },
+        {
+          "id": "gcse-f-d26-10",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "Solve $x^2 + 9x + 20 = 0$. (3)",
+          "hints": [
+            "Find two numbers that multiply to 20 and add to 9.",
+            "Each bracket can equal 0, so there are two solutions. Watch the signs."
+          ],
+          "roots": [
+            "-4",
+            "-5"
+          ],
+          "solution": "$(x + 4)(x + 5) = 0$ [M1 A1]\n$x = -4$ or $x = -5$ [A1]"
         }
       ]
     },
@@ -2947,6 +3145,36 @@
             }
           ],
           "solution": "(a) Curved part $= \\pi \\times 50 = 157.08$ m [M1]\n$157.08 + 2 \\times 80$ [M1]\n$= 317$ m [A1]\n(b) $5000 \\div 317.08 = 15.8$, so 16 laps [B1]"
+        },
+        {
+          "id": "gcse-f-d26-11",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "A lawn is a trapezium. Its parallel sides are 8 m and 14 m long, and they are 5 m apart.\nGrass seed is spread at 30 g for each square metre. The seed is sold in 500 g bags that cost £3.80 each.\nWork out the cost of the seed for the lawn. (5)",
+          "hints": [
+            "Area of a trapezium $= \\frac{1}{2}(a + b)h$.",
+            "You can only buy whole bags, so think about how to round."
+          ],
+          "answers": [
+            "£15.20",
+            "15.20"
+          ],
+          "solution": "Area $= \\dfrac{1}{2} \\times (8 + 14) \\times 5 = 55$ m² [M1 A1]\nSeed needed: $55 \\times 30 = 1650$ g [M1]\n$1650 \\div 500 = 3.3$, so 4 bags are needed [M1]\nCost $= 4 \\times 3.80 = £15.20$ [A1]"
+        },
+        {
+          "id": "gcse-f-d26-12",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "A circle fits exactly inside a square of side 10 cm, touching all four sides.\nWork out the area inside the square but outside the circle. Give your answer correct to 1 decimal place. (3)",
+          "hints": [
+            "The diameter of the circle is the same as the side of the square.",
+            "Area of a circle $= \\pi r^2$. Use the radius, not the diameter."
+          ],
+          "answers": [
+            "21.5 cm²",
+            "21.5"
+          ],
+          "solution": "Square: $10 \\times 10 = 100$ cm² [B1]\nCircle: $\\pi \\times 5^2 = 78.53...$ cm² [M1]\n$100 - 78.53... = 21.5$ cm² [A1]"
         }
       ]
     },
@@ -3026,6 +3254,49 @@
             "10.5"
           ],
           "solution": "Depth of water $= 40 - 5 = 35$ cm [B1]\nVolume $= 60 \\times 30 \\times 35 = 63\\,000$ cm³ [M1]\n$= 63$ litres [M1]\n$63 \\div 6 = 10.5$ minutes [A1]"
+        },
+        {
+          "id": "gcse-f-d26-13",
+          "marks": 5,
+          "calculator": false,
+          "prompt": "A triangular prism is 15 cm long. Its cross-section is a right-angled triangle with sides 6 cm, 8 cm and 10 cm.\n(a) Work out the volume of the prism. (2)\n(b) Work out the total surface area of the prism. (3)",
+          "hints": [
+            "Volume of a prism = area of cross-section × length.",
+            "The two shorter sides of the triangle are its base and height.",
+            "The prism has five faces: two triangles and three rectangles."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "360 cm³",
+                "360"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "408 cm²",
+                "408"
+              ]
+            }
+          ],
+          "solution": "(a) Cross-section: $\\dfrac{1}{2} \\times 6 \\times 8 = 24$ cm² [M1]\nVolume $= 24 \\times 15 = 360$ cm³ [A1]\n(b) Two triangles: $2 \\times 24 = 48$ cm² [M1]\nThree rectangles: $15 \\times 6 + 15 \\times 8 + 15 \\times 10 = 360$ cm² [M1]\nTotal $= 408$ cm² [A1]"
+        },
+        {
+          "id": "gcse-f-d26-14",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A jug holds 2 litres of juice. The juice is poured into glasses. Each glass is a cylinder with radius 3 cm and is filled to a height of 10 cm.\nHow many glasses can be filled completely? (4)",
+          "hints": [
+            "1 litre = 1000 cm³.",
+            "Volume of a cylinder $= \\pi r^2 h$."
+          ],
+          "answers": [
+            "7",
+            "7 glasses"
+          ],
+          "solution": "One glass: $\\pi \\times 3^2 \\times 10 = 282.7...$ cm³ [M1 A1]\n$2000 \\div 282.7... = 7.07...$ [M1]\n7 glasses can be filled [A1]"
         }
       ]
     },
@@ -3200,6 +3471,45 @@
             "Use the inverse tan button to get the angle."
           ],
           "solution": "$\\tan x = \\dfrac{0.6}{7.5}$ [M1]\n$x = 4.57...^\\circ$ [A1]\nThis is less than 5°, so yes, it meets the rules [B1]"
+        },
+        {
+          "id": "gcse-f-d26-15",
+          "marks": 3,
+          "calculator": true,
+          "prompt": "The shadow of a tree on level ground is 8.5 m long. The angle between the ground and the line from the end of the shadow to the top of the tree is 38°.\nWork out the height of the tree. Give your answer correct to 3 significant figures. (3)",
+          "hints": [
+            "Sketch a right-angled triangle. The tree is opposite the 38° angle.",
+            "You know the adjacent side and want the opposite side, so use tan."
+          ],
+          "answers": [
+            "6.64 m",
+            "6.64"
+          ],
+          "solution": "$\\tan 38° = \\dfrac{h}{8.5}$ [M1]\n$h = 8.5 \\times \\tan 38°$ [M1]\n$= 6.64$ m [A1]"
+        },
+        {
+          "id": "gcse-f-d26-16",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "(a) Write down the exact value of $\\cos 60°$. (1)\n(b) A right-angled triangle has a hypotenuse of 14 cm and an angle of 60°. Work out the length of the side next to the 60° angle (not the hypotenuse). (2)",
+          "hints": [
+            "$\\cos 60°$ is one of the exact values you need to learn.",
+            "cos = adjacent ÷ hypotenuse."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "1/2"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "7 cm",
+                "7"
+              ]
+            }
+          ],
+          "solution": "(a) $\\cos 60° = \\dfrac{1}{2}$ [B1]\n(b) Adjacent $= 14 \\times \\cos 60°$ [M1]\n$= 7$ cm [A1]"
         }
       ]
     },
@@ -3269,6 +3579,63 @@
             }
           ],
           "solution": "(a) $(4 - 5, 1 + 2) = (-1, 3)$ [B1]\n(b) $(1, -3)$ [B1]\n(c) $(12, 3)$ [B1]\nBase and height are both 3 times as long, so the area is $3 \\times 3 = 9$ times bigger [B1]"
+        },
+        {
+          "id": "gcse-f-d26-17",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "A triangle has vertices at $(1, 1)$, $(3, 1)$ and $(1, 2)$. It is enlarged by scale factor 3, with centre $(0, 0)$.\n(a) Write down the coordinates of the image of $(3, 1)$. (1)\n(b) How many times bigger is the area of the image than the area of the original triangle? (2)",
+          "hints": [
+            "When the centre is the origin, multiply both coordinates by the scale factor.",
+            "Work out both areas. The answer to (b) is not 3."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "(9, 3)",
+                "9, 3"
+              ],
+              "ordered": true
+            },
+            {
+              "label": "b",
+              "answers": [
+                "9",
+                "9 times"
+              ]
+            }
+          ],
+          "solution": "(a) $(9, 3)$ [B1]\n(b) Original area $= \\dfrac{1}{2} \\times 2 \\times 1 = 1$, and image area $= \\dfrac{1}{2} \\times 6 \\times 3 = 9$ [M1]\nThe area is 9 times as big [A1]"
+        },
+        {
+          "id": "gcse-f-d26-18",
+          "marks": 2,
+          "calculator": false,
+          "prompt": "The point $P$ is $(5, 2)$.\n(a) $P$ is reflected in the line $x = 3$. Write down the coordinates of the image. (1)\n(b) $P$ is reflected in the line $y = -1$. Write down the coordinates of the image. (1)",
+          "hints": [
+            "$x = 3$ is a vertical line. How far is $P$ from it?",
+            "The image is the same distance from the mirror line, on the other side."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "(1, 2)",
+                "1, 2"
+              ],
+              "ordered": true
+            },
+            {
+              "label": "b",
+              "answers": [
+                "(5, -4)",
+                "5, -4"
+              ],
+              "ordered": true
+            }
+          ],
+          "solution": "(a) $P$ is 2 to the right of $x = 3$, so the image is 2 to the left: $(1, 2)$ [B1]\n(b) $P$ is 3 above $y = -1$, so the image is 3 below: $(5, -4)$ [B1]"
         }
       ]
     },
@@ -3608,6 +3975,67 @@
             }
           ],
           "solution": "(a) HBI is a right-angled isosceles triangle, so the angle at H is 45° [M1]\nBearing 045° [A1]\n(b) $\\sqrt{12^2 + 12^2}$ [M1]\n$= 17.0$ km [A1]"
+        },
+        {
+          "id": "gcse-f-d26-19",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "The bearing of a lighthouse, $L$, from a harbour, $H$, is 065°. A boat, $B$, is due east of the harbour.\n(a) Work out the size of angle $LHB$. (1)\n(b) Work out the bearing of $H$ from $L$. (2)",
+          "hints": [
+            "Bearings are measured clockwise from north. East is 090°.",
+            "Going back the opposite way is a turn of 180°."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "25°",
+                "25"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "245°",
+                "245"
+              ]
+            }
+          ],
+          "solution": "(a) $90° - 65° = 25°$ [B1]\n(b) $65° + 180°$ [M1]\n$= 245°$ [A1]"
+        },
+        {
+          "id": "gcse-f-d26-20",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "Sam makes a scale drawing of a rectangular garden. The scale is 1 cm to 4 m. The garden is 26 m long and 18 m wide.\n(a) Work out the length and width of the garden on the drawing. (2)\n(b) On the drawing, a pond is a rectangle 1.5 cm by 2 cm. Work out the real area of the pond. (2)",
+          "hints": [
+            "Divide real lengths in metres by 4 to get lengths on the drawing in centimetres.",
+            "For (b), change both lengths to metres before you find the area."
+          ],
+          "parts": [
+            {
+              "label": "a, length",
+              "answers": [
+                "6.5 cm",
+                "6.5"
+              ]
+            },
+            {
+              "label": "a, width",
+              "answers": [
+                "4.5 cm",
+                "4.5"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "48 m²",
+                "48"
+              ]
+            }
+          ],
+          "solution": "(a) Length: $26 \\div 4 = 6.5$ cm [B1]\nWidth: $18 \\div 4 = 4.5$ cm [B1]\n(b) The real pond is $1.5 \\times 4 = 6$ m by $2 \\times 4 = 8$ m [M1]\nArea $= 6 \\times 8 = 48$ m² [A1]"
         }
       ]
     },
@@ -3668,6 +4096,27 @@
           "subtopic": "Simple probability",
           "answer": "4/7",
           "id": "gcse-f-2017jun-p1-q22a"
+        },
+        {
+          "id": "gcse-f-d26-21",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "A spinner can land on red, blue, green or yellow.\nThe probability of red is 0.35 and the probability of blue is 0.2. The probability of green is twice the probability of yellow.\n(a) Work out the probability of green. (3)\n(b) The spinner is spun 80 times. Work out an estimate for the number of times it lands on green. (2)",
+          "hints": [
+            "All four probabilities add up to 1.",
+            "Share what is left in the ratio 2 : 1."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.3"
+            },
+            {
+              "label": "b",
+              "answer": "24"
+            }
+          ],
+          "solution": "(a) Green and yellow together: $1 - 0.35 - 0.2 = 0.45$ [M1]\nYellow: $0.45 \\div 3 = 0.15$ [M1]\nGreen: $2 \\times 0.15 = 0.3$ [A1]\n(b) $80 \\times 0.3$ [M1]\n$= 24$ [A1]"
         }
       ]
     },
@@ -3828,6 +4277,27 @@
             }
           ],
           "solution": "(a) First mint $\\dfrac{3}{10}$, then 2 mints are left out of 9: $\\dfrac{3}{10} \\times \\dfrac{2}{9}$ [M1]\n$= \\dfrac{6}{90} = \\dfrac{1}{15}$ [A1]\n(b) The caramel goes back, so there are still 7 out of 10: $\\dfrac{7}{10} \\times \\dfrac{7}{10}$ [M1]\n$= \\dfrac{49}{100}$ [A1]"
+        },
+        {
+          "id": "gcse-f-d26-22",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "The probability that Leo scores a penalty is 0.7. He takes two penalties, and the results are independent.\n(a) Work out the probability that he scores both. (2)\n(b) Work out the probability that he scores at least one. (2)",
+          "hints": [
+            "Multiply along the branches of a tree diagram.",
+            "\"At least one\" is everything except missing both."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.49"
+            },
+            {
+              "label": "b",
+              "answer": "0.91"
+            }
+          ],
+          "solution": "(a) $0.7 \\times 0.7$ [M1]\n$= 0.49$ [A1]\n(b) Misses both: $0.3 \\times 0.3 = 0.09$ [M1]\nAt least one: $1 - 0.09 = 0.91$ [A1]"
         }
       ]
     },
@@ -3893,6 +4363,27 @@
             }
           ],
           "solution": "(a) $30 - 6 = 24$ students do at least one [M1]\n$17 + 12 - 24 = 5$ [A1]\n(b) $17 - 5 = 12$ play a sport only [M1]\n$\\dfrac{12}{30} = \\dfrac{2}{5}$ [A1]"
+        },
+        {
+          "id": "gcse-f-d26-23",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "ℰ = {whole numbers from 1 to 12}\nA = {multiples of 3}\nB = {even numbers}\n(a) List the numbers in $A \\cap B$. (2)\n(b) A number is chosen at random from ℰ. Work out the probability that it is in $A \\cup B$. (2)",
+          "hints": [
+            "$A \\cap B$ means in both sets. $A \\cup B$ means in A, or in B, or in both.",
+            "List the numbers in $A \\cup B$, but don't count any number twice."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "6, 12"
+            },
+            {
+              "label": "b",
+              "answer": "2/3"
+            }
+          ],
+          "solution": "(a) $A = \\{3, 6, 9, 12\\}$ and $B = \\{2, 4, 6, 8, 10, 12\\}$ [M1]\n$A \\cap B = \\{6, 12\\}$ [A1]\n(b) $A \\cup B = \\{2, 3, 4, 6, 8, 9, 10, 12\\}$ has 8 numbers [M1]\nProbability $= \\dfrac{8}{12} = \\dfrac{2}{3}$ [A1]"
         }
       ]
     },

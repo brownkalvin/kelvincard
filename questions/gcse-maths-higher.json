@@ -64,6 +64,21 @@
           ],
           "answer": "1/2",
           "solution": "$\\dfrac{9}{4} - \\dfrac{5}{3} = \\dfrac{27 - 20}{12} = \\dfrac{7}{12}$ [M1 A1]\n$\\dfrac{7}{12} \\times \\dfrac{6}{7} = \\dfrac{1}{2}$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-01",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Kofi spends $\\dfrac{3}{8}$ of his monthly pay on rent. He spends 40% of what is left on food. He then has £720 left.\nWork out Kofi's monthly pay. (4)",
+          "hints": [
+            "What fraction of his pay is left after rent?",
+            "If 40% of that goes on food, 60% of it is left. Find 60% of your fraction."
+          ],
+          "answers": [
+            "£1920",
+            "1920"
+          ],
+          "solution": "After rent: $1 - \\dfrac{3}{8} = \\dfrac{5}{8}$ is left [B1]\nAfter food: $\\dfrac{60}{100} \\times \\dfrac{5}{8} = \\dfrac{3}{8}$ is left [M1]\n$\\dfrac{3}{8}$ of his pay is £720, so $\\dfrac{1}{8}$ is £240 [M1]\nPay $= 8 \\times 240 = £1920$ [A1]"
         }
       ]
     },
@@ -393,6 +408,31 @@
           "calculator": false,
           "subtopic": "Factors, multiples and primes",
           "answer": "12, 30"
+        },
+        {
+          "id": "gcse-h-d26-02",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$504 = 2^a \\times 3^b \\times 7$\n(a) Find the values of $a$ and $b$. (2)\n(b) Find the smallest positive integer $n$ for which $504n$ is a cube number. (2)",
+          "hints": [
+            "Keep dividing 504 by 2 until you can't, then divide by 3.",
+            "In a cube number, every power in the prime factor form is a multiple of 3."
+          ],
+          "parts": [
+            {
+              "label": "a, value of a",
+              "answer": "3"
+            },
+            {
+              "label": "a, value of b",
+              "answer": "2"
+            },
+            {
+              "label": "b",
+              "answer": "147"
+            }
+          ],
+          "solution": "(a) $504 = 8 \\times 63 = 2^3 \\times 63$, so $a = 3$ [B1]\n$63 = 3^2 \\times 7$, so $b = 2$ [B1]\n(b) The powers of 3 and 7 must go up to 3, so $n = 3 \\times 7^2$ [M1]\n$n = 147$ [A1]"
         }
       ]
     },
@@ -459,6 +499,29 @@
             }
           ],
           "solution": "(a) $40 = 2^3 \\times 5$ has only 2s and 5s as prime factors, so $\\dfrac{7}{40}$ can be written over a power of 10 and terminates [B1]\n$30 = 2 \\times 3 \\times 5$ has a factor of 3, which doesn't cancel with 7, so $\\dfrac{7}{30}$ recurs [B1]\n(b) $\\dfrac{7}{40} = \\dfrac{175}{1000} = 0.175$ [B1]"
+        },
+        {
+          "id": "gcse-h-d26-03",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "(a) Write $0.\\dot{2}\\dot{7}$ as a fraction in its simplest form. (2)\n(b) Hence work out $0.\\dot{2}\\dot{7} \\times 2\\dfrac{1}{5}$. Give your answer as a fraction in its simplest form. (2)",
+          "hints": [
+            "Let $x = 0.272727...$ and work out $100x - x$.",
+            "Change $2\\frac{1}{5}$ to an improper fraction before multiplying."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "3/11",
+              "exact": true
+            },
+            {
+              "label": "b",
+              "answer": "3/5",
+              "exact": true
+            }
+          ],
+          "solution": "(a) $100x = 27.2727...$, so $99x = 27$ [M1]\n$x = \\dfrac{27}{99} = \\dfrac{3}{11}$ [A1]\n(b) $\\dfrac{3}{11} \\times \\dfrac{11}{5}$ [M1]\n$= \\dfrac{3}{5}$ [A1]"
         }
       ]
     },
@@ -606,6 +669,21 @@
             }
           ],
           "solution": "(a) 37 is divided by 10 and 124 by 1000, so divide by 10 000: 0.4588 [B1]\n(b) $458.8 \\div 0.37 = 45\\,880 \\div 37$ [M1]\n$= 1240$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-04",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Petrol costs £1.46 per litre. Hana buys 38.5 litres and pays with three £20 notes.\nWork out how much change she should get. (4)",
+          "hints": [
+            "Work out $146 \\times 385$ first, then put the decimal point back.",
+            "Use an estimate to check where the decimal point goes: $1.5 \\times 40 = 60$."
+          ],
+          "answers": [
+            "£3.79",
+            "3.79"
+          ],
+          "solution": "$146 \\times 385 = 56\\,210$ [M1 A1]\nSo the cost is $1.46 \\times 38.5 = £56.21$ [A1]\nChange $= 60 - 56.21 = £3.79$ [A1]"
         }
       ]
     },
@@ -739,6 +817,18 @@
           "calculator": true,
           "subtopic": "Counting (product rule)",
           "answer": "56"
+        },
+        {
+          "id": "gcse-h-d26-05",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "Work out how many 3-digit even numbers are greater than 500 and have three different digits. (4)",
+          "hints": [
+            "The first digit is 5, 6, 7, 8 or 9. The last digit is 0, 2, 4, 6 or 8.",
+            "If the first digit is even, it uses up one of the choices for the last digit. Do the two cases separately."
+          ],
+          "answer": "184",
+          "solution": "First digit odd (5, 7, 9): 3 choices, then 5 even last digits, then 8 middle digits: $3 \\times 5 \\times 8 = 120$ [M1 A1]\nFirst digit even (6, 8): 2 choices, then 4 even last digits, then 8 middle digits: $2 \\times 4 \\times 8 = 64$ [M1]\nTotal $= 120 + 64 = 184$ [A1]"
         }
       ]
     },
@@ -811,6 +901,34 @@
             }
           ],
           "solution": "(a) $3(4x^2 - 9y^2)$ [M1]\n$= 3(2x - 3y)(2x + 3y)$ [A1]\n(b) $2 \\times 10.5 - 3 \\times 7 = 21 - 21 = 0$, so the answer is 0 [B1]"
+        },
+        {
+          "id": "gcse-h-d26-06",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$(x + a)(x + 3)(x - 2) = x^3 + bx^2 + cx - 30$ for all values of $x$, where $a$, $b$ and $c$ are integers.\nWork out the values of $a$, $b$ and $c$. (4)",
+          "hints": [
+            "Only the three number terms multiply to give $-30$. Use this to find $a$ first.",
+            "Then expand $(x + 3)(x - 2)$ and multiply the result by $(x + a)$."
+          ],
+          "parts": [
+            {
+              "prefix": "a =",
+              "label": "a",
+              "answer": "5"
+            },
+            {
+              "prefix": "b =",
+              "label": "b",
+              "answer": "6"
+            },
+            {
+              "prefix": "c =",
+              "label": "c",
+              "answer": "-1"
+            }
+          ],
+          "solution": "$a \\times 3 \\times (-2) = -30$, so $a = 5$ [B1]\n$(x + 3)(x - 2) = x^2 + x - 6$ [M1]\n$(x + 5)(x^2 + x - 6) = x^3 + 6x^2 - x - 30$ [M1]\n$b = 6$, $c = -1$ [A1]"
         }
       ]
     },
@@ -876,6 +994,26 @@
           "solution": "$(3x+15)+(2x-5)+(x+20)=6x+30=180$ [M1]\n$x=25$ [A1]\n$3\\times25+15$ [M1]\n$=90°$, so the triangle is right-angled [A1]",
           "calculator": true,
           "subtopic": "Linear equations and inequalities"
+        },
+        {
+          "id": "gcse-h-d26-07",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A square has sides of length $(x + 2)$ cm. An equilateral triangle has sides of length $(2x + 1)$ cm, where $x > 0$.\nThe perimeter of the square is greater than the perimeter of the triangle.\n(a) Show that $x < 2.5$. (3)\n(b) $x$ is an integer. Work out the greatest possible perimeter of the square. (1)",
+          "hints": [
+            "Write each perimeter in terms of $x$, then join them with $>$.",
+            "For (b), use the largest whole number less than 2.5."
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "16 cm",
+                "16"
+              ]
+            }
+          ],
+          "solution": "(a) $4(x + 2) > 3(2x + 1)$ [M1]\n$4x + 8 > 6x + 3$ [M1]\n$5 > 2x$, so $x < 2.5$ [A1]\n(b) $x = 2$ gives a perimeter of $4 \\times 4 = 16$ cm [B1]"
         }
       ]
     },
@@ -987,6 +1125,39 @@
               "steps": "$x^2 + y^2 = 25$ is a circle with centre $(0, 0)$ and radius 5, and $y = x + 1$ is a straight line with gradient 1\nA line can cross a circle twice, so expect two pairs of answers\n$(3, 4)$ is on both, because $9 + 16 = 25$ and $4 = 3 + 1$\n$(-4, -3)$ is on both, because $16 + 9 = 25$ and $-3 = -4 + 1$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-d26-08",
+          "marks": 6,
+          "calculator": false,
+          "prompt": "The line $y = 2x - 1$ meets the curve $y = x^2 - 3x + 3$ at the points $A$ and $B$. The $x$-coordinate of $A$ is less than the $x$-coordinate of $B$.\n(a) Use algebra to find the coordinates of $A$ and $B$. (4)\n(b) The length of $AB$ is $k\\sqrt{5}$. Find the value of $k$. (2)",
+          "hints": [
+            "Both expressions equal $y$, so set them equal to each other.",
+            "For (b), use Pythagoras with the differences in $x$ and in $y$."
+          ],
+          "parts": [
+            {
+              "label": "a, point A",
+              "answers": [
+                "(1, 1)",
+                "1, 1"
+              ],
+              "ordered": true
+            },
+            {
+              "label": "a, point B",
+              "answers": [
+                "(4, 7)",
+                "4, 7"
+              ],
+              "ordered": true
+            },
+            {
+              "label": "b, value of k",
+              "answer": "3"
+            }
+          ],
+          "solution": "(a) $x^2 - 3x + 3 = 2x - 1$, so $x^2 - 5x + 4 = 0$ [M1]\n$(x - 1)(x - 4) = 0$, so $x = 1$ or $x = 4$ [M1 A1]\n$A$ is $(1, 1)$ and $B$ is $(4, 7)$ [A1]\n(b) $AB = \\sqrt{3^2 + 6^2} = \\sqrt{45}$ [M1]\n$= 3\\sqrt{5}$, so $k = 3$ [A1]"
         }
       ]
     },
@@ -1060,6 +1231,26 @@
             }
           ],
           "solution": "(a) $(x - 5)^2 = x^2 - 10x + 25$ [M1]\n$(x - 5)^2 - 7$ [A1]\n(b) $(x - 5)^2 = 7$ [M1]\n$x = 5 + \\sqrt{7}$ or $x = 5 - \\sqrt{7}$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-09",
+          "marks": 6,
+          "calculator": false,
+          "prompt": "The sides of a right-angled triangle are $x$ cm, $(x + 7)$ cm and $(x + 8)$ cm.\n(a) Show that $x^2 - 2x - 15 = 0$. (3)\n(b) Work out the area of the triangle. (3)",
+          "hints": [
+            "The longest side is the hypotenuse. Use Pythagoras' theorem.",
+            "Factorise to find $x$. A length can't be negative."
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "30 cm²",
+                "30"
+              ]
+            }
+          ],
+          "solution": "(a) $x^2 + (x + 7)^2 = (x + 8)^2$ [M1]\n$x^2 + x^2 + 14x + 49 = x^2 + 16x + 64$ [M1]\n$x^2 - 2x - 15 = 0$ [A1]\n(b) $(x - 5)(x + 3) = 0$ [M1]\n$x = 5$, since $x > 0$ [A1]\nThe shorter sides are 5 cm and 12 cm: area $= \\dfrac{1}{2} \\times 5 \\times 12 = 30$ cm² [A1]"
         }
       ]
     },
@@ -1351,6 +1542,24 @@
             }
           ],
           "solution": "(a) Gradient $= \\dfrac{-1 - 7}{6 - 2} = -2$ [M1]\n$y = -2x + 11$ [A1]\n(b) Midpoint $(4, 3)$, gradient $\\frac{1}{2}$ [M1]\n$y = \\frac{1}{2}x + 1$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-10",
+          "marks": 7,
+          "calculator": false,
+          "prompt": "$A$ is the point $(2, 1)$ and $B$ is the point $(6, 9)$.\n(a) Show that the perpendicular bisector of $AB$ has equation $x + 2y = 14$. (4)\n(b) The perpendicular bisector crosses the $x$-axis at $C$. Work out the area of triangle $ABC$. (3)",
+          "hints": [
+            "The perpendicular bisector goes through the midpoint of $AB$.",
+            "Perpendicular gradients multiply to $-1$.",
+            "For (b), use $AB$ as the base. The height is the distance from the midpoint of $AB$ to $C$."
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answer": "50"
+            }
+          ],
+          "solution": "(a) Midpoint of $AB = (4, 5)$ [B1]\nGradient of $AB = \\dfrac{9 - 1}{6 - 2} = 2$, so the perpendicular gradient is $-\\dfrac{1}{2}$ [M1]\n$y - 5 = -\\dfrac{1}{2}(x - 4)$ [M1]\n$2y - 10 = -x + 4$, so $x + 2y = 14$ [A1]\n(b) $y = 0$ gives $C = (14, 0)$ [B1]\n$AB = \\sqrt{4^2 + 8^2} = \\sqrt{80}$ and the height is $\\sqrt{10^2 + 5^2} = \\sqrt{125}$ [M1]\nArea $= \\dfrac{1}{2} \\times \\sqrt{80 \\times 125} = \\dfrac{1}{2} \\times 100 = 50$ square units [A1]"
         }
       ]
     },
@@ -2020,6 +2229,29 @@
           ],
           "fraction": false,
           "solution": "Top: $(2x - 1)(x + 3)$ [M1]\nBottom: $(x - 3)(x + 3)$ [M1]\n$\\dfrac{2x - 1}{x - 3}$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-11",
+          "marks": 3,
+          "calculator": false,
+          "prompt": "$\\dfrac{3}{x + 2} - \\dfrac{2}{2x - 1} = \\dfrac{px + q}{(x + 2)(2x - 1)}$, where $p$ and $q$ are integers.\nWork out the values of $p$ and $q$. (3)",
+          "hints": [
+            "Use $(x + 2)(2x - 1)$ as the common denominator.",
+            "Take care with the signs when you subtract $2(x + 2)$."
+          ],
+          "parts": [
+            {
+              "prefix": "p =",
+              "label": "p",
+              "answer": "4"
+            },
+            {
+              "prefix": "q =",
+              "label": "q",
+              "answer": "-7"
+            }
+          ],
+          "solution": "The numerator is $3(2x - 1) - 2(x + 2)$ [M1]\n$= 6x - 3 - 2x - 4$ [M1]\n$= 4x - 7$, so $p = 4$ and $q = -7$ [A1]"
         }
       ]
     },
@@ -2090,6 +2322,26 @@
           ],
           "fraction": false,
           "solution": "$ax + 5 = b(x - 2)$ [M1]\n$ax + 5 = bx - 2b$ [M1]\n$5 + 2b = bx - ax = x(b - a)$ [M1]\n$x = \\dfrac{5 + 2b}{b - a}$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-12",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "The time, $T$ seconds, for one swing of a pendulum of length $L$ metres is given by $T = 2\\pi\\sqrt{\\dfrac{L}{g}}$\n(a) Make $L$ the subject of the formula. (3)\n(b) Work out the length of a pendulum with $T = 2$ when $g = 9.8$. Give your answer in metres, correct to 3 significant figures. (1)",
+          "hints": [
+            "Divide by $2\\pi$ first, so that the square root is on its own.",
+            "Square both sides to remove the square root. Square the whole of the other side."
+          ],
+          "parts": [
+            {
+              "label": "b",
+              "answers": [
+                "0.993 m",
+                "0.993"
+              ]
+            }
+          ],
+          "solution": "(a) $\\dfrac{T}{2\\pi} = \\sqrt{\\dfrac{L}{g}}$ [M1]\n$\\dfrac{T^2}{4\\pi^2} = \\dfrac{L}{g}$ [M1]\n$L = \\dfrac{gT^2}{4\\pi^2}$ [A1]\n(b) $L = \\dfrac{9.8 \\times 4}{4\\pi^2} = 0.993$ m [B1]"
         }
       ]
     },
@@ -2362,6 +2614,21 @@
               "steps": "$\\pounds 48.75$ is $65\\%$ of the normal price\n$5\\%$ is $48.75 \\div 13 = \\pounds 3.75$\n$100\\%$ is $20 \\times 3.75 = \\pounds 75$"
             }
           ]
+        },
+        {
+          "id": "gcse-h-d26-13",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "A van cost £15,000 when it was new. Its value fell by 20% in the first year. In each of the next two years its value fell by $r$%.\nAt the end of the three years the van was worth £9720.\nWork out the value of $r$. (4)",
+          "hints": [
+            "Find the value after the first year.",
+            "Falling by the same percentage twice means multiplying by the same number twice, so you will need a square root."
+          ],
+          "answers": [
+            "10",
+            "10%"
+          ],
+          "solution": "After 1 year: $15\\,000 \\times 0.8 = £12\\,000$ [M1]\n$12\\,000 \\times m^2 = 9720$, so $m^2 = 0.81$ [M1]\n$m = 0.9$ [A1]\nThe value falls by 10% each year, so $r = 10$ [A1]"
         }
       ]
     },
@@ -2429,6 +2696,21 @@
           "subtopic": "Speed",
           "answer": "45 km/h",
           "id": "gcse-h-2017jun-p1-q11a"
+        },
+        {
+          "id": "gcse-h-d26-14",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "An alloy is made by melting together 540 g of metal P and 108 g of metal Q.\nThe density of metal P is 9 g/cm³. The density of metal Q is 7.2 g/cm³.\nWork out the density of the alloy. Assume that no volume is lost. (4)",
+          "hints": [
+            "You can't just average the two densities. Find the total mass and the total volume.",
+            "Volume = mass ÷ density."
+          ],
+          "answers": [
+            "8.64",
+            "8.64 g/cm³"
+          ],
+          "solution": "Volume of P $= 540 \\div 9 = 60$ cm³ [M1]\nVolume of Q $= 108 \\div 7.2 = 15$ cm³ [A1]\nDensity $= \\dfrac{540 + 108}{60 + 15} = \\dfrac{648}{75}$ [M1]\n$= 8.64$ g/cm³ [A1]"
         }
       ]
     },
@@ -2625,6 +2907,21 @@
           "subtopic": "Angles in triangles",
           "answer": "60°",
           "id": "gcse-h-2017nov-p1-q18a"
+        },
+        {
+          "id": "gcse-h-d26-15",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$ABCDE$ is a regular pentagon. $ABFG$ is a square drawn inside the pentagon, on the side $AB$.\nWork out the size of angle $AEG$. (4)",
+          "hints": [
+            "Draw a sketch. $AE$ and $AG$ are both the same length as $AB$.",
+            "Work out angle $EAG$ using the interior angles of the pentagon and the square."
+          ],
+          "answers": [
+            "81°",
+            "81"
+          ],
+          "solution": "Interior angle of a regular pentagon $= 540° \\div 5 = 108°$ [M1]\nAngle $EAG = 108° - 90° = 18°$ [M1]\n$AE = AB = AG$, so triangle $AEG$ is isosceles [B1]\nAngle $AEG = (180° - 18°) \\div 2 = 81°$ [A1]"
         }
       ]
     },
@@ -2712,6 +3009,24 @@
             }
           ],
           "solution": "(a) The cylinder is $13 - 4 = 9$ cm tall [B1]\n$\\pi \\times 4^2 \\times 9 + \\frac{2}{3}\\pi \\times 4^3$ [M1]\n$= 586$ cm³ [A1]\n(b) $\\pi \\times 4^2 + 2\\pi \\times 4 \\times 9 + 2\\pi \\times 4^2$ [M1]\n$= 16\\pi + 72\\pi + 32\\pi = 120\\pi$ cm² [A1]"
+        },
+        {
+          "id": "gcse-h-d26-16",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A solid cone has base radius 5 cm and height 12 cm. The top is cut off, parallel to the base, halfway up the cone. This leaves a frustum.\nVolume of a cone $= \\dfrac{1}{3}\\pi r^2 h$\nThe volume of the frustum is $k\\pi$ cm³. Work out the value of $k$. (4)",
+          "hints": [
+            "The small cone that is removed is similar to the whole cone.",
+            "Its height and radius are both half the size."
+          ],
+          "parts": [
+            {
+              "prefix": "k =",
+              "label": "k",
+              "answer": "87.5"
+            }
+          ],
+          "solution": "Whole cone: $\\dfrac{1}{3}\\pi \\times 5^2 \\times 12 = 100\\pi$ [M1]\nThe cone removed has radius 2.5 cm and height 6 cm [B1]\nIts volume is $\\dfrac{1}{3}\\pi \\times 2.5^2 \\times 6 = 12.5\\pi$ [M1]\nFrustum: $100\\pi - 12.5\\pi = 87.5\\pi$, so $k = 87.5$ [A1]"
         }
       ]
     },
@@ -2781,6 +3096,33 @@
               "steps": "Gradient of $AB$ is $\\frac{4}{3}$ and gradient of $BC$ is $-\\frac{3}{4}$.\n$\\frac{4}{3} \\times -\\frac{3}{4} = -1$, so the lines are perpendicular."
             }
           ]
+        },
+        {
+          "id": "gcse-h-d26-17",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "The diagonals of a rhombus are 10 cm and 24 cm long.\n(a) Work out the perimeter of the rhombus. (3)\n(b) Work out the perpendicular distance between two opposite sides. Give your answer correct to 3 significant figures. (2)",
+          "hints": [
+            "The diagonals of a rhombus cross at right angles and cut each other in half.",
+            "Find the area from the diagonals. The area is also side × perpendicular height."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "52 cm",
+                "52"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "9.23 cm",
+                "9.23"
+              ]
+            }
+          ],
+          "solution": "(a) Half-diagonals are 5 cm and 12 cm, and they meet at right angles [M1]\nSide $= \\sqrt{5^2 + 12^2} = 13$ cm [M1]\nPerimeter $= 4 \\times 13 = 52$ cm [A1]\n(b) Area $= \\dfrac{1}{2} \\times 10 \\times 24 = 120$ cm² [M1]\nDistance $= 120 \\div 13 = 9.23$ cm [A1]"
         }
       ]
     },
@@ -2874,6 +3216,22 @@
             }
           ],
           "solution": "(a) $BC = 12\\sin 30^\\circ$ [M1]\n$= 6$ cm [A1]\n(b) $AB = 12\\cos 30^\\circ = 12 \\times \\dfrac{\\sqrt{3}}{2}$ [M1]\n$= 6\\sqrt{3}$ cm [A1]"
+        },
+        {
+          "id": "gcse-h-d26-18",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "$A$ and $B$ are two points on level ground, in a straight line with the foot of a vertical tower. $B$ is 40 m closer to the tower than $A$. The angle of elevation of the top of the tower is 35° from $A$ and 52° from $B$.\nWork out the height of the tower. Give your answer correct to 3 significant figures. (5)",
+          "hints": [
+            "Draw a sketch and call the distance from $B$ to the foot of the tower $d$.",
+            "Write the height in two ways, using $\\tan 35°$ and $\\tan 52°$, and set them equal."
+          ],
+          "answers": [
+            "61.8 m",
+            "61.8"
+          ],
+          "tolerance": 0.05,
+          "solution": "Let $d$ m be the distance from $B$ to the tower and $h$ m the height. Then $h = d\\tan 52°$ [M1]\n$h = (d + 40)\\tan 35°$ [M1]\n$d(\\tan 52° - \\tan 35°) = 40\\tan 35°$ [M1]\n$d = 48.3...$ [A1]\n$h = 48.3... \\times \\tan 52° = 61.8$ m [A1]"
         }
       ]
     },
@@ -3078,6 +3436,33 @@
             }
           ],
           "solution": "(a) $136 \\div 2 = 68^\\circ$ [M1]\nThe angle at the centre is twice the angle at the circumference [A1]\n(b) $180 - 68 = 112^\\circ$ [M1]\nOpposite angles of a cyclic quadrilateral add up to 180° [A1]"
+        },
+        {
+          "id": "gcse-h-d26-19",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "$A$, $B$ and $C$ are points on a circle, centre $O$. The tangents at $A$ and $B$ meet at $P$. Angle $APB = 48°$. $C$ is on the major arc $AB$.\n(a) Work out the size of angle $ACB$. (3)\n(b) Work out the size of angle $OAB$. (1)",
+          "hints": [
+            "A tangent meets the radius at 90°, so you know two angles in the quadrilateral $OAPB$.",
+            "The angle at the centre is twice the angle at the circumference."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "66°",
+                "66"
+              ]
+            },
+            {
+              "label": "b",
+              "answers": [
+                "24°",
+                "24"
+              ]
+            }
+          ],
+          "solution": "(a) Angles $OAP$ and $OBP$ are 90° (tangent and radius) [B1]\nAngle $AOB = 360° - 90° - 90° - 48° = 132°$ [M1]\nAngle $ACB = 132° \\div 2 = 66°$ (angle at the centre is twice the angle at the circumference) [A1]\n(b) $OA = OB$, so angle $OAB = (180° - 132°) \\div 2 = 24°$ [B1]"
         }
       ]
     },
@@ -3138,6 +3523,36 @@
             }
           ],
           "solution": "(a) From $(1, 0)$ to $(3, 1)$ is 2 right and 1 up, so go 4 left and 2 down from the centre [M1]\n$(-3, -2)$ [A1]\n(b) $5 \\times 2^2 = 20$ cm² [B1]"
+        },
+        {
+          "id": "gcse-h-d26-20",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "The point $P$ has coordinates $(4, 1)$.\n(a) $P$ is reflected in the line $y = x$ to give the point $Q$. Write down the coordinates of $Q$. (1)\n(b) $Q$ is rotated 90° clockwise about the origin to give the point $R$. Work out the coordinates of $R$. (1)\n(c) Describe fully the single transformation that has the same effect as these two transformations, one after the other, on any point. (2)",
+          "hints": [
+            "Reflecting in $y = x$ swaps the coordinates.",
+            "For a quarter turn clockwise about the origin, $(a, b)$ goes to $(b, -a)$.",
+            "For (c), compare $P$ with $R$. What happens to a general point $(x, y)$?"
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "(1, 4)",
+                "1, 4"
+              ],
+              "ordered": true
+            },
+            {
+              "label": "b",
+              "answers": [
+                "(4, -1)",
+                "4, -1"
+              ],
+              "ordered": true
+            }
+          ],
+          "solution": "(a) $Q$ is $(1, 4)$ [B1]\n(b) $R$ is $(4, -1)$ [B1]\n(c) $(x, y) \\to (y, x) \\to (x, -y)$ [M1]\nReflection in the $x$-axis [A1]"
         }
       ]
     },
@@ -3554,6 +3969,18 @@
               "answer": "45"
             }
           ]
+        },
+        {
+          "id": "gcse-h-d26-21",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "A bag contains only red counters and blue counters, in the ratio 3 : 5. Four more red counters are put in the bag. The probability of picking a red counter is now $\\dfrac{1}{2}$.\nHow many counters were in the bag at the start? (4)",
+          "hints": [
+            "Call the numbers of counters $3k$ and $5k$.",
+            "If the probability of red is a half, there are as many red counters as blue ones."
+          ],
+          "answer": "16",
+          "solution": "Let there be $3k$ red and $5k$ blue counters at the start [M1]\n$3k + 4 = 5k$ [M1]\n$k = 2$ [A1]\nAt the start there were $8 \\times 2 = 16$ counters [A1]"
         }
       ]
     },
@@ -3631,6 +4058,30 @@
             }
           ],
           "solution": "(a) $\\dfrac{5}{n} \\times \\dfrac{4}{n - 1} = \\dfrac{2}{9}$ [M1]\n$180 = 2n(n - 1)$ [M1]\n$n^2 - n = 90$, so $n^2 - n - 90 = 0$ [A1]\n(b) $(n - 10)(n + 9) = 0$, so $n = 10$ and there are 5 white counters [B1]"
+        },
+        {
+          "id": "gcse-h-d26-22",
+          "marks": 5,
+          "calculator": true,
+          "prompt": "The probability that it rains on a school day is 0.3. When it rains, the probability that Mia's bus is late is 0.4. When it doesn't rain, the probability that her bus is late is 0.1.\n(a) Work out the probability that Mia's bus is late on a school day chosen at random. (3)\n(b) There are 190 school days in a year. Work out an estimate for the number of days when her bus is late. (2)",
+          "hints": [
+            "Draw a tree diagram with rain and no rain first, then late and not late.",
+            "There are two ways for the bus to be late. Add their probabilities."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "0.19"
+            },
+            {
+              "label": "b",
+              "answers": [
+                "36",
+                "36.1"
+              ]
+            }
+          ],
+          "solution": "(a) Rain and late: $0.3 \\times 0.4 = 0.12$ [M1]\nNo rain and late: $0.7 \\times 0.1 = 0.07$ [M1]\n$0.12 + 0.07 = 0.19$ [A1]\n(b) $190 \\times 0.19$ [M1]\n$= 36.1$, so about 36 days [A1]"
         }
       ]
     },
@@ -3696,6 +4147,31 @@
             }
           ],
           "solution": "(a) $0.6 + 0.5 - 0.2$ [M1]\n$= 0.9$ [A1]\n(b) $0.5 - 0.2 = 0.3$ [B1]\n(c) $1 - 0.9 = 0.1$ [B1]"
+        },
+        {
+          "id": "gcse-h-d26-23",
+          "marks": 4,
+          "calculator": false,
+          "prompt": "100 people were asked whether they drink tea ($T$) and whether they drink coffee ($C$). 55 people drink tea, 48 people drink coffee and 20 people drink neither.\n(a) Work out how many people are in $T \\cap C$. (2)\n(b) One of the people who drink tea is chosen at random. Work out the probability that they also drink coffee. (1)\n(c) Work out $P(T' \\cap C)$. (1)",
+          "hints": [
+            "$100 - 20 = 80$ people drink at least one of them. Why is $55 + 48$ more than 80?",
+            "For (b), the choice is only from the tea drinkers."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "23"
+            },
+            {
+              "label": "b",
+              "answer": "23/55"
+            },
+            {
+              "label": "c",
+              "answer": "1/4"
+            }
+          ],
+          "solution": "(a) $100 - 20 = 80$ people drink at least one [M1]\n$55 + 48 - 80 = 23$ [A1]\n(b) $\\dfrac{23}{55}$ [B1]\n(c) $48 - 23 = 25$ people drink coffee but not tea, so $\\dfrac{25}{100} = \\dfrac{1}{4}$ [B1]"
         }
       ]
     },
@@ -3781,6 +4257,27 @@
             }
           ],
           "solution": "(a) $80 - 35 = 45$ had done at least one, and $45 - 30 = 15$ had only seen the film [M1]\n$15 + 18 = 33$ [A1]\n(b) 18 of these 33 had read the book [M1]\n$\\dfrac{18}{33} = \\dfrac{6}{11}$ [A1]"
+        },
+        {
+          "id": "gcse-h-d26-24",
+          "marks": 6,
+          "calculator": true,
+          "prompt": "A quiz club has 7 members from Year 10 and 5 members from Year 11. Two different members are chosen at random.\n(a) Work out the probability that they are from different year groups. (3)\n(b) At least one of the members chosen is from Year 11. Work out the probability that both of them are. (3)",
+          "hints": [
+            "The first member isn't put back, so the second fraction is out of 11.",
+            "For (b), the possible outcomes are now only the ones with at least one Year 11 member."
+          ],
+          "parts": [
+            {
+              "label": "a",
+              "answer": "35/66"
+            },
+            {
+              "label": "b",
+              "answer": "2/9"
+            }
+          ],
+          "solution": "(a) $\\dfrac{7}{12} \\times \\dfrac{5}{11} + \\dfrac{5}{12} \\times \\dfrac{7}{11}$ [M1 M1]\n$= \\dfrac{70}{132} = \\dfrac{35}{66}$ [A1]\n(b) Both from Year 11: $\\dfrac{5}{12} \\times \\dfrac{4}{11} = \\dfrac{20}{132}$ [M1]\nAt least one from Year 11: $\\dfrac{70}{132} + \\dfrac{20}{132} = \\dfrac{90}{132}$ [M1]\n$\\dfrac{20}{132} \\div \\dfrac{90}{132} = \\dfrac{20}{90} = \\dfrac{2}{9}$ [A1]"
         }
       ]
     },
@@ -3831,6 +4328,24 @@
             }
           ],
           "solution": "(a) $5 \\times 68 - 4 \\times 71 = 340 - 284$ [M1]\n$= 56$ [A1]\n(b) She needs $6 \\times 74 = 444$, so $444 - 340 = 104$ marks [M1]\nThe test is out of 100, so no [A1]"
+        },
+        {
+          "id": "gcse-h-d26-25",
+          "marks": 4,
+          "calculator": true,
+          "prompt": "The times, $t$ minutes, that some people waited at a clinic are grouped like this:\n$0 < t \\leq 10$: 6 people\n$10 < t \\leq 20$: $f$ people\n$20 < t \\leq 30$: 8 people\n$30 < t \\leq 40$: 4 people\nAn estimate for the mean waiting time is 19 minutes. Work out the value of $f$. (4)",
+          "hints": [
+            "Use the midpoint of each group: 5, 15, 25 and 35.",
+            "Total of (midpoint × frequency) = mean × number of people. Both sides contain $f$."
+          ],
+          "parts": [
+            {
+              "prefix": "f =",
+              "label": "f",
+              "answer": "7"
+            }
+          ],
+          "solution": "$6 \\times 5 + 15f + 8 \\times 25 + 4 \\times 35 = 370 + 15f$ [M1]\nThere are $18 + f$ people, so $370 + 15f = 19(18 + f)$ [M1]\n$370 + 15f = 342 + 19f$ [M1]\n$4f = 28$, so $f = 7$ [A1]"
         }
       ]
     },

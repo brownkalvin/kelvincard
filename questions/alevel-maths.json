@@ -536,6 +536,39 @@
             "In (c), $f(x) - 10$ is always negative because the largest value of $f(x)$ is 8."
           ],
           "solution": "(a) Stationary point $(1.5, 3)$ [B1]\nCrosses the $y$-axis at $(0, -3)$ [B1]\n(b) Stationary point $(-3, 24)$ [B1]\nCrosses the $y$-axis at $(0, 6)$ [B1]\n(c) $f(x) - 10$ has a maximum at $(3, -2)$ and passes through $(0, -8)$. The modulus reflects the whole curve in the $x$-axis: it crosses the $y$-axis at $(0, 8)$. [B1]\nThe stationary point is $(3, 2)$, now a minimum. [B1]"
+        },
+        {
+          "id": "edx-m-d26-01",
+          "marks": 8,
+          "prompt": "The functions $f$ and $g$ are defined by\n$f(x) = \\ln(2x - 1)$, $x > \\dfrac{1}{2}$\n$g(x) = e^x + 3$, $x \\in \\mathbb{R}$\n(a) Find $f^{-1}(x)$ and state its domain. (3)\n(b) Find $gf(x)$, simplifying your answer, and state its range. (3)\n(c) Solve $fg(x) = \\ln 15$, giving your answer in exact form. (2)",
+          "hints": [
+            "For (a), write $y = \\ln(2x - 1)$ and make $x$ the subject using $e^y$.",
+            "For (b), $gf(x)$ means do $f$ first. Use $e^{\\ln a} = a$, then think about what $x > \\frac{1}{2}$ does to the output.",
+            "For (c), $fg(x) = \\ln(2(e^x + 3) - 1)$. If two logs are equal, the numbers inside are equal."
+          ],
+          "solution": "(a) $y = \\ln(2x - 1)$, so $e^y = 2x - 1$ [M1]\n$f^{-1}(x) = \\dfrac{e^x + 1}{2}$ [A1]\nThe range of $f$ is all real numbers, so the domain of $f^{-1}$ is $x \\in \\mathbb{R}$ [B1]\n(b) $gf(x) = e^{\\ln(2x - 1)} + 3 = (2x - 1) + 3$ [M1]\n$= 2x + 2$ [A1]\n$x > \\frac{1}{2}$, so the range is $gf(x) > 3$ [B1]\n(c) $2(e^x + 3) - 1 = 15$ [M1]\n$e^x = 5$, so $x = \\ln 5$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-02",
+          "marks": 6,
+          "prompt": "$f(x) = \\dfrac{ax + 3}{x - 4}$, $x \\neq 4$, where $a$ is a constant and $a \\neq -\\dfrac{3}{4}$.\n(a) Find $f^{-1}(x)$ in terms of $a$. (3)\n(b) Hence write down the value of $a$ for which $f$ is its own inverse. (1)\n(c) Using this value of $a$, solve $f(x) = x$. Give your answers in exact form. (2)",
+          "hints": [
+            "Multiply up by $(x - 4)$ and collect the $x$ terms on one side.",
+            "For (b), compare $f^{-1}(x)$ with $f(x)$. The denominators must match too.",
+            "For (c), clear the fraction to get a quadratic, then complete the square."
+          ],
+          "solution": "(a) $y(x - 4) = ax + 3$ [M1]\n$x(y - a) = 4y + 3$ [M1]\n$f^{-1}(x) = \\dfrac{4x + 3}{x - a}$ [A1]\n(b) $f^{-1}(x) = f(x)$ when $a = 4$ [B1]\n(c) $4x + 3 = x(x - 4)$, so $x^2 - 8x - 3 = 0$ [M1]\n$(x - 4)^2 = 19$, so $x = 4 \\pm \\sqrt{19}$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-03",
+          "marks": 9,
+          "prompt": "$f(x) = x^2 - 6x + 14$, $x \\geq k$, where $k$ is a constant.\n(a) Write $x^2 - 6x + 14$ in the form $(x - p)^2 + q$. (2)\n(b) State the smallest value of $k$ for which $f^{-1}$ exists. (1)\nGiven that $k$ takes this value,\n(c) find $f^{-1}(x)$ and state its domain. (3)\n(d) Show that the equation $f(x) = f^{-1}(x)$ has no solutions. (3)",
+          "hints": [
+            "An inverse needs a one-to-one function. Where is the turning point?",
+            "In (c), decide which square root to take by looking at the domain of $f$.",
+            "The graphs of $y = f(x)$ and $y = f^{-1}(x)$ are reflections in $y = x$. As $f$ is increasing, they can only meet on that line."
+          ],
+          "solution": "(a) $(x - 3)^2$ [M1]\n$(x - 3)^2 + 5$ [A1]\n(b) $k = 3$ [B1]\n(c) $y - 5 = (x - 3)^2$ [M1]\n$x \\geq 3$, so take the positive root: $f^{-1}(x) = 3 + \\sqrt{x - 5}$ [A1]\nDomain $x \\geq 5$ [B1]\n(d) $f$ is increasing for $x \\geq 3$, so the graphs of $f$ and $f^{-1}$ can only meet on the line $y = x$ [B1]\n$x^2 - 6x + 14 = x$ gives $x^2 - 7x + 14 = 0$ [M1]\nDiscriminant $= 49 - 56 = -7 < 0$, so there are no solutions [A1]"
         }
       ]
     },
@@ -648,6 +681,45 @@
             "The point of contact lies on the line joining the centres, 4 units from the centre of $C_1$."
           ],
           "solution": "(a) $(x - 10)^2 + (y - 15)^2 = 100 + 225 - 204 = 121$ [M1]\nCentre $(10, 15)$, radius 11 [A1]\n(b) Distance between centres $= \\sqrt{9^2 + 12^2} = 15$ [M1]\nThis equals $4 + 11$, the sum of the radii, so the circles touch (externally). [A1]\n(c) The point is $\\frac{4}{15}$ of the way from $(1, 3)$ to $(10, 15)$. [M1]\n$\\left(1 + \\frac{4}{15} \\times 9,\\; 3 + \\frac{4}{15} \\times 12\\right) = (3.4, 6.2)$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-04",
+          "marks": 8,
+          "prompt": "The points $P(0, 6)$, $Q(7, 7)$ and $R(8, 0)$ lie on a circle.\n(a) Show that angle $PQR$ is a right angle. (2)\n(b) Hence find an equation of the circle. (3)\n(c) Find an equation of the tangent to the circle at $Q$, giving your answer in the form $ax + by = c$, where $a$, $b$ and $c$ are integers. (3)",
+          "hints": [
+            "Two lines are perpendicular when their gradients multiply to $-1$.",
+            "The angle in a semicircle is $90^\\circ$. What does that tell you about $PR$?",
+            "The tangent at $Q$ is perpendicular to the radius to $Q$."
+          ],
+          "solution": "(a) Gradient of $PQ = \\dfrac{7 - 6}{7 - 0} = \\dfrac{1}{7}$ and gradient of $QR = \\dfrac{0 - 7}{8 - 7} = -7$ [M1]\n$\\dfrac{1}{7} \\times (-7) = -1$, so angle $PQR = 90^\\circ$ [A1]\n(b) The angle at $Q$ is $90^\\circ$, so $PR$ is a diameter [M1]\nCentre $= (4, 3)$ and radius $= \\sqrt{4^2 + 3^2} = 5$ [A1]\n$(x - 4)^2 + (y - 3)^2 = 25$ [A1]\n(c) Gradient of the radius to $Q = \\dfrac{7 - 3}{7 - 4} = \\dfrac{4}{3}$, so the tangent has gradient $-\\dfrac{3}{4}$ [M1]\n$y - 7 = -\\dfrac{3}{4}(x - 7)$ [M1]\n$3x + 4y = 49$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-05",
+          "marks": 6,
+          "prompt": "The line $y = x + k$, where $k$ is a constant, and the circle $x^2 + y^2 - 4x = 14$ meet at two distinct points.\n(a) Show that the $x$-coordinates of these points satisfy $2x^2 + (2k - 4)x + k^2 - 14 = 0$. (2)\n(b) Find the set of possible values of $k$. (4)",
+          "hints": [
+            "Replace $y$ in the circle's equation by $x + k$ and expand.",
+            "Two distinct points means the discriminant is greater than 0.",
+            "Be careful when you divide an inequality by a negative number."
+          ],
+          "solution": "(a) $x^2 + (x + k)^2 - 4x = 14$ [M1]\n$x^2 + x^2 + 2kx + k^2 - 4x - 14 = 0$, so $2x^2 + (2k - 4)x + k^2 - 14 = 0$ [A1]\n(b) $(2k - 4)^2 - 4 \\times 2 \\times (k^2 - 14) > 0$ [M1]\n$-4k^2 - 16k + 128 > 0$, so $k^2 + 4k - 32 < 0$ [A1]\n$(k + 8)(k - 4) < 0$ [M1]\n$-8 < k < 4$ [A1]",
+          "alt": [
+            {
+              "title": "Using the distance to the line",
+              "steps": "The circle is $(x - 2)^2 + y^2 = 18$, with centre $(2, 0)$ and radius $3\\sqrt{2}$.\nThe distance from the centre to $x - y + k = 0$ is $\\dfrac{|2 + k|}{\\sqrt{2}}$.\nThis must be less than $3\\sqrt{2}$, so $|2 + k| < 6$, giving $-8 < k < 4$."
+            }
+          ]
+        },
+        {
+          "id": "edx-m-d26-06",
+          "marks": 7,
+          "prompt": "The line $l_1$ has equation $x + 2y = 20$ and crosses the $x$-axis at $A$. The line $l_2$ passes through the origin $O$ and is perpendicular to $l_1$. The lines meet at $C$.\n(a) Find an equation of $l_2$. (2)\n(b) Find the coordinates of $C$. (2)\n(c) Find the exact shortest distance from $O$ to $l_1$, in the form $a\\sqrt{5}$. (1)\n(d) Find the area of triangle $OAC$. (2)",
+          "hints": [
+            "Rearrange $l_1$ to read off its gradient.",
+            "The shortest distance from a point to a line is along the perpendicular.",
+            "For (d), use $OA$ as the base. The height is the $y$-coordinate of $C$."
+          ],
+          "solution": "(a) $l_1$ has gradient $-\\dfrac{1}{2}$, so $l_2$ has gradient 2 [M1]\n$y = 2x$ [A1]\n(b) $x + 2(2x) = 20$ [M1]\n$x = 4$, $y = 8$, so $C$ is $(4, 8)$ [A1]\n(c) $OC = \\sqrt{4^2 + 8^2} = \\sqrt{80} = 4\\sqrt{5}$ [B1]\n(d) $A$ is $(20, 0)$ [B1]\nArea $= \\dfrac{1}{2} \\times 20 \\times 8 = 80$ [B1]"
         }
       ]
     },
@@ -742,6 +814,39 @@
             "You will need partial fractions for $\\dfrac{1}{(t + 1)(t + 2)}$."
           ],
           "solution": "$\\dfrac{dx}{dt} = \\dfrac{1}{t + 1}$ [B1]\n$x = 0$ gives $t = 0$ and $x = \\ln 3$ gives $t = 2$ [B1]\nArea $= \\displaystyle\\int_0^2 \\dfrac{6}{(t + 2)(t + 1)}\\,dt$ [M1]\n$= \\displaystyle\\int_0^2 \\left(\\dfrac{6}{t + 1} - \\dfrac{6}{t + 2}\\right)dt$ [M1]\n$= \\Big[6\\ln(t + 1) - 6\\ln(t + 2)\\Big]_0^2 = 6\\ln\\dfrac{3}{4} - 6\\ln\\dfrac{1}{2}$ [A1]\n$= 6\\ln\\left(\\dfrac{3}{2}\\right)$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-07",
+          "marks": 7,
+          "prompt": "A curve $C$ has parametric equations $x = 1 + 3\\cos\\theta$, $y = 3\\sin\\theta - 2$, for $0 \\leq \\theta \\leq \\pi$.\n(a) Find a Cartesian equation satisfied by the points of $C$. (2)\n(b) Describe $C$ fully, giving the coordinates of its end points. (2)\n(c) Write down the exact length of $C$. (1)\n(d) The line $y = k$ meets $C$ at two distinct points. Find the range of possible values of $k$. (2)",
+          "hints": [
+            "Make $\\cos\\theta$ and $\\sin\\theta$ the subjects, then use $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+            "For $0 \\leq \\theta \\leq \\pi$, $\\sin\\theta$ is never negative. Which part of the circle is that?",
+            "In (d), check the end points and the highest point separately."
+          ],
+          "solution": "(a) $\\cos\\theta = \\dfrac{x - 1}{3}$ and $\\sin\\theta = \\dfrac{y + 2}{3}$ [M1]\n$(x - 1)^2 + (y + 2)^2 = 9$ [A1]\n(b) $\\sin\\theta \\geq 0$, so $C$ is the upper half of the circle with centre $(1, -2)$ and radius 3 [B1]\nIts end points are $(4, -2)$ and $(-2, -2)$ [B1]\n(c) Half the circumference: $3\\pi$ [B1]\n(d) The highest point is $(1, 1)$, where the line only touches $C$, so $k < 1$ [B1]\nThe line $y = -2$ passes through both end points, so $-2 \\leq k < 1$ [B1]"
+        },
+        {
+          "id": "edx-m-d26-08",
+          "marks": 8,
+          "prompt": "A curve has parametric equations $x = 2\\sec t$, $y = 3\\tan t$, for $0 < t < \\dfrac{\\pi}{2}$.\n(a) Show that $\\dfrac{dy}{dx} = \\dfrac{3}{2\\sin t}$. (3)\n(b) Find the equation of the tangent to the curve at the point where $t = \\dfrac{\\pi}{6}$. Give your answer in the form $y = mx + c$, with exact values of $m$ and $c$. (3)\n(c) Find a Cartesian equation of the curve. (2)",
+          "hints": [
+            "The derivative of $\\sec t$ is $\\sec t\\tan t$, and the derivative of $\\tan t$ is $\\sec^2 t$.",
+            "$\\cos\\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2}$ and $\\tan\\dfrac{\\pi}{6} = \\dfrac{1}{\\sqrt{3}}$.",
+            "Which identity links $\\sec^2 t$ and $\\tan^2 t$?"
+          ],
+          "solution": "(a) $\\dfrac{dx}{dt} = 2\\sec t\\tan t$ and $\\dfrac{dy}{dt} = 3\\sec^2 t$ [B1]\n$\\dfrac{dy}{dx} = \\dfrac{3\\sec^2 t}{2\\sec t\\tan t} = \\dfrac{3\\sec t}{2\\tan t}$ [M1]\n$= \\dfrac{3}{2\\cos t} \\times \\dfrac{\\cos t}{\\sin t} = \\dfrac{3}{2\\sin t}$ [A1]\n(b) At $t = \\dfrac{\\pi}{6}$: $x = \\dfrac{4}{\\sqrt{3}}$, $y = \\sqrt{3}$ [B1]\nGradient $= \\dfrac{3}{2 \\times \\frac{1}{2}} = 3$, so $y - \\sqrt{3} = 3\\left(x - \\dfrac{4}{\\sqrt{3}}\\right)$ [M1]\n$y = 3x - 3\\sqrt{3}$ [A1]\n(c) $1 + \\tan^2 t = \\sec^2 t$ gives $1 + \\dfrac{y^2}{9} = \\dfrac{x^2}{4}$ [M1]\n$\\dfrac{x^2}{4} - \\dfrac{y^2}{9} = 1$, for $x > 2$, $y > 0$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-09",
+          "marks": 9,
+          "prompt": "A curve has parametric equations $x = t^2$, $y = 4t - t^2$, for $0 \\leq t \\leq 4$.\n(a) Find the coordinates of the points where the curve meets the $x$-axis. (2)\n(b) Use calculus to find the coordinates of the highest point on the curve. (3)\n(c) Show that the area enclosed by the curve and the $x$-axis is $\\dfrac{128}{3}$. (4)",
+          "hints": [
+            "On the $x$-axis $y = 0$. Solve for $t$, then find $x$.",
+            "At the highest point $\\dfrac{dy}{dt} = 0$, provided $\\dfrac{dx}{dt} \\neq 0$.",
+            "Area $= \\displaystyle\\int y\\,\\dfrac{dx}{dt}\\,dt$. The limits are values of $t$."
+          ],
+          "solution": "(a) $t(4 - t) = 0$, so $t = 0$ or $t = 4$ [M1]\nThe points are $(0, 0)$ and $(16, 0)$ [A1]\n(b) $\\dfrac{dy}{dx} = \\dfrac{4 - 2t}{2t}$ [M1]\n$4 - 2t = 0$, so $t = 2$ [A1]\nThe gradient changes from positive to negative there, so $(4, 4)$ is the highest point [A1]\n(c) Area $= \\displaystyle\\int_0^4 (4t - t^2) \\times 2t\\,dt$ [M1]\n$= \\displaystyle\\int_0^4 (8t^2 - 2t^3)\\,dt = \\left[\\dfrac{8t^3}{3} - \\dfrac{t^4}{2}\\right]_0^4$ [M1 A1]\n$= \\dfrac{512}{3} - 128 = \\dfrac{128}{3}$ [A1]"
         }
       ]
     },
@@ -1467,6 +1572,39 @@
             "Think about where the straight tops of the trapezia lie compared with a curve that bends upwards."
           ],
           "solution": "(a) $h = 0.5$ [B1]\n$y$-values: 1, 1.06066, 1.41421, 2.09165, 3 [M1]\n$\\dfrac{0.5}{2}\\big(1 + 3 + 2(1.06066 + 1.41421 + 2.09165)\\big)$ [M1]\n$= 3.283$ [A1]\n(b) Too big, because the tops of the trapezia (chords) lie above a convex curve. [B1]"
+        },
+        {
+          "id": "edx-m-d26-10",
+          "marks": 8,
+          "prompt": "$f(x) = x^3 + 2x - 10$\n(a) Show that the equation $f(x) = 0$ has a root $\\alpha$ between 1.8 and 1.9. (2)\n(b) Show that $f(x) = 0$ can be written as $x = \\sqrt[3]{10 - 2x}$. (1)\n(c) Use the iteration $x_{n+1} = \\sqrt[3]{10 - 2x_n}$ with $x_0 = 1.8$ to find $x_1$, $x_2$ and $x_3$, each to 4 decimal places. (3)\n(d) The iteration has the form $x_{n+1} = g(x_n)$. Given that $g'(\\alpha) \\approx -0.2$, explain why the iteration converges to $\\alpha$ and state whether its diagram is a staircase or a cobweb. (2)",
+          "hints": [
+            "Look for a change of sign, and say that $f$ is continuous.",
+            "Keep the full calculator value at each step. Only round what you write down.",
+            "The size of $g'(\\alpha)$ decides whether it converges. The sign of $g'(\\alpha)$ decides the shape."
+          ],
+          "solution": "(a) $f(1.8) = -0.568$ and $f(1.9) = 0.659$ [M1]\nThere is a change of sign and $f$ is continuous, so there is a root between 1.8 and 1.9 [A1]\n(b) $x^3 = 10 - 2x$, so $x = \\sqrt[3]{10 - 2x}$ [B1]\n(c) $x_1 = \\sqrt[3]{6.4}$ [M1]\n$x_1 = 1.8566$ [A1]\n$x_2 = 1.8456$, $x_3 = 1.8478$ [A1]\n(d) $|g'(\\alpha)| < 1$ and $x_0$ is close to $\\alpha$, so the iteration converges [B1]\n$g'(\\alpha)$ is negative, so the values land on alternate sides of $\\alpha$: it is a cobweb diagram [B1]"
+        },
+        {
+          "id": "edx-m-d26-11",
+          "marks": 6,
+          "prompt": "$f(x) = x^3 - 3x^2 + 1$\nThe equation $f(x) = 0$ has a root $\\beta$ near $x = 3$.\n(a) Explain why the Newton–Raphson method cannot be used with starting value $x_1 = 2$. (1)\n(b) Starting with $x_1 = 3$, use the Newton–Raphson method twice to find $x_3$, giving your answer to 4 decimal places. (3)\n(c) Show that $\\beta = 2.879$ correct to 3 decimal places. (2)",
+          "hints": [
+            "Work out $f'(2)$. What would you have to divide by?",
+            "$x_{n+1} = x_n - \\dfrac{f(x_n)}{f'(x_n)}$, with $f'(x) = 3x^2 - 6x$.",
+            "For (c), test the ends of the interval of numbers that round to 2.879."
+          ],
+          "solution": "(a) $f'(2) = 3(2)^2 - 6(2) = 0$, so the formula would divide by zero (the tangent is horizontal and never meets the $x$-axis) [B1]\n(b) $f'(x) = 3x^2 - 6x$ [B1]\n$x_2 = 3 - \\dfrac{1}{9} = 2.8888...$ [M1]\n$x_3 = 2.8795$ [A1]\n(c) $f(2.8785) = -0.0067$ and $f(2.8795) = 0.0009$ [M1]\nThere is a change of sign and $f$ is continuous, so $2.8785 < \\beta < 2.8795$ and $\\beta = 2.879$ to 3 decimal places [A1]"
+        },
+        {
+          "id": "edx-m-d26-12",
+          "marks": 10,
+          "prompt": "(a) Use the trapezium rule with 4 strips to estimate $\\displaystyle\\int_1^3 x\\ln x\\,dx$, giving your answer to 3 decimal places. (3)\n(b) By considering $\\dfrac{d^2}{dx^2}(x\\ln x)$, explain whether your estimate is too big or too small. (2)\n(c) Use integration by parts to find the exact value of $\\displaystyle\\int_1^3 x\\ln x\\,dx$. (4)\n(d) Find the percentage error in the estimate, to 2 significant figures. (1)",
+          "hints": [
+            "Each strip has width 0.5, so use $x = 1, 1.5, 2, 2.5, 3$.",
+            "If a curve is convex, straight chords lie above it.",
+            "For (c), let $u = \\ln x$ and $\\dfrac{dv}{dx} = x$."
+          ],
+          "solution": "(a) $h = 0.5$ [B1]\n$\\dfrac{0.5}{2}\\left[0 + 3.29584 + 2(0.60820 + 1.38629 + 2.29073)\\right]$ [M1]\n$= 2.967$ [A1]\n(b) $\\dfrac{d}{dx}(x\\ln x) = \\ln x + 1$ and $\\dfrac{d^2}{dx^2}(x\\ln x) = \\dfrac{1}{x}$ [M1]\nThis is positive for $1 \\leq x \\leq 3$, so the curve is convex and the estimate is too big [A1]\n(c) $\\displaystyle\\int x\\ln x\\,dx = \\dfrac{x^2}{2}\\ln x - \\int \\dfrac{x^2}{2} \\times \\dfrac{1}{x}\\,dx$ [M1 A1]\n$= \\left[\\dfrac{x^2}{2}\\ln x - \\dfrac{x^2}{4}\\right]_1^3$ [M1]\n$= \\dfrac{9}{2}\\ln 3 - 2$ [A1]\n(d) The exact value is 2.94376, so the error is $\\dfrac{2.96657 - 2.94376}{2.94376} \\times 100 = 0.77\\%$ [B1]"
         }
       ]
     },
@@ -2246,6 +2384,44 @@
             "Compare the amounts of $\\mathbf{a}$ and $\\mathbf{b}$ in your two answers. They must match."
           ],
           "solution": "$\\overrightarrow{AQ} = \\frac{1}{2}\\mathbf{b} - \\mathbf{a}$ and $\\overrightarrow{BP} = \\frac{2}{3}\\mathbf{a} - \\mathbf{b}$ [B1]\n$\\overrightarrow{OX} = \\mathbf{a} + \\lambda\\left(\\frac{1}{2}\\mathbf{b} - \\mathbf{a}\\right) = (1 - \\lambda)\\mathbf{a} + \\frac{1}{2}\\lambda\\mathbf{b}$ [M1]\n$\\overrightarrow{OX} = \\mathbf{b} + \\mu\\left(\\frac{2}{3}\\mathbf{a} - \\mathbf{b}\\right) = \\frac{2}{3}\\mu\\mathbf{a} + (1 - \\mu)\\mathbf{b}$ [M1]\nComparing: $1 - \\lambda = \\frac{2}{3}\\mu$ and $\\frac{1}{2}\\lambda = 1 - \\mu$ [M1]\n$\\mu = \\frac{3}{4}$, $\\lambda = \\frac{1}{2}$ [A1]\n$\\overrightarrow{OX} = \\frac{1}{2}\\mathbf{a} + \\frac{1}{4}\\mathbf{b}$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-13",
+          "marks": 5,
+          "prompt": "Relative to a fixed origin, the points $A$ and $B$ have position vectors $\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}$ and $4\\mathbf{i} + 4\\mathbf{j} - 3\\mathbf{k}$.\n(a) Find a unit vector in the direction of $\\overrightarrow{AB}$. (3)\nThe point $C$ lies on $AB$ extended beyond $B$, with $BC = 6$.\n(b) Find the position vector of $C$. (2)",
+          "hints": [
+            "$\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}$. Divide it by its length to get a unit vector.",
+            "To go 6 units past $B$, add 6 lots of the unit vector to $\\mathbf{b}$."
+          ],
+          "solution": "(a) $\\overrightarrow{AB} = 3\\mathbf{i} + 6\\mathbf{j} - 6\\mathbf{k}$ [M1]\n$|\\overrightarrow{AB}| = \\sqrt{9 + 36 + 36} = 9$ [M1]\nUnit vector $= \\dfrac{1}{3}\\mathbf{i} + \\dfrac{2}{3}\\mathbf{j} - \\dfrac{2}{3}\\mathbf{k}$ [A1]\n(b) $\\overrightarrow{OC} = 4\\mathbf{i} + 4\\mathbf{j} - 3\\mathbf{k} + 6\\left(\\dfrac{1}{3}\\mathbf{i} + \\dfrac{2}{3}\\mathbf{j} - \\dfrac{2}{3}\\mathbf{k}\\right)$ [M1]\n$= 6\\mathbf{i} + 8\\mathbf{j} - 7\\mathbf{k}$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-14",
+          "marks": 8,
+          "prompt": "Relative to a fixed origin $O$, the points $A$ and $B$ have position vectors $2\\mathbf{i} + \\mathbf{j} + 2\\mathbf{k}$ and $6\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}$.\n(a) Find the exact lengths of $OA$, $OB$ and $AB$. (3)\n(b) Show that $\\cos AOB = \\dfrac{16}{21}$. (2)\n(c) Hence find the exact area of triangle $OAB$. (3)",
+          "hints": [
+            "The length of $x\\mathbf{i} + y\\mathbf{j} + z\\mathbf{k}$ is $\\sqrt{x^2 + y^2 + z^2}$.",
+            "You know all three sides, so use the cosine rule.",
+            "Find $\\sin AOB$ exactly from $\\sin^2\\theta + \\cos^2\\theta = 1$, then use $\\frac{1}{2}ab\\sin C$."
+          ],
+          "solution": "(a) $OA = \\sqrt{4 + 1 + 4} = 3$ [B1]\n$OB = \\sqrt{36 + 4 + 9} = 7$ [B1]\n$\\overrightarrow{AB} = 4\\mathbf{i} - 3\\mathbf{j} + \\mathbf{k}$, so $AB = \\sqrt{26}$ [B1]\n(b) $\\cos AOB = \\dfrac{3^2 + 7^2 - 26}{2 \\times 3 \\times 7}$ [M1]\n$= \\dfrac{32}{42} = \\dfrac{16}{21}$ [A1]\n(c) $\\sin AOB = \\sqrt{1 - \\dfrac{256}{441}} = \\dfrac{\\sqrt{185}}{21}$ [M1 A1]\nArea $= \\dfrac{1}{2} \\times 3 \\times 7 \\times \\dfrac{\\sqrt{185}}{21} = \\dfrac{\\sqrt{185}}{2}$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-15",
+          "marks": 6,
+          "prompt": "$OABC$ is a parallelogram with $\\overrightarrow{OA} = \\mathbf{a}$ and $\\overrightarrow{OC} = \\mathbf{c}$. The point $N$ lies on $OC$ with $ON : NC = 1 : 2$. The lines $AN$ and $OB$ meet at $X$.\n(a) Find $\\overrightarrow{AN}$ in terms of $\\mathbf{a}$ and $\\mathbf{c}$. (1)\n(b) Find the ratio $OX : XB$. (5)",
+          "hints": [
+            "$\\overrightarrow{OB} = \\mathbf{a} + \\mathbf{c}$ and $\\overrightarrow{ON} = \\frac{1}{3}\\mathbf{c}$.",
+            "Write $\\overrightarrow{OX}$ in two ways: as a multiple of $\\overrightarrow{OB}$, and as $\\overrightarrow{OA}$ plus a multiple of $\\overrightarrow{AN}$.",
+            "$\\mathbf{a}$ and $\\mathbf{c}$ are not parallel, so you can compare their coefficients."
+          ],
+          "solution": "(a) $\\overrightarrow{AN} = -\\mathbf{a} + \\dfrac{1}{3}\\mathbf{c}$ [B1]\n(b) $X$ is on $OB$: $\\overrightarrow{OX} = \\lambda(\\mathbf{a} + \\mathbf{c})$ [B1]\n$X$ is on $AN$: $\\overrightarrow{OX} = \\mathbf{a} + \\mu\\left(-\\mathbf{a} + \\dfrac{1}{3}\\mathbf{c}\\right)$ [M1]\nComparing coefficients: $\\lambda = 1 - \\mu$ and $\\lambda = \\dfrac{\\mu}{3}$ [M1]\n$1 - \\mu = \\dfrac{\\mu}{3}$, so $\\mu = \\dfrac{3}{4}$ and $\\lambda = \\dfrac{1}{4}$ [A1]\n$OX : XB = 1 : 3$ [A1]",
+          "alt": [
+            {
+              "title": "Using similar triangles",
+              "steps": "$ON$ is parallel to $AB$, so triangles $OXN$ and $BXA$ are similar.\n$ON : BA = \\frac{1}{3}OC : OC = 1 : 3$, so $OX : XB = 1 : 3$."
+            }
+          ]
         }
       ]
     },
@@ -2401,6 +2577,39 @@
               "steps": "Out of 1000 seeds, 700 are Alder's (70 fail) and 300 are Birch's (60 fail).\n130 seeds fail altogether and 60 of them are Birch's, so the probability is $\\frac{60}{130} = \\frac{6}{13}$."
             }
           ]
+        },
+        {
+          "id": "edx-m-d26-16",
+          "marks": 7,
+          "prompt": "The events $A$ and $B$ are independent, with $P(A) = 0.3$ and $P(A \\cup B) = 0.58$.\n(a) Find $P(B)$. (3)\nThe event $C$ has $P(C) = 0.35$ and $P(B \\cap C) = 0.14$. The events $A$ and $C$ are mutually exclusive.\n(b) Determine whether $B$ and $C$ are independent. (2)\n(c) Find $P(C \\mid B')$. (2)",
+          "hints": [
+            "For independent events, $P(A \\cap B) = P(A) \\times P(B)$. Put this into the addition formula.",
+            "Compare $P(B) \\times P(C)$ with $P(B \\cap C)$.",
+            "$P(C \\mid B') = \\dfrac{P(C \\cap B')}{P(B')}$, and $C \\cap B'$ is the part of $C$ outside $B$."
+          ],
+          "solution": "(a) Let $P(B) = x$. Then $0.3 + x - 0.3x = 0.58$ [M1 A1]\n$0.7x = 0.28$, so $P(B) = 0.4$ [A1]\n(b) $P(B) \\times P(C) = 0.4 \\times 0.35 = 0.14$ [M1]\nThis equals $P(B \\cap C)$, so $B$ and $C$ are independent [A1]\n(c) $P(C \\cap B') = 0.35 - 0.14 = 0.21$ [M1]\n$P(C \\mid B') = \\dfrac{0.21}{0.6} = 0.35$ [A1]"
+        },
+        {
+          "id": "edx-m-d26-17",
+          "marks": 8,
+          "prompt": "A virus is carried by 4% of a herd of cattle. A quick test gives a positive result for 95% of animals with the virus, and for 8% of animals without it.\nAn animal is chosen at random and tested once.\n(a) Find the probability that the result is positive. (2)\n(b) Given that the result is positive, find the probability that the animal has the virus. (3)\nAnimals that test positive are tested again. The results of the two tests are independent for any one animal.\n(c) Find the probability that an animal has the virus, given that both of its results are positive. (3)",
+          "hints": [
+            "Draw a tree diagram with \"virus\" and \"no virus\" as the first pair of branches.",
+            "For (b), divide the probability of \"virus and positive\" by your answer to (a).",
+            "For (c), each branch now has two positive results, so square the test probabilities."
+          ],
+          "solution": "(a) $0.04 \\times 0.95 + 0.96 \\times 0.08$ [M1]\n$= 0.038 + 0.0768 = 0.1148$ [A1]\n(b) $\\dfrac{0.04 \\times 0.95}{0.1148}$ [M1 A1]\n$= 0.331$ (3 s.f.) [A1]\n(c) Virus and two positives: $0.04 \\times 0.95^2 = 0.0361$ [M1]\nTwo positives: $0.0361 + 0.96 \\times 0.08^2 = 0.042244$ [A1]\nProbability $= \\dfrac{0.0361}{0.042244} = 0.855$ (3 s.f.) [A1]"
+        },
+        {
+          "id": "edx-m-d26-18",
+          "marks": 7,
+          "prompt": "For two events $A$ and $B$, $P(A \\mid B) = \\dfrac{2}{3}$, $P(B \\mid A) = \\dfrac{1}{2}$ and $P(A' \\cap B') = 0.3$.\n(a) Find $P(A \\cap B)$. (4)\n(b) Determine whether $A$ and $B$ are independent. (2)\n(c) Find the probability that exactly one of $A$ and $B$ happens. (1)",
+          "hints": [
+            "Let $P(A \\cap B) = p$ and write $P(A)$ and $P(B)$ in terms of $p$.",
+            "$P(A \\cup B) = 1 - P(A' \\cap B')$.",
+            "If $A$ and $B$ were independent, $P(A \\mid B)$ would equal $P(A)$."
+          ],
+          "solution": "(a) Let $p = P(A \\cap B)$. Then $P(B) = \\dfrac{3p}{2}$ and $P(A) = 2p$ [M1 A1]\n$P(A \\cup B) = 1 - 0.3 = 0.7$, so $2p + \\dfrac{3p}{2} - p = 0.7$ [M1]\n$\\dfrac{5p}{2} = 0.7$, so $p = 0.28$ [A1]\n(b) $P(A) = 2 \\times 0.28 = 0.56$ [M1]\n$P(A \\mid B) = \\dfrac{2}{3} \\neq 0.56$, so $A$ and $B$ are not independent [A1]\n(c) $0.7 - 0.28 = 0.42$ [B1]"
         }
       ]
     },
@@ -2890,6 +3099,39 @@
             "Compare the size of $r$ with the critical value, keeping track of the sign."
           ],
           "solution": "(a) $H_0: \\rho = 0$ [B1]\n$H_1: \\rho < 0$ [B1]\n(b) $-0.47 < -0.3783$, so $r$ is in the critical region and $H_0$ is rejected. [M1]\nThere is evidence of negative correlation between temperature and hot-drink sales. [A1]\n(c) No: $-0.47 > -0.5155$, so the result is not significant at the 1% level. [B1]\n(d) Correlation doesn't show that one thing causes the other, and a test gives evidence, not proof. [B1]"
+        },
+        {
+          "id": "edx-m-d26-19",
+          "marks": 8,
+          "prompt": "Last year 30% of the visitors to a museum bought a guidebook. The manager wants to know whether the proportion has changed this year, and takes a random sample of 40 visitors.\n(a) Write down suitable hypotheses for the test. (1)\n(b) Using a 5% level of significance, find the critical region. The probability in each tail should be as large as possible without going over 2.5%. (4)\n(c) Find the actual significance level of the test. (1)\n(d) In the sample, 17 visitors bought a guidebook. State the conclusion of the test in context. (2)",
+          "hints": [
+            "\"Has changed\" means a two-tailed test.",
+            "Under $H_0$, $X \\sim B(40, 0.3)$. Use your calculator to find cumulative probabilities close to 0.025 and 0.975.",
+            "For the upper tail, $P(X \\geq c) = 1 - P(X \\leq c - 1)$."
+          ],
+          "solution": "(a) $H_0: p = 0.3$, $H_1: p \\neq 0.3$ [B1]\n(b) $X \\sim B(40, 0.3)$: $P(X \\leq 6) = 0.0238$ and $P(X \\leq 7) = 0.0553$ [M1]\nLower tail: $X \\leq 6$ [A1]\n$P(X \\geq 19) = 0.0148$ and $P(X \\geq 18) = 0.0320$ [M1]\nCritical region: $X \\leq 6$ or $X \\geq 19$ [A1]\n(c) $P(X \\leq 6) + P(X \\geq 19) = 0.0385$, or 3.85% (from unrounded values) [B1]\n(d) 17 is not in the critical region, so do not reject $H_0$ [M1]\nThere is not enough evidence that the proportion of visitors buying a guidebook has changed [A1]"
+        },
+        {
+          "id": "edx-m-d26-20",
+          "marks": 8,
+          "prompt": "A company claims that its torches run for a mean of 20 hours on one set of batteries. Running times are normally distributed with standard deviation 1.5 hours. A magazine tests a random sample of 25 torches because it suspects that the mean is lower. The sample mean is 19.4 hours.\n(a) Test the magazine's suspicion at the 5% level of significance. (5)\n(b) Find the critical region for the sample mean at the 5% level, giving the boundary to 2 decimal places. (2)\n(c) State, with a reason, whether the conclusion would be the same at the 1% level. (1)",
+          "hints": [
+            "The mean of $n$ observations from $N(\\mu, \\sigma^2)$ has distribution $N\\left(\\mu, \\dfrac{\\sigma^2}{n}\\right)$.",
+            "The standard deviation of the sample mean is $\\dfrac{1.5}{5} = 0.3$.",
+            "For (b), use the 5% point of the normal distribution, $z = -1.6449$."
+          ],
+          "solution": "(a) $H_0: \\mu = 20$, $H_1: \\mu < 20$, where $\\mu$ is the mean running time in hours [B1]\nUnder $H_0$, $\\bar{X} \\sim N\\left(20, \\dfrac{1.5^2}{25}\\right)$ [M1]\n$P(\\bar{X} \\leq 19.4) = P(Z \\leq -2) = 0.0228$ [A1]\n$0.0228 < 0.05$, so reject $H_0$ [M1]\nThere is evidence that the mean running time is less than 20 hours [A1]\n(b) $20 - 1.6449 \\times 0.3$ [M1]\nCritical region: $\\bar{X} < 19.51$ [A1]\n(c) No: $0.0228 > 0.01$, so $H_0$ would not be rejected at the 1% level [B1]"
+        },
+        {
+          "id": "edx-m-d26-21",
+          "marks": 6,
+          "prompt": "Priya measures the daily mean temperature and the number of ice creams sold at a beach kiosk on 15 randomly chosen days. The product moment correlation coefficient of her data is $r = 0.452$.\nFor samples of size 15, the critical values are 0.4409 for a one-tailed test at the 5% level and 0.5140 for a two-tailed test at the 5% level.\n(a) Test, at the 5% level, whether there is a positive correlation between temperature and ice cream sales. (3)\n(b) Dan uses the same data but tests, at the 5% level, whether there is any correlation. Explain why Dan reaches a different conclusion. (2)\n(c) Priya says that the result proves warm weather makes people buy ice cream. Comment on her statement. (1)",
+          "hints": [
+            "Write the hypotheses in terms of $\\rho$, the correlation coefficient of the population.",
+            "A two-tailed test shares the 5% between both ends.",
+            "Does correlation show that one thing causes another?"
+          ],
+          "solution": "(a) $H_0: \\rho = 0$, $H_1: \\rho > 0$ [B1]\n$0.452 > 0.4409$, so reject $H_0$ [M1]\nThere is evidence of a positive correlation between temperature and ice cream sales [A1]\n(b) Dan's test is two-tailed, with $H_1: \\rho \\neq 0$, so only 2.5% is in each tail and the critical value is larger [B1]\n$0.452 < 0.5140$, so Dan does not reject $H_0$ [B1]\n(c) A hypothesis test gives evidence, not proof, and correlation does not show that one variable causes the other [B1]"
         }
       ]
     },
@@ -3463,6 +3705,28 @@
             "For (d), the stone still has to land 36 m away."
           ],
           "solution": "(a) $44.1 = \\frac{1}{2} \\times 9.8t^2$ [M1]\n$t = 3$ s [A1]\n(b) $\\dfrac{36}{3} = 12$ m s⁻¹ [B1]\n(c) Vertical velocity $= 9.8 \\times 3 = 29.4$ m s⁻¹ [B1]\n$\\tan\\theta = \\dfrac{29.4}{12}$ [M1]\n$\\theta = 67.8^\\circ$ [A1]\n(d) It would be larger: air resistance slows the stone horizontally, so it would have to be thrown faster to travel 36 m. [B1]"
+        },
+        {
+          "id": "edx-m-d26-22",
+          "marks": 9,
+          "prompt": "A particle is projected from a point on horizontal ground with speed $U$ m s⁻¹ at an angle $\\theta$ above the horizontal. Air resistance is ignored.\n(a) Show that the particle lands a horizontal distance $\\dfrac{U^2\\sin 2\\theta}{g}$ from its starting point. (4)\nA hockey ball is hit from level ground at 28 m s⁻¹ and first lands 40 m away. Take $g = 9.8$ m s⁻².\n(b) Find the two possible angles of projection. (3)\n(c) Find the shorter of the two possible times of flight. (2)",
+          "hints": [
+            "The ball lands when its vertical displacement is 0. This gives the time of flight.",
+            "$2\\sin\\theta\\cos\\theta = \\sin 2\\theta$.",
+            "In (b), $2\\theta$ can be anywhere from $0^\\circ$ to $180^\\circ$, so look for two values."
+          ],
+          "solution": "(a) Vertically: $0 = U\\sin\\theta \\times t - \\dfrac{1}{2}gt^2$ [M1]\n$t = \\dfrac{2U\\sin\\theta}{g}$ [A1]\nHorizontally: $R = U\\cos\\theta \\times \\dfrac{2U\\sin\\theta}{g}$ [M1]\n$= \\dfrac{U^2(2\\sin\\theta\\cos\\theta)}{g} = \\dfrac{U^2\\sin 2\\theta}{g}$ [A1]\n(b) $\\sin 2\\theta = \\dfrac{40 \\times 9.8}{28^2} = 0.5$ [M1]\n$2\\theta = 30^\\circ$ or $150^\\circ$ [A1]\n$\\theta = 15^\\circ$ or $75^\\circ$ [A1]\n(c) The lower angle gives the shorter time: $t = \\dfrac{2 \\times 28\\sin 15^\\circ}{9.8}$ [M1]\n$= 1.5$ s (2 s.f.) [A1]"
+        },
+        {
+          "id": "edx-m-d26-23",
+          "marks": 9,
+          "prompt": "A ball is thrown from the top of a building 14.7 m above horizontal ground. Its initial velocity is $(12\\mathbf{i} + 9.8\\mathbf{j})$ m s⁻¹, where $\\mathbf{i}$ is horizontal and $\\mathbf{j}$ is vertically upwards. The ball moves freely under gravity until it hits the ground. Take $g = 9.8$ m s⁻².\n(a) Find the time taken for the ball to reach the ground. (3)\n(b) Find the horizontal distance the ball travels. (1)\n(c) Find the speed of the ball as it hits the ground, and the angle its velocity makes with the horizontal at that moment. (4)\n(d) State one way the model could be made more realistic. (1)",
+          "hints": [
+            "Taking up as positive, the vertical displacement when the ball lands is $-14.7$.",
+            "The horizontal component of velocity never changes.",
+            "Use $v = u + at$ to find the vertical component when it lands, then use Pythagoras and tan."
+          ],
+          "solution": "(a) $-14.7 = 9.8t - 4.9t^2$ [M1]\n$t^2 - 2t - 3 = 0$, so $(t - 3)(t + 1) = 0$ [M1]\n$t = 3$ s, as $t > 0$ [A1]\n(b) $12 \\times 3 = 36$ m [B1]\n(c) Vertical component: $9.8 - 9.8 \\times 3 = -19.6$ m s⁻¹ [B1]\nSpeed $= \\sqrt{12^2 + 19.6^2} = 23$ m s⁻¹ (2 s.f.) [M1 A1]\n$\\tan\\theta = \\dfrac{19.6}{12}$, so $\\theta = 59^\\circ$ below the horizontal (2 s.f.) [A1]\n(d) For example, include air resistance, or allow for the size or spin of the ball [B1]"
         }
       ]
     },
@@ -3613,6 +3877,28 @@
             "Then resolve horizontally and vertically."
           ],
           "solution": "(a) The top of the ladder is $\\sqrt{5^2 - 3^2} = 4$ m up the wall. [B1]\nMoments about the foot: $N \\times 4 = 20 \\times 9.8 \\times 1.5$ [M1 A1]\n$N = 73.5$ N [A1]\n(b) Horizontally, friction $= 73.5$ N; vertically, $R = 196$ N [B1]\n$73.5 \\leq \\mu \\times 196$ [M1]\nSmallest $\\mu = 0.375$ [A1]\n(c) It would be larger: a weight near the top has a big moment about the foot, so the wall pushes harder and more friction is needed compared with $R$. [B1]"
+        },
+        {
+          "id": "edx-m-d26-24",
+          "marks": 8,
+          "prompt": "A non-uniform plank $AB$ has length 5 m and mass 24 kg. It rests horizontally in equilibrium on two supports, at $C$ and $D$, where $AC = 1$ m and $DB = 1$ m. The reaction of the support at $D$ is twice the reaction of the support at $C$. The plank is modelled as a rod.\n(a) Find the distance of the centre of mass of the plank from $A$. (4)\nA block of mass $M$ kg is now placed on the plank at $A$. The plank is on the point of tilting about $C$.\n(b) Find the value of $M$. (3)\n(c) State how you have used the fact that the plank is modelled as a rod. (1)",
+          "hints": [
+            "Resolve vertically first to find each reaction in terms of $g$.",
+            "Taking moments about $C$ removes the reaction at $C$. Remember that $CD = 3$ m.",
+            "When the plank is about to tilt about $C$, the reaction at $D$ is zero."
+          ],
+          "solution": "(a) Let the reactions be $R$ at $C$ and $2R$ at $D$. Then $3R = 24g$, so $R = 8g$ [M1 A1]\nMoments about $C$, with the centre of mass $x$ m from $C$: $24g \\times x = 16g \\times 3$ [M1]\n$x = 2$, so the centre of mass is 3 m from $A$ [A1]\n(b) On the point of tilting about $C$, the reaction at $D$ is 0 [B1]\nMoments about $C$: $Mg \\times 1 = 24g \\times 2$ [M1]\n$M = 48$ [A1]\n(c) The plank stays straight and does not bend (its thickness is ignored) [B1]"
+        },
+        {
+          "id": "edx-m-d26-25",
+          "marks": 8,
+          "prompt": "A uniform rod $AB$ has length 4 m and mass 10 kg. The end $A$ is freely hinged to a vertical wall. The rod is held horizontal, at right angles to the wall, by a light cable joining $B$ to a point $C$ on the wall 3 m vertically above $A$. Take $g = 9.8$ m s⁻².\n(a) Find the tension in the cable. (4)\n(b) Find the magnitude and direction of the force exerted on the rod by the hinge. (4)",
+          "hints": [
+            "Triangle $ABC$ is a 3, 4, 5 triangle, so you can write down sin and cos of angle $ABC$.",
+            "Take moments about $A$, so the unknown force at the hinge does not appear.",
+            "For (b), resolve horizontally and vertically, then combine the two components."
+          ],
+          "solution": "(a) $BC = 5$ m, so $\\sin ABC = \\dfrac{3}{5}$ [B1]\nMoments about $A$: $T \\times \\dfrac{3}{5} \\times 4 = 10g \\times 2$ [M1 A1]\n$T = \\dfrac{20 \\times 9.8}{2.4} = 82$ N (2 s.f.) [A1]\n(b) Horizontally: $X = T\\cos ABC = 81.67 \\times \\dfrac{4}{5} = 65.3$ N, away from the wall [B1]\nVertically: $Y = 98 - 81.67 \\times \\dfrac{3}{5} = 49$ N, upwards [B1]\nMagnitude $= \\sqrt{65.3^2 + 49^2} = 82$ N (2 s.f.) [M1]\n$\\tan\\theta = \\dfrac{49}{65.3}$, so the force acts at $37^\\circ$ above the horizontal, away from the wall (2 s.f.) [A1]"
         }
       ]
     },

@@ -947,7 +947,7 @@ html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 .style-shot{background-position:50% 50%;background-size:cover;image-rendering:pixelated;} .style-shot i{display:none;}
 .world-blocks{background-image:url("styles/scenes/blocks-shot.png");} .world-nether{background-image:url("styles/scenes/nether-shot.png");} .world-end{background-image:url("styles/scenes/end-shot.png");} .world-rainbow{background-image:url("styles/scenes/rainbow-shot.png");} .world-arcade{background-image:url("styles/scenes/arcade-shot.png");} .world-balloons{background-image:url("styles/scenes/balloons-shot.png");} .world-summit{background-image:url("styles/scenes/summit-shot.png");} .world-winter{background-image:url("styles/scenes/winter-shot.png");} .world-boba{background-image:url("styles/scenes/boba-shot.png");} .world-falls{background-image:url("styles/scenes/falls-shot.png");} .world-beach{background-image:url("styles/scenes/beach-shot.png");} .world-city{background-image:url("styles/scenes/city-shot.png");} .world-claude{background-image:url("styles/scenes/claude-shot.png");}
 .world-winter i:nth-child(1){display:block;position:absolute;inset:-300px 0 0;background:url("styles/scenes/snow-far.svg") 0 0/150px 300px;animation:shot-snow 14s linear infinite;} @keyframes shot-snow{to{transform:translateY(300px);}}
-.world-chess{background-image:url("styles/scenes/chess-shot.png");} .world-claude i:nth-child(1){display:block;position:absolute;left:0;bottom:24px;width:32px;height:24px;background:url("styles/scenes/buddy-light.png") 0 0/200% 100%;animation:shot-legs .36s steps(2,jump-none) infinite,shot-walk 9s linear infinite alternate;} @keyframes shot-legs{to{background-position:100% 0;}} @keyframes shot-walk{from{left:0;}to{left:calc(100% - 32px);}}
+.world-chess{background-image:url("styles/scenes/chess-shot.png");} .world-bunnies{background-image:url("styles/scenes/bunnies-shot.png");} .world-claude i:nth-child(1){display:block;position:absolute;left:0;bottom:24px;width:32px;height:24px;background:url("styles/scenes/buddy-light.png") 0 0/200% 100%;animation:shot-legs .36s steps(2,jump-none) infinite,shot-walk 9s linear infinite alternate;} @keyframes shot-legs{to{background-position:100% 0;}} @keyframes shot-walk{from{left:0;}to{left:calc(100% - 32px);}}
 @media (prefers-reduced-motion:reduce){ .style-shot i{animation:none !important;} }
 /* Your own decks */
 .deck-new{display:grid;grid-template-columns:3fr 2fr auto;gap:10px;align-items:end;padding:14px 16px 16px;} .deck-new input{margin:0;} .deck-new .field{margin-top:0;} .deck-new .btn-primary{width:auto;padding-inline:28px;}
@@ -2320,7 +2320,7 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "48";
+const QUESTIONS_VERSION = "49";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -4688,12 +4688,14 @@ const THEMES = [
     light:{accent:"#0a5a74", ink:"#ffffff", bg:"#c9eef3"}, dark:{accent:"#ffc48f", ink:"#3a1606", bg:"#33244f"} },
   { id:"city", name:"Skyline City", price:0, style:true, base:"scenic", text:"Skyscrapers over a river, with a train crossing the raised railway. A bright morning in light mode, lit windows at night in dark mode.",
     light:{accent:"#8a2f45", ink:"#ffffff", bg:"#c6e2f7"}, dark:{accent:"#ffcf70", ink:"#2c1b00", bg:"#141a42"} },
+  { id:"bunnies", name:"Denim Bunnies", price:0, style:true, base:"scenic", text:"Five bunnies hopping in turn over stitched denim hills, with a flip phone, a camcorder and a shiny CD in the sky. A pale blue day in light mode, a starry night in dark mode.",
+    light:{accent:"#2b4a9b", ink:"#ffffff", bg:"#d3e3f8"}, dark:{accent:"#ffacd4", ink:"#3f0a26", bg:"#12183a"} },
   { id:"chess", name:"Grandmaster", price:1500, style:true, base:"scenic", text:"A giant chessboard with a knight hopping across it, one real knight's move at a time. A bright morning game in light mode, a moonlit one in dark mode.",
     light:{accent:"#33592a", ink:"#ffffff", bg:"#d9ecee"}, dark:{accent:"#f0c95f", ink:"#2a1d00", bg:"#10211f"} },
   { id:"claude", name:"Claude Code", price:1500, style:true, base:"scenic", text:"A little Buddy walks, hops over bugs and climbs platforms made of code. Warm paper in light mode, a dark terminal in dark mode.",
     light:{accent:"#9a3f20", ink:"#ffffff", bg:"#f7f0e4"}, dark:{accent:"#f0a583", ink:"#341104", bg:"#1f1d1a"} }
 ];
-const STYLES_VERSION = "10";      // change this whenever a file in styles/ changes
+const STYLES_VERSION = "11";      // change this whenever a file in styles/ changes
 
 // ---------- avatars: drawn here as small pictures, so there are no image files to load ----------
 // Smileys are [id, name, face colour, smile colour, expression]. Every pair has a contrast of at least 4.5 to 1.
@@ -4866,7 +4868,8 @@ function coinBalance(){ const w = walletCache(); return Math.max(0, (w.earned||0
 function ownsTheme(id){ const w = walletCache(); return (SHOP_ITEMS.find(x=>x.id===id)||{}).price===0 || w.is_admin || (w.owned||[]).includes(id); }
 // Anyone who hasn't picked a look yet gets one of the free scenery styles at random. It stays the same from then on: signed in it comes from the
 // account, so every device shows the same one, and signed out it is remembered on this device.
-const SCENERY = THEMES.filter(t=>t.style && t.price===0).map(t=>t.id), FIRST_LOOK_KEY = "alevel_maths_first_look_v1";
+// Denim Bunnies came later and is left out, so that adding it doesn't change the look anyone already has.
+const SCENERY = THEMES.filter(t=>t.style && t.price===0 && t.id!=="bunnies").map(t=>t.id), FIRST_LOOK_KEY = "alevel_maths_first_look_v1";
 function firstLook(){
   let had = null; try{ had = localStorage.getItem(FIRST_LOOK_KEY); }catch(e){}
   let pick = SCENERY.includes(had) ? had : SCENERY[Math.floor(Math.random()*SCENERY.length)];
