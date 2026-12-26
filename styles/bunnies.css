@@ -1,0 +1,13 @@
+/* "Denim Bunnies" shop style: colours, the denim hills and five hopping bunnies. The rest is in scenic.css, which loads first. */
+:root[data-world="bunnies"]{
+  --bg:#d3e3f8; --panel:#fdfcff; --panel-2:#eef2fc; --ink:#1b2445; --sub:#3c4870; --line:rgba(45,70,140,.26); --accent:#2b4a9b; --accent-ink:#fff;
+  --glass:rgba(252,252,255,.95); --glass-border:rgba(45,70,140,.22); --scene:url("scenes/bunnies-light.png"); --hop:url("scenes/bunnies-hop-light.png");
+}
+:root[data-world="bunnies"][data-dark]{
+  --bg:#12183a; --panel:#1a2148; --panel-2:#252e5e; --ink:#f5f4ff; --sub:#cfd3f0; --line:rgba(190,200,255,.24); --accent:#ffacd4; --accent-ink:#3f0a26;
+  --glass:rgba(18,23,54,.96); --glass-border:rgba(190,200,255,.2); --scene:url("scenes/bunnies-dark.png"); --hop:url("scenes/bunnies-hop-dark.png");
+}
+/* Five bunnies hop one after another, like a wave. The picture holds 15 frames side by side, each 90 by 35 picture pixels. */
+[data-world="bunnies"] body:not(.printing-paper)::after{content:"";position:fixed;left:calc(50vw - 45*var(--px));bottom:calc(3*var(--px));width:calc(90*var(--px));height:calc(35*var(--px));z-index:-1;pointer-events:none;background:var(--hop) 0 0/1500% 100%;animation:bunnies-hop 1.8s steps(15,jump-none) infinite;}
+@keyframes bunnies-hop{to{background-position:100% 0;}}
+[data-world="bunnies"] body.practising::after{animation-play-state:paused;}

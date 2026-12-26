@@ -1975,6 +1975,16 @@
             "Take out the smallest power of 3 as a factor."
           ],
           "solution": "(a) $u = x^2$ has derivatives $2x$, $2$, then $0$; $v = e^{3x}$ has $k$th derivative $3^ke^{3x}$ [B1]\n$\\dfrac{d^ny}{dx^n} = x^2 \\cdot 3^ne^{3x} + n \\cdot 2x \\cdot 3^{n-1}e^{3x} + \\dfrac{n(n - 1)}{2} \\cdot 2 \\cdot 3^{n-2}e^{3x}$ [M1 A1 A1]\n$= 3^{n-2}e^{3x}\\left(9x^2 + 6nx + n(n - 1)\\right)$ [A1]\n(b) $3^8 \\times 10 \\times 9$ [M1]\n$= 590\\,490$ [A1]"
+        },
+        {
+          "id": "fm-d26-13",
+          "marks": 7,
+          "prompt": "$I_n = \\displaystyle\\int_0^1 x^n e^x\\,dx$, where $n$ is a non-negative integer.\n(a) Show that $I_n = e - nI_{n-1}$ for $n \\geq 1$. (3)\n(b) Hence find the exact value of $I_3$. (4)",
+          "hints": [
+            "Integrate by parts with $u = x^n$ and $\\dfrac{dv}{dx} = e^x$.",
+            "Start from $I_0 = \\displaystyle\\int_0^1 e^x\\,dx$ and work up."
+          ],
+          "solution": "(a) $I_n = \\left[x^n e^x\\right]_0^1 - \\displaystyle\\int_0^1 nx^{n-1}e^x\\,dx$ [M1 A1]\n$= e - n\\displaystyle\\int_0^1 x^{n-1}e^x\\,dx = e - nI_{n-1}$ [A1]\n(b) $I_0 = e - 1$ [B1]\n$I_1 = e - (e - 1) = 1$ [M1]\n$I_2 = e - 2$ [A1]\n$I_3 = e - 3(e - 2) = 6 - 2e$ [A1]"
         }
       ]
     },
@@ -2106,6 +2116,16 @@
             "Volume of a tetrahedron is $\\frac{1}{6}\\left|\\overrightarrow{AD} \\cdot (\\overrightarrow{AB} \\times \\overrightarrow{AC})\\right|$."
           ],
           "solution": "(a) $\\overrightarrow{AB} = \\begin{pmatrix} 2 \\\\ 1 \\\\ -1 \\end{pmatrix}$, $\\overrightarrow{AC} = \\begin{pmatrix} 1 \\\\ 4 \\\\ 1 \\end{pmatrix}$ [B1]\n$\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\begin{pmatrix} 1 \\times 1 - (-1) \\times 4 \\\\ (-1) \\times 1 - 2 \\times 1 \\\\ 2 \\times 4 - 1 \\times 1 \\end{pmatrix}$ [M1]\n$= \\begin{pmatrix} 5 \\\\ -3 \\\\ 7 \\end{pmatrix}$ [A1]\n(b) $\\frac{1}{2}\\sqrt{25 + 9 + 49}$ [M1]\n$= \\dfrac{\\sqrt{83}}{2}$ [A1]\n(c) $\\overrightarrow{AD} = \\begin{pmatrix} -1 \\\\ 2 \\\\ 5 \\end{pmatrix}$ [B1]\n$\\frac{1}{6}\\left|(-1)(5) + (2)(-3) + (5)(7)\\right|$ [M1]\n$= \\frac{24}{6} = 4$ [A1]"
+        },
+        {
+          "id": "fm-d26-01",
+          "marks": 6,
+          "prompt": "The lines $l_1$ and $l_2$ have equations\n$l_1: \\mathbf{r} = \\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix} + \\lambda\\begin{pmatrix} 2 \\\\ 1 \\\\ -1 \\end{pmatrix}$ and $l_2: \\mathbf{r} = \\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix} + \\mu\\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix}$\n(a) Use a vector product to find a vector perpendicular to both lines. (2)\n(b) Hence find the exact shortest distance between the lines. (4)",
+          "hints": [
+            "Take the vector product of the two direction vectors.",
+            "The shortest distance is the length of the projection of any vector joining the lines onto the common perpendicular."
+          ],
+          "solution": "(a) $\\begin{pmatrix} 2 \\\\ 1 \\\\ -1 \\end{pmatrix} \\times \\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -3 \\\\ -1 \\end{pmatrix}$ [M1 A1]\n(b) A vector joining the lines is $\\begin{pmatrix} 3 \\\\ -1 \\\\ 4 \\end{pmatrix} - \\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ -3 \\\\ 4 \\end{pmatrix}$ [B1]\nScalar product with the perpendicular: $2 + 9 - 4 = 7$ [M1]\nLength of the perpendicular vector: $\\sqrt{1 + 9 + 1} = \\sqrt{11}$ [B1]\nShortest distance $= \\dfrac{7}{\\sqrt{11}}$ [A1]"
         }
       ]
     },
@@ -2238,6 +2258,17 @@
             "$10 \\equiv -1 \\pmod{11}$. What does that make the powers of 10?"
           ],
           "solution": "(a) $5^{12} \\equiv 1 \\pmod{13}$ [B1]\n$5^{100} = (5^{12})^8 \\times 5^4 \\equiv 5^4$ [M1]\n$5^2 = 25 \\equiv -1$, so $5^4 \\equiv 1$: the remainder is 1 [A1]\n(b) Write $N = a_0 + 10a_1 + 10^2a_2 + \\ldots$ with digits $a_i$ [M1]\n$10 \\equiv -1 \\pmod{11}$, so $10^k \\equiv (-1)^k$ [M1]\n$N \\equiv a_0 - a_1 + a_2 - \\ldots \\pmod{11}$, so $N \\equiv 0$ exactly when the alternating sum $\\equiv 0$ [A1]"
+        },
+        {
+          "id": "fm-d26-15",
+          "marks": 6,
+          "prompt": "(a) Use the Euclidean algorithm to find the multiplicative inverse of 17 modulo 29. (4)\n(b) Hence solve $17x \\equiv 9 \\pmod{29}$. (2)",
+          "hints": [
+            "Work through the Euclidean algorithm for 29 and 17 until you get remainder 1, then work backwards.",
+            "You want $17p + 29q = 1$. Then $p$ is the inverse, modulo 29.",
+            "For (b), multiply both sides by the inverse."
+          ],
+          "solution": "(a) $29 = 17 + 12$, $17 = 12 + 5$, $12 = 2 \\times 5 + 2$, $5 = 2 \\times 2 + 1$ [M1]\n$1 = 5 - 2 \\times 2 = 5 - 2(12 - 2 \\times 5) = 5 \\times 5 - 2 \\times 12$ [M1]\n$= 5(17 - 12) - 2 \\times 12 = 5 \\times 17 - 7 \\times 12 = 5 \\times 17 - 7(29 - 17) = 12 \\times 17 - 7 \\times 29$ [A1]\nThe inverse of 17 is 12, modulo 29 [A1]\n(b) $x \\equiv 12 \\times 9 = 108 \\pmod{29}$ [M1]\n$x \\equiv 21 \\pmod{29}$ [A1]"
         }
       ]
     },
@@ -2268,6 +2299,17 @@
             "Lagrange's theorem links the order of a subgroup to the order of the group."
           ],
           "solution": "(a) $2 \\times 5 = 10 \\equiv 1$, so the inverse of 2 is 5 [B1]\n$4 \\times 7 = 28 \\equiv 1$, so the inverse of 4 is 7 [B1]\n(b) Powers of 2: $2, 4, 8, 7, 5, 1$ [M1]\nEvery element appears, so 2 generates $G$ [A1]\n$G$ is cyclic [B1]\n(c) $\\{1, 4, 7\\}$ [B1]\n(d) By Lagrange's theorem the order of a subgroup divides the order of the group. [M1]\n4 does not divide 6, so there is no such subgroup. [A1]"
+        },
+        {
+          "id": "fm-d26-02",
+          "marks": 7,
+          "prompt": "The set $G = \\{1, 3, 7, 9\\}$ forms a group under multiplication modulo 10. The set $H = \\{1, 3, 5, 7\\}$ forms a group under multiplication modulo 8.\n(a) Show that $G$ is cyclic and state all its generators. (3)\n(b) Find the order of each element of $H$ other than the identity. (2)\n(c) Determine whether $G$ and $H$ are isomorphic. (2)",
+          "hints": [
+            "Work out the powers of 3 modulo 10. Do you get every element?",
+            "The order of an element is the smallest positive power that gives the identity.",
+            "Isomorphic groups have the same number of elements of each order."
+          ],
+          "solution": "(a) Modulo 10: $3^1 = 3$, $3^2 = 9$, $3^3 = 7$, $3^4 = 1$ [M1]\nThe powers of 3 give every element of $G$, so $G$ is cyclic [A1]\nThe generators are 3 and 7 [B1]\n(b) Modulo 8: $3^2 = 9 \\equiv 1$, $5^2 = 25 \\equiv 1$, $7^2 = 49 \\equiv 1$ [M1]\nSo 3, 5 and 7 all have order 2 [A1]\n(c) $G$ has elements of order 4 but $H$ has none [M1]\nSo $G$ and $H$ are not isomorphic [A1]"
         }
       ]
     },
@@ -2297,6 +2339,17 @@
             "$|z| = 1$ becomes $|iw + 2| = |w - 1|$. Then put $w = u + iv$ and square both sides."
           ],
           "solution": "(a) $w(z - i) = z + 2$ [M1]\n$z(w - 1) = iw + 2$, so $z = \\dfrac{iw + 2}{w - 1}$ [A1]\n(b) $|z| = 1$ gives $|iw + 2| = |w - 1|$ [M1]\n$iw + 2 = (2 - v) + iu$ [B1]\n$(2 - v)^2 + u^2 = (u - 1)^2 + v^2$ [M1 A1]\n$4 - 4v = -2u + 1$ [M1]\n$2u - 4v + 3 = 0$ [A1]"
+        },
+        {
+          "id": "fm-d26-03",
+          "marks": 7,
+          "prompt": "The complex number $z$ satisfies $|z - 3| = 2|z|$.\n(a) Show that the locus of $z$ is a circle, and find its centre and radius. (5)\n(b) Find the greatest possible value of $|z|$, and the value of $z$ for which it occurs. (2)",
+          "hints": [
+            "Write $z = x + \\mathrm{i}y$ and square both sides.",
+            "Complete the square to find the centre and radius.",
+            "$|z|$ is the distance from the origin. The furthest point of the circle lies on the line through the origin and the centre."
+          ],
+          "solution": "(a) $(x - 3)^2 + y^2 = 4(x^2 + y^2)$ [M1 A1]\n$3x^2 + 3y^2 + 6x - 9 = 0$, so $x^2 + y^2 + 2x - 3 = 0$ [A1]\n$(x + 1)^2 + y^2 = 4$, which is a circle [M1]\nCentre $-1$, radius 2 [A1]\n(b) The furthest point from the origin is 2 units to the left of the centre [M1]\n$z = -3$, giving $|z| = 3$ [A1]"
         }
       ]
     },
@@ -2336,6 +2389,16 @@
             "Look for a constant solution first: what value of $F$ would stay the same?"
           ],
           "solution": "(a) $F_{n+1} = 1.2F_n - 100$ [B1]\n$F_0 = 800$ [B1]\n(b) Constant solution: $k = 1.2k - 100$, so $k = 500$ [M1 A1]\n$F_n = A \\times 1.2^n + 500$, and $F_0 = 800$ gives $A = 300$ [M1]\n$F_n = 300 \\times 1.2^n + 500$ [A1]\n(c) 20% of 800 = 160 fish [B1]"
+        },
+        {
+          "id": "fm-d26-14",
+          "marks": 8,
+          "prompt": "A sequence satisfies $u_{n+1} = 2u_n + 3n$ for $n \\geq 0$, with $u_0 = 1$.\n(a) Find a particular solution of the form $u_n = an + b$. (3)\n(b) Hence find $u_n$ in terms of $n$. (3)\n(c) Find the smallest value of $n$ for which $u_n > 1000$. (2)",
+          "hints": [
+            "Substitute $an + b$ for $u_n$ and $a(n + 1) + b$ for $u_{n+1}$, then compare coefficients.",
+            "The general solution is the solution of $u_{n+1} = 2u_n$ plus the particular solution."
+          ],
+          "solution": "(a) $a(n + 1) + b = 2(an + b) + 3n$ [M1]\nCoefficients of $n$: $a = 2a + 3$, so $a = -3$ [A1]\nConstants: $a + b = 2b$, so $b = -3$, giving $u_n = -3n - 3$ [A1]\n(b) General solution: $u_n = A \\times 2^n - 3n - 3$ [M1]\n$u_0 = 1$: $A - 3 = 1$, so $A = 4$ [M1]\n$u_n = 4 \\times 2^n - 3n - 3$ [A1]\n(c) $u_7 = 512 - 24 = 488$ and $u_8 = 1024 - 27 = 997$ [M1]\n$u_9 = 2048 - 30 = 2018$, so the smallest value is $n = 9$ [A1]"
         }
       ]
     },
@@ -2613,6 +2676,17 @@
             "In (c), the centre of mass hangs vertically below $B$. Draw the triangle made by $B$, the centre of mass and side $AB$."
           ],
           "solution": "(a) Areas: 36, 4 and 32 cm² [B1]\n$36 \\times 3 - 4 \\times 5 = 32\\bar{y}$ [M1 A1]\n$\\bar{y} = \\dfrac{88}{32} = 2.75$ cm [A1]\n(b) The lamina is symmetrical about the diagonal $AC$. [B1]\n(c) The centre of mass is 2.75 cm from $AB$ and $6 - 2.75 = 3.25$ cm from $B$ measured along $BA$ [B1]\n$\\tan\\theta = \\dfrac{2.75}{3.25}$ [M1]\n$\\theta = 40.2^\\circ$ [A1]"
+        },
+        {
+          "id": "fm-d26-05",
+          "marks": 8,
+          "prompt": "A uniform T-shaped lamina is made from two rectangles. The stem is 2 cm wide and 8 cm high. The bar is 10 cm wide and 2 cm high, and sits on top of the stem, so that the lamina has a vertical line of symmetry and a total height of 10 cm.\n(a) Find the distance of the centre of mass of the lamina from the bottom of the stem. (4)\nThe lamina is freely suspended from one end of the top edge of the bar and hangs in equilibrium.\n(b) Find the angle that the top edge of the bar makes with the vertical. (4)",
+          "hints": [
+            "The lamina is uniform, so use areas in place of masses. The centre of mass of the bar is 9 cm above the bottom of the stem.",
+            "When a lamina hangs freely, its centre of mass is directly below the point of suspension.",
+            "Draw the line from the corner to the centre of mass. This line is the vertical."
+          ],
+          "solution": "(a) Areas: stem $16$, bar $20$, total $36$ [B1]\nHeights of the centres of mass: stem 4, bar 9 [B1]\n$36\\bar{y} = 16 \\times 4 + 20 \\times 9 = 244$ [M1]\n$\\bar{y} = \\dfrac{61}{9} = 6.78$ cm (3 s.f.) [A1]\n(b) The centre of mass is $10 - \\dfrac{61}{9} = \\dfrac{29}{9}$ cm below the top edge [B1]\nIt is 5 cm along from the corner, measured parallel to the top edge [B1]\n$\\tan\\theta = \\dfrac{29/9}{5}$ [M1]\n$\\theta = 32.8^\\circ$ (3 s.f.) [A1]"
         }
       ]
     },
@@ -2642,6 +2716,16 @@
             "The speed is greatest when the acceleration is zero."
           ],
           "solution": "(a) $v\\dfrac{dv}{dx} = 6 - 2x$ [M1]\n$\\frac{1}{2}v^2 = 6x - x^2 + c$ [A1]\n$v = 0$ at $x = 1$: $c = -5$ [M1]\n$v^2 = 12x - 2x^2 - 10$ [A1]\n(b) Greatest when $a = 0$, so $x = 3$ [M1]\n$v^2 = 36 - 18 - 10 = 8$, speed $2\\sqrt{2} = 2.83$ m s⁻¹ [A1]\n(c) $2x^2 - 12x + 10 = 0$, so $(x - 1)(x - 5) = 0$ [M1]\n$x = 5$ [A1]"
+        },
+        {
+          "id": "fm-d26-04",
+          "marks": 9,
+          "prompt": "A particle moves along the positive $x$-axis. When its displacement from $O$ is $x$ metres, its velocity is $v$ m s⁻¹ and its acceleration is $-0.05v^2$ m s⁻². The particle passes through $O$ with speed 20 m s⁻¹ at time $t = 0$.\n(a) Show that $v = 20e^{-0.05x}$. (4)\n(b) Find the distance the particle has travelled when its speed is 5 m s⁻¹. (2)\n(c) Find the time taken for its speed to fall to 5 m s⁻¹. (3)",
+          "hints": [
+            "For (a) you need $v$ and $x$, so use $a = v\\dfrac{dv}{dx}$.",
+            "For (c) you need $v$ and $t$, so use $a = \\dfrac{dv}{dt}$."
+          ],
+          "solution": "(a) $v\\dfrac{dv}{dx} = -0.05v^2$ [M1]\n$\\displaystyle\\int \\dfrac{1}{v}\\,dv = \\int -0.05\\,dx$, so $\\ln v = -0.05x + c$ [M1 A1]\n$v = 20$ when $x = 0$ gives $c = \\ln 20$, so $v = 20e^{-0.05x}$ [A1]\n(b) $5 = 20e^{-0.05x}$, so $0.05x = \\ln 4$ [M1]\n$x = 20\\ln 4 = 27.7$ m (3 s.f.) [A1]\n(c) $\\dfrac{dv}{dt} = -0.05v^2$, so $\\displaystyle\\int_{20}^{5} -\\dfrac{1}{v^2}\\,dv = \\int_0^T 0.05\\,dt$ [M1]\n$\\dfrac{1}{5} - \\dfrac{1}{20} = 0.05T$ [A1]\n$T = 3$ s [A1]"
         }
       ]
     },
@@ -2675,6 +2759,17 @@
             "Link the speeds at the top and bottom using energy. The particle rises $2 \\times 0.8$ m."
           ],
           "solution": "(a) At the top, with speed $v$: $T + mg = \\dfrac{mv^2}{0.8}$ [M1]\nThe string stays tight if $T \\geq 0$, so $v^2 \\geq 0.8g$ [A1]\nEnergy: $\\frac{1}{2}mu^2 = \\frac{1}{2}mv^2 + mg(1.6)$ [M1 A1]\n$u^2 = v^2 + 3.2g \\geq 4g = 5 \\times 0.8g$ [A1]\nSmallest $u = \\sqrt{39.2} = 6.26$ m s⁻¹ [A1]\n(b) $T - 0.5g = \\dfrac{0.5 \\times 39.2}{0.8}$ [M1]\n$T = 29.4$ N [A1]\n(c) A rod can push as well as pull, so the particle only has to reach the top with speed zero or more. [B1]"
+        },
+        {
+          "id": "fm-d26-06",
+          "marks": 7,
+          "prompt": "A particle of mass 0.4 kg hangs from a fixed point by a light inextensible string of length 1.3 m. The particle moves with constant angular speed $\\omega$ rad s⁻¹ in a horizontal circle of radius 0.5 m, with the string taut. Take $g = 9.8$ m s⁻².\n(a) Find the tension in the string. (3)\n(b) Find the value of $\\omega$. (3)\n(c) The particle is replaced by one of mass 0.8 kg, moving in the same circle. State, with a reason, the effect on $\\omega$. (1)",
+          "hints": [
+            "The string is the hypotenuse of a 0.5, 1.2, 1.3 right-angled triangle.",
+            "Resolve vertically: the particle has no vertical acceleration.",
+            "Horizontally, the component of the tension provides $m r\\omega^2$."
+          ],
+          "solution": "(a) The angle $\\theta$ between the string and the vertical has $\\cos\\theta = \\dfrac{12}{13}$ [B1]\nVertically: $T \\times \\dfrac{12}{13} = 0.4 \\times 9.8$ [M1]\n$T = 4.2$ N (2 s.f.) [A1]\n(b) Horizontally: $T \\times \\dfrac{5}{13} = 0.4 \\times 0.5 \\times \\omega^2$ [M1 A1]\n$\\omega^2 = 8.166...$, so $\\omega = 2.9$ (2 s.f.) [A1]\n(c) No change: dividing the two equations cancels the mass, leaving $r\\omega^2 = g\\tan\\theta$ [B1]"
         }
       ]
     },
@@ -2704,6 +2799,17 @@
             "$\\text{Var}(aX + b) = a^2\\text{Var}(X)$. What is $a$ here?"
           ],
           "solution": "(a) $0 + 0.125 + 0.1 + 0.15$ [M1]\n$= 0.375$ [A1]\n(b) $E(X^2) = 0.25 \\times 0.25 + 0.1 \\times 1 + 0.05 \\times 9 = 0.6125$ [M1 A1]\n$\\text{Var}(X) = 0.6125 - 0.375^2 = 0.472$ (3 s.f.) [A1]\n(c) $E(Y) = 0.5 - 0.375 = 0.125$ [B1]\n$\\text{Var}(Y) = (-1)^2 \\times \\text{Var}(X) = 0.472$ [B1]\n(d) $200 \\times 0.125 = £25$ [B1]"
+        },
+        {
+          "id": "fm-d26-07",
+          "marks": 9,
+          "prompt": "The discrete random variable $X$ has probability function $P(X = x) = kx$ for $x = 1, 2, 3, 4$, where $k$ is a constant.\n(a) Show that $k = 0.1$. (1)\n(b) Find $E(X)$ and $\\text{Var}(X)$. (4)\nThe random variable $Y = 5 - 2X$.\n(c) Find $E(Y)$ and $\\text{Var}(Y)$. (2)\n(d) Find $P(Y > X)$. (2)",
+          "hints": [
+            "The probabilities add up to 1.",
+            "$\\text{Var}(X) = E(X^2) - (E(X))^2$.",
+            "$\\text{Var}(aX + b) = a^2\\,\\text{Var}(X)$. A variance can't be negative."
+          ],
+          "solution": "(a) $k + 2k + 3k + 4k = 1$, so $10k = 1$ and $k = 0.1$ [B1]\n(b) $E(X) = 1(0.1) + 2(0.2) + 3(0.3) + 4(0.4) = 3$ [M1 A1]\n$E(X^2) = 1(0.1) + 4(0.2) + 9(0.3) + 16(0.4) = 10$ [M1]\n$\\text{Var}(X) = 10 - 3^2 = 1$ [A1]\n(c) $E(Y) = 5 - 2 \\times 3 = -1$ [B1]\n$\\text{Var}(Y) = (-2)^2 \\times 1 = 4$ [B1]\n(d) $5 - 2X > X$ means $X < \\dfrac{5}{3}$ [M1]\n$P(X = 1) = 0.1$ [A1]"
         }
       ]
     },
@@ -2834,6 +2940,17 @@
             "Find the probability of 3 or fewer, assuming that nothing has changed."
           ],
           "solution": "(a) $H_0: \\lambda = 8$, $H_1: \\lambda < 8$ (per 2 km) [B1]\n$X \\sim Po(8)$ [M1]\n$P(X \\leq 3) = 0.0424$ [A1]\n$0.0424 < 0.05$, so reject $H_0$ [M1]\nThere is evidence that the rate of potholes has gone down. [A1]\n(b) $P(X \\leq 4) = 0.0996 > 0.05$, so the critical region is $X \\leq 3$ [B1]\nActual significance level 4.24% [B1]"
+        },
+        {
+          "id": "fm-d26-08",
+          "marks": 9,
+          "prompt": "A helpline receives calls at random at an average rate of 3 per hour. After an advert, the manager believes that the rate has increased, and counts the number of calls, $X$, in a random 2-hour period.\n(a) State suitable hypotheses for a test. (1)\n(b) Find the critical region for the test at the 5% level of significance. (3)\n(c) State the probability of a Type I error. (1)\nThe true rate after the advert is 5 calls per hour.\n(d) Find the probability of a Type II error. (3)\n(e) Suggest one way to change the test so that both types of error become less likely. (1)",
+          "hints": [
+            "The mean number of calls in 2 hours under $H_0$ is 6.",
+            "You need the smallest $c$ for which $P(X \\geq c) \\leq 0.05$.",
+            "A Type II error means not rejecting $H_0$ when it is false. Use the new mean for 2 hours."
+          ],
+          "solution": "(a) $H_0: \\lambda = 6$, $H_1: \\lambda > 6$, where $\\lambda$ is the mean number of calls in 2 hours [B1]\n(b) $X \\sim \\text{Po}(6)$: $P(X \\geq 10) = 0.0839$ [M1]\n$P(X \\geq 11) = 0.0426$ [A1]\nCritical region: $X \\geq 11$ [A1]\n(c) 0.0426 [B1]\n(d) Now $X \\sim \\text{Po}(10)$ [B1]\n$P(\\text{Type II error}) = P(X \\leq 10)$ [M1]\n$= 0.583$ [A1]\n(e) Count calls over a longer period of time [B1]"
         }
       ]
     },
@@ -2863,6 +2980,17 @@
             "Use variance $\\dfrac{\\sigma^2}{n}$ for the sample mean."
           ],
           "solution": "(a) $\\bar{X} \\approx N\\left(14, \\dfrac{81}{50}\\right)$ [M1 A1]\n$P(\\bar{X} > 16) = P\\left(Z > \\dfrac{2}{1.2728}\\right) = P(Z > 1.571)$ [M1]\n$= 0.058$ [A1]\n(b) The central limit theorem only applies when the sample is large. [B1]\nThe original distribution isn't normal, so for 5 customers the mean may not be close to normal. [B1]"
+        },
+        {
+          "id": "fm-d26-09",
+          "marks": 7,
+          "prompt": "The number of faults in a roll of cloth has a Poisson distribution with mean 4. The mean number of faults per roll in a random sample of $n$ rolls is $\\bar{X}$.\n(a) For $n = 50$, use the central limit theorem to estimate $P(\\bar{X} > 4.5)$. (4)\n(b) Find the smallest value of $n$ for which the central limit theorem gives $P(\\bar{X} > 4.2) < 0.05$. (3)",
+          "hints": [
+            "For a Poisson distribution the variance equals the mean.",
+            "$\\bar{X}$ is approximately $N\\left(\\mu, \\dfrac{\\sigma^2}{n}\\right)$ for large $n$.",
+            "For (b), the $z$-value of 4.2 must be greater than 1.6449."
+          ],
+          "solution": "(a) $\\mu = 4$ and $\\sigma^2 = 4$ [B1]\n$\\bar{X} \\approx N\\left(4, \\dfrac{4}{50}\\right) = N(4, 0.08)$ [M1 A1]\n$P(\\bar{X} > 4.5) = P(Z > 1.768) = 0.0385$ [A1]\n(b) $\\dfrac{4.2 - 4}{2/\\sqrt{n}} > 1.6449$ [M1]\n$\\sqrt{n} > 16.449$, so $n > 270.6$ [A1]\nThe smallest value is $n = 271$ [A1]"
         }
       ]
     },
@@ -2937,6 +3065,17 @@
             "$\\text{Var}(X) = G''(1) + G'(1) - (G'(1))^2$"
           ],
           "solution": "(a) $G(1) = k \\times 4^2 = 1$, so $k = \\frac{1}{16}$ [B1]\n(b) $G(t) = \\frac{1}{16}(1 + t)^4$, and the coefficient of $t$ is wanted [M1]\n$P(X = 1) = \\frac{4}{16} = \\frac{1}{4}$ [A1]\n(c) $G'(t) = \\frac{1}{4}(1 + t)^3$ [M1]\n$E(X) = G'(1) = 2$ [A1]\n$G''(t) = \\frac{3}{4}(1 + t)^2$, so $G''(1) = 3$ [M1]\n$\\text{Var}(X) = 3 + 2 - 4 = 1$ [A1]\n(d) $X \\sim B\\left(4, \\frac{1}{2}\\right)$ [B1]"
+        },
+        {
+          "id": "fm-d26-10",
+          "marks": 8,
+          "prompt": "The random variable $X$ has probability generating function $G_X(t) = \\dfrac{t}{3 - 2t}$.\n(a) Verify that $G_X(1) = 1$ and explain why this must be true. (2)\n(b) Find $P(X = 1)$ and $P(X = 2)$. (2)\n(c) Use $G_X(t)$ to find $E(X)$ and $\\text{Var}(X)$. (4)",
+          "hints": [
+            "$G_X(1)$ is the sum of all the probabilities.",
+            "Write $\\dfrac{t}{3 - 2t} = \\dfrac{t}{3}\\left(1 - \\dfrac{2t}{3}\\right)^{-1}$ and expand.",
+            "$E(X) = G_X'(1)$ and $\\text{Var}(X) = G_X''(1) + G_X'(1) - \\left(G_X'(1)\\right)^2$."
+          ],
+          "solution": "(a) $G_X(1) = \\dfrac{1}{3 - 2} = 1$ [B1]\n$G_X(1) = \\sum P(X = x)$, and the probabilities must add up to 1 [B1]\n(b) $\\dfrac{t}{3}\\left(1 + \\dfrac{2t}{3} + \\ldots\\right) = \\dfrac{1}{3}t + \\dfrac{2}{9}t^2 + \\ldots$ [M1]\n$P(X = 1) = \\dfrac{1}{3}$ and $P(X = 2) = \\dfrac{2}{9}$ [A1]\n(c) $G_X'(t) = \\dfrac{(3 - 2t) + 2t}{(3 - 2t)^2} = \\dfrac{3}{(3 - 2t)^2}$ [M1]\n$E(X) = G_X'(1) = 3$ [A1]\n$G_X''(t) = \\dfrac{12}{(3 - 2t)^3}$, so $G_X''(1) = 12$ [M1]\n$\\text{Var}(X) = 12 + 3 - 9 = 6$ [A1]"
         }
       ]
     },
@@ -2966,6 +3105,17 @@
             "For (b), work out how many times bigger the list is, then square it."
           ],
           "solution": "(a) Pivot 5: $\\quad 5 \\mid 17 \\quad 9 \\quad 24 \\quad 13 \\quad 30 \\quad 11$ [M1]\nPivot 13: $\\quad 5 \\quad 9 \\quad 11 \\mid 13 \\mid 17 \\quad 24 \\quad 30$ [A1]\nPivots 11 and 24: $\\quad 5 \\quad 9 \\mid 11 \\mid 13 \\mid 17 \\mid 24 \\mid 30$ [A1]\nEvery sublist now has one item: $5, 9, 11, 13, 17, 24, 30$ [A1]\n(b) The list is 25 times longer, so the time is $25^2 = 625$ times longer [M1]\n$0.4 \\times 625 = 250$ seconds [A1]\n(c) $6 + 5 + 4 + 3 + 2 + 1 = 21$ [B1]"
+        },
+        {
+          "id": "fm-d26-11",
+          "marks": 8,
+          "prompt": "A joiner needs these lengths of wood, in units of 10 cm:\n8, 13, 5, 9, 12, 4, 6, 11, 3, 7\nThe wood is sold in planks of length 20 units.\n(a) Use the first-fit bin packing algorithm to decide how to cut the planks. (3)\n(b) Use the first-fit decreasing algorithm to decide how to cut the planks. (3)\n(c) Show that both answers use the smallest possible number of planks. (2)",
+          "hints": [
+            "In first-fit, take the lengths in the order given. Put each one in the first plank with enough room.",
+            "For first-fit decreasing, write the list from largest to smallest before you start.",
+            "Add up all the lengths and divide by 20 to find a lower bound."
+          ],
+          "solution": "(a) Plank 1: 8, 5, 4, 3 [M1]\nPlank 2: 13, 6 and Plank 3: 9, 11 [A1]\nPlank 4: 12, 7 [A1]\n(b) In order: 13, 12, 11, 9, 8, 7, 6, 5, 4, 3 [B1]\nPlank 1: 13, 7. Plank 2: 12, 8. Plank 3: 11, 9 [M1]\nPlank 4: 6, 5, 4, 3 [A1]\n(c) The total length is 78, and $78 \\div 20 = 3.9$ [M1]\nAt least 4 planks are needed, and both methods use 4, so both are optimal [A1]"
         }
       ]
     },
@@ -3000,6 +3150,17 @@
             "Prim's algorithm grows one connected tree from the starting vertex."
           ],
           "solution": "(a) Order: DF 3, BC 4, AC 5, CD 6, then AB 7 and EF 7 [M1]\nAccept DF, BC, AC, CD [A1]\nReject AB (it makes the cycle ABC) [B1]\nAccept EF, which completes the tree with 5 arcs [A1]\n(b) $3 + 4 + 5 + 6 + 7 = 25$ km [B1]\n(c) Prim's always adds the shortest arc joining a new vertex to the tree already built, so the tree is connected at every stage and cycles never need checking. [B1]\nFirst arcs: AC, BC [B1]\nthen CD [B1]"
+        },
+        {
+          "id": "fm-d26-12",
+          "marks": 8,
+          "prompt": "A network of footpaths joins $S$, $A$, $B$, $C$, $D$ and $T$. The lengths of the paths, in km, are:\nSA 4, SB 7, AB 2, AC 9, BC 5, BD 11, CD 4, CT 10, DT 5\n(a) Use Dijkstra's algorithm to find the length of the shortest route from $S$ to $T$. Show the final value at each vertex, and state the route. (6)\n(b) Path $AB$ is closed. Find the new shortest route from $S$ to $T$ and its length. (2)",
+          "hints": [
+            "Always make the smallest working value permanent next, then update its neighbours.",
+            "To find the route, work back from $T$: which path gives exactly the difference between the final values?",
+            "For (b), $B$ now has to be reached directly from $S$. Update every value that came through $AB$."
+          ],
+          "solution": "(a) $S = 0$. Working values $A = 4$, $B = 7$, so make $A = 4$ permanent [M1]\nFrom $A$: $B = 6$, $C = 13$. Make $B = 6$ permanent [A1]\nFrom $B$: $C = 11$, $D = 17$. Make $C = 11$ permanent [M1]\nFrom $C$: $D = 15$, $T = 21$. Make $D = 15$ permanent, then $T = 20$ [A1]\nShortest length 20 km [A1]\nRoute: $S\\,A\\,B\\,C\\,D\\,T$ [A1]\n(b) Now $B = 7$, $C = 12$ and $D = 16$, so $T = 21$ [M1]\nRoute $S\\,B\\,C\\,D\\,T$, length 21 km [A1]"
         }
       ]
     },
