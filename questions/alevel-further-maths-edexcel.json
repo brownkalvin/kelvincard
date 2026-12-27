@@ -2343,13 +2343,13 @@
         {
           "id": "fm-d26-03",
           "marks": 7,
-          "prompt": "The complex number $z$ satisfies $|z - 3| = 2|z|$.\n(a) Show that the locus of $z$ is a circle, and find its centre and radius. (5)\n(b) Find the greatest possible value of $|z|$, and the value of $z$ for which it occurs. (2)",
+          "prompt": "The complex number $z$ satisfies $|z - 4 - 4\\mathrm{i}| = 3|z|$.\n(a) Show that the locus of $z$ is a circle, and find its centre and exact radius. (5)\n(b) Find the greatest possible value of $|z|$, and the value of $z$ for which it occurs. (2)",
           "hints": [
             "Write $z = x + \\mathrm{i}y$ and square both sides.",
-            "Complete the square to find the centre and radius.",
+            "Complete the square in $x$ and in $y$ to find the centre and radius.",
             "$|z|$ is the distance from the origin. The furthest point of the circle lies on the line through the origin and the centre."
           ],
-          "solution": "(a) $(x - 3)^2 + y^2 = 4(x^2 + y^2)$ [M1 A1]\n$3x^2 + 3y^2 + 6x - 9 = 0$, so $x^2 + y^2 + 2x - 3 = 0$ [A1]\n$(x + 1)^2 + y^2 = 4$, which is a circle [M1]\nCentre $-1$, radius 2 [A1]\n(b) The furthest point from the origin is 2 units to the left of the centre [M1]\n$z = -3$, giving $|z| = 3$ [A1]"
+          "solution": "(a) $(x - 4)^2 + (y - 4)^2 = 9(x^2 + y^2)$ [M1 A1]\n$8x^2 + 8y^2 + 8x + 8y - 32 = 0$, so $x^2 + y^2 + x + y - 4 = 0$ [A1]\n$\\left(x + \\dfrac{1}{2}\\right)^2 + \\left(y + \\dfrac{1}{2}\\right)^2 = \\dfrac{9}{2}$, which is a circle [M1]\nCentre $-\\dfrac{1}{2} - \\dfrac{1}{2}\\mathrm{i}$, radius $\\dfrac{3\\sqrt{2}}{2}$ [A1]\n(b) The centre is $\\dfrac{\\sqrt{2}}{2}$ from the origin, so the greatest $|z|$ is $\\dfrac{\\sqrt{2}}{2} + \\dfrac{3\\sqrt{2}}{2}$ [M1]\n$= 2\\sqrt{2}$, when $z = -2 - 2\\mathrm{i}$ [A1]"
         }
       ]
     },
@@ -2393,12 +2393,12 @@
         {
           "id": "fm-d26-14",
           "marks": 8,
-          "prompt": "A sequence satisfies $u_{n+1} = 2u_n + 3n$ for $n \\geq 0$, with $u_0 = 1$.\n(a) Find a particular solution of the form $u_n = an + b$. (3)\n(b) Hence find $u_n$ in terms of $n$. (3)\n(c) Find the smallest value of $n$ for which $u_n > 1000$. (2)",
+          "prompt": "A sequence satisfies $u_{n+1} = 3u_n - 4n$ for $n \\geq 0$, with $u_0 = 2$.\n(a) Find a particular solution of the form $u_n = an + b$. (3)\n(b) Hence find $u_n$ in terms of $n$. (3)\n(c) Find the smallest value of $n$ for which $u_n > 1000$. (2)",
           "hints": [
             "Substitute $an + b$ for $u_n$ and $a(n + 1) + b$ for $u_{n+1}$, then compare coefficients.",
-            "The general solution is the solution of $u_{n+1} = 2u_n$ plus the particular solution."
+            "The general solution is the solution of $u_{n+1} = 3u_n$ plus the particular solution."
           ],
-          "solution": "(a) $a(n + 1) + b = 2(an + b) + 3n$ [M1]\nCoefficients of $n$: $a = 2a + 3$, so $a = -3$ [A1]\nConstants: $a + b = 2b$, so $b = -3$, giving $u_n = -3n - 3$ [A1]\n(b) General solution: $u_n = A \\times 2^n - 3n - 3$ [M1]\n$u_0 = 1$: $A - 3 = 1$, so $A = 4$ [M1]\n$u_n = 4 \\times 2^n - 3n - 3$ [A1]\n(c) $u_7 = 512 - 24 = 488$ and $u_8 = 1024 - 27 = 997$ [M1]\n$u_9 = 2048 - 30 = 2018$, so the smallest value is $n = 9$ [A1]"
+          "solution": "(a) $a(n + 1) + b = 3(an + b) - 4n$ [M1]\nCoefficients of $n$: $a = 3a - 4$, so $a = 2$ [A1]\nConstants: $a + b = 3b$, so $b = 1$, giving $u_n = 2n + 1$ [A1]\n(b) General solution: $u_n = A \\times 3^n + 2n + 1$ [M1]\n$u_0 = 2$: $A + 1 = 2$, so $A = 1$ [M1]\n$u_n = 3^n + 2n + 1$ [A1]\n(c) $u_6 = 729 + 13 = 742$ [M1]\n$u_7 = 2187 + 15 = 2202$, so the smallest value is $n = 7$ [A1]"
         }
       ]
     },
@@ -2803,13 +2803,13 @@
         {
           "id": "fm-d26-07",
           "marks": 9,
-          "prompt": "The discrete random variable $X$ has probability function $P(X = x) = kx$ for $x = 1, 2, 3, 4$, where $k$ is a constant.\n(a) Show that $k = 0.1$. (1)\n(b) Find $E(X)$ and $\\text{Var}(X)$. (4)\nThe random variable $Y = 5 - 2X$.\n(c) Find $E(Y)$ and $\\text{Var}(Y)$. (2)\n(d) Find $P(Y > X)$. (2)",
+          "prompt": "The discrete random variable $X$ has probability function $P(X = x) = kx^2$ for $x = 1, 2, 3$, where $k$ is a constant.\n(a) Show that $k = \\dfrac{1}{14}$. (1)\n(b) Find the exact values of $E(X)$ and $\\text{Var}(X)$. (4)\nThe random variable $Y = 10 - 7X$.\n(c) Find $E(Y)$ and $\\text{Var}(Y)$. (2)\n(d) Find $P(Y > X)$. (2)",
           "hints": [
             "The probabilities add up to 1.",
             "$\\text{Var}(X) = E(X^2) - (E(X))^2$.",
             "$\\text{Var}(aX + b) = a^2\\,\\text{Var}(X)$. A variance can't be negative."
           ],
-          "solution": "(a) $k + 2k + 3k + 4k = 1$, so $10k = 1$ and $k = 0.1$ [B1]\n(b) $E(X) = 1(0.1) + 2(0.2) + 3(0.3) + 4(0.4) = 3$ [M1 A1]\n$E(X^2) = 1(0.1) + 4(0.2) + 9(0.3) + 16(0.4) = 10$ [M1]\n$\\text{Var}(X) = 10 - 3^2 = 1$ [A1]\n(c) $E(Y) = 5 - 2 \\times 3 = -1$ [B1]\n$\\text{Var}(Y) = (-2)^2 \\times 1 = 4$ [B1]\n(d) $5 - 2X > X$ means $X < \\dfrac{5}{3}$ [M1]\n$P(X = 1) = 0.1$ [A1]"
+          "solution": "(a) $k + 4k + 9k = 1$, so $14k = 1$ and $k = \\dfrac{1}{14}$ [B1]\n(b) $E(X) = \\dfrac{1 \\times 1 + 2 \\times 4 + 3 \\times 9}{14} = \\dfrac{36}{14} = \\dfrac{18}{7}$ [M1 A1]\n$E(X^2) = \\dfrac{1 \\times 1 + 4 \\times 4 + 9 \\times 9}{14} = \\dfrac{98}{14} = 7$ [M1]\n$\\text{Var}(X) = 7 - \\left(\\dfrac{18}{7}\\right)^2 = \\dfrac{19}{49}$ [A1]\n(c) $E(Y) = 10 - 7 \\times \\dfrac{18}{7} = -8$ [B1]\n$\\text{Var}(Y) = (-7)^2 \\times \\dfrac{19}{49} = 19$ [B1]\n(d) $10 - 7X > X$ means $X < \\dfrac{5}{4}$ [M1]\n$P(X = 1) = \\dfrac{1}{14}$ [A1]"
         }
       ]
     },

@@ -999,12 +999,22 @@
           "id": "gcse-h-d26-07",
           "marks": 4,
           "calculator": false,
-          "prompt": "A square has sides of length $(x + 2)$ cm. An equilateral triangle has sides of length $(2x + 1)$ cm, where $x > 0$.\nThe perimeter of the square is greater than the perimeter of the triangle.\n(a) Show that $x < 2.5$. (3)\n(b) $x$ is an integer. Work out the greatest possible perimeter of the square. (1)",
+          "prompt": "A square has sides of length $(x + 2)$ cm. An equilateral triangle has sides of length $(2x + 1)$ cm, where $x > 0$.\nThe perimeter of the square is greater than the perimeter of the triangle.\n(a) Form and solve an inequality to show which values of $x$ are possible. Write it as $x < k$. (3)\n(b) $x$ is an integer. Work out the greatest possible perimeter of the square. (1)",
           "hints": [
             "Write each perimeter in terms of $x$, then join them with $>$.",
-            "For (b), use the largest whole number less than 2.5."
+            "For (b), use the largest whole number that your inequality allows."
           ],
           "parts": [
+            {
+              "label": "a",
+              "answers": [
+                "x<2.5",
+                "2.5>x",
+                "x<5/2",
+                "0<x<2.5",
+                "2.5"
+              ]
+            },
             {
               "label": "b",
               "answers": [
@@ -1236,21 +1246,29 @@
           "id": "gcse-h-d26-09",
           "marks": 6,
           "calculator": false,
-          "prompt": "The sides of a right-angled triangle are $x$ cm, $(x + 7)$ cm and $(x + 8)$ cm.\n(a) Show that $x^2 - 2x - 15 = 0$. (3)\n(b) Work out the area of the triangle. (3)",
+          "prompt": "A triangle has base $(2x + 1)$ cm and perpendicular height $(x - 2)$ cm. Its area is 26 cm².\n(a) The equation for $x$ can be written as $2x^2 - 3x - p = 0$, where $p$ is an integer. Work out the value of $p$. (3)\n(b) Work out the length of the base. (3)",
           "hints": [
-            "The longest side is the hypotenuse. Use Pythagoras' theorem.",
-            "Factorise to find $x$. A length can't be negative."
+            "Area of a triangle = ½ × base × height. Multiply both sides by 2 before you expand.",
+            "To factorise, look for two numbers that multiply to $2 \\times (-54)$ and add to $-3$.",
+            "A height can't be negative. Which value of $x$ does that rule out?"
           ],
           "parts": [
             {
+              "label": "a",
+              "answers": [
+                "54",
+                "p=54"
+              ]
+            },
+            {
               "label": "b",
               "answers": [
-                "30 cm²",
-                "30"
+                "13 cm",
+                "13"
               ]
             }
           ],
-          "solution": "(a) $x^2 + (x + 7)^2 = (x + 8)^2$ [M1]\n$x^2 + x^2 + 14x + 49 = x^2 + 16x + 64$ [M1]\n$x^2 - 2x - 15 = 0$ [A1]\n(b) $(x - 5)(x + 3) = 0$ [M1]\n$x = 5$, since $x > 0$ [A1]\nThe shorter sides are 5 cm and 12 cm: area $= \\dfrac{1}{2} \\times 5 \\times 12 = 30$ cm² [A1]"
+          "solution": "(a) $\\dfrac{1}{2}(2x + 1)(x - 2) = 26$ [M1]\n$2x^2 - 3x - 2 = 52$ [M1]\n$2x^2 - 3x - 54 = 0$, so $p = 54$ [A1]\n(b) $(2x + 9)(x - 6) = 0$ [M1]\n$x = 6$, since $x = -4.5$ would make the height negative [A1]\nBase $= 2 \\times 6 + 1 = 13$ cm [A1]"
         }
       ]
     },
@@ -1547,7 +1565,7 @@
           "id": "gcse-h-d26-10",
           "marks": 7,
           "calculator": false,
-          "prompt": "$A$ is the point $(2, 1)$ and $B$ is the point $(6, 9)$.\n(a) Show that the perpendicular bisector of $AB$ has equation $x + 2y = 14$. (4)\n(b) The perpendicular bisector crosses the $x$-axis at $C$. Work out the area of triangle $ABC$. (3)",
+          "prompt": "$A$ is the point $(2, 1)$ and $B$ is the point $(6, 9)$.\n(a) The perpendicular bisector of $AB$ has equation $x + 2y = c$. Work out the value of $c$. (4)\n(b) The perpendicular bisector crosses the $x$-axis at $C$. Work out the area of triangle $ABC$. (3)",
           "hints": [
             "The perpendicular bisector goes through the midpoint of $AB$.",
             "Perpendicular gradients multiply to $-1$.",
@@ -1555,11 +1573,18 @@
           ],
           "parts": [
             {
+              "label": "a",
+              "answers": [
+                "14",
+                "c=14"
+              ]
+            },
+            {
               "label": "b",
               "answer": "50"
             }
           ],
-          "solution": "(a) Midpoint of $AB = (4, 5)$ [B1]\nGradient of $AB = \\dfrac{9 - 1}{6 - 2} = 2$, so the perpendicular gradient is $-\\dfrac{1}{2}$ [M1]\n$y - 5 = -\\dfrac{1}{2}(x - 4)$ [M1]\n$2y - 10 = -x + 4$, so $x + 2y = 14$ [A1]\n(b) $y = 0$ gives $C = (14, 0)$ [B1]\n$AB = \\sqrt{4^2 + 8^2} = \\sqrt{80}$ and the height is $\\sqrt{10^2 + 5^2} = \\sqrt{125}$ [M1]\nArea $= \\dfrac{1}{2} \\times \\sqrt{80 \\times 125} = \\dfrac{1}{2} \\times 100 = 50$ square units [A1]"
+          "solution": "(a) Midpoint of $AB = (4, 5)$ [B1]\nGradient of $AB = \\dfrac{9 - 1}{6 - 2} = 2$, so the perpendicular gradient is $-\\dfrac{1}{2}$ [M1]\n$y - 5 = -\\dfrac{1}{2}(x - 4)$ [M1]\n$2y - 10 = -x + 4$, so $x + 2y = 14$ and $c = 14$ [A1]\n(b) $y = 0$ gives $C = (14, 0)$ [B1]\n$AB = \\sqrt{4^2 + 8^2} = \\sqrt{80}$ and the height is $\\sqrt{10^2 + 5^2} = \\sqrt{125}$ [M1]\nArea $= \\dfrac{1}{2} \\times \\sqrt{80 \\times 125} = \\dfrac{1}{2} \\times 100 = 50$ square units [A1]"
         }
       ]
     },
@@ -2327,21 +2352,29 @@
           "id": "gcse-h-d26-12",
           "marks": 4,
           "calculator": true,
-          "prompt": "The time, $T$ seconds, for one swing of a pendulum of length $L$ metres is given by $T = 2\\pi\\sqrt{\\dfrac{L}{g}}$\n(a) Make $L$ the subject of the formula. (3)\n(b) Work out the length of a pendulum with $T = 2$ when $g = 9.8$. Give your answer in metres, correct to 3 significant figures. (1)",
+          "prompt": "The time, $T$ seconds, for one swing of a pendulum of length $L$ metres is given by $T = 2\\pi\\sqrt{\\dfrac{L}{g}}$\n(a) The formula can be rearranged to $L = \\dfrac{gT^2}{k\\pi^2}$, where $k$ is an integer. Work out the value of $k$. (3)\n(b) Work out the length of a pendulum with $T = 2$ when $g = 9.8$. Give your answer in metres, correct to 3 significant figures. (1)",
           "hints": [
             "Divide by $2\\pi$ first, so that the square root is on its own.",
             "Square both sides to remove the square root. Square the whole of the other side."
           ],
           "parts": [
             {
+              "label": "a",
+              "answers": [
+                "4",
+                "k=4"
+              ]
+            },
+            {
               "label": "b",
               "answers": [
                 "0.993 m",
                 "0.993"
-              ]
+              ],
+              "tolerance": 0.0005
             }
           ],
-          "solution": "(a) $\\dfrac{T}{2\\pi} = \\sqrt{\\dfrac{L}{g}}$ [M1]\n$\\dfrac{T^2}{4\\pi^2} = \\dfrac{L}{g}$ [M1]\n$L = \\dfrac{gT^2}{4\\pi^2}$ [A1]\n(b) $L = \\dfrac{9.8 \\times 4}{4\\pi^2} = 0.993$ m [B1]"
+          "solution": "(a) $\\dfrac{T}{2\\pi} = \\sqrt{\\dfrac{L}{g}}$ [M1]\n$\\dfrac{T^2}{4\\pi^2} = \\dfrac{L}{g}$ [M1]\n$L = \\dfrac{gT^2}{4\\pi^2}$, so $k = 4$ [A1]\n(b) $L = \\dfrac{9.8 \\times 4}{4\\pi^2} = 0.993$ m [B1]"
         }
       ]
     },
@@ -2921,7 +2954,11 @@
             "81°",
             "81"
           ],
-          "solution": "Interior angle of a regular pentagon $= 540° \\div 5 = 108°$ [M1]\nAngle $EAG = 108° - 90° = 18°$ [M1]\n$AE = AB = AG$, so triangle $AEG$ is isosceles [B1]\nAngle $AEG = (180° - 18°) \\div 2 = 81°$ [A1]"
+          "solution": "Interior angle of a regular pentagon $= 540° \\div 5 = 108°$ [M1]\nAngle $EAG = 108° - 90° = 18°$ [M1]\n$AE = AB = AG$, so triangle $AEG$ is isosceles [B1]\nAngle $AEG = (180° - 18°) \\div 2 = 81°$ [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 250 220\" width=\"250\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M69.2 191.9 L180.8 191.9 L215.4 85.6 L125 20 L34.6 85.6 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M69.2 191.9 L180.8 191.9 L180.8 80.2 L69.2 80.2 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M34.6 85.6 L69.2 80.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><text x=\"63.2\" y=\"206.9\" text-anchor=\"middle\">A</text><text x=\"186.8\" y=\"206.9\" text-anchor=\"middle\">B</text><text x=\"227.4\" y=\"89.6\" text-anchor=\"middle\">C</text><text x=\"125\" y=\"13\" text-anchor=\"middle\">D</text><text x=\"22.6\" y=\"89.6\" text-anchor=\"middle\">E</text><text x=\"170.8\" y=\"96.2\" text-anchor=\"middle\">F</text><text x=\"71.2\" y=\"74.2\" text-anchor=\"middle\">G</text></g></svg>",
+            "alt": "Regular pentagon ABCDE with A and B at the bottom. Square ABFG is inside it, standing on AB. E and G are joined by a dashed line."
+          }
         }
       ]
     },
@@ -3119,7 +3156,8 @@
               "answers": [
                 "9.23 cm",
                 "9.23"
-              ]
+              ],
+              "tolerance": 0.005
             }
           ],
           "solution": "(a) Half-diagonals are 5 cm and 12 cm, and they meet at right angles [M1]\nSide $= \\sqrt{5^2 + 12^2} = 13$ cm [M1]\nPerimeter $= 4 \\times 13 = 52$ cm [A1]\n(b) Area $= \\dfrac{1}{2} \\times 10 \\times 24 = 120$ cm² [M1]\nDistance $= 120 \\div 13 = 9.23$ cm [A1]"
@@ -3221,17 +3259,21 @@
           "id": "gcse-h-d26-18",
           "marks": 5,
           "calculator": true,
-          "prompt": "$A$ and $B$ are two points on level ground, in a straight line with the foot of a vertical tower. $B$ is 40 m closer to the tower than $A$. The angle of elevation of the top of the tower is 35° from $A$ and 52° from $B$.\nWork out the height of the tower. Give your answer correct to 3 significant figures. (5)",
+          "prompt": "Two buoys, $P$ and $Q$, are in a straight line with the foot of a vertical cliff. From the top of the cliff, 75 m above the sea, the angle of depression of $P$ is 41° and the angle of depression of $Q$ is 28°.\nWork out the distance between the buoys. Give your answer correct to 3 significant figures. (5)",
           "hints": [
-            "Draw a sketch and call the distance from $B$ to the foot of the tower $d$.",
-            "Write the height in two ways, using $\\tan 35°$ and $\\tan 52°$, and set them equal."
+            "The angle of depression is measured down from the horizontal. It equals the angle of elevation of the cliff top from the buoy.",
+            "Work out how far each buoy is from the foot of the cliff, then subtract."
           ],
           "answers": [
-            "61.8 m",
-            "61.8"
+            "54.8 m",
+            "54.8"
           ],
           "tolerance": 0.05,
-          "solution": "Let $d$ m be the distance from $B$ to the tower and $h$ m the height. Then $h = d\\tan 52°$ [M1]\n$h = (d + 40)\\tan 35°$ [M1]\n$d(\\tan 52° - \\tan 35°) = 40\\tan 35°$ [M1]\n$d = 48.3...$ [A1]\n$h = 48.3... \\times \\tan 52° = 61.8$ m [A1]"
+          "solution": "Distance to $P$: $\\tan 41° = \\dfrac{75}{d}$ [M1]\n$d = \\dfrac{75}{\\tan 41°} = 86.27...$ m [A1]\nDistance to $Q$: $\\dfrac{75}{\\tan 28°}$ [M1]\n$= 141.05...$ m [A1]\n$PQ = 141.05... - 86.27... = 54.8$ m [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 330 195\" width=\"330\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M50 165 L50 45 L275.7 165 L50 165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M50 45 L188 165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M50 45 L225 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><path d=\"M104.7 74.1 A62 62 0 0 0 112 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M78.7 69.9 A38 38 0 0 0 88 45\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"130\" y=\"67\" text-anchor=\"middle\">28°</text><text x=\"58\" y=\"91\" text-anchor=\"start\">41°</text><text x=\"42\" y=\"110\" text-anchor=\"end\">75 m</text><text x=\"188\" y=\"183\" text-anchor=\"middle\">P</text><text x=\"275.7\" y=\"183\" text-anchor=\"middle\">Q</text><path d=\"M50 155 L60 155 L60 165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/></g></svg>",
+            "alt": "A vertical cliff 75 m high. P and Q are on the sea in line with its foot, with Q further away. From the top, the angles of depression are 41 degrees to P and 28 degrees to Q."
+          }
         }
       ]
     },
@@ -3441,28 +3483,33 @@
           "id": "gcse-h-d26-19",
           "marks": 4,
           "calculator": false,
-          "prompt": "$A$, $B$ and $C$ are points on a circle, centre $O$. The tangents at $A$ and $B$ meet at $P$. Angle $APB = 48°$. $C$ is on the major arc $AB$.\n(a) Work out the size of angle $ACB$. (3)\n(b) Work out the size of angle $OAB$. (1)",
+          "prompt": "$A$, $B$, $C$ and $D$ are points on a circle. $BD$ is a diameter. $AT$ is the tangent to the circle at $A$. Angle $DAT = 38°$.\n(a) Work out the size of angle $ADB$. (3)\n(b) Angle $ABC = 101°$. Work out the size of angle $ADC$. (1)",
           "hints": [
-            "A tangent meets the radius at 90°, so you know two angles in the quadrilateral $OAPB$.",
-            "The angle at the centre is twice the angle at the circumference."
+            "The alternate segment theorem links angle $DAT$ to an angle in triangle $ABD$.",
+            "What is the angle in a semicircle?",
+            "For (b), look at the quadrilateral $ABCD$."
           ],
           "parts": [
             {
               "label": "a",
               "answers": [
-                "66°",
-                "66"
+                "52°",
+                "52"
               ]
             },
             {
               "label": "b",
               "answers": [
-                "24°",
-                "24"
+                "79°",
+                "79"
               ]
             }
           ],
-          "solution": "(a) Angles $OAP$ and $OBP$ are 90° (tangent and radius) [B1]\nAngle $AOB = 360° - 90° - 90° - 48° = 132°$ [M1]\nAngle $ACB = 132° \\div 2 = 66°$ (angle at the centre is twice the angle at the circumference) [A1]\n(b) $OA = OB$, so angle $OAB = (180° - 132°) \\div 2 = 24°$ [B1]"
+          "solution": "(a) Angle $ABD = 38°$ (alternate segment theorem) [B1]\nAngle $BAD = 90°$ (angle in a semicircle) [B1]\nAngle $ADB = 180° - 90° - 38° = 52°$ [B1]\n(b) Angle $ADC = 180° - 101° = 79°$ (opposite angles of a cyclic quadrilateral add up to 180°) [B1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 310 235\" width=\"310\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><circle cx=\"135\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"135\" cy=\"120\" r=\"2.5\"/><path d=\"M182.5 49.5 L55.1 90.9 L64.5 167.5 L214.9 149.1 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M55.1 90.9 L214.9 149.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M124.5 10.4 L261.3 102.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M190.6 74.3 A26 26 0 0 0 204.1 64.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><path d=\"M199.5 71.5 L226.5 99.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"240.5\" y=\"109.5\" text-anchor=\"middle\">38°</text><text x=\"186.5\" y=\"40.5\" text-anchor=\"middle\">A</text><text x=\"45.1\" y=\"90.9\" text-anchor=\"middle\">B</text><text x=\"56.5\" y=\"181.5\" text-anchor=\"middle\">C</text><text x=\"225.9\" y=\"157.1\" text-anchor=\"middle\">D</text><text x=\"270.3\" y=\"107.7\" text-anchor=\"middle\">T</text></g></svg>",
+            "alt": "Circle with points A, B, C and D in order around it. BD is a diameter. The tangent at A goes to T, on the same side as D. Angle DAT is 38 degrees."
+          }
         }
       ]
     },
@@ -3528,7 +3575,7 @@
           "id": "gcse-h-d26-20",
           "marks": 4,
           "calculator": false,
-          "prompt": "The point $P$ has coordinates $(4, 1)$.\n(a) $P$ is reflected in the line $y = x$ to give the point $Q$. Write down the coordinates of $Q$. (1)\n(b) $Q$ is rotated 90° clockwise about the origin to give the point $R$. Work out the coordinates of $R$. (1)\n(c) Describe fully the single transformation that has the same effect as these two transformations, one after the other, on any point. (2)",
+          "prompt": "The point $P$ has coordinates $(4, 1)$.\n(a) $P$ is reflected in the line $y = x$ to give the point $Q$. Write down the coordinates of $Q$. (1)\n(b) $Q$ is rotated 90° clockwise about the origin to give the point $R$. Work out the coordinates of $R$. (1)\n(c) A single reflection has the same effect on any point as these two transformations, one after the other. Write down the equation of its mirror line. (2)",
           "hints": [
             "Reflecting in $y = x$ swaps the coordinates.",
             "For a quarter turn clockwise about the origin, $(a, b)$ goes to $(b, -a)$.",
@@ -3550,9 +3597,18 @@
                 "4, -1"
               ],
               "ordered": true
+            },
+            {
+              "label": "c",
+              "answers": [
+                "y=0",
+                "x-axis",
+                "the x-axis",
+                "x axis"
+              ]
             }
           ],
-          "solution": "(a) $Q$ is $(1, 4)$ [B1]\n(b) $R$ is $(4, -1)$ [B1]\n(c) $(x, y) \\to (y, x) \\to (x, -y)$ [M1]\nReflection in the $x$-axis [A1]"
+          "solution": "(a) $Q$ is $(1, 4)$ [B1]\n(b) $R$ is $(4, -1)$ [B1]\n(c) $(x, y) \\to (y, x) \\to (x, -y)$ [M1]\nThis is a reflection in the $x$-axis, which is the line $y = 0$ [A1]"
         }
       ]
     },
@@ -4063,25 +4119,26 @@
           "id": "gcse-h-d26-22",
           "marks": 5,
           "calculator": true,
-          "prompt": "The probability that it rains on a school day is 0.3. When it rains, the probability that Mia's bus is late is 0.4. When it doesn't rain, the probability that her bus is late is 0.1.\n(a) Work out the probability that Mia's bus is late on a school day chosen at random. (3)\n(b) There are 190 school days in a year. Work out an estimate for the number of days when her bus is late. (2)",
+          "prompt": "A pottery has two kilns. Kiln A fires 60% of the mugs and Kiln B fires the rest. 5% of the mugs from Kiln A crack, and 10% of the mugs from Kiln B crack.\n(a) A mug is chosen at random. Work out the probability that it is cracked. (3)\n(b) The pottery makes 900 mugs in a week. Work out an estimate for the number that are not cracked. (2)",
           "hints": [
-            "Draw a tree diagram with rain and no rain first, then late and not late.",
-            "There are two ways for the bus to be late. Add their probabilities."
+            "Draw a tree diagram with the kiln first, then cracked or not cracked.",
+            "A cracked mug can come from either kiln. Add the two probabilities.",
+            "Read (b) carefully: it asks for the mugs that are not cracked."
           ],
           "parts": [
             {
               "label": "a",
-              "answer": "0.19"
+              "answers": [
+                "0.07",
+                "7%"
+              ]
             },
             {
               "label": "b",
-              "answers": [
-                "36",
-                "36.1"
-              ]
+              "answer": "837"
             }
           ],
-          "solution": "(a) Rain and late: $0.3 \\times 0.4 = 0.12$ [M1]\nNo rain and late: $0.7 \\times 0.1 = 0.07$ [M1]\n$0.12 + 0.07 = 0.19$ [A1]\n(b) $190 \\times 0.19$ [M1]\n$= 36.1$, so about 36 days [A1]"
+          "solution": "(a) From A and cracked: $0.6 \\times 0.05 = 0.03$ [M1]\nFrom B and cracked: $0.4 \\times 0.1 = 0.04$ [M1]\n$0.03 + 0.04 = 0.07$ [A1]\n(b) $900 \\times (1 - 0.07)$ [M1]\n$= 837$ [A1]"
         }
       ]
     },

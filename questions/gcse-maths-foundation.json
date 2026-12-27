@@ -2067,16 +2067,16 @@
           "id": "gcse-f-d26-09",
           "marks": 3,
           "calculator": false,
-          "prompt": "A number machine multiplies its input by 5 and then subtracts 12.\nFor one number, the output is the same as the input. Work out this number. (3)",
+          "prompt": "Machine A multiplies its input by 3 and then subtracts 4.\nMachine B multiplies its input by 2 and then adds 5.\nThe same number is put into both machines, and the two outputs are equal. Work out the number that was put in. (3)",
           "hints": [
-            "Call the input $x$. What is the output in terms of $x$?",
-            "Set the output equal to $x$ and solve."
+            "Call the input $x$. Write the output of each machine in terms of $x$.",
+            "Set the two outputs equal and solve."
           ],
           "answers": [
-            "3",
-            "x=3"
+            "9",
+            "x=9"
           ],
-          "solution": "The output is $5x - 12$ [M1]\n$5x - 12 = x$, so $4x = 12$ [M1]\n$x = 3$ [A1]"
+          "solution": "The outputs are $3x - 4$ and $2x + 5$ [M1]\n$3x - 4 = 2x + 5$ [M1]\n$x = 9$ (both outputs are 23) [A1]"
         }
       ]
     },
@@ -3159,7 +3159,11 @@
             "£15.20",
             "15.20"
           ],
-          "solution": "Area $= \\dfrac{1}{2} \\times (8 + 14) \\times 5 = 55$ m² [M1 A1]\nSeed needed: $55 \\times 30 = 1650$ g [M1]\n$1650 \\div 500 = 3.3$, so 4 bags are needed [M1]\nCost $= 4 \\times 3.80 = £15.20$ [A1]"
+          "solution": "Area $= \\dfrac{1}{2} \\times (8 + 14) \\times 5 = 55$ m² [M1 A1]\nSeed needed: $55 \\times 30 = 1650$ g [M1]\n$1650 \\div 500 = 3.3$, so 4 bags are needed [M1]\nCost $= 4 \\times 3.80 = £15.20$ [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 270 140\" width=\"270\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M60 30 L164 30 L222 95 L40 95 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M100 30 L100 95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><path d=\"M100 86 L109 86 L109 95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"112\" y=\"22\" text-anchor=\"middle\">8 m</text><text x=\"131\" y=\"114\" text-anchor=\"middle\">14 m</text><text x=\"106\" y=\"66\" text-anchor=\"start\">5 m</text></g></svg>",
+            "alt": "Trapezium with parallel sides 8 m and 14 m, which are 5 m apart."
+          }
         },
         {
           "id": "gcse-f-d26-12",
@@ -3174,7 +3178,12 @@
             "21.5 cm²",
             "21.5"
           ],
-          "solution": "Square: $10 \\times 10 = 100$ cm² [B1]\nCircle: $\\pi \\times 5^2 = 78.53...$ cm² [M1]\n$100 - 78.53... = 21.5$ cm² [A1]"
+          "tolerance": 0.05,
+          "solution": "Square: $10 \\times 10 = 100$ cm² [B1]\nCircle: $\\pi \\times 5^2 = 78.53...$ cm² [M1]\n$100 - 78.53... = 21.5$ cm² [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 180 175\" width=\"180\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M30 15 H150 V135 H30 Z M150 75 A60 60 0 1 0 30 75 A60 60 0 1 0 150 75 Z\" fill=\"currentColor\" fill-opacity=\"0.16\" fill-rule=\"evenodd\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"90\" y=\"156\" text-anchor=\"middle\">10 cm</text></g></svg>",
+            "alt": "A circle inside a square of side 10 cm, touching all four sides. The four corner regions outside the circle are shaded."
+          }
         }
       ]
     },
@@ -3281,7 +3290,11 @@
               ]
             }
           ],
-          "solution": "(a) Cross-section: $\\dfrac{1}{2} \\times 6 \\times 8 = 24$ cm² [M1]\nVolume $= 24 \\times 15 = 360$ cm³ [A1]\n(b) Two triangles: $2 \\times 24 = 48$ cm² [M1]\nThree rectangles: $15 \\times 6 + 15 \\times 8 + 15 \\times 10 = 360$ cm² [M1]\nTotal $= 408$ cm² [A1]"
+          "solution": "(a) Cross-section: $\\dfrac{1}{2} \\times 6 \\times 8 = 24$ cm² [M1]\nVolume $= 24 \\times 15 = 360$ cm³ [A1]\n(b) Two triangles: $2 \\times 24 = 48$ cm² [M1]\nThree rectangles: $15 \\times 6 + 15 \\times 8 + 15 \\times 10 = 360$ cm² [M1]\nTotal $= 408$ cm² [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 290 180\" width=\"290\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M40 150 L112 150 L40 96 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M112 150 L237 95 L165 41 L40 96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M40 150 L165 95 L237 95\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><path d=\"M165 95 L165 41\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><path d=\"M40 141 L49 141 L49 150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"33\" y=\"128\" text-anchor=\"end\">6 cm</text><text x=\"76\" y=\"167\" text-anchor=\"middle\">8 cm</text><text x=\"80\" y=\"103\" text-anchor=\"start\">10 cm</text><text x=\"184\" y=\"138\" text-anchor=\"start\">15 cm</text></g></svg>",
+            "alt": "Triangular prism 15 cm long. The end is a right-angled triangle with sides 6 cm, 8 cm and 10 cm."
+          }
         },
         {
           "id": "gcse-f-d26-14",
@@ -3485,6 +3498,7 @@
             "6.64 m",
             "6.64"
           ],
+          "tolerance": 0.005,
           "solution": "$\\tan 38° = \\dfrac{h}{8.5}$ [M1]\n$h = 8.5 \\times \\tan 38°$ [M1]\n$= 6.64$ m [A1]"
         },
         {
@@ -3584,7 +3598,7 @@
           "id": "gcse-f-d26-17",
           "marks": 3,
           "calculator": false,
-          "prompt": "A triangle has vertices at $(1, 1)$, $(3, 1)$ and $(1, 2)$. It is enlarged by scale factor 3, with centre $(0, 0)$.\n(a) Write down the coordinates of the image of $(3, 1)$. (1)\n(b) How many times bigger is the area of the image than the area of the original triangle? (2)",
+          "prompt": "A triangle has vertices at $(1, 1)$, $(3, 1)$ and $(1, 2)$. It is enlarged by scale factor 3, with centre $(0, 0)$.\n(a) Write down the coordinates of the image of $(3, 1)$. (1)\n(b) The area of the image is $k$ times the area of the original triangle. Work out the value of $k$. (2)",
           "hints": [
             "When the centre is the origin, multiply both coordinates by the scale factor.",
             "Work out both areas. The answer to (b) is not 3."
@@ -3602,11 +3616,11 @@
               "label": "b",
               "answers": [
                 "9",
-                "9 times"
+                "k=9"
               ]
             }
           ],
-          "solution": "(a) $(9, 3)$ [B1]\n(b) Original area $= \\dfrac{1}{2} \\times 2 \\times 1 = 1$, and image area $= \\dfrac{1}{2} \\times 6 \\times 3 = 9$ [M1]\nThe area is 9 times as big [A1]"
+          "solution": "(a) $(9, 3)$ [B1]\n(b) Original area $= \\dfrac{1}{2} \\times 2 \\times 1 = 1$, and image area $= \\dfrac{1}{2} \\times 6 \\times 3 = 9$ [M1]\n$9 \\div 1 = 9$, so $k = 9$ [A1]"
         },
         {
           "id": "gcse-f-d26-18",
@@ -4001,7 +4015,11 @@
               ]
             }
           ],
-          "solution": "(a) $90° - 65° = 25°$ [B1]\n(b) $65° + 180°$ [M1]\n$= 245°$ [A1]"
+          "solution": "(a) $90° - 65° = 25°$ [B1]\n(b) $65° + 180°$ [M1]\n$= 245°$ [A1]",
+          "diagram": {
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 240 160\" width=\"240\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M60 130 L60 30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M55 39 L60 28 L65 39\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M60 130 L164.2 81.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M60 130 L200 130\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M87.2 117.3 A30 30 0 0 0 60 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"60\" y=\"20\" text-anchor=\"middle\">N</text><text x=\"47\" y=\"136\" text-anchor=\"middle\">H</text><text x=\"174.2\" y=\"83.4\" text-anchor=\"middle\">L</text><text x=\"212\" y=\"135\" text-anchor=\"middle\">B</text><text x=\"84\" y=\"98\" text-anchor=\"start\">065°</text></g></svg>",
+            "alt": "H with a north line. L is on a bearing of 065 degrees from H. B is due east of H."
+          }
         },
         {
           "id": "gcse-f-d26-20",

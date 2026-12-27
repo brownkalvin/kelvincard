@@ -1,0 +1,15 @@
+/* "Dreaming Spires" shop style: colours, the Oxford skyline and a punt on the river. The rest is in scenic.css, which loads first. */
+:root[data-world="spires"]{
+  --bg:#e4e9e4; --panel:#fffdf6; --panel-2:#f6f0e0; --ink:#1c2740; --sub:#46506a; --line:rgba(120,90,40,.28); --accent:#1d3a6e; --accent-ink:#fff;
+  --glass:rgba(255,253,246,.96); --glass-border:rgba(120,90,40,.22); --scene:url("scenes/spires-light.png"); --front:url("scenes/spires-front-light.png"); --punt:url("scenes/spires-punt-light.png"); --edge2:#6f5a34;
+}
+:root[data-world="spires"][data-dark]{
+  --bg:#1a1b40; --panel:#1f1d3d; --panel-2:#2d2a52; --ink:#fbf5ea; --sub:#d8d2e4; --line:rgba(255,220,170,.22); --accent:#ffd27d; --accent-ink:#2f1d00;
+  --glass:rgba(24,23,50,.96); --glass-border:rgba(255,220,170,.18); --scene:url("scenes/spires-dark.png"); --front:url("scenes/spires-front-dark.png"); --punt:url("scenes/spires-punt-dark.png"); --edge2:#0c0c22;
+}
+/* The punt goes down the river, behind the lamps and the bicycle, which are on a second picture the same size as the skyline */
+[data-world="spires"] body:not(.printing-paper)::after{content:"";position:fixed;left:0;bottom:calc(19*var(--px));width:calc(40*var(--px));height:calc(22*var(--px));z-index:-1;pointer-events:none;will-change:transform;background:var(--punt) 0 0/100% 100%;animation:spires-punt 80s linear infinite;}
+@keyframes spires-punt{from{transform:translateX(calc(-42*var(--px)));}to{transform:translateX(calc(100vw + 2*var(--px)));}}
+:root[data-world="spires"]:not(:has(.printing-paper))::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--front) 50% 100%/cover no-repeat;}
+[data-world="spires"] body.practising::after{animation-play-state:paused;}
+@media (prefers-reduced-motion:reduce){ [data-world="spires"] body::after{left:calc(50vw - 30*var(--px)) !important;} }
