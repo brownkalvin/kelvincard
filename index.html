@@ -2613,7 +2613,8 @@ const LESSON_LIST = [
   { id:"al-projectiles", title:"Projectiles", on:/^alevel-maths/, topics:["Projectiles"] },
   { id:"al-moments", title:"Moments", on:/^alevel-maths/, topics:["Moments"] },
   { id:"gf-place-value", title:"Place value, ordering and negatives", on:/^gcse-maths-foundation/, topics:["Place value, ordering and negatives"] },
-  { id:"gf-order-operations", title:"Order of operations", on:/^gcse-maths-foundation/, topics:["Order of operations"] }
+  { id:"gf-order-operations", title:"Order of operations", on:/^gcse-maths-foundation/, topics:["Order of operations"] },
+  { id:"gf-written", title:"Written calculations", on:/^gcse-maths-/, topics:["Written calculations"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
