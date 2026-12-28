@@ -17,7 +17,7 @@ function readExact(text){
     if(n){ if(tokens.length && tokens[tokens.length-1].n!==undefined) return { error:"Put + or × between those two numbers." }; tokens.push({ n:+n[0], t:n[0] }); s = s.slice(n[0].length); }
     else if(w){ tokens.push({ w:w[0] }); s = s.slice(w[0].length); }
     else if("+-*/^()".includes(c)){ tokens.push({ o:c }); s = s.slice(1); }
-    else return { error:`Can't read “${c}”. Use numbers, brackets, + - * / ^, sqrt, ln, e and pi.` };
+    else return { error:`Can't read “${c}”. Use numbers, brackets, + - * / ^, sqrt, ln, cos, arctan, e and pi.` };
   }
   let i = 0; const at = o=>tokens[i] && tokens[i].o===o, bad = ()=>{ throw new Error("read"); };
   const wrap = x=>x.simple ? x.reads : `(${x.reads})`;
@@ -111,7 +111,7 @@ function extremeHtml(){
   const y = d.yesterday, last = y ? `<details class="extreme-last"${extreme.lastOpen ? " open" : ""}><summary>Yesterday's question and solution</summary><p class="extreme-small">${esc(y.topic)}</p><div class="extreme-q">${extremeText(y.prompt)}</div><p><b>Answer:</b> $${esc(y.answer)}$</p><div class="extreme-sol">${extremeText(y.solution)}</div><p class="extreme-small">${y.solved_count===1 ? "1 person" : `${y.solved_count.toLocaleString("en-GB")} people`} solved it.</p></details>` : "";
   return shell(line, `<div class="extreme-main">${work}${last}</div><aside class="extreme-side">${extremeSideHtml(d)}</aside>`);
 }
-function extremeReads(text){ if(!String(text||"").trim()) return "Use sqrt, cbrt, ln, e, pi and ^ for powers. Rounded decimals won't count."; const r = readExact(text); return esc(r.error || `Reads as ${r.reads} ≈ ${+r.value.toPrecision(6)}`); }
+function extremeReads(text){ if(!String(text||"").trim()) return "Use sqrt, cbrt, ln, cos, arctan, e, pi and ^ for powers, with angles in radians. Rounded decimals won't count."; const r = readExact(text); return esc(r.error || `Reads as ${r.reads} ≈ ${+r.value.toPrecision(6)}`); }
 
 // ---------- answering ----------
 async function checkExtreme(){
@@ -143,7 +143,7 @@ function attachExtreme(){
   each("data-extreme-show", v=>showExtremeName(v==="1"));
   on("extremeLogin", ()=>showAuth("login")); on("extremeRetry", ()=>{ delete extreme.data[extremeKey(extreme.subject)]; drawExtreme(); });
   const box = document.getElementById("extremeAnswer"), form = document.getElementById("extremeForm"), last = el.querySelector(".extreme-last");
-  if(box) box.oninput = ()=>{ extreme.drafts[extremeNow().question.id] = box.value; document.getElementById("extremeReads").textContent = String(box.value).trim() ? (r=>r.error || `Reads as ${r.reads} ≈ ${+r.value.toPrecision(6)}`)(readExact(box.value)) : "Use sqrt, cbrt, ln, e, pi and ^ for powers. Rounded decimals won't count."; };
+  if(box) box.oninput = ()=>{ extreme.drafts[extremeNow().question.id] = box.value; document.getElementById("extremeReads").textContent = String(box.value).trim() ? (r=>r.error || `Reads as ${r.reads} ≈ ${+r.value.toPrecision(6)}`)(readExact(box.value)) : "Use sqrt, cbrt, ln, cos, arctan, e, pi and ^ for powers, with angles in radians. Rounded decimals won't count."; };
   if(form) form.onsubmit = e=>{ e.preventDefault(); checkExtreme(); };
   if(last) last.ontoggle = ()=>{ extreme.lastOpen = last.open; };
   extreme.timer ??= setInterval(()=>{ if(!document.getElementById("extremeCard")){ clearInterval(extreme.timer); extreme.timer = null; } else extremeTick(); }, 1000);
