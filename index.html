@@ -2655,7 +2655,8 @@ const LESSON_LIST = [
   { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
   { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
   { id:"gh-surds", title:"Surds", on:/^gcse-maths-/, topics:["Surds"] },
-  { id:"gh-recurring", title:"Recurring decimals to fractions", on:/^gcse-maths-higher/, topics:["Recurring decimals"] }
+  { id:"gh-recurring", title:"Recurring decimals to fractions", on:/^gcse-maths-higher/, topics:["Recurring decimals"] },
+  { id:"gh-bounds", title:"Bounds in calculations", on:/^gcse-maths-/, topics:["Bounds and error intervals"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
