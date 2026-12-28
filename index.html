@@ -2662,7 +2662,8 @@ const LESSON_LIST = [
   { id:"gh-proportion", title:"Direct and inverse proportion", on:/^gcse-maths-/, topics:["Direct and inverse proportion"] },
   { id:"gh-algebraic-fractions", title:"Algebraic fractions", on:/^gcse-maths-/, topics:["Algebraic fractions"] },
   { id:"gh-rearranging", title:"Rearranging harder formulae", on:/^gcse-maths-/, topics:["Rearranging formulae"] },
-  { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] }
+  { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] },
+  { id:"gh-functions", title:"Functions: composite and inverse", on:/^gcse-maths-/, topics:["Functions", "Functions (composite and inverse)"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
