@@ -2684,7 +2684,8 @@ const LESSON_LIST = [
   { id:"al-modelling", title:"Comprehension and modelling", on:/^alevel-maths-ocr-b-mei/, topics:["Mathematical comprehension and modelling"] },
   { id:"gx-number-sets", title:"Number types and sets", on:/^gcse-maths-extended/, topics:["Number types and sets"] },
   { id:"gx-indices", title:"Negative and fractional indices", on:/^gcse-maths-extended/, topics:["Indices"] },
-  { id:"gx-differentiation", title:"Differentiation", on:/^gcse-maths-extended/, topics:["Differentiation"] }
+  { id:"gx-differentiation", title:"Differentiation", on:/^gcse-maths-extended/, topics:["Differentiation"] },
+  { id:"gx-line-segments", title:"Gradient, midpoint and length", on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
