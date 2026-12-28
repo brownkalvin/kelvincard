@@ -787,8 +787,8 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .cat-chip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#fff;}
 .cat-n{display:inline-block;min-width:20px;margin-left:7px;padding:0 6px;border-radius:7px;background:color-mix(in srgb,currentColor 22%,transparent);font-size:.78rem;text-align:center;}
 .cat-n:empty{display:none;}
-.topic-tools input[type=search]{min-height:46px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:.96rem;width:100%;}
-.topic-tools input[type=search]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3.5px color-mix(in srgb,var(--accent) 22%,transparent);}
+:is(.topic-tools,.learn-search-row,.video-tools) input[type=search]{min-height:46px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:.96rem;width:100%;}
+:is(.topic-tools,.learn-search-row,.video-tools) input[type=search]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3.5px color-mix(in srgb,var(--accent) 22%,transparent);}
 .topic-pane{border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel-2);}
 .pane-head{display:flex;align-items:center;gap:4px 12px;min-height:52px;padding:7px 10px 7px 16px;background:var(--c);color:#fff;}
 .pane-head h2{margin:0;font-size:1.08rem;min-width:0;}
@@ -880,6 +880,34 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .road-week{margin-bottom:12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;}
 .road-week>summary{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;min-height:54px;padding:10px 16px;cursor:pointer;list-style:none;background:var(--fill-2);} .road-week>summary::-webkit-details-marker{display:none;}
 .road-week h3{margin:0;font-size:1.05rem;text-transform:none;letter-spacing:0;color:var(--ink);} .road-week>summary>span{color:var(--sub);font-size:.88rem;} .road-week>summary b{margin-left:auto;font-size:.88rem;} .road-week em{font-style:normal;font-weight:700;font-size:.78rem;padding:2px 9px;border-radius:7px;background:var(--accent);color:var(--accent-ink);}
+/* Today, Learn, Videos and My courses: path.js */
+.course-tabs{display:flex;gap:8px;margin-bottom:14px;align-items:stretch;} .course-tab{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:10px;min-height:58px;padding:8px 12px 8px 8px;border:2px solid var(--edge,var(--line));border-radius:12px;background:var(--panel);color:var(--ink);text-align:left;font-weight:700;line-height:1.2;}
+.course-tab .stamp{width:42px;height:42px;background:var(--c);color:#fff;} .course-tab>span:last-child{min-width:0;flex:1;} .course-tab small{display:block;margin-top:2px;font-weight:500;font-size:.8rem;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;} .course-tab:hover{border-color:var(--c);}
+.course-tab.on{background:var(--c);border-color:var(--c);color:#fff;} .course-tab.on small{color:#fff;} .course-tab.on .stamp{background:rgba(255,255,255,.2);} .course-tab.add{flex:0 0 auto;justify-content:center;padding-inline:16px;border-style:dashed;}
+.quest{border:3px solid var(--ink);border-radius:4px;overflow:hidden;background:var(--panel);} .quest-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:14px 18px;} .quest-bar h2{margin:0;font-size:1.5rem;} .quest-bar p{margin:2px 0 0;color:var(--sub);} .quest-bar .seg{margin:0;} .quest-wait{height:396px;background:var(--fill-2);} .quest-foot{padding:12px 18px;} .quest-foot button{width:auto;}
+.road-stop.today .road-sign{max-width:320px;} .road-sign .btn-primary{width:auto;min-height:40px;margin-top:7px;padding:6px 18px;} .road-stop.picked .road-sign{outline:3px solid var(--c);outline-offset:3px;}
+.courses-name{margin-top:22px;}
+.soon{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;margin:14px 0 0;padding:10px 18px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);} .soon span{color:var(--sub);} .soon b{margin-right:6px;color:var(--ink);} .soon .link-btn{margin-left:auto;}
+.term-row{display:flex;gap:6px;margin-bottom:12px;} .term-row button{flex:1;min-width:0;min-height:46px;padding:6px 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font-size:.84rem;font-weight:600;text-align:left;} .term-row .on{border-color:var(--c);box-shadow:inset 0 -3px 0 var(--c);} .term-row i{display:block;height:7px;margin-top:4px;background:linear-gradient(90deg,#e8b400 var(--p),var(--fill) var(--p));}
+.learn-cols{display:grid;gap:14px;align-items:start;} .learn-path{min-width:0;} .learn-cols .stop-side{display:none;} .stop-side{padding:16px;} .stop-side h2{margin:0 0 2px;font-size:1.35rem;} .stop-side p{margin:0 0 12px;color:var(--sub);} .stop-side :is(.btn-primary,.btn-ghost){width:100%;margin:0 0 8px;} .stop-side .stop-when{margin:10px 0 0;} .stop-side .stop-course{margin:0;font-weight:700;color:var(--ct);} .stop-page{max-width:620px;margin-inline:auto;padding:20px;}
+@media (min-width:1000px){ .learn-cols{grid-template-columns:minmax(0,1fr) 300px;} .learn-cols .stop-side{display:block;position:sticky;top:78px;max-height:calc(100vh - 92px);overflow:auto;} }
+.stop-nums{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:4px 0 16px;} .stop-nums button{height:40px;padding:0;border:1.5px solid var(--edge);border-radius:6px;background:var(--panel);color:var(--ct);font-weight:700;} .stop-nums .d{background:#ffd23f;border-color:#b98900;color:#2b1b2e;} .stop-nums .n{background:var(--c);border-color:var(--c);color:#fff;}
+.move-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;} .move-row[hidden]{display:none;} .move-row input{flex:1 1 140px;margin:0;}
+.course-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;} .course-more button{min-height:42px;padding:8px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font-weight:600;font-size:.9rem;} .course-more button:hover{border-color:var(--accent);}
+.found{list-style:none;margin:0;padding:0;display:grid;gap:8px;} .found button{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-align:left;} .found b{display:block;} .found small{color:var(--sub);}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:10px;margin-bottom:22px;} .video-card{display:flex;align-items:center;gap:12px;min-height:76px;padding:10px 14px 10px 10px;border:1.5px solid var(--edge);border-radius:12px;background:var(--panel);color:var(--ink);} .video-card:hover{opacity:1;border-color:var(--c);} .video-card[hidden]{display:none;} .video-card .stamp{width:54px;height:54px;background:var(--c);color:#fff;} .video-card strong{display:block;line-height:1.25;} .video-card small{color:var(--sub);} .video-card.next{background:var(--c);border-color:var(--c);color:#fff;} .video-card.next small{color:#fff;} .video-card.next .stamp{background:rgba(255,255,255,.2);}
+.video-tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;} .video-tools .seg{margin:0;} .video-tools input{flex:1 1 220px;margin:0;}
+.my-course{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;padding:12px 0;border-bottom:1px solid var(--line);} .my-course .tile-text{flex:1 1 180px;min-width:0;} .my-course .stamp{background:var(--c);color:#fff;} .my-course .seg{margin:0;} .my-course label{display:flex;align-items:center;gap:8px;font-size:.88rem;color:var(--sub);} .my-course input{width:auto;margin:0;}
+.date-list{list-style:none;margin:0 0 16px;padding:0;} .date-list li{display:flex;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);} .date-list b{min-width:66px;} .date-list span{flex:1;min-width:0;} .date-list small{display:block;color:var(--sub);}
+.date-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;align-items:end;} .date-form label{font-size:.88rem;font-weight:600;} .date-form :is(input,select),.date-form input[type=date]{width:100%;height:46px;margin:4px 0 0;}
+.my-course input[type=date],.date-form input[type=date],.move-row input[type=date]{min-height:42px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;} :root[data-dark] input[type=date]{color-scheme:dark;}
+.add-courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-bottom:14px;} .add-courses section{padding:14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--panel);} .add-courses h3{margin:0 0 8px;font-size:1.02rem;text-transform:none;letter-spacing:0;color:var(--ct);} .add-course{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;margin-top:6px;padding:8px 12px;border:1.5px solid var(--line);border-radius:8px;background:none;color:var(--ink);text-align:left;font-weight:600;font-size:.92rem;line-height:1.25;} .add-course:hover{border-color:var(--c);} .add-course.on{background:var(--c);border-color:var(--c);color:#fff;}
+.more-list{padding:4px 16px;} .more-row{display:flex;align-items:center;gap:14px;width:100%;min-height:66px;padding:10px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;color:var(--ink);text-align:left;} .more-row:last-child{border:0;} .more-row span{flex:1;min-width:0;} .more-row strong{display:block;} .more-row small{color:var(--sub);font-weight:500;} .more-row i{font-style:normal;color:var(--sub);}
+.tab-btn.phone-only{display:flex;} .tab-btn.wide-only{display:none;} @media (min-width:1000px){ .tab-btn.phone-only{display:none;} .tab-btn.wide-only{display:flex;} }
+.tour{position:fixed;inset:0;z-index:200;} .tour-hole{position:absolute;border:3px solid #ffd23f;box-shadow:0 0 0 200vmax rgba(10,10,25,.66);} .tour-box{position:absolute;padding:18px;background:var(--panel);color:var(--ink);border:3px solid #2b1b2e;} .tour-box h2{margin:0 0 4px;font-size:1.35rem;} .tour-box p{margin:0 0 14px;line-height:1.45;} .tour-foot{display:flex;align-items:center;gap:12px;} .tour-foot span{flex:1;color:var(--sub);font-size:.88rem;} .tour-foot .btn-primary{width:auto;min-width:88px;margin:0;}
+.tour-note .btn-primary{width:auto;margin:0;}
+.px-confetti{position:fixed;inset:0;z-index:150;overflow:hidden;pointer-events:none;} .px-confetti i{position:absolute;top:45%;width:12px;height:12px;}
+@media (max-width:700px){ .course-tabs{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:-4px;padding-inline:4px;} .course-tabs>*{flex:0 0 196px;scroll-snap-align:start;} .course-tab.add{flex:0 0 auto;} .term-row{display:grid;grid-template-columns:repeat(3,1fr);} .quest-bar .seg{display:flex;width:100%;} .quest-bar .seg button{flex:1;} .my-course label{flex:1 1 100%;} .soon .link-btn{margin-left:0;} }
 /* the level path: drawRoadMap() paints the world behind the levels */
 .road-map{position:relative;overflow:hidden;background:#a5dc7c;} :root[data-dark] .road-map{background:#22304a;}
 .road-map canvas{position:absolute;top:0;left:0;image-rendering:pixelated;}
@@ -906,16 +934,12 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   :root[data-theme="dark"] :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);}
   @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);} }
 }
-.home-top{display:grid;gap:14px;} @media (min-width:760px){ .home-top{grid-template-columns:minmax(0,1fr) 330px;} }
 .jump{display:flex;flex-direction:column;gap:12px;padding:18px 20px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);} .jump>h2{margin:0;font-size:1.3rem;font-weight:800;} .jump>p{margin:0;color:var(--sub);}
 .jump-main{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;} .jump-main .stamp{width:60px;height:60px;border-radius:12px;font-size:1.6rem;background:var(--c);color:#fff;} .jump-main .stamp.m{font-size:1.15rem;} .jump-main .stamp.s{font-size:.82rem;}
 .jump-text{flex:1 1 170px;min-width:0;} .jump-text strong{display:block;font-size:1.12rem;line-height:1.25;} .jump-text span{display:block;font-size:.86rem;color:var(--sub);margin-top:2px;}
 .jump-main .btn-primary{width:auto;padding-inline:26px;}
 .lessons-link{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px 16px 12px 12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);} .lessons-link:hover{opacity:1;border-color:var(--accent);} .lessons-link .play{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);} .lessons-link strong{display:block;line-height:1.3;} .lessons-link small{color:var(--sub);font-size:.86rem;}
 .learn-top{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 10px;} .learn-head{margin-bottom:14px;} .learn-tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--tint);color:var(--ct);font-weight:700;font-size:.74rem;}
-.learn-course-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 14px;margin:0 0 14px;padding:12px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);}
-.learn-course-top label{font-weight:700;font-size:.9rem;margin-right:6px;} .learn-course-top select{margin:0;flex:1 1 220px;max-width:420px;min-height:42px;}
-.learn-level-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.22);color:#fff;font-weight:700;font-size:.82rem;margin-bottom:6px;}
 .learn-banner{display:flex;align-items:center;flex-wrap:wrap;gap:14px 20px;margin:0 0 16px;padding:18px 20px;border:2px solid var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 8%,var(--panel));}
 .learn-banner>div{flex:1 1 260px;} .learn-banner h2{margin:0 0 4px;font-size:1.2rem;} .learn-banner p{margin:0;color:var(--sub);font-size:.92rem;}
 .learn-banner .btn-row{margin:0;flex:0 1 auto;}
@@ -937,8 +961,6 @@ progress.quiz-prog::-moz-progress-bar{background:var(--accent);border-radius:999
 .learn-sign-acts{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:6px;}
 .learn-skip-pill{border:1.5px solid var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel));color:var(--accent);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:700;cursor:pointer;line-height:1.35;}
 .learn-skip-pill:hover{background:var(--accent);color:var(--accent-ink);}
-.learn-topic-quiz{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;margin:0 0 14px;padding:14px 18px;border:1.5px solid var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 7%,var(--panel));}
-.learn-topic-quiz>div{flex:1 1 240px;} .learn-topic-quiz strong{display:block;font-size:1rem;} .learn-topic-quiz small{color:var(--sub);font-size:.86rem;}
 .learn-quiz-head{display:flex;align-items:center;gap:12px;margin:0 0 14px;flex-wrap:wrap;}
 .learn-quiz-head .quiz-bar-wrap{flex:1 1 180px;min-width:120px;}
 .learn-quiz-count{font-size:.86rem;font-weight:700;color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums;}
@@ -958,23 +980,16 @@ a.btn-primary,a.btn-ghost{display:inline-flex;align-items:center;justify-content
 .jump-more .stamp{width:40px;height:40px;} .jump-more small{display:block;font-weight:500;font-size:.76rem;color:var(--sub);}
 @media (max-width:480px){ .jump-main .btn-primary{width:100%;} }
 .heat{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:15px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
+/* The top of the home page is one framed board: the road, the streak, the activity map and the dates */
+.home-board{display:grid;border:3px solid var(--ink);background:var(--panel);} .home-board>*,.home-side>*{min-width:0;}
+:root .home-board :is(.quest,.heat,.streak,.soon){margin:0;border:0 !important;border-radius:0;box-shadow:none !important;background:none;} .home-board .quest{display:flex;flex-direction:column;} .home-board .road-map{flex:1;display:grid;align-content:center;} .home-board .road-map ol{width:100%;}
+.home-side{display:flex;flex-direction:column;border-top:3px solid var(--ink);} :root .home-board .home-side .heat{border-top:3px solid var(--ink) !important;} :root .home-board>.soon{border-top:3px solid var(--ink) !important;padding:13px 18px;}
+@media (min-width:760px){ .home-board{grid-template-columns:minmax(0,1fr) 326px;} .home-side{border-top:0;border-left:3px solid var(--ink);} .home-board .soon{grid-column:1/-1;} }
+.streak{flex:1;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;align-items:center;gap:12px 14px;padding:16px;} .flame{display:block;width:52px;height:64px;} .streak h2{margin:0;font-size:1.15rem;} .streak h2 b{font-size:2.1rem;line-height:1;margin-right:3px;} .streak p{margin:3px 0 0;color:var(--sub);font-size:.88rem;line-height:1.3;}
+.streak-week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:5px;list-style:none;margin:0;padding:0;text-align:center;} .streak-week i{display:grid;place-items:center;height:30px;border:2px solid var(--line);background:var(--fill-2);font-style:normal;font-weight:800;color:#5a2500;} .streak-week .on i{background:#ffb02e;border-color:#c96a00;} .streak-week .filled i{background:#8fdcf0;border-color:#2f7f9c;color:#0b3543;} .streak-week .today i{outline:2px solid var(--ink);outline-offset:1px;} .streak-week span{display:block;margin-top:5px;font-size:.74rem;color:var(--sub);}
+.streak .btn-ghost{grid-column:1/-1;width:100%;margin:0;}
+.streak-shop{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px 18px;} .streak-shop p{margin:4px 0 0;} .streak-shop .shop-btn{grid-column:1/-1;}
 .heat-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top span{font-size:.82rem;color:var(--sub);white-space:nowrap;}
-.streak-bar{--flame:#f97316;display:flex;align-items:center;gap:10px;padding:9px 11px;border:1.5px solid var(--line);border-radius:12px;background:var(--fill-2);}
-:root[data-theme="dark"] .streak-bar{--flame:#ff8c1a;}
-@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .streak-bar{--flame:#ff8c1a;} }
-.streak-bar[data-state="lit"]{background:color-mix(in srgb,var(--flame) 11%,var(--panel));border-color:color-mix(in srgb,var(--flame) 32%,var(--line));}
-.streak-bar[data-state="due"]{background:color-mix(in srgb,var(--warn) 10%,var(--panel));border-color:color-mix(in srgb,var(--warn) 38%,var(--line));}
-.streak-icon{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--fill);color:var(--sub);}
-.streak-bar[data-state="lit"] .streak-icon{background:color-mix(in srgb,var(--flame) 18%,var(--panel));color:var(--flame);}
-.streak-bar[data-state="due"] .streak-icon{background:color-mix(in srgb,var(--warn) 18%,var(--panel));color:var(--warn);}
-.streak-icon svg{display:block;width:20px;height:20px;}
-.streak-body{flex:1;min-width:0;}
-.streak-row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;}
-.streak-count{font-size:.96rem;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--ink);}
-.streak-tag{font-size:.72rem;font-weight:700;line-height:1.2;padding:3px 8px;border-radius:999px;white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--sub);}
-.streak-bar[data-state="lit"] .streak-tag{background:color-mix(in srgb,var(--good) 16%,var(--panel));border-color:color-mix(in srgb,var(--good) 35%,transparent);color:color-mix(in srgb,var(--good) 78%,var(--ink));}
-.streak-bar[data-state="due"] .streak-tag{background:color-mix(in srgb,var(--warn) 16%,var(--panel));border-color:color-mix(in srgb,var(--warn) 38%,transparent);color:color-mix(in srgb,var(--warn) 78%,var(--ink));}
-.streak-sub{font-size:.76rem;line-height:1.3;color:var(--sub);margin-top:2px;font-variant-numeric:tabular-nums;}
 .heat-months,.heat-grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px;} .heat-months{margin-left:30px;height:17px;font-size:.7rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
 .heat-body{display:flex;} .heat-days{flex:0 0 30px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.66rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
 .heat-grid{flex:1;grid-auto-flow:column;grid-template-rows:repeat(7,auto);}
@@ -1045,6 +1060,14 @@ html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 .prac-links{display:flex;gap:4px;margin-top:10px;} .prac-links .skip-link{margin:0;padding:8px 4px;}
 .prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);}
 .prac-bar:empty{display:none;}
+/* the lesson video that opens under a question */
+.video-dock{max-width:1120px;margin:14px auto 28px;padding:0 18px;} @media (max-width:600px){ .video-dock{padding:0 6px;} .video-dock .card{padding:8px;} }
+.video-dock .card{margin:0;padding:12px;} .video-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;} .video-head h2{flex:1;min-width:12ch;margin:0;font-size:1.05rem;}
+.video-dock iframe{display:block;width:100%;height:640px;border:0;background:transparent;color-scheme:normal;}
+.video-btn{display:inline-flex;align-items:center;gap:7px;width:auto;margin-top:12px;} .video-btn svg{flex:none;}
+/* grey shapes while a subject loads: only their opacity moves */
+.skel{display:grid;gap:14px;} .skel i{display:block;border-radius:14px;background:color-mix(in srgb,var(--ink) 11%,var(--panel));} .skel .bar{height:120px;} .skel .line{height:20px;width:46%;} .skel-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));} .skel-grid i{height:84px;}
+@media (prefers-reduced-motion:no-preference){ .skel{animation:skel 1.1s ease-in-out infinite alternate;} } @keyframes skel{from{opacity:1;}to{opacity:.5;}}
 .prac-bar p{margin:0 0 7px;font-size:.86rem;font-weight:600;color:var(--sub);text-align:center;}
 .prac-bar .btn-row{margin:0;flex-wrap:nowrap;} .prac-bar .btn-row button{min-width:0;padding:9px 10px;line-height:1.25;font-size:.9rem;}
 .hintbox,.solbox{scroll-margin:70px 0 110px;}
@@ -1223,13 +1246,13 @@ function markReset(){ const m = metaLoad(); m.resetAt = Date.now(); m.stamp.atte
 // ---- merging ----
 function localBlob(){
   return { progress:loadJSON(PROGRESS_KEY,{}), qstate:loadJSON(QSTATE_KEY,{}), attempts:loadJSON(ATTEMPTS_KEY,[]),
-           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), roadmaps:loadJSON(ROADMAP_KEY,{}), prefs:loadJSON(PREFS_KEY,{}), shop:loadJSON(SHOP_KEY,{}), meta:metaLoad() };
+           custom:loadJSON(CUSTOM_KEY,[]), reports:loadJSON(REPORTS_KEY,[]), decks:loadJSON(DECKS_KEY,[]), roadmaps:loadJSON(ROADMAP_KEY,{}), prefs:loadJSON(PREFS_KEY,{}), shop:loadJSON(SHOP_KEY,{}), learn:loadJSON(LEARN_COURSE_KEY,{}), plan:loadJSON(PLAN_KEY,{}), meta:metaLoad() };
 }
 function localHasData(){
   const b = localBlob();
-  return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
+  return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || Object.keys(b.learn).length>0 || !!b.plan.courses || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
 }
-function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY, LEARN_COURSE_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
+function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY, LEARN_COURSE_KEY, PLAN_KEY, TODAY_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
 function maxMap(a, b){ const o = {...(a||{})}; for(const k in (b||{})) o[k] = Math.max(o[k]||0, b[k]||0); return o; }
 function deriveProgress(attempts){
   const by = {};
@@ -1379,7 +1402,7 @@ function mergeBlobs(L, R){
   const face = [ls.avatar, rs.avatar].filter(a=>a && typeof a.id==="string").sort((a,b)=>(b.t||0)-(a.t||0))[0];
   if(face) shop.avatar = face;
 
-  const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), prefs:((R.prefs||{}).t||0)>((L.prefs||{}).t||0) ? R.prefs : (L.prefs||{}), shop, meta };
+  const merged = { progress, qstate, attempts, custom, reports, decks, roadmaps:mergeRoadmaps(L.roadmaps, R.roadmaps), prefs:((R.prefs||{}).t||0)>((L.prefs||{}).t||0) ? R.prefs : (L.prefs||{}), shop, learn:mergeLearn(L.learn, R.learn, meta.resetAt||0), plan:mergePlans(L.plan, R.plan), meta };
   migrateBlob(merged);
   retagBlob(merged);
   return merged;
@@ -1396,6 +1419,8 @@ function writeLocal(b){
     localStorage.setItem(ROADMAP_KEY, JSON.stringify(b.roadmaps||{}));
     localStorage.setItem(PREFS_KEY, JSON.stringify(b.prefs||{}));
     localStorage.setItem(SHOP_KEY, JSON.stringify(b.shop||{}));
+    localStorage.setItem(LEARN_COURSE_KEY, JSON.stringify(b.learn||{}));
+    localStorage.setItem(PLAN_KEY, JSON.stringify(b.plan||{}));
     metaSave(b.meta);
   }catch(e){} finally{ applyingRemote = false; }
 }
@@ -1468,7 +1493,7 @@ function refreshApp(){
   applyShopTheme();
   const a = document.activeElement;
   const typing = a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
-  if(["home","select","stats","browse","decks","shop","friends"].includes(state.screen) && !typing && document.getElementById("app").style.display!=="none") render();
+  if(["home","learn","learnStop","videos","courses","more","select","stats","browse","decks","shop","friends"].includes(state.screen) && !typing && document.getElementById("app").style.display!=="none") render();
 }
 
 // ---- status bar ----
@@ -2314,6 +2339,8 @@ function attachAdminHandlers(){
 
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
 <script src="question-ink.js?v=3"></script>
+<script src="roads.js?v=1"></script>
+<script src="path.js?v=1"></script>
 <script>
 
 // ======================= SUBJECTS =======================
@@ -2550,24 +2577,8 @@ function heatmapHtml(){
     if(i%7===0 && d.getDate()<=7 && col<HEAT_WEEKS) months.push(`<span style="grid-column:${col}">${month}</span>`);
     cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
   }
-  const todayCount = perDay[dayKey(today)]||0;
-  let streak = 0; for(let n = todayCount ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
-  const dayNums = Object.keys(perDay).map(k=>{ const [y, m, d] = k.split("-").map(Number); return Math.floor(Date.UTC(y, m-1, d)/86400000); }).sort((a, b)=>a-b);
-  let bestStreak = 0, run = 0;
-  for(let i = 0; i<dayNums.length; i++){ run = i>0 && dayNums[i]===dayNums[i-1]+1 ? run+1 : 1; if(run>bestStreak) bestStreak = run; }
-  const streakState = todayCount ? "lit" : streak ? "due" : "off";
-  const flameSvg = streakState==="lit"
-    ? `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.7 2.4c.5 3.1-1.3 5-2.6 6.6-1.4 1.7-2.4 3.1-2.4 5.2a4.3 4.3 0 0 0 8.6 0c0-2.1-1.1-3.9-2.2-5.4.1 1.6-.7 2.8-1.8 3.5.7-2.4 1.5-5.6.4-9.9Z"/><path fill="#fde047" d="M12 12.2c.9 1.1 1.7 2.1 1.7 3.5a2.1 2.1 0 1 1-4.2 0c0-1.3.8-2.3 1.7-3.4.3-.3.6-.3.8-.1Z"/></svg>`
-    : `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.4 3c.5 2.7-1 4.5-2.3 6.1C8.8 10.7 8 12.1 8 14a4.5 4.5 0 0 0 9 0c0-2.2-1.2-4-2.5-5.6.1 1.6-.6 2.8-1.7 3.5.6-2.2 1.1-5-.4-8.9Z"/></svg>`;
-  const streakTag = streakState==="lit" ? `<span aria-hidden="true">✓ </span>Done today` : streakState==="due" ? "Due today" : "Start today";
-  const streakSub = streakState==="lit"
-    ? (bestStreak>streak ? `${todayCount} today · Best: ${plural(bestStreak, "day")}` : streak>=2 ? `${todayCount} today · Personal best` : `${todayCount} today · Come back tomorrow`)
-    : streakState==="due"
-      ? (bestStreak>streak ? `Practise today · Best: ${plural(bestStreak, "day")}` : "Practise today to keep it going")
-      : (bestStreak>0 ? `Best: ${plural(bestStreak, "day")} · Answer 1 to start` : "Answer 1 question to start");
   const summary = `${plural(total, "question")} answered in the last ${HEAT_WEEKS} weeks`;
   return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>Your activity</h2><span>${plural(total, "question")}</span></div>
-    <div class="streak-bar" data-state="${streakState}"><span class="streak-icon" aria-hidden="true">${flameSvg}</span><div class="streak-body"><div class="streak-row"><strong class="streak-count">${streak}-day streak</strong><span class="streak-tag">${streakTag}</span></div><div class="streak-sub">${streakSub}</div></div></div>
     <div class="heat-wrap"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
       <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
     <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Last ${HEAT_WEEKS} weeks</span>
@@ -2608,18 +2619,6 @@ function recentTopics(max){
     if(!last.has(k) || (a.ts||0)>=last.get(k).ts) last.set(k, { sid, topic:a.topic, ts:a.ts||0 }); });
   return [...last.values()].sort((a, b)=>b.ts-a.ts).slice(0, max);
 }
-function jumpHtml(recent){
-  if(!recent.length) return `<section class="jump"><h2>Ready to start?</h2><p>Pick a subject below and choose a topic. Next time you visit, you can jump straight back into it from here.</p><p>You earn a coin for every whole mark you score.</p></section>`;
-  const [now, ...others] = recent, pct = pctFor(getTopicStat(state.progress, topicKey(now.sid, now.topic))), g = gradeForPct(pct, now.sid);
-  const attrs = r=>`data-jump-sid="${esc(r.sid)}" data-jump-topic="${esc(r.topic)}"`, hue = c=>`style="--c:${c}"`;
-  const stop = (loadRoadmaps()[now.sid]?.sessions||[]).find(s=>!s.done);
-  const more = others.slice(0, stop ? 1 : 2).map(r=>`<button class="hue" ${hue(subjectLook(r.sid).c)} ${attrs(r)}>${stampHtml(topicSymbol(r.topic, r.sid))}<span>${esc(r.topic)}<small>${esc(subjectInfo(r.sid).name)}</small></span></button>`).join("")
-    + (stop ? `<button class="hue" ${hue("#0f7285")} data-open-subject="${now.sid}" data-open-tab="roadmap">${stampHtml("↗")}<span>Your roadmap<small>Next: ${esc(stop.kind==="learn" ? stop.topics.join(" + ") : stop.kind==="recap" ? "a recap" : "a practice paper")}</small></span></button>` : "");
-  return `<section class="jump"><h2>Jump back in?</h2>
-    <div class="jump-main hue" ${hue(subjectLook(now.sid).c)}>${stampHtml(topicSymbol(now.topic, now.sid))}<div class="jump-text"><strong>${esc(now.topic)}</strong><span>${esc(subjectInfo(now.sid).name)}</span><span>Last practised ${ago(now.ts)}${g ? `, ${pct}% so far (grade ${g.grade})` : ""}</span></div>
-      <button class="btn-primary" ${attrs(now)} aria-label="Continue ${esc(now.topic)}">Continue</button></div>
-    ${more ? `<div class="jump-more">${more}</div>` : ""}</section>`;
-}
 // Opens the subject with that topic ticked and starts practising it.
 async function jumpInto(sid, topic){
   switchSubject(sid); window.scrollTo(0,0);
@@ -2633,13 +2632,14 @@ async function jumpInto(sid, topic){
   nextQuestion(); render(); window.scrollTo(0,0);
 }
 // The animated lessons are their own page, in lessons/. Its "Practise" buttons come back here as ?practise=<topic>&subject=<subject id>.
-function lessonsLinkHtml(){ return `<a class="lessons-link" href="lessons/index.html"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>Animated maths lessons</strong><small>Worked examples with a voiceover, subtitles and questions as you go</small></span></a>`; }
 function coursesLinkHtml(){ return `<button type="button" class="lessons-link" data-open-subject="${COURSE_SUBJECTS[0]}" data-open-tab="roadmap"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 5h13l-3 4 3 4H5"/></svg></span><span><strong>GCSE Maths Foundation revision courses</strong><small>From your mocks to the real exams, or an Easter cram</small></span></button>`; }
-// ?practise=<topic>, ?learn=<topic>, or ?road=<level number>, with &go=1 to go straight to that level's questions; always with &subject=.
+// ?stop=<lesson on the path>, ?practise=<topic>, ?learn=<topic>, or ?road=<level number>, with &go=1 to go straight to that level's questions; always with &subject=.
 async function openLinkedTopic(){
   const p = new URLSearchParams(location.search), sid = p.get("subject"), topic = p.get("practise") || p.get("learn"), level = p.get("road");
-  if(!SUBJECTS.some(s=>s.id===sid) || (!topic && level===null)) return;
+  if(p.get("open")==="videos"){ history.replaceState(null, "", location.pathname); return goTab("videos"); }
+  if(!SUBJECTS.some(s=>s.id===sid) || (!topic && level===null && !p.get("stop"))) return;
   history.replaceState(null, "", location.pathname);
+  if(p.get("stop")){ openStop(sid, p.get("stop")); if(p.get("go")) for(let i = 0; i<100 && !pathErrors[sid]; i++){ if(coursePath(sid)){ startStop(sid, p.get("stop")); break; } await new Promise(r=>setTimeout(r, 100)); } return; }
   if(p.get("practise")) return jumpInto(sid, topic);
   switchSubject(sid);
   try{ await loadSubject(sid); }catch(e){ return; }
@@ -2653,107 +2653,107 @@ async function openLinkedTopic(){
 // Every topic can be learned from here: an animated lesson where there is one, and worked examples made from the topic's own questions.
 // To add an animated lesson, make its file in lessons/ (see lessons/index.html) and list it here with the topics it teaches.
 const LESSON_LIST = [
-  { id:"equations", title:"Solving linear equations", on:/^gcse-maths-/, topics:["Linear equations and inequalities"] },
-  { id:"percentages", title:"Percentage change and reverse percentages", on:/^gcse-maths-/, topics:["Percentages and interest", "Percentage change and interest"] },
-  { id:"pythagoras", title:"Pythagoras' theorem", on:/^gcse-maths-/, topics:["Pythagoras' theorem"] },
-  { id:"quadratics", title:"Expanding and factorising quadratics", on:/^gcse-maths-/, topics:["Expanding and factorising", "Quadratic equations"] },
-  { id:"al-proof", title:"Proof", on:/^alevel-maths/, topics:["Proof"] },
-  { id:"al-algebra", title:"Quadratics and the discriminant", on:/^alevel-maths/, topics:["Algebra and functions"] },
-  { id:"al-functions", title:"Functions, inverses and transformations", on:/^alevel-maths/, topics:["Functions and graphs", "Graphs and transformations"] },
-  { id:"al-circles", title:"Coordinate geometry: circles", on:/^alevel-maths/, topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"] },
-  { id:"al-parametric", title:"Parametric equations", on:/^alevel-maths/, topics:["Parametric equations"] },
-  { id:"al-sequences", title:"Sequences, series and the binomial expansion", on:/^alevel-maths/, topics:["Sequences and series"] },
-  { id:"al-trig", title:"Trigonometric identities and equations", on:/^alevel-maths/, topics:["Trigonometry"] },
-  { id:"al-logs", title:"Exponentials and logarithms", on:/^alevel-maths/, topics:["Exponentials and logarithms"] },
-  { id:"al-numerical", title:"Numerical methods", on:/^alevel-maths/, topics:["Numerical methods"] },
-  { id:"al-differentiation", title:"Differentiation", on:/^alevel-maths/, topics:["Differentiation"] },
-  { id:"al-integration", title:"Integration", on:/^alevel-maths/, topics:["Integration"] },
-  { id:"al-differential", title:"Differential equations", on:/^alevel-maths/, topics:["Differential equations"] },
-  { id:"al-vectors", title:"Vectors", on:/^alevel-maths/, topics:["Vectors"] },
-  { id:"al-probability", title:"Probability and Venn diagrams", on:/^alevel-maths/, topics:["Probability"] },
-  { id:"al-distributions", title:"Binomial and normal distributions", on:/^alevel-maths/, topics:["Statistical distributions", "Distributions"] },
-  { id:"al-hypothesis", title:"Hypothesis testing", on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] },
-  { id:"al-kinematics", title:"Kinematics", on:/^alevel-maths/, topics:["Kinematics"] },
-  { id:"al-forces", title:"Forces and Newton's laws", on:/^alevel-maths/, topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"] },
-  { id:"al-projectiles", title:"Projectiles", on:/^alevel-maths/, topics:["Projectiles"] },
-  { id:"al-moments", title:"Moments", on:/^alevel-maths/, topics:["Moments"] },
-  { id:"gf-place-value", title:"Place value, ordering and negatives", on:/^gcse-maths-foundation/, topics:["Place value, ordering and negatives"] },
-  { id:"gf-order-operations", title:"Order of operations", on:/^gcse-maths-foundation/, topics:["Order of operations"] },
-  { id:"gf-written", title:"Written calculations", on:/^gcse-maths-/, topics:["Written calculations"] },
-  { id:"gf-money", title:"Money problems", on:/^gcse-maths-/, topics:["Money problems", "Money and everyday calculations"] },
-  { id:"gf-calculator", title:"Using a calculator", on:/^gcse-maths-/, topics:["Using a calculator"] },
-  { id:"gf-fdp", title:"Fractions, decimals and percentages", on:/^gcse-maths-/, topics:["Fractions, decimals and percentages"] },
-  { id:"gf-powers", title:"Powers, roots and standard form", on:/^gcse-maths-/, topics:["Powers, roots and standard form"] },
-  { id:"gf-factors", title:"Factors, multiples and primes", on:/^gcse-maths-/, topics:["Factors, multiples and primes"] },
-  { id:"gf-rounding", title:"Rounding and estimation", on:/^gcse-maths-foundation/, topics:["Rounding and estimation"] },
-  { id:"gf-error-intervals", title:"Error intervals", on:/^gcse-maths-foundation/, topics:["Error intervals"] },
-  { id:"gf-simplify", title:"Simplifying expressions", on:/^gcse-maths-/, topics:["Expressions and simplifying"] },
-  { id:"gf-formulae", title:"Using and rearranging formulae", on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] },
-  { id:"gf-machines", title:"Number machines", on:/^gcse-maths-foundation/, topics:["Number machines"] },
-  { id:"gf-sequences", title:"Sequences and the nth term", on:/^gcse-maths-/, topics:["Sequences"] },
-  { id:"gf-simultaneous", title:"Simultaneous equations", on:/^gcse-maths-/, topics:["Simultaneous equations"] },
-  { id:"gf-straight-line", title:"Straight-line graphs", on:/^gcse-maths-/, topics:["Straight-line graphs"] },
-  { id:"gf-quadratic-graphs", title:"Quadratic graphs", on:/^gcse-maths-foundation/, topics:["Quadratic graphs"] },
-  { id:"gf-ratio", title:"Ratio", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
-  { id:"gf-proportion", title:"Proportion: recipes, best value and sharing work", on:/^gcse-maths-/, topics:["Proportion", "Ratio and proportion"] },
-  { id:"gf-compound", title:"Speed, density and pressure", on:/^gcse-maths-/, topics:["Compound measures", "Rates and compound measures"] },
-  { id:"gf-units", title:"Changing units", on:/^gcse-maths-/, topics:["Units and conversions", "Rates and compound measures"] },
-  { id:"gf-area", title:"Area and perimeter", on:/^gcse-maths-/, topics:["Area and perimeter", "Perimeter and area"] },
-  { id:"gf-volume", title:"Volume and surface area", on:/^gcse-maths-foundation/, topics:["Volume and surface area"] },
-  { id:"gf-angles", title:"Angles and polygons", on:/^gcse-maths-/, topics:["Angles and polygons"] },
-  { id:"gf-trig", title:"Trigonometry: sides and angles", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
-  { id:"gf-transformations", title:"Transformations", on:/^gcse-maths-/, topics:["Transformations"] },
-  { id:"gf-bearings", title:"Bearings and scale drawings", on:/^gcse-maths-foundation/, topics:["Bearings and scale drawings"] },
-  { id:"gf-vectors", title:"Column vectors", on:/^gcse-maths-/, topics:["Vectors"] },
-  { id:"gf-similar", title:"Similar and congruent shapes", on:/^gcse-maths-/, topics:["Similarity and congruence"] },
-  { id:"gf-loci", title:"Constructions and loci", on:/^gcse-maths-/, topics:["Constructions and loci", "Constructions and symmetry"] },
-  { id:"gf-probability", title:"Probability basics", on:/^gcse-maths-/, topics:["Basic probability"] },
-  { id:"gf-frequency-trees", title:"Frequency trees and relative frequency", on:/^gcse-maths-foundation/, topics:["Frequency trees and relative frequency"] },
-  { id:"gf-tree-diagrams", title:"Probability tree diagrams", on:/^gcse-maths-/, topics:["Tree diagrams", "Tree diagrams and combined events"] },
-  { id:"gf-venn", title:"Venn diagrams", on:/^gcse-maths-foundation/, topics:["Venn diagrams"] },
-  { id:"gf-averages", title:"Averages and range", on:/^gcse-maths-/, topics:["Averages and range"] },
-  { id:"gf-charts", title:"Charts and diagrams", on:/^gcse-maths-/, topics:["Charts and diagrams"] },
-  { id:"gf-scatter", title:"Scatter graphs", on:/^gcse-maths-/, topics:["Scatter graphs"] },
-  { id:"gf-sampling", title:"Sampling", on:/^gcse-maths-/, topics:["Sampling"] },
-  { id:"gf-two-way", title:"Two-way tables", on:/^gcse-maths-foundation/, topics:["Two-way tables"] },
-  { id:"gf-charts-more", title:"Pictograms, bar charts and time series", on:/^gcse-maths-/, topics:["Charts and diagrams"] },
-  { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
-  { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
-  { id:"gh-surds", title:"Surds", on:/^gcse-maths-/, topics:["Surds"] },
-  { id:"gh-recurring", title:"Recurring decimals to fractions", on:/^gcse-maths-higher/, topics:["Recurring decimals"] },
-  { id:"gh-bounds", title:"Bounds in calculations", on:/^gcse-maths-/, topics:["Bounds and error intervals"] },
-  { id:"gh-counting", title:"The product rule for counting", on:/^gcse-maths-higher/, topics:["Counting (product rule)"] },
-  { id:"gh-growth", title:"Growth and decay", on:/^gcse-maths-/, topics:["Growth and decay", "Exponential growth and decay"] },
-  { id:"gh-proportion", title:"Direct and inverse proportion", on:/^gcse-maths-/, topics:["Direct and inverse proportion"] },
-  { id:"gh-algebraic-fractions", title:"Algebraic fractions", on:/^gcse-maths-/, topics:["Algebraic fractions"] },
-  { id:"gh-rearranging", title:"Rearranging harder formulae", on:/^gcse-maths-/, topics:["Rearranging formulae"] },
-  { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] },
-  { id:"gh-functions", title:"Functions: composite and inverse", on:/^gcse-maths-/, topics:["Functions", "Functions (composite and inverse)"] },
-  { id:"gh-iteration", title:"Iteration", on:/^gcse-maths-higher/, topics:["Iteration"] },
-  { id:"gh-proof", title:"Algebraic proof", on:/^gcse-maths-higher/, topics:["Algebraic proof"] },
-  { id:"gh-bearings", title:"Bearings with trigonometry", on:/^gcse-maths-/, topics:["Bearings"] },
-  { id:"gh-venn", title:"Venn diagrams: harder problems", on:/^gcse-maths-/, topics:["Venn diagrams and set notation"] },
-  { id:"gh-conditional", title:"Conditional probability", on:/^gcse-maths-/, topics:["Conditional probability"] },
-  { id:"gh-cumulative", title:"Cumulative frequency and box plots", on:/^gcse-maths-/, topics:["Cumulative frequency and box plots"] },
-  { id:"gh-histograms", title:"Histograms", on:/^gcse-maths-/, topics:["Histograms"] },
-  { id:"gh-graphs", title:"Quadratic and other graphs", on:/^gcse-maths-/, topics:["Quadratic and other graphs", "Graphs of functions"] },
-  { id:"gh-area-under", title:"Gradients and areas under graphs", on:/^gcse-maths-higher/, topics:["Gradients and areas under graphs"] },
-  { id:"gh-circle-equation", title:"Equation of a circle and tangents", on:/^gcse-maths-higher/, topics:["Equation of a circle and tangents"] },
-  { id:"gh-circle-theorems", title:"Circle theorems", on:/^gcse-maths-/, topics:["Circle theorems"] },
-  { id:"gh-sine-cosine", title:"Sine and cosine rules", on:/^gcse-maths-/, topics:["Sine and cosine rules"] },
-  { id:"gh-solids", title:"Sectors, cones, spheres and frustums", on:/^gcse-maths-/, topics:["Area, volume and surface area", "Arcs and sectors", "Surface area and volume"] },
-  { id:"al-sampling", title:"Sampling", on:/^alevel-maths/, topics:["Statistical sampling", "Sampling", "Sampling and data", "Data presentation and interpretation"] },
-  { id:"al-spread", title:"Averages, spread and outliers", on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
-  { id:"al-charts", title:"Charts, correlation and regression", on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
-  { id:"al-units", title:"Quantities, units and models", on:/^alevel-maths-aqa/, topics:["Quantities and units in mechanics"] },
-  { id:"al-modelling", title:"Comprehension and modelling", on:/^alevel-maths-ocr-b-mei/, topics:["Mathematical comprehension and modelling"] },
-  { id:"gx-number-sets", title:"Number types and sets", on:/^gcse-maths-extended/, topics:["Number types and sets"] },
-  { id:"gx-indices", title:"Negative and fractional indices", on:/^gcse-maths-extended/, topics:["Indices"] },
-  { id:"gx-differentiation", title:"Differentiation", on:/^gcse-maths-extended/, topics:["Differentiation"] },
-  { id:"gx-line-segments", title:"Gradient, midpoint and length", on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
-  { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
-  { id:"gx-trig-graphs", title:"Trig graphs and equations", on:/^gcse-maths-extended/, topics:["Trigonometric graphs and equations"] },
-  { id:"gx-3d-trig", title:"3D trigonometry", on:/^gcse-maths-extended/, topics:["3D trigonometry"] }
+  { id:"equations", title:"Solving linear equations", group:"Foundation and Higher", mins:3, on:/^gcse-maths-/, topics:["Linear equations and inequalities"] },
+  { id:"percentages", title:"Percentage change and reverse percentages", group:"Foundation and Higher", mins:3, on:/^gcse-maths-/, topics:["Percentages and interest", "Percentage change and interest"] },
+  { id:"pythagoras", title:"Pythagoras' theorem", group:"Foundation and Higher", mins:3, on:/^gcse-maths-/, topics:["Pythagoras' theorem"] },
+  { id:"quadratics", title:"Expanding and factorising quadratics", group:"Foundation and Higher", mins:3, on:/^gcse-maths-/, topics:["Expanding and factorising", "Quadratic equations"] },
+  { id:"al-proof", title:"Proof", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Proof"] },
+  { id:"al-algebra", title:"Quadratics and the discriminant", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Algebra and functions"] },
+  { id:"al-functions", title:"Functions, inverses and transformations", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Functions and graphs", "Graphs and transformations"] },
+  { id:"al-circles", title:"Coordinate geometry: circles", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"] },
+  { id:"al-parametric", title:"Parametric equations", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Parametric equations"] },
+  { id:"al-sequences", title:"Sequences, series and the binomial expansion", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Sequences and series"] },
+  { id:"al-trig", title:"Trigonometric identities and equations", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Trigonometry"] },
+  { id:"al-logs", title:"Exponentials and logarithms", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Exponentials and logarithms"] },
+  { id:"al-numerical", title:"Numerical methods", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Numerical methods"] },
+  { id:"al-differentiation", title:"Differentiation", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Differentiation"] },
+  { id:"al-integration", title:"Integration", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Integration"] },
+  { id:"al-differential", title:"Differential equations", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Differential equations"] },
+  { id:"al-vectors", title:"Vectors", group:"Pure", mins:2, on:/^alevel-maths/, topics:["Vectors"] },
+  { id:"al-probability", title:"Probability and Venn diagrams", group:"Statistics", mins:2, on:/^alevel-maths/, topics:["Probability"] },
+  { id:"al-distributions", title:"Binomial and normal distributions", group:"Statistics", mins:2, on:/^alevel-maths/, topics:["Statistical distributions", "Distributions"] },
+  { id:"al-hypothesis", title:"Hypothesis testing", group:"Statistics", mins:2, on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] },
+  { id:"al-kinematics", title:"Kinematics", group:"Mechanics", mins:2, on:/^alevel-maths/, topics:["Kinematics"] },
+  { id:"al-forces", title:"Forces and Newton's laws", group:"Mechanics", mins:2, on:/^alevel-maths/, topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"] },
+  { id:"al-projectiles", title:"Projectiles", group:"Mechanics", mins:2, on:/^alevel-maths/, topics:["Projectiles"] },
+  { id:"al-moments", title:"Moments", group:"Mechanics", mins:2, on:/^alevel-maths/, topics:["Moments"] },
+  { id:"gf-place-value", title:"Place value, ordering and negatives", group:"Foundation: Number", mins:2, on:/^gcse-maths-foundation/, topics:["Place value, ordering and negatives"] },
+  { id:"gf-order-operations", title:"Order of operations", group:"Foundation: Number", mins:2, on:/^gcse-maths-foundation/, topics:["Order of operations"] },
+  { id:"gf-written", title:"Written calculations", group:"Foundation: Number", mins:2, on:/^gcse-maths-/, topics:["Written calculations"] },
+  { id:"gf-money", title:"Money problems", group:"Foundation: Number", mins:2, on:/^gcse-maths-/, topics:["Money problems", "Money and everyday calculations"] },
+  { id:"gf-calculator", title:"Using a calculator", group:"Foundation: Number", mins:2, on:/^gcse-maths-/, topics:["Using a calculator"] },
+  { id:"gf-fdp", title:"Fractions, decimals and percentages", group:"Foundation: Number", mins:3, on:/^gcse-maths-/, topics:["Fractions, decimals and percentages"] },
+  { id:"gf-powers", title:"Powers, roots and standard form", group:"Foundation: Number", mins:3, on:/^gcse-maths-/, topics:["Powers, roots and standard form"] },
+  { id:"gf-factors", title:"Factors, multiples and primes", group:"Foundation: Number", mins:3, on:/^gcse-maths-/, topics:["Factors, multiples and primes"] },
+  { id:"gf-rounding", title:"Rounding and estimation", group:"Foundation: Number", mins:3, on:/^gcse-maths-foundation/, topics:["Rounding and estimation"] },
+  { id:"gf-error-intervals", title:"Error intervals", group:"Foundation: Number", mins:3, on:/^gcse-maths-foundation/, topics:["Error intervals"] },
+  { id:"gf-simplify", title:"Simplifying expressions", group:"Foundation: Algebra", mins:3, on:/^gcse-maths-/, topics:["Expressions and simplifying"] },
+  { id:"gf-formulae", title:"Using and rearranging formulae", group:"Foundation: Algebra", mins:3, on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] },
+  { id:"gf-machines", title:"Number machines", group:"Foundation: Algebra", mins:2, on:/^gcse-maths-foundation/, topics:["Number machines"] },
+  { id:"gf-sequences", title:"Sequences and the nth term", group:"Foundation: Algebra", mins:3, on:/^gcse-maths-/, topics:["Sequences"] },
+  { id:"gf-simultaneous", title:"Simultaneous equations", group:"Foundation: Algebra", mins:2, on:/^gcse-maths-/, topics:["Simultaneous equations"] },
+  { id:"gf-straight-line", title:"Straight-line graphs", group:"Foundation: Algebra", mins:2, on:/^gcse-maths-/, topics:["Straight-line graphs"] },
+  { id:"gf-quadratic-graphs", title:"Quadratic graphs", group:"Foundation: Algebra", mins:2, on:/^gcse-maths-foundation/, topics:["Quadratic graphs"] },
+  { id:"gf-ratio", title:"Ratio", group:"Foundation: Ratio and proportion", mins:3, on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
+  { id:"gf-proportion", title:"Proportion: recipes, best value and sharing work", group:"Foundation: Ratio and proportion", mins:2, on:/^gcse-maths-/, topics:["Proportion", "Ratio and proportion"] },
+  { id:"gf-compound", title:"Speed, density and pressure", group:"Foundation: Ratio and proportion", mins:3, on:/^gcse-maths-/, topics:["Compound measures", "Rates and compound measures"] },
+  { id:"gf-units", title:"Changing units", group:"Foundation: Ratio and proportion", mins:2, on:/^gcse-maths-/, topics:["Units and conversions", "Rates and compound measures"] },
+  { id:"gf-area", title:"Area and perimeter", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Area and perimeter", "Perimeter and area"] },
+  { id:"gf-volume", title:"Volume and surface area", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-foundation/, topics:["Volume and surface area"] },
+  { id:"gf-angles", title:"Angles and polygons", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Angles and polygons"] },
+  { id:"gf-trig", title:"Trigonometry: sides and angles", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
+  { id:"gf-transformations", title:"Transformations", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Transformations"] },
+  { id:"gf-bearings", title:"Bearings and scale drawings", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-foundation/, topics:["Bearings and scale drawings"] },
+  { id:"gf-vectors", title:"Column vectors", group:"Foundation: Geometry", mins:2, on:/^gcse-maths-/, topics:["Vectors"] },
+  { id:"gf-similar", title:"Similar and congruent shapes", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Similarity and congruence"] },
+  { id:"gf-loci", title:"Constructions and loci", group:"Foundation: Geometry", mins:3, on:/^gcse-maths-/, topics:["Constructions and loci", "Constructions and symmetry"] },
+  { id:"gf-probability", title:"Probability basics", group:"Foundation: Probability", mins:3, on:/^gcse-maths-/, topics:["Basic probability"] },
+  { id:"gf-frequency-trees", title:"Frequency trees and relative frequency", group:"Foundation: Probability", mins:3, on:/^gcse-maths-foundation/, topics:["Frequency trees and relative frequency"] },
+  { id:"gf-tree-diagrams", title:"Probability tree diagrams", group:"Foundation: Probability", mins:2, on:/^gcse-maths-/, topics:["Tree diagrams", "Tree diagrams and combined events"] },
+  { id:"gf-venn", title:"Venn diagrams", group:"Foundation: Probability", mins:3, on:/^gcse-maths-foundation/, topics:["Venn diagrams"] },
+  { id:"gf-averages", title:"Averages and range", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-/, topics:["Averages and range"] },
+  { id:"gf-charts", title:"Charts and diagrams", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-/, topics:["Charts and diagrams"] },
+  { id:"gf-scatter", title:"Scatter graphs", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-/, topics:["Scatter graphs"] },
+  { id:"gf-sampling", title:"Sampling", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-/, topics:["Sampling"] },
+  { id:"gf-two-way", title:"Two-way tables", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-foundation/, topics:["Two-way tables"] },
+  { id:"gf-charts-more", title:"Pictograms, bar charts and time series", group:"Foundation: Statistics", mins:2, on:/^gcse-maths-/, topics:["Charts and diagrams"] },
+  { id:"gf-combined-ratios", title:"Joining two ratios", group:"Foundation: Ratio and proportion", mins:2, on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
+  { id:"gf-exact-trig", title:"Exact trig values", group:"Foundation: Geometry", mins:2, on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
+  { id:"gh-surds", title:"Surds", group:"Higher: Number", mins:3, on:/^gcse-maths-/, topics:["Surds"] },
+  { id:"gh-recurring", title:"Recurring decimals to fractions", group:"Higher: Number", mins:3, on:/^gcse-maths-higher/, topics:["Recurring decimals"] },
+  { id:"gh-bounds", title:"Bounds in calculations", group:"Higher: Number", mins:3, on:/^gcse-maths-/, topics:["Bounds and error intervals"] },
+  { id:"gh-counting", title:"The product rule for counting", group:"Higher: Number", mins:3, on:/^gcse-maths-higher/, topics:["Counting (product rule)"] },
+  { id:"gh-growth", title:"Growth and decay", group:"Higher: Ratio and proportion", mins:3, on:/^gcse-maths-/, topics:["Growth and decay", "Exponential growth and decay"] },
+  { id:"gh-proportion", title:"Direct and inverse proportion", group:"Higher: Ratio and proportion", mins:3, on:/^gcse-maths-/, topics:["Direct and inverse proportion"] },
+  { id:"gh-algebraic-fractions", title:"Algebraic fractions", group:"Higher: Algebra", mins:3, on:/^gcse-maths-/, topics:["Algebraic fractions"] },
+  { id:"gh-rearranging", title:"Rearranging harder formulae", group:"Higher: Algebra", mins:3, on:/^gcse-maths-/, topics:["Rearranging formulae"] },
+  { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", group:"Higher: Algebra", mins:3, on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] },
+  { id:"gh-functions", title:"Functions: composite and inverse", group:"Higher: Algebra", mins:2, on:/^gcse-maths-/, topics:["Functions", "Functions (composite and inverse)"] },
+  { id:"gh-iteration", title:"Iteration", group:"Higher: Algebra", mins:3, on:/^gcse-maths-higher/, topics:["Iteration"] },
+  { id:"gh-proof", title:"Algebraic proof", group:"Higher: Algebra", mins:3, on:/^gcse-maths-higher/, topics:["Algebraic proof"] },
+  { id:"gh-bearings", title:"Bearings with trigonometry", group:"Higher: Geometry", mins:3, on:/^gcse-maths-/, topics:["Bearings"] },
+  { id:"gh-venn", title:"Venn diagrams: harder problems", group:"Higher: Probability", mins:3, on:/^gcse-maths-/, topics:["Venn diagrams and set notation"] },
+  { id:"gh-conditional", title:"Conditional probability", group:"Higher: Probability", mins:3, on:/^gcse-maths-/, topics:["Conditional probability"] },
+  { id:"gh-cumulative", title:"Cumulative frequency and box plots", group:"Higher: Statistics", mins:3, on:/^gcse-maths-/, topics:["Cumulative frequency and box plots"] },
+  { id:"gh-histograms", title:"Histograms", group:"Higher: Statistics", mins:3, on:/^gcse-maths-/, topics:["Histograms"] },
+  { id:"gh-graphs", title:"Quadratic and other graphs", group:"Higher: Algebra", mins:3, on:/^gcse-maths-/, topics:["Quadratic and other graphs", "Graphs of functions"] },
+  { id:"gh-area-under", title:"Gradients and areas under graphs", group:"Higher: Algebra", mins:3, on:/^gcse-maths-higher/, topics:["Gradients and areas under graphs"] },
+  { id:"gh-circle-equation", title:"Equation of a circle and tangents", group:"Higher: Algebra", mins:3, on:/^gcse-maths-higher/, topics:["Equation of a circle and tangents"] },
+  { id:"gh-circle-theorems", title:"Circle theorems", group:"Higher: Geometry", mins:3, on:/^gcse-maths-/, topics:["Circle theorems"] },
+  { id:"gh-sine-cosine", title:"Sine and cosine rules", group:"Higher: Geometry", mins:3, on:/^gcse-maths-/, topics:["Sine and cosine rules"] },
+  { id:"gh-solids", title:"Sectors, cones, spheres and frustums", group:"Higher: Geometry", mins:3, on:/^gcse-maths-/, topics:["Area, volume and surface area", "Arcs and sectors", "Surface area and volume"] },
+  { id:"al-sampling", title:"Sampling", group:"Statistics", mins:3, on:/^alevel-maths/, topics:["Statistical sampling", "Sampling", "Sampling and data", "Data presentation and interpretation"] },
+  { id:"al-spread", title:"Averages, spread and outliers", group:"Statistics", mins:3, on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
+  { id:"al-charts", title:"Charts, correlation and regression", group:"Statistics", mins:3, on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
+  { id:"al-units", title:"Quantities, units and models", group:"Mechanics", mins:3, on:/^alevel-maths-aqa/, topics:["Quantities and units in mechanics"] },
+  { id:"al-modelling", title:"Comprehension and modelling", group:"Pure", mins:3, on:/^alevel-maths-ocr-b-mei/, topics:["Mathematical comprehension and modelling"] },
+  { id:"gx-number-sets", title:"Number types and sets", group:"Extended: Number", mins:3, on:/^gcse-maths-extended/, topics:["Number types and sets"] },
+  { id:"gx-indices", title:"Negative and fractional indices", group:"Extended: Algebra", mins:2, on:/^gcse-maths-extended/, topics:["Indices"] },
+  { id:"gx-differentiation", title:"Differentiation", group:"Extended: Algebra", mins:3, on:/^gcse-maths-extended/, topics:["Differentiation"] },
+  { id:"gx-line-segments", title:"Gradient, midpoint and length", group:"Extended: Geometry", mins:2, on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
+  { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
+  { id:"gx-trig-graphs", title:"Trig graphs and equations", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Trigonometric graphs and equations"] },
+  { id:"gx-3d-trig", title:"3D trigonometry", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["3D trigonometry"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 const LEARN_COURSE_KEY = "alevel_maths_learn_v1";
@@ -2761,35 +2761,6 @@ const LEARN_LOCK_ICON = `<svg viewBox="0 0 24 24" width="24" height="24" fill="n
 function loadLearnCourses(){ return loadJSON(LEARN_COURSE_KEY, {}) || {}; }
 function learnCourseFor(sid = currentSubject()){ const c = loadLearnCourses()[sid]; return { baseline:c?.baseline || null, completed:c?.completed || {}, t:c?.t || 0 }; }
 function saveLearnCourse(sid, data){ const all = loadLearnCourses(); all[sid] = { ...data, t:Date.now() }; saveJSON(LEARN_COURSE_KEY, all); }
-function learnTopicDone(topic, sid = currentSubject()){
-  const c = learnCourseFor(sid);
-  if(c.completed[topic]) return c.completed[topic];
-  const stat = getTopicStat(state.progress, topicKey(sid, topic)), pct = pctFor(stat);
-  if(stat.seen>=3 && pct>=80) return { via:"practice", pct };
-  const anim = lessonsFor(topic, sid);
-  if(anim.length && anim.every(a=>lessonDone(a.id)) && stat.seen>=1 && pct>=70) return { via:"lesson", pct };
-  return null;
-}
-function learnUnits(sid = currentSubject()){
-  const all = getAllTopics(sid), cats = [...new Set(all.map(areaOf))], colours = areaColours();
-  let gIdx = 0, pIdx = 0;
-  const units = cats.map((cat, ui)=>{
-    const ts = all.filter(t=>areaOf(t)===cat).map(t=>{
-      const done = learnTopicDone(t.topic, sid), playable = t.questions.length>0, item = { topic:t.topic, obj:t, globalIdx:gIdx++, playIdx:playable ? pIdx++ : -1, playable, done, anim:lessonsFor(t.topic, sid) };
-      return item;
-    });
-    return { index:ui, name:cat, colour:colours[cat] || AREA_COLOURS[ui % AREA_COLOURS.length], topics:ts };
-  });
-  const flat = units.flatMap(u=>u.topics), nextItem = flat.find(x=>x.playable && !x.done) || null, nextIdx = nextItem ? nextItem.globalIdx : -1;
-  flat.forEach(x=>{
-    if(x.done) x.status = "done";
-    else if(x.globalIdx===nextIdx) x.status = "next";
-    else if(!x.playable || nextIdx<0 || x.globalIdx<nextIdx) x.status = "unlocked";
-    else x.status = "locked";
-  });
-  const playableCount = flat.filter(x=>x.playable).length, doneCount = flat.filter(x=>x.playable && x.done).length;
-  return { units, flat, nextItem, nextIdx, playableCount, doneCount };
-}
 function pickQuizQuestions(topicObjs, count, sid = currentSubject()){
   const valid = topicObjs.filter(t=>t && t.questions.length);
   if(!valid.length) return [];
@@ -2812,7 +2783,7 @@ function pickQuizQuestions(topicObjs, count, sid = currentSubject()){
     const n = Math.min(count, list.length);
     for(let i = 0; i<n; i++){
       const q = list[n===1 ? 0 : Math.round(i*(list.length-1)/(n-1))];
-      if(q && !used.has(q.id)){ used.add(q.id); out.push({ q:{ ...q, topic:t.topic, subject:sid }, topic:t.topic }); }
+      if(q && !used.has(q.id)){ used.add(q.id); out.push({ q:{ ...q, topic:t.topic, subject:sid }, topic:t.name || t.topic, key:t.key }); }
     }
     return out;
   }
@@ -2820,45 +2791,14 @@ function pickQuizQuestions(topicObjs, count, sid = currentSubject()){
   for(let i = 0; i<n; i++){
     const idx = n===1 ? 0 : Math.round(i*(valid.length-1)/(n-1));
     const q = chooseFrom(valid[idx], used);
-    if(q){ used.add(q.id); out.push({ q, topic:valid[idx].topic, playIdx:idx }); }
+    if(q){ used.add(q.id); out.push({ q, topic:valid[idx].name || valid[idx].topic, key:valid[idx].key, playIdx:idx }); }
   }
   return out;
-}
-function startLearnQuiz(kind, opts = {}){
-  const sid = currentSubject(), { units, flat } = learnUnits(sid);
-  let items = [], title = "", subtitle = "", passPct = 67;
-  if(kind==="baseline"){
-    const playable = flat.filter(x=>x.playable).map(x=>x.obj);
-    items = pickQuizQuestions(playable, 6, sid);
-    title = "Baseline placement quiz";
-    subtitle = "Answer these quick questions so we can set your level and skip topics you already know.";
-    passPct = 0;
-  }else if(kind==="topic"){
-    const t = getAllTopics(sid).find(x=>x.topic===opts.topic);
-    if(!t || !t.questions.length) return;
-    items = pickQuizQuestions([t], 3, sid);
-    title = `Topic quiz: ${t.topic}`;
-    subtitle = `Score at least 67% across ${plural(items.length, "question")} to complete and skip this topic.`;
-    passPct = items.length===1 ? 100 : 67;
-  }else if(kind==="unit"){
-    const ui = +opts.unitIdx, u = units[ui];
-    if(!u) return;
-    const firstIdx = u.topics[0]?.globalIdx ?? 0;
-    const before = flat.filter(x=>x.playable && !x.done && x.globalIdx<firstIdx).map(x=>x.obj);
-    items = pickQuizQuestions(before.length ? before : u.topics.filter(x=>x.playable).map(x=>x.obj), 4, sid);
-    title = `Jump to Unit ${ui+1}: ${u.name}`;
-    subtitle = `Score at least 75% to skip ahead and unlock Unit ${ui+1}.`;
-    passPct = 75;
-  }
-  if(!items.length){ alert("There are no questions available for this quiz yet."); return; }
-  state.learnQuiz = { kind, sid, title, subtitle, topic:opts.topic || null, unitIdx:opts.unitIdx ?? null, passPct, items, index:0, results:[], done:false, summary:null };
-  state.current = items[0].q; state.hintIndex = 0; state.solutionShown = false; state.reportOpen = false; resetAnswerState();
-  state.screen = "learnQuiz"; render(); window.scrollTo(0,0);
 }
 function advanceLearnQuiz(rating){
   const lq = state.learnQuiz; if(!lq || lq.done) return;
   const item = lq.items[lq.index], score = rating==="correct" ? 1 : rating==="silly" ? 0.5 : 0;
-  lq.results.push({ topic:item.topic, rating, score, playIdx:item.playIdx });
+  lq.results.push({ topic:item.topic, key:item.key, rating, score, playIdx:item.playIdx });
   lq.index++;
   if(lq.index>=lq.items.length){ finishLearnQuiz(); return; }
   state.current = lq.items[lq.index].q; state.hintIndex = 0; state.solutionShown = false; resetAnswerState();
@@ -2867,64 +2807,36 @@ function advanceLearnQuiz(rating){
 function finishLearnQuiz(){
   const lq = state.learnQuiz; if(!lq) return;
   const earned = lq.results.reduce((n, r)=>n+r.score, 0), total = lq.results.length || 1, pct = Math.round(100*earned/total);
-  const course = learnCourseFor(lq.sid), { units, flat } = learnUnits(lq.sid), playable = flat.filter(x=>x.playable);
+  const st = pathState(lq.sid), main = st ? st.main : [];
   let summary = { earned, total, pct, passed:pct>=lq.passPct, skippedCount:0 };
   if(lq.kind==="baseline"){
-    const lvl = pct>=85 ? { level:"advanced", label:"Level 4 · Advanced", frac:.80 }
-      : pct>=60 ? { level:"confident", label:"Level 3 · Confident", frac:.55 }
-      : pct>=35 ? { level:"building", label:"Level 2 · Building", frac:.25 }
-      : { level:"starter", label:"Level 1 · Starter", frac:0 };
-    const placedIndex = Math.floor(playable.length * lvl.frac);
-    const wrongTopics = new Set(lq.results.filter(r=>r.rating==="wrong").map(r=>r.topic));
-    const rightTopics = new Set(lq.results.filter(r=>r.rating==="correct").map(r=>r.topic));
-    const completed = { ...course.completed };
-    let skipped = 0;
-    playable.forEach((x, idx)=>{
-      if((idx<placedIndex && !wrongTopics.has(x.topic)) || rightTopics.has(x.topic)){
-        if(!completed[x.topic]){ completed[x.topic] = { via:"baseline", pct, ts:Date.now() }; skipped++; }
-      }
-    });
-    saveLearnCourse(lq.sid, { baseline:{ done:true, level:lvl.level, label:lvl.label, score:earned, total, pct, placedIndex, ts:Date.now() }, completed });
-    summary = { ...summary, passed:true, levelLabel:lvl.label, skippedCount:skipped };
-  }else if(lq.kind==="topic" && pct>=lq.passPct){
-    const completed = { ...course.completed, [lq.topic]:{ via:"quiz", pct, ts:Date.now() } };
-    saveLearnCourse(lq.sid, { ...course, completed });
-    summary.skippedCount = 1;
-  }else if(lq.kind==="unit" && pct>=lq.passPct){
-    const u = units[lq.unitIdx], firstIdx = u?.topics[0]?.globalIdx ?? 0, completed = { ...course.completed };
-    let skipped = 0;
-    flat.filter(x=>x.playable && x.globalIdx<firstIdx).forEach(x=>{
-      if(!completed[x.topic]){ completed[x.topic] = { via:"jump", pct, ts:Date.now() }; skipped++; }
-    });
-    saveLearnCourse(lq.sid, { ...course, completed });
-    summary.skippedCount = skipped;
-  }
-  lq.done = true; lq.summary = summary; state.current = null; state.learnOpen = {};
+    // The further through you get right answers, the further along you start. Anything you got wrong stays on your path.
+    const frac = pct>=85 ? .8 : pct>=60 ? .55 : pct>=35 ? .25 : 0, placed = Math.floor(main.length*frac), wrong = new Set(lq.results.filter(r=>r.rating==="wrong").map(r=>r.key)), right = new Set(lq.results.filter(r=>r.rating==="correct").map(r=>r.key));
+    summary.skippedCount = completeStops(lq.sid, main.filter((s, i)=>!s.done && ((i<placed && !wrong.has(s.i)) || right.has(s.i))).map(s=>s.i), "baseline", pct);
+    saveLearnCourse(lq.sid, { ...learnCourseFor(lq.sid), baseline:{ done:true, score:earned, total, pct, ts:Date.now() } });
+    summary.passed = true;
+  }else if(pct>=lq.passPct){ summary.skippedCount = completeStops(lq.sid, [lq.stop], "quiz", pct); }
+  lq.done = true; lq.summary = summary; state.current = null; state.pathStop = null; state.pathTerm = null; state.pathOpen = {};
   render(); window.scrollTo(0,0);
 }
 function renderLearnQuiz(){
   const lq = state.learnQuiz;
   if(!lq){ state.screen = "learn"; return renderLearn(); }
   if(lq.done){
-    const s = lq.summary, { nextItem } = learnUnits(lq.sid);
-    const heading = lq.kind==="baseline" ? `${esc(s.levelLabel)}`
-      : lq.kind==="unit" ? (s.passed ? `Unit ${lq.unitIdx+1} unlocked ★` : "Not quite enough to jump yet")
-      : (s.passed ? "Topic mastered ★" : "Almost there");
-    const msg = lq.kind==="baseline"
-      ? `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%). ${s.skippedCount ? `We've skipped ${plural(s.skippedCount, "topic")} you already know and placed you on your course path.` : "You'll start from Unit 1 and build up step by step."}`
-      : s.passed
-      ? `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%) and passed! ${lq.kind==="unit" ? `${plural(s.skippedCount, "earlier topic")} marked complete.` : "Your progress on the course path has been updated."}`
-      : `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%). You need ${lq.passPct}% to skip this. Try the animated lesson or worked examples first, then have another go.`;
+    const s = lq.summary, nextItem = pathState(lq.sid)?.next;
+    const heading = lq.kind==="baseline" ? (nextItem ? `Start at: ${esc(nextItem.n)}` : "You know the lot ★") : s.passed ? "Lesson skipped ★" : "Not quite yet";
+    const msg = `You scored ${fmtPoints(s.earned)} out of ${s.total} (${s.pct}%). ` + (lq.kind==="baseline"
+      ? (s.skippedCount ? `We've ticked off ${plural(s.skippedCount, "lesson")} you know. You can still open them.` : "Lesson 1 is the best place to start.")
+      : s.passed ? "It's marked as done on your path." : `You need ${lq.passPct}% to skip it. Go through the lesson, then try again.`);
     return `<section class="card learn-result" role="status" aria-live="polite">
       <p class="pill" style="margin:0 0 8px;">${esc(lq.title)}</p>
       <h2>${heading}</h2>
       <p style="margin:0 0 12px;color:var(--sub);">${msg}</p>
       <ul class="learn-result-list">${lq.results.map(r=>`<li><span>${esc(r.topic)}</span><span class="${r.rating==="wrong" ? "no" : "ok"}">${r.rating==="correct" ? "Correct ✓" : r.rating==="silly" ? "Half marks" : "Needs work"}</span></li>`).join("")}</ul>
       <div class="btn-row">
-        ${lq.kind==="topic" && !s.passed ? `<button class="btn-primary" id="lqStudyTopicBtn">Watch lesson &amp; examples</button><button class="btn-ghost" id="lqRetryBtn">Try quiz again</button>` : ""}
-        ${lq.kind==="topic" && s.passed && nextItem ? `<button class="btn-primary" id="lqNextTopicBtn">Next: ${esc(nextItem.topic)}</button>` : ""}
-        ${lq.kind==="unit" && !s.passed ? `<button class="btn-primary" id="lqRetryBtn">Try again</button>` : ""}
-        <button class="${(lq.kind==="baseline" || (lq.kind==="unit" && s.passed) || (lq.kind==="topic" && s.passed && !nextItem)) ? "btn-primary" : "btn-ghost"}" id="lqDoneBtn">Go to course path</button>
+        ${lq.kind==="topic" && !s.passed ? `<button class="btn-primary" id="lqStudyTopicBtn">Go to the lesson</button><button class="btn-ghost" id="lqRetryBtn">Try quiz again</button>` : ""}
+        ${lq.kind==="topic" && s.passed && nextItem ? `<button class="btn-primary" id="lqNextTopicBtn">Next: ${esc(nextItem.n)}</button>` : ""}
+        <button class="${(lq.kind==="baseline" || (lq.kind==="topic" && s.passed && !nextItem)) ? "btn-primary" : "btn-ghost"}" id="lqDoneBtn">Go to course path</button>
       </div></section>`;
   }
   const q = state.current, typed = usesTypedAnswer(q);
@@ -2962,69 +2874,13 @@ function workedExamples(t){
   const good = all.filter(q=>steps(q)>1), pool = (good.length ? good : all).sort((a, b)=>(a.marks||1)-(b.marks||1)), n = Math.min(4, pool.length);
   return Array.from({ length:n }, (_, i)=>pool[n===1 ? 0 : Math.round(i*(pool.length-1)/(n-1))]);
 }
-function learnSubjectPickerHtml(){
-  const cur = currentSubject(), groups = [...new Set(SUBJECTS.map(s=>s.group))];
-  return `<div class="learn-course-top"><label for="learnSubjectPick">Course</label><select id="learnSubjectPick" aria-label="Choose a subject course">${groups.map(g=>`<optgroup label="${esc(g)}">${SUBJECTS.filter(s=>s.group===g).map(s=>`<option value="${esc(s.id)}" ${s.id===cur?"selected":""}>${esc(s.name)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
-}
-function renderLearn(){
-  const sid = currentSubject(), topics = getAllTopics(sid);
-  if(!topics.some(t=>t.questions.length)) return `${subjectHeadHtml()}${learnSubjectPickerHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} topics to learn yet.</div>`;
-  const course = learnCourseFor(sid), { units, flat, nextItem, nextIdx, playableCount, doneCount } = learnUnits(sid);
-  const animCount = flat.filter(x=>x.anim.length).length, across = i=>ROAD_BENDS[i%ROAD_BENDS.length], total = flat.length;
-  const openUnitIdx = nextItem ? units.findIndex(u=>u.topics.some(x=>x.globalIdx===nextIdx)) : 0;
-  const showOnboarding = !course.baseline?.done && doneCount<3 && playableCount>=3;
-  const levelText = course.baseline?.label || (course.baseline?.skipped ? "Level 1 · Starter" : "Placement not taken");
-  const term = (state.learnSearch || "").trim().toLowerCase();
-  const stopRow = (x, u)=>{
-    const i = x.globalIdx, left = across(i)>50, skipped = x.done && (x.done.via==="baseline" || x.done.via==="jump" || x.done.via==="quiz");
-    const subText = !x.playable ? "Coming soon"
-      : x.done ? (x.done.via==="baseline" ? "Placed past ✓" : x.done.via==="jump" ? "Skipped via unit jump ✓" : x.done.via==="quiz" ? "Passed topic quiz ✓" : "Mastered ✓")
-      : x.status==="locked" ? (x.anim.length ? "Locked · ▶ Lesson or skip quiz" : "Locked · Skip with quiz")
-      : (x.anim.length ? "▶ Animated lesson + examples" : "Worked examples");
-    const badge = x.status==="locked" ? LEARN_LOCK_ICON : `<b aria-hidden="true">${i+1}</b>`;
-    return `<li class="road-stop hue${left ? " left" : ""}${x.done ? " done" : ""}${skipped ? " skipped" : ""}${x.status==="next" ? " next" : ""}${x.status==="locked" ? " locked" : ""}" data-learn-stop="${esc(x.topic.toLowerCase())}" style="--x:${across(i)};--c:${u.colour}">
-      <button type="button" class="road-level" data-learn="${esc(x.topic)}" aria-label="${esc(x.topic)} — ${esc(subText)}">${ROAD_BUTTON}${badge}${x.done ? ROAD_STAR : ""}${x.status==="next" ? `<span class="road-me" aria-hidden="true">${avatarHtml(myAvatar())}</span>` : ""}</button>
-      <div class="road-sign"><div class="tile-text"><span class="topic-name">${esc(x.topic)}</span><span class="mastery">${esc(subText)}</span>
-        ${x.playable && !x.done ? `<div class="learn-sign-acts"><button type="button" class="learn-skip-pill" data-learn-quiz="${esc(x.topic)}">${x.status==="locked" ? "Skip quiz" : "Topic quiz"}</button></div>` : ""}
-      </div></div></li>`;
-  };
-  const unitMap = u=>{
-    const a = u.topics[0].globalIdx, z = u.topics[u.topics.length-1].globalIdx, join = i=>(across(i)+across(i+1))/2;
-    return `<div class="road-map" data-world="${u.index}" data-from="${a ? join(a-1) : ""}" data-to="${z<total-1 ? join(z) : ""}"><canvas aria-hidden="true"></canvas><ol>${u.topics.map(x=>stopRow(x, u)).join("")}</ol></div>`;
-  };
-  return `${subjectHeadHtml()}${learnSubjectPickerHtml()}
-    <section class="hero hue road-hero" style="--c:${subjectLook(sid).c}">
-      <div class="hero-text">
-        <span class="learn-level-pill">${esc(levelText)}</span>
-        <h2>${nextItem ? `Next: ${esc(nextItem.topic)}` : "Course complete ★"}</h2>
-        <progress class="learn-prog" value="${doneCount}" max="${Math.max(1, playableCount)}" aria-label="${doneCount} of ${playableCount} topics mastered"></progress>
-        <p>${doneCount} of ${plural(playableCount, "topic")} mastered${animCount ? ` · ${animCount} with animated lessons` : ""}</p>
-      </div>
-      <div class="hero-actions">
-        ${nextItem ? `<button class="hero-main" id="learnContinueBtn">Continue</button>` : ""}
-        <button type="button" id="learnRetakeBaselineBtn">${course.baseline?.done ? "Retake baseline quiz" : "Take baseline quiz"}</button>
-      </div>
-    </section>
-    ${showOnboarding ? `<section class="learn-banner"><div><h2>Where should you start?</h2><p>Take a quick 6-question baseline quiz to set your level and skip topics you already know, or start from Unit 1.</p></div><div class="btn-row"><button type="button" class="btn-primary" id="learnBaselineBtn">Take baseline quiz</button><button type="button" class="btn-ghost" id="learnScratchBtn">Start from Unit 1</button></div></section>` : ""}
-    <div class="learn-search-row"><input type="search" id="learnSearch" placeholder="Search all ${total} topics" aria-label="Search course topics" value="${esc(state.learnSearch || "")}"></div>
-    ${units.map(u=>{
-      const doneInU = u.topics.filter(x=>x.playable && x.done).length, playInU = u.topics.filter(x=>x.playable).length;
-      const lockedU = nextIdx>=0 && u.topics.every(x=>x.status==="locked" || !x.playable) && playInU>0;
-      const open = term ? u.topics.some(x=>x.topic.toLowerCase().includes(term)) : (state.learnOpen?.[u.index] ?? (u.index===openUnitIdx || u.index===openUnitIdx+1));
-      return `<details class="road-week learn-unit${lockedU ? " locked" : ""}" data-learn-unit="${u.index}" ${open?"open":""}>
-        <summary><h3>Unit ${u.index+1}: ${esc(u.name)}</h3>${lockedU ? `<button type="button" class="learn-unit-jump" data-unit-jump="${u.index}">Jump here?</button>` : ""}<b>${playInU && doneInU===playInU ? "Done ★" : `${doneInU} of ${playInU}`}</b></summary>
-        ${unitMap(u)}
-      </details>`;
-    }).join("")}`;
-}
 function renderLearnTopic(){
-  const l = state.learn || {}, t = getAllTopics().find(x=>x.topic===l.topic);
-  if(!t){ state.screen = "learn"; return renderLearn(); }
-  const list = workedExamples(t), q = list[l.ex], anim = lessonsFor(t.topic), road = l.level!==null, back = road ? { road:l.level } : { learn:t.topic };
-  const lines = q ? solutionLines(q.solution).filter(x=>x.text.trim()) : [], done = !road && learnTopicDone(t.topic);
-  return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="learnBack">‹ ${road ? `Level ${l.level+1}` : "Course path"}</button></div>
-    <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(t.topic)}</h2><p>${anim.length ? "Watch the lesson, go through the examples, or pass the short end-of-topic quiz to move on." : "Go through the examples, or pass the short end-of-topic quiz to move on."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
-    ${!road && t.questions.length ? `<section class="learn-topic-quiz"><div><strong>${done ? "Topic mastered ✓" : "Ready to pass or skip this topic?"}</strong><small>${done ? "You've already completed this topic on your course path." : "Answer a short 3-question end-of-topic quiz (67% to pass) to mark it complete and jump ahead."}</small></div><button type="button" class="${done ? "btn-ghost" : "btn-primary"}" data-learn-quiz="${esc(t.topic)}">${done ? "Retake topic quiz" : "Take topic quiz"}</button></section>` : ""}
+  const l = state.learn || {}, whole = getAllTopics().find(x=>x.topic===l.topic), stop = l.stop && findStop(currentSubject(), l.stop), t = learnExampleTopic();
+  if(!whole){ state.screen = "learn"; return renderLearn(); }
+  const list = workedExamples(t), q = list[l.ex], anim = stop ? [] : lessonsFor(t.topic), road = l.level!==null, back = road ? { road:l.level } : { learn:t.topic };
+  const lines = q ? solutionLines(q.solution).filter(x=>x.text.trim()) : [];
+  return `${road ? subjectHeadHtml() : ""}<div class="learn-top"><button class="link-btn" id="learnBack">‹ ${road ? `Level ${l.level+1}` : stop ? esc(stop.n) : "Course path"}</button></div>
+    <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(stop ? stop.n : t.topic)}</h2><p>${anim.length ? "Watch the lesson or go through the examples, then try the questions." : "Go through the examples, then try the questions."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
     ${anim.map(a=>`<a class="lessons-link" href="${esc(lessonHref(a.id, back))}"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>${esc(a.title)}</strong><small>Animated lesson with a voiceover and subtitles${lessonDone(a.id) ? ". Finished ✓" : ""}</small></span></a>`).join("")}
     ${q ? `<section class="card" id="example"><div class="q-card-head"><h2 style="margin:0;">Example ${l.ex+1} of ${list.length}</h2><span class="pill">${plural(q.marks||1, "mark")}</span></div>
       <div class="qprompt">${fmtPrompt(q.prompt)}</div>${tableHtml(q, "display")}${figureHtml(q)}
@@ -3032,6 +2888,8 @@ function renderLearnTopic(){
       <div class="btn-row"><button class="btn-primary" id="stepBtn">Show the first step</button>${(q.hints||[]).length ? `<button class="btn-ghost" id="hintBtn">Give me a hint</button>` : ""}<button class="btn-ghost" id="stepAllBtn">Show it all</button>
       <button class="btn-primary" id="exNextBtn" hidden>${l.ex+1<list.length ? "Next example" : "Start the questions"}</button>${l.ex ? `<button class="btn-ghost" id="exBackBtn">Previous example</button>` : ""}</div></section>` : `<div class="card">There are no worked examples for this topic yet.</div>`}${examinerTipsHtml([t.topic])}`;
 }
+// The topic being studied, with only the chosen stop's questions when it was opened from the path.
+function learnExampleTopic(){ const l = state.learn || {}, t = getAllTopics().find(x=>x.topic===l.topic), s = t && l.stop && findStop(currentSubject(), l.stop); return s ? { ...t, questions:stopQuestions(currentSubject(), s) } : t; }
 // The page before a roadmap level: learn its topics first, or skip straight to the questions.
 function openRoadLevel(i){
   const s = currentRoadmap()?.sessions[i]; if(!s) return;
@@ -3052,35 +2910,6 @@ function renderRoadLevel(){
 }
 function attachLearn(){
   const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; }, l = state.learn;
-  if(state.screen==="learn"){
-    document.querySelectorAll(".road-map").forEach(m=>{ if(roadSizes) roadSizes.observe(m); else drawRoadMap(m); });
-    const pick = document.getElementById("learnSubjectPick");
-    if(pick) pick.onchange = ()=>{ state.learnOpen = {}; state.learnSearch = ""; switchSubject(pick.value); openSubjectTab("learn"); };
-    on("learnContinueBtn", ()=>{ const { nextItem } = learnUnits(); if(nextItem) openLearnTopic(nextItem.topic); });
-    on("learnBaselineBtn", ()=>startLearnQuiz("baseline"));
-    on("learnRetakeBaselineBtn", ()=>startLearnQuiz("baseline"));
-    on("learnScratchBtn", ()=>{ const c = learnCourseFor(); saveLearnCourse(currentSubject(), { ...c, baseline:{ done:true, skipped:true, level:"starter", label:"Level 1 · Starter", placedIndex:0, ts:Date.now() } }); render(); });
-    const srch = document.getElementById("learnSearch");
-    if(srch){
-      const filter = ()=>{
-        const q = srch.value.trim().toLowerCase();
-        state.learnSearch = srch.value;
-        document.querySelectorAll("[data-learn-unit]").forEach(u=>{
-          let hits = 0;
-          u.querySelectorAll("[data-learn-stop]").forEach(li=>{ const hide = !!q && !li.dataset.learnStop.includes(q); li.hidden = hide; if(!hide) hits++; });
-          u.hidden = !!q && !hits;
-          if(q && hits) u.open = true;
-          const m = u.querySelector(".road-map"); if(m && !u.hidden) drawRoadMap(m);
-        });
-      };
-      srch.oninput = filter;
-      if(state.learnSearch) filter();
-    }
-    document.querySelectorAll("[data-learn-unit]").forEach(u=>{ u.addEventListener("toggle", ()=>{ (state.learnOpen ??= {})[u.dataset.learnUnit] = u.open; if(u.open){ const m = u.querySelector(".road-map"); if(m) drawRoadMap(m); } }); });
-    document.querySelectorAll("[data-unit-jump]").forEach(b=>{ b.onclick = e=>{ e.preventDefault(); e.stopPropagation(); startLearnQuiz("unit", { unitIdx:+b.dataset.unitJump }); }; });
-  }
-  document.querySelectorAll("[data-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.learn); });
-  document.querySelectorAll("[data-learn-quiz]").forEach(b=>{ b.onclick = e=>{ e.stopPropagation(); startLearnQuiz("topic", { topic:b.dataset.learnQuiz }); }; });
   document.querySelectorAll("[data-level-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.levelLearn, state.roadLevel); });
   on("levelBack", ()=>{ state.screen = "roadmap"; render(); window.scrollTo(0,0); });
   on("levelGo", ()=>startRoadSession(state.roadLevel));
@@ -3089,14 +2918,14 @@ function attachLearn(){
     on("lqSolBtn", ()=>{ state.solutionShown = true; render(); document.querySelector(".solbox")?.scrollIntoView({ block:"nearest" }); });
     document.querySelectorAll("[data-lq-r]").forEach(b=>{ b.onclick = ()=>{ recordRating(b.dataset.lqR, 0); advanceLearnQuiz(b.dataset.lqR); }; });
     on("lqDoneBtn", ()=>{ state.learnQuiz = null; state.screen = "learn"; render(); window.scrollTo(0,0); });
-    on("lqRetryBtn", ()=>{ const lq = state.learnQuiz; startLearnQuiz(lq.kind, { topic:lq.topic, unitIdx:lq.unitIdx }); });
-    on("lqStudyTopicBtn", ()=>{ const topic = state.learnQuiz?.topic; state.learnQuiz = null; if(topic) openLearnTopic(topic); else { state.screen = "learn"; render(); } });
-    on("lqNextTopicBtn", ()=>{ const { nextItem } = learnUnits(state.learnQuiz?.sid); state.learnQuiz = null; if(nextItem) openLearnTopic(nextItem.topic); else { state.screen = "learn"; render(); } });
+    on("lqRetryBtn", ()=>{ const lq = state.learnQuiz; startPathQuiz("stop", lq.stop); });
+    on("lqStudyTopicBtn", ()=>{ const lq = state.learnQuiz; state.learnQuiz = null; openStop(lq.sid, lq.stop); });
+    on("lqNextTopicBtn", ()=>{ const lq = state.learnQuiz, nx = pathState(lq.sid)?.next; state.learnQuiz = null; if(nx) openStop(lq.sid, nx.i); else { state.screen = "learn"; render(); } });
     return;
   }
   if(state.screen!=="learnTopic") return;
-  const questions = ()=>l.level!==null ? startRoadSession(l.level) : jumpInto(currentSubject(), l.topic);
-  on("learnBack", ()=>{ if(l.level!==null) return openRoadLevel(l.level); state.screen = "learn"; render(); window.scrollTo(0,0); });
+  const questions = ()=>l.level!==null ? startRoadSession(l.level) : l.stop ? startStop(currentSubject(), l.stop, "l", l.from) : jumpInto(currentSubject(), l.topic);
+  on("learnBack", ()=>{ if(l.level!==null) return openRoadLevel(l.level); if(l.stop) return openStop(currentSubject(), l.stop, "l", l.from); state.screen = "learn"; render(); window.scrollTo(0,0); });
   on("learnSkip", questions);
   const left = k=>[...document.querySelectorAll(`.steps .${k}[hidden]`)], show = li=>{ li.hidden = false; animateIn(li, [{ opacity:0, transform:"translateY(10px)" }, { opacity:1, transform:"none" }], 320); };
   const tidy = ()=>{ const n = left("step").length, step = document.getElementById("stepBtn"), hint = document.getElementById("hintBtn"); step.textContent = "Show the next step"; step.hidden = document.getElementById("stepAllBtn").hidden = !n; if(hint) hint.hidden = !n || !left("hint").length; document.getElementById("exNextBtn").hidden = !!n; };
@@ -3104,7 +2933,7 @@ function attachLearn(){
   on("hintBtn", ()=>{ show(left("hint")[0]); document.getElementById("hintBtn").textContent = "Another hint"; const n = left("hint").length; document.getElementById("hintBtn").hidden = !n; });
   on("stepAllBtn", ()=>{ left("step").forEach(show); tidy(); document.getElementById("exNextBtn").focus({ preventScroll:true }); });
   const go = d=>{ l.ex += d; render(); document.getElementById("example").scrollIntoView({ block:"start" }); };
-  on("exNextBtn", ()=>l.ex+1<workedExamples(getAllTopics().find(t=>t.topic===l.topic)).length ? go(1) : questions());
+  on("exNextBtn", ()=>l.ex+1<workedExamples(learnExampleTopic()).length ? go(1) : questions());
   on("exBackBtn", ()=>go(-1));
 }
 function renderHome(){
@@ -3125,15 +2954,16 @@ function renderHome(){
   state.homeLevel ??= lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
   const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level"].map(level=>{
     const books = [...new Set(SUBJECTS.filter(s=>s.group.startsWith(level)).map(s=>s.group))];
-    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml()+lessonsLinkHtml() : ""}<div class="books">${books.map(g=>{
+    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml() : ""}<div class="books">${books.map(g=>{
       const look = groupLook(g), subs = SUBJECTS.filter(s=>s.group===g);
       return `<article class="book hue${/Science \(/.test(g) ? " book-sci" : ""}" style="--c:${look.c}"><header>${stampHtml(look.g)}<h3>${esc(g.replace(/^(GCSE|A-Level) /,"").replace(" (AQA)"," AQA"))}</h3></header><div class="book-options">${subs.map(option).join("")}</div></article>`;
     }).join("")}</div></section>`;
   }).join("");
   return `
-    <div class="page-head"><button class="avatar-btn" data-pick-avatar aria-label="Change your avatar" title="Change your avatar">${avatarHtml(myAvatar(), "m")}</button><h1>Welcome${name ? ` ${esc(name)}` : ""}</h1>
+    <div class="page-head"><button class="avatar-btn" data-pick-avatar aria-label="Change your avatar" title="Change your avatar">${avatarHtml(myAvatar(), "m")}</button><h1>${name ? `Hi ${esc(name)}` : "Welcome"}</h1>
       <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" data-go-account>Settings</button>${coinPillHtml()}</div></div>
-    <div class="home-top">${jumpHtml(recent)}${heatmapHtml()}</div>
+    ${tourOfferHtml()}<div class="home-board">${todayHtml()}<div class="home-side">${streakHtml()}${heatmapHtml()}</div>${soonHtml()}</div>
+    ${openCourses().length ? `<h2 class="shelf-name courses-name">My courses</h2>${courseTabsHtml("")}` : ""}
     ${groups}
     <h3 class="about-head">About</h3>
     <details class="card about-card"><summary><h2 style="font-size:1rem;margin:0;">About kelvincard</h2><span class="about-arrow" aria-hidden="true">›</span></summary>
@@ -3210,8 +3040,9 @@ function updateSearchResults(){
   const el = document.getElementById("friendResults");
   if(el){ el.innerHTML = searchResultsHtml(); attachSocialButtons(el); }
 }
+function socialTabsHtml(on){ const unseen = inboxBadge(); return `<div class="auth-tabs" aria-label="Friends pages"><button type="button" data-social-tab="friends" class="${on==="friends"?"on":""}">Friends</button><button type="button" data-social-tab="groups" class="${on==="groups"?"on":""}">Groups${social.invites.length?` (${social.invites.length})`:""}</button><button type="button" data-social-tab="shared" class="${on==="shared"?"on":""}">Shared${unseen?` (${unseen})`:""}</button></div>`; }
 function renderFriendsPage(){
-  const tabs = `<div class="auth-tabs"><button type="button" data-social-tab="friends" class="${social.tab==="friends"?"on":""}">Friends</button><button type="button" data-social-tab="groups" class="${social.tab==="groups"?"on":""}">Groups${social.invites.length?` (${social.invites.length})`:""}</button></div>`;
+  const tabs = socialTabsHtml(social.tab);
   const head = `<div class="toprow"><h2>Friends &amp; groups</h2><button class="link-btn" id="backSelectBtn">Back</button></div>`;
   if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to add friends, join groups and compare scores.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
   const err = social.error ? `<div class="auth-msg err">${esc(social.error)}</div>` : "";
@@ -3368,9 +3199,9 @@ function attachSocialButtons(root){
 function attachSocialHandlers(){
   const fb = document.getElementById("friendsBtn");
   if(fb) fb.onclick = ()=>{ state.backTo = state.screen; state.screen = "friends"; social.error = ""; render(); window.scrollTo(0,0); loadSocial(); };
+  document.querySelectorAll("[data-social-tab]").forEach(b=>{ b.onclick = ()=>{ if(b.dataset.socialTab==="shared") return goTab("inbox"); social.tab = b.dataset.socialTab; if(state.screen==="friends") render(); else goTab("friends"); }; });
   if(state.screen==="friends"){
     const lb = document.getElementById("shopLoginBtn"); if(lb) lb.onclick = ()=>showAuth("login");
-    document.querySelectorAll("[data-social-tab]").forEach(b=>{ b.onclick = ()=>{ social.tab = b.dataset.socialTab; render(); }; });
     const box = document.getElementById("friendSearch");
     if(box) box.oninput = ()=>{ social.query = box.value; clearTimeout(socialSearchTimer); socialSearchTimer = setTimeout(runSearch, 500); };
     attachSocialButtons(document.getElementById("app"));
@@ -3488,7 +3319,7 @@ function openSharedItem(item, from){
   state.screen = "sharedItem"; render(); window.scrollTo(0,0);
 }
 function renderInbox(){
-  const head = `<div class="toprow"><h2>Shared with me</h2></div>`;
+  const head = `<div class="toprow"><h2>Friends &amp; groups</h2></div>${user ? socialTabsHtml("shared") : ""}`;
   if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to receive decks from friends.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
   const unseen = unseenShares();
   const err = inbox.error ? `<div class="auth-msg err">${esc(inbox.error)}</div>` : "";
@@ -3603,17 +3434,23 @@ function attachInboxHandlers(){
 const TAB_ICONS = {
   home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
   learn:'<path d="M3 5.5c3-1.3 6-1 9 1 3-2 6-2.3 9-1V19c-3-1.3-6-1-9 1-3-2-6-2.3-9-1z"/><path d="M12 6.5V20"/>',
+  select:'<path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/>',
+  videos:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>',
+  more:'<path d="M4 7h16M4 12h16M4 17h16"/>',
   decks:'<rect x="4" y="7" width="14" height="13" rx="2"/><path d="M8 4h11a1 1 0 0 1 1 1v12"/>',
   inbox:'<path d="M4 5h16v11H9l-5 4z"/>',
   friends:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/>',
   shop:'<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
 };
-const TAB_FOR_SCREEN = { home:"home", select:"home", stats:"home", browse:"home", manage:"home", admin:"home", adminUser:"home",
-  decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home", roadmap:"home", learn:"learn", learnTopic:"learn", learnQuiz:"learn", roadLevel:"home" };
+const TAB_FOR_SCREEN = { home:"home", select:"select", stats:"select", browse:"select", manage:"select", paperSetup:"select", paperView:"select", lessonSetup:"select", roadmap:"select", roadLevel:"select", admin:"home", adminUser:"home", account:"home",
+  learn:"learn", learnStop:"learn", learnTopic:"learn", learnQuiz:"learn", courses:"learn", videos:"videos", more:"more", decks:"decks", shareDeck:"decks", inbox:"friends", sharedItem:"friends", report:"friends", friends:"friends", group:"friends", shop:"shop" };
+const PHONE_MORE = ["decks", "friends", "shop"];       // these tabs sit inside More on small screens
 function goTab(tab){
   state.editForm = null; state.backTo = "home";
   if(tab==="home"){ state.screen = "home"; document.title = SITE_NAME; }
-  else if(tab==="learn"){ state.learnQuiz = null; state.screen = "learn"; document.title = "Learn · " + subjectInfo().name; }
+  else if(tab==="learn"){ const mine = openCourses(); if(mine.length && !courseIsOpen(currentSubject())) switchSubjectData(mine[0].id); Object.assign(state, { learnQuiz:null, pathStop:null, pathTerm:null, pathOpen:{}, stopSearch:"" }); state.screen = "learn"; document.title = "Learn · " + subjectInfo().name; }
+  else if(tab==="select"){ state.screen = "select"; document.title = "Practise · " + subjectInfo().name; }
+  else if(tab==="videos" || tab==="more"){ state.screen = tab; document.title = tab==="videos" ? "Videos" : "More"; }
   else if(tab==="decks"){ state.viewDeckId = null; state.screen = "decks"; }
   else if(tab==="inbox"){ state.screen = "inbox"; loadInbox(); if(!social.loaded) loadSocial(); }
   else if(tab==="friends"){ state.screen = "friends"; social.error = ""; loadSocial(); }
@@ -3628,11 +3465,11 @@ function updateTabBar(){
   bar.style.display = show ? "" : "none";
   document.body.classList.toggle("has-tabbar", show);
   if(!show) return;
-  const active = (state.screen==="learnTopic" && state.learn?.level!=null) ? "home" : (TAB_FOR_SCREEN[state.screen] || "home");
+  const active = (state.screen==="learnTopic" && state.learn?.level!=null) ? "select" : (TAB_FOR_SCREEN[state.screen] || "home");
   const friendAlerts = user ? (social.invites.length + social.friends.filter(f=>f.status==="incoming").length) : 0;
-  const badge = { inbox: inboxBadge(), friends: friendAlerts };
-  bar.innerHTML = [["home","Home"],["learn","Learn"],["decks","Decks"],["inbox","Shared"],["friends","Friends"],["shop","Shop"]].map(([k,l])=>`
-    <button class="tab-btn${active===k?" on":""}" data-tab="${k}" ${active===k?'aria-current="page"':""}>
+  const badge = { friends:friendAlerts+inboxBadge(), more:friendAlerts+inboxBadge() };
+  bar.innerHTML = [["home","Today"],["learn","Learn"],["select","Practise"],["videos","Videos"],["decks","Decks"],["friends","Friends"],["shop","Shop"],["more","More"]].map(([k,l])=>`
+    <button class="tab-btn${active===k || (k==="more" && PHONE_MORE.includes(active))?" on":""}${PHONE_MORE.includes(k) ? " wide-only" : k==="more" ? " phone-only" : ""}" data-tab="${k}" ${active===k?'aria-current="page"':""}>
       <span class="tab-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TAB_ICONS[k]}</svg>${badge[k] ? `<span class="tab-badge">${badge[k]>9 ? "9+" : badge[k]}</span>` : ""}</span>
       <span class="tab-label">${l}</span>
     </button>`).join("");
@@ -3850,7 +3687,7 @@ function renderShareDeck(){
     <div class="card">
       <label class="field" for="shareDeckPick" style="margin-top:0;">Deck</label>
       <select id="shareDeckPick">${decks.map(d=>`<option value="${esc(d.id)}" ${d.id===shareUI.deckId?"selected":""}>${esc(d.name)} (${d.questionIds.length} question${d.questionIds.length===1?"":"s"})</option>`).join("")}</select>
-      <div class="sub" style="margin:4px 0 0;">They'll find it in their Shared tab and can save a copy. Any questions you wrote yourself go with it.</div>
+      <div class="sub" style="margin:4px 0 0;">They'll find it under Friends, in Shared, and can save a copy. Any questions you wrote yourself go with it.</div>
     </div>
     <div class="card"><h2 style="font-size:1rem;">Send to a friend</h2>
       ${!social.loaded ? `<div class="sub" style="margin:0;">Loading…</div>` : friends.length ? friends.map(f=>row("friend", f.user_id, "@"+esc(f.username||""), "")).join("") : `<div class="sub" style="margin:0 0 10px;">No friends yet.</div><button class="btn-ghost" id="goFriendsBtn">Find friends</button>`}
@@ -5073,17 +4910,17 @@ const ROAD_FLAG = "kwkwkw|wkwkwk|kwkwkw|wkwkwk|b.....|b.....|b.....|b.....|b....
 function roadMix(hex, to, k){ const n = h=>[1,3,5].map(i=>parseInt(h.slice(i, i+2), 16)), a = n(hex), b = n(to); return a.map((v, i)=>Math.round(v+(b[i]-v)*k)); }
 function drawRoadMap(map){
   const canvas = map.querySelector("canvas"), box = map.getBoundingClientRect(); if(!canvas || !box.width || !box.height) return;
-  const W = Math.ceil(box.width/ROAD_PX), H = Math.ceil(box.height/ROAD_PX), week = +map.dataset.world, world = ROAD_WORLDS[week%ROAD_WORLDS.length], dark = isDarkActive();
+  const W = Math.ceil(box.width/ROAD_PX), H = Math.ceil(box.height/ROAD_PX), dark = isDarkActive(), week = +map.dataset.world || 0, world = themeRoad(dark) || ROAD_WORLDS[week%ROAD_WORLDS.length], colours = { ...ROAD_COLOURS, ...ROAD_MORE, ...world.colours };
   canvas.width = W; canvas.height = H; canvas.style.width = W*ROAD_PX+"px"; canvas.style.height = H*ROAD_PX+"px";
   const ctx = canvas.getContext("2d"), img = ctx.createImageData(W, H);
-  const tone = (hex, k)=>dark ? roadMix(hex, "#0a0d26", k) : roadMix(hex, hex, 0);
+  const tone = (hex, k)=>dark && !world.own ? roadMix(hex, "#0a0d26", k) : roadMix(hex, hex, 0);
   let seed = week*7919+17; const rnd = ()=>{ seed = (seed*1103515245+12345) & 0x7fffffff; return seed/0x7fffffff; };
   const put = (x, y, c)=>{ if(x<0 || y<0 || x>=W || y>=H) return; const i = (y*W+x)*4; img.data[i] = c[0]; img.data[i+1] = c[1]; img.data[i+2] = c[2]; img.data[i+3] = 255; };
   // ground: flat colour, soft patches and a few specks
   const ground = world.ground.map(c=>tone(c, .66)), patches = Array.from({length:Math.ceil(W*H/900)}, ()=>[rnd()*W, rnd()*H, 5+rnd()*11, 3+rnd()*5]);
-  for(let y=0; y<H; y++) for(let x=0; x<W; x++) put(x, y, ground[0]);
-  patches.forEach(([px, py, rx, ry])=>{ for(let y=Math.floor(py-ry); y<=py+ry; y++) for(let x=Math.floor(px-rx); x<=px+rx; x++) if(((x-px)/rx)**2+((y-py)/ry)**2<1) put(x, y, ground[1]); });
-  for(let i=0; i<W*H/70; i++) put(Math.floor(rnd()*W), Math.floor(rnd()*H), ground[2]);
+  for(let y=0; y<H; y++) for(let x=0; x<W; x++) put(x, y, ground[world.check ? (Math.floor(x/12)+Math.floor(y/12))%2 : 0]);
+  if(!world.check) patches.forEach(([px, py, rx, ry])=>{ for(let y=Math.floor(py-ry); y<=py+ry; y++) for(let x=Math.floor(px-rx); x<=px+rx; x++) if(((x-px)/rx)**2+((y-py)/ry)**2<1) put(x, y, ground[1]); });
+  if(!world.check) for(let i=0; i<W*H/70; i++) put(Math.floor(rnd()*W), Math.floor(rnd()*H), ground[2]);
   // the road: a smooth curve through the levels, leaving each one downwards so it crosses between the signs
   const at = el=>{ const r = el.getBoundingClientRect(); return [(r.left+r.width/2-box.left)/ROAD_PX, (r.top+r.height/2-box.top)/ROAD_PX]; };
   const dots = [...map.querySelectorAll(".road-level")], stops = dots.map(at), list = map.querySelector("ol").getBoundingClientRect();
@@ -5100,16 +4937,16 @@ function drawRoadMap(map){
     }
     if(i+(first ? 0 : 1)<=walkedTo && walkedTo) walked = len;      // gold as far as the next level
   }
-  const road = world.road.map(c=>tone(c, .3)), gold = [tone("#ffd84d", .12), tone("#ffb52e", .12)], shade = tone(world.ground[1], .82).map(v=>Math.round(v*.86));
+  const road = world.road.map(c=>tone(c, .3)), lane = (world.lane || world.road.slice(0, 2)).map(c=>tone(c, .3)), gold = [tone("#ffd84d", .12), tone("#ffb52e", .12)], shade = tone(world.ground[1], .82).map(v=>Math.round(v*.86));
   for(let y=0; y<H; y++) for(let x=0; x<W; x++){
     const n = y*W+x, d = near[n];
-    if(d<=3.4) put(x, y, (along[n]<=walked ? gold : road)[Math.floor(along[n]/5)%2]);
+    if(d<=3.4) put(x, y, (along[n]<=walked ? gold : lane)[Math.floor(along[n]/5)%(along[n]<=walked ? 2 : lane.length)]);
     else if(d<=4.6) put(x, y, road[2]);
     else if(y>1 && near[n-2*W]<=4.6) put(x, y, shade);
   }
   // scenery, wherever there is room beside the road and the signs
   const taken = [...map.querySelectorAll(".road-sign,.road-level")].map(el=>{ const r = el.getBoundingClientRect(); return [(r.left-box.left)/ROAD_PX-2, (r.top-box.top)/ROAD_PX-2, (r.right-box.left)/ROAD_PX+2, (r.bottom-box.top)/ROAD_PX+3]; });
-  const sprite = (art, x, y)=>art.split("|").forEach((row, j)=>[...row].forEach((c, i)=>{ if(c!==".") put(x+i, y+j, tone(ROAD_COLOURS[c], .22)); }));
+  const sprite = (art, x, y)=>art.split("|").forEach((row, j)=>[...row].forEach((c, i)=>{ if(c!==".") put(x+i, y+j, dark && world.own ? roadMix(colours[c], "#0a0d26", .16) : tone(colours[c], .22)); }));
   const room = (x, y, w, h)=>{
     if(x<1 || y<1 || x+w>W-1 || y+h>H-1 || taken.some(t=>x<t[2] && x+w>t[0] && y<t[3] && y+h>t[1])) return false;
     for(let j=y-1; j<=y+h; j++) for(let i=x-1; i<=x+w; i++) if(near[j*W+i]<6) return false;
@@ -5121,7 +4958,7 @@ function drawRoadMap(map){
   ctx.putImageData(img, 0, 0);
 }
 const roadSizes = window.ResizeObserver ? new ResizeObserver(list=>list.forEach(e=>drawRoadMap(e.target))) : null;     // also runs when a week is opened
-new MutationObserver(()=>document.querySelectorAll(".road-map").forEach(drawRoadMap)).observe(document.documentElement, { attributeFilter:["data-dark"] });
+new MutationObserver(()=>document.querySelectorAll(".road-map").forEach(drawRoadMap)).observe(document.documentElement, { attributeFilter:["data-dark", "data-world"] });
 // A round pixel button: outline, colour, shine at the top and shade at the bottom.
 const ROAD_BUTTON = (()=>{ const runs = { edge:"", fill:"", shine:"", low:"" };
   for(let y=0; y<16; y++) for(let x=0; x<16; x++){ const d = Math.hypot(x-7.5, y-7.5); if(d<=8) runs[d>6.6 ? "edge" : "fill"] += `M${x} ${y}h1v1h-1z`; if(d<=6.6 && d>5 && y>9) runs.low += `M${x} ${y}h1v1h-1z`; if(d<=5.4 && d>4 && y<6 && x<9) runs.shine += `M${x} ${y}h1v1h-1z`; }
@@ -5234,7 +5071,7 @@ function supportLineHtml(){
 // ======================= LOADING SUBJECT FILES =======================
 function bankScreenBlocked(){
   const sid = currentSubject();
-  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap","learn","learnTopic","learnQuiz","roadLevel"].includes(state.screen) && !bankLoaded(sid)){
+  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap","learnTopic","learnQuiz","roadLevel"].includes(state.screen) && !bankLoaded(sid)){
     if(!bankErrors[sid]) loadSubject(sid).then(render, render);
     return bankLoadingHtml(sid);
   }
@@ -5246,8 +5083,8 @@ function bankScreenBlocked(){
 }
 function bankLoadingHtml(sid){
   const err = bankErrors[sid];
-  const back = `<button class="link-btn" id="homeBtn">‹ Home</button>`;
-  if(!err) return `${back}<div class="card" style="margin-top:12px;"><div class="sub" style="margin:0;">Loading ${esc(subjectInfo(sid).name)} questions…</div></div>`;
+  const back = `<button class="link-btn" id="homeBtn">‹ Today</button>`;
+  if(!err) return `${back}<p class="sub" role="status" style="margin:12px 0;">Loading ${esc(subjectInfo(sid).name)}…</p><div class="skel" aria-hidden="true"><i class="bar"></i><i class="line"></i><div class="skel-grid">${"<i></i>".repeat(9)}</div></div>`;
   const msg = err==="file"
     ? "The questions can't load when the page is opened straight from a file on your computer. Open the site from its web address instead."
     : err==="missing"
@@ -5504,7 +5341,7 @@ function coinsFor(attempt){ return Math.max(0, Math.floor(ratingDelta(attempt.ra
 
 function storeWallet(w){
   if(!user || !w) return;
-  try{ localStorage.setItem(WALLET_KEY, JSON.stringify({ uid:user.id, earned:Number(w.earned)||0, spent:Number(w.spent)||0, owned:w.owned||[], is_admin:!!w.is_admin })); }catch(e){}
+  try{ localStorage.setItem(WALLET_KEY, JSON.stringify({ uid:user.id, earned:Number(w.earned)||0, spent:Number(w.spent)||0, owned:w.owned||[], restored:w.restored, is_admin:!!w.is_admin })); }catch(e){}
   applyShopTheme();
 }
 async function refreshWallet(){
@@ -5652,8 +5489,8 @@ function renderShop(){
   return `
     <div class="toprow"><h1>Shop</h1><button class="link-btn" id="backSelectBtn">Back</button></div>
     ${top}
-    <div class="seg shop-tabs" role="group" aria-label="Shop sections">${[["styles","Styles"],["avatars","Avatars"],["colours","Colours"]].map(([k, l])=>`<button class="${tab===k?"on":""}" data-shop-tab="${k}" aria-pressed="${tab===k}">${l}</button>`).join("")}</div>
-    ${tab==="styles" ? `<div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on. The scenery ones are free. For the plain look, pick Classic under Colours.</div>
+    <div class="seg shop-tabs" role="group" aria-label="Shop sections">${[["styles","Styles"],["avatars","Avatars"],["colours","Colours"],["streak","Streak"]].map(([k, l])=>`<button class="${tab===k?"on":""}" data-shop-tab="${k}" aria-pressed="${tab===k}">${l}</button>`).join("")}</div>
+    ${tab==="streak" ? streakShopHtml() : tab==="styles" ? `<div class="sub" style="margin-bottom:10px;">A style changes the look of the whole site. It replaces your colour theme while it's on. The scenery ones are free. For the plain look, pick Classic under Colours.</div>
       ${BUNDLES.map(bundleHtml).join("")}
       <div class="style-grid">${THEMES.filter(t=>t.style).sort((a, b)=>(a.price>0)-(b.price>0)).map(card).join("")}</div>`
     : tab==="colours" ? `<div class="sub" style="margin-bottom:10px;">Each theme works in light and dark mode (left and right of each preview).</div>
@@ -5669,6 +5506,7 @@ function attachShopHandlers(){
   document.querySelectorAll("[data-shop-tab]").forEach(b=>{ b.onclick = ()=>{ state.shopTab = b.dataset.shopTab; render(); }; });
   const lucky = document.getElementById("luckyBtn");
   if(lucky) lucky.onclick = ()=>{ state.lucky = rollSmiley(); render(); animateIn(document.querySelector(".avatar-card.lucky .avatar"), [{ transform:"rotate(-200deg) scale(.5)" }, { transform:"none" }], 450, "cubic-bezier(.3,1.5,.5,1)"); document.getElementById("luckyBtn")?.focus(); };
+  const sr = document.getElementById("streakBuy"); if(sr) sr.onclick = buyStreakRestore;
   document.querySelectorAll("[data-theme-buy]").forEach(b=>{ b.onclick = ()=>buyTheme(b.dataset.themeBuy); });
   document.querySelectorAll("[data-bundle-buy]").forEach(b=>{ b.onclick = ()=>buyBundle(b.dataset.bundleBuy); });
   document.querySelectorAll("[data-theme-use]").forEach(b=>{ b.onclick = ()=>useTheme(b.dataset.themeUse); });
@@ -6073,9 +5911,9 @@ function leavePractice(){
   const origin = state.practiceOrigin;
   state.session = null;
   state.practiceOrigin = null;
-  state.screen = origin==="browse" ? "browse" : origin==="decks" ? "decks" : origin==="roadmap" ? "roadmap" : "select";
+  state.screen = origin==="browse" ? "browse" : origin==="decks" ? "decks" : origin==="roadmap" ? "roadmap" : origin==="stop" ? (state.stopRun?.from==="home" ? "home" : "learn") : "select";
   render();
-  if(origin==="browse" || origin==="decks") window.scrollTo(0,0);
+  if(origin==="browse" || origin==="decks" || origin==="stop") window.scrollTo(0,0);
 }
 
 function getAllTopics(subject){
@@ -6200,6 +6038,10 @@ function render(){
   else if(state.screen === "lessonSetup") html = renderLessonSetup();
   else if(state.screen === "roadmap") html = renderRoadmap();
   else if(state.screen === "learn") html = renderLearn();
+  else if(state.screen === "learnStop") html = renderLearnStop();
+  else if(state.screen === "videos") html = renderVideos();
+  else if(state.screen === "courses") html = renderCourses();
+  else if(state.screen === "more") html = renderMore();
   else if(state.screen === "learnTopic") html = renderLearnTopic();
   else if(state.screen === "learnQuiz") html = renderLearnQuiz();
   else if(state.screen === "roadLevel") html = renderRoadLevel();
@@ -6209,7 +6051,7 @@ function render(){
   app.innerHTML = html;
   questionInk.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
-  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnTopic","learnQuiz","roadLevel"].includes(state.screen));
+  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnStop","videos","courses","learnTopic","learnQuiz","roadLevel"].includes(state.screen));
   document.body.classList.toggle("practising", state.screen==="practice" || state.screen==="learnQuiz");
   document.body.classList.toggle("has-sheet", !!app.querySelector(".work-side"));
   attachHandlers();
@@ -6225,10 +6067,11 @@ function render(){
   attachPaperHandlers();
   attachRoadmap();
   attachLearn();
+  attachPath();
   attachAutoDecks(); attachDeckTags();
   attachHeatmap();
   attachYourSettings();
-  updateTabBar();
+  updateTabBar(); syncVideo();
   slideBubbles();
   if(document.documentElement.dataset.style==="rainbow" || state.screen==="shop") syncRainbow();
   animatePractice();
@@ -6276,9 +6119,12 @@ document.addEventListener("change", e=>{
   animateIn(live?.closest(".topic-tile").querySelector(".stamp"), [{ transform:"scale(1)" }, { transform:"scale(1.22) rotate(-8deg)" }, { transform:"scale(.95)" }, { transform:"scale(1)" }], 360, "ease-out");
 });
 
-function switchSubject(id){
+function switchSubjectData(id){
   try{ localStorage.setItem(SUBJECT_KEY, id); }catch(e){}
   state.selected = []; state.browseTopic = null; state.editForm = null; state.topicCat = null; state.topicSearch = "";
+}
+function switchSubject(id){
+  switchSubjectData(id);
   state.screen = "select";
   document.title = subjectInfo().name + " Practice";
   render();
@@ -6306,7 +6152,7 @@ function categorySelectLabel(cat, names){
   return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
 }
 // Every page for a subject has the same header and tabs, so any of them is one tap away.
-const SUBJECT_TABS = [["learn","Learn"],["select","Practise"],["roadmap","Roadmap"],["paperSetup","Paper"],["lessonSetup","Lesson plan"],["stats","Stats"],["manage","My questions"]];
+const SUBJECT_TABS = [["select","Topics"],["roadmap","Roadmap"],["paperSetup","Paper"],["lessonSetup","Lesson plan"],["stats","Stats"],["manage","My questions"]];
 const SUBJECT_TAB_ICONS = {
   learn:`<path d="M3 5.5c3-1.3 6-1 9 1 3-2 6-2.3 9-1V19c-3-1.3-6-1-9 1-3-2-6-2.3-9-1z"/><path d="M12 6.5V20"/>`,
   select:`<path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/>`,
@@ -6319,12 +6165,12 @@ const SUBJECT_TAB_ICONS = {
 function subjectHeadHtml(){
   const s = subjectInfo(), look = subjectLook(s.id), topics = getAllTopics();
   const total = topics.reduce((n,t)=>n + t.questions.length, 0), done = subjectSummary(s.id).count;
-  return `<header class="cover hue" style="--c:${look.c}">
-      <div class="cover-top"><button class="cover-home" id="homeBtn">‹ Home</button>${isAdmin ? `<button class="cover-home" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div>
+  return `${state.screen==="select" && (openCourses().length>1 || !courseIsOpen(s.id)) ? courseTabsHtml(s.id, "select") : ""}<header class="cover hue" style="--c:${look.c}">
+      <div class="cover-top"><button class="cover-home" id="homeBtn">‹ Today</button>${isAdmin ? `<button class="cover-home" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}</div>
       <h1>${esc(s.name)}</h1>
       <p>${topics.length} topics, ${total.toLocaleString("en-GB")} questions${done ? `, ${done.toLocaleString("en-GB")} answered` : ""}</p>
       <span class="cover-mark" aria-hidden="true">${esc(look.g)}</span>
-      <nav class="subj-tabs" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" ${({ learnTopic:state.learn?.level!=null ? "roadmap" : "learn", roadLevel:"roadmap" }[state.screen] || state.screen)===k?'class="on" aria-current="page"':""}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SUBJECT_TAB_ICONS[k]}</svg>${l}</button>`).join("")}</nav>
+      <nav class="subj-tabs" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" ${({ learnTopic:"roadmap", roadLevel:"roadmap" }[state.screen] || state.screen)===k?'class="on" aria-current="page"':""}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SUBJECT_TAB_ICONS[k]}</svg>${l}</button>`).join("")}</nav>
     </header>`;
 }
 function openSubjectTab(tab){
@@ -6609,6 +6455,7 @@ function renderReview(){
 }
 
 function renderSummary(){
+  if(state.practiceOrigin==="stop" && state.stopRun?.pct!==undefined) return stopSummaryHtml();
   const s = state.session;
   const pct = s.possibleMarks>0 ? Math.round((s.earnedPoints/s.possibleMarks)*100) : 0;
   return `<div class="card">
@@ -6675,6 +6522,7 @@ function renderPractice(){
         ${solHtml}
         ${reportHtml}
         ${deckPickerHtml(q.id)}
+        ${videoButtonHtml(q)}
         <div class="prac-links">
           <button class="skip-link" id="suspendBtn">Don't ask again</button>
           <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
@@ -6686,6 +6534,28 @@ function renderPractice(){
   `;
 }
 
+// The videos for a question: a walkthrough of that exact question if there is one (a lesson with its id in "walks"), then its topic's lessons.
+function videosFor(q){ const walk = LESSON_LIST.filter(l=>(l.walks||[]).includes(q.id)); return [...walk, ...lessonsFor(q.topic, q.subject || currentSubject()).filter(l=>!walk.includes(l))]; }
+function videoButtonHtml(q){
+  const list = videosFor(q); if(!list.length) return "";
+  const open = state.video?.qid===q.id, walk = (list[0].walks||[]).includes(q.id);
+  return `<button type="button" class="btn-ghost video-btn" id="videoBtn" aria-expanded="${open}" aria-controls="videoDock"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg>${open ? "Close video" : walk ? "Watch this question worked through" : "Watch the video on this topic"}</button>`;
+}
+// The video sits outside #app, so it keeps playing when the question above it is redrawn (a hint, an answer, a coin).
+function syncVideo(){
+  const q = state.screen==="practice" && !state.reviewing ? state.current : null, btn = document.getElementById("videoBtn");
+  let dock = document.getElementById("videoDock");
+  if(btn) btn.onclick = ()=>{ state.video = state.video?.qid===q.id ? null : { qid:q.id, id:videosFor(q)[0].id }; render(); if(state.video) document.getElementById("videoDock").scrollIntoView({ block:"start", behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); };
+  if(!q || state.video?.qid!==q.id){ state.video = null; if(dock) dock.remove(); return; }
+  if(dock && dock.dataset.id===state.video.id) return;
+  if(!dock){ dock = document.createElement("section"); dock.id = "videoDock"; dock.className = "video-dock"; dock.setAttribute("aria-label", "Lesson video"); document.getElementById("app").after(dock); }
+  const list = videosFor(q), v = list.find(l=>l.id===state.video.id); dock.dataset.id = v.id;
+  dock.innerHTML = `<div class="card"><div class="video-head"><h2>${esc(v.title)}</h2>${list.filter(l=>l!==v).map(l=>`<button type="button" class="btn-ghost" style="width:auto;" data-video="${esc(l.id)}">${esc(l.title)}</button>`).join("")}<button type="button" class="btn-ghost" style="width:auto;" id="videoClose">Close</button></div><iframe title="${esc(v.title)}, animated lesson" allow="fullscreen; autoplay" src="lessons/index.html?${new URLSearchParams({ lesson:v.id, embed:1 })}"></iframe></div>`;
+  dock.querySelectorAll("[data-video]").forEach(b=>{ b.onclick = ()=>{ state.video.id = b.dataset.video; syncVideo(); }; });
+  document.getElementById("videoClose").onclick = ()=>{ state.video = null; render(); document.getElementById("videoBtn")?.focus(); };
+  const frame = dock.querySelector("iframe");
+  frame.onload = ()=>{ try{ const main = frame.contentDocument.querySelector("main"), fit = ()=>{ frame.style.height = Math.ceil(main.getBoundingClientRect().height)+"px"; }; new frame.contentWindow.ResizeObserver(fit).observe(main); fit(); }catch(e){} };      // opened from a file, the frame can't be measured and scrolls instead
+}
 function deckPickerHtml(qid){
   if(state.deckPickerFor !== qid) return "";
   const decks = loadDecks();
@@ -6953,6 +6823,7 @@ function recordRating(rating, penalty, extra){
 function nextQuestion(){
   state.current = state.queue.shift() || null;
   if(!state.current && state.practiceOrigin==="roadmap" && state.session?.answered) finishRoadSession();
+  if(!state.current && state.practiceOrigin==="stop" && state.session?.answered) finishStop();
   state.hintIndex = 0;
   state.solutionShown = false;
   state.reportOpen = false;
@@ -7032,7 +6903,7 @@ function attachHandlers(){
   }
   const resetBtn = document.getElementById("resetBtn");
   if(resetBtn) resetBtn.onclick = ()=>{
-    if(confirm("Reset all saved progress and scheduling? Your coins and themes are kept.")){ markReset(); state.progress = {}; saveProgress(state.progress); saveQStates({}); saveAttempts([]); render(); }
+    if(confirm("Reset all saved progress and scheduling? Your coins and themes are kept.")){ markReset(); state.progress = {}; saveProgress(state.progress); saveQStates({}); saveAttempts([]); saveJSON(LEARN_COURSE_KEY, {}); try{ localStorage.removeItem(TODAY_KEY); }catch(e){} render(); }
   };
   const decksBtn = document.getElementById("decksBtn");
   if(decksBtn) decksBtn.onclick = ()=>{ state.backTo = state.screen; state.viewDeckId=null; state.screen="decks"; render(); };

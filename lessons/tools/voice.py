@@ -11,11 +11,12 @@ import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
-VOICE, SPEED, GAP, ASK_GAP, SCENE_GAP = "bf_emma", 0.88, 0.75, 0.95, 1.35
+# Two British voices mixed half and half: Alice's pitch moves about more, and Emma keeps it warm and clear. Emma alone sounded flat.
+VOICES, SPEED, GAP, ASK_GAP, SCENE_GAP = { "bf_emma":0.5, "bf_alice":0.5 }, 0.98, 0.75, 0.95, 1.35
 NODE = r"""
 const fs = require("fs"), vm = require("vm"), html = fs.readFileSync("index.html", "utf8");
 const spoken = require("./tools/spoken.js");
-const files = [...html.matchAll(/src="([\w-]+)\.js/g)].map(m=>m[1]).filter(f=>!["player", "kit", "cues"].includes(f));
+const files = [...html.matchAll(/src="([\w-]+)\.js/g)].map(m=>m[1]).filter(f=>!["player", "kit", "cues", "theme"].includes(f));
 const box = { LESSONS:[] }; vm.createContext(box);
 vm.runInContext(fs.readFileSync("kit.js", "utf8"), box);
 for(const f of files) vm.runInContext(fs.readFileSync(f+".js", "utf8"), box);
@@ -24,6 +25,7 @@ console.log(JSON.stringify(box.LESSONS.map(l=>({ id:l.id, lines:l.scenes.flatMap
 lessons = json.loads(subprocess.run(["node", "-e", NODE], capture_output=True, check=True, encoding="utf8").stdout)
 folder = os.environ.get("KOKORO_DIR", ".")
 kokoro = Kokoro(os.path.join(folder, "kokoro-v1.0.onnx"), os.path.join(folder, "voices-v1.0.bin"))
+VOICE = sum(kokoro.get_voice_style(name) * part for name, part in VOICES.items())
 made = {}
 for lesson in lessons:
     if sys.argv[1:] and lesson["id"] not in sys.argv[1:]:
