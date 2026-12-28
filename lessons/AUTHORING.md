@@ -15,6 +15,18 @@ Don't use an image or video model for these. They garble equations, can't stay i
 
 Aim for 20 to 40 steps, giving each idea room to breathe.
 
+## How to teach it
+
+**Socratic for `al-`, `gh-` and `gx-` lessons.** Ask before you tell. Before each turning point, use a short question that makes the student spot the structure or predict the next move ("What do you notice about the top and the bottom?", "Which rule fits, and what gives it away?"). The step after it says why that move works. Two or three of these a worked example is plenty, and they should be about choosing a method, not only doing a sum. Wrong options still need a reason.
+
+**Direct for `gf-` lessons, and for any topic Foundation also has**, whatever the file is called. Say what to do and why, show it, then ask the student to do one. Don't make them guess a method they haven't been shown.
+
+**Use today's world, most of all in `gf-` lessons:** streaming and game plans, phone battery and data, gig tickets, delivery fees, splitting a bill, charging an electric car, running and match stats. No brand names or real people. Keep the prices and speeds believable, and don't put a story on a topic that's clearer without one.
+
+**Keep calculator and non-calculator methods apart (GCSE).** Where a topic is done differently on each paper, write two lessons, with ids ending `-noncalc` and `-calc`. The first teaches written methods and exact answers with friendly numbers. The second teaches the keys to press, when to round, and how to check the answer is sensible.
+
+**Walkthroughs of hard questions.** To talk through one question from the site, add `walks:["the question's id"]` to the lesson. A "Watch this question worked through" button then opens it under that question. Aim for at least one for each subtopic, starting with the hardest.
+
 ## The words
 
 - `sub` is both the subtitle and what's spoken. Write how a kind, clear teacher talks. Use short sentences, everyday words and contractions.
@@ -113,9 +125,9 @@ Fix everything both of them say (a sum the checker misreads is the only thing yo
 
 ## Put it on the site
 
-1. Add `<script src="myfile.js?v=1"></script>` to `index.html` in this folder, above `cues.js`.
+1. Add `<script src="myfile.js?v=1"></script>` to `index.html` in this folder, above `cues.js`. If you changed the shop's themes, run `node tools/themes.mjs` too.
 2. `node tools/list.mjs` lists the lessons on the main site, so they appear in Learn and in roadmaps.
-3. `python tools/voice.py gf-ratio` makes the voiceover (see the top of that file for what it needs). Until then the lesson plays with subtitles only.
+3. `python tools/voice.py gf-ratio` makes the voiceover (see the top of that file for what it needs). Until then the lesson plays with subtitles only. The same goes for a lesson whose steps have changed since it was recorded: the old voice is switched off until you record it again.
 
 ## Prompts to paste into Antigravity
 

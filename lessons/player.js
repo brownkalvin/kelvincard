@@ -7,7 +7,7 @@ const LESSONS = [], CUES = {};
 const UPRIGHT = /^(sin|cos|tan|sec|cosec|cot|ln|log|arcsin|arccos|arctan|max|min|div|curl|grad|det|exp)/, WIDTHS = new Map(); let ruler = null;
 function textWidth(text, css){         // the width the browser really draws, so symbols that come from another font are right too
   const key = css+text; if(WIDTHS.has(key)) return WIDTHS.get(key);
-  if(!ruler){ const v = document.createElementNS(NS, "svg"); v.setAttribute("style", "position:absolute;width:0;height:0;overflow:hidden;visibility:hidden"); ruler = v.appendChild(document.createElementNS(NS, "text")); document.body.appendChild(v); }
+  if(!ruler){ const v = document.createElementNS(NS, "svg"); v.setAttribute("class", "ruler"); v.setAttribute("style", "position:absolute;width:0;height:0;overflow:hidden;visibility:hidden"); ruler = v.appendChild(document.createElementNS(NS, "text")); document.body.appendChild(v); }
   if(!ruler.isConnected) document.body.appendChild(ruler.parentNode);
   ruler.style.cssText = css; ruler.textContent = text; const w = ruler.getComputedTextLength(); WIDTHS.set(key, w); return w;
 }
@@ -260,13 +260,15 @@ function startHold(now, ms, kind){
   wake();
 }
 
+// The timings, but only if they were made for these steps. A lesson edited since its voiceover was recorded plays with subtitles, not the wrong words.
+const recorded = l=>{ const c = CUES[l.id]; return c && c.length===l.scenes.reduce((n, s)=>n+s.steps.length, 0) ? c : null; };
 function flatten(lesson){
-  const cues = CUES[lesson.id] || [], out = [];
-  lesson.scenes.forEach((sc, si)=>sc.steps.forEach((st, i)=>{ const [from, to] = cues[out.length] || [out.length*4, out.length*4+3.6]; out.push({ ...st, scene:si, first:i===0, from, to }); }));
+  const cues = recorded(lesson) || [], out = []; let at = 0;
+  lesson.scenes.forEach((sc, si)=>sc.steps.forEach((st, i)=>{ const long = Math.max(2.4, st.sub.length/14), [from, to] = cues[out.length] || [at, at+long]; at = to+.6; out.push({ ...st, scene:si, first:i===0, from, to }); }));
   out.forEach((s, i)=>{ s.end = out[i+1] ? out[i+1].from : s.to+.5; });
   return out;
 }
-const lessonLength = l=>{ const c = CUES[l.id]; return c ? c[c.length-1][1] : 0; };
+const lessonLength = l=>flatten(l).at(-1).end;
 
 function run(i, instant){
   const { stage, steps } = P, st = steps[i];
@@ -343,6 +345,16 @@ function paintNow(){
 }
 
 // ---------- questions in the lesson ----------
+// Confetti thrown up from something on the page. It only moves and fades, so it stays smooth on slow phones, and it clears itself away.
+function celebrate(from, n = 24){
+  if(calm.matches || !from || !from.animate) return;
+  const box = from.getBoundingClientRect(), layer = document.createElement("div"); layer.className = "confetti"; layer.setAttribute("aria-hidden", "true");
+  const x = Math.min(innerWidth-20, Math.max(20, box.left+Math.min(box.width/2, 220))), y = Math.min(innerHeight-40, Math.max(60, box.top+box.height/2)), wide = Math.min(innerWidth*.5, n>40 ? 460 : 200);
+  (document.fullscreenElement || document.body).appendChild(layer);
+  const falls = Array.from({ length:n }, (_, i)=>{ const b = document.createElement("i"), dx = (Math.random()*2-1)*wide, up = 90+Math.random()*(n>40 ? 300 : 130), spin = (Math.random()*2-1)*720; b.className = "bit"+i%5+(i%3 ? "" : " star"); b.style.left = x+"px"; b.style.top = y+"px"; layer.appendChild(b);
+    return b.animate([{ transform:"translate(0,0) scale(.4)", opacity:1 }, { transform:`translate(${dx*.7}px,${-up}px) rotate(${spin*.5}deg) scale(1)`, opacity:1, offset:.38, easing:"cubic-bezier(.4,0,.9,.6)" }, { transform:`translate(${dx}px,${up*.7+90}px) rotate(${spin}deg) scale(.8)`, opacity:0 }], { duration:950+Math.random()*(n>40 ? 1100 : 450), easing:"cubic-bezier(.15,.7,.4,1)", fill:"forwards" }).finished; });
+  Promise.allSettled(falls).then(()=>layer.remove());
+}
 const sayRight = ["That's right.", "Correct.", "Yes, well done."];
 function closeAsk(){ $("#ask").hidden = true; $("#ask").replaceChildren(); P.asking = null; }
 function skipAsk(){ const i = P.asking; if(typeof i==="string"){ const q = P.lesson.prior[+i.slice(1)]; P.first[i] = false; const fb = $("#ask .fb"); fb.className = "fb"; fb.textContent = q.why; const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); return; } if(!(i in P.first)) P.first[i] = false; moveOn(i); }
@@ -369,8 +381,8 @@ function openAsk(q, i){
     : `<form class="num"><label for="numIn">${esc(q.label||"Your answer")}</label><input id="numIn" inputmode="text" autocomplete="off" autocapitalize="off" enterkeyhint="done"><span>${esc(q.unit||"")}</span><button class="btn">Check</button></form>`;
   box.innerHTML = `<h2 tabindex="-1">${esc(q.q)}</h2>${body}<p class="fb" role="status"></p><div class="row"><button class="btn quiet" id="skip">${q.sliders ? "Carry on" : "Show me"}</button></div>`;
   const fb = box.querySelector(".fb"), say = (t, c)=>{ fb.className = "fb "+c; fb.textContent = t; };
-  const right = msg=>{ if(!(i in P.first)) P.first[i] = true; say(msg || sayRight[(+i||0)%3], "good"); box.querySelectorAll(".opt,.num input,.num button").forEach(e=>e.disabled = true); const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); s.focus({ preventScroll:true }); };
-  const wrong = msg=>{ P.first[i] = false; say(msg, "bad"); };
+  const right = msg=>{ const firstGo = !(i in P.first); if(firstGo) P.first[i] = true; P.streak = firstGo ? (P.streak||0)+1 : 0; say((msg || sayRight[(+i||0)%3])+(P.streak>2 ? ` That's ${P.streak} in a row.` : ""), "good"); celebrate(box.querySelector(".opt.right") || box.querySelector(".num input") || box, firstGo ? 26 : 12); box.querySelectorAll(".opt,.num input,.num button").forEach(e=>e.disabled = true); const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); s.focus({ preventScroll:true }); };
+  const wrong = msg=>{ P.first[i] = false; P.streak = 0; say(msg, "bad"); };
   $("#skip").onclick = ()=>{ if(q.sliders){ P.answered.add(i); moveOn(i); } else skipAsk(); };
   box.querySelectorAll(".opt").forEach(b=>{ b.onclick = ()=>{ const o = q.options[b.dataset.k]; if(o[1]===true){ b.classList.add("right"); right(o[2]); } else { b.classList.add("wrong"); b.disabled = true; wrong(o[1]); } }; });
   const form = box.querySelector("form");
@@ -378,7 +390,7 @@ function openAsk(q, i){
     if(Number.isNaN(v)) return say("Type a number, such as 12 or 4.5.", "bad");
     if(Math.abs(v-q.answer)<=(q.within||0)+1e-9) return right(q.right);
     const far = s=>Math.abs(s[0]-v), known = (q.slips||[]).filter(s=>far(s)<=Math.max(1e-9, Math.min(.051, Math.abs(s[0])*.01))).sort((a, b)=>far(a)-far(b))[0]; wrong(known ? known[1] : q.hint); $("#numIn").select(); };
-  if(q.sliders){ let met = false; const ins = [...box.querySelectorAll(".slide input")], go = ()=>{ const v = ins.map(x=>+x.value); ins.forEach((x, k)=>{ const s = q.sliders[k]; x.nextElementSibling.textContent = s.show ? s.show(v[k]) : v[k]; }); P.stage.finish(); P.stage.instant = true; q.draw(P.stage, ...v); P.stage.instant = false; if(!met && q.goal(...v)){ met = true; say(q.done, "good"); $("#skip").classList.remove("quiet"); } }; ins.forEach(x=>x.oninput = go); go(); }
+  if(q.sliders){ let met = false; const ins = [...box.querySelectorAll(".slide input")], go = ()=>{ const v = ins.map(x=>+x.value); ins.forEach((x, k)=>{ const s = q.sliders[k]; x.nextElementSibling.textContent = s.show ? s.show(v[k]) : v[k]; }); P.stage.finish(); P.stage.instant = true; q.draw(P.stage, ...v); P.stage.instant = false; if(!met && q.goal(...v)){ met = true; say(q.done, "good"); celebrate(box, 26); $("#skip").classList.remove("quiet"); } }; ins.forEach(x=>x.oninput = go); go(); }
   box.querySelector("h2").focus({ preventScroll:true });
   if(box.getBoundingClientRect().bottom>innerHeight) box.scrollIntoView({ block:"nearest", behavior:calm.matches ? "auto" : "smooth" });
 }
@@ -387,16 +399,17 @@ function finished(){
   P.over = true; const l = P.lesson, asked = P.steps.map((s, i)=>s.ask && !s.ask.sliders ? i : -1).filter(i=>i>=0), got = asked.filter(i=>P.first[i]).length;
   if(asked.every(i=>P.answered.has(i))) save(DONE_KEY, { ...load(DONE_KEY, {}), [l.id]:{ t:Date.now(), got, of:asked.length } });
   const next = LESSONS.slice(LESSONS.indexOf(l)+1).find(x=>x.group===l.group);
-  $("#finish").innerHTML = `<h2 tabindex="-1">Lesson finished</h2><p>You got ${got} of ${asked.length} questions right first time. Now try some exam-style questions on this topic.</p><div class="row">${questionLinks(l).map(([t, h])=>`<a class="btn" href="${esc(h)}">${esc(t)}</a>`).join("")}${next ? `<a class="btn quiet" href="?lesson=${next.id}">Next: ${esc(next.title)}</a>` : `<a class="btn quiet" href="index.html">All lessons</a>`}</div>`;
-  $("#finish").hidden = false; $("#finish h2").focus({ preventScroll:true }); $("#finish").scrollIntoView({ block:"nearest" });
+  $("#finish").innerHTML = `<h2 tabindex="-1">${asked.length && got===asked.length ? "Lesson finished, all right first time" : "Lesson finished"}</h2><p class="score" aria-hidden="true">${asked.map(i=>`<span class="${P.first[i] ? "yes" : ""}">${P.first[i] ? "★" : "☆"}</span>`).join("")}</p><p>You got ${got} of ${asked.length} questions right first time. Now try some exam-style questions on this topic.</p><div class="row">${questionLinks(l).map(([t, h])=>`<a class="btn" href="${esc(h)}">${esc(t)}</a>`).join("")}${next ? `<a class="btn quiet" href="?lesson=${next.id}">Next: ${esc(next.title)}</a>` : `<a class="btn quiet" href="index.html">All lessons</a>`}</div>`;
+  $("#finish").hidden = false; $("#finish h2").focus({ preventScroll:true }); $("#finish").scrollIntoView({ block:"nearest" }); celebrate($("#finish"), 80);
 }
 
-// Opened from a topic or a roadmap level, the page goes back there: ?learn=<topic> or ?road=<level>, with &subject=.
+// Opened from the course path, a topic or a roadmap level, the page goes back there: ?stop=<lesson>&name=, ?learn=<topic> or ?road=<level>, with &subject=. &scene=<number> starts at that chapter.
 const FROM = new URLSearchParams(location.search), HOME = "../index.html";
-const toSite = o=>`${HOME}?${new URLSearchParams({ ...o, subject:FROM.get("subject") })}`, onRoad = FROM.get("subject") && FROM.get("road")!==null, onTopic = FROM.get("subject") && FROM.get("learn");
-const questionLinks = l=>onRoad ? [["Go to the questions", toSite({ road:FROM.get("road"), go:1 })]] : onTopic ? [["Go to the questions", toSite({ practise:onTopic })]]
+const toSite = o=>`${HOME}?${new URLSearchParams({ ...o, subject:FROM.get("subject") })}`, onRoad = FROM.get("subject") && FROM.get("road")!==null, onTopic = FROM.get("subject") && FROM.get("learn"), onStop = FROM.get("subject") && FROM.get("stop");
+const questionLinks = l=>onStop ? [["Go to the questions", toSite({ stop:onStop, go:1 })]] : onRoad ? [["Go to the questions", toSite({ road:FROM.get("road"), go:1 })]] : onTopic ? [["Go to the questions", toSite({ practise:onTopic })]]
   : l.practise.map(([sid, topic, name])=>[l.practise.length>1 ? `Practise (${name})` : "Practise", `${HOME}?${new URLSearchParams({ practise:topic, subject:sid })}`]);
-const backLink = ()=>onRoad ? ["‹ Back to roadmap level", toSite({ road:FROM.get("road") })] : onTopic ? [`‹ ${onTopic}`, toSite({ learn:onTopic })] : ["‹ All lessons", "index.html"];
+if(FROM.get("embed")) document.documentElement.classList.add("embed");      // shown under a question on the site: just the player
+const backLink = ()=>onStop ? [`‹ ${FROM.get("name") || "Course path"}`, toSite({ stop:onStop })] : FROM.get("from")==="videos" ? ["‹ Videos", `${HOME}?open=videos`] : onRoad ? ["‹ Back to roadmap level", toSite({ road:FROM.get("road") })] : onTopic ? [`‹ ${onTopic}`, toSite({ learn:onTopic })] : ["‹ All lessons", "index.html"];
 
 // ---------- pages ----------
 function listPage(){
@@ -421,11 +434,13 @@ function lessonPage(l){
       <section class="card finish" id="finish" hidden></section></div>
       <div class="side"><section class="card"><h2>In this lesson</h2><ol class="chaps">${l.scenes.map((s, i)=>`<li><button data-i="${steps.findIndex(x=>x.scene===i)}">${esc(s.title)}<span>${clockText(steps.find(x=>x.scene===i).from)}</span></button></li>`).join("")}</ol></section>
         <details class="card" ${innerWidth>860 ? "open" : ""}><summary>Transcript</summary><div class="script">${steps.map((s, i)=>`<button data-i="${i}">${esc(s.sub)}</button>`).join("")}</div></details></div></div>`;
-  const audio = new Audio(); audio.preload = "auto"; audio.preservesPitch = true;
+  const audio = new Audio(); audio.preload = recorded(l) ? "auto" : "none"; audio.preservesPitch = true;
   P = { lesson:l, steps, length, audio, stage:new Stage($("#svg")), i:0, time:0, rate:set.rate, stepPause:!!set.stepPause, holdUntil:0, holdStart:0, holdKind:null, waitingStep:false, playing:false, answered:new Set(), first:{} };
   audio.addEventListener("error", goSilent); audio.addEventListener("timeupdate", ()=>tick()); audio.addEventListener("ended", ()=>tick());
   audio.src = `audio/${l.id}.mp3?v=${l.sound||1}`;
-  goStep(0, false); P.stage.flush(); P.stage.finish();
+  if(!recorded(l)){ P.silent = true; $("#note").textContent = "The voiceover for this lesson is being re-recorded, so it plays with subtitles only for now."; }
+  const chapter = +FROM.get("scene") || 0;
+  goStep(Math.max(0, steps.findIndex(x=>x.scene===chapter)), false); P.stage.flush(); P.stage.finish();
   const keep = c=>save(SET_KEY, Object.assign(set, c)), rateText = ()=>{ $("#rate").textContent = P.rate+"×"; $("#rate").setAttribute("aria-label", `Speed ${P.rate} times. Press to change`); }, subs = ()=>{ $("#cap").hidden = !set.subs; $("#subs").setAttribute("aria-pressed", set.subs); };
   const stepText = ()=>{ const b = $("#stepPause"); b.textContent = P.stepPause ? "Step" : "Auto"; b.setAttribute("aria-pressed", String(P.stepPause)); b.setAttribute("aria-label", P.stepPause ? "Step-by-step pause is on. Press for automatic play" : "Automatic play. Press to pause after each step"); };
   rateText(); subs(); stepText();
