@@ -2636,7 +2636,9 @@ const LESSON_LIST = [
   { id:"gf-area", title:"Area and perimeter", on:/^gcse-maths-/, topics:["Area and perimeter", "Perimeter and area"] },
   { id:"gf-volume", title:"Volume and surface area", on:/^gcse-maths-foundation/, topics:["Volume and surface area"] },
   { id:"gf-angles", title:"Angles and polygons", on:/^gcse-maths-/, topics:["Angles and polygons"] },
-  { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] }
+  { id:"gf-trig", title:"Trigonometry: sides and angles", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
+  { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
+  { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
