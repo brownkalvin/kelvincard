@@ -2661,7 +2661,8 @@ const LESSON_LIST = [
   { id:"gh-growth", title:"Growth and decay", on:/^gcse-maths-/, topics:["Growth and decay", "Exponential growth and decay"] },
   { id:"gh-proportion", title:"Direct and inverse proportion", on:/^gcse-maths-/, topics:["Direct and inverse proportion"] },
   { id:"gh-algebraic-fractions", title:"Algebraic fractions", on:/^gcse-maths-/, topics:["Algebraic fractions"] },
-  { id:"gh-rearranging", title:"Rearranging harder formulae", on:/^gcse-maths-/, topics:["Rearranging formulae"] }
+  { id:"gh-rearranging", title:"Rearranging harder formulae", on:/^gcse-maths-/, topics:["Rearranging formulae"] },
+  { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
