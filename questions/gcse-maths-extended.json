@@ -554,12 +554,16 @@
           "paper": "",
           "subtopic": "Simultaneous equations",
           "inspiredBy": "Extended Maths practice · two seed packets",
-          "calculator": false
+          "calculator": false,
+          "parts": [
+            { "label": "herb", "answer": "£2.20" },
+            { "label": "flower", "answer": "£2.75" }
+          ]
         },
         {
           "id": "gcse-e-more-line-curve",
           "marks": 5,
-          "prompt": "Work out the coordinates of the points where the line $y=x+7$ meets the curve $y=x^2-3x+2$. (5)",
+          "prompt": "Work out the coordinates of the points where the line $y=x+7$ meets the curve $y=x^2-3x+2$. Enter the point with the smaller value of $x$ first. (5)",
           "hints": [
             "Both expressions equal $y$, so set them equal to each other."
           ],
@@ -567,7 +571,13 @@
           "year": "",
           "paper": "",
           "subtopic": "Simultaneous equations",
-          "calculator": false
+          "calculator": false,
+          "parts": [
+            { "label": "x1", "prefix": "x =", "answer": "-1" },
+            { "label": "y1", "prefix": "y =", "answer": "6" },
+            { "label": "x2", "prefix": "x =", "answer": "5" },
+            { "label": "y2", "prefix": "y =", "answer": "12" }
+          ]
         }
       ]
     },

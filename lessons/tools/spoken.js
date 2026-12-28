@@ -1,5 +1,5 @@
 // Turns a subtitle into words for the voice: "x² + 3x = 10" becomes "x squared plus 3 x equals 10". A step's own `say` wins over this.
-module.exports = t=>{
+const spoken = t=>{
   const sup = { "⁰":0, "¹":1, "²":2, "³":3, "⁴":4, "⁵":5, "⁶":6, "⁷":7, "⁸":8, "⁹":9, "⁻":"minus ", "ⁿ":"n", "ˣ":"x", "ᵏ":"k", "ᵗ":"t" }, sub = "₀₁₂₃₄₅₆₇₈₉";
   const power = p=>{ const w = [...p].map(c=>sup[c]).join(""); return w==="2" ? " squared" : w==="3" ? " cubed" : ` to the power ${w}`; };
   return t.replace(/sin⁻¹/g, "inverse sine").replace(/cos⁻¹/g, "inverse cos").replace(/tan⁻¹/g, "inverse tan").replace(/f⁻¹/g, "f inverse")
@@ -16,3 +16,4 @@ module.exports = t=>{
     .replace(/(^|[ ,])a (squared|cubed|equals|plus|minus|times|to the power|dot|is (?:less|greater))/g, "$1eh $2").replace(/(plus|minus|times|equals|dot|over|find) a\b(?! [a-z]{3,})/gi, "$1 eh")
     .replace(/ ?,( ?,)+/g, ",").replace(/ +([,.?])/g, "$1").replace(/,([.?:])/g, "$1").replace(/ {2,}/g, " ").trim();
 };
+if(typeof module==="object") module.exports = spoken;      // the lesson page loads this file too, to read feedback aloud

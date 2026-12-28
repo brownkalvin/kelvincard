@@ -1104,7 +1104,10 @@
           ],
           "solution": "Add the equations to remove $y$: $3x = 9$ [M1]\n$x = 3$ [M1]\nSubstitute into $2x + y = 10$: $6 + y = 10$, so $y = 4$ [A1]\nCheck in the other equation: $3 - 4 = -1$",
           "subtopic": "Linear simultaneous equations",
-          "answer": "x=3, y=4",
+          "parts": [
+            { "label": "x", "prefix": "x =", "answer": "3" },
+            { "label": "y", "prefix": "y =", "answer": "4" }
+          ],
           "id": "gcse-h-2017jun-p1-q08a",
           "alt": [
             {
@@ -1116,7 +1119,7 @@
         {
           "id": "gcse-h-new-simultaneous-equations-01",
           "marks": 5,
-          "prompt": "Solve the simultaneous equations\n$x^2 + y^2 = 25$\n$y = x + 1$ (5)",
+          "prompt": "Solve the simultaneous equations\n$x^2 + y^2 = 25$\n$y = x + 1$\nEnter the solution with the smaller value of $x$ first. (5)",
           "hints": [
             "Substitute the linear equation into the quadratic one.",
             "Give each solution as a pair of values."
@@ -1124,11 +1127,12 @@
           "solution": "$x^2+(x+1)^2=25$ [M1]\n$2x^2+2x-24=0$ [M1]\n$(x-3)(x+4)=0$ [M1]\n$x=3$ or $x=-4$ [A1]\nSolutions $(3,4)$ and $(-4,-3)$ [A1]",
           "calculator": false,
           "subtopic": "Simultaneous equations",
-          "answers": [
-            "(3, 4) and (-4, -3)",
-            "(-4, -3) and (3, 4)"
+          "parts": [
+            { "label": "x1", "prefix": "x =", "answer": "-4" },
+            { "label": "y1", "prefix": "y =", "answer": "-3" },
+            { "label": "x2", "prefix": "x =", "answer": "3" },
+            { "label": "y2", "prefix": "y =", "answer": "4" }
           ],
-          "answer": "(3, 4) and (-4, -3)",
           "alt": [
             {
               "title": "Checking with a sketch",

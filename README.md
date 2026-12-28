@@ -9,7 +9,7 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 - Practice questions across GCSE and A-Level subjects and exam boards
 - Hints and worked solutions
 - Daily Extreme: a very hard A-Level Maths and Further Maths question each day, with leaderboards
-- Animated GCSE and A-Level Maths lessons with a voiceover, subtitles and questions to answer
+- Animated GCSE and A-Level Maths lessons with a voiceover, subtitles and questions to answer by typing, tapping or speaking
 - GCSE Maths Foundation revision courses with real exam dates (mocks to May, and Easter crams), built on what examiners' reports say goes wrong
 - Printable practice papers with mark schemes
 - 50-mark lesson plans for tutors, with a student sheet and a tutor copy
