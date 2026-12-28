@@ -2617,7 +2617,8 @@ const LESSON_LIST = [
   { id:"gf-written", title:"Written calculations", on:/^gcse-maths-/, topics:["Written calculations"] },
   { id:"gf-money", title:"Money problems", on:/^gcse-maths-/, topics:["Money problems", "Money and everyday calculations"] },
   { id:"gf-calculator", title:"Using a calculator", on:/^gcse-maths-/, topics:["Using a calculator"] },
-  { id:"gf-fdp", title:"Fractions, decimals and percentages", on:/^gcse-maths-/, topics:["Fractions, decimals and percentages"] }
+  { id:"gf-fdp", title:"Fractions, decimals and percentages", on:/^gcse-maths-/, topics:["Fractions, decimals and percentages"] },
+  { id:"gf-powers", title:"Powers, roots and standard form", on:/^gcse-maths-/, topics:["Powers, roots and standard form"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
