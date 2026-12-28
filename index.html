@@ -2626,7 +2626,8 @@ const LESSON_LIST = [
   { id:"gf-formulae", title:"Using and rearranging formulae", on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] },
   { id:"gf-machines", title:"Number machines", on:/^gcse-maths-foundation/, topics:["Number machines"] },
   { id:"gf-sequences", title:"Sequences and the nth term", on:/^gcse-maths-/, topics:["Sequences"] },
-  { id:"gf-simultaneous", title:"Simultaneous equations", on:/^gcse-maths-/, topics:["Simultaneous equations"] }
+  { id:"gf-simultaneous", title:"Simultaneous equations", on:/^gcse-maths-/, topics:["Simultaneous equations"] },
+  { id:"gf-straight-line", title:"Straight-line graphs", on:/^gcse-maths-/, topics:["Straight-line graphs"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
