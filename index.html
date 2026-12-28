@@ -2607,7 +2607,8 @@ const LESSON_LIST = [
   { id:"al-vectors", title:"Vectors", on:/^alevel-maths/, topics:["Vectors"] },
   { id:"al-probability", title:"Probability and Venn diagrams", on:/^alevel-maths/, topics:["Probability"] },
   { id:"al-distributions", title:"Binomial and normal distributions", on:/^alevel-maths/, topics:["Statistical distributions", "Distributions"] },
-  { id:"al-hypothesis", title:"Hypothesis testing", on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] }
+  { id:"al-hypothesis", title:"Hypothesis testing", on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] },
+  { id:"al-kinematics", title:"Kinematics", on:/^alevel-maths/, topics:["Kinematics"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
