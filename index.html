@@ -2658,7 +2658,8 @@ const LESSON_LIST = [
   { id:"gh-recurring", title:"Recurring decimals to fractions", on:/^gcse-maths-higher/, topics:["Recurring decimals"] },
   { id:"gh-bounds", title:"Bounds in calculations", on:/^gcse-maths-/, topics:["Bounds and error intervals"] },
   { id:"gh-counting", title:"The product rule for counting", on:/^gcse-maths-higher/, topics:["Counting (product rule)"] },
-  { id:"gh-growth", title:"Growth and decay", on:/^gcse-maths-/, topics:["Growth and decay", "Exponential growth and decay"] }
+  { id:"gh-growth", title:"Growth and decay", on:/^gcse-maths-/, topics:["Growth and decay", "Exponential growth and decay"] },
+  { id:"gh-proportion", title:"Direct and inverse proportion", on:/^gcse-maths-/, topics:["Direct and inverse proportion"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
