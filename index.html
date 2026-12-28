@@ -1654,7 +1654,7 @@ function showAuth(mode, msg, cls){
   if(!user && barStatus!=="unavailable") document.getElementById("acctBar").innerHTML = "";
   attachAuth();
   mountCaptcha();
-  window.scrollTo(0,0);
+  window.scrollTo(0,0); navTrack();
 }
 function hideAuth(){
   removeCaptcha();
@@ -1803,9 +1803,9 @@ async function finishLogin(){
   const ok = await ensureUsername();
   if(!ok){ showAuth("username", pendingUsernameMsg, pendingUsernameMsg ? "err" : ""); pendingUsernameMsg = ""; return; }
   if(!termsAccepted()){ showAuth("terms"); return; }
-  state.screen = "home"; document.title = SITE_NAME;
+  if(document.getElementById("authScreen").style.display==="block"){ state.screen = "home"; document.title = SITE_NAME; }      // already logged in when the page loaded: stay where they are
   applyShopTheme();
-  hideAuth();
+  hideAuth(); navLoad();
   setBar("saving");
   checkAdmin();
   refreshWallet();
@@ -2341,6 +2341,7 @@ function attachAdminHandlers(){
 <script src="question-ink.js?v=3"></script>
 <script src="roads.js?v=1"></script>
 <script src="path.js?v=1"></script>
+<script src="nav.js?v=1"></script>
 <script>
 
 // ======================= SUBJECTS =======================
@@ -6077,7 +6078,7 @@ function render(){
   animatePractice();
   const retry = document.getElementById("bankRetryBtn");
   if(retry) retry.onclick = ()=>{ delete bankErrors[currentSubject()]; render(); };
-  typesetMath();
+  typesetMath(); navTrack();
 }
 
 // ======================= MOVEMENT =======================
@@ -7269,6 +7270,7 @@ function syncFormHintsFromDOM(){
 migrateLocalData();
 applyShopTheme();
 document.title = SITE_NAME;
+navStart();
 initAccounts();
 loadSubject(currentSubject()).catch(()=>{});
 render();

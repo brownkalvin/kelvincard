@@ -409,6 +409,8 @@ const toSite = o=>`${HOME}?${new URLSearchParams({ ...o, subject:FROM.get("subje
 const questionLinks = l=>onStop ? [["Go to the questions", toSite({ stop:onStop, go:1 })]] : onRoad ? [["Go to the questions", toSite({ road:FROM.get("road"), go:1 })]] : onTopic ? [["Go to the questions", toSite({ practise:onTopic })]]
   : l.practise.map(([sid, topic, name])=>[l.practise.length>1 ? `Practise (${name})` : "Practise", `${HOME}?${new URLSearchParams({ practise:topic, subject:sid })}`]);
 if(FROM.get("embed")) document.documentElement.classList.add("embed");      // shown under a question on the site: just the player
+// Opened from the site in this tab: Back really goes back, to the same page at the same place, instead of opening a new copy of it.
+const cameFromSite = ()=>{ try{ const r = new URL(document.referrer), dir = new URL("..", location.href); return history.length>1 && r.origin===dir.origin && [dir.pathname, dir.pathname+"index.html"].includes(r.pathname); }catch(e){ return false; } };
 const backLink = ()=>onStop ? [`‹ ${FROM.get("name") || "Course path"}`, toSite({ stop:onStop })] : FROM.get("from")==="videos" ? ["‹ Videos", `${HOME}?open=videos`] : onRoad ? ["‹ Back to roadmap level", toSite({ road:FROM.get("road") })] : onTopic ? [`‹ ${onTopic}`, toSite({ learn:onTopic })] : ["‹ All lessons", "index.html"];
 
 // ---------- pages ----------
@@ -445,6 +447,7 @@ function lessonPage(l){
   const stepText = ()=>{ const b = $("#stepPause"); b.textContent = P.stepPause ? "Step" : "Auto"; b.setAttribute("aria-pressed", String(P.stepPause)); b.setAttribute("aria-label", P.stepPause ? "Step-by-step pause is on. Press for automatic play" : "Automatic play. Press to pause after each step"); };
   rateText(); subs(); stepText();
   $("#startBtn").onclick = ()=>goStep(P.i, true); if(l.prior) $("#quizBtn").onclick = ()=>quiz(0); $("#play").onclick = toggle; $("#next").onclick = ()=>goStep(P.i+1, P.playing || P.waitingStep); $("#stepNextBtn").onclick = ()=>goStep(P.i+1, true);
+  $(".crumbs a").onclick = e=>{ if(cameFromSite() && !e.ctrlKey && !e.metaKey && !e.shiftKey){ e.preventDefault(); history.back(); } };
   $("#back").onclick = ()=>goStep(P.time-P.steps[P.i].from>1.5 ? P.i : P.i-1);
   $("#stepPause").onclick = ()=>{ P.stepPause = !P.stepPause; keep({ stepPause:P.stepPause }); stepText(); if(!P.stepPause && P.waitingStep) goStep(P.i+1, true); };
   $("#rate").onclick = ()=>{ const r = [.75, .85, 1, 1.25, 1.5]; P.rate = r[(r.indexOf(P.rate)+1)%r.length]; P.audio.playbackRate = playRate(); keep({ rate:P.rate }); rateText(); };
