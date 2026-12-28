@@ -1,0 +1,169 @@
+{
+ "Compound measures": [
+  {
+   "slip": "You treat a decimal time as hours and minutes, so 3.2 hours turns into 3 hours 20 minutes.",
+   "fix": "Multiply the decimal part by 60 to get minutes (0.2 × 60 = 12), and divide minutes by 60 to get back to hours. If the numbers are awkward, work in minutes all the way through.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "AQA, June 2023, Paper 2",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You multiply mass, density or volume when you should divide, or the other way round.",
+   "fix": "Write the formula down first: density = mass ÷ volume, so mass = density × volume. The units remind you, because g/cm³ means grams divided by cm³.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 3",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You mix minutes with a speed per hour, and leave the answer like that.",
+   "fix": "Look at the units the question uses. For km/h or mph, turn the time into hours before you multiply or divide, or find how far it goes in 60 minutes.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You see cm³ or m² after a number and cube or square the number itself.",
+   "fix": "The small power belongs to the unit, not the number. A volume of 9 cm³ goes into your sum as 9.",
+   "from": [
+    "Edexcel, June 2023, Paper 3",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, November 2023, Paper 3"
+   ]
+  }
+ ],
+ "Units and conversions": [
+  {
+   "slip": "You use 100 when it should be 1000, such as 1 litre = 100 ml or 1 km = 100 m.",
+   "fix": "Learn these three together: 1 litre = 1000 ml, 1 kg = 1000 g and 1 km = 1000 m. Write the fact down before you use it.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 1",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2025, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You divide when you should multiply, or use the wrong number, when you change between mm, cm and m.",
+   "fix": "Smaller units mean a bigger number, so multiply. Bigger units mean a smaller number, so divide. 1 cm is 10 mm and 1 m is 100 cm.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You treat an hour as 100 minutes, so 340 minutes becomes 3 hours 40 minutes.",
+   "fix": "Count in 60s. 5 hours is 300 minutes, so 340 minutes is 5 hours 40 minutes.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "AQA, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "On a map or scale question, you mix up units and get an answer that couldn't be right.",
+   "fix": "Put both distances in the same unit before you use the scale. Go from km to m, then m to cm. Then ask if your answer would fit on a real map.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "AQA, November 2025, Paper 2",
+    "AQA, November 2019, Paper 2"
+   ]
+  }
+ ],
+ "Area and perimeter": [
+  {
+   "slip": "You find the area of a triangle with base × height and forget to halve it.",
+   "fix": "Write ½ × base × height before you put any numbers in. Label it \"area of triangle\", so an examiner can follow your working.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, June 2023, Paper 3",
+    "AQA, June 2022, Paper 2",
+    "AQA, June 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You find the perimeter when the question wants the area, or the area when it wants the perimeter.",
+   "fix": "Perimeter is the distance round the edge, so add the sides, and the units are cm. Area is the space inside, so the units are cm². Underline which one you're asked for.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2023, Paper 3",
+    "AQA, June 2025, Paper 1",
+    "AQA, June 2023, Paper 2",
+    "AQA, June 2018, Paper 1"
+   ]
+  },
+  {
+   "slip": "For the area of a circle, you square the diameter, or work out the circumference by mistake.",
+   "fix": "Halve the diameter to get the radius, then use π × radius². The circumference is the distance round the edge, and that's π × diameter.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "AQA, June 2022, Paper 1"
+   ]
+  },
+  {
+   "slip": "You miss out a side when you add up a perimeter, or count lines that are inside the shape.",
+   "fix": "Write a length on every outside edge first, even the ones the question doesn't give you. Mark a starting corner and tick each side as you add it.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2023, Paper 3",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2023, Paper 2"
+   ]
+  }
+ ],
+ "Volume and surface area": [
+  {
+   "slip": "You work out the volume when the question asks for the surface area, or the other way round.",
+   "fix": "Volume of a cuboid is length × width × height, in cm³. For surface area, find the area of each of the 6 faces and add them up, in cm².",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You don't remember how to find the volume of a cylinder, so you multiply the height by the radius or the circumference.",
+   "fix": "A cylinder is a prism with a circle at the end. The formulae sheet gives you the area of a circle and the volume of a prism, so find π × radius² first, then multiply by the height.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, November 2019, Paper 1"
+   ]
+  },
+  {
+   "slip": "You get stuck on a cube because you don't use its 6 equal square faces.",
+   "fix": "Divide the surface area by 6 to get one face, then square root it to get the side. If you're given the volume instead, cube root it to get the side.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "You find a volume in one unit, then change it to another with the wrong number.",
+   "fix": "Change every length to the same unit before you multiply. 1 cm is 10 mm, but 1 cm³ is 1000 mm³, so changing at the end is risky.",
+   "from": [
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  }
+ ]
+}

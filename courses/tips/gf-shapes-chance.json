@@ -1,0 +1,176 @@
+{
+ "Similarity and congruence": [
+  {
+   "slip": "You add the same amount to each side instead of multiplying.",
+   "fix": "Divide one pair of matching sides to get the scale factor. Then multiply to go to the bigger shape, or divide to go to the smaller one.",
+   "from": [
+    "AQA, June 2018, Paper 3",
+    "Edexcel, June 2024, Paper 2",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You multiply the angles by the scale factor as well as the lengths.",
+   "fix": "Only lengths change. Matching angles in similar shapes are equal, so copy the angle across.",
+   "from": [
+    "AQA, June 2018, Paper 3",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You find the scale factor and stop there.",
+   "fix": "The scale factor can earn a method mark, but it isn't the answer. Use it on the side that matches the one you want.",
+   "from": [
+    "Edexcel, June 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You say two rectangles are similar because they both have four right angles.",
+   "fix": "All rectangles have those. Show that both pairs of matching sides have the same scale factor.",
+   "from": [
+    "AQA, June 2023, Paper 2"
+   ]
+  }
+ ],
+ "Constructions and loci": [
+  {
+   "slip": "You draw the right line or shape, but there are no compass arcs.",
+   "fix": "Use compasses and leave every arc on the page. The arcs are your working, and a line without them usually doesn't get full marks.",
+   "from": [
+    "AQA, November 2019, Paper 3",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, November 2024, Paper 3"
+   ]
+  },
+  {
+   "slip": "You shade a region that looks about right without drawing its edges.",
+   "fix": "Take one rule at a time and draw its edge: an arc for a distance from a point, a perpendicular bisector for closer to one point than another. Then shade where every rule is true.",
+   "from": [
+    "Edexcel, June 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You bisect a side when the question needs the angle bisected.",
+   "fix": "Closer to one side than another means you bisect the angle between those sides. Closer to one point than another means you bisect the line joining them.",
+   "from": [
+    "AQA, June 2022, Paper 1"
+   ]
+  },
+  {
+   "slip": "You think the points within a fixed distance of a point make a square, or your explanation isn't clear.",
+   "fix": "They make a circle, because every point on the edge is the same distance from the centre. If you're asked to spot a mistake, say exactly which line or arc is wrong and what it should be.",
+   "from": [
+    "Edexcel, June 2025, Paper 2"
+   ]
+  }
+ ],
+ "Basic probability": [
+  {
+   "slip": "You write a probability as a ratio, or use words like \"certain\" when a number is needed.",
+   "fix": "Write it as a fraction, a decimal or a percentage. If you use a percentage, don't forget the % sign.",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, November 2025, Paper 3"
+   ]
+  },
+  {
+   "slip": "You halve the probabilities you're given, when you should be finding the missing ones.",
+   "fix": "All the probabilities add up to 1. Add the ones you know, take that away from 1, then share out what's left.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You're asked which is more likely, and you don't put the two probabilities in the same form.",
+   "fix": "Change both to percentages, decimals or fractions with the same bottom number. Write both down, then say which is bigger.",
+   "from": [
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, November 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You're asked how many times something should happen, and you give a probability.",
+   "fix": "Multiply the probability by the number of goes. The answer is a number of times, so don't put it back over the total.",
+   "from": [
+    "Edexcel, November 2025, Paper 3"
+   ]
+  }
+ ],
+ "Frequency trees and relative frequency": [
+  {
+   "slip": "You put a total for both groups on the end of just one branch.",
+   "fix": "Check whether the number covers one group or everyone. If it covers everyone, take away the part you already know to find the other end.",
+   "from": [
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, June 2025, Paper 3"
+   ]
+  },
+  {
+   "slip": "You use everyone as the bottom number, when the question only picks from one group.",
+   "fix": "Underline who is being picked from. The number in that group's circle goes on the bottom of your fraction.",
+   "from": [
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "Edexcel, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You work out the relative frequency and stop, when you've been asked how many times.",
+   "fix": "Multiply the relative frequency by the new number of trials to get the estimate.",
+   "from": [
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You compare results, but don't say who did more trials.",
+   "fix": "If you're asked whose estimate is better, pick the person with the most trials and give that as your reason.",
+   "from": [
+    "AQA, June 2022, Paper 3"
+   ]
+  }
+ ],
+ "Tree diagrams": [
+  {
+   "slip": "You add the probabilities along a path.",
+   "fix": "Multiply along the branches. If your answer is bigger than either probability, you've added by mistake.",
+   "from": [
+    "AQA, June 2018, Paper 2",
+    "AQA, June 2022, Paper 2",
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2024, Paper 3",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You get the second set of branches wrong, often by swapping the two probabilities on one pair.",
+   "fix": "Read the word at the end of each branch before you write its probability. Then check that each pair adds up to 1.",
+   "from": [
+    "AQA, June 2018, Paper 2",
+    "AQA, June 2022, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2024, Paper 3"
+   ]
+  },
+  {
+   "slip": "You choose the right probabilities, but slip up when you multiply them.",
+   "fix": "Write the multiplication down, so you can still get the method mark. With decimals, two numbers with one decimal place each give an answer with two, like 0.4 × 0.2 = 0.08.",
+   "from": [
+    "AQA, June 2018, Paper 2",
+    "Edexcel, June 2023, Paper 1",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You find the right product, then carry on and add another path you didn't need.",
+   "fix": "Count the paths that match the question. If only one does, multiply along it and stop.",
+   "from": [
+    "Edexcel, June 2024, Paper 3"
+   ]
+  }
+ ]
+}

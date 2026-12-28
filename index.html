@@ -911,6 +911,14 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .jump-main{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;} .jump-main .stamp{width:60px;height:60px;border-radius:12px;font-size:1.6rem;background:var(--c);color:#fff;} .jump-main .stamp.m{font-size:1.15rem;} .jump-main .stamp.s{font-size:.82rem;}
 .jump-text{flex:1 1 170px;min-width:0;} .jump-text strong{display:block;font-size:1.12rem;line-height:1.25;} .jump-text span{display:block;font-size:.86rem;color:var(--sub);margin-top:2px;}
 .jump-main .btn-primary{width:auto;padding-inline:26px;}
+.lessons-link{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px 16px 12px 12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);} .lessons-link:hover{opacity:1;border-color:var(--accent);} .lessons-link .play{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);} .lessons-link strong{display:block;line-height:1.3;} .lessons-link small{color:var(--sub);font-size:.86rem;}
+.learn-top{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 10px;} .learn-head{margin-bottom:14px;} .learn-tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--tint);color:var(--ct);font-weight:700;font-size:.74rem;}
+.topic-tile .learn-open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:0;background:none;color:inherit;text-align:left;font-weight:inherit;} .topic-tile .learn-open::after{content:"";position:absolute;inset:0;}
+.steps{list-style:none;margin:14px 0 0;padding:0;} .steps li{padding:9px 0 9px 14px;border-left:3px solid var(--accent);margin-bottom:6px;white-space:pre-wrap;overflow-x:auto;} .steps li.hint{border-left-color:var(--warn);} .steps li[hidden]{display:none;}
+.exam-note{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin:0 0 14px;padding:11px 15px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);} .exam-note b{font-size:1.15rem;} .course-intro{margin:-4px 0 12px;} .week-note{margin:0;padding:0 16px 12px;} button.lessons-link{width:100%;text-align:left;font:inherit;cursor:pointer;}
+.tips-card{margin-top:14px;} .tips-card h3{margin:18px 0 0;font-size:1.02rem;} .tips{list-style:none;margin:0;padding:0;} .tips li{padding:13px 0;border-bottom:1px solid var(--line);} .tips li:last-child{border:0;padding-bottom:0;} .tips p{margin:0 0 5px;line-height:1.5;} .tip-slip{font-weight:600;} .tip-slip::before{content:"✗ ";color:var(--bad,#b4432f);} .tip-fix::before{content:"✓ ";font-weight:700;color:var(--good,#2e7d4f);} .tips small{color:var(--sub);}
+.level-list{list-style:none;margin:0;padding:0;} .level-list li{display:flex;align-items:center;gap:12px 14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line);} .level-list li:last-child{border:0;} .level-list .tile-text{flex:1 1 200px;min-width:0;} .level-list small{display:block;color:var(--sub);} .level-list .btn-row{margin:0;flex:0 1 auto;} .level-list .btn-row>*{flex:1 1 auto;}
+a.btn-primary,a.btn-ghost{display:inline-flex;align-items:center;justify-content:center;} 
 .jump-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;margin-top:auto;}
 .jump-more button{display:flex;align-items:center;gap:10px;min-height:56px;padding:7px 12px 7px 7px;border:1.5px solid var(--edge);border-radius:12px;background:var(--panel);color:var(--ink);text-align:left;font-weight:600;font-size:.88rem;line-height:1.25;} .jump-more button:hover{border-color:var(--c);background:var(--tint);}
 .jump-more .stamp{width:40px;height:40px;} .jump-more small{display:block;font-weight:500;font-size:.76rem;color:var(--sub);}
@@ -2559,6 +2567,163 @@ async function jumpInto(sid, topic){
   Object.assign(state, { queue:buildQueue(false), screen:"practice", lastAnswered:null, reviewing:null, practiceOrigin:null, session:{ possibleMarks:0, earnedPoints:0, answered:0 } });
   nextQuestion(); render(); window.scrollTo(0,0);
 }
+// The animated lessons are their own page, in lessons/. Its "Practise" buttons come back here as ?practise=<topic>&subject=<subject id>.
+function lessonsLinkHtml(){ return `<a class="lessons-link" href="lessons/index.html"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>Animated maths lessons</strong><small>Worked examples with a voiceover, subtitles and questions as you go</small></span></a>`; }
+function coursesLinkHtml(){ return `<button type="button" class="lessons-link" data-open-subject="${COURSE_SUBJECTS[0]}" data-open-tab="roadmap"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 5h13l-3 4 3 4H5"/></svg></span><span><strong>GCSE Maths Foundation revision courses</strong><small>From your mocks to the real exams, or an Easter cram</small></span></button>`; }
+// ?practise=<topic>, ?learn=<topic>, or ?road=<level number>, with &go=1 to go straight to that level's questions; always with &subject=.
+async function openLinkedTopic(){
+  const p = new URLSearchParams(location.search), sid = p.get("subject"), topic = p.get("practise") || p.get("learn"), level = p.get("road");
+  if(!SUBJECTS.some(s=>s.id===sid) || (!topic && level===null)) return;
+  history.replaceState(null, "", location.pathname);
+  if(p.get("practise")) return jumpInto(sid, topic);
+  switchSubject(sid);
+  try{ await loadSubject(sid); }catch(e){ return; }
+  if(state.screen!=="select" || currentSubject()!==sid) return;
+  if(topic) return openLearnTopic(topic);
+  openSubjectTab("roadmap");
+  if(currentRoadmap()?.sessions[+level]){ if(p.get("go")) startRoadSession(+level); else openRoadLevel(+level); }
+}
+
+// ======================= LEARN =======================
+// Every topic can be learned from here: an animated lesson where there is one, and worked examples made from the topic's own questions.
+// To add an animated lesson, make its file in lessons/ (see lessons/index.html) and list it here with the topics it teaches.
+const LESSON_LIST = [
+  { id:"equations", title:"Solving linear equations", on:/^gcse-maths-/, topics:["Linear equations and inequalities"] },
+  { id:"percentages", title:"Percentage change and reverse percentages", on:/^gcse-maths-/, topics:["Percentages and interest", "Percentage change and interest"] },
+  { id:"pythagoras", title:"Pythagoras' theorem", on:/^gcse-maths-/, topics:["Pythagoras' theorem"] },
+  { id:"quadratics", title:"Expanding and factorising quadratics", on:/^gcse-maths-/, topics:["Expanding and factorising", "Quadratic equations"] },
+  { id:"al-proof", title:"Proof", on:/^alevel-maths/, topics:["Proof"] },
+  { id:"al-algebra", title:"Quadratics and the discriminant", on:/^alevel-maths/, topics:["Algebra and functions"] },
+  { id:"al-functions", title:"Functions, inverses and transformations", on:/^alevel-maths/, topics:["Functions and graphs", "Graphs and transformations"] },
+  { id:"al-circles", title:"Coordinate geometry: circles", on:/^alevel-maths/, topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"] },
+  { id:"al-parametric", title:"Parametric equations", on:/^alevel-maths/, topics:["Parametric equations"] },
+  { id:"al-sequences", title:"Sequences, series and the binomial expansion", on:/^alevel-maths/, topics:["Sequences and series"] },
+  { id:"al-trig", title:"Trigonometric identities and equations", on:/^alevel-maths/, topics:["Trigonometry"] },
+  { id:"al-logs", title:"Exponentials and logarithms", on:/^alevel-maths/, topics:["Exponentials and logarithms"] },
+  { id:"al-numerical", title:"Numerical methods", on:/^alevel-maths/, topics:["Numerical methods"] },
+  { id:"al-differentiation", title:"Differentiation", on:/^alevel-maths/, topics:["Differentiation"] },
+  { id:"al-integration", title:"Integration", on:/^alevel-maths/, topics:["Integration"] },
+  { id:"al-differential", title:"Differential equations", on:/^alevel-maths/, topics:["Differential equations"] },
+  { id:"al-vectors", title:"Vectors", on:/^alevel-maths/, topics:["Vectors"] },
+  { id:"al-probability", title:"Probability and Venn diagrams", on:/^alevel-maths/, topics:["Probability"] },
+  { id:"al-distributions", title:"Binomial and normal distributions", on:/^alevel-maths/, topics:["Statistical distributions", "Distributions"] },
+  { id:"al-hypothesis", title:"Hypothesis testing", on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] },
+  { id:"al-kinematics", title:"Kinematics", on:/^alevel-maths/, topics:["Kinematics"] },
+  { id:"al-forces", title:"Forces and Newton's laws", on:/^alevel-maths/, topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"] },
+  { id:"al-projectiles", title:"Projectiles", on:/^alevel-maths/, topics:["Projectiles"] },
+  { id:"al-moments", title:"Moments", on:/^alevel-maths/, topics:["Moments"] },
+  { id:"gf-place-value", title:"Place value, ordering and negatives", on:/^gcse-maths-foundation/, topics:["Place value, ordering and negatives"] },
+  { id:"gf-order-operations", title:"Order of operations", on:/^gcse-maths-foundation/, topics:["Order of operations"] },
+  { id:"gf-written", title:"Written calculations", on:/^gcse-maths-/, topics:["Written calculations"] },
+  { id:"gf-money", title:"Money problems", on:/^gcse-maths-/, topics:["Money problems", "Money and everyday calculations"] },
+  { id:"gf-calculator", title:"Using a calculator", on:/^gcse-maths-/, topics:["Using a calculator"] },
+  { id:"gf-fdp", title:"Fractions, decimals and percentages", on:/^gcse-maths-/, topics:["Fractions, decimals and percentages"] },
+  { id:"gf-powers", title:"Powers, roots and standard form", on:/^gcse-maths-/, topics:["Powers, roots and standard form"] },
+  { id:"gf-factors", title:"Factors, multiples and primes", on:/^gcse-maths-/, topics:["Factors, multiples and primes"] },
+  { id:"gf-rounding", title:"Rounding and estimation", on:/^gcse-maths-foundation/, topics:["Rounding and estimation"] },
+  { id:"gf-error-intervals", title:"Error intervals", on:/^gcse-maths-foundation/, topics:["Error intervals"] },
+  { id:"gf-simplify", title:"Simplifying expressions", on:/^gcse-maths-/, topics:["Expressions and simplifying"] },
+  { id:"gf-formulae", title:"Using and rearranging formulae", on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] },
+  { id:"gf-machines", title:"Number machines", on:/^gcse-maths-foundation/, topics:["Number machines"] },
+  { id:"gf-sequences", title:"Sequences and the nth term", on:/^gcse-maths-/, topics:["Sequences"] },
+  { id:"gf-simultaneous", title:"Simultaneous equations", on:/^gcse-maths-/, topics:["Simultaneous equations"] },
+  { id:"gf-straight-line", title:"Straight-line graphs", on:/^gcse-maths-/, topics:["Straight-line graphs"] },
+  { id:"gf-quadratic-graphs", title:"Quadratic graphs", on:/^gcse-maths-foundation/, topics:["Quadratic graphs"] },
+  { id:"gf-ratio", title:"Ratio", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
+  { id:"gf-proportion", title:"Proportion: recipes, best value and sharing work", on:/^gcse-maths-/, topics:["Proportion", "Ratio and proportion"] },
+  { id:"gf-compound", title:"Speed, density and pressure", on:/^gcse-maths-/, topics:["Compound measures", "Rates and compound measures"] },
+  { id:"gf-units", title:"Changing units", on:/^gcse-maths-/, topics:["Units and conversions", "Rates and compound measures"] },
+  { id:"gf-area", title:"Area and perimeter", on:/^gcse-maths-/, topics:["Area and perimeter", "Perimeter and area"] },
+  { id:"gf-volume", title:"Volume and surface area", on:/^gcse-maths-foundation/, topics:["Volume and surface area"] },
+  { id:"gf-angles", title:"Angles and polygons", on:/^gcse-maths-/, topics:["Angles and polygons"] },
+  { id:"gf-trig", title:"Trigonometry: sides and angles", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
+  { id:"gf-transformations", title:"Transformations", on:/^gcse-maths-/, topics:["Transformations"] },
+  { id:"gf-bearings", title:"Bearings and scale drawings", on:/^gcse-maths-foundation/, topics:["Bearings and scale drawings"] },
+  { id:"gf-vectors", title:"Column vectors", on:/^gcse-maths-/, topics:["Vectors"] },
+  { id:"gf-similar", title:"Similar and congruent shapes", on:/^gcse-maths-/, topics:["Similarity and congruence"] },
+  { id:"gf-loci", title:"Constructions and loci", on:/^gcse-maths-/, topics:["Constructions and loci", "Constructions and symmetry"] },
+  { id:"gf-probability", title:"Probability basics", on:/^gcse-maths-/, topics:["Basic probability"] },
+  { id:"gf-frequency-trees", title:"Frequency trees and relative frequency", on:/^gcse-maths-foundation/, topics:["Frequency trees and relative frequency"] },
+  { id:"gf-tree-diagrams", title:"Probability tree diagrams", on:/^gcse-maths-/, topics:["Tree diagrams", "Tree diagrams and combined events"] },
+  { id:"gf-venn", title:"Venn diagrams", on:/^gcse-maths-foundation/, topics:["Venn diagrams"] },
+  { id:"gf-averages", title:"Averages and range", on:/^gcse-maths-/, topics:["Averages and range"] },
+  { id:"gf-charts", title:"Charts and diagrams", on:/^gcse-maths-/, topics:["Charts and diagrams"] },
+  { id:"gf-scatter", title:"Scatter graphs", on:/^gcse-maths-/, topics:["Scatter graphs"] },
+  { id:"gf-sampling", title:"Sampling", on:/^gcse-maths-/, topics:["Sampling"] },
+  { id:"gf-two-way", title:"Two-way tables", on:/^gcse-maths-foundation/, topics:["Two-way tables"] },
+  { id:"gf-charts-more", title:"Pictograms, bar charts and time series", on:/^gcse-maths-/, topics:["Charts and diagrams"] },
+  { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
+  { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] }
+];
+const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
+function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
+function lessonDone(id){ return !!(loadJSON(LESSONS_DONE_KEY, {}) || {})[id]; }
+function lessonHref(id, back){ return `lessons/index.html?${new URLSearchParams({ lesson:id, subject:currentSubject(), ...back })}`; }
+function openLearnTopic(topic, level = null){ state.learn = { topic, level, ex:0 }; state.screen = "learnTopic"; render(); window.scrollTo(0,0); }
+// Up to four of the topic's questions, from the shortest to the longest, that have a solution worth stepping through.
+function workedExamples(t){
+  const steps = q=>solutionLines(q.solution).filter(l=>l.text.trim()).length, all = t.questions.filter(q=>q.prompt && q.solution && !getQState(q.id).suspended);
+  const good = all.filter(q=>steps(q)>1), pool = (good.length ? good : all).sort((a, b)=>(a.marks||1)-(b.marks||1)), n = Math.min(4, pool.length);
+  return Array.from({ length:n }, (_, i)=>pool[n===1 ? 0 : Math.round(i*(pool.length-1)/(n-1))]);
+}
+function renderLearn(){
+  const topics = getAllTopics(), n = topics.filter(t=>lessonsFor(t.topic).length).length;
+  if(!topics.some(t=>t.questions.length)) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} topics to learn yet.</div>`;
+  const row = t=>{ const has = lessonsFor(t.topic).length;
+    return `${t.questions.length ? `<button type="button" class="learn-open" data-learn="${esc(t.topic)}">` : "<div>"}${stampHtml(topicSymbol(t.topic))}<span class="tile-text"><span class="topic-name">${esc(t.topic)}</span><span class="mastery">${t.questions.length ? `Worked examples${has ? `<span class="learn-tag">▶ Lesson</span>` : ""}` : "Coming soon"}</span></span>${t.questions.length ? "</button>" : "</div>"}`; };
+  return `${subjectHeadHtml()}<div class="learn-head"><h2>Learn a topic</h2><div class="sub" style="margin:0;">Pick any topic to go through worked examples one step at a time.${n ? ` Topics marked ▶ also have an animated lesson with a voiceover.` : ""}</div></div>${topicPickerHtml(topics, { row, isOn:()=>false })}`;
+}
+function renderLearnTopic(){
+  const l = state.learn || {}, t = getAllTopics().find(x=>x.topic===l.topic);
+  if(!t){ state.screen = "learn"; return renderLearn(); }
+  const list = workedExamples(t), q = list[l.ex], anim = lessonsFor(t.topic), road = l.level!==null, back = road ? { road:l.level } : { learn:t.topic };
+  const lines = q ? solutionLines(q.solution).filter(x=>x.text.trim()) : [];
+  return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="learnBack">‹ ${road ? `Level ${l.level+1}` : "All topics"}</button></div>
+    <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(t.topic)}</h2><p>${anim.length ? "Watch the lesson, go through the examples, or go straight to the questions." : "Go through the examples, or go straight to the questions."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
+    ${anim.map(a=>`<a class="lessons-link" href="${esc(lessonHref(a.id, back))}"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>${esc(a.title)}</strong><small>Animated lesson with a voiceover and subtitles${lessonDone(a.id) ? ". Finished ✓" : ""}</small></span></a>`).join("")}
+    ${q ? `<section class="card" id="example"><div class="q-card-head"><h2 style="margin:0;">Example ${l.ex+1} of ${list.length}</h2><span class="pill">${plural(q.marks||1, "mark")}</span></div>
+      <div class="qprompt">${fmtPrompt(q.prompt)}</div>${tableHtml(q, "display")}${figureHtml(q)}
+      <ol class="steps" aria-live="polite">${(q.hints||[]).map(h=>`<li class="hint" hidden><strong>Hint:</strong> ${esc(h)}</li>`).join("")}${lines.map(x=>`<li class="step" hidden>${esc(x.text.trim())}</li>`).join("")}</ol>
+      <div class="btn-row"><button class="btn-primary" id="stepBtn">Show the first step</button>${(q.hints||[]).length ? `<button class="btn-ghost" id="hintBtn">Give me a hint</button>` : ""}<button class="btn-ghost" id="stepAllBtn">Show it all</button>
+      <button class="btn-primary" id="exNextBtn" hidden>${l.ex+1<list.length ? "Next example" : "Start the questions"}</button>${l.ex ? `<button class="btn-ghost" id="exBackBtn">Previous example</button>` : ""}</div></section>` : `<div class="card">There are no worked examples for this topic yet.</div>`}${examinerTipsHtml([t.topic])}`;
+}
+// The page before a roadmap level: learn its topics first, or skip straight to the questions.
+function openRoadLevel(i){
+  const s = currentRoadmap()?.sessions[i]; if(!s) return;
+  if(!currentRoadmap().course && (s.kind!=="learn" || !roadLevelTopics(s).length)) return startRoadSession(i);
+  state.roadLevel = i; state.screen = "roadLevel"; render(); window.scrollTo(0,0);
+}
+function roadLevelTopics(s){ return getAllTopics().filter(t=>t.questions.length && s.topics.some(n=>t.topic===n || t.group===n)); }
+function renderRoadLevel(){
+  const i = state.roadLevel, r = currentRoadmap(), s = r && r.sessions[i]; if(!s){ state.screen = "roadmap"; return renderRoadmap(); }
+  const topics = roadLevelTopics(s);
+  if(s.kind!=="learn") return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="levelBack">‹ Roadmap</button></div>
+    <section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><p>Level ${i+1}</p><h2>${s.kind==="paper" ? esc(s.title || "Practice paper") : "Recap"}</h2><p>${s.kind==="paper" ? "Do it in one sitting, with your phone away. Mark it with the mark scheme, then tick this level on the roadmap." : esc(topics.map(t=>t.topic).join(" + "))}</p></div><div class="hero-actions"><button class="hero-main" id="levelGo">${s.kind==="paper" ? "Open the paper" : "Start the questions"}</button></div></section>
+    ${s.kind==="paper" ? `<section class="card"><h2>In the exam</h2><ul class="plain-list"><li>Show your working, even on a calculator paper. A wrong answer with a right method still gets marks.</li><li>Read the question again when you've finished it. Check you've answered what it asked, with units.</li><li>If you're stuck, write down the first thing you can work out, then move on and come back.</li><li>Never leave a blank. If you have time left, start with the ones you skipped.</li></ul></section>` : examinerTipsHtml(topics.map(t=>t.topic), 1)}`;
+  return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="levelBack">‹ Roadmap</button></div>
+    <section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><p>Level ${i+1}</p><h2>${esc(topics.map(t=>t.topic).join(" + "))}</h2><p>Learn it first, or skip to the questions if you already know it.</p></div><div class="hero-actions"><button class="hero-main" id="levelGo">Skip to questions</button></div></section>
+    <section class="card hue" style="--c:${subjectLook(currentSubject()).c}"><h2>Learn it first</h2><ul class="level-list">${topics.map(t=>{ const anim = lessonsFor(t.topic);
+      return `<li>${stampHtml(topicSymbol(t.topic))}<div class="tile-text"><span class="topic-name">${esc(t.topic)}</span><small>${anim.length ? anim.some(a=>!lessonDone(a.id)) ? "Animated lesson, then questions" : "Lesson finished ✓" : "Worked examples, one step at a time"}</small></div><div class="btn-row">${anim.map(a=>`<a class="btn-primary" href="${esc(lessonHref(a.id, { road:i }))}">▶ ${anim.length>1 ? esc(a.title) : "Watch lesson"}</a>`).join("")}<button class="${anim.length ? "btn-ghost" : "btn-primary"}" data-level-learn="${esc(t.topic)}">Worked examples</button></div></li>`; }).join("")}</ul></section>${examinerTipsHtml(topics.map(t=>t.topic), topics.length>1 ? 3 : 9)}`;
+}
+function attachLearn(){
+  const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; }, l = state.learn;
+  document.querySelectorAll("[data-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.learn); });
+  document.querySelectorAll("[data-level-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.levelLearn, state.roadLevel); });
+  on("levelBack", ()=>{ state.screen = "roadmap"; render(); window.scrollTo(0,0); });
+  on("levelGo", ()=>startRoadSession(state.roadLevel));
+  if(state.screen!=="learnTopic") return;
+  const questions = ()=>l.level!==null ? startRoadSession(l.level) : jumpInto(currentSubject(), l.topic);
+  on("learnBack", ()=>{ if(l.level!==null) return openRoadLevel(l.level); state.screen = "learn"; render(); window.scrollTo(0,0); });
+  on("learnSkip", questions);
+  const left = k=>[...document.querySelectorAll(`.steps .${k}[hidden]`)], show = li=>{ li.hidden = false; animateIn(li, [{ opacity:0, transform:"translateY(10px)" }, { opacity:1, transform:"none" }], 320); };
+  const tidy = ()=>{ const n = left("step").length, step = document.getElementById("stepBtn"), hint = document.getElementById("hintBtn"); step.textContent = "Show the next step"; step.hidden = document.getElementById("stepAllBtn").hidden = !n; if(hint) hint.hidden = !n || !left("hint").length; document.getElementById("exNextBtn").hidden = !!n; };
+  on("stepBtn", ()=>{ show(left("step")[0]); tidy(); if(!left("step").length) document.getElementById("exNextBtn").focus({ preventScroll:true }); });
+  on("hintBtn", ()=>{ show(left("hint")[0]); document.getElementById("hintBtn").textContent = "Another hint"; const n = left("hint").length; document.getElementById("hintBtn").hidden = !n; });
+  on("stepAllBtn", ()=>{ left("step").forEach(show); tidy(); document.getElementById("exNextBtn").focus({ preventScroll:true }); });
+  const go = d=>{ l.ex += d; render(); document.getElementById("example").scrollIntoView({ block:"start" }); };
+  on("exNextBtn", ()=>l.ex+1<workedExamples(getAllTopics().find(t=>t.topic===l.topic)).length ? go(1) : questions());
+  on("exBackBtn", ()=>go(-1));
+}
 function renderHome(){
   const name = greetingName();
   const recent = recentTopics(3), lastSid = recent.length ? recent[0].sid : null;
@@ -2577,7 +2742,7 @@ function renderHome(){
   state.homeLevel ??= lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
   const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level"].map(level=>{
     const books = [...new Set(SUBJECTS.filter(s=>s.group.startsWith(level)).map(s=>s.group))];
-    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2><div class="books">${books.map(g=>{
+    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml()+lessonsLinkHtml() : ""}<div class="books">${books.map(g=>{
       const look = groupLook(g), subs = SUBJECTS.filter(s=>s.group===g);
       return `<article class="book hue${/Science \(/.test(g) ? " book-sci" : ""}" style="--c:${look.c}"><header>${stampHtml(look.g)}<h3>${esc(g.replace(/^(GCSE|A-Level) /,"").replace(" (AQA)"," AQA"))}</h3></header><div class="book-options">${subs.map(option).join("")}</div></article>`;
     }).join("")}</div></section>`;
@@ -3060,7 +3225,7 @@ const TAB_ICONS = {
   shop:'<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
 };
 const TAB_FOR_SCREEN = { home:"home", select:"home", stats:"home", browse:"home", manage:"home", admin:"home", adminUser:"home",
-  decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home" };
+  decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home", roadmap:"home", learn:"home", learnTopic:"home", roadLevel:"home" };
 function goTab(tab){
   state.editForm = null; state.backTo = "home";
   if(tab==="home"){ state.screen = "home"; document.title = SITE_NAME; }
@@ -4111,7 +4276,7 @@ function attachPaperHandlers(){
     };
   }
   if(state.screen==="paperView"){
-    const ed = document.getElementById("paperEditBtn"); if(ed) ed.onclick = ()=>{ state.screen = paper.doc.assigned ? "inbox" : paper.doc.lesson ? "lessonSetup" : "paperSetup"; render(); window.scrollTo(0,0); };
+    const ed = document.getElementById("paperEditBtn"); if(ed) ed.onclick = ()=>{ if(paper.doc.road) return openSubjectTab("roadmap"); state.screen = paper.doc.assigned ? "inbox" : paper.doc.lesson ? "lessonSetup" : "paperSetup"; render(); window.scrollTo(0,0); };
     document.querySelectorAll("[data-paper-view]").forEach(b=>{ b.onclick = ()=>{ paper.view = b.dataset.paperView; render(); }; });
     const pr = document.getElementById("paperPrintBtn"); if(pr) pr.onclick = printPaper;
     const as = document.getElementById("paperAssignBtn"); if(as) as.onclick = ()=>setWork("lesson", `${subjectInfo(paper.doc.subject).name} lesson: ${paper.doc.lesson.topics.join(" and ")}`, lessonPayload(paper.doc), as);
@@ -4295,6 +4460,66 @@ function attachLessonHandlers(){
   };
 }
 
+// ======================= REVISION COURSES =======================
+// Ready-made roadmaps with real dates, from courses/<subject id>.json (made by courses/make.mjs), with the mistakes examiners report for each topic.
+// A course is saved as an ordinary roadmap that also has course:<its id>. Each session's "on" is the Monday of its week.
+const COURSE_SUBJECTS = ["gcse-maths-foundation"], courseBooks = {};
+function courseBook(sid = currentSubject()){
+  if(!COURSE_SUBJECTS.includes(sid)) return null;
+  if(!courseBooks[sid]){
+    courseBooks[sid] = { data:null };
+    fetch(`courses/${sid}.json?v=${QUESTIONS_VERSION}`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(j=>{ courseBooks[sid].data = j; if(currentSubject()===sid && ["roadmap","roadLevel","learnTopic"].includes(state.screen)) render(); })
+      .catch(()=>{ delete courseBooks[sid]; });
+  }
+  return courseBooks[sid].data;
+}
+function dayOf(iso){ return dayStart(new Date(iso+"T12:00").getTime()); }
+function mondayOf(ts){ const d = new Date(ts); d.setDate(d.getDate()-(d.getDay()+6)%7); return dayStart(d.getTime()); }
+function weeksBetween(a, b){ return Math.round((b-a)/(7*DAY_MS)); }
+function longDate(ts){ return new Date(ts).toLocaleDateString("en-GB", { weekday:"long", day:"numeric", month:"long" }); }
+function nextExam(book){ return book.exams.find(e=>dayOf(e.date)>=dayStart(Date.now())); }
+// Puts the sessions that are left into the weeks before the exam. If there isn't room, the ones worth fewest marks go first.
+function fitCourse(sessions, start, exam, perWeek){
+  const examWeek = mondayOf(exam), weeks = weeksBetween(start, examWeek), late = sessions.filter(s=>dayOf(s.on)>=examWeek && dayOf(s.on)>=start).map(s=>({ ...s, week:weeksBetween(start, dayOf(s.on)) }));
+  let front = sessions.filter(s=>dayOf(s.on)<examWeek); const room = Math.max(0, weeks*perWeek), dropped = [];
+  while(front.length>room){ const worst = Math.max(...front.map(s=>s.p)), i = front.findLastIndex(s=>s.p===worst); dropped.push(...front.splice(i, 1)); }
+  const each = front.length/Math.max(1, weeks);
+  return { sessions:[...front.map((s, i)=>({ ...s, week:Math.floor(i/each) })), ...late], dropped };
+}
+function leftOut(dropped, kept){ const have = new Set(kept.flatMap(s=>s.kind==="learn" ? s.topics : [])); return [...new Set(dropped.filter(s=>s.kind==="learn").flatMap(s=>s.topics))].filter(t=>!have.has(t)); }
+function startCourse(id){
+  const book = courseBook(), c = book.courses.find(x=>x.id===id), today = dayStart(Date.now()), exam = nextExam(book) && dayOf(book.exams[0].date), planned = dayOf(c.start);
+  let start = planned, plan = { sessions:c.sessions.map(s=>({ ...s, week:weeksBetween(planned, dayOf(s.on)) })), dropped:[] };
+  if(!exam || (c.cram && today>planned)) start = today;                       // a cram, or a course after the exams are over, just starts today
+  else if(!c.cram && mondayOf(today)>planned){ start = mondayOf(today); plan = fitCourse(c.sessions, start, exam, c.perWeek); }
+  saveRoadmap({ name:c.name, course:c.id, weeks:1+Math.max(...plan.sessions.map(s=>s.week)), perWeek:c.perWeek, minutes:c.minutes, target:c.target, cram:c.cram, topics:c.topics, left:plan.sessions.some(s=>s.kind==="learn" && !s.pass) ? leftOut(plan.dropped, plan.sessions) : [], start, sessions:plan.sessions.map(s=>({ ...s, done:false })) });
+}
+// Behind on a course: what's done stays, and the rest is fitted into the weeks before the exam.
+function catchUpCourse(){
+  const r = currentRoadmap(), book = courseBook(), now = weekNow(r), monday = weekStart(r, now).getTime(), todo = r.sessions.filter(s=>!s.done), done = r.sessions.filter(s=>s.done);
+  const plan = fitCourse(todo, monday, dayOf(book.exams[0].date), r.perWeek);
+  r.sessions = [...done.map(s=>({ ...s, week:Math.min(s.week, now) })).sort((a, b)=>a.week-b.week), ...plan.sessions.map(s=>({ ...s, week:s.week+now }))];
+  r.left = leftOut(plan.dropped, r.sessions); saveRoadmap(r);
+}
+function examNoteHtml(book){
+  const e = nextExam(book); if(!e) return ""; const n = Math.round((dayOf(e.date)-dayStart(Date.now()))/DAY_MS);
+  return `<div class="exam-note"><b>${n===0 ? "Today" : plural(n, "day")}</b><span>${n===0 ? "" : "until "}${e.name}, ${longDate(dayOf(e.date))} in the morning. ${e.calc ? "Calculator allowed" : "No calculator"}.</span></div>`;
+}
+function courseCardsHtml(){
+  if(!COURSE_SUBJECTS.includes(currentSubject())) return ""; const book = courseBook(); if(!book) return "";
+  const today = dayStart(Date.now()), over = !nextExam(book);
+  return `<h2 class="shelf-name">Revision courses</h2><p class="sub course-intro">Animated lessons, questions and full papers, with the mistakes examiners keep seeing. Each one follows the 2027 exam dates.</p>${examNoteHtml(book)}
+    <div class="road-presets">${book.courses.map((c, i)=>{ const s = dayOf(c.start), weeks = 1+Math.max(...c.sessions.filter(x=>x.on<book.exams[0].date).map(x=>weeksBetween(s, dayOf(x.on)))), mid = !c.cram && !over && mondayOf(today)>s, gone = !c.cram && !over && mondayOf(today)>=mondayOf(dayOf(book.exams[0].date));
+      const when = over || (c.cram && today>s) ? "Starts today" : gone ? "What's left between the papers" : mid ? "Already started. We'll fit it to the time you have left" : `Starts ${longDate(s)}`;
+      return `<button class="road-preset hue" style="--c:${AREA_COLOURS[i]}" data-dated-course="${c.id}"><span class="road-weeks"><b>${weeks}</b> week${weeks===1?"":"s"}</span><span class="road-preset-text"><strong>${esc(c.name)}</strong><span>${esc(c.text)}</span><small>${when}</small></span></button>`; }).join("")}</div>`;
+}
+// What examiners say goes wrong on these topics.
+function examinerTipsHtml(topics, each = 9){
+  const book = courseBook(), list = book ? topics.map(t=>[t, (book.tips[t]||[]).slice(0, each)]).filter(([, l])=>l.length) : []; if(!list.length) return "";
+  return `<section class="card tips-card"><h2>What examiners see</h2><p class="sub">Mistakes from real examiners' reports, and how to get those marks.</p>${list.map(([t, l])=>`${list.length>1 ? `<h3>${esc(t)}</h3>` : ""}<ul class="tips">${l.map(x=>`<li><p class="tip-slip">${esc(x.slip)}</p><p class="tip-fix">${esc(x.fix)}</p><small>${esc(x.from.join("; "))}</small></li>`).join("")}</ul>`).join("")}</section>`;
+}
+
 // ======================= ROADMAP PLANNER =======================
 // A roadmap spreads topics over weeks of sessions: first looks, second goes with harder questions, recaps and papers.
 // One roadmap per subject, saved with the rest of the student's progress: { subject: { t, start, sessions, ... } }.
@@ -4397,7 +4622,7 @@ function renderRoadmap(){
 }
 function roadStartHtml(){
   const weak = recommendTopics(road.target).filter(t=>t.kind==="weak").length;
-  return `<section class="road-own"><div><h2>Build your own roadmap</h2><p>Three quick questions: your time, your target grade and your topics. We'll suggest topics from your stats.</p></div><button class="btn-primary" id="roadStartBtn">Start the survey</button></section>
+  return courseCardsHtml()+`<section class="road-own"><div><h2>Build your own roadmap</h2><p>Three quick questions: your time, your target grade and your topics. We'll suggest topics from your stats.</p></div><button class="btn-primary" id="roadStartBtn">Start the survey</button></section>
     <h2 class="shelf-name">Ready-made roadmaps</h2>
     <div class="road-presets">${ROAD_PRESETS.map((p, i)=>{
       const off = p.weakOnly && !weak;
@@ -4519,8 +4744,9 @@ const ROAD_BUTTON = (()=>{ const runs = { edge:"", fill:"", shine:"", low:"" };
 const ROAD_STAR = `<svg class="road-star" viewBox="0 0 11 10" shape-rendering="crispEdges" aria-hidden="true"><path fill="#7a4300" d="M4 0h3v2h4v3h-1v1h-1v4h-3v-1h-1v1h-3v-4h-1v-1h-1v-3h4z"/><path fill="#ffd23f" d="M5 1h1v2h4v1h-1v1h-1v3h-1v-1h-3v1h-1v-3h-1v-1h-1v-1h4z"/></svg>`;
 function roadPlanHtml(r){
   const done = r.sessions.filter(s=>s.done).length, next = r.sessions.findIndex(s=>!s.done), now = weekNow(r), colours = areaColours();
-  const title = s=>s.kind==="paper" ? "Practice paper" : s.kind==="recap" ? "Recap" : s.topics.join(" + ");
-  const detail = s=>s.kind==="learn" ? ROAD_KIND.learn(s) : s.kind==="recap" ? s.topics.join(" + ") : `About ${r.minutes} marks on what you've covered so far`;
+  const course = !!r.course, book = course ? courseBook() : null, early = course && dayStart(Date.now())<r.start;
+  const title = s=>s.kind==="paper" ? s.title || "Practice paper" : s.kind==="recap" ? "Recap" : s.topics.join(" + ");
+  const detail = s=>s.kind==="learn" ? ROAD_KIND.learn(s) : s.kind==="recap" ? s.topics.join(" + ") : s.ready ? "Full practice paper, with a mark scheme" : `About ${r.minutes} marks on what you've covered so far`;
   const weeks = [...new Set(r.sessions.map(s=>s.week))], openWeek = next>=0 ? r.sessions[next].week : -1, late = next>=0 && openWeek<now;
   const across = i=>ROAD_BENDS[i%ROAD_BENDS.length], total = r.sessions.length;
   const row = (s, i)=>`<li class="road-stop hue${across(i)>50 ? " left" : ""}${s.done ? " done" : ""}${i===next ? " next" : ""}" style="--x:${across(i)};--c:${s.kind==="learn" ? colours[s.topics[0]] || "#2456c7" : s.kind==="recap" ? "#0f7285" : "#8a5a00"}">
@@ -4532,16 +4758,23 @@ function roadPlanHtml(r){
   return `<section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c}">
       <div class="hero-text"><p>${esc(r.name)}, aiming for grade ${esc(r.target)}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
         <div class="road-bar" role="img" aria-label="${done} of ${r.sessions.length} sessions done"><i style="width:${100*done/r.sessions.length}%"></i></div><p>${done} of ${plural(r.sessions.length, "session")} done</p></div>
-      <div class="hero-actions">${next<0 ? "" : `<button class="hero-main" data-road-go="${next}">Start, ${r.minutes} minutes</button>`}<button id="roadNewBtn">New roadmap</button></div></section>
-    ${late ? `<div class="road-note"><span>You're a little behind the dates. That's fine: carry on from the next session, or move the dates.</span><button class="btn-ghost" id="roadShiftBtn">Move dates to today</button></div>` : ""}
+      <div class="hero-actions">${next<0 ? "" : `<button class="hero-main" data-road-go="${next}">Start${r.sessions[next].ready ? "" : `, ${r.minutes} minutes`}</button>`}<button id="roadNewBtn">New roadmap</button></div></section>
+    ${book ? examNoteHtml(book) : ""}
+    ${early ? `<div class="road-note course-soon"><span>This course starts on ${longDate(r.start)}. You can do any session early.</span>${r.cram ? `<button class="btn-ghost" id="roadShiftBtn">Start today instead</button>` : ""}</div>` : ""}
+    ${late && course && !r.cram && book && dayOf(book.exams[0].date)>Date.now() ? `<div class="road-note"><span>You're a little behind the dates. Carry on from the next session, or fit what's left into the time before Paper 1.</span><button class="btn-ghost" id="courseCatchBtn">Fit it to the time left</button></div>` : late && (!course || r.cram) ? `<div class="road-note"><span>You're a little behind the dates. That's fine: carry on from the next session, or move the dates.</span><button class="btn-ghost" id="roadShiftBtn">Move dates to today</button></div>` : ""}
     ${r.left && r.left.length ? `<div class="road-note"><span>There wasn't time for ${plural(r.left.length, "topic")}: ${esc(r.left.join("; "))}.</span></div>` : ""}
     ${weeks.map(w=>{ const list = r.sessions.map((s, i)=>[s, i]).filter(([s])=>s.week===w), k = list.filter(([s])=>s.done).length, open = state.roadOpen?.[w] ?? (w===openWeek || w===now);
-      return `<details class="road-week" data-road-week="${w}" ${open?"open":""}><summary><h3>Week ${w+1}</h3><span>${weekDates(r, w)}</span>${w===now ? `<em>This week</em>` : ""}<b>${k===list.length ? "Done" : `${k} of ${list.length}`}</b></summary>${map(list)}</details>`; }).join("")}`;
+      return `<details class="road-week" data-road-week="${w}" ${open?"open":""}><summary><h3>Week ${w+1}</h3><span>${weekDates(r, w)}</span>${w===now && !early ? `<em>This week</em>` : ""}<b>${k===list.length ? "Done" : `${k} of ${list.length}`}</b></summary>${list[0][0].note ? `<p class="week-note">${esc(list[0][0].note)}</p>` : ""}${map(list)}</details>`; }).join("")}`;
 }
 function startRoadSession(i){
   const r = currentRoadmap(), s = r && r.sessions[i]; if(!s) return;
   // A roadmap made before the GCSE science topics were split names an area, which means every topic in it.
   const all = getAllTopics().filter(t=>t.questions.length), names = [...new Set(s.topics.flatMap(n=>all.filter(t=>t.topic===n || t.group===n).map(t=>t.topic)))];
+  if(s.ready){       // one of the ready-made papers, opened straight away
+    const sid = currentSubject(), p = readyPapers[sid]?.papers?.find(x=>x.key===s.ready);
+    if(!p){ if(readyPapers[sid] && readyPapers[sid].papers===undefined) delete readyPapers[sid]; loadReadyPapers(sid); state.roadTries = (state.roadTries||0)+1; if(state.roadTries<60 && state.screen==="roadLevel") setTimeout(()=>startRoadSession(i), 100); else { state.roadTries = 0; alert("Couldn't open the paper. Check your internet connection."); } return; }
+    state.roadTries = 0; paper.doc = { ...readyPaperDoc(sid, p), road:true }; paper.view = "paper"; state.screen = "paperView"; render(); window.scrollTo(0,0); return;
+  }
   if(s.kind==="paper"){ openSubjectTab("paperSetup"); if(names.length) paper.topics = names; paper.marks = Math.max(20, r.minutes); render(); window.scrollTo(0,0); return; }
   // Borrow the practice page's settings to build the queue, then put the student's own choices back.
   const keep = ["selected","includeEasy","includeMedium","includeHard","targetMarks"].map(k=>[k, state[k]]);
@@ -4579,11 +4812,12 @@ function attachRoadmap(){
   const finish = ()=>{ state.roadOpen = {}; render(); window.scrollTo(0,0);
     document.querySelectorAll(".road-week[open] .road-stop").forEach((el, i)=>animateIn(el, [{ opacity:0, transform:"translateY(14px)" }, { opacity:1, transform:"none" }], 340, undefined, { delay:i*60, fill:"backwards" })); };
   on("roadMakeBtn", ()=>{ saveRoadmap(planRoadmap(road)); openRoad(); finish(); });
-  each("data-road-preset", id=>{ usePreset(id); finish(); });
-  each("data-road-go", i=>startRoadSession(+i));
+  each("data-road-preset", id=>{ usePreset(id); finish(); }); each("data-dated-course", id=>{ startCourse(id); openRoad(); finish(); });
+  each("data-road-go", i=>openRoadLevel(+i));
   on("roadNewBtn", ()=>{ const r = currentRoadmap(); if(r.sessions.some(s=>s.done && !r.sessions.every(x=>x.done)) && !confirm("Start a new roadmap? This one and its ticks will be removed. Your answers and stats are kept.")) return;
     saveRoadmap({ sessions:[] }); openRoad(); render(); window.scrollTo(0,0); });
   on("roadShiftBtn", ()=>{ const r = currentRoadmap(), w = r.sessions.find(s=>!s.done).week; const d = new Date(dayStart(Date.now())); d.setDate(d.getDate()-7*w); r.start = d.getTime(); saveRoadmap(r); render(); });
+  on("courseCatchBtn", ()=>{ catchUpCourse(); render(); });
   document.querySelectorAll("[data-road-done]").forEach(b=>{ b.onchange = ()=>{ const r = currentRoadmap(), i = +b.dataset.roadDone, before = 100*r.sessions.filter(s=>s.done).length/r.sessions.length;
     r.sessions[i].done = b.checked; saveRoadmap(r);
     document.querySelectorAll("[data-road-week]").forEach(w=>{ (state.roadOpen ??= {})[w.dataset.roadWeek] = w.open; });
@@ -4615,7 +4849,7 @@ function supportLineHtml(){
 // ======================= LOADING SUBJECT FILES =======================
 function bankScreenBlocked(){
   const sid = currentSubject();
-  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap"].includes(state.screen) && !bankLoaded(sid)){
+  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap","learn","learnTopic","roadLevel"].includes(state.screen) && !bankLoaded(sid)){
     if(!bankErrors[sid]) loadSubject(sid).then(render, render);
     return bankLoadingHtml(sid);
   }
@@ -5580,13 +5814,16 @@ function render(){
   else if(state.screen === "paperView") html = renderPaperView();
   else if(state.screen === "lessonSetup") html = renderLessonSetup();
   else if(state.screen === "roadmap") html = renderRoadmap();
+  else if(state.screen === "learn") html = renderLearn();
+  else if(state.screen === "learnTopic") html = renderLearnTopic();
+  else if(state.screen === "roadLevel") html = renderRoadLevel();
   html += footerHtml();
   html += renderToast();
   clearTypesetMath(app);
   app.innerHTML = html;
   questionInk.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
-  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice"].includes(state.screen));
+  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnTopic","roadLevel"].includes(state.screen));
   document.body.classList.toggle("practising", state.screen==="practice");
   document.body.classList.toggle("has-sheet", !!app.querySelector(".work-side"));
   attachHandlers();
@@ -5601,6 +5838,7 @@ function render(){
   attachShareDeckHandlers();
   attachPaperHandlers();
   attachRoadmap();
+  attachLearn();
   attachAutoDecks(); attachDeckTags();
   attachHeatmap();
   attachYourSettings();
@@ -5682,8 +5920,9 @@ function categorySelectLabel(cat, names){
   return (all ? "Clear " : "Select all ") + (CATEGORY_SHORT[cat] || cat);
 }
 // Every page for a subject has the same header and tabs, so any of them is one tap away.
-const SUBJECT_TABS = [["select","Practise"],["paperSetup","Paper"],["lessonSetup","Lesson"],["roadmap","Roadmap"],["stats","Stats"],["manage","My questions"]];
+const SUBJECT_TABS = [["learn","Learn"],["select","Practise"],["roadmap","Roadmap"],["paperSetup","Paper"],["lessonSetup","Lesson plan"],["stats","Stats"],["manage","My questions"]];
 const SUBJECT_TAB_ICONS = {
+  learn:`<path d="M3 5.5c3-1.3 6-1 9 1 3-2 6-2.3 9-1V19c-3-1.3-6-1-9 1-3-2-6-2.3-9-1z"/><path d="M12 6.5V20"/>`,
   select:`<path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/>`,
   paperSetup:`<path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6"/>`,
   lessonSetup:`<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>`,
@@ -5699,7 +5938,7 @@ function subjectHeadHtml(){
       <h1>${esc(s.name)}</h1>
       <p>${topics.length} topics, ${total.toLocaleString("en-GB")} questions${done ? `, ${done.toLocaleString("en-GB")} answered` : ""}</p>
       <span class="cover-mark" aria-hidden="true">${esc(look.g)}</span>
-      <nav class="subj-tabs" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" ${state.screen===k?'class="on" aria-current="page"':""}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SUBJECT_TAB_ICONS[k]}</svg>${l}</button>`).join("")}</nav>
+      <nav class="subj-tabs" aria-label="Subject pages">${SUBJECT_TABS.map(([k,l])=>`<button type="button" data-subj-tab="${k}" ${({ learnTopic:state.learn?.level!=null ? "roadmap" : "learn", roadLevel:"roadmap" }[state.screen] || state.screen)===k?'class="on" aria-current="page"':""}><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SUBJECT_TAB_ICONS[k]}</svg>${l}</button>`).join("")}</nav>
     </header>`;
 }
 function openSubjectTab(tab){
@@ -6776,6 +7015,7 @@ document.title = SITE_NAME;
 initAccounts();
 loadSubject(currentSubject()).catch(()=>{});
 render();
+openLinkedTopic();
 </script>
 </body>
 </html>
