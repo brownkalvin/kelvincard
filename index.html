@@ -2667,7 +2667,8 @@ const LESSON_LIST = [
   { id:"gh-iteration", title:"Iteration", on:/^gcse-maths-higher/, topics:["Iteration"] },
   { id:"gh-proof", title:"Algebraic proof", on:/^gcse-maths-higher/, topics:["Algebraic proof"] },
   { id:"gh-bearings", title:"Bearings with trigonometry", on:/^gcse-maths-/, topics:["Bearings"] },
-  { id:"gh-venn", title:"Venn diagrams: harder problems", on:/^gcse-maths-/, topics:["Venn diagrams and set notation"] }
+  { id:"gh-venn", title:"Venn diagrams: harder problems", on:/^gcse-maths-/, topics:["Venn diagrams and set notation"] },
+  { id:"gh-conditional", title:"Conditional probability", on:/^gcse-maths-/, topics:["Conditional probability"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
