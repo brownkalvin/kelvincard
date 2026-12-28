@@ -2679,7 +2679,8 @@ const LESSON_LIST = [
   { id:"gh-solids", title:"Sectors, cones, spheres and frustums", on:/^gcse-maths-/, topics:["Area, volume and surface area", "Arcs and sectors", "Surface area and volume"] },
   { id:"al-sampling", title:"Sampling", on:/^alevel-maths/, topics:["Statistical sampling", "Sampling", "Sampling and data", "Data presentation and interpretation"] },
   { id:"al-spread", title:"Averages, spread and outliers", on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
-  { id:"al-charts", title:"Charts, correlation and regression", on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] }
+  { id:"al-charts", title:"Charts, correlation and regression", on:/^alevel-maths/, topics:["Data presentation and interpretation", "Data presentation", "Sampling and data"] },
+  { id:"al-units", title:"Quantities, units and models", on:/^alevel-maths-aqa/, topics:["Quantities and units in mechanics"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
