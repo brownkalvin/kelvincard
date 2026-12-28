@@ -1,0 +1,197 @@
+{
+ "Straight-line graphs": [
+  {
+   "slip": "You're asked for the equation of a line, but you write a point or a single number from the graph.",
+   "fix": "Your answer needs y, x and an equals sign. Start with y = mx + c, then swap c for where the line crosses the y-axis and m for the gradient. Even a correct c can earn a mark.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You find the right size for the gradient, but miss the minus sign on a line that goes downhill.",
+   "fix": "Look at the line from left to right. If it goes down, the gradient is negative. Work it out from the numbers on both axes, not by counting squares.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You make a mistake with a negative x-value, so one point is out of line and your graph has a bend in it.",
+   "fix": "Make a table, and work out each y carefully. The points for y = mx + c always lie in a straight line, so if one doesn't fit, check its sum before you draw.",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2024, Paper 3"
+   ]
+  },
+  {
+   "slip": "You're asked what a gradient means, and you only say that one thing goes up or down as the other goes up.",
+   "fix": "Say it as a rate, using the units on both axes, such as £12 for each day or 3 litres per minute.",
+   "from": [
+    "Edexcel, November 2024, Paper 1"
+   ]
+  }
+ ],
+ "Quadratic graphs": [
+  {
+   "slip": "You get the wrong y-value in the table when x is negative, often because the square comes out negative.",
+   "fix": "Put negative numbers in brackets, on paper and on your calculator. For example, (−5)² = 25, not −25.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You plot the points correctly, then join them with straight lines, or draw a flat or pointed bottom.",
+   "fix": "Draw one smooth curve through every point, without a ruler. If the two lowest points are level, the curve dips just below them.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You fill in the table by guessing a pattern that goes up or down by the same amount each time.",
+   "fix": "Put every x-value into the equation, because an x² graph isn't a straight line. Then check that your y-values go down and come back up, or the other way round.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "When you solve an equation with the graph, you write coordinates, or leave out one of the answers.",
+   "fix": "For = 0, read where the curve crosses the x-axis. For = 5, draw the line y = 5 and read where it meets the curve. Give only the x-values, and check whether there are two.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 3",
+    "AQA, June 2022, Paper 3"
+   ]
+  }
+ ],
+ "Ratio": [
+  {
+   "slip": "You write the numbers as a fraction, when the question asks for a ratio.",
+   "fix": "Use a colon, like 5 : 8, and keep the numbers in the same order as the words in the question.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You start to simplify a ratio, but stop too early.",
+   "fix": "After each step, look for another number that goes into both sides. For 30 : 75, dividing by 5 gives 6 : 15, but 3 goes into both, so it's 2 : 5.",
+   "from": [
+    "AQA, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You're told one person's share, or the difference between two shares, but you treat it as the total.",
+   "fix": "Work out which parts the amount belongs to before you divide. If a difference of £20 is 4 parts, one part is £5, however many parts there are altogether.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, November 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You try to join two ratios together by just writing them side by side, or by adding the numbers.",
+   "fix": "Make the shared letter the same number in both. If A : B = 3 : 2 and B : C = 5 : 4, B is 2 and then 5, and both go into 10. Multiply both sides of the first by 5, to get 15 : 10, and both sides of the second by 2, to get 10 : 8. Now B matches, so A : B : C = 15 : 10 : 8.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2024, Paper 1"
+   ]
+  }
+ ],
+ "Proportion": [
+  {
+   "slip": "In a best value question, you compare prices for different amounts, or mix up pounds and pence.",
+   "fix": "Find the cost of the same amount of each one, such as 1 item or 100 g, in the same units. Write down every figure, then say which is better value.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You divide the wrong way round, or work out how much you get for £1 and then pick the smaller number.",
+   "fix": "Label your answers. For the cost of one, smaller is better. For how much you get for £1, bigger is better.",
+   "from": [
+    "AQA, June 2025, Paper 2",
+    "Edexcel, June 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You divide straight away when there are more or fewer machines or workers, without thinking whether the time should go up or down.",
+   "fix": "Ask whether it should take more time or less. Multiply to find the time for just one, then divide by the new number. If 2 people take 9 hours, 1 person takes 18 hours, and 3 people take 6.",
+   "from": [
+    "Edexcel, November 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "In a recipe question, you add the same number to every ingredient.",
+   "fix": "Multiply every ingredient by the same number instead. To go from 10 people to 15, find the amounts for 5 and add them on, or multiply by 1.5.",
+   "from": [
+    "Edexcel, June 2024, Paper 3"
+   ]
+  }
+ ],
+ "Percentages and interest": [
+  {
+   "slip": "You use simple interest when the question says compound, so you add or take off the same amount every year.",
+   "fix": "Compound means each year's percentage is worked out on the new amount. For 3% a year for 4 years, multiply by 1.03⁴. If it's losing 3% a year, multiply by 0.97⁴.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, June 2023, Paper 3",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "On a calculator paper, you build up a percentage from 10%, 5% and 1%, and lose marks for a slip or for not showing how you did it.",
+   "fix": "Write a sum you can type in. For 37% of £640, write 640 × 0.37 = 236.80. Just writing \"37% of 640\" doesn't earn a method mark.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "For percentage profit or percentage change, you stop at the difference, or divide by the wrong number.",
+   "fix": "Divide the change by the amount you started with, then multiply by 100. If you buy for £50 and sell for £62, that's 12 ÷ 50 × 100 = 24% profit.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, November 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You're given the price after a change, and you find the percentage of that price to get back to the original.",
+   "fix": "The original price is 100%. After 15% off, you have 85% of it, so divide the sale price by 0.85. Check that the original is more than the sale price.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2023, Paper 1"
+   ]
+  }
+ ]
+}

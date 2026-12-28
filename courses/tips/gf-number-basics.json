@@ -1,0 +1,193 @@
+{
+ "Place value, ordering and negatives": [
+  {
+   "slip": "You order decimals as if the point wasn't there, so 0.05 ends up after 0.3 because 5 is more than 3.",
+   "fix": "Add zeros until every number has the same number of decimal places, then compare. 0.30 and 0.05 are 30 hundredths and 5 hundredths, so 0.05 is smaller.",
+   "from": [
+    "Edexcel, June 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You mix up column names, such as calling the second place after the point tenths, or tens.",
+   "fix": "Say the columns out loud from the point: tenths, hundredths, thousandths. In 5.29, the 9 is 9 hundredths, or 0.09.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, June 2024, Paper 3"
+   ]
+  },
+  {
+   "slip": "You're asked for only the smallest or lowest number, but you write out the whole list in order.",
+   "fix": "Order the list in your working if it helps, then write just the one number they want on the answer line.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "You lose track of minus signs, so you put −2 before −7, or work out −2 + 6 as 8.",
+   "fix": "Sketch a quick number line. −7 is further left, so it's smaller, and going up 6 from −2 takes you to 4.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  }
+ ],
+ "Order of operations": [
+  {
+   "slip": "You work straight along the line, so you add or take away before you multiply or divide.",
+   "fix": "Underline any × or ÷ and work those out first. 5 + 2 × 10 is 5 + 20 = 25, not 70.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "AQA, June 2022, Paper 1",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You turn a number machine into one long sum, and then multiply before you add.",
+   "fix": "Finish each box before you go to the next one. Write down the number that comes out of each step.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "When you explain someone's mistake, you only write \"BIDMAS\", or you add a wrong calculation of your own.",
+   "fix": "Say which step should have come first, such as \"multiply before you take away\". If you show the sum, keep the numbers in their original order.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "AQA, June 2022, Paper 2"
+   ]
+  },
+  {
+   "slip": "In a sum like 9 − 5 + 2, you add the 5 and 2 first.",
+   "fix": "Plus and minus are equal partners, so go left to right. 9 − 5 is 4, and 4 + 2 = 6.",
+   "from": [
+    "AQA, June 2018, Paper 1"
+   ]
+  }
+ ],
+ "Written calculations": [
+  {
+   "slip": "In long multiplication, you forget the zero when you multiply by the tens digit.",
+   "fix": "Write a 0 in the ones column before you start the second line. Then check with an estimate, because a missing zero makes your answer far too small.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "You get the right digits, but put the decimal point in the wrong place or leave it out.",
+   "fix": "Round the numbers and estimate first. For 5.2 × 3.1, the answer has to be near 5 × 3 = 15, so it's 16.12 and not 1.612.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 1",
+    "AQA, June 2025, Paper 1",
+    "AQA, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "When a division leaves a remainder, you write the remainder after the decimal point.",
+   "fix": "Put a point and a zero after the number you're dividing, carry the remainder over, and keep going. 33 ÷ 6 is 5 with 3 left over, but the answer is 5.5, not 5.3.",
+   "from": [
+    "Edexcel, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "When you take away decimals of different lengths, you just bring down the last digit.",
+   "fix": "Fill the gap with a zero so both numbers are the same length, then borrow. Write 7.2 − 4.56 as 7.20 − 4.56, which is 2.64.",
+   "from": [
+    "AQA, June 2019, Paper 1",
+    "AQA, June 2018, Paper 1"
+   ]
+  }
+ ],
+ "Money problems": [
+  {
+   "slip": "You write money in the wrong form, such as £3.5 or £3.50p.",
+   "fix": "Always give pounds with two decimal places, like £3.50. Use either £ or p, never both together.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2019, Paper 2",
+    "AQA, June 2019, Paper 3",
+    "AQA, November 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You mix pounds and pence in the same sum, or leave the answer in pounds when it asks for pence.",
+   "fix": "Change everything to the same unit before you start. At the end, read the question again to see which unit it wants.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2023, Paper 1",
+    "AQA, June 2018, Paper 1"
+   ]
+  },
+  {
+   "slip": "You miss out part of the story, such as the change, one of the items, or how many were bought.",
+   "fix": "Tick off each price and amount in the question as you use it. Showing each step also gets you marks if one sum goes wrong.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2022, Paper 2"
+   ]
+  },
+  {
+   "slip": "In a best buy question, you divide the wrong way round, or find how much you get for £1 and then choose the smaller number.",
+   "fix": "Divide the price by the amount to get the cost of one, and pick the lowest. If you find how much you get for £1 instead, the biggest number wins.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2025, Paper 2"
+   ]
+  }
+ ],
+ "Using a calculator": [
+  {
+   "slip": "You type a big fraction along one line, so only part of the top gets divided.",
+   "fix": "Use the fraction button, or put brackets round the whole top and the whole bottom.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, November 2019, Paper 2",
+    "AQA, June 2018, Paper 3"
+   ]
+  },
+  {
+   "slip": "You round or cut off a number part-way through, so your final answer is slightly wrong.",
+   "fix": "Keep the full number on your calculator, using the answer button, and only round at the very end.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "Edexcel, June 2023, Paper 3",
+    "AQA, June 2022, Paper 2"
+   ]
+  },
+  {
+   "slip": "You square root only the top of a fraction when the root sign covers all of it.",
+   "fix": "Press the root button first, then put the fraction inside it. Check that the screen looks just like the question.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You write down only a final answer, so one wrong button loses every mark.",
+   "fix": "Work out the top and the bottom separately and write both down. A correct top or bottom can still get you a mark.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  }
+ ]
+}

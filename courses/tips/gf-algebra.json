@@ -1,0 +1,301 @@
+{
+ "Expressions and simplifying": [
+  {
+   "slip": "You get the right answer, such as 4x + 3y, then squash it into one term like 7xy.",
+   "fix": "Stop when the letters are different. 4x + 3y is already finished, and carrying on can cost you the mark.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2024, Paper 3",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You lose track of a minus sign when you collect like terms.",
+   "fix": "The sign in front of a term belongs to it, so move them together. Circle each term with its sign before you start.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2025, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You leave a times sign in your answer, or add the numbers when you should multiply them.",
+   "fix": "For 2a × 9b, multiply the numbers and write the letters next to each other: 18ab, with no × left in it.",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2024, Paper 3"
+   ]
+  },
+  {
+   "slip": "You write a formula, such as T = 3x + 4y, when the question asks for an expression.",
+   "fix": "An expression has no equals sign, so just write 3x + 4y. Use the letters you're given, and don't pick numbers for them.",
+   "from": [
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2024, Paper 3"
+   ]
+  }
+ ],
+ "Formulae and substitution": [
+  {
+   "slip": "You put the number next to the one in the formula, so 6p with p = 3 turns into 63.",
+   "fix": "6p means 6 × p. Write the times sign in when you substitute: 6 × 3 = 18.",
+   "from": [
+    "AQA, June 2023, Paper 1",
+    "AQA, June 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You go wrong with the signs when you substitute a negative number.",
+   "fix": "Put brackets round it, as in 5 × (−2), and multiply before you add or subtract. For something like −10 − 3 you go further down, to −13.",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2025, Paper 1",
+    "AQA, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "You're asked to change the subject, and you just swap the two letters over.",
+   "fix": "Do the opposite steps, one at a time, to the whole of both sides. Finish with the full answer, starting with the new letter and an equals sign.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You're given the result of a formula, but you put it in place of the wrong letter.",
+   "fix": "Check what each letter stands for first. Write the formula out with the number in the right place, then work backwards.",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "AQA, June 2018, Paper 2"
+   ]
+  }
+ ],
+ "Number machines": [
+  {
+   "slip": "You put the output in at the start of the machine, as if it was the input.",
+   "fix": "If you're told what comes out, start at the output end. Go backwards and do the opposite of each step.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You write the whole machine as one sum, so the times gets done before the add.",
+   "fix": "Go one box at a time, from left to right. Write down the number after each box before you start the next one.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "Going backwards, you only change one of the steps to its opposite.",
+   "fix": "Every step has to be undone, starting with the last box. + becomes −, and × becomes ÷.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You slip up when a negative number goes in or comes out.",
+   "fix": "Sketch a quick number line for sums like −5 + 7. Then send your input forwards through the machine to check it.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  }
+ ],
+ "Sequences": [
+  {
+   "slip": "You write n + 4 as the nth term of a sequence that goes up by 4.",
+   "fix": "Going up by 4 means the rule starts with 4n. Then see what you add or take away to get the first term.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2019, Paper 2",
+    "AQA, June 2023, Paper 2",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You get the first part, such as 4n, but the number after it is missing or wrong.",
+   "fix": "Put n = 1 into your rule. If you don't get the first term, change the number at the end until you do, then test n = 2.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You give the next term when the question wants the nth term, or the rule when it wants the next number.",
+   "fix": "Underline what it asks for. The nth term is a rule with n in it, and the next term is just a number.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2019, Paper 2",
+    "AQA, June 2023, Paper 2",
+    "AQA, June 2025, Paper 1",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You list lots of terms to find one far along, and end up one too many or one too few.",
+   "fix": "Find the nth term and put the position number in place of n. It's quicker, and there's nothing to miscount.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "AQA, November 2019, Paper 2",
+    "AQA, November 2025, Paper 2"
+   ]
+  }
+ ],
+ "Simultaneous equations": [
+  {
+   "slip": "You try to solve them by guessing pairs of numbers.",
+   "fix": "Guessing rarely works, and wrong guesses get no marks. Make the x's or the y's match, then add or subtract to get rid of them.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "AQA, November 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You add or subtract the equations before either letter matches.",
+   "fix": "Look at the numbers in front of x and y first. If neither pair matches, multiply one or both equations until one does.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2025, Paper 3"
+   ]
+  },
+  {
+   "slip": "You're given the graph, but you try algebra, or don't see that the answer is where the lines cross.",
+   "fix": "Read off the point where the two lines cross. Its x and y values are your two answers, so write down both.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "When you multiply an equation, you miss a part out or lose a minus sign.",
+   "fix": "Multiply every term, including the number after the equals sign. Put your answers back into both equations at the end to check.",
+   "from": [
+    "Edexcel, November 2023, Paper 2"
+   ]
+  }
+ ],
+ "Linear equations and inequalities": [
+  {
+   "slip": "You multiply only the first thing in the bracket, so 2(5x + 3) turns into 10x + 3.",
+   "fix": "The number outside multiplies everything inside, so it's 10x + 6. Do this before you move anything to the other side.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2025, Paper 1",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You write down the right step, but only do it to one side.",
+   "fix": "Do the same thing to both sides, then write the whole new equation on the next line. Showing + 7 underneath isn't enough by itself.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2025, Paper 2",
+    "AQA, June 2019, Paper 2",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You use the wrong opposite, such as taking away a number that you needed to add.",
+   "fix": "Look at the sign in front. For 6x − 9 = 15, undo − 9 by adding 9 to both sides. Then check your answer in the first line.",
+   "from": [
+    "Edexcel, June 2023, Paper 3",
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "On a number line, you mix up the open and filled-in circles, or draw arrows where the line should stop.",
+   "fix": "Use an open circle for < and >, and a filled-in one for ≤ and ≥. If there are two ends, join the circles with one line.",
+   "from": [
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2025, Paper 2"
+   ]
+  }
+ ],
+ "Expanding and factorising": [
+  {
+   "slip": "You're asked to factorise, but you join the terms into one, so 8x + 12 turns into 20x.",
+   "fix": "Factorise means put brackets in. Find the biggest thing that goes into every term and write it outside: 4(2x + 3).",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2025, Paper 1",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You see x² and use two brackets, when the terms just share a common factor.",
+   "fix": "Look for something that goes into every term first. 10x² + 15x has 5x in both, so it's 5x(2x + 3).",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You take out a factor, but the brackets don't multiply back to what you started with, or there's more to take out.",
+   "fix": "Multiply your brackets back out to check. If it says \"fully\", make sure nothing else goes into every term inside.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2025, Paper 1",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You make sign mistakes when you expand brackets that have a minus in them.",
+   "fix": "Write out every term with its sign before you collect them up. A minus times a minus gives a plus.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, November 2025, Paper 2",
+    "AQA, June 2023, Paper 1"
+   ]
+  }
+ ],
+ "Quadratic equations": [
+  {
+   "slip": "You try to solve a quadratic with the steps for a normal equation, by getting x on its own.",
+   "fix": "If there's an x² term and an x term, make one side 0 and factorise. x² + 7x + 10 = 0 becomes (x + 2)(x + 5) = 0.",
+   "from": [
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You stop at the brackets, or give only one answer.",
+   "fix": "Make each bracket equal 0 and solve it. (x + 2)(x + 5) = 0 gives x = −2 or x = −5, so write both.",
+   "from": [
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You factorise only the first two terms, and leave the number on the end.",
+   "fix": "Use two brackets. For x² − 9x + 14, find two numbers that multiply to 14 and add to −9: they're −2 and −7.",
+   "from": [
+    "Edexcel, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "When you're asked for the roots from a graph, you give the y-intercept, or write coordinates.",
+   "fix": "The roots are the x values where the curve crosses the x-axis. Read them off the graph and write just those numbers.",
+   "from": [
+    "Edexcel, June 2023, Paper 3"
+   ]
+  }
+ ]
+}

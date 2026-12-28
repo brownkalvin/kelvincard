@@ -1,0 +1,27 @@
+// Shorthand for writing lessons, so most of them are just the words and the working.
+//   scene("Title", step, step, ...)          step: ["What the voice says.", "line of maths", extra]
+// The maths is written on the next free line. Start it with "#" for the problem, "!" for an answer, "~" for a side note, and " | " to put two on one line.
+// extra can be a question from pick() or type(), a drawing function (s)=>{}, or an object { say, ask, draw, at }.
+// scene({ title, fig:true }, ...) keeps the left half free for a drawing.
+const pick = (q, right, ...wrong)=>{ const o = []; for(let i = 0; i<wrong.length; i += 2) o.push([wrong[i], wrong[i+1]]); o.splice(q.length%(o.length+1), 0, [right, true]); return { q, options:o }; };
+const type = (q, answer, hint, o = {})=>({ q, answer, hint, ...o });
+function scene(head, ...rows){
+  const h = typeof head==="string" ? { title:head } : head, norm = rows.map(r=>typeof r==="string" ? [r] : r), x = h.fig ? 465 : 320, fit = h.fig ? 326 : 600;
+  // Each line gets the room it needs, in letter-heights above and below its baseline, and the letters shrink if a scene is full.
+  const room = t=>{ const col = Math.max(0, ...[...t.matchAll(/@c((?:\{[^{}]*\})+)/g)].map(m=>m[1].split("}{").length)); let up = .78, down = .24; if(/[\^²]/.test(t)) up = .95; if(/@i|[∫∬∭∮]/.test(t)){ up = 1.2; down = .75; } if(/@f/.test(t)){ up = Math.max(up, 1.42); down = Math.max(down, .85); } if(/@f\{[^}]*@f/.test(t)) up = 1.8; if(col){ up = Math.max(up, col*.53+.42); down = Math.max(down, col*.53-.12); } return [up, down]; };
+  const all = norm.filter(r=>r[1]).map(r=>room(r[1])), top = h.top ? h.top-34 : 22, need = all.reduce((n, [u, d])=>n+u+d, 0)+.42*Math.max(0, all.length-1), size = Math.min(h.size||36, (384-top)/need);
+  const spare = Math.min(size*.55, (384-top-need*size)/Math.max(1, all.length)), base = []; let at = top; all.forEach(([u, d])=>{ base.push(at+u*size); at += (u+d+.42)*size+Math.max(0, spare); }); let n = 0;
+  return { title:h.title, steps:norm.map(([sub, maths, extra], i)=>{
+    const e = typeof extra==="function" ? { draw:extra } : extra && (extra.options || extra.answer!==undefined || extra.sliders) ? { ask:extra } : extra || {}, y = base[n], k = n; if(maths) n++;
+    return { sub, say:e.say, ask:e.ask, do(s){ if(e.draw) e.draw(s); if(!maths) return;
+      const m = maths.match(/^[#!~]/), t = m ? maths.slice(1) : maths, c = { "#":"a", "!":"c", "~":"b" }[m && m[0]], o = { size:m && m[0]==="~" ? size*.82 : size, bold:!!m && m[0]!=="~", c };
+      s.at(e.at ?? (i ? .3 : .15), ()=>{ const two = t.split(" | "); two.forEach((p, j)=>s.math("w"+k+(j||""), p, two.length>1 ? x+(j ? 1 : -1)*(h.fig ? 90 : 150) : x, y, { ...o, fit:two.length>1 ? fit/2-10 : fit })); }); } }; }) };
+}
+// Graph paper for a drawing: axes, and curves from a function. box is [left, top, width, height] on the stage.
+function graph(s, id, [l, t, w, h], [x0, x1], [y0, y1], o = {}){
+  const X = x=>l+(x-x0)/(x1-x0)*w, Y = y=>t+(y1-y)/(y1-y0)*h, put = (k, d, c)=>s.path(id+k, d, c);
+  put("x", `M${l} ${Y(0)}H${l+w}`, { width:2.2, stroke:"sub", ms:300 }); put("y", `M${X(0)} ${t}V${t+h}`, { width:2.2, stroke:"sub", ms:300 });
+  const track = (f, a, b)=>{ let d = "", on = false; for(let i = 0; i<=120; i++){ const x = a+(b-a)*i/120, y = f(x); if(!Number.isFinite(y) || y<y0-.02*(y1-y0) || y>y1+.02*(y1-y0)){ on = false; continue; } d += `${on ? "L" : "M"}${X(x).toFixed(1)} ${Y(y).toFixed(1)}`; on = true; } return d; };
+  return { X, Y, curve(k, f, c = {}){ put(k, track(f, c.from??x0, c.to??x1), { stroke:"a", width:3.6, ms:1100, ...c }); }, area(k, f, a, b, c = {}){ s.add(id+k, "path", { d:`M${X(a)} ${Y(0)}${track(f, a, b).replace("M", "L")}L${X(b)} ${Y(0)}Z` }, { fill:"b", fade:.35, ...c }); },
+    dot(k, x, y, label, c = {}){ s.dot(id+k, X(x), Y(y), 6.5, { fill:c.c||"c" }); if(label) s.math(id+k+"t", label, X(x)+(c.dx??14), Y(y)+(c.dy??-12), { size:c.size||24, c:c.c||"c", align:c.align||"left" }); } };
+}

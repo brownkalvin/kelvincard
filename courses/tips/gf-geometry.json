@@ -1,0 +1,233 @@
+{
+ "Angles and polygons": [
+  {
+   "slip": "You find the right angle but leave out the reason, or write something vague like \"parallel lines are the same\".",
+   "fix": "Write a reason beside every step, in full words, such as \"alternate angles are equal\". Short forms like \"quad\" don't get the mark.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You make two angles add up to 180° because they're on the same line, even though they're at different points.",
+   "fix": "Only use angles on a straight line when the angles meet at one point. Mark that point on the diagram before you subtract.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You write a calculation or an angle without saying which angle it is.",
+   "fix": "Write each angle on the diagram as soon as you find it, or name it with three letters, such as angle ABC. Then the examiner can give you marks for method.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You use the wrong total for a polygon, such as 360° for the inside of a pentagon or 180° for the exterior angles, or you get stuck after finding an exterior angle.",
+   "fix": "Interior angles add up to (sides − 2) × 180°. Exterior angles always add up to 360°, so in a regular polygon, 360 ÷ exterior angle gives the number of sides.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "AQA, June 2023, Paper 2"
+   ]
+  }
+ ],
+ "Trigonometry": [
+  {
+   "slip": "You use Pythagoras' theorem when the question has an angle in it, or asks for one.",
+   "fix": "Pythagoras only links the three sides. If the question gives or asks for another angle, label the sides O, A and H and use sin, cos or tan.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2022, Paper 3",
+    "AQA, June 2019, Paper 3"
+   ]
+  },
+  {
+   "slip": "You pick the wrong one of sin, cos and tan, or guess a calculation with the numbers you can see.",
+   "fix": "Label O, A and H first. Cross out the side that isn't in the question, and the two letters left tell you which one to use.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You turn the fraction upside down, for example adjacent ÷ opposite for tan.",
+   "fix": "Write out the rule before you put numbers in: tan is opposite over adjacent. Then check that your angle looks right on the diagram.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "AQA, June 2022, Paper 3"
+   ]
+  },
+  {
+   "slip": "You swap the angle and a side, so the length ends up after sin or tan.",
+   "fix": "The angle always comes straight after sin, cos or tan. The lengths go in the fraction, so write tan 40° = x/6, not tan 6.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "AQA, June 2023, Paper 3",
+    "AQA, June 2019, Paper 3"
+   ]
+  }
+ ],
+ "Transformations": [
+  {
+   "slip": "You use everyday words like turned, flipped or moved, or you describe two transformations when the question says single.",
+   "fix": "Give one transformation, with its proper name: rotation, reflection, translation or enlargement. Adding a second one can lose you every mark.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You reflect in the wrong line, or give the wrong equation for the mirror line.",
+   "fix": "Draw the mirror line in before you start. A line like x = 1 goes straight up and down, and y = 1 goes straight across. Each corner and its image should be the same distance from it.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, June 2018, Paper 1"
+   ]
+  },
+  {
+   "slip": "You rotate by the right angle, but about the wrong point.",
+   "fix": "Mark the centre first. Trace the shape, hold your pencil on that centre while you turn the paper, then check every corner.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "AQA, November 2025, Paper 2",
+    "AQA, June 2018, Paper 1"
+   ]
+  },
+  {
+   "slip": "You name the transformation but leave out a detail, most often the centre.",
+   "fix": "Rotation needs an angle, direction and centre. Enlargement needs a scale factor and centre. Reflection needs the equation of the line, and translation needs a vector.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2023, Paper 2"
+   ]
+  }
+ ],
+ "Bearings and scale drawings": [
+  {
+   "slip": "You guess at a calculation, such as taking the bearing away from 360°, without drawing a diagram.",
+   "fix": "Draw a diagram with a north line at both points. The bearing back is always 180° more or 180° less than the one you're given.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, November 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You read the wrong scale on the protractor, or don't bring one at all.",
+   "fix": "Put 0 on the north line and count up clockwise from there. Check it makes sense: less than a right angle must be under 090°.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You mix up units with a map scale, such as treating metres as if they were centimetres.",
+   "fix": "A scale like 1 : 30,000 needs the same unit on both sides. Turn the real length into centimetres before you divide: 1 km is 100,000 cm.",
+   "from": [
+    "Edexcel, June 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You measure the drawing and stop there, or don't write your measurement down.",
+   "fix": "Write the length you measured, then show it multiplied by the scale. You can get a mark for using the scale even if your measuring is a little out.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 3",
+    "AQA, June 2018, Paper 2"
+   ]
+  }
+ ],
+ "Vectors": [
+  {
+   "slip": "You treat a column vector like a fraction, with a line in the middle, or by cancelling it down.",
+   "fix": "Write just two numbers in brackets, one above the other. Work with the tops and bottoms separately, and leave the answer as two numbers.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2023, Paper 2",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You put the numbers the wrong way round, or lose a minus sign.",
+   "fix": "Across goes on top, and up or down goes below. Left and down are negative, so check both signs against the diagram.",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "AQA, June 2022, Paper 1"
+   ]
+  },
+  {
+   "slip": "You multiply only one of the numbers, or add the vectors before you multiply.",
+   "fix": "Do the multiplying first, and multiply both numbers in that vector. Then add the other vector.",
+   "from": [
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You count from a corner of one shape to a different corner of the other.",
+   "fix": "Mark the same corner on both shapes, then count the squares between those two marks.",
+   "from": [
+    "AQA, June 2022, Paper 1"
+   ]
+  }
+ ],
+ "Pythagoras' theorem": [
+  {
+   "slip": "You don't spot that the question needs Pythagoras, especially when it's inside an area or perimeter problem.",
+   "fix": "If you need a third side of a right-angled triangle and you know two, use Pythagoras. Look for triangles hidden in other shapes, or made by a height or a diagonal.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 3",
+    "AQA, June 2022, Paper 2",
+    "AQA, June 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You add the squares when you should subtract, or subtract when you should add.",
+   "fix": "Find the hypotenuse first, opposite the right angle. If that's the side you want, add the squares. If you already know it, subtract.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "AQA, June 2022, Paper 2",
+    "AQA, June 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You add or subtract the lengths without squaring them.",
+   "fix": "Copy a² + b² = c² from the formulae sheet and put your numbers in. Square each one, add or subtract, then take the square root.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "AQA, June 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You use a sloping side as the height when you work out a triangle's area.",
+   "fix": "The height has to be at right angles to the base. Use Pythagoras to find it, then do half × base × height.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "AQA, June 2019, Paper 2"
+   ]
+  }
+ ]
+}

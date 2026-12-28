@@ -1,0 +1,3743 @@
+{
+ "exams": [
+  {
+   "name": "Paper 1",
+   "date": "2027-05-14",
+   "calc": false
+  },
+  {
+   "name": "Paper 2",
+   "date": "2027-05-27",
+   "calc": true
+  },
+  {
+   "name": "Paper 3",
+   "date": "2027-06-14",
+   "calc": true
+  }
+ ],
+ "courses": [
+  {
+   "id": "jan",
+   "name": "January mocks to May",
+   "start": "2027-01-18",
+   "perWeek": 3,
+   "minutes": 45,
+   "text": "Seventeen weeks from your January mock to Paper 1, covering every Foundation topic once and the big ones twice.",
+   "target": "4",
+   "topics": [
+    "Place value, ordering and negatives",
+    "Written calculations",
+    "Order of operations",
+    "Factors, multiples and primes",
+    "Fractions, decimals and percentages",
+    "Money problems",
+    "Using a calculator",
+    "Percentages and interest",
+    "Ratio",
+    "Expressions and simplifying",
+    "Linear equations and inequalities",
+    "Area and perimeter",
+    "Units and conversions",
+    "Angles and polygons",
+    "Basic probability",
+    "Averages and range",
+    "Charts and diagrams",
+    "Two-way tables",
+    "Proportion",
+    "Rounding and estimation",
+    "Error intervals",
+    "Formulae and substitution",
+    "Number machines",
+    "Sequences",
+    "Expanding and factorising",
+    "Straight-line graphs",
+    "Compound measures",
+    "Volume and surface area",
+    "Pythagoras' theorem",
+    "Transformations",
+    "Bearings and scale drawings",
+    "Frequency trees and relative frequency",
+    "Tree diagrams",
+    "Powers, roots and standard form",
+    "Scatter graphs",
+    "Sampling",
+    "Similarity and congruence",
+    "Constructions and loci",
+    "Venn diagrams",
+    "Quadratic graphs",
+    "Trigonometry",
+    "Vectors",
+    "Simultaneous equations",
+    "Quadratic equations"
+   ],
+   "sessions": [
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Place value, ordering and negatives",
+      "Written calculations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-01-18"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Order of operations",
+      "Factors, multiples and primes"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-01-18"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Place value, ordering and negatives",
+      "Written calculations",
+      "Order of operations",
+      "Factors, multiples and primes"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-01-18"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Fractions, decimals and percentages"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-01-25"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Money problems",
+      "Using a calculator"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-01-25"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-3",
+     "title": "Grade 3 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-01-25"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Percentages and interest"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Ratio"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-01"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Fractions, decimals and percentages",
+      "Money problems",
+      "Using a calculator",
+      "Percentages and interest",
+      "Ratio"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-02-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Expressions and simplifying"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-08"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Expressions and simplifying",
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-02-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Area and perimeter",
+      "Units and conversions"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Angles and polygons"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-15"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Area and perimeter",
+      "Units and conversions",
+      "Angles and polygons"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-02-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Basic probability",
+      "Averages and range"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Charts and diagrams",
+      "Two-way tables"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Basic probability",
+      "Averages and range",
+      "Charts and diagrams",
+      "Two-way tables"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Proportion"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Rounding and estimation",
+      "Error intervals"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-4",
+     "title": "Grade 4 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Formulae and substitution",
+      "Number machines"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Sequences",
+      "Expanding and factorising"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Error intervals",
+      "Formulae and substitution",
+      "Number machines",
+      "Sequences",
+      "Expanding and factorising"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Straight-line graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Compound measures"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Straight-line graphs",
+      "Compound measures"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Volume and surface area"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Pythagoras' theorem"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Volume and surface area",
+      "Pythagoras' theorem"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Transformations",
+      "Bearings and scale drawings"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Frequency trees and relative frequency",
+      "Tree diagrams"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-2",
+     "title": "Paper 2 (Calculator)",
+     "topics": [],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Powers, roots and standard form"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Scatter graphs",
+      "Sampling"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Frequency trees and relative frequency",
+      "Tree diagrams",
+      "Powers, roots and standard form",
+      "Scatter graphs",
+      "Sampling"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Similarity and congruence",
+      "Constructions and loci"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 3,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Venn diagrams",
+      "Quadratic graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Similarity and congruence",
+      "Constructions and loci",
+      "Venn diagrams",
+      "Quadratic graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Trigonometry",
+      "Vectors"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Simultaneous equations",
+      "Quadratic equations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 3,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-5",
+     "title": "Grade 5 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Fractions, decimals and percentages",
+      "Percentages and interest"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Ratio",
+      "Proportion"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-3",
+     "title": "Paper 3 (Calculator)",
+     "topics": [],
+     "p": 2,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Linear equations and inequalities",
+      "Expressions and simplifying"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Area and perimeter",
+      "Angles and polygons"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-1",
+     "title": "Paper 1 (Non-calculator)",
+     "topics": [],
+     "p": 1,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Written calculations",
+      "Fractions, decimals and percentages",
+      "Order of operations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-10",
+     "note": "Paper 1 is on Friday. Keep it light: no calculator, short sessions, early nights."
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Factors, multiples and primes",
+      "Rounding and estimation",
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-10"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Using a calculator",
+      "Percentages and interest",
+      "Money problems"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-17",
+     "note": "Paper 1 is done. The next two papers both allow a calculator."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Pythagoras' theorem",
+      "Trigonometry"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-17"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Ratio",
+      "Compound measures",
+      "Volume and surface area"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-24",
+     "note": "Paper 2 is on Thursday. One short recap is plenty."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Averages and range",
+      "Charts and diagrams"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-31",
+     "note": "Look back at what hasn't come up on Papers 1 and 2 yet. It's more likely on Paper 3."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Angles and polygons",
+      "Transformations"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-31"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Proportion",
+      "Units and conversions",
+      "Scatter graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-06-07",
+     "note": "Paper 3 is next Monday. Then you're finished."
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Area and perimeter",
+      "Basic probability",
+      "Straight-line graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-06-07"
+    }
+   ]
+  },
+  {
+   "id": "feb",
+   "name": "February mocks to May",
+   "start": "2027-02-22",
+   "perWeek": 4,
+   "minutes": 45,
+   "text": "Twelve weeks from February half-term to Paper 1. Every Foundation topic, with four sessions a week.",
+   "target": "4",
+   "topics": [
+    "Place value, ordering and negatives",
+    "Written calculations",
+    "Fractions, decimals and percentages",
+    "Order of operations",
+    "Factors, multiples and primes",
+    "Percentages and interest",
+    "Money problems",
+    "Using a calculator",
+    "Ratio",
+    "Expressions and simplifying",
+    "Linear equations and inequalities",
+    "Proportion",
+    "Area and perimeter",
+    "Units and conversions",
+    "Angles and polygons",
+    "Basic probability",
+    "Averages and range",
+    "Charts and diagrams",
+    "Two-way tables",
+    "Rounding and estimation",
+    "Error intervals",
+    "Formulae and substitution",
+    "Number machines",
+    "Sequences",
+    "Expanding and factorising",
+    "Straight-line graphs",
+    "Compound measures",
+    "Volume and surface area",
+    "Pythagoras' theorem",
+    "Powers, roots and standard form",
+    "Transformations",
+    "Bearings and scale drawings",
+    "Frequency trees and relative frequency",
+    "Tree diagrams",
+    "Scatter graphs",
+    "Sampling",
+    "Similarity and congruence",
+    "Constructions and loci",
+    "Venn diagrams",
+    "Quadratic graphs",
+    "Trigonometry",
+    "Vectors",
+    "Simultaneous equations",
+    "Quadratic equations"
+   ],
+   "sessions": [
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Place value, ordering and negatives",
+      "Written calculations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Fractions, decimals and percentages"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Order of operations",
+      "Factors, multiples and primes"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Place value, ordering and negatives",
+      "Written calculations",
+      "Fractions, decimals and percentages",
+      "Order of operations",
+      "Factors, multiples and primes"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-02-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Percentages and interest"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Money problems",
+      "Using a calculator"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Ratio"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-3",
+     "title": "Grade 3 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-03-01"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Expressions and simplifying"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Proportion"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Using a calculator",
+      "Ratio",
+      "Expressions and simplifying",
+      "Linear equations and inequalities",
+      "Proportion"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-08"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Area and perimeter",
+      "Units and conversions"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Angles and polygons"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Basic probability",
+      "Averages and range"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Area and perimeter",
+      "Units and conversions",
+      "Angles and polygons",
+      "Basic probability",
+      "Averages and range"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-15"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Charts and diagrams",
+      "Two-way tables"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Rounding and estimation",
+      "Error intervals"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Formulae and substitution",
+      "Number machines"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-4",
+     "title": "Grade 4 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-03-22"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Sequences",
+      "Expanding and factorising"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Straight-line graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Compound measures"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Number machines",
+      "Sequences",
+      "Expanding and factorising",
+      "Straight-line graphs",
+      "Compound measures"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Volume and surface area"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Pythagoras' theorem"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Powers, roots and standard form"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-2",
+     "title": "Paper 2 (Calculator)",
+     "topics": [],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Transformations",
+      "Bearings and scale drawings"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Frequency trees and relative frequency",
+      "Tree diagrams"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Scatter graphs",
+      "Sampling"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Bearings and scale drawings",
+      "Frequency trees and relative frequency",
+      "Tree diagrams",
+      "Scatter graphs",
+      "Sampling"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-12"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Similarity and congruence",
+      "Constructions and loci"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 3,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Venn diagrams",
+      "Quadratic graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Trigonometry",
+      "Vectors"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-5",
+     "title": "Grade 5 target paper",
+     "topics": [],
+     "p": 3,
+     "on": "2027-04-19"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Simultaneous equations",
+      "Quadratic equations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 3,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Fractions, decimals and percentages",
+      "Percentages and interest"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Ratio",
+      "Proportion"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-3",
+     "title": "Paper 3 (Calculator)",
+     "topics": [],
+     "p": 2,
+     "on": "2027-04-26"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Linear equations and inequalities",
+      "Expressions and simplifying"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Area and perimeter",
+      "Angles and polygons"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Averages and range",
+      "Basic probability"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-1",
+     "title": "Paper 1 (Non-calculator)",
+     "topics": [],
+     "p": 1,
+     "on": "2027-05-03"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Written calculations",
+      "Fractions, decimals and percentages",
+      "Order of operations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-10",
+     "note": "Paper 1 is on Friday. Keep it light: no calculator, short sessions, early nights."
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Factors, multiples and primes",
+      "Rounding and estimation",
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-10"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Using a calculator",
+      "Percentages and interest",
+      "Money problems"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-17",
+     "note": "Paper 1 is done. The next two papers both allow a calculator."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Pythagoras' theorem",
+      "Trigonometry"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-17"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Ratio",
+      "Compound measures",
+      "Volume and surface area"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-05-24",
+     "note": "Paper 2 is on Thursday. One short recap is plenty."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Averages and range",
+      "Charts and diagrams"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-31",
+     "note": "Look back at what hasn't come up on Papers 1 and 2 yet. It's more likely on Paper 3."
+    },
+    {
+     "kind": "learn",
+     "pass": 1,
+     "topics": [
+      "Angles and polygons",
+      "Transformations"
+     ],
+     "levels": [
+      "medium",
+      "hard"
+     ],
+     "p": 3,
+     "on": "2027-05-31"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Proportion",
+      "Units and conversions",
+      "Scatter graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-06-07",
+     "note": "Paper 3 is next Monday. Then you're finished."
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Area and perimeter",
+      "Basic probability",
+      "Straight-line graphs"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-06-07"
+    }
+   ]
+  },
+  {
+   "id": "easter2",
+   "name": "Two-week Easter cram",
+   "start": "2027-03-29",
+   "perWeek": 10,
+   "minutes": 45,
+   "cram": 2,
+   "text": "Two sessions a day for ten days, with weekends off. Starts with the topics that carry the most marks.",
+   "target": "4",
+   "topics": [
+    "Fractions, decimals and percentages",
+    "Written calculations",
+    "Order of operations",
+    "Percentages and interest",
+    "Ratio",
+    "Expressions and simplifying",
+    "Expanding and factorising",
+    "Linear equations and inequalities",
+    "Proportion",
+    "Money problems",
+    "Using a calculator",
+    "Area and perimeter",
+    "Volume and surface area",
+    "Angles and polygons",
+    "Averages and range",
+    "Charts and diagrams",
+    "Basic probability",
+    "Frequency trees and relative frequency",
+    "Straight-line graphs",
+    "Sequences",
+    "Rounding and estimation",
+    "Error intervals",
+    "Compound measures",
+    "Units and conversions",
+    "Pythagoras' theorem",
+    "Trigonometry"
+   ],
+   "sessions": [
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Fractions, decimals and percentages"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Written calculations",
+      "Order of operations"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Percentages and interest"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Ratio"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Expressions and simplifying",
+      "Expanding and factorising"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Proportion"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Money problems",
+      "Using a calculator"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Expanding and factorising",
+      "Linear equations and inequalities",
+      "Proportion",
+      "Money problems",
+      "Using a calculator"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-4",
+     "title": "Grade 4 target paper",
+     "topics": [],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Area and perimeter",
+      "Volume and surface area"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Angles and polygons"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Averages and range",
+      "Charts and diagrams"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Basic probability",
+      "Frequency trees and relative frequency"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Straight-line graphs",
+      "Sequences"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Rounding and estimation",
+      "Error intervals"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Compound measures",
+      "Units and conversions"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Pythagoras' theorem",
+      "Trigonometry"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Error intervals",
+      "Compound measures",
+      "Units and conversions",
+      "Pythagoras' theorem",
+      "Trigonometry"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-04-05"
+    },
+    {
+     "kind": "paper",
+     "ready": "practice-1",
+     "title": "Paper 1 (Non-calculator)",
+     "topics": [],
+     "p": 1,
+     "on": "2027-04-05"
+    }
+   ]
+  },
+  {
+   "id": "easter1",
+   "name": "One-week Easter cram",
+   "start": "2027-03-29",
+   "perWeek": 12,
+   "minutes": 45,
+   "cram": 2,
+   "text": "Six days, two sessions a day. Only the topics that make the biggest difference to your grade.",
+   "target": "4",
+   "topics": [
+    "Fractions, decimals and percentages",
+    "Percentages and interest",
+    "Ratio",
+    "Proportion",
+    "Money problems",
+    "Expressions and simplifying",
+    "Linear equations and inequalities",
+    "Area and perimeter",
+    "Angles and polygons",
+    "Averages and range",
+    "Charts and diagrams",
+    "Basic probability",
+    "Two-way tables"
+   ],
+   "sessions": [
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Fractions, decimals and percentages"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Percentages and interest"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Ratio"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Proportion",
+      "Money problems"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Expressions and simplifying"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Linear equations and inequalities"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Area and perimeter"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Angles and polygons"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Averages and range",
+      "Charts and diagrams"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "learn",
+     "pass": 0,
+     "topics": [
+      "Basic probability",
+      "Two-way tables"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 1,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "recap",
+     "topics": [
+      "Angles and polygons",
+      "Averages and range",
+      "Charts and diagrams",
+      "Basic probability",
+      "Two-way tables"
+     ],
+     "levels": [
+      "easy",
+      "medium"
+     ],
+     "p": 2,
+     "on": "2027-03-29"
+    },
+    {
+     "kind": "paper",
+     "ready": "grade-4",
+     "title": "Grade 4 target paper",
+     "topics": [],
+     "p": 1,
+     "on": "2027-03-29"
+    }
+   ]
+  }
+ ],
+ "tips": {
+  "Expressions and simplifying": [
+   {
+    "slip": "You get the right answer, such as 4x + 3y, then squash it into one term like 7xy.",
+    "fix": "Stop when the letters are different. 4x + 3y is already finished, and carrying on can cost you the mark.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2024, Paper 3",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You lose track of a minus sign when you collect like terms.",
+    "fix": "The sign in front of a term belongs to it, so move them together. Circle each term with its sign before you start.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2025, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You leave a times sign in your answer, or add the numbers when you should multiply them.",
+    "fix": "For 2a × 9b, multiply the numbers and write the letters next to each other: 18ab, with no × left in it.",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2024, Paper 3"
+    ]
+   },
+   {
+    "slip": "You write a formula, such as T = 3x + 4y, when the question asks for an expression.",
+    "fix": "An expression has no equals sign, so just write 3x + 4y. Use the letters you're given, and don't pick numbers for them.",
+    "from": [
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2024, Paper 3"
+    ]
+   }
+  ],
+  "Formulae and substitution": [
+   {
+    "slip": "You put the number next to the one in the formula, so 6p with p = 3 turns into 63.",
+    "fix": "6p means 6 × p. Write the times sign in when you substitute: 6 × 3 = 18.",
+    "from": [
+     "AQA, June 2023, Paper 1",
+     "AQA, June 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You go wrong with the signs when you substitute a negative number.",
+    "fix": "Put brackets round it, as in 5 × (−2), and multiply before you add or subtract. For something like −10 − 3 you go further down, to −13.",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2025, Paper 1",
+     "AQA, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "You're asked to change the subject, and you just swap the two letters over.",
+    "fix": "Do the opposite steps, one at a time, to the whole of both sides. Finish with the full answer, starting with the new letter and an equals sign.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You're given the result of a formula, but you put it in place of the wrong letter.",
+    "fix": "Check what each letter stands for first. Write the formula out with the number in the right place, then work backwards.",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "AQA, June 2018, Paper 2"
+    ]
+   }
+  ],
+  "Number machines": [
+   {
+    "slip": "You put the output in at the start of the machine, as if it was the input.",
+    "fix": "If you're told what comes out, start at the output end. Go backwards and do the opposite of each step.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You write the whole machine as one sum, so the times gets done before the add.",
+    "fix": "Go one box at a time, from left to right. Write down the number after each box before you start the next one.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "Going backwards, you only change one of the steps to its opposite.",
+    "fix": "Every step has to be undone, starting with the last box. + becomes −, and × becomes ÷.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You slip up when a negative number goes in or comes out.",
+    "fix": "Sketch a quick number line for sums like −5 + 7. Then send your input forwards through the machine to check it.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   }
+  ],
+  "Sequences": [
+   {
+    "slip": "You write n + 4 as the nth term of a sequence that goes up by 4.",
+    "fix": "Going up by 4 means the rule starts with 4n. Then see what you add or take away to get the first term.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2019, Paper 2",
+     "AQA, June 2023, Paper 2",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You get the first part, such as 4n, but the number after it is missing or wrong.",
+    "fix": "Put n = 1 into your rule. If you don't get the first term, change the number at the end until you do, then test n = 2.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You give the next term when the question wants the nth term, or the rule when it wants the next number.",
+    "fix": "Underline what it asks for. The nth term is a rule with n in it, and the next term is just a number.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2019, Paper 2",
+     "AQA, June 2023, Paper 2",
+     "AQA, June 2025, Paper 1",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You list lots of terms to find one far along, and end up one too many or one too few.",
+    "fix": "Find the nth term and put the position number in place of n. It's quicker, and there's nothing to miscount.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "AQA, November 2019, Paper 2",
+     "AQA, November 2025, Paper 2"
+    ]
+   }
+  ],
+  "Simultaneous equations": [
+   {
+    "slip": "You try to solve them by guessing pairs of numbers.",
+    "fix": "Guessing rarely works, and wrong guesses get no marks. Make the x's or the y's match, then add or subtract to get rid of them.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "AQA, November 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You add or subtract the equations before either letter matches.",
+    "fix": "Look at the numbers in front of x and y first. If neither pair matches, multiply one or both equations until one does.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2025, Paper 3"
+    ]
+   },
+   {
+    "slip": "You're given the graph, but you try algebra, or don't see that the answer is where the lines cross.",
+    "fix": "Read off the point where the two lines cross. Its x and y values are your two answers, so write down both.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "When you multiply an equation, you miss a part out or lose a minus sign.",
+    "fix": "Multiply every term, including the number after the equals sign. Put your answers back into both equations at the end to check.",
+    "from": [
+     "Edexcel, November 2023, Paper 2"
+    ]
+   }
+  ],
+  "Linear equations and inequalities": [
+   {
+    "slip": "You multiply only the first thing in the bracket, so 2(5x + 3) turns into 10x + 3.",
+    "fix": "The number outside multiplies everything inside, so it's 10x + 6. Do this before you move anything to the other side.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2025, Paper 1",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You write down the right step, but only do it to one side.",
+    "fix": "Do the same thing to both sides, then write the whole new equation on the next line. Showing + 7 underneath isn't enough by itself.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2025, Paper 2",
+     "AQA, June 2019, Paper 2",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You use the wrong opposite, such as taking away a number that you needed to add.",
+    "fix": "Look at the sign in front. For 6x − 9 = 15, undo − 9 by adding 9 to both sides. Then check your answer in the first line.",
+    "from": [
+     "Edexcel, June 2023, Paper 3",
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "On a number line, you mix up the open and filled-in circles, or draw arrows where the line should stop.",
+    "fix": "Use an open circle for < and >, and a filled-in one for ≤ and ≥. If there are two ends, join the circles with one line.",
+    "from": [
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2025, Paper 2"
+    ]
+   }
+  ],
+  "Expanding and factorising": [
+   {
+    "slip": "You're asked to factorise, but you join the terms into one, so 8x + 12 turns into 20x.",
+    "fix": "Factorise means put brackets in. Find the biggest thing that goes into every term and write it outside: 4(2x + 3).",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2025, Paper 1",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You see x² and use two brackets, when the terms just share a common factor.",
+    "fix": "Look for something that goes into every term first. 10x² + 15x has 5x in both, so it's 5x(2x + 3).",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You take out a factor, but the brackets don't multiply back to what you started with, or there's more to take out.",
+    "fix": "Multiply your brackets back out to check. If it says \"fully\", make sure nothing else goes into every term inside.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2025, Paper 1",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You make sign mistakes when you expand brackets that have a minus in them.",
+    "fix": "Write out every term with its sign before you collect them up. A minus times a minus gives a plus.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, November 2025, Paper 2",
+     "AQA, June 2023, Paper 1"
+    ]
+   }
+  ],
+  "Quadratic equations": [
+   {
+    "slip": "You try to solve a quadratic with the steps for a normal equation, by getting x on its own.",
+    "fix": "If there's an x² term and an x term, make one side 0 and factorise. x² + 7x + 10 = 0 becomes (x + 2)(x + 5) = 0.",
+    "from": [
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You stop at the brackets, or give only one answer.",
+    "fix": "Make each bracket equal 0 and solve it. (x + 2)(x + 5) = 0 gives x = −2 or x = −5, so write both.",
+    "from": [
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You factorise only the first two terms, and leave the number on the end.",
+    "fix": "Use two brackets. For x² − 9x + 14, find two numbers that multiply to 14 and add to −9: they're −2 and −7.",
+    "from": [
+     "Edexcel, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "When you're asked for the roots from a graph, you give the y-intercept, or write coordinates.",
+    "fix": "The roots are the x values where the curve crosses the x-axis. Read them off the graph and write just those numbers.",
+    "from": [
+     "Edexcel, June 2023, Paper 3"
+    ]
+   }
+  ],
+  "Angles and polygons": [
+   {
+    "slip": "You find the right angle but leave out the reason, or write something vague like \"parallel lines are the same\".",
+    "fix": "Write a reason beside every step, in full words, such as \"alternate angles are equal\". Short forms like \"quad\" don't get the mark.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You make two angles add up to 180° because they're on the same line, even though they're at different points.",
+    "fix": "Only use angles on a straight line when the angles meet at one point. Mark that point on the diagram before you subtract.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You write a calculation or an angle without saying which angle it is.",
+    "fix": "Write each angle on the diagram as soon as you find it, or name it with three letters, such as angle ABC. Then the examiner can give you marks for method.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You use the wrong total for a polygon, such as 360° for the inside of a pentagon or 180° for the exterior angles, or you get stuck after finding an exterior angle.",
+    "fix": "Interior angles add up to (sides − 2) × 180°. Exterior angles always add up to 360°, so in a regular polygon, 360 ÷ exterior angle gives the number of sides.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "AQA, June 2023, Paper 2"
+    ]
+   }
+  ],
+  "Trigonometry": [
+   {
+    "slip": "You use Pythagoras' theorem when the question has an angle in it, or asks for one.",
+    "fix": "Pythagoras only links the three sides. If the question gives or asks for another angle, label the sides O, A and H and use sin, cos or tan.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2022, Paper 3",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You pick the wrong one of sin, cos and tan, or guess a calculation with the numbers you can see.",
+    "fix": "Label O, A and H first. Cross out the side that isn't in the question, and the two letters left tell you which one to use.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You turn the fraction upside down, for example adjacent ÷ opposite for tan.",
+    "fix": "Write out the rule before you put numbers in: tan is opposite over adjacent. Then check that your angle looks right on the diagram.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "AQA, June 2022, Paper 3"
+    ]
+   },
+   {
+    "slip": "You swap the angle and a side, so the length ends up after sin or tan.",
+    "fix": "The angle always comes straight after sin, cos or tan. The lengths go in the fraction, so write tan 40° = x/6, not tan 6.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2023, Paper 3",
+     "AQA, June 2019, Paper 3"
+    ]
+   }
+  ],
+  "Transformations": [
+   {
+    "slip": "You use everyday words like turned, flipped or moved, or you describe two transformations when the question says single.",
+    "fix": "Give one transformation, with its proper name: rotation, reflection, translation or enlargement. Adding a second one can lose you every mark.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You reflect in the wrong line, or give the wrong equation for the mirror line.",
+    "fix": "Draw the mirror line in before you start. A line like x = 1 goes straight up and down, and y = 1 goes straight across. Each corner and its image should be the same distance from it.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, June 2018, Paper 1"
+    ]
+   },
+   {
+    "slip": "You rotate by the right angle, but about the wrong point.",
+    "fix": "Mark the centre first. Trace the shape, hold your pencil on that centre while you turn the paper, then check every corner.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2018, Paper 1"
+    ]
+   },
+   {
+    "slip": "You name the transformation but leave out a detail, most often the centre.",
+    "fix": "Rotation needs an angle, direction and centre. Enlargement needs a scale factor and centre. Reflection needs the equation of the line, and translation needs a vector.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2"
+    ]
+   }
+  ],
+  "Bearings and scale drawings": [
+   {
+    "slip": "You guess at a calculation, such as taking the bearing away from 360°, without drawing a diagram.",
+    "fix": "Draw a diagram with a north line at both points. The bearing back is always 180° more or 180° less than the one you're given.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, November 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You read the wrong scale on the protractor, or don't bring one at all.",
+    "fix": "Put 0 on the north line and count up clockwise from there. Check it makes sense: less than a right angle must be under 090°.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You mix up units with a map scale, such as treating metres as if they were centimetres.",
+    "fix": "A scale like 1 : 30,000 needs the same unit on both sides. Turn the real length into centimetres before you divide: 1 km is 100,000 cm.",
+    "from": [
+     "Edexcel, June 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You measure the drawing and stop there, or don't write your measurement down.",
+    "fix": "Write the length you measured, then show it multiplied by the scale. You can get a mark for using the scale even if your measuring is a little out.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 3",
+     "AQA, June 2018, Paper 2"
+    ]
+   }
+  ],
+  "Vectors": [
+   {
+    "slip": "You treat a column vector like a fraction, with a line in the middle, or by cancelling it down.",
+    "fix": "Write just two numbers in brackets, one above the other. Work with the tops and bottoms separately, and leave the answer as two numbers.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2023, Paper 2",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You put the numbers the wrong way round, or lose a minus sign.",
+    "fix": "Across goes on top, and up or down goes below. Left and down are negative, so check both signs against the diagram.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2022, Paper 1"
+    ]
+   },
+   {
+    "slip": "You multiply only one of the numbers, or add the vectors before you multiply.",
+    "fix": "Do the multiplying first, and multiply both numbers in that vector. Then add the other vector.",
+    "from": [
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You count from a corner of one shape to a different corner of the other.",
+    "fix": "Mark the same corner on both shapes, then count the squares between those two marks.",
+    "from": [
+     "AQA, June 2022, Paper 1"
+    ]
+   }
+  ],
+  "Pythagoras' theorem": [
+   {
+    "slip": "You don't spot that the question needs Pythagoras, especially when it's inside an area or perimeter problem.",
+    "fix": "If you need a third side of a right-angled triangle and you know two, use Pythagoras. Look for triangles hidden in other shapes, or made by a height or a diagonal.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "AQA, June 2022, Paper 2",
+     "AQA, June 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You add the squares when you should subtract, or subtract when you should add.",
+    "fix": "Find the hypotenuse first, opposite the right angle. If that's the side you want, add the squares. If you already know it, subtract.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "AQA, June 2022, Paper 2",
+     "AQA, June 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You add or subtract the lengths without squaring them.",
+    "fix": "Copy a² + b² = c² from the formulae sheet and put your numbers in. Square each one, add or subtract, then take the square root.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "AQA, June 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You use a sloping side as the height when you work out a triangle's area.",
+    "fix": "The height has to be at right angles to the base. Use Pythagoras to find it, then do half × base × height.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "AQA, June 2019, Paper 2"
+    ]
+   }
+  ],
+  "Compound measures": [
+   {
+    "slip": "You treat a decimal time as hours and minutes, so 3.2 hours turns into 3 hours 20 minutes.",
+    "fix": "Multiply the decimal part by 60 to get minutes (0.2 × 60 = 12), and divide minutes by 60 to get back to hours. If the numbers are awkward, work in minutes all the way through.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "AQA, June 2023, Paper 2",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You multiply mass, density or volume when you should divide, or the other way round.",
+    "fix": "Write the formula down first: density = mass ÷ volume, so mass = density × volume. The units remind you, because g/cm³ means grams divided by cm³.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 3",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You mix minutes with a speed per hour, and leave the answer like that.",
+    "fix": "Look at the units the question uses. For km/h or mph, turn the time into hours before you multiply or divide, or find how far it goes in 60 minutes.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You see cm³ or m² after a number and cube or square the number itself.",
+    "fix": "The small power belongs to the unit, not the number. A volume of 9 cm³ goes into your sum as 9.",
+    "from": [
+     "Edexcel, June 2023, Paper 3",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, November 2023, Paper 3"
+    ]
+   }
+  ],
+  "Units and conversions": [
+   {
+    "slip": "You use 100 when it should be 1000, such as 1 litre = 100 ml or 1 km = 100 m.",
+    "fix": "Learn these three together: 1 litre = 1000 ml, 1 kg = 1000 g and 1 km = 1000 m. Write the fact down before you use it.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 1",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2025, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You divide when you should multiply, or use the wrong number, when you change between mm, cm and m.",
+    "fix": "Smaller units mean a bigger number, so multiply. Bigger units mean a smaller number, so divide. 1 cm is 10 mm and 1 m is 100 cm.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You treat an hour as 100 minutes, so 340 minutes becomes 3 hours 40 minutes.",
+    "fix": "Count in 60s. 5 hours is 300 minutes, so 340 minutes is 5 hours 40 minutes.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "AQA, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "On a map or scale question, you mix up units and get an answer that couldn't be right.",
+    "fix": "Put both distances in the same unit before you use the scale. Go from km to m, then m to cm. Then ask if your answer would fit on a real map.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "AQA, November 2025, Paper 2",
+     "AQA, November 2019, Paper 2"
+    ]
+   }
+  ],
+  "Area and perimeter": [
+   {
+    "slip": "You find the area of a triangle with base × height and forget to halve it.",
+    "fix": "Write ½ × base × height before you put any numbers in. Label it \"area of triangle\", so an examiner can follow your working.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, June 2023, Paper 3",
+     "AQA, June 2022, Paper 2",
+     "AQA, June 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You find the perimeter when the question wants the area, or the area when it wants the perimeter.",
+    "fix": "Perimeter is the distance round the edge, so add the sides, and the units are cm. Area is the space inside, so the units are cm². Underline which one you're asked for.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2023, Paper 3",
+     "AQA, June 2025, Paper 1",
+     "AQA, June 2023, Paper 2",
+     "AQA, June 2018, Paper 1"
+    ]
+   },
+   {
+    "slip": "For the area of a circle, you square the diameter, or work out the circumference by mistake.",
+    "fix": "Halve the diameter to get the radius, then use π × radius². The circumference is the distance round the edge, and that's π × diameter.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "AQA, June 2022, Paper 1"
+    ]
+   },
+   {
+    "slip": "You miss out a side when you add up a perimeter, or count lines that are inside the shape.",
+    "fix": "Write a length on every outside edge first, even the ones the question doesn't give you. Mark a starting corner and tick each side as you add it.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2023, Paper 3",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2023, Paper 2"
+    ]
+   }
+  ],
+  "Volume and surface area": [
+   {
+    "slip": "You work out the volume when the question asks for the surface area, or the other way round.",
+    "fix": "Volume of a cuboid is length × width × height, in cm³. For surface area, find the area of each of the 6 faces and add them up, in cm².",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You don't remember how to find the volume of a cylinder, so you multiply the height by the radius or the circumference.",
+    "fix": "A cylinder is a prism with a circle at the end. The formulae sheet gives you the area of a circle and the volume of a prism, so find π × radius² first, then multiply by the height.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, November 2019, Paper 1"
+    ]
+   },
+   {
+    "slip": "You get stuck on a cube because you don't use its 6 equal square faces.",
+    "fix": "Divide the surface area by 6 to get one face, then square root it to get the side. If you're given the volume instead, cube root it to get the side.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "You find a volume in one unit, then change it to another with the wrong number.",
+    "fix": "Change every length to the same unit before you multiply. 1 cm is 10 mm, but 1 cm³ is 1000 mm³, so changing at the end is risky.",
+    "from": [
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   }
+  ],
+  "Place value, ordering and negatives": [
+   {
+    "slip": "You order decimals as if the point wasn't there, so 0.05 ends up after 0.3 because 5 is more than 3.",
+    "fix": "Add zeros until every number has the same number of decimal places, then compare. 0.30 and 0.05 are 30 hundredths and 5 hundredths, so 0.05 is smaller.",
+    "from": [
+     "Edexcel, June 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You mix up column names, such as calling the second place after the point tenths, or tens.",
+    "fix": "Say the columns out loud from the point: tenths, hundredths, thousandths. In 5.29, the 9 is 9 hundredths, or 0.09.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, June 2024, Paper 3"
+    ]
+   },
+   {
+    "slip": "You're asked for only the smallest or lowest number, but you write out the whole list in order.",
+    "fix": "Order the list in your working if it helps, then write just the one number they want on the answer line.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "You lose track of minus signs, so you put −2 before −7, or work out −2 + 6 as 8.",
+    "fix": "Sketch a quick number line. −7 is further left, so it's smaller, and going up 6 from −2 takes you to 4.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   }
+  ],
+  "Order of operations": [
+   {
+    "slip": "You work straight along the line, so you add or take away before you multiply or divide.",
+    "fix": "Underline any × or ÷ and work those out first. 5 + 2 × 10 is 5 + 20 = 25, not 70.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "AQA, June 2022, Paper 1",
+     "AQA, June 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You turn a number machine into one long sum, and then multiply before you add.",
+    "fix": "Finish each box before you go to the next one. Write down the number that comes out of each step.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "When you explain someone's mistake, you only write \"BIDMAS\", or you add a wrong calculation of your own.",
+    "fix": "Say which step should have come first, such as \"multiply before you take away\". If you show the sum, keep the numbers in their original order.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "AQA, June 2022, Paper 2"
+    ]
+   },
+   {
+    "slip": "In a sum like 9 − 5 + 2, you add the 5 and 2 first.",
+    "fix": "Plus and minus are equal partners, so go left to right. 9 − 5 is 4, and 4 + 2 = 6.",
+    "from": [
+     "AQA, June 2018, Paper 1"
+    ]
+   }
+  ],
+  "Written calculations": [
+   {
+    "slip": "In long multiplication, you forget the zero when you multiply by the tens digit.",
+    "fix": "Write a 0 in the ones column before you start the second line. Then check with an estimate, because a missing zero makes your answer far too small.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "You get the right digits, but put the decimal point in the wrong place or leave it out.",
+    "fix": "Round the numbers and estimate first. For 5.2 × 3.1, the answer has to be near 5 × 3 = 15, so it's 16.12 and not 1.612.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 1",
+     "AQA, June 2025, Paper 1",
+     "AQA, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "When a division leaves a remainder, you write the remainder after the decimal point.",
+    "fix": "Put a point and a zero after the number you're dividing, carry the remainder over, and keep going. 33 ÷ 6 is 5 with 3 left over, but the answer is 5.5, not 5.3.",
+    "from": [
+     "Edexcel, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "When you take away decimals of different lengths, you just bring down the last digit.",
+    "fix": "Fill the gap with a zero so both numbers are the same length, then borrow. Write 7.2 − 4.56 as 7.20 − 4.56, which is 2.64.",
+    "from": [
+     "AQA, June 2019, Paper 1",
+     "AQA, June 2018, Paper 1"
+    ]
+   }
+  ],
+  "Money problems": [
+   {
+    "slip": "You write money in the wrong form, such as £3.5 or £3.50p.",
+    "fix": "Always give pounds with two decimal places, like £3.50. Use either £ or p, never both together.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2019, Paper 2",
+     "AQA, June 2019, Paper 3",
+     "AQA, November 2019, Paper 3"
+    ]
+   },
+   {
+    "slip": "You mix pounds and pence in the same sum, or leave the answer in pounds when it asks for pence.",
+    "fix": "Change everything to the same unit before you start. At the end, read the question again to see which unit it wants.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2023, Paper 1",
+     "AQA, June 2018, Paper 1"
+    ]
+   },
+   {
+    "slip": "You miss out part of the story, such as the change, one of the items, or how many were bought.",
+    "fix": "Tick off each price and amount in the question as you use it. Showing each step also gets you marks if one sum goes wrong.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "AQA, November 2025, Paper 2",
+     "AQA, June 2022, Paper 2"
+    ]
+   },
+   {
+    "slip": "In a best buy question, you divide the wrong way round, or find how much you get for £1 and then choose the smaller number.",
+    "fix": "Divide the price by the amount to get the cost of one, and pick the lowest. If you find how much you get for £1 instead, the biggest number wins.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2025, Paper 2"
+    ]
+   }
+  ],
+  "Using a calculator": [
+   {
+    "slip": "You type a big fraction along one line, so only part of the top gets divided.",
+    "fix": "Use the fraction button, or put brackets round the whole top and the whole bottom.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, November 2019, Paper 2",
+     "AQA, June 2018, Paper 3"
+    ]
+   },
+   {
+    "slip": "You round or cut off a number part-way through, so your final answer is slightly wrong.",
+    "fix": "Keep the full number on your calculator, using the answer button, and only round at the very end.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "Edexcel, June 2023, Paper 3",
+     "AQA, June 2022, Paper 2"
+    ]
+   },
+   {
+    "slip": "You square root only the top of a fraction when the root sign covers all of it.",
+    "fix": "Press the root button first, then put the fraction inside it. Check that the screen looks just like the question.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You write down only a final answer, so one wrong button loses every mark.",
+    "fix": "Work out the top and the bottom separately and write both down. A correct top or bottom can still get you a mark.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   }
+  ],
+  "Fractions, decimals and percentages": [
+   {
+    "slip": "You add or take away the tops and the bottoms separately when you add or subtract fractions.",
+    "fix": "Write both fractions with the same bottom number first, then add or take away only the tops. Check the size of your answer to see if it makes sense.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2025, Paper 1",
+     "AQA, June 2022, Paper 1"
+    ]
+   },
+   {
+    "slip": "You put a digit in the wrong column when you change between fractions, decimals and percentages, such as writing a tenth as a hundredth.",
+    "fix": "Tenths go in the first place after the point and hundredths go in the second. To turn a decimal into a percentage, times by 100.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, June 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You get the right fraction but don't simplify it when the question asks for its simplest form, or you stop halfway.",
+    "fix": "Keep dividing the top and bottom by the same number until nothing but 1 goes into both. When you multiply, cancelling first keeps the numbers small.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You leave your answer as a top-heavy fraction when the question asks for a mixed number.",
+    "fix": "Divide the top by the bottom to get the whole number, and put the remainder over the same bottom. Read the question again before you move on.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "AQA, June 2023, Paper 1"
+    ]
+   }
+  ],
+  "Powers, roots and standard form": [
+   {
+    "slip": "You miss the minus sign in a power of 10, so a tiny number turns into a huge one, or the other way round.",
+    "fix": "A minus power means the number is smaller than 1. Look at your answer and check it's tiny when the power is negative.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You stop too early, with a first number that isn't between 1 and 10, or with an ordinary number when the question wants standard form.",
+    "fix": "The first number must be at least 1 and less than 10. If you have to make it smaller, put the power up to match, and if you make it bigger, bring the power down.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2023, Paper 3",
+     "AQA, June 2022, Paper 1",
+     "AQA, June 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You write the wrong number of zeros, or count the wrong digits when you work out the power.",
+    "fix": "Count how many places the point moves, including any digits that aren't zero. Drawing a small hop for each place helps.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 3",
+     "AQA, June 2022, Paper 1"
+    ]
+   },
+   {
+    "slip": "You mix up squares, cubes and roots, such as halving a number to find its square root.",
+    "fix": "For a square root, ask what times itself makes the number. For a cube, multiply the number by itself so that it appears three times.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2024, Paper 1"
+    ]
+   }
+  ],
+  "Factors, multiples and primes": [
+   {
+    "slip": "You find the lowest common multiple when the question wants the highest common factor, or the other way round.",
+    "fix": "Factors go into your numbers, so the HCF is never bigger than the smaller one. Multiples are in the times tables, so the LCM is never smaller than the bigger one.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You find the right primes but leave them as a list with commas, or add them up.",
+    "fix": "A product means multiply, so write times signs between them. Include every prime and leave out any 1s.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You stop your factor tree at a number that isn't prime, such as 9, 15 or 25.",
+    "fix": "Before you finish, test the end of every branch by dividing by 2, 3, 5 and 7. If one goes in and leaves more than 1, keep splitting.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You give a number that goes into both, but it isn't the highest one.",
+    "fix": "If you used primes, multiply together all the ones they share, not just one of them. If you used lists, check there isn't a bigger number in both.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2024, Paper 3"
+    ]
+   }
+  ],
+  "Rounding and estimation": [
+   {
+    "slip": "You work out the exact answer and round it at the end, when the question asks for an estimate.",
+    "fix": "Round each number first, usually to 1 significant figure, and write the rounded calculation down. That's where the marks are, and the working is much easier.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2023, Paper 1",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You say your estimate is too big or too small without a full reason, or your reason doesn't match your rounding.",
+    "fix": "Say which way you rounded, and mention every number you changed. If you're dividing, remember that a bigger bottom number makes the answer smaller.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2023, Paper 1",
+     "AQA, June 2025, Paper 1",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You round to decimal places when the question says significant figures.",
+    "fix": "Decimal places count from the point. Significant figures count from the first digit that isn't zero, so underline that digit first.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2024, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You round to the wrong place, or leave off the zeros so your answer is far too small.",
+    "fix": "Underline the digit you're rounding to and look only at the next one. Fill the empty places with zeros, so your answer is about the same size as the number you started with.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2023, Paper 3"
+    ]
+   }
+  ],
+  "Error intervals": [
+   {
+    "slip": "You get the bottom end right but stop just short at the top, with a number ending in 4 instead of 5.",
+    "fix": "Add the same half step that you took away. The less than sign already keeps the top number itself out, so you don't need to make it smaller.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You go a whole step each way, or give the nearest whole numbers.",
+    "fix": "Work out what one step is, halve it, then add it and take it away. A number line with the values on each side makes this easy to see.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You find the right numbers but put them in the wrong places, or write them in a way that isn't a proper decimal.",
+    "fix": "The smaller number goes on the left and the bigger one on the right. Check that each number has only one decimal point.",
+    "from": [
+     "Edexcel, November 2025, Paper 3"
+    ]
+   },
+   {
+    "slip": "You use the rounded measurement in the next part, instead of the end of its interval.",
+    "fix": "For the greatest or least total, use the top or bottom end of the interval in your calculation. Then check that your units match the ones in the question.",
+    "from": [
+     "AQA, June 2025, Paper 2"
+    ]
+   }
+  ],
+  "Straight-line graphs": [
+   {
+    "slip": "You're asked for the equation of a line, but you write a point or a single number from the graph.",
+    "fix": "Your answer needs y, x and an equals sign. Start with y = mx + c, then swap c for where the line crosses the y-axis and m for the gradient. Even a correct c can earn a mark.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You find the right size for the gradient, but miss the minus sign on a line that goes downhill.",
+    "fix": "Look at the line from left to right. If it goes down, the gradient is negative. Work it out from the numbers on both axes, not by counting squares.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You make a mistake with a negative x-value, so one point is out of line and your graph has a bend in it.",
+    "fix": "Make a table, and work out each y carefully. The points for y = mx + c always lie in a straight line, so if one doesn't fit, check its sum before you draw.",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2024, Paper 3"
+    ]
+   },
+   {
+    "slip": "You're asked what a gradient means, and you only say that one thing goes up or down as the other goes up.",
+    "fix": "Say it as a rate, using the units on both axes, such as £12 for each day or 3 litres per minute.",
+    "from": [
+     "Edexcel, November 2024, Paper 1"
+    ]
+   }
+  ],
+  "Quadratic graphs": [
+   {
+    "slip": "You get the wrong y-value in the table when x is negative, often because the square comes out negative.",
+    "fix": "Put negative numbers in brackets, on paper and on your calculator. For example, (−5)² = 25, not −25.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You plot the points correctly, then join them with straight lines, or draw a flat or pointed bottom.",
+    "fix": "Draw one smooth curve through every point, without a ruler. If the two lowest points are level, the curve dips just below them.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You fill in the table by guessing a pattern that goes up or down by the same amount each time.",
+    "fix": "Put every x-value into the equation, because an x² graph isn't a straight line. Then check that your y-values go down and come back up, or the other way round.",
+    "from": [
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2023, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "When you solve an equation with the graph, you write coordinates, or leave out one of the answers.",
+    "fix": "For = 0, read where the curve crosses the x-axis. For = 5, draw the line y = 5 and read where it meets the curve. Give only the x-values, and check whether there are two.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 3",
+     "AQA, June 2022, Paper 3"
+    ]
+   }
+  ],
+  "Ratio": [
+   {
+    "slip": "You write the numbers as a fraction, when the question asks for a ratio.",
+    "fix": "Use a colon, like 5 : 8, and keep the numbers in the same order as the words in the question.",
+    "from": [
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You start to simplify a ratio, but stop too early.",
+    "fix": "After each step, look for another number that goes into both sides. For 30 : 75, dividing by 5 gives 6 : 15, but 3 goes into both, so it's 2 : 5.",
+    "from": [
+     "AQA, June 2025, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You're told one person's share, or the difference between two shares, but you treat it as the total.",
+    "fix": "Work out which parts the amount belongs to before you divide. If a difference of £20 is 4 parts, one part is £5, however many parts there are altogether.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, November 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You try to join two ratios together by just writing them side by side, or by adding the numbers.",
+    "fix": "Make the shared letter the same number in both. If A : B = 3 : 2 and B : C = 5 : 4, B is 2 and then 5, and both go into 10. Multiply both sides of the first by 5, to get 15 : 10, and both sides of the second by 2, to get 10 : 8. Now B matches, so A : B : C = 15 : 10 : 8.",
+    "from": [
+     "Edexcel, November 2025, Paper 1",
+     "Edexcel, June 2024, Paper 1"
+    ]
+   }
+  ],
+  "Proportion": [
+   {
+    "slip": "In a best value question, you compare prices for different amounts, or mix up pounds and pence.",
+    "fix": "Find the cost of the same amount of each one, such as 1 item or 100 g, in the same units. Write down every figure, then say which is better value.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 1",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You divide the wrong way round, or work out how much you get for £1 and then pick the smaller number.",
+    "fix": "Label your answers. For the cost of one, smaller is better. For how much you get for £1, bigger is better.",
+    "from": [
+     "AQA, June 2025, Paper 2",
+     "Edexcel, June 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You divide straight away when there are more or fewer machines or workers, without thinking whether the time should go up or down.",
+    "fix": "Ask whether it should take more time or less. Multiply to find the time for just one, then divide by the new number. If 2 people take 9 hours, 1 person takes 18 hours, and 3 people take 6.",
+    "from": [
+     "Edexcel, November 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "In a recipe question, you add the same number to every ingredient.",
+    "fix": "Multiply every ingredient by the same number instead. To go from 10 people to 15, find the amounts for 5 and add them on, or multiply by 1.5.",
+    "from": [
+     "Edexcel, June 2024, Paper 3"
+    ]
+   }
+  ],
+  "Percentages and interest": [
+   {
+    "slip": "You use simple interest when the question says compound, so you add or take off the same amount every year.",
+    "fix": "Compound means each year's percentage is worked out on the new amount. For 3% a year for 4 years, multiply by 1.03⁴. If it's losing 3% a year, multiply by 0.97⁴.",
+    "from": [
+     "Edexcel, November 2025, Paper 3",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2023, Paper 2",
+     "AQA, June 2023, Paper 3",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "On a calculator paper, you build up a percentage from 10%, 5% and 1%, and lose marks for a slip or for not showing how you did it.",
+    "fix": "Write a sum you can type in. For 37% of £640, write 640 × 0.37 = 236.80. Just writing \"37% of 640\" doesn't earn a method mark.",
+    "from": [
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, June 2025, Paper 2",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "For percentage profit or percentage change, you stop at the difference, or divide by the wrong number.",
+    "fix": "Divide the change by the amount you started with, then multiply by 100. If you buy for £50 and sell for £62, that's 12 ÷ 50 × 100 = 24% profit.",
+    "from": [
+     "Edexcel, June 2025, Paper 3",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, November 2023, Paper 2"
+    ]
+   },
+   {
+    "slip": "You're given the price after a change, and you find the percentage of that price to get back to the original.",
+    "fix": "The original price is 100%. After 15% off, you have 85% of it, so divide the sale price by 0.85. Check that the original is more than the sale price.",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, June 2023, Paper 1"
+    ]
+   }
+  ],
+  "Similarity and congruence": [
+   {
+    "slip": "You add the same amount to each side instead of multiplying.",
+    "fix": "Divide one pair of matching sides to get the scale factor. Then multiply to go to the bigger shape, or divide to go to the smaller one.",
+    "from": [
+     "AQA, June 2018, Paper 3",
+     "Edexcel, June 2024, Paper 2",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You multiply the angles by the scale factor as well as the lengths.",
+    "fix": "Only lengths change. Matching angles in similar shapes are equal, so copy the angle across.",
+    "from": [
+     "AQA, June 2018, Paper 3",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You find the scale factor and stop there.",
+    "fix": "The scale factor can earn a method mark, but it isn't the answer. Use it on the side that matches the one you want.",
+    "from": [
+     "Edexcel, June 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You say two rectangles are similar because they both have four right angles.",
+    "fix": "All rectangles have those. Show that both pairs of matching sides have the same scale factor.",
+    "from": [
+     "AQA, June 2023, Paper 2"
+    ]
+   }
+  ],
+  "Constructions and loci": [
+   {
+    "slip": "You draw the right line or shape, but there are no compass arcs.",
+    "fix": "Use compasses and leave every arc on the page. The arcs are your working, and a line without them usually doesn't get full marks.",
+    "from": [
+     "AQA, November 2019, Paper 3",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, November 2024, Paper 3"
+    ]
+   },
+   {
+    "slip": "You shade a region that looks about right without drawing its edges.",
+    "fix": "Take one rule at a time and draw its edge: an arc for a distance from a point, a perpendicular bisector for closer to one point than another. Then shade where every rule is true.",
+    "from": [
+     "Edexcel, June 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You bisect a side when the question needs the angle bisected.",
+    "fix": "Closer to one side than another means you bisect the angle between those sides. Closer to one point than another means you bisect the line joining them.",
+    "from": [
+     "AQA, June 2022, Paper 1"
+    ]
+   },
+   {
+    "slip": "You think the points within a fixed distance of a point make a square, or your explanation isn't clear.",
+    "fix": "They make a circle, because every point on the edge is the same distance from the centre. If you're asked to spot a mistake, say exactly which line or arc is wrong and what it should be.",
+    "from": [
+     "Edexcel, June 2025, Paper 2"
+    ]
+   }
+  ],
+  "Basic probability": [
+   {
+    "slip": "You write a probability as a ratio, or use words like \"certain\" when a number is needed.",
+    "fix": "Write it as a fraction, a decimal or a percentage. If you use a percentage, don't forget the % sign.",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, November 2025, Paper 2",
+     "Edexcel, November 2025, Paper 3"
+    ]
+   },
+   {
+    "slip": "You halve the probabilities you're given, when you should be finding the missing ones.",
+    "fix": "All the probabilities add up to 1. Add the ones you know, take that away from 1, then share out what's left.",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You're asked which is more likely, and you don't put the two probabilities in the same form.",
+    "fix": "Change both to percentages, decimals or fractions with the same bottom number. Write both down, then say which is bigger.",
+    "from": [
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, November 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You're asked how many times something should happen, and you give a probability.",
+    "fix": "Multiply the probability by the number of goes. The answer is a number of times, so don't put it back over the total.",
+    "from": [
+     "Edexcel, November 2025, Paper 3"
+    ]
+   }
+  ],
+  "Frequency trees and relative frequency": [
+   {
+    "slip": "You put a total for both groups on the end of just one branch.",
+    "fix": "Check whether the number covers one group or everyone. If it covers everyone, take away the part you already know to find the other end.",
+    "from": [
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, June 2025, Paper 3"
+    ]
+   },
+   {
+    "slip": "You use everyone as the bottom number, when the question only picks from one group.",
+    "fix": "Underline who is being picked from. The number in that group's circle goes on the bottom of your fraction.",
+    "from": [
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, November 2023, Paper 3",
+     "Edexcel, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You work out the relative frequency and stop, when you've been asked how many times.",
+    "fix": "Multiply the relative frequency by the new number of trials to get the estimate.",
+    "from": [
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You compare results, but don't say who did more trials.",
+    "fix": "If you're asked whose estimate is better, pick the person with the most trials and give that as your reason.",
+    "from": [
+     "AQA, June 2022, Paper 3"
+    ]
+   }
+  ],
+  "Tree diagrams": [
+   {
+    "slip": "You add the probabilities along a path.",
+    "fix": "Multiply along the branches. If your answer is bigger than either probability, you've added by mistake.",
+    "from": [
+     "AQA, June 2018, Paper 2",
+     "AQA, June 2022, Paper 2",
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2024, Paper 3",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You get the second set of branches wrong, often by swapping the two probabilities on one pair.",
+    "fix": "Read the word at the end of each branch before you write its probability. Then check that each pair adds up to 1.",
+    "from": [
+     "AQA, June 2018, Paper 2",
+     "AQA, June 2022, Paper 2",
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2024, Paper 3"
+    ]
+   },
+   {
+    "slip": "You choose the right probabilities, but slip up when you multiply them.",
+    "fix": "Write the multiplication down, so you can still get the method mark. With decimals, two numbers with one decimal place each give an answer with two, like 0.4 × 0.2 = 0.08.",
+    "from": [
+     "AQA, June 2018, Paper 2",
+     "Edexcel, June 2023, Paper 1",
+     "AQA, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You find the right product, then carry on and add another path you didn't need.",
+    "fix": "Count the paths that match the question. If only one does, multiply along it and stop.",
+    "from": [
+     "Edexcel, June 2024, Paper 3"
+    ]
+   }
+  ],
+  "Venn diagrams": [
+   {
+    "slip": "You leave out the numbers that aren't in either set.",
+    "fix": "Every number in the box has to go somewhere. Write the leftovers outside the circles, then count to check you have them all.",
+    "from": [
+     "Edexcel, June 2023, Paper 1"
+    ]
+   },
+   {
+    "slip": "You see A′ or P′ and write down what's in the set.",
+    "fix": "The dash means not. List everything outside that circle, including the rest of the other circle.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, June 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You forget that the overlap is part of both circles.",
+    "fix": "If 20 people like tea and 8 of them like coffee too, only 12 go in the tea-only part. The 8 in the middle are still tea drinkers.",
+    "from": [
+     "AQA, June 2022, Paper 1",
+     "Edexcel, November 2024, Paper 2"
+    ]
+   },
+   {
+    "slip": "You write the same number in more than one part of the diagram.",
+    "fix": "Fill in the overlap first. If a number is in the middle, don't write it again in either circle.",
+    "from": [
+     "Edexcel, June 2023, Paper 1"
+    ]
+   }
+  ],
+  "Averages and range": [
+   {
+    "slip": "With a frequency table, you divide by the number of rows or groups.",
+    "fix": "Multiply each value (or the middle of each group) by its frequency and add. Then divide by the total frequency, which is how many people or things there are.",
+    "from": [
+     "Edexcel, June 2024, Paper 2",
+     "Edexcel, June 2025, Paper 3",
+     "AQA, November 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You mix up the mean, median, mode and range.",
+    "fix": "Learn one word for each: mean is share, median is middle, mode is most, range is spread. Check which one the question asks for before you start.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, June 2025, Paper 2",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "You pick the middle number from a list that isn't in order.",
+    "fix": "Write the list out from smallest to biggest first, and count that you haven't missed one. Then find the middle.",
+    "from": [
+     "AQA, June 2018, Paper 1",
+     "AQA, June 2022, Paper 1",
+     "AQA, June 2023, Paper 3"
+    ]
+   },
+   {
+    "slip": "When you compare two groups, you only write out the two averages or find the difference.",
+    "fix": "Say which group is higher or lower, and what that means in the story. Use the group's name instead of \"they\".",
+    "from": [
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2024, Paper 3",
+     "AQA, June 2023, Paper 1"
+    ]
+   }
+  ],
+  "Charts and diagrams": [
+   {
+    "slip": "You draw good bars but forget to label the axis up the side, or the scale has uneven steps.",
+    "fix": "Start at 0, go up in equal steps, and write the numbers on the grid lines. Then label the axis, such as \"Number of people\".",
+    "from": [
+     "Edexcel, November 2023, Paper 1",
+     "Edexcel, June 2024, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "In a pie chart, you use the frequencies as the angles, or don't show how you got the angles.",
+    "fix": "Divide 360 by the total to get the degrees for one person, then multiply. Write down each angle, and put a name on every sector.",
+    "from": [
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, June 2025, Paper 2",
+     "AQA, June 2019, Paper 3",
+     "AQA, June 2022, Paper 2"
+    ]
+   },
+   {
+    "slip": "Your stem and leaf diagram has no key, isn't in order, or misses a value.",
+    "fix": "Put the leaves in order, count them against the list, and add a key that says what one entry means.",
+    "from": [
+     "Edexcel, November 2023, Paper 2",
+     "Edexcel, June 2025, Paper 1",
+     "Edexcel, November 2025, Paper 1"
+    ]
+   },
+   {
+    "slip": "You draw a frequency polygon with a curve, or plot at the end of each group.",
+    "fix": "Plot each point at the middle of its group and join them with a ruler. Don't join the last point back to the first.",
+    "from": [
+     "Edexcel, November 2024, Paper 3",
+     "Edexcel, June 2025, Paper 3"
+    ]
+   }
+  ],
+  "Scatter graphs": [
+   {
+    "slip": "Asked for the type of correlation, you describe the graph or write \"increasing\".",
+    "fix": "Use the exact words: positive correlation, negative correlation or no correlation.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "Edexcel, November 2025, Paper 1",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You make your line of best fit start at zero, or join the crosses dot to dot.",
+    "fix": "Use a ruler to draw one straight line that follows the crosses, with about half on each side. It doesn't have to go through zero.",
+    "from": [
+     "Edexcel, November 2024, Paper 2",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "You misread the scale when you use the graph to estimate.",
+    "fix": "Work out what one small square is worth on each axis first. Then draw lines up to your line of best fit and across, so your method shows.",
+    "from": [
+     "Edexcel, June 2023, Paper 1",
+     "Edexcel, November 2024, Paper 2",
+     "AQA, November 2019, Paper 2"
+    ]
+   },
+   {
+    "slip": "Asked why an estimate isn't reliable, you say it's only an estimate.",
+    "fix": "Point to the data. Say that the value is outside the data on the graph, so you can't tell if the pattern carries on.",
+    "from": [
+     "Edexcel, November 2025, Paper 1"
+    ]
+   }
+  ],
+  "Sampling": [
+   {
+    "slip": "Asked why a result isn't reliable, you only say \"it's just an estimate\".",
+    "fix": "This comes from a scatter graph question, not a sampling one, but it helps here too. Give a real reason. For a sample, that could be that it's too small, or that the people asked aren't like everyone else.",
+    "from": [
+     "Edexcel, November 2025, Paper 1"
+    ]
+   }
+  ],
+  "Two-way tables": [
+   {
+    "slip": "You make a small slip when you work out the missing numbers.",
+    "fix": "When the table is full, add up every row and every column. If a total doesn't match, you've found where the slip is.",
+    "from": [
+     "Edexcel, June 2024, Paper 3",
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2025, Paper 2"
+    ]
+   },
+   {
+    "slip": "You put a number from the story in the wrong box.",
+    "fix": "Find the right row and the right column. If the number is about all the adults, it's a total. If it's adults who also do something else, it goes inside the table. (Two of these reports are about frequency trees, where people mix up totals in the same way.)",
+    "from": [
+     "Edexcel, November 2024, Paper 1",
+     "Edexcel, June 2023, Paper 2",
+     "Edexcel, June 2025, Paper 3"
+    ]
+   },
+   {
+    "slip": "For a probability, you put the wrong total on the bottom.",
+    "fix": "Ask who is being picked from. If it's everyone, use the bottom-right total. If it's one group only, use that group's total.",
+    "from": [
+     "Edexcel, November 2024, Paper 1"
+    ]
+   },
+   {
+    "slip": "You write a probability as a ratio, like 3 : 10.",
+    "fix": "Write it as a fraction, a decimal or a percentage. The fraction straight from the table is fine.",
+    "from": [
+     "Edexcel, November 2024, Paper 1"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "Fractions, decimals and percentages": [
+  {
+   "slip": "You add or take away the tops and the bottoms separately when you add or subtract fractions.",
+   "fix": "Write both fractions with the same bottom number first, then add or take away only the tops. Check the size of your answer to see if it makes sense.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2025, Paper 1",
+    "AQA, June 2022, Paper 1"
+   ]
+  },
+  {
+   "slip": "You put a digit in the wrong column when you change between fractions, decimals and percentages, such as writing a tenth as a hundredth.",
+   "fix": "Tenths go in the first place after the point and hundredths go in the second. To turn a decimal into a percentage, times by 100.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, June 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You get the right fraction but don't simplify it when the question asks for its simplest form, or you stop halfway.",
+   "fix": "Keep dividing the top and bottom by the same number until nothing but 1 goes into both. When you multiply, cancelling first keeps the numbers small.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You leave your answer as a top-heavy fraction when the question asks for a mixed number.",
+   "fix": "Divide the top by the bottom to get the whole number, and put the remainder over the same bottom. Read the question again before you move on.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "AQA, June 2023, Paper 1"
+   ]
+  }
+ ],
+ "Powers, roots and standard form": [
+  {
+   "slip": "You miss the minus sign in a power of 10, so a tiny number turns into a huge one, or the other way round.",
+   "fix": "A minus power means the number is smaller than 1. Look at your answer and check it's tiny when the power is negative.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You stop too early, with a first number that isn't between 1 and 10, or with an ordinary number when the question wants standard form.",
+   "fix": "The first number must be at least 1 and less than 10. If you have to make it smaller, put the power up to match, and if you make it bigger, bring the power down.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2023, Paper 3",
+    "AQA, June 2022, Paper 1",
+    "AQA, June 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You write the wrong number of zeros, or count the wrong digits when you work out the power.",
+   "fix": "Count how many places the point moves, including any digits that aren't zero. Drawing a small hop for each place helps.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 3",
+    "AQA, June 2022, Paper 1"
+   ]
+  },
+  {
+   "slip": "You mix up squares, cubes and roots, such as halving a number to find its square root.",
+   "fix": "For a square root, ask what times itself makes the number. For a cube, multiply the number by itself so that it appears three times.",
+   "from": [
+    "Edexcel, November 2025, Paper 1",
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2024, Paper 1"
+   ]
+  }
+ ],
+ "Factors, multiples and primes": [
+  {
+   "slip": "You find the lowest common multiple when the question wants the highest common factor, or the other way round.",
+   "fix": "Factors go into your numbers, so the HCF is never bigger than the smaller one. Multiples are in the times tables, so the LCM is never smaller than the bigger one.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You find the right primes but leave them as a list with commas, or add them up.",
+   "fix": "A product means multiply, so write times signs between them. Include every prime and leave out any 1s.",
+   "from": [
+    "Edexcel, November 2025, Paper 2",
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You stop your factor tree at a number that isn't prime, such as 9, 15 or 25.",
+   "fix": "Before you finish, test the end of every branch by dividing by 2, 3, 5 and 7. If one goes in and leaves more than 1, keep splitting.",
+   "from": [
+    "Edexcel, June 2025, Paper 2",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 2"
+   ]
+  },
+  {
+   "slip": "You give a number that goes into both, but it isn't the highest one.",
+   "fix": "If you used primes, multiply together all the ones they share, not just one of them. If you used lists, check there isn't a bigger number in both.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2024, Paper 3"
+   ]
+  }
+ ],
+ "Rounding and estimation": [
+  {
+   "slip": "You work out the exact answer and round it at the end, when the question asks for an estimate.",
+   "fix": "Round each number first, usually to 1 significant figure, and write the rounded calculation down. That's where the marks are, and the working is much easier.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2023, Paper 1",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You say your estimate is too big or too small without a full reason, or your reason doesn't match your rounding.",
+   "fix": "Say which way you rounded, and mention every number you changed. If you're dividing, remember that a bigger bottom number makes the answer smaller.",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, June 2023, Paper 1",
+    "AQA, June 2025, Paper 1",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You round to decimal places when the question says significant figures.",
+   "fix": "Decimal places count from the point. Significant figures count from the first digit that isn't zero, so underline that digit first.",
+   "from": [
+    "Edexcel, November 2025, Paper 3",
+    "Edexcel, June 2024, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You round to the wrong place, or leave off the zeros so your answer is far too small.",
+   "fix": "Underline the digit you're rounding to and look only at the next one. Fill the empty places with zeros, so your answer is about the same size as the number you started with.",
+   "from": [
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2023, Paper 3"
+   ]
+  }
+ ],
+ "Error intervals": [
+  {
+   "slip": "You get the bottom end right but stop just short at the top, with a number ending in 4 instead of 5.",
+   "fix": "Add the same half step that you took away. The less than sign already keeps the top number itself out, so you don't need to make it smaller.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You go a whole step each way, or give the nearest whole numbers.",
+   "fix": "Work out what one step is, halve it, then add it and take it away. A number line with the values on each side makes this easy to see.",
+   "from": [
+    "Edexcel, June 2025, Paper 3",
+    "Edexcel, June 2023, Paper 2",
+    "AQA, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You find the right numbers but put them in the wrong places, or write them in a way that isn't a proper decimal.",
+   "fix": "The smaller number goes on the left and the bigger one on the right. Check that each number has only one decimal point.",
+   "from": [
+    "Edexcel, November 2025, Paper 3"
+   ]
+  },
+  {
+   "slip": "You use the rounded measurement in the next part, instead of the end of its interval.",
+   "fix": "For the greatest or least total, use the top or bottom end of the interval in your calculation. Then check that your units match the ones in the question.",
+   "from": [
+    "AQA, June 2025, Paper 2"
+   ]
+  }
+ ]
+}

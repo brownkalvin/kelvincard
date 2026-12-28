@@ -1,0 +1,190 @@
+{
+ "Venn diagrams": [
+  {
+   "slip": "You leave out the numbers that aren't in either set.",
+   "fix": "Every number in the box has to go somewhere. Write the leftovers outside the circles, then count to check you have them all.",
+   "from": [
+    "Edexcel, June 2023, Paper 1"
+   ]
+  },
+  {
+   "slip": "You see A′ or P′ and write down what's in the set.",
+   "fix": "The dash means not. List everything outside that circle, including the rest of the other circle.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, June 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You forget that the overlap is part of both circles.",
+   "fix": "If 20 people like tea and 8 of them like coffee too, only 12 go in the tea-only part. The 8 in the middle are still tea drinkers.",
+   "from": [
+    "AQA, June 2022, Paper 1",
+    "Edexcel, November 2024, Paper 2"
+   ]
+  },
+  {
+   "slip": "You write the same number in more than one part of the diagram.",
+   "fix": "Fill in the overlap first. If a number is in the middle, don't write it again in either circle.",
+   "from": [
+    "Edexcel, June 2023, Paper 1"
+   ]
+  }
+ ],
+ "Averages and range": [
+  {
+   "slip": "With a frequency table, you divide by the number of rows or groups.",
+   "fix": "Multiply each value (or the middle of each group) by its frequency and add. Then divide by the total frequency, which is how many people or things there are.",
+   "from": [
+    "Edexcel, June 2024, Paper 2",
+    "Edexcel, June 2025, Paper 3",
+    "AQA, November 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You mix up the mean, median, mode and range.",
+   "fix": "Learn one word for each: mean is share, median is middle, mode is most, range is spread. Check which one the question asks for before you start.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, June 2025, Paper 2",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "You pick the middle number from a list that isn't in order.",
+   "fix": "Write the list out from smallest to biggest first, and count that you haven't missed one. Then find the middle.",
+   "from": [
+    "AQA, June 2018, Paper 1",
+    "AQA, June 2022, Paper 1",
+    "AQA, June 2023, Paper 3"
+   ]
+  },
+  {
+   "slip": "When you compare two groups, you only write out the two averages or find the difference.",
+   "fix": "Say which group is higher or lower, and what that means in the story. Use the group's name instead of \"they\".",
+   "from": [
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2024, Paper 3",
+    "AQA, June 2023, Paper 1"
+   ]
+  }
+ ],
+ "Charts and diagrams": [
+  {
+   "slip": "You draw good bars but forget to label the axis up the side, or the scale has uneven steps.",
+   "fix": "Start at 0, go up in equal steps, and write the numbers on the grid lines. Then label the axis, such as \"Number of people\".",
+   "from": [
+    "Edexcel, November 2023, Paper 1",
+    "Edexcel, June 2024, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "In a pie chart, you use the frequencies as the angles, or don't show how you got the angles.",
+   "fix": "Divide 360 by the total to get the degrees for one person, then multiply. Write down each angle, and put a name on every sector.",
+   "from": [
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, June 2025, Paper 2",
+    "AQA, June 2019, Paper 3",
+    "AQA, June 2022, Paper 2"
+   ]
+  },
+  {
+   "slip": "Your stem and leaf diagram has no key, isn't in order, or misses a value.",
+   "fix": "Put the leaves in order, count them against the list, and add a key that says what one entry means.",
+   "from": [
+    "Edexcel, November 2023, Paper 2",
+    "Edexcel, June 2025, Paper 1",
+    "Edexcel, November 2025, Paper 1"
+   ]
+  },
+  {
+   "slip": "You draw a frequency polygon with a curve, or plot at the end of each group.",
+   "fix": "Plot each point at the middle of its group and join them with a ruler. Don't join the last point back to the first.",
+   "from": [
+    "Edexcel, November 2024, Paper 3",
+    "Edexcel, June 2025, Paper 3"
+   ]
+  }
+ ],
+ "Scatter graphs": [
+  {
+   "slip": "Asked for the type of correlation, you describe the graph or write \"increasing\".",
+   "fix": "Use the exact words: positive correlation, negative correlation or no correlation.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "Edexcel, November 2025, Paper 1",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You make your line of best fit start at zero, or join the crosses dot to dot.",
+   "fix": "Use a ruler to draw one straight line that follows the crosses, with about half on each side. It doesn't have to go through zero.",
+   "from": [
+    "Edexcel, November 2024, Paper 2",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "You misread the scale when you use the graph to estimate.",
+   "fix": "Work out what one small square is worth on each axis first. Then draw lines up to your line of best fit and across, so your method shows.",
+   "from": [
+    "Edexcel, June 2023, Paper 1",
+    "Edexcel, November 2024, Paper 2",
+    "AQA, November 2019, Paper 2"
+   ]
+  },
+  {
+   "slip": "Asked why an estimate isn't reliable, you say it's only an estimate.",
+   "fix": "Point to the data. Say that the value is outside the data on the graph, so you can't tell if the pattern carries on.",
+   "from": [
+    "Edexcel, November 2025, Paper 1"
+   ]
+  }
+ ],
+ "Sampling": [
+  {
+   "slip": "Asked why a result isn't reliable, you only say \"it's just an estimate\".",
+   "fix": "This comes from a scatter graph question, not a sampling one, but it helps here too. Give a real reason. For a sample, that could be that it's too small, or that the people asked aren't like everyone else.",
+   "from": [
+    "Edexcel, November 2025, Paper 1"
+   ]
+  }
+ ],
+ "Two-way tables": [
+  {
+   "slip": "You make a small slip when you work out the missing numbers.",
+   "fix": "When the table is full, add up every row and every column. If a total doesn't match, you've found where the slip is.",
+   "from": [
+    "Edexcel, June 2024, Paper 3",
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2025, Paper 2"
+   ]
+  },
+  {
+   "slip": "You put a number from the story in the wrong box.",
+   "fix": "Find the right row and the right column. If the number is about all the adults, it's a total. If it's adults who also do something else, it goes inside the table. (Two of these reports are about frequency trees, where people mix up totals in the same way.)",
+   "from": [
+    "Edexcel, November 2024, Paper 1",
+    "Edexcel, June 2023, Paper 2",
+    "Edexcel, June 2025, Paper 3"
+   ]
+  },
+  {
+   "slip": "For a probability, you put the wrong total on the bottom.",
+   "fix": "Ask who is being picked from. If it's everyone, use the bottom-right total. If it's one group only, use that group's total.",
+   "from": [
+    "Edexcel, November 2024, Paper 1"
+   ]
+  },
+  {
+   "slip": "You write a probability as a ratio, like 3 : 10.",
+   "fix": "Write it as a fraction, a decimal or a percentage. The fraction straight from the table is fine.",
+   "from": [
+    "Edexcel, November 2024, Paper 1"
+   ]
+  }
+ ]
+}

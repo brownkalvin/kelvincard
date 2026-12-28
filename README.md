@@ -8,6 +8,8 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 
 - Practice questions across GCSE and A-Level subjects and exam boards
 - Hints and worked solutions
+- Animated GCSE and A-Level Maths lessons with a voiceover, subtitles and questions to answer
+- GCSE Maths Foundation revision courses with real exam dates (mocks to May, and Easter crams), built on what examiners' reports say goes wrong
 - Printable practice papers with mark schemes
 - 50-mark lesson plans for tutors, with a student sheet and a tutor copy
 - Revision roadmaps, ready-made or from a short survey, with topics suggested from your stats
@@ -34,6 +36,8 @@ Then open [http://localhost:8000](http://localhost:8000).
 - `index.html` — application and home page
 - `question-ink.js` — drawing on questions; change its `?v=` number in `index.html` when you edit it
 - `questions/` — subject question banks, loaded by subject ID
+- `lessons/` — animated lessons: one script per lesson, a shared player, and sound made by `lessons/tools/voice.py`
+- `courses/` — dated revision courses and examiners' tips, built by `courses/make.mjs`. Change the exam dates there each year
 - `privacy.html` and `terms.html` — legal pages
 - `CNAME` — custom domain for GitHub Pages
 - `ads.txt` — advertising publisher declaration
