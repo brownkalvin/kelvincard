@@ -2589,7 +2589,8 @@ async function openLinkedTopic(){
 // To add an animated lesson, make its file in lessons/ (see lessons/index.html) and list it here with the topics it teaches.
 const LESSON_LIST = [
   { id:"equations", title:"Solving linear equations", on:/^gcse-maths-/, topics:["Linear equations and inequalities"] },
-  { id:"percentages", title:"Percentage change and reverse percentages", on:/^gcse-maths-/, topics:["Percentages and interest", "Percentage change and interest"] }
+  { id:"percentages", title:"Percentage change and reverse percentages", on:/^gcse-maths-/, topics:["Percentages and interest", "Percentage change and interest"] },
+  { id:"pythagoras", title:"Pythagoras' theorem", on:/^gcse-maths-/, topics:["Pythagoras' theorem"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
