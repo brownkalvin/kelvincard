@@ -2625,7 +2625,8 @@ const LESSON_LIST = [
   { id:"gf-simplify", title:"Simplifying expressions", on:/^gcse-maths-/, topics:["Expressions and simplifying"] },
   { id:"gf-formulae", title:"Using and rearranging formulae", on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] },
   { id:"gf-machines", title:"Number machines", on:/^gcse-maths-foundation/, topics:["Number machines"] },
-  { id:"gf-sequences", title:"Sequences and the nth term", on:/^gcse-maths-/, topics:["Sequences"] }
+  { id:"gf-sequences", title:"Sequences and the nth term", on:/^gcse-maths-/, topics:["Sequences"] },
+  { id:"gf-simultaneous", title:"Simultaneous equations", on:/^gcse-maths-/, topics:["Simultaneous equations"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
