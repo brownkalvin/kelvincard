@@ -981,6 +981,13 @@ a.btn-primary,a.btn-ghost{display:inline-flex;align-items:center;justify-content
 @media (max-width:480px){ .jump-main .btn-primary{width:100%;} }
 .heat{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:15px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
 /* The top of the home page is one framed board: the road, the streak, the activity map and the dates */
+/* Daily Extreme: extreme.js */
+:root .extreme{margin:22px 0 0;border:3px solid var(--ink);border-radius:4px;background:var(--panel);} .extreme>header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:14px 18px;border-bottom:3px solid var(--ink);} .extreme h2{margin:0;font-size:1.5rem;} .extreme header p{margin:2px 0 0;color:var(--sub);} .extreme .seg{margin:0;} .extreme-wait{height:240px;background:var(--fill-2);}
+.extreme-main{padding:18px;min-width:0;} .extreme-main>p:first-child{margin-top:0;} .extreme-q{font-size:1.06rem;line-height:1.6;overflow-x:auto;overflow-y:hidden;} .extreme form{margin-top:16px;} .extreme form label{display:block;font-weight:600;margin-bottom:6px;} .extreme form>div{display:flex;gap:10px;} .extreme form input{flex:1;min-width:0;margin:0;} .extreme form button{width:auto;flex:none;min-width:104px;font-variant-numeric:tabular-nums;} .extreme .auth-msg{margin:12px 0 0;}
+.extreme-small{margin:8px 0 0;color:var(--sub);font-size:.86rem;line-height:1.4;overflow-wrap:anywhere;} .extreme-empty{margin:14px 0 0;} .extreme-last{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;} .extreme-last summary{cursor:pointer;font-weight:600;min-height:32px;} .extreme-sol{line-height:1.75;overflow-x:auto;overflow-y:hidden;}
+.extreme-side{padding:16px 18px;border-top:3px solid var(--ink);min-width:0;} .extreme-count{margin:0 0 12px;} .extreme-count b{font-size:1.5rem;margin-right:3px;} .extreme-ask{margin:0 0 14px;} .extreme-ask p{margin:0 0 8px;line-height:1.4;overflow-wrap:anywhere;} .extreme-ask>div{display:flex;flex-wrap:wrap;gap:8px;} .extreme-side button.btn-ghost,.extreme-side button.btn-primary{width:auto;} .extreme-side>.extreme-small{margin-bottom:12px;}
+.extreme ol{list-style:none;margin:10px 0 0;padding:0;} .extreme-rows{max-height:264px;overflow-y:auto;} .extreme li{display:grid;grid-template-columns:minmax(30px,auto) minmax(0,1fr) auto;gap:10px;padding:7px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;} .extreme li b{color:var(--sub);} .extreme li span{overflow-wrap:anywhere;} .extreme li i{font-style:normal;} .extreme li.me{background:color-mix(in srgb,var(--accent) 12%,transparent);font-weight:600;}
+@media (min-width:760px){ :root .extreme{display:grid;grid-template-columns:minmax(0,1fr) 326px;} .extreme>header,.extreme-wait{grid-column:1/-1;} .extreme-side{border-top:0;border-left:3px solid var(--ink);} }
 .home-board{display:grid;border:3px solid var(--ink);background:var(--panel);} .home-board>*,.home-side>*{min-width:0;}
 :root .home-board :is(.quest,.heat,.streak,.soon){margin:0;border:0 !important;border-radius:0;box-shadow:none !important;background:none;} .home-board .quest{display:flex;flex-direction:column;} .home-board .road-map{flex:1;display:grid;align-content:center;} .home-board .road-map ol{width:100%;}
 .home-side{display:flex;flex-direction:column;border-top:3px solid var(--ink);} :root .home-board .home-side .heat{border-top:3px solid var(--ink) !important;} :root .home-board>.soon{border-top:3px solid var(--ink) !important;padding:13px 18px;}
@@ -2340,6 +2347,7 @@ function attachAdminHandlers(){
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
 <script src="question-ink.js?v=3"></script>
 <script src="roads.js?v=1"></script>
+<script src="extreme.js?v=1"></script>
 <script src="path.js?v=1"></script>
 <script src="nav.js?v=1"></script>
 <script>
@@ -2964,6 +2972,7 @@ function renderHome(){
     <div class="page-head"><button class="avatar-btn" data-pick-avatar aria-label="Change your avatar" title="Change your avatar">${avatarHtml(myAvatar(), "m")}</button><h1>${name ? `Hi ${esc(name)}` : "Welcome"}</h1>
       <div class="page-tools">${themeSwitchHtml()}${isAdmin ? `<button class="nav-link" id="adminBtn">Admin${adminOpenCount ? ` (${adminOpenCount})` : ""}</button>` : ""}<button class="nav-link" data-go-account>Settings</button>${coinPillHtml()}</div></div>
     ${tourOfferHtml()}<div class="home-board">${todayHtml()}<div class="home-side">${streakHtml()}${heatmapHtml()}</div>${soonHtml()}</div>
+    ${typeof extremeHtml==="function" ? extremeHtml() : ""}
     ${openCourses().length ? `<h2 class="shelf-name courses-name">My courses</h2>${courseTabsHtml("")}` : ""}
     ${groups}
     <h3 class="about-head">About</h3>
@@ -6068,7 +6077,7 @@ function render(){
   attachPaperHandlers();
   attachRoadmap();
   attachLearn();
-  attachPath();
+  attachPath(); if(typeof attachExtreme==="function") attachExtreme();
   attachAutoDecks(); attachDeckTags();
   attachHeatmap();
   attachYourSettings();
