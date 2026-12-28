@@ -2622,7 +2622,8 @@ const LESSON_LIST = [
   { id:"gf-factors", title:"Factors, multiples and primes", on:/^gcse-maths-/, topics:["Factors, multiples and primes"] },
   { id:"gf-rounding", title:"Rounding and estimation", on:/^gcse-maths-foundation/, topics:["Rounding and estimation"] },
   { id:"gf-error-intervals", title:"Error intervals", on:/^gcse-maths-foundation/, topics:["Error intervals"] },
-  { id:"gf-simplify", title:"Simplifying expressions", on:/^gcse-maths-/, topics:["Expressions and simplifying"] }
+  { id:"gf-simplify", title:"Simplifying expressions", on:/^gcse-maths-/, topics:["Expressions and simplifying"] },
+  { id:"gf-formulae", title:"Using and rearranging formulae", on:/^gcse-maths-foundation/, topics:["Formulae and substitution"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
