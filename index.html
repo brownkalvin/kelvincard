@@ -2687,7 +2687,8 @@ const LESSON_LIST = [
   { id:"gx-differentiation", title:"Differentiation", on:/^gcse-maths-extended/, topics:["Differentiation"] },
   { id:"gx-line-segments", title:"Gradient, midpoint and length", on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
   { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
-  { id:"gx-trig-graphs", title:"Trig graphs and equations", on:/^gcse-maths-extended/, topics:["Trigonometric graphs and equations"] }
+  { id:"gx-trig-graphs", title:"Trig graphs and equations", on:/^gcse-maths-extended/, topics:["Trigonometric graphs and equations"] },
+  { id:"gx-3d-trig", title:"3D trigonometry", on:/^gcse-maths-extended/, topics:["3D trigonometry"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
