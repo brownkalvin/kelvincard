@@ -2665,7 +2665,8 @@ const LESSON_LIST = [
   { id:"gh-quadratic-inequalities", title:"Quadratic inequalities", on:/^gcse-maths-higher/, topics:["Quadratic inequalities"] },
   { id:"gh-functions", title:"Functions: composite and inverse", on:/^gcse-maths-/, topics:["Functions", "Functions (composite and inverse)"] },
   { id:"gh-iteration", title:"Iteration", on:/^gcse-maths-higher/, topics:["Iteration"] },
-  { id:"gh-proof", title:"Algebraic proof", on:/^gcse-maths-higher/, topics:["Algebraic proof"] }
+  { id:"gh-proof", title:"Algebraic proof", on:/^gcse-maths-higher/, topics:["Algebraic proof"] },
+  { id:"gh-bearings", title:"Bearings with trigonometry", on:/^gcse-maths-/, topics:["Bearings"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
