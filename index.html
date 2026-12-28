@@ -2610,7 +2610,8 @@ const LESSON_LIST = [
   { id:"al-hypothesis", title:"Hypothesis testing", on:/^alevel-maths/, topics:["Statistical hypothesis testing", "Hypothesis testing"] },
   { id:"al-kinematics", title:"Kinematics", on:/^alevel-maths/, topics:["Kinematics"] },
   { id:"al-forces", title:"Forces and Newton's laws", on:/^alevel-maths/, topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"] },
-  { id:"al-projectiles", title:"Projectiles", on:/^alevel-maths/, topics:["Projectiles"] }
+  { id:"al-projectiles", title:"Projectiles", on:/^alevel-maths/, topics:["Projectiles"] },
+  { id:"al-moments", title:"Moments", on:/^alevel-maths/, topics:["Moments"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
