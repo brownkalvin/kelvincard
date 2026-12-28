@@ -2672,7 +2672,8 @@ const LESSON_LIST = [
   { id:"gh-cumulative", title:"Cumulative frequency and box plots", on:/^gcse-maths-/, topics:["Cumulative frequency and box plots"] },
   { id:"gh-histograms", title:"Histograms", on:/^gcse-maths-/, topics:["Histograms"] },
   { id:"gh-graphs", title:"Quadratic and other graphs", on:/^gcse-maths-/, topics:["Quadratic and other graphs", "Graphs of functions"] },
-  { id:"gh-area-under", title:"Gradients and areas under graphs", on:/^gcse-maths-higher/, topics:["Gradients and areas under graphs"] }
+  { id:"gh-area-under", title:"Gradients and areas under graphs", on:/^gcse-maths-higher/, topics:["Gradients and areas under graphs"] },
+  { id:"gh-circle-equation", title:"Equation of a circle and tangents", on:/^gcse-maths-higher/, topics:["Equation of a circle and tangents"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
