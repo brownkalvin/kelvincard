@@ -33,3 +33,17 @@ function graph(s, id, [l, t, w, h], [x0, x1], [y0, y1], o = {}){
   return { X, Y, curve(k, f, c = {}){ put(k, track(f, c.from??x0, c.to??x1), { stroke:"a", width:3.6, ms:1350, ...c }); }, area(k, f, a, b, c = {}){ s.add(id+k, "path", { d:`M${X(a)} ${Y(0)}${track(f, a, b).replace("M", "L")}L${X(b)} ${Y(0)}Z` }, { fill:"b", fade:.35, ...c }); },
     dot(k, x, y, label, c = {}){ s.dot(id+k, X(x), Y(y), 6.5, { fill:c.c||"c" }); if(label) s.math(id+k+"t", label, X(x)+(c.dx??14), Y(y)+(c.dy??-12), { size:c.size||24, c:c.c||"c", align:c.align||"left" }); } };
 }
+// A walkthrough of one question. It shows under that question only, so it needs no topics, quiz or practice links.
+// walk([question id, subject id, group], title, card, [scene title, figure or null, step, step, ...], ...)
+const walk = ([qid, sid, group], title, card, ...scenes)=>LESSONS.push({ id:`walk-${qid}`, title, card, group, tier:"Competition", subjects:sid, topics:[], walks:[qid], practise:[], blurb:"One question worked through, step by step.",
+  scenes:scenes.map(([name, draw, first, ...rest])=>scene(draw ? { title:name, fig:true, size:30 } : name, draw ? [first[0], first[1], { ...(first[2]?.options || first[2]?.answer!==undefined ? { ask:first[2] } : first[2]), draw }] : first, ...rest)) });
+// A figure in the left half, drawn from real coordinates (y goes up). p: named points; l: lines like "AB" or ["AB", colour, dashed]; c: circles [x, y, radius, colour]; f: filled shapes [points, colour]; t: labels [words, x, y, colour]
+const figure = o=>s=>{
+  const P = o.p, all = [...Object.values(P), ...(o.c||[]).flatMap(([x, y, r])=>[[x-r, y-r], [x+r, y+r]])], xs = all.map(a=>a[0]), ys = all.map(a=>a[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const k = Math.min(226/(x1-x0), 236/(y1-y0)), X = x=>155+(x-(x0+x1)/2)*k, Y = y=>222-(y-(y0+y1)/2)*k, at = n=>[X(P[n][0]), Y(P[n][1])], mid = [155, 222];
+  (o.f||[]).forEach(([n, c], i)=>s.shape("ff"+i, [...n].map(at), { fill:c, fade:.22 }));
+  (o.c||[]).forEach(([x, y, r, c = "sub"], i)=>s.path("fc"+i, `M${X(x)-r*k} ${Y(y)}a${r*k} ${r*k} 0 1 0 ${2*r*k} 0a${r*k} ${r*k} 0 1 0 ${-2*r*k} 0`, { stroke:c, width:2.4 }));
+  (o.l||[]).forEach((l, i)=>{ const [n, c = "ink", dash] = Array.isArray(l) ? l : [l]; s.line("fl"+i, ...at(n[0]), ...at(n[1]), { stroke:c, width:3, ...(dash ? { dash:"6 6" } : {}) }); });
+  Object.keys(P).filter(n=>/^[A-Z]$/.test(n) && !(o.hide||"").includes(n)).forEach(n=>{ const [x, y] = at(n), [dx, dy] = o.d?.[n] || (()=>{ const a = x-mid[0], b = y-mid[1], h = Math.hypot(a, b)||1; return [a/h*17, b/h*17]; })(); s.dot("fd"+n, x, y, 4, { fill:"ink" }); s.text("ft"+n, n, x+dx, y+dy+7, { size:20, bold:true }); });
+  (o.t||[]).forEach(([w, x, y, c = "a"], i)=>s.text("fw"+i, w, X(x), Y(y)+6, { size:18, c, bold:true }));
+};

@@ -1,0 +1,565 @@
+{
+  "subject": "comp-maths-kangaroo",
+  "topics": [
+    {
+      "topic": "Questions 1 to 5",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "kang-01",
+          "marks": 5,
+          "level": 1,
+          "prompt": "What is the sum of all the two-digit multiples of 11?",
+          "answer": "495",
+          "hints": [
+            "$11 + 22 + \\dots + 99$ has 11 as a common factor."
+          ],
+          "solution": "$11(1 + 2 + \\dots + 9) = 11 \\times 45 = 495$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-02",
+          "marks": 5,
+          "level": 2,
+          "prompt": "Mia cycles to the coast at 20 km/h and comes back by the same road at 30 km/h. Her whole journey, not counting stops, takes 5 hours. How many kilometres does she cycle altogether?",
+          "answer": "120",
+          "hints": [
+            "Let the coast be $d$ km away. How long does each part take?"
+          ],
+          "solution": "If the coast is $d$ km away, $\\frac{d}{20} + \\frac{d}{30} = 5$.\n$\\frac{5d}{60} = 5$, so $d = 60$.\nShe cycles 120 km altogether.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-03",
+          "marks": 5,
+          "level": 3,
+          "prompt": "Four identical squares are placed side by side to make a rectangle with perimeter 100. What is the area of the rectangle?",
+          "answer": "400",
+          "hints": [
+            "How many sides of a square fit round the outside of the rectangle?"
+          ],
+          "solution": "With squares of side $s$, the rectangle is $4s$ by $s$ and its perimeter is $10s = 100$.\nSo $s = 10$, and the area is $4 \\times 10^2 = 400$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-04",
+          "marks": 5,
+          "level": 4,
+          "prompt": "What is the smallest positive integer whose digits multiply to give 84?",
+          "answer": "267",
+          "hints": [
+            "84 has a factor of 7, so one digit must be 7.",
+            "Can it be done with two digits?"
+          ],
+          "solution": "$84 = 7 \\times 12$. One digit must be 7, and the others multiply to 12.\n12 isn't a digit, so there are at least three digits. The other two are 2 and 6, or 3 and 4.\nThe smallest number starts with 2: it is 267.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-05",
+          "marks": 5,
+          "level": 5,
+          "prompt": "Three numbers are added together in pairs. The three totals are 151, 188 and 203. What is the largest of the three numbers?",
+          "answer": "120",
+          "hints": [
+            "What do you get if you add all three totals?"
+          ],
+          "solution": "Adding the three totals counts each number twice: $151 + 188 + 203 = 542$, so the numbers add to 271.\nThe largest number is what's left after taking away the smallest pair total: $271 - 151 = 120$.\n(The numbers are 68, 83 and 120.)",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Questions 6 to 10",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "kang-06",
+          "marks": 5,
+          "level": 6,
+          "prompt": "In a triangle, one angle is twice another. The third angle is 36° bigger than the smaller of those two. What is the size, in degrees, of the largest angle?",
+          "answer": "072",
+          "hints": [
+            "Call the smaller angle $x$ and write all three angles using $x$."
+          ],
+          "solution": "The angles are $x$, $2x$ and $x + 36$. They add to 180, so $4x = 144$ and $x = 36$.\nThe angles are 36°, 72° and 72°, so the largest is 72°.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-07",
+          "marks": 5,
+          "level": 7,
+          "prompt": "A rectangular grid is made of small squares, 6 rows by 10 columns. How many squares of all sizes can be seen in the grid?",
+          "answer": "175",
+          "hints": [
+            "How many 1 by 1 squares are there? How many positions are there for a 2 by 2 square?"
+          ],
+          "solution": "A $k$ by $k$ square has $(7 - k)$ positions one way and $(11 - k)$ the other.\n$60 + 45 + 32 + 21 + 12 + 5 = 175$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-08",
+          "marks": 5,
+          "level": 8,
+          "prompt": "How many three-digit numbers have an odd first digit, an even last digit and three different digits?",
+          "answer": "200",
+          "hints": [
+            "Choose the first and last digits before the middle one."
+          ],
+          "solution": "There are 5 choices for the first digit and 5 for the last, and these are always different from each other.\nThe middle digit can be any of the other 8.\n$5 \\times 5 \\times 8 = 200$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-09",
+          "marks": 5,
+          "level": 9,
+          "prompt": "What is the value of $40^2 - 39^2 + 38^2 - 37^2 + \\dots + 2^2 - 1^2$?",
+          "answer": "820",
+          "hints": [
+            "Use the difference of two squares on each pair."
+          ],
+          "solution": "$40^2 - 39^2 = 40 + 39$, $38^2 - 37^2 = 38 + 37$, and so on.\nThe total is $40 + 39 + 38 + \\dots + 1 = \\frac{40 \\times 41}{2} = 820$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-10",
+          "marks": 5,
+          "level": 10,
+          "prompt": "A 300 g salt solution is 10% salt. Some water evaporates until the solution is 15% salt. How many grams of water have evaporated?",
+          "answer": "100",
+          "hints": [
+            "The amount of salt doesn't change."
+          ],
+          "solution": "There are 30 g of salt throughout.\nAt the end, 30 g is 15% of the solution, so the solution weighs $30 \\div 0.15 = 200$ g.\n100 g of water has evaporated.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Questions 11 to 15",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "kang-11",
+          "marks": 5,
+          "level": 11,
+          "prompt": "The numbers 365, 617 and 1037 all leave the same remainder when divided by $d$. What is the largest possible value of $d$?",
+          "answer": "084",
+          "hints": [
+            "If two numbers leave the same remainder, what can you say about their difference?"
+          ],
+          "solution": "$d$ must divide the differences $617 - 365 = 252$ and $1037 - 617 = 420$.\nThe highest common factor of 252 and 420 is 84.\nCheck: all three leave remainder 29 when divided by 84.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-12",
+          "marks": 5,
+          "level": 12,
+          "prompt": "A circle has radius 13. Two parallel chords, of length 10 and 24, lie on opposite sides of the centre. Their ends are joined to make a trapezium. What is the area of the trapezium?",
+          "answer": "289",
+          "hints": [
+            "How far is each chord from the centre?"
+          ],
+          "solution": "Use the triangles made by a radius and half a chord. The chord of length 10 is $\\sqrt{13^2 - 5^2} = 12$ from the centre, and the chord of length 24 is $\\sqrt{13^2 - 12^2} = 5$ from it.\nThe chords are on opposite sides, so the height is $12 + 5 = 17$.\nThe area is $\\frac{10 + 24}{2} \\times 17 = 289$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-13",
+          "marks": 5,
+          "level": 13,
+          "prompt": "Positive integers $a$ and $b$ satisfy $a^2 - b^2 = 105$. What is the sum of all the possible values of $a$?",
+          "answer": "096",
+          "hints": [
+            "Factorise the left-hand side, and list the factor pairs of 105."
+          ],
+          "solution": "$(a - b)(a + b) = 105$, so the pair of factors is $1 \\times 105$, $3 \\times 35$, $5 \\times 21$ or $7 \\times 15$.\n$a$ is half the sum of the two factors: 53, 19, 13 or 11.\n$53 + 19 + 13 + 11 = 96$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-14",
+          "marks": 5,
+          "level": 14,
+          "prompt": "Three faces of a cuboid that meet at a corner have areas 24, 32 and 48. What is the volume of the cuboid?",
+          "answer": "192",
+          "hints": [
+            "Call the edges $a$, $b$ and $c$. What do you get if you multiply the three areas?"
+          ],
+          "solution": "$ab = 24$, $ac = 32$ and $bc = 48$, so $(abc)^2 = 24 \\times 32 \\times 48 = 36\\,864$.\nThe volume is $\\sqrt{36\\,864} = 192$.\n(The edges are 4, 6 and 8.)",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-15",
+          "marks": 5,
+          "level": 15,
+          "prompt": "In how many ways can 8 identical sweets be shared between 4 children, if some children may get none?",
+          "answer": "165",
+          "hints": [
+            "Put the sweets in a line. How many dividers do you need to split them into four groups?"
+          ],
+          "solution": "Put the 8 sweets in a line with 3 dividers to split them between the children.\nAny 3 of the 11 places can hold the dividers.\n$\\binom{11}{3} = \\frac{11 \\times 10 \\times 9}{6} = 165$.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Questions 16 to 20",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "kang-16",
+          "marks": 5,
+          "level": 16,
+          "prompt": "Given that $x + \\frac{1}{x} = 4$, what is the value of $x^4 + \\frac{1}{x^4}$?",
+          "answer": "194",
+          "hints": [
+            "Square the equation. Then do it again."
+          ],
+          "solution": "Squaring gives $x^2 + 2 + \\frac{1}{x^2} = 16$, so $x^2 + \\frac{1}{x^2} = 14$.\nSquaring again gives $x^4 + 2 + \\frac{1}{x^4} = 196$, so $x^4 + \\frac{1}{x^4} = 194$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-17",
+          "marks": 5,
+          "level": 17,
+          "prompt": "$ABCD$ is a square with side 20. $E$ is the midpoint of $BC$ and $F$ is the midpoint of $CD$. The lines $AE$ and $BF$ meet at $P$. What is the area of the quadrilateral $APFD$?",
+          "answer": "220",
+          "hints": [
+            "Take triangles away from the square.",
+            "Triangles $ABE$ and $BCF$ are congruent. What is the angle between $AE$ and $BF$?"
+          ],
+          "solution": "Triangles $ABE$ and $BCF$ are congruent, each with area $\\frac{1}{2} \\times 20 \\times 10 = 100$. One is the other turned through $90°$, so $AE$ and $BF$ are perpendicular.\nTriangle $APB$ is similar to triangle $ABE$, with hypotenuses $AB = 20$ and $AE = \\sqrt{500}$. Its area is $\\frac{400}{500} \\times 100 = 80$.\n$APFD$ is the square without triangles $APB$ and $BCF$: $400 - 80 - 100 = 220$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-18",
+          "marks": 5,
+          "level": 18,
+          "prompt": "$n$ is an even three-digit number, and the last three digits of $n^2$ are the digits of $n$ in the same order. What is $n$?",
+          "answer": "376",
+          "hints": [
+            "$n^2 - n$ must be a multiple of 1000.",
+            "$n$ and $n - 1$ share no factors, so one is a multiple of 8 and the other is a multiple of 125."
+          ],
+          "solution": "$n(n-1)$ is a multiple of $1000 = 8 \\times 125$. Since $n$ and $n - 1$ share no factors, each of 8 and 125 divides one of them.\n$n$ is even, so 8 divides $n$. If 125 did too, $n$ would be a multiple of 1000, so 125 divides $n - 1$.\nThe odd multiples of 125 give $n = 126, 376, 626$ or $876$. Only 376 is a multiple of 8.\nCheck: $376^2 = 141\\,376$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-19",
+          "marks": 5,
+          "level": 19,
+          "prompt": "In how many ways can three different numbers be chosen from 1, 2, 3, ..., 20 so that their sum is a multiple of 3?",
+          "answer": "384",
+          "hints": [
+            "Sort the numbers by their remainder when divided by 3.",
+            "Which three remainders add to a multiple of 3?"
+          ],
+          "solution": "By remainder: 6 numbers leave 0, 7 leave 1 and 7 leave 2.\nThe remainders must be all the same or all different.\nAll the same: $\\binom{6}{3} + \\binom{7}{3} + \\binom{7}{3} = 20 + 35 + 35 = 90$. All different: $6 \\times 7 \\times 7 = 294$.\n$90 + 294 = 384$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-20",
+          "marks": 5,
+          "level": 20,
+          "prompt": "The first term of a sequence is 2. Each term $t$ is followed by $\\frac{1}{1 - t}$. What is the sum of the first 600 terms?",
+          "answer": "300",
+          "hints": [
+            "Write out the first few terms."
+          ],
+          "solution": "The terms are $2, -1, \\frac{1}{2}, 2, \\dots$, so the sequence repeats every three terms.\nEach group of three adds to $2 - 1 + \\frac{1}{2} = \\frac{3}{2}$.\n600 terms make 200 groups, so the sum is $200 \\times \\frac{3}{2} = 300$.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Mock paper (save for last)",
+      "category": "Mock paper",
+      "questions": [
+        {
+          "id": "kang-21",
+          "marks": 5,
+          "level": 1,
+          "prompt": "What is 25% of 40% of 2500?",
+          "answer": "250",
+          "hints": [
+            "Find 40% of 2500 first."
+          ],
+          "solution": "40% of 2500 is 1000, and 25% of 1000 is 250.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-22",
+          "marks": 5,
+          "level": 2,
+          "prompt": "A shop has 500 pencils and packs them in boxes of 12. It fills as many boxes as it can. How many more pencils would it need to fill one more box?",
+          "answer": "004",
+          "hints": [
+            "What is the remainder when 500 is divided by 12?"
+          ],
+          "solution": "$500 = 41 \\times 12 + 8$, so 8 pencils are left over.\nIt needs $12 - 8 = 4$ more, written 004.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-23",
+          "marks": 5,
+          "level": 3,
+          "prompt": "The angles of a quadrilateral are in the ratio $2 : 3 : 5 : 8$. What is the size, in degrees, of the largest angle?",
+          "answer": "160",
+          "hints": [
+            "The angles add to 360°. How many parts are there?"
+          ],
+          "solution": "There are $2 + 3 + 5 + 8 = 18$ parts, and $360 \\div 18 = 20$.\nThe largest angle is $8 \\times 20 = 160$ degrees.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-24",
+          "marks": 5,
+          "level": 4,
+          "prompt": "A train leaves at 08:47 and arrives at 14:12 on the same day. How many minutes does the journey take?",
+          "answer": "325",
+          "hints": [
+            "Go from 08:47 to 13:47 first."
+          ],
+          "solution": "From 08:47 to 13:47 is 5 hours, which is 300 minutes. From 13:47 to 14:12 is 25 minutes.\nThe total is 325 minutes.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-25",
+          "marks": 5,
+          "level": 5,
+          "prompt": "Seven consecutive odd numbers add up to 777. What is the largest of them?",
+          "answer": "117",
+          "hints": [
+            "The middle number is the mean."
+          ],
+          "solution": "The middle number is the mean, $777 \\div 7 = 111$.\nThe largest is three odd numbers further on: $111 + 3 \\times 2 = 117$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-26",
+          "marks": 5,
+          "level": 6,
+          "prompt": "How many three-digit numbers are multiples of 5 but not multiples of 2?",
+          "answer": "090",
+          "hints": [
+            "What must the last digit be?"
+          ],
+          "solution": "The last digit must be 5. There are 9 choices for the first digit and 10 for the second.\n$9 \\times 10 = 90$, written 090.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-27",
+          "marks": 5,
+          "level": 7,
+          "prompt": "A wooden cube with edges of length 10 cm is painted on all six faces. It is then cut into cubes with edges of length 1 cm. How many of the small cubes have no paint on them?",
+          "answer": "512",
+          "hints": [
+            "Imagine peeling off the outside layer."
+          ],
+          "solution": "The cubes with no paint are the ones left when the outside layer is removed.\nThey make a cube with edges of length $10 - 2 = 8$ cm, and $8^3 = 512$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-28",
+          "marks": 5,
+          "level": 8,
+          "prompt": "A right-angled triangle has a hypotenuse of length 41 and another side of length 9. What is its area?",
+          "answer": "180",
+          "hints": [
+            "Find the third side with Pythagoras' theorem. The difference of two squares makes it quicker."
+          ],
+          "solution": "The square of the third side is $41^2 - 9^2 = 32 \\times 50 = 1600$, so its length is 40.\nThe area is $\\frac{1}{2} \\times 9 \\times 40 = 180$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-29",
+          "marks": 5,
+          "level": 9,
+          "prompt": "What is the largest three-digit multiple of 7 whose digits are all odd?",
+          "answer": "973",
+          "hints": [
+            "Start near 999 and go down in 7s. Which ones can you skip?"
+          ],
+          "solution": "$7 \\times 142 = 994$, so the multiples of 7 going down are 994, 987, 980, 973, ...\n994, 987 and 980 all have an even digit. In 973 every digit is odd, so the answer is 973.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-30",
+          "marks": 5,
+          "level": 10,
+          "prompt": "In how many different ways can the letters of the word BANANA be arranged in a row?",
+          "answer": "060",
+          "hints": [
+            "Choose the places for the As first, then the B."
+          ],
+          "solution": "There are 6 places. The three As can go in $\\frac{6 \\times 5 \\times 4}{3 \\times 2 \\times 1} = 20$ ways.\nThe B can go in any of the 3 places left, and the Ns fill the rest.\n$20 \\times 3 = 60$, written 060.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-31",
+          "marks": 5,
+          "level": 11,
+          "prompt": "Two numbers have a sum of 10 and a product of 12. What is the sum of their cubes?",
+          "answer": "640",
+          "hints": [
+            "You don't need to find the numbers. Expand $(x + y)^3$."
+          ],
+          "solution": "$(x + y)^3 = x^3 + y^3 + 3xy(x + y)$.\nSo $x^3 + y^3 = 10^3 - 3 \\times 12 \\times 10 = 1000 - 360 = 640$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-32",
+          "marks": 5,
+          "level": 12,
+          "prompt": "$ABCD$ is a rectangle with $AB = 20$ and $BC = 15$. The point $P$ lies on the diagonal $AC$, and $BP$ is perpendicular to $AC$. What is the area of triangle $ABP$?",
+          "answer": "096",
+          "hints": [
+            "Find $AC$ first.",
+            "Triangle $ABP$ is similar to triangle $ACB$. What is the scale factor?"
+          ],
+          "solution": "$AC = \\sqrt{20^2 + 15^2} = 25$.\nTriangles $ABP$ and $ACB$ share the angle at $A$ and both have a right angle, so they are similar. Their hypotenuses are 20 and 25, so the scale factor is $\\frac{4}{5}$.\nThe area of triangle $ACB$ is 150, so the area of $ABP$ is $150 \\times \\frac{16}{25} = 96$, written 096.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-33",
+          "marks": 5,
+          "level": 13,
+          "prompt": "How many positive integers less than 1000 have exactly three factors?",
+          "answer": "011",
+          "hints": [
+            "Factors usually come in pairs. When is there an odd number of them?"
+          ],
+          "solution": "Factors come in pairs unless the number is a square. A number with exactly three factors, 1, $p$ and $p^2$, must be the square of a prime.\n$31^2 = 961$ and $37^2 = 1369$, so the prime can be 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 or 31.\nThere are 11, written 011.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-34",
+          "marks": 5,
+          "level": 14,
+          "prompt": "A train travels at a steady speed. It takes 12 seconds to pass a signal, and 30 seconds from entering a tunnel of length 360 m to being completely out of it. What is the length, in metres, of the train?",
+          "answer": "240",
+          "hints": [
+            "In 12 seconds the train travels its own length.",
+            "How far does it travel in the 30 seconds?"
+          ],
+          "solution": "In 12 seconds the train travels its own length. In 30 seconds it travels its own length and 360 m more.\nSo it travels 360 m in the extra 18 seconds, which is 20 m/s. Its length is $12 \\times 20 = 240$ m.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-35",
+          "marks": 5,
+          "level": 15,
+          "prompt": "In how many ways can three boys and three girls stand in a line so that no two boys are next to each other?",
+          "answer": "144",
+          "hints": [
+            "Line up the girls first. Where can the boys go?"
+          ],
+          "solution": "The girls can line up in $3 \\times 2 \\times 1 = 6$ ways. This leaves 4 gaps, counting the two ends.\nThe boys must go in different gaps: $4 \\times 3 \\times 2 = 24$ ways.\n$6 \\times 24 = 144$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-36",
+          "marks": 5,
+          "level": 16,
+          "prompt": "What are the last three digits of $7^{2026}$?",
+          "answer": "649",
+          "hints": [
+            "$7^4 = 2401$. Look at the last three digits of powers of 2401.",
+            "$2401^k = (1 + 2400)^k$, and $2400^2$ ends in four zeros."
+          ],
+          "solution": "$7^4 = 2401$ and $2026 = 4 \\times 506 + 2$, so $7^{2026} = 2401^{506} \\times 49$.\nExpand $(1 + 2400)^{506}$. Every term with $2400^2$ or more ends in 000, so the last three digits match those of $1 + 506 \\times 2400 = 1\\,214\\,401$, which are 401.\n$401 \\times 49 = 19\\,649$, so the last three digits are 649.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-37",
+          "marks": 5,
+          "level": 17,
+          "prompt": "A circle has centre $O$ and radius 20. The point $P$ is 29 from $O$. The two tangents from $P$ touch the circle at $A$ and $B$. What is the area of the quadrilateral $OAPB$?",
+          "answer": "420",
+          "hints": [
+            "A tangent is perpendicular to the radius at the point where it touches."
+          ],
+          "solution": "Angle $OAP$ is a right angle, so $AP = \\sqrt{29^2 - 20^2} = \\sqrt{441} = 21$.\nTriangle $OAP$ has area $\\frac{1}{2} \\times 20 \\times 21 = 210$. Triangle $OBP$ is the same, so the total is 420.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-38",
+          "marks": 5,
+          "level": 18,
+          "prompt": "What is the sum of all the positive integers $n$ for which $\\frac{n^2}{n + 6}$ is an integer?",
+          "answer": "051",
+          "hints": [
+            "Find a multiple of $n + 6$ that is close to $n^2$.",
+            "$n^2 = (n + 6)(n - 6) + 36$."
+          ],
+          "solution": "$n^2 = (n+6)(n-6) + 36$, so $n + 6$ must be a factor of 36.\n$n + 6$ is bigger than 6, so it is 9, 12, 18 or 36. This gives $n = 3, 6, 12, 30$.\nThe sum is $3 + 6 + 12 + 30 = 51$, written 051.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-39",
+          "marks": 5,
+          "level": 19,
+          "prompt": "In how many ways can 30 be written as the sum of three different positive integers? (The order does not matter, so $5 + 10 + 15$ and $15 + 10 + 5$ count as the same way.)",
+          "answer": "061",
+          "hints": [
+            "Count the ordered ways first: put two dividers in the gaps in a row of 30 dots.",
+            "Then take out the ones with repeats, and divide by the number of orders."
+          ],
+          "solution": "Count in order first. Put 30 dots in a row and choose 2 of the 29 gaps for dividers: $\\frac{29 \\times 28}{2} = 406$ ways.\nNow remove the ones with equal numbers. If two are equal to $a$, the third is $30 - 2a$, so $a$ can be 1 to 14. One of these, $a = 10$, has all three equal and gives 1 order. The other 13 give 3 orders each, which is 39.\n$406 - 1 - 39 = 366$ ordered ways use three different numbers. Each set has 6 orders, so there are $366 \\div 6 = 61$ ways, written 061.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "kang-40",
+          "marks": 5,
+          "level": 20,
+          "prompt": "A function $f$ on the positive integers has $f(1) = 1$. For every positive integer $n$, $f(2n) = f(n)$ and $f(2n + 1) = f(n) + 1$. For how many integers $n$ from 1 to 1023 is $f(n) = 4$?",
+          "answer": "210",
+          "hints": [
+            "Work out $f(n)$ for the first few values of $n$, and write $n$ in binary.",
+            "$f(n)$ counts the 1s in the binary form of $n$."
+          ],
+          "solution": "Write $n$ in binary. Going from $n$ to $2n$ puts a 0 on the end, and going from $n$ to $2n + 1$ puts a 1 on the end.\nSo $f(n)$ is the number of 1s in the binary form of $n$.\nThe numbers from 1 to 1023 are the ones with up to 10 binary digits. We choose which 4 of the 10 places hold a 1:\n$\\frac{10 \\times 9 \\times 8 \\times 7}{4 \\times 3 \\times 2 \\times 1} = 210$.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    }
+  ]
+}

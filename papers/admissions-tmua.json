@@ -1,0 +1,213 @@
+{
+  "subject": "admissions-tmua",
+  "papers": [
+    {
+      "key": "practice-1",
+      "kind": "practice",
+      "title": "Paper 1: Applications of Mathematical Knowledge (Set A)",
+      "minutes": 75,
+      "marks": 20,
+      "calc": false,
+      "note": "No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 20,
+          "ids": [
+            "tmua-p1-alg-01",
+            "tmua-p1-coord-01",
+            "tmua-p1-exp-01",
+            "tmua-p1-seq-01",
+            "tmua-p1-trig-02",
+            "tmua-p1-alg-03",
+            "tmua-p1-alg-04",
+            "tmua-p1-coord-03",
+            "tmua-p1-diff-03",
+            "tmua-p1-exp-03",
+            "tmua-p1-graph-01",
+            "tmua-p1-int-02",
+            "tmua-p1-seq-03",
+            "tmua-p1-trig-01",
+            "tmua-p1-alg-05",
+            "tmua-p1-coord-04",
+            "tmua-p1-diff-05",
+            "tmua-p1-exp-05",
+            "tmua-p1-seq-05",
+            "tmua-p1-trig-05"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice-2",
+      "kind": "practice",
+      "title": "Paper 2: Mathematical Reasoning (Set A)",
+      "minutes": 75,
+      "marks": 20,
+      "calc": false,
+      "note": "No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 20,
+          "ids": [
+            "tmua-p2-flaw-01",
+            "tmua-p2-log-01",
+            "tmua-p2-log-02",
+            "tmua-p2-proof-01",
+            "tmua-p2-quant-01",
+            "tmua-p2-flaw-02",
+            "tmua-p2-flaw-03",
+            "tmua-p2-log-003",
+            "tmua-p2-log-03",
+            "tmua-p2-log-04",
+            "tmua-p2-proof-02",
+            "tmua-p2-proof-03",
+            "tmua-p2-quant-02",
+            "tmua-p2-quant-03",
+            "tmua-p2-flaw-04",
+            "tmua-p2-log-006",
+            "tmua-p2-log-05",
+            "tmua-p2-proof-04",
+            "tmua-p2-quant-04",
+            "tmua-p2-quant-05"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice-1b",
+      "kind": "practice",
+      "title": "Paper 1: Applications of Mathematical Knowledge (Set B)",
+      "minutes": 75,
+      "marks": 20,
+      "calc": false,
+      "note": "No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 20,
+          "ids": [
+            "tmua-p1-alg-02",
+            "tmua-p1-coord-02",
+            "tmua-p1-exp-02",
+            "tmua-p1-seq-02",
+            "tmua-p1-trig-03",
+            "tmua-p1-alg-003",
+            "tmua-p1-alg-004",
+            "tmua-p1-coord-05",
+            "tmua-p1-diff-04",
+            "tmua-p1-exp-04",
+            "tmua-p1-graph-05",
+            "tmua-p1-int-05",
+            "tmua-p1-seq-04",
+            "tmua-p1-trig-04",
+            "tmua-p1-alg-006",
+            "tmua-p1-dif-006",
+            "tmua-p1-geo-006",
+            "tmua-p1-log-006",
+            "tmua-p1-seq-006",
+            "tmua-p1-trg-002"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice-2b",
+      "kind": "practice",
+      "title": "Paper 2: Mathematical Reasoning (Set B)",
+      "minutes": 75,
+      "marks": 20,
+      "calc": false,
+      "note": "No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 20,
+          "ids": [
+            "tmua-p2-log-001",
+            "tmua-p2-log-002",
+            "tmua-p2-log-008",
+            "tmua-p2-prf-001",
+            "tmua-p2-qnt-002",
+            "tmua-p2-log-004",
+            "tmua-p2-log-010",
+            "tmua-p2-log-011",
+            "tmua-p2-prf-002",
+            "tmua-p2-prf-003",
+            "tmua-p2-prf-004",
+            "tmua-p2-prf-009",
+            "tmua-p2-prf-010",
+            "tmua-p2-qnt-005",
+            "tmua-p2-flaw-05",
+            "tmua-p2-log-007",
+            "tmua-p2-log-014",
+            "tmua-p2-proof-05",
+            "tmua-p2-qnt-006",
+            "tmua-p2-qnt-007"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grade-6",
+      "kind": "grade",
+      "grade": "Core",
+      "title": "Core Skills Practice Set",
+      "minutes": 45,
+      "marks": 12,
+      "calc": false,
+      "note": "1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 12,
+          "ids": [
+            "tmua-p1-alg-01",
+            "tmua-p1-coord-01",
+            "tmua-p1-diff-01",
+            "tmua-p1-exp-01",
+            "tmua-p1-seq-01",
+            "tmua-p1-trig-02",
+            "tmua-p1-alg-03",
+            "tmua-p1-coord-03",
+            "tmua-p1-diff-03",
+            "tmua-p1-exp-03",
+            "tmua-p1-seq-03",
+            "tmua-p1-trig-01"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grade-75",
+      "kind": "grade",
+      "grade": "Stretch",
+      "title": "Stretch Problem Set",
+      "minutes": 45,
+      "marks": 12,
+      "calc": false,
+      "note": "1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 12,
+          "ids": [
+            "tmua-p1-alg-03",
+            "tmua-p1-coord-03",
+            "tmua-p1-seq-03",
+            "tmua-p1-trig-01",
+            "tmua-p1-alg-05",
+            "tmua-p1-coord-04",
+            "tmua-p1-diff-05",
+            "tmua-p1-exp-05",
+            "tmua-p1-graph-03",
+            "tmua-p1-int-04",
+            "tmua-p1-seq-05",
+            "tmua-p1-trig-05"
+          ]
+        }
+      ]
+    }
+  ]
+}

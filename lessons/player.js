@@ -407,8 +407,8 @@ function openAsk(q, i){
 function finished(){
   P.over = true; const l = P.lesson, asked = P.steps.map((s, i)=>s.ask && !s.ask.sliders ? i : -1).filter(i=>i>=0), got = asked.filter(i=>P.first[i]).length;
   if(asked.every(i=>P.answered.has(i))) save(DONE_KEY, { ...load(DONE_KEY, {}), [l.id]:{ t:Date.now(), got, of:asked.length } });
-  const next = LESSONS.slice(LESSONS.indexOf(l)+1).find(x=>x.group===l.group);
-  $("#finish").innerHTML = `<h2 tabindex="-1">${asked.length && got===asked.length ? "Lesson finished, all right first time" : "Lesson finished"}</h2><p class="score" aria-hidden="true">${asked.map(i=>`<span class="${P.first[i] ? "yes" : ""}">${P.first[i] ? "★" : "☆"}</span>`).join("")}</p><p>You got ${got} of ${asked.length} questions right first time. Now try some exam-style questions on this topic.</p><div class="row">${questionLinks(l).map(([t, h])=>`<a class="btn" href="${esc(h)}">${esc(t)}</a>`).join("")}${next ? `<a class="btn quiet" href="?lesson=${next.id}">Next: ${esc(next.title)}</a>` : `<a class="btn quiet" href="index.html">All lessons</a>`}</div>`;
+  const next = LESSONS.slice(LESSONS.indexOf(l)+1).find(x=>x.group===l.group), solo = !!l.walks && !l.topics.length;      // solo: works through one question, shown under that question
+  $("#finish").innerHTML = `<h2 tabindex="-1">${asked.length && got===asked.length ? "Lesson finished, all right first time" : "Lesson finished"}</h2><p class="score" aria-hidden="true">${asked.map(i=>`<span class="${P.first[i] ? "yes" : ""}">${P.first[i] ? "★" : "☆"}</span>`).join("")}</p><p>You got ${got} of ${asked.length} questions right first time. ${solo ? "Now write out the whole solution yourself without looking." : "Now try some exam-style questions on this topic."}</p><div class="row">${questionLinks(l).map(([t, h])=>`<a class="btn" href="${esc(h)}">${esc(t)}</a>`).join("")}${solo ? "" : next ? `<a class="btn quiet" href="?lesson=${next.id}">Next: ${esc(next.title)}</a>` : `<a class="btn quiet" href="index.html">All lessons</a>`}</div>`;
   $("#finish").hidden = false; $("#finish h2").focus({ preventScroll:true }); $("#finish").scrollIntoView({ block:"nearest" }); celebrate($("#finish"), 80);
 }
 
@@ -426,7 +426,7 @@ const backLink = ()=>onStop ? [`‹ ${FROM.get("name") || "Course path"}`, toSit
 function listPage(){
   const done = load(DONE_KEY, {});
   $("#app").innerHTML = `<nav class="crumbs"><a href="${HOME}">‹ kelvincard</a></nav><h1>Animated lessons</h1><p class="lead">Short animated lessons that talk you through worked examples and stop to ask you questions. Subtitles are always on unless you turn them off.</p>
-    ${[...new Set(LESSONS.map(l=>l.group))].map(g=>`<h2 class="group">${esc(g)}</h2><ul class="picks">${LESSONS.filter(l=>l.group===g).map(l=>{ const qs = l.scenes.flatMap(s=>s.steps).filter(s=>s.ask && !s.ask.sliders).length, d = done[l.id];
+    ${[...new Set(LESSONS.filter(l=>l.topics.length).map(l=>l.group))].map(g=>`<h2 class="group">${esc(g)}</h2><ul class="picks">${LESSONS.filter(l=>l.group===g).map(l=>{ const qs = l.scenes.flatMap(s=>s.steps).filter(s=>s.ask && !s.ask.sliders).length, d = done[l.id];
       return `<li><a class="card pick" href="?lesson=${l.id}"><div class="pick-art"><svg viewBox="0 0 400 170" aria-hidden="true" ${l.art ? "" : `data-card="${l.id}"`}>${l.art||""}</svg></div><div class="pick-text"><h2>${esc(l.title)}</h2><p>${esc(l.blurb)}</p><p class="meta">${esc(l.tier)} · ${Math.max(1, Math.round(lessonLength(l)/60))} min plus ${qs} questions${d ? ` · <span class="done">✓ Finished, ${d.got} of ${d.of} right first time</span>` : ""}</p></div></a></li>`; }).join("")}</ul>`).join("")}`;
   document.querySelectorAll("[data-card]").forEach(v=>new Stage(v).math("m", LESSONS.find(l=>l.id===v.dataset.card).card, 200, 98, { size:38, fit:350, c:"a", enter:false }));
 }

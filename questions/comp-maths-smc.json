@@ -1,0 +1,1974 @@
+{
+  "subject": "comp-maths-smc",
+  "topics": [
+    {
+      "topic": "Number",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "smc-n01",
+          "marks": 4,
+          "level": 2,
+          "prompt": "What is the value of $2026^2 - 2025^2 - 4000$?",
+          "choices": [
+            "51",
+            "52",
+            "101",
+            "151",
+            "4051"
+          ],
+          "answer": "A",
+          "hints": [
+            "You don't need to square anything. Use the difference of two squares."
+          ],
+          "solution": "$2026^2 - 2025^2 = (2026 - 2025)(2026 + 2025) = 4051$.\n$4051 - 4000 = 51$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n02",
+          "marks": 4,
+          "level": 4,
+          "prompt": "How many of the integers from 1 to 100 are multiples of 3 or multiples of 4, but not of both?",
+          "choices": [
+            "33",
+            "42",
+            "50",
+            "58",
+            "66"
+          ],
+          "answer": "B",
+          "hints": [
+            "Count the multiples of 3 and of 4 separately. Which numbers have you counted twice?",
+            "A number that is a multiple of both is a multiple of 12."
+          ],
+          "solution": "There are 33 multiples of 3 and 25 multiples of 4.\nThe 8 multiples of 12 are in both lists, and we want them in neither.\n$33 + 25 - 2 \\times 8 = 42$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n03",
+          "marks": 4,
+          "level": 6,
+          "prompt": "What is the units digit of $3^{2027} + 7^{2027}$?",
+          "choices": [
+            "0",
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write down the units digits of the first few powers of 3, and of 7.",
+            "Both patterns repeat every four powers."
+          ],
+          "solution": "Units digits of powers of 3 go 3, 9, 7, 1 and repeat. For powers of 7 they go 7, 9, 3, 1.\n$2027 = 4 \\times 506 + 3$, so we want the third in each pattern: 7 and 3.\n$7 + 3 = 10$, so the units digit is 0.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n04",
+          "marks": 4,
+          "level": 7,
+          "prompt": "What is the sum of the digits of the number $10^{20} - 20$?",
+          "choices": [
+            "162",
+            "170",
+            "171",
+            "179",
+            "180"
+          ],
+          "answer": "B",
+          "hints": [
+            "Try $10^4 - 20$ first and look at the digits."
+          ],
+          "solution": "$10^{20} - 20$ has 20 digits: eighteen 9s, then an 8, then a 0.\nThe digit sum is $18 \\times 9 + 8 = 170$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n05",
+          "marks": 4,
+          "level": 8,
+          "prompt": "How many of the factors of 3600 are square numbers?",
+          "choices": [
+            "4",
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "answer": "E",
+          "hints": [
+            "Write 3600 as a product of primes.",
+            "In a square number every prime has an even power."
+          ],
+          "solution": "$3600 = 2^4 \\times 3^2 \\times 5^2$.\nA square factor uses $2^0$, $2^2$ or $2^4$, then $3^0$ or $3^2$, then $5^0$ or $5^2$.\nThat gives $3 \\times 2 \\times 2 = 12$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n06",
+          "marks": 4,
+          "level": 12,
+          "prompt": "How many zeros are there at the end of the number $\\frac{100!}{50!}$?",
+          "choices": [
+            "12",
+            "13",
+            "14",
+            "20",
+            "24"
+          ],
+          "answer": "A",
+          "hints": [
+            "Each zero at the end needs a factor 2 and a factor 5. Which are rarer?",
+            "Remember that 25, 50, 75 and 100 each have two factors of 5."
+          ],
+          "solution": "Zeros are limited by factors of 5, since there are plenty of 2s.\n$100!$ has $20 + 4 = 24$ factors of 5, and $50!$ has $10 + 2 = 12$.\nDividing leaves $24 - 12 = 12$, so there are 12 zeros.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n07",
+          "marks": 4,
+          "level": 9,
+          "prompt": "What is the smallest positive integer $n$ for which $540n$ is a cube number?",
+          "choices": [
+            "10",
+            "15",
+            "20",
+            "30",
+            "50"
+          ],
+          "answer": "E",
+          "hints": [
+            "Write 540 as a product of primes. What powers does a cube have?"
+          ],
+          "solution": "$540 = 2^2 \\times 3^3 \\times 5$.\nTo make every power a multiple of 3 we need one more 2 and two more 5s.\n$n = 2 \\times 5^2 = 50$, and $540 \\times 50 = 27\\,000 = 30^3$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n08",
+          "marks": 4,
+          "level": 10,
+          "prompt": "What is the remainder when $1! + 2! + 3! + \\dots + 100!$ is divided by 12?",
+          "choices": [
+            "0",
+            "3",
+            "6",
+            "9",
+            "11"
+          ],
+          "answer": "D",
+          "hints": [
+            "What is the remainder when $4!$ is divided by 12? What about $5!$?"
+          ],
+          "solution": "$4! = 24$ is a multiple of 12, and so is every factorial after it.\nOnly $1! + 2! + 3! = 1 + 2 + 6 = 9$ matters, so the remainder is 9.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n09",
+          "marks": 4,
+          "level": 16,
+          "prompt": "For how many integers $n$ is $\\frac{n^2 + 11}{n + 1}$ an integer?",
+          "choices": [
+            "3",
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": "E",
+          "hints": [
+            "Divide $n^2 + 11$ by $n + 1$ and look at the remainder.",
+            "Don't forget negative values of $n$."
+          ],
+          "solution": "$n^2 + 11 = (n+1)(n-1) + 12$, so the fraction equals $n - 1 + \\frac{12}{n+1}$.\nIt is an integer exactly when $n + 1$ is a factor of 12.\n12 has 6 positive factors and 6 negative ones, so there are 12 values of $n$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n10",
+          "marks": 4,
+          "level": 18,
+          "prompt": "How many pairs of positive integers $(x, y)$ satisfy $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{12}$?\n(The pairs $(x, y)$ and $(y, x)$ count as different if $x \\neq y$.)",
+          "choices": [
+            "7",
+            "8",
+            "12",
+            "13",
+            "15"
+          ],
+          "answer": "E",
+          "hints": [
+            "Clear the fractions, then add a number to both sides so that one side factorises."
+          ],
+          "solution": "Multiplying up gives $xy - 12x - 12y = 0$, so $(x-12)(y-12) = 144$.\nBoth $x$ and $y$ are more than 12, so both brackets are positive.\n$144 = 2^4 \\times 3^2$ has $5 \\times 3 = 15$ factors, and each one gives a pair.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n11",
+          "marks": 4,
+          "level": 20,
+          "prompt": "What is the remainder when $2^{2026}$ is divided by 49?",
+          "choices": [
+            "2",
+            "16",
+            "30",
+            "37",
+            "44"
+          ],
+          "answer": "E",
+          "hints": [
+            "Look for a power of 2 that leaves remainder 1. Start with $2^7 = 128$.",
+            "$2^{21}$ leaves remainder 1."
+          ],
+          "solution": "$2^7 = 128$ leaves remainder 30.\n$2^{14}$ leaves the same remainder as $30^2 = 900$, which is 18.\n$2^{21}$ leaves the same remainder as $30 \\times 18 = 540 = 11 \\times 49 + 1$, which is 1.\n$2026 = 21 \\times 96 + 10$, so we need $2^{10} = 1024 = 20 \\times 49 + 44$. The remainder is 44.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f01",
+          "marks": 4,
+          "level": 21,
+          "prompt": "What is the sum of all the positive integers $n$ for which $n^2 + 20n + 4$ is a square number?",
+          "choices": [
+            "5",
+            "15",
+            "19",
+            "20",
+            "25"
+          ],
+          "answer": "D",
+          "hints": [
+            "Complete the square, then use the difference of two squares.",
+            "The two factors have to be both even."
+          ],
+          "solution": "Let $n^2 + 20n + 4 = m^2$. Then $(n+10)^2 - m^2 = 96$, so $(n + 10 - m)(n + 10 + m) = 96$.\nThe two factors differ by $2m$, so both are even: $2 \\times 48$, $4 \\times 24$, $6 \\times 16$ or $8 \\times 12$.\nHalf of each sum gives $n + 10 = 25, 14, 11, 10$, so $n = 15, 4, 1, 0$.\n$n$ is positive, so the sum is $15 + 4 + 1 = 20$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f02",
+          "marks": 4,
+          "level": 23,
+          "prompt": "What is the largest three-digit number that is equal to 19 times the sum of its digits?",
+          "answer": "399",
+          "hints": [
+            "Call the digits $a$, $b$ and $c$, and write the number as $100a + 10b + c$.",
+            "How big can $b + 2c$ be?"
+          ],
+          "solution": "$100a + 10b + c = 19(a + b + c)$ simplifies to $81a = 9b + 18c$, so $9a = b + 2c$.\n$b + 2c$ is at most $9 + 18 = 27$, so $a$ is at most 3.\nWhen $a = 3$ we need $b = c = 9$, giving 399.\nCheck: $19 \\times 21 = 399$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f04",
+          "marks": 4,
+          "level": 25,
+          "prompt": "For a positive number $x$, $\\lfloor x \\rfloor$ means the largest integer that is not more than $x$. For example, $\\lfloor 3.7 \\rfloor = 3$. What is the value of $\\lfloor \\sqrt{1} \\rfloor + \\lfloor \\sqrt{2} \\rfloor + \\lfloor \\sqrt{3} \\rfloor + \\dots + \\lfloor \\sqrt{99} \\rfloor$?",
+          "answer": "615",
+          "hints": [
+            "For how many values of $k$ is $\\lfloor \\sqrt{k} \\rfloor = 1$? How many give 2?",
+            "The value $m$ appears $2m + 1$ times."
+          ],
+          "solution": "$\\lfloor \\sqrt{k} \\rfloor = m$ when $m^2 \\le k < (m+1)^2$, which is $2m + 1$ values of $k$.\nThe numbers 1 to 99 are complete groups for $m = 1$ to $9$.\nThe sum is $\\sum m(2m+1) = 2(1^2 + \\dots + 9^2) + (1 + \\dots + 9) = 2 \\times 285 + 45 = 615$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n12",
+          "marks": 4,
+          "level": 5,
+          "prompt": "What is the smallest integer greater than 1 that leaves remainder 1 when it is divided by 4, by 5 and by 6?",
+          "choices": [
+            "21",
+            "31",
+            "41",
+            "60",
+            "61"
+          ],
+          "answer": "E",
+          "hints": [
+            "Take 1 away from the number. What do you know about what's left?"
+          ],
+          "solution": "Taking away 1 leaves a multiple of 4, 5 and 6.\nThe smallest is their lowest common multiple, 60. So the number is $60 + 1 = 61$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n13",
+          "marks": 4,
+          "level": 4,
+          "prompt": "The five-digit number $4d7d2$ is a multiple of 9. The two missing digits, $d$, are the same. What is the value of $d$?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "answer": "E",
+          "hints": [
+            "What do you know about the digit sum of a multiple of 9?"
+          ],
+          "solution": "The digit sum is $4 + d + 7 + d + 2 = 13 + 2d$, and it must be a multiple of 9.\n$13 + 2d$ is odd and between 13 and 31, so it is 27. That gives $d = 7$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n14",
+          "marks": 4,
+          "level": 11,
+          "prompt": "The highest common factor of two positive integers is 6, and their lowest common multiple is 180. How many different pairs of integers could they be? (The order of the pair does not matter.)",
+          "choices": [
+            "4",
+            "6",
+            "8",
+            "12",
+            "16"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write the numbers as $6a$ and $6b$. What can you say about $a$ and $b$?",
+            "$a$ and $b$ share no factors, and $ab = 30$."
+          ],
+          "solution": "Write the numbers as $6a$ and $6b$, where $a$ and $b$ share no factor bigger than 1. Then the lowest common multiple is $6ab = 180$, so $ab = 30$.\n$30 = 2 \\times 3 \\times 5$, and each prime goes entirely to $a$ or to $b$. The pairs are 1 and 30, 2 and 15, 3 and 10, 5 and 6.\nThere are 4 pairs.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n15",
+          "marks": 4,
+          "level": 16,
+          "prompt": "For how many integers $n$ from 1 to 100 is $n^2 + n + 1$ a multiple of 7?",
+          "choices": [
+            "14",
+            "15",
+            "28",
+            "29",
+            "30"
+          ],
+          "answer": "D",
+          "hints": [
+            "Only the remainder when $n$ is divided by 7 matters.",
+            "Try $n = 0, 1, 2, 3, 4, 5, 6$."
+          ],
+          "solution": "Only the remainder of $n$ on division by 7 matters. For $n = 0, 1, 2, 3, 4, 5, 6$ the value of $n^2 + n + 1$ is 1, 3, 7, 13, 21, 31, 43.\nOnly 7 and 21 are multiples of 7, so $n$ must leave remainder 2 or 4.\nFrom 1 to 98 there are 14 full blocks of seven, giving $14 \\times 2 = 28$ values.\n99 leaves remainder 1 and 100 leaves remainder 2, so 100 works as well. The total is 29.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-n16",
+          "marks": 4,
+          "level": 18,
+          "prompt": "How many of the integers from 1 to 1000 can be written as the difference of two square numbers? (0 counts as a square number.)",
+          "choices": [
+            "250",
+            "333",
+            "500",
+            "667",
+            "750"
+          ],
+          "answer": "E",
+          "hints": [
+            "$a^2 - b^2 = (a - b)(a + b)$. Are the two brackets odd or even?",
+            "Write out the differences between neighbouring squares, and between squares two apart."
+          ],
+          "solution": "$a^2 - b^2 = (a-b)(a+b)$. The brackets differ by $2b$, so they are both odd or both even. The product is then odd, or a multiple of 4.\nSo numbers that leave remainder 2 when divided by 4 can't be done.\nEvery odd number can: $(k+1)^2 - k^2 = 2k + 1$. Every multiple of 4 can: $(k+1)^2 - (k-1)^2 = 4k$.\nThat is every number except 250 of them, so $1000 - 250 = 750$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f09",
+          "marks": 4,
+          "level": 24,
+          "prompt": "For how many integers $n$ from 1 to 999 does the sum $1 + 2 + 3 + \\dots + n$ end in 00?",
+          "answer": "019",
+          "hints": [
+            "The sum is $\\frac{n(n+1)}{2}$. What must $n(n+1)$ be a multiple of?",
+            "$n$ and $n + 1$ share no factors, so the 8 must divide one of them, and the 25 must divide one of them."
+          ],
+          "solution": "The sum is $\\frac{n(n+1)}{2}$, so $n(n+1)$ must be a multiple of $200 = 8 \\times 25$.\n$n$ and $n+1$ share no factors, so 8 divides one of them and 25 divides one of them. There are four cases.\nBoth divide $n$: $n = 200, 400, 600, 800$, which is 4 values.\nBoth divide $n+1$: $n = 199, 399, \\dots, 999$, which is 5 values.\n8 divides $n$ and 25 divides $n+1$: $n = 24, 224, \\dots, 824$, which is 5 values.\n25 divides $n$ and 8 divides $n+1$: $n = 175, 375, \\dots, 975$, which is 5 values.\nThe total is $4 + 5 + 5 + 5 = 19$, written 019.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Algebra",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "smc-a01",
+          "marks": 4,
+          "level": 1,
+          "prompt": "Given that $3x + 2y = 17$ and $2x + 3y = 13$, what is the value of $x + y$?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": "C",
+          "hints": [
+            "You don't need to find $x$ and $y$. What happens if you add the two equations?"
+          ],
+          "solution": "Adding gives $5x + 5y = 30$, so $x + y = 6$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a02",
+          "marks": 4,
+          "level": 3,
+          "prompt": "Which of these is equal to half of $4^{10}$?",
+          "choices": [
+            "$2^9$",
+            "$2^{10}$",
+            "$2^{18}$",
+            "$2^{19}$",
+            "$4^8$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Write $4^{10}$ as a power of 2."
+          ],
+          "solution": "$4^{10} = (2^2)^{10} = 2^{20}$, and half of $2^{20}$ is $2^{19}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a03",
+          "marks": 4,
+          "level": 2,
+          "prompt": "The mean of five numbers is 12. When one number is removed, the mean of the other four is 10. Which number was removed?",
+          "choices": [
+            "2",
+            "12",
+            "14",
+            "20",
+            "22"
+          ],
+          "answer": "D",
+          "hints": [
+            "Work with totals, not means."
+          ],
+          "solution": "The five numbers add to $5 \\times 12 = 60$, and the four that are left add to $4 \\times 10 = 40$.\nThe number removed was $60 - 40 = 20$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a04",
+          "marks": 4,
+          "level": 6,
+          "prompt": "Given that $\\frac{a}{b} = \\frac{2}{3}$ and $\\frac{b}{c} = \\frac{4}{5}$, what is the value of $\\frac{a+b}{c}$?",
+          "choices": [
+            "$\\frac{8}{15}$",
+            "$\\frac{4}{5}$",
+            "$1$",
+            "$\\frac{4}{3}$",
+            "$\\frac{22}{15}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Choose a value of $b$ that is a multiple of both 3 and 4."
+          ],
+          "solution": "Take $b = 12$. Then $a = 8$ and $c = 15$.\n$\\frac{a+b}{c} = \\frac{20}{15} = \\frac{4}{3}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a05",
+          "marks": 4,
+          "level": 11,
+          "prompt": "Given that $x + \\frac{1}{x} = 5$, what is the value of $x^3 + \\frac{1}{x^3}$?",
+          "choices": [
+            "110",
+            "115",
+            "120",
+            "122",
+            "125"
+          ],
+          "answer": "A",
+          "hints": [
+            "Cube both sides of the equation you're given."
+          ],
+          "solution": "Cubing: $x^3 + 3x + \\frac{3}{x} + \\frac{1}{x^3} = 125$.\nThe middle terms are $3\\left(x + \\frac{1}{x}\\right) = 15$.\nSo $x^3 + \\frac{1}{x^3} = 125 - 15 = 110$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a06",
+          "marks": 4,
+          "level": 13,
+          "prompt": "Given that $2^x = 3$ and $3^y = 8$, what is the value of $xy$?",
+          "choices": [
+            "$\\frac{3}{2}$",
+            "$2$",
+            "$\\frac{8}{3}$",
+            "$3$",
+            "$24$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Replace the 3 in the second equation using the first."
+          ],
+          "solution": "$8 = 3^y = (2^x)^y = 2^{xy}$.\nSince $8 = 2^3$, $xy = 3$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a07",
+          "marks": 4,
+          "level": 9,
+          "prompt": "How many integers $x$ satisfy $(x^2 - 10)(x^2 - 50) < 0$?",
+          "choices": [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          "answer": "A",
+          "hints": [
+            "For the product to be negative, one bracket is negative and the other positive."
+          ],
+          "solution": "The product is negative exactly when $10 < x^2 < 50$.\nThe squares in that range are 16, 25, 36 and 49.\nEach comes from two integers, such as 4 and $-4$, so there are 8.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a08",
+          "marks": 4,
+          "level": 17,
+          "prompt": "Real numbers $x$ and $y$ satisfy $x^2 + y^2 = 6x + 8y$. What is the greatest possible value of $x^2 + y^2$?",
+          "choices": [
+            "25",
+            "50",
+            "64",
+            "81",
+            "100"
+          ],
+          "answer": "E",
+          "hints": [
+            "Complete the square. What shape is this?",
+            "$x^2 + y^2$ is the square of a distance."
+          ],
+          "solution": "$(x-3)^2 + (y-4)^2 = 25$, a circle with centre $(3, 4)$ and radius 5. It passes through the origin.\n$x^2 + y^2$ is the square of the distance from the origin. The furthest point is at the other end of the diameter, 10 away.\nThe greatest value is $10^2 = 100$, at $(6, 8)$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a09",
+          "marks": 4,
+          "level": 19,
+          "prompt": "A function $f$ satisfies $f(x) + 2f\\left(\\frac{1}{x}\\right) = 3x$ for every $x \\neq 0$. What is the value of $f(2)$?",
+          "choices": [
+            "$-2$",
+            "$-1$",
+            "$0$",
+            "$1$",
+            "$2$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Put $x = 2$ into the rule. Which other value of $f$ appears? What should you put in next?"
+          ],
+          "solution": "$x = 2$ gives $f(2) + 2f\\left(\\frac{1}{2}\\right) = 6$.\n$x = \\frac{1}{2}$ gives $f\\left(\\frac{1}{2}\\right) + 2f(2) = \\frac{3}{2}$.\nDouble the second and subtract the first: $3f(2) = 3 - 6 = -3$.\nSo $f(2) = -1$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a10",
+          "marks": 4,
+          "level": 15,
+          "prompt": "What is the value of $\\left(1 - \\frac{1}{2^2}\\right)\\left(1 - \\frac{1}{3^2}\\right)\\left(1 - \\frac{1}{4^2}\\right) \\cdots \\left(1 - \\frac{1}{20^2}\\right)$?",
+          "choices": [
+            "$\\frac{1}{20}$",
+            "$\\frac{1}{2}$",
+            "$\\frac{21}{40}$",
+            "$\\frac{11}{20}$",
+            "$\\frac{19}{20}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Each bracket is a difference of two squares.",
+            "Collect the minus factors together, and the plus factors together."
+          ],
+          "solution": "$1 - \\frac{1}{n^2} = \\frac{n-1}{n} \\times \\frac{n+1}{n}$.\nThe first factors multiply to $\\frac{1}{2} \\times \\frac{2}{3} \\times \\cdots \\times \\frac{19}{20} = \\frac{1}{20}$.\nThe second multiply to $\\frac{3}{2} \\times \\frac{4}{3} \\times \\cdots \\times \\frac{21}{20} = \\frac{21}{2}$.\n$\\frac{1}{20} \\times \\frac{21}{2} = \\frac{21}{40}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f03",
+          "marks": 4,
+          "level": 24,
+          "prompt": "The cubic polynomial $p(x) = x^3 + ax^2 + bx + c$ satisfies $p(1) = 10$, $p(2) = 20$ and $p(3) = 30$. What is the value of $p(10)$?",
+          "answer": "604",
+          "hints": [
+            "You could find $a$, $b$ and $c$, but look at $p(x) - 10x$ instead."
+          ],
+          "solution": "Let $q(x) = p(x) - 10x$. Then $q(1) = q(2) = q(3) = 0$.\n$q$ is a cubic starting with $x^3$, so $q(x) = (x-1)(x-2)(x-3)$.\n$p(10) = 100 + 9 \\times 8 \\times 7 = 604$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a11",
+          "marks": 4,
+          "level": 3,
+          "prompt": "Given that $2^x + 2^x + 2^x + 2^x = 2^{20}$, what is the value of $x$?",
+          "choices": [
+            "5",
+            "16",
+            "18",
+            "19",
+            "80"
+          ],
+          "answer": "C",
+          "hints": [
+            "Four lots of $2^x$ is $4 \\times 2^x$. Write 4 as a power of 2."
+          ],
+          "solution": "The left-hand side is $4 \\times 2^x = 2^2 \\times 2^x = 2^{x+2}$.\nSo $x + 2 = 20$ and $x = 18$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a12",
+          "marks": 4,
+          "level": 5,
+          "prompt": "Four years ago, Priya was three times as old as her brother. In four years' time she will be twice as old as him. How old is Priya now?",
+          "choices": [
+            "20",
+            "24",
+            "26",
+            "28",
+            "32"
+          ],
+          "answer": "D",
+          "hints": [
+            "Let Priya be $p$ and her brother be $b$ now. Write one equation for each sentence."
+          ],
+          "solution": "Let their ages now be $p$ and $b$.\n$p - 4 = 3(b - 4)$ gives $p = 3b - 8$. $p + 4 = 2(b + 4)$ gives $p = 2b + 4$.\nSo $3b - 8 = 2b + 4$, which gives $b = 12$ and $p = 28$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a13",
+          "marks": 4,
+          "level": 11,
+          "prompt": "Which of these is equal to $\\sqrt{11 + 6\\sqrt{2}}$?",
+          "choices": [
+            "$2 + \\sqrt{3}$",
+            "$3 + \\sqrt{2}$",
+            "$1 + 2\\sqrt{2}$",
+            "$3\\sqrt{2}$",
+            "$2 + \\sqrt{5}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Square $a + b\\sqrt{2}$ and compare it with $11 + 6\\sqrt{2}$."
+          ],
+          "solution": "Suppose it is $a + b\\sqrt{2}$. Squaring gives $a^2 + 2b^2 + 2ab\\sqrt{2}$.\nWe need $a^2 + 2b^2 = 11$ and $ab = 3$. $a = 3$, $b = 1$ works.\nSo $(3 + \\sqrt{2})^2 = 11 + 6\\sqrt{2}$, and $3 + \\sqrt{2}$ is positive, so it is the square root.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a14",
+          "marks": 4,
+          "level": 16,
+          "prompt": "For how many integers $k$ does the equation $|x^2 - 6x + 5| = k$ have exactly four real solutions? ($|a|$ means the size of $a$, ignoring any minus sign. For example, $|{-3}| = 3$.)",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "B",
+          "hints": [
+            "Sketch $y = x^2 - 6x + 5$. What does taking the size do to the part below the $x$-axis?",
+            "How high is the hump in the middle?"
+          ],
+          "solution": "$x^2 - 6x + 5 = (x-3)^2 - 4$, so the graph crosses the $x$-axis at 1 and 5, and its lowest point is $-4$.\nTaking the size folds the part below the axis upwards. This makes a hump of height 4 between 1 and 5, with a rising curve on each side.\nThe line $y = k$ meets the graph four times when $0 < k < 4$: twice on the hump and once on each side. At $k = 4$ it only touches the top of the hump, and at $k = 0$ there are two solutions.\nSo $k = 1, 2, 3$, which is 3 values.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-a15",
+          "marks": 4,
+          "level": 18,
+          "prompt": "The number $x$ is greater than $-1$. What is the smallest possible value of $\\frac{x^2 + 2x + 10}{x + 1}$?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write the top in terms of $x + 1$.",
+            "You should get $u + \\frac{9}{u}$. Compare it with a perfect square."
+          ],
+          "solution": "Let $u = x + 1$, so $u > 0$. The top is $(x+1)^2 + 9$, so the expression is $u + \\frac{9}{u}$.\n$u + \\frac{9}{u} - 6 = \\frac{u^2 - 6u + 9}{u} = \\frac{(u-3)^2}{u}$, which is never negative.\nSo the expression is at least 6, and it equals 6 when $u = 3$, which is $x = 2$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f10",
+          "marks": 4,
+          "level": 22,
+          "prompt": "The equation $x^3 - 5x^2 + 3x + 1 = 0$ has three real solutions, $a$, $b$ and $c$. What is the value of $a^3 + b^3 + c^3$?",
+          "choices": [
+            "65",
+            "77",
+            "80",
+            "110",
+            "125"
+          ],
+          "answer": "B",
+          "hints": [
+            "One of the solutions is a small whole number.",
+            "Rearrange the equation to $x^3 = 5x^2 - 3x - 1$. Each solution fits this."
+          ],
+          "solution": "Try $x = 1$: $1 - 5 + 3 + 1 = 0$, so $x = 1$ is a solution and $x^3 - 5x^2 + 3x + 1 = (x-1)(x^2 - 4x - 1)$.\nThe other two solutions, $b$ and $c$, have $b + c = 4$ and $bc = -1$.\n$b^3 + c^3 = (b+c)^3 - 3bc(b+c) = 64 + 12 = 76$.\nAdding $1^3$ gives 77.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Geometry",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "smc-g01",
+          "marks": 4,
+          "level": 3,
+          "prompt": "Each interior angle of a regular polygon is eight times as big as each exterior angle. How many sides does the polygon have?",
+          "choices": [
+            "9",
+            "10",
+            "12",
+            "16",
+            "18"
+          ],
+          "answer": "E",
+          "hints": [
+            "An interior angle and an exterior angle make a straight line."
+          ],
+          "solution": "If the exterior angle is $x$, then $x + 8x = 180°$, so $x = 20°$.\nExterior angles add to $360°$, so there are $360 \\div 20 = 18$ sides.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g02",
+          "marks": 4,
+          "level": 5,
+          "prompt": "A rectangle has perimeter 34 and a diagonal of length 13. What is its area?",
+          "choices": [
+            "30",
+            "52",
+            "60",
+            "65",
+            "120"
+          ],
+          "answer": "C",
+          "hints": [
+            "Call the sides $a$ and $b$. What are $a + b$ and $a^2 + b^2$?"
+          ],
+          "solution": "$a + b = 17$ and $a^2 + b^2 = 169$.\n$(a+b)^2 = a^2 + b^2 + 2ab$, so $289 = 169 + 2ab$ and $ab = 60$.\n(The sides are 5 and 12.)",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g03",
+          "marks": 4,
+          "level": 5,
+          "prompt": "A square is drawn inside a large circle, with all four corners on the circle. A small circle is drawn inside the square, touching all four sides. What is the ratio of the area of the small circle to the area of the large circle?",
+          "choices": [
+            "$1:4$",
+            "$1:3$",
+            "$1:2$",
+            "$2:3$",
+            "$3:4$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Let the square have side 2. What are the two radii?"
+          ],
+          "solution": "Let the square have side 2. The small circle has radius 1.\nThe large circle's radius is half the diagonal, $\\sqrt{2}$.\nThe areas are $\\pi$ and $2\\pi$, so the ratio is $1:2$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g04",
+          "marks": 4,
+          "level": 7,
+          "prompt": "A triangle with sides 5, 5 and 8 has the same area as a triangle with sides 5, 5 and $x$, where $x \\neq 8$. What is the value of $x$?",
+          "choices": [
+            "6",
+            "7",
+            "9",
+            "10",
+            "12"
+          ],
+          "answer": "A",
+          "hints": [
+            "Split the first triangle down its line of symmetry. What right-angled triangles do you get?",
+            "Put those two right-angled triangles together a different way."
+          ],
+          "solution": "The height splits the 5, 5, 8 triangle into two right-angled triangles with sides 3, 4, 5.\nJoined along the side of length 4 instead, they make a triangle with sides 5, 5 and 6.\nSo $x = 6$. Both areas are 12.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g05",
+          "marks": 4,
+          "level": 8,
+          "prompt": "An equilateral triangle and a square both have perimeter 12. What is the ratio of the area of the triangle to the area of the square?",
+          "choices": [
+            "$\\sqrt{3}:4$",
+            "$2:3$",
+            "$3:4$",
+            "$4\\sqrt{3}:9$",
+            "$\\sqrt{3}:2$"
+          ],
+          "answer": "D",
+          "hints": [
+            "The triangle has side 4 and the square has side 3."
+          ],
+          "solution": "The triangle has side 4, so its height is $2\\sqrt{3}$ and its area is $\\frac{1}{2} \\times 4 \\times 2\\sqrt{3} = 4\\sqrt{3}$.\nThe square has side 3 and area 9.\nThe ratio is $4\\sqrt{3}:9$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g06",
+          "marks": 4,
+          "level": 10,
+          "prompt": "A regular hexagon has sides of length 2. A triangle is made by joining alternate vertices of the hexagon. What is the area of the triangle?",
+          "choices": [
+            "$\\sqrt{3}$",
+            "$3$",
+            "$2\\sqrt{3}$",
+            "$4\\frac{1}{2}$",
+            "$3\\sqrt{3}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Split the hexagon into six equilateral triangles. How does each cut-off corner compare?"
+          ],
+          "solution": "The hexagon is six equilateral triangles of side 2, each with area $\\sqrt{3}$, so its area is $6\\sqrt{3}$.\nEach cut-off corner has two sides of length 2 with $120°$ between them, so its area is $\\frac{1}{2} \\times 2 \\times 2 \\times \\sin 120° = \\sqrt{3}$.\n$6\\sqrt{3} - 3\\sqrt{3} = 3\\sqrt{3}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g07",
+          "marks": 4,
+          "level": 12,
+          "prompt": "Two circles, with radii 9 and 4, touch each other and both stand on the same straight line, on the same side of it. How far apart are the two points where the circles touch the line?",
+          "choices": [
+            "$12$",
+            "$13$",
+            "$6\\sqrt{5}$",
+            "$14$",
+            "$15$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Join the two centres, and draw a line through the smaller circle's centre parallel to the ground."
+          ],
+          "solution": "The centres are $9 + 4 = 13$ apart, and one is $9 - 4 = 5$ higher than the other.\nThe horizontal distance is $\\sqrt{13^2 - 5^2} = 12$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g08",
+          "marks": 4,
+          "level": 14,
+          "prompt": "A point $P$ lies inside the rectangle $ABCD$. Given that $PA = 2$, $PB = 5$ and $PC = 11$, what is the length of $PD$?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": "E",
+          "hints": [
+            "Draw lines through $P$ parallel to the sides, then use Pythagoras four times.",
+            "Compare $PA^2 + PC^2$ with $PB^2 + PD^2$."
+          ],
+          "solution": "Let $P$ be at distances $p$ and $q$ from the left and right sides, and $r$ and $s$ from the other two.\n$PA^2 + PC^2$ and $PB^2 + PD^2$ are both equal to $p^2 + q^2 + r^2 + s^2$.\nSo $4 + 121 = 25 + PD^2$, which gives $PD^2 = 100$ and $PD = 10$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g09",
+          "marks": 4,
+          "level": 18,
+          "prompt": "A triangle has sides 13, 14 and 15. A semicircle has its diameter along the side of length 14, and touches the other two sides. What is the radius of the semicircle?",
+          "choices": [
+            "$4$",
+            "$4\\frac{1}{2}$",
+            "$5$",
+            "$5\\frac{1}{2}$",
+            "$6$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Find the area of the triangle first. The height onto the side of length 14 is a whole number.",
+            "Join the semicircle's centre to the opposite corner and add up two areas."
+          ],
+          "solution": "The height onto the side of length 14 is 12, because it splits the triangle into 5, 12, 13 and 9, 12, 15. The area is $\\frac{1}{2} \\times 14 \\times 12 = 84$.\nJoin the centre to the opposite corner. The two pieces have bases 13 and 15, and both have height $r$.\n$\\frac{1}{2} \\times 13r + \\frac{1}{2} \\times 15r = 14r = 84$, so $r = 6$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g10",
+          "marks": 4,
+          "level": 17,
+          "prompt": "$ABCD$ is a square of side 1. Inside the square, one quarter circle is drawn with centre $A$ and radius 1, and another with centre $B$ and radius 1. What is the area of the region inside both quarter circles?",
+          "choices": [
+            "$\\frac{\\pi}{4} - \\frac{\\sqrt{3}}{4}$",
+            "$\\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}$",
+            "$\\frac{\\pi}{2} - 1$",
+            "$\\frac{\\sqrt{3}}{4}$",
+            "$1 - \\frac{\\pi}{6}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Let the arcs cross at $E$. What kind of triangle is $ABE$?",
+            "Add two sectors. What have you counted twice?"
+          ],
+          "solution": "Let the arcs cross at $E$. Then $AB = AE = BE = 1$, so triangle $ABE$ is equilateral.\nThe region is made of the $60°$ sector with centre $A$ and the $60°$ sector with centre $B$, which overlap in triangle $ABE$.\nEach sector has area $\\frac{\\pi}{6}$ and the triangle has area $\\frac{\\sqrt{3}}{4}$.\nThe area is $\\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g11",
+          "marks": 4,
+          "level": 20,
+          "prompt": "In triangle $ABC$, the point $D$ lies on $BC$ with $BD:DC = 2:1$, and $E$ is the midpoint of $AC$. The lines $AD$ and $BE$ meet at $P$. The area of triangle $ABC$ is 60. What is the area of triangle $PBC$?",
+          "choices": [
+            "12",
+            "20",
+            "24",
+            "30",
+            "36"
+          ],
+          "answer": "C",
+          "hints": [
+            "Join $CP$. Let triangle $PDC$ have area $x$. What is the area of triangle $PBD$?",
+            "$E$ is a midpoint, so triangles $PAE$ and $PCE$ have equal areas, and so do $ABE$ and $CBE$."
+          ],
+          "solution": "Let triangle $PDC$ have area $x$. Then $PBD$ has area $2x$, because $BD = 2DC$. So $PBC$ has area $3x$.\n$E$ is the midpoint of $AC$, so triangles $ABP$ and $CBP$ have equal areas, and $ABP$ is also $3x$.\nTriangle $ABD$ is $\\frac{2}{3}$ of 60, which is 40. But it is also $3x + 2x = 5x$, so $x = 8$.\n$PBC$ has area $3x = 24$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f05",
+          "marks": 4,
+          "level": 22,
+          "prompt": "Three circles, each with radius 1, touch each other. A larger circle is drawn around them, touching all three. What is the radius of the larger circle?",
+          "choices": [
+            "$1 + \\frac{\\sqrt{3}}{2}$",
+            "$2$",
+            "$1 + \\frac{2}{\\sqrt{3}}$",
+            "$\\sqrt{3} + \\frac{1}{2}$",
+            "$\\frac{9}{4}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Join the centres of the three small circles. Where is the centre of the large one?"
+          ],
+          "solution": "The three centres make an equilateral triangle of side 2, and the large circle's centre is at its centre.\nThe triangle's height is $\\sqrt{3}$, and its centre is $\\frac{2}{3}$ of the way down from a corner, so $\\frac{2\\sqrt{3}}{3} = \\frac{2}{\\sqrt{3}}$ from each corner.\nThe large circle reaches 1 further, so its radius is $1 + \\frac{2}{\\sqrt{3}}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f06",
+          "marks": 4,
+          "level": 24,
+          "prompt": "A trapezium has parallel sides of length 20 and 45. Its other two sides have lengths 15 and 20. What is the area of the trapezium?",
+          "answer": "390",
+          "hints": [
+            "Slide one of the slanted sides along until it meets the other. What triangle do you get?"
+          ],
+          "solution": "Draw a line from one end of the short parallel side, parallel to one of the slanted sides. It cuts off a parallelogram and leaves a triangle with sides 15, 20 and $45 - 20 = 25$.\n$15^2 + 20^2 = 25^2$, so the triangle is right-angled and its height onto the 25 side is $\\frac{15 \\times 20}{25} = 12$.\nThe area is $\\frac{20 + 45}{2} \\times 12 = 390$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g12",
+          "marks": 4,
+          "level": 8,
+          "prompt": "In triangle $ABC$, $AB = AC$. The point $D$ lies on side $AC$, and $AD = BD = BC$. What is the size of angle $BAC$?",
+          "choices": [
+            "30°",
+            "36°",
+            "40°",
+            "45°",
+            "72°"
+          ],
+          "answer": "B",
+          "hints": [
+            "Let angle $BAC$ be $x$. Mark every angle you can in terms of $x$.",
+            "Triangle $BCD$ is isosceles too."
+          ],
+          "solution": "Let angle $BAC = x$. $AD = BD$, so angle $ABD = x$, and the exterior angle $BDC = 2x$.\n$BD = BC$, so angle $BCD = 2x$ as well. $AB = AC$, so angle $ABC = 2x$.\nThe angles of triangle $ABC$ add to $x + 2x + 2x = 180°$, so $x = 36°$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g13",
+          "marks": 4,
+          "level": 6,
+          "prompt": "The point $(3, 1)$ is reflected in the line $y = x$. The image is then rotated 90° anticlockwise about the origin. Where does it end up?",
+          "choices": [
+            "$(-3, 1)$",
+            "$(3, -1)$",
+            "$(-1, 3)$",
+            "$(1, -3)$",
+            "$(-3, -1)$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Reflecting in $y = x$ swaps the coordinates."
+          ],
+          "solution": "Reflecting in $y = x$ swaps the coordinates, giving $(1, 3)$.\nA rotation of 90° anticlockwise about the origin sends $(x, y)$ to $(-y, x)$, so $(1, 3)$ goes to $(-3, 1)$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g14",
+          "marks": 4,
+          "level": 12,
+          "prompt": "A semicircle of paper has radius 10. Its straight edge is folded in half and the two halves are joined, without overlapping, to make a cone. What is the height of the cone?",
+          "choices": [
+            "$5$",
+            "$5\\sqrt{2}$",
+            "$5\\sqrt{3}$",
+            "$10$",
+            "$5\\sqrt{5}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The curved edge of the semicircle becomes the edge of the cone's base.",
+            "The radius of the paper becomes the sloping length."
+          ],
+          "solution": "The curved edge has length $\\pi \\times 10 = 10\\pi$. This becomes the circumference of the base, so $2\\pi r = 10\\pi$ and $r = 5$.\nThe sloping length is 10, so the height is $\\sqrt{10^2 - 5^2} = \\sqrt{75} = 5\\sqrt{3}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g15",
+          "marks": 4,
+          "level": 16,
+          "prompt": "Two circles have radii 2 and 3, and their centres are 13 apart. A straight line crosses between the circles and touches both of them, with one circle on each side of the line. How far apart are the two points where it touches the circles?",
+          "choices": [
+            "$8$",
+            "$10$",
+            "$\\sqrt{119}$",
+            "$11$",
+            "$12$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Join each centre to the point where the line touches its circle. What angles do you get?",
+            "Slide the line so that it goes through the centre of one circle."
+          ],
+          "solution": "Each radius to a touching point is at right angles to the line, so the two radii are parallel. They point in opposite directions, because the centres are on opposite sides of the line.\nSlide the line along until it passes through the centre of the smaller circle. This makes a right-angled triangle whose hypotenuse is the 13 between the centres, with one side $2 + 3 = 5$.\nThe other side equals the length we want: $\\sqrt{13^2 - 5^2} = \\sqrt{144} = 12$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-g16",
+          "marks": 4,
+          "level": 18,
+          "prompt": "A point inside an equilateral triangle is at distances 1, 2 and 3 from the three sides. What is the area of the triangle?",
+          "choices": [
+            "$6\\sqrt{3}$",
+            "$9\\sqrt{3}$",
+            "$18$",
+            "$12\\sqrt{3}$",
+            "$36$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Join the point to the three corners.",
+            "Add up the areas of the three small triangles. What does this tell you about the height?"
+          ],
+          "solution": "Let the side be $s$. Joining the point to the corners makes three triangles, each with base $s$ and heights 1, 2 and 3.\nThe total area is $\\frac{1}{2}s(1 + 2 + 3) = 3s$. But the area is also $\\frac{1}{2}sh$, so the height of the whole triangle is $h = 6$.\nThe height of an equilateral triangle is $\\frac{\\sqrt{3}}{2}s$, so $s = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}$.\nThe area is $3 \\times 4\\sqrt{3} = 12\\sqrt{3}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f11",
+          "marks": 4,
+          "level": 24,
+          "prompt": "In triangle $ABC$, $AB = 20$, $BC = 25$ and $CA = 30$. The line that cuts angle $BAC$ in half meets $BC$ at $D$. What is the value of $AD^2$?",
+          "answer": "450",
+          "hints": [
+            "The line that bisects an angle splits the opposite side in the same ratio as the two sides next to it.",
+            "Find $BD$, then use the cosine rule twice with the angle at $B$."
+          ],
+          "solution": "An angle bisector splits the opposite side in the ratio of the other two sides, so $BD : DC = 20 : 30 = 2 : 3$. Hence $BD = 10$ and $DC = 15$.\nIn triangle $ABC$, $\\cos B = \\frac{20^2 + 25^2 - 30^2}{2 \\times 20 \\times 25} = \\frac{125}{1000} = \\frac{1}{8}$.\nIn triangle $ABD$, $AD^2 = 20^2 + 10^2 - 2 \\times 20 \\times 10 \\times \\frac{1}{8} = 500 - 50 = 450$.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Counting and logic",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "smc-c01",
+          "marks": 4,
+          "level": 4,
+          "prompt": "Five couples meet for dinner. Everyone shakes hands once with everyone else except their own partner. How many handshakes are there?",
+          "choices": [
+            "20",
+            "40",
+            "45",
+            "80",
+            "90"
+          ],
+          "answer": "B",
+          "hints": [
+            "How many hands does each person shake?"
+          ],
+          "solution": "Each of the 10 people shakes hands with 8 others.\nThat counts each handshake twice, so there are $\\frac{10 \\times 8}{2} = 40$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c02",
+          "marks": 4,
+          "level": 7,
+          "prompt": "Two fair six-sided dice are rolled. What is the probability that the product of the two scores is a multiple of 6?",
+          "choices": [
+            "$\\frac{1}{3}$",
+            "$\\frac{13}{36}$",
+            "$\\frac{5}{12}$",
+            "$\\frac{4}{9}$",
+            "$\\frac{1}{2}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Either there's a 6, or one score is a 3 and the other is even."
+          ],
+          "solution": "At least one 6: 11 of the 36 outcomes.\nNo 6: we need a 3 with a 2 or a 4, in either order. That's 4 more.\nThe probability is $\\frac{15}{36} = \\frac{5}{12}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c03",
+          "marks": 4,
+          "level": 1,
+          "prompt": "Today is Wednesday. What day of the week will it be in 1000 days' time?",
+          "choices": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": "B",
+          "hints": [
+            "Days of the week repeat every 7 days. What is the remainder when 1000 is divided by 7?"
+          ],
+          "solution": "$1000 = 7 \\times 142 + 6$, so we move on 6 days.\nSix days on from Wednesday is Tuesday.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c04",
+          "marks": 4,
+          "level": 6,
+          "prompt": "Ada, Ben and Cal each either always tell the truth or always lie.\nAda says, \"Ben is lying.\" Ben says, \"Cal is lying.\" Cal says, \"Ada and Ben are both lying.\"\nWho is telling the truth?",
+          "choices": [
+            "Ada only",
+            "Ben only",
+            "Cal only",
+            "Ada and Cal",
+            "None of them"
+          ],
+          "answer": "B",
+          "hints": [
+            "Suppose Ada is telling the truth, and follow what that means for Ben and then Cal."
+          ],
+          "solution": "If Ada tells the truth, Ben is lying, so Cal tells the truth. But Cal says Ada is lying, which is a contradiction.\nSo Ada is lying, which means Ben tells the truth, and Cal is lying.\nCal's claim is false because Ben is truthful, so this all fits. Only Ben tells the truth.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c05",
+          "marks": 4,
+          "level": 11,
+          "prompt": "How many four-digit numbers have digits that increase from left to right, such as 1479?",
+          "choices": [
+            "126",
+            "210",
+            "495",
+            "504",
+            "3024"
+          ],
+          "answer": "A",
+          "hints": [
+            "Can 0 be one of the digits?",
+            "Once you've chosen four different digits, how many ways are there to put them in increasing order?"
+          ],
+          "solution": "The digit 0 can't be used, because it would have to come first.\nAny four different digits from 1 to 9 can be put in increasing order in exactly one way.\n$\\binom{9}{4} = 126$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c06",
+          "marks": 4,
+          "level": 12,
+          "prompt": "In how many ways can the letters of the word LEVEL be arranged so that the two Es are not next to each other?",
+          "choices": [
+            "18",
+            "24",
+            "30",
+            "48",
+            "60"
+          ],
+          "answer": "A",
+          "hints": [
+            "Count all the arrangements, then take away the ones with the Es together."
+          ],
+          "solution": "There are $\\frac{5!}{2! \\times 2!} = 30$ arrangements altogether.\nTreat EE as one letter. With L, L and V there are $\\frac{4!}{2!} = 12$ arrangements.\n$30 - 12 = 18$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c07",
+          "marks": 4,
+          "level": 14,
+          "prompt": "A bag holds 6 red counters and more than 6 blue counters. Two counters are taken at random without replacement. The probability that they are the same colour is $\\frac{1}{2}$. How many blue counters are there?",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "12"
+          ],
+          "answer": "D",
+          "hints": [
+            "With $b$ blue counters, how many pairs have different colours? How many pairs are there altogether?"
+          ],
+          "solution": "Half of all the pairs are mixed. There are $6b$ mixed pairs out of $\\frac{(b+6)(b+5)}{2}$.\nSo $\\frac{(b+6)(b+5)}{2} = 12b$, which gives $b^2 - 13b + 30 = 0$.\n$(b-3)(b-10) = 0$, and $b > 6$, so $b = 10$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c08",
+          "marks": 4,
+          "level": 18,
+          "prompt": "Ravi climbs a flight of 10 stairs. Each stride takes him up 1 stair or 2 stairs, but he never takes two 2-stair strides in a row. In how many ways can he climb the flight?",
+          "choices": [
+            "41",
+            "47",
+            "55",
+            "73",
+            "89"
+          ],
+          "answer": "A",
+          "hints": [
+            "Split it by how many 2-stair strides he takes.",
+            "Write down the 1-stair strides in a row. Where can the 2-stair strides go?"
+          ],
+          "solution": "With $k$ strides of 2 there are $10 - 2k$ strides of 1. These leave $11 - 2k$ gaps, counting the ends, and each gap holds at most one stride of 2.\n$k = 0$: 1 way. $k = 1$: 9 ways. $k = 2$: $\\binom{7}{2} = 21$ ways. $k = 3$: $\\binom{5}{3} = 10$ ways.\n$k = 4$ would need 4 of 3 gaps, which is impossible.\n$1 + 9 + 21 + 10 = 41$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c09",
+          "marks": 4,
+          "level": 16,
+          "prompt": "Three fair six-sided dice are rolled. What is the probability that one of the scores is equal to the sum of the other two?",
+          "choices": [
+            "$\\frac{5}{36}$",
+            "$\\frac{1}{6}$",
+            "$\\frac{5}{24}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{5}{18}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Suppose the third die shows the sum of the first two. How many outcomes is that?",
+            "Can this happen for two different dice at once?"
+          ],
+          "solution": "Suppose the third die is the sum of the first two. A sum of 2, 3, 4, 5 or 6 can happen in 1, 2, 3, 4 or 5 ways, which is 15 ways.\nAny of the three dice could be the sum. Only the largest score can be, so nothing is counted twice.\nThe probability is $\\frac{3 \\times 15}{216} = \\frac{5}{24}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c10",
+          "marks": 4,
+          "level": 15,
+          "prompt": "An ant walks along grid lines from $(0, 0)$ to $(4, 4)$. Every step is 1 unit right or 1 unit up. How many routes do not pass through $(2, 2)$?",
+          "choices": [
+            "34",
+            "35",
+            "36",
+            "40",
+            "54"
+          ],
+          "answer": "A",
+          "hints": [
+            "Count all the routes, then the ones that do pass through $(2, 2)$."
+          ],
+          "solution": "A route is 8 steps with 4 of them to the right, so there are $\\binom{8}{4} = 70$.\nRoutes through $(2, 2)$: $\\binom{4}{2} = 6$ ways to get there and 6 ways to carry on, so $6 \\times 6 = 36$.\n$70 - 36 = 34$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f07",
+          "marks": 4,
+          "level": 25,
+          "prompt": "A coin is tossed 10 times. How many of the possible sequences of heads and tails do not have three heads in a row anywhere?",
+          "answer": "504",
+          "hints": [
+            "Try 1, 2, 3 and 4 tosses first.",
+            "What can a good sequence end with? Think about how many heads come after the last tail."
+          ],
+          "solution": "Let $a_n$ be the number of good sequences of $n$ tosses. A good sequence ends in T, TH or THH.\nRemoving that ending leaves a good sequence of $n - 1$, $n - 2$ or $n - 3$ tosses, so $a_n = a_{n-1} + a_{n-2} + a_{n-3}$.\n$a_1 = 2$, $a_2 = 4$, $a_3 = 7$ (all 8 except HHH).\nThe sequence goes 2, 4, 7, 13, 24, 44, 81, 149, 274, 504.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f08",
+          "marks": 4,
+          "level": 23,
+          "prompt": "How many three-digit numbers have a digit sum that is a multiple of 5?",
+          "answer": "180",
+          "hints": [
+            "Choose the first two digits freely. How many choices are then left for the last digit?"
+          ],
+          "solution": "There are $9 \\times 10 = 90$ ways to choose the first two digits.\nWhatever they are, the last digit must have one particular remainder when divided by 5. Exactly two of the digits 0 to 9 do, such as 3 and 8.\n$90 \\times 2 = 180$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c11",
+          "marks": 4,
+          "level": 4,
+          "prompt": "There are 57 players in a knockout tennis tournament. The loser of each match goes home, and there are no draws. How many matches are played to find the winner?",
+          "choices": [
+            "28",
+            "29",
+            "55",
+            "56",
+            "57"
+          ],
+          "answer": "D",
+          "hints": [
+            "Count the losers, not the rounds."
+          ],
+          "solution": "Every match sends exactly one player home. All the players except the winner go home, which is 56 players.\nSo there are 56 matches.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c12",
+          "marks": 4,
+          "level": 6,
+          "prompt": "How many two-digit numbers have a tens digit that is bigger than the units digit?",
+          "choices": [
+            "45",
+            "50",
+            "54",
+            "55",
+            "90"
+          ],
+          "answer": "A",
+          "hints": [
+            "If the tens digit is 4, which units digits are allowed?"
+          ],
+          "solution": "If the tens digit is $t$, the units digit can be $0, 1, \\dots, t-1$. That is $t$ choices.\nThe total is $1 + 2 + \\dots + 9 = 45$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c13",
+          "marks": 4,
+          "level": 11,
+          "prompt": "A team of four is chosen from five girls and four boys. The team must have at least one girl and at least one boy. How many different teams are possible?",
+          "choices": [
+            "60",
+            "96",
+            "120",
+            "121",
+            "126"
+          ],
+          "answer": "C",
+          "hints": [
+            "Count all the teams first. Which ones aren't allowed?"
+          ],
+          "solution": "There are $\\frac{9 \\times 8 \\times 7 \\times 6}{4 \\times 3 \\times 2 \\times 1} = 126$ ways to choose any four people.\n5 of these teams are all girls, because one girl is left out. 1 team is all boys.\n$126 - 5 - 1 = 120$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c14",
+          "marks": 4,
+          "level": 15,
+          "prompt": "Three of the eight corners of a regular octagon are chosen and joined to make a triangle. How many of the possible triangles have a right angle?",
+          "choices": [
+            "4",
+            "8",
+            "12",
+            "16",
+            "24"
+          ],
+          "answer": "E",
+          "hints": [
+            "The corners all lie on a circle. When does a triangle in a circle have a right angle?"
+          ],
+          "solution": "The corners lie on a circle. A triangle in a circle has a right angle exactly when one of its sides is a diameter.\nThere are 4 diameters joining opposite corners. For each one, the third corner can be any of the other 6.\nA triangle can't have two sides that are diameters, so nothing is counted twice. The total is $4 \\times 6 = 24$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-c15",
+          "marks": 4,
+          "level": 17,
+          "prompt": "Ann and Bo take turns to roll a fair six-sided die, and Ann goes first. The first person to roll a six wins. What is the probability that Ann wins?",
+          "choices": [
+            "$\\frac{1}{2}$",
+            "$\\frac{6}{11}$",
+            "$\\frac{5}{9}$",
+            "$\\frac{7}{12}$",
+            "$\\frac{3}{5}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Let $p$ be the probability that Ann wins. What happens if nobody rolls a six in the first two rolls?"
+          ],
+          "solution": "Let $p$ be the probability that Ann wins. She wins on her first roll with probability $\\frac{1}{6}$.\nIf she and Bo both miss, which has probability $\\frac{5}{6} \\times \\frac{5}{6} = \\frac{25}{36}$, the game is back at the start and her chance is $p$ again.\nSo $p = \\frac{1}{6} + \\frac{25}{36}p$. This gives $\\frac{11}{36}p = \\frac{1}{6}$, so $p = \\frac{6}{11}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-f12",
+          "marks": 4,
+          "level": 23,
+          "prompt": "Six friends each put their hat in a box, and then each take out one hat. In how many ways can this happen so that exactly two of them get their own hat back?",
+          "answer": "135",
+          "hints": [
+            "First choose which two get their own hats.",
+            "The other four must all get a wrong hat. How many ways are there for four people to do that?"
+          ],
+          "solution": "There are $\\frac{6 \\times 5}{2} = 15$ ways to choose the two friends who get their own hats.\nThe other four must all get wrong hats. Call them 1, 2, 3 and 4. Person 1 has 3 choices, say hat 2.\nIf person 2 takes hat 1, persons 3 and 4 must swap: 1 way. If person 2 takes hat 3, then person 3 must take hat 4 and person 4 takes hat 1: 1 way. If person 2 takes hat 4, there is 1 way in the same manner.\nSo there are $3 \\times 3 = 9$ ways for the four of them, and $15 \\times 9 = 135$ altogether.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Mock paper (save for last)",
+      "category": "Mock paper",
+      "questions": [
+        {
+          "id": "smc-m01",
+          "marks": 4,
+          "level": 1,
+          "prompt": "What is the value of $1 - 2 + 3 - 4 + \\dots + 99 - 100 + 101$?",
+          "choices": [
+            "$-50$",
+            "$0$",
+            "$50$",
+            "$51$",
+            "$101$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Pair the numbers up from the left."
+          ],
+          "solution": "The pairs $(1 - 2), (3 - 4), \\dots, (99 - 100)$ give fifty lots of $-1$.\n$-50 + 101 = 51$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m02",
+          "marks": 4,
+          "level": 2,
+          "prompt": "Which of these numbers is the largest?",
+          "choices": [
+            "$2^{60}$",
+            "$3^{40}$",
+            "$4^{25}$",
+            "$5^{20}$",
+            "$6^{20}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Write as many as you can as something to the power 20."
+          ],
+          "solution": "$2^{60} = 8^{20}$ and $3^{40} = 9^{20}$. Both beat $5^{20}$ and $6^{20}$.\n$4^{25} = 2^{50}$, which is less than $2^{60}$.\nThe largest is $3^{40}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m03",
+          "marks": 4,
+          "level": 3,
+          "prompt": "$ABCDE$ is a regular pentagon. The square $ABFG$ is drawn on the side $AB$, outside the pentagon. What is the size of angle $AEG$?",
+          "choices": [
+            "$8°$",
+            "$9°$",
+            "$10°$",
+            "$12°$",
+            "$18°$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find angle $EAG$ first. What is special about triangle $AEG$?"
+          ],
+          "solution": "The angles at $A$ add to $360°$, so angle $EAG = 360° - 108° - 90° = 162°$.\n$AE = AB = AG$, so triangle $AEG$ is isosceles.\nAngle $AEG = \\frac{180° - 162°}{2} = 9°$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m04",
+          "marks": 4,
+          "level": 4,
+          "prompt": "The price of a ticket goes up by 25%. By what percentage must the new price be cut to get back to the old price?",
+          "choices": [
+            "15%",
+            "20%",
+            "22.5%",
+            "25%",
+            "30%"
+          ],
+          "answer": "B",
+          "hints": [
+            "Start with a ticket that costs £100."
+          ],
+          "solution": "A £100 ticket becomes £125. To get back it must drop by £25.\n$\\frac{25}{125} = \\frac{1}{5} = 20\\%$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m05",
+          "marks": 4,
+          "level": 5,
+          "prompt": "How many two-digit numbers are equal to four times the sum of their digits?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "9"
+          ],
+          "answer": "D",
+          "hints": [
+            "Write the number as $10a + b$."
+          ],
+          "solution": "$10a + b = 4a + 4b$ gives $6a = 3b$, so $b = 2a$.\nThe numbers are 12, 24, 36 and 48, so there are 4.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m06",
+          "marks": 4,
+          "level": 6,
+          "prompt": "What is the smaller angle between the hands of a clock at twenty past two?",
+          "choices": [
+            "$40°$",
+            "$45°$",
+            "$50°$",
+            "$55°$",
+            "$60°$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The hour hand has moved on from the 2. How far does it move in 20 minutes?"
+          ],
+          "solution": "The minute hand points at the 4, which is $120°$ from the top.\nThe hour hand is at $60° + \\frac{1}{3} \\times 30° = 70°$.\nThe angle is $120° - 70° = 50°$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m07",
+          "marks": 4,
+          "level": 7,
+          "prompt": "Given that $x^2 - y^2 = 48$ and $x - y = 4$, what is the value of $xy$?",
+          "choices": [
+            "32",
+            "36",
+            "40",
+            "45",
+            "48"
+          ],
+          "answer": "A",
+          "hints": [
+            "Factorise $x^2 - y^2$."
+          ],
+          "solution": "$(x - y)(x + y) = 48$, so $x + y = 12$.\nAdding $x - y = 4$ gives $x = 8$ and $y = 4$.\n$xy = 32$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m08",
+          "marks": 4,
+          "level": 8,
+          "prompt": "One tap fills an empty tank in 6 hours. A second tap fills it in 4 hours. The plughole empties a full tank in 3 hours. Both taps are turned on with the plughole open. How many hours does the empty tank take to fill?",
+          "choices": [
+            "6",
+            "8",
+            "10",
+            "12",
+            "It never fills"
+          ],
+          "answer": "D",
+          "hints": [
+            "What fraction of the tank does each one fill or empty in an hour?"
+          ],
+          "solution": "In one hour the tank gains $\\frac{1}{6} + \\frac{1}{4} - \\frac{1}{3} = \\frac{2 + 3 - 4}{12} = \\frac{1}{12}$.\nSo it takes 12 hours.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m09",
+          "marks": 4,
+          "level": 9,
+          "prompt": "The sum of two prime numbers is 99. What is their product?",
+          "choices": [
+            "98",
+            "182",
+            "194",
+            "485",
+            "There is more than one answer"
+          ],
+          "answer": "C",
+          "hints": [
+            "99 is odd. What does that tell you about the two primes?"
+          ],
+          "solution": "An odd total needs one even number and one odd number. The only even prime is 2.\nThe other is 97, which is prime.\n$2 \\times 97 = 194$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m10",
+          "marks": 4,
+          "level": 10,
+          "prompt": "The longest diagonal of a cube has length 6. What is the volume of the cube?",
+          "choices": [
+            "$24$",
+            "$36$",
+            "$24\\sqrt{3}$",
+            "$72$",
+            "$72\\sqrt{3}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "For a cube with side $s$, use Pythagoras twice to find the diagonal."
+          ],
+          "solution": "The diagonal satisfies $d^2 = 3s^2$, so $36 = 3s^2$ and $s = \\sqrt{12} = 2\\sqrt{3}$.\nThe volume is $(2\\sqrt{3})^3 = 8 \\times 3\\sqrt{3} = 24\\sqrt{3}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m11",
+          "marks": 4,
+          "level": 11,
+          "prompt": "How many three-digit numbers contain the digit 7 at least once?",
+          "choices": [
+            "90",
+            "180",
+            "225",
+            "243",
+            "252"
+          ],
+          "answer": "E",
+          "hints": [
+            "It's easier to count the ones with no 7."
+          ],
+          "solution": "With no 7, there are 8 choices for the first digit and 9 for each of the others: $8 \\times 9 \\times 9 = 648$.\n$900 - 648 = 252$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m12",
+          "marks": 4,
+          "level": 12,
+          "prompt": "Given that $4^x - 4^{x-1} = 24$, what is the value of $x$?",
+          "choices": [
+            "$\\frac{3}{2}$",
+            "$2$",
+            "$\\frac{5}{2}$",
+            "$3$",
+            "$\\frac{7}{2}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Write $4^{x-1}$ as a fraction of $4^x$."
+          ],
+          "solution": "$4^{x-1} = \\frac{1}{4} \\times 4^x$, so $\\frac{3}{4} \\times 4^x = 24$ and $4^x = 32$.\nIn powers of 2, $2^{2x} = 2^5$, so $x = \\frac{5}{2}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m13",
+          "marks": 4,
+          "level": 13,
+          "prompt": "Two circles have the same centre. A chord of the larger circle has length 10 and just touches the smaller circle. What is the area of the region between the two circles?",
+          "choices": [
+            "$5\\pi$",
+            "$10\\pi$",
+            "$15\\pi$",
+            "$20\\pi$",
+            "$25\\pi$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Draw the radius to where the chord touches, and the radius to one end of the chord."
+          ],
+          "solution": "Let the radii be $R$ and $r$. The radius to the touching point meets the chord at a right angle and halves it, so $R^2 = r^2 + 5^2$.\nThe area between the circles is $\\pi R^2 - \\pi r^2 = 25\\pi$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m14",
+          "marks": 4,
+          "level": 14,
+          "prompt": "Six cards are numbered 1 to 6. Two of them are picked at random. What is the probability that the larger number is at least twice the smaller?",
+          "choices": [
+            "$\\frac{2}{5}$",
+            "$\\frac{7}{15}$",
+            "$\\frac{8}{15}$",
+            "$\\frac{3}{5}$",
+            "$\\frac{2}{3}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "There are 15 pairs. Go through the possible smaller numbers one at a time."
+          ],
+          "solution": "There are $\\frac{6 \\times 5}{2} = 15$ pairs.\nSmaller number 1: 5 pairs. Smaller number 2: the larger is 4, 5 or 6, so 3 pairs. Smaller number 3: the larger is 6, so 1 pair.\n$\\frac{9}{15} = \\frac{3}{5}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m15",
+          "marks": 4,
+          "level": 15,
+          "prompt": "For how many integers $n$ from 1 to 100 is $n(n+1)$ a multiple of 12?",
+          "choices": [
+            "25",
+            "32",
+            "33",
+            "34",
+            "50"
+          ],
+          "answer": "C",
+          "hints": [
+            "$n$ and $n + 1$ share no factors, so one of them holds the whole factor of 4.",
+            "The pattern repeats every 12."
+          ],
+          "solution": "$n$ and $n + 1$ have no common factor, so one of them is a multiple of 4, and one of them is a multiple of 3.\nChecking one block of 12, this happens when $n$ leaves remainder 0, 3, 8 or 11 on division by 12.\nThe numbers 1 to 96 make 8 blocks, giving 32. In 97 to 100 the remainders are 1, 2, 3 and 4, so 99 works too.\nThe total is 33.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m16",
+          "marks": 4,
+          "level": 16,
+          "prompt": "The equation $x^2 - 7x + 3 = 0$ has roots $a$ and $b$. What is the value of $(a^2 + 1)(b^2 + 1)$?",
+          "choices": [
+            "53",
+            "58",
+            "59",
+            "65",
+            "100"
+          ],
+          "answer": "A",
+          "hints": [
+            "What are $a + b$ and $ab$?",
+            "Expand the brackets, then write everything using $a + b$ and $ab$."
+          ],
+          "solution": "$a + b = 7$ and $ab = 3$.\n$(a^2 + 1)(b^2 + 1) = (ab)^2 + a^2 + b^2 + 1$.\n$a^2 + b^2 = 7^2 - 2 \\times 3 = 43$.\nThe value is $9 + 43 + 1 = 53$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m17",
+          "marks": 4,
+          "level": 17,
+          "prompt": "A rectangular sheet of paper $ABCD$ has $AB = 8$ and $BC = 6$. It is folded so that corner $A$ lands exactly on corner $C$. How long is the crease?",
+          "choices": [
+            "$5$",
+            "$6$",
+            "$6\\frac{1}{4}$",
+            "$7$",
+            "$7\\frac{1}{2}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "The crease is the perpendicular bisector of $AC$.",
+            "Look for a small triangle similar to triangle $ABC$."
+          ],
+          "solution": "$AC = 10$. The crease crosses $AC$ at right angles at its midpoint $M$, so $AM = 5$.\nLet the crease meet $AB$ at $P$. Triangles $AMP$ and $ABC$ both have a right angle and share the angle at $A$, so they are similar.\n$\\frac{MP}{AM} = \\frac{BC}{AB} = \\frac{6}{8}$, so $MP = \\frac{15}{4}$.\n$M$ is the centre of the rectangle, so the crease is $2 \\times \\frac{15}{4} = 7\\frac{1}{2}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m18",
+          "marks": 4,
+          "level": 18,
+          "prompt": "Ana, Ben, Cy, Dee and Eve stand in a line. Ben refuses to stand next to Ana, and he refuses to stand next to Cy. In how many ways can they line up?",
+          "choices": [
+            "36",
+            "48",
+            "60",
+            "72",
+            "84"
+          ],
+          "answer": "A",
+          "hints": [
+            "Only Ben is fussy. Who can stand beside him?",
+            "Treat Ben at an end and Ben in the middle separately."
+          ],
+          "solution": "Ben's neighbours can only be Dee or Eve.\nBen at an end: 2 ends, 2 choices for his neighbour, and the other three in any order: $2 \\times 2 \\times 6 = 24$.\nBen not at an end: 3 places, with Dee and Eve either side in 2 ways, and the other two in 2 ways: $3 \\times 2 \\times 2 = 12$.\n$24 + 12 = 36$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m19",
+          "marks": 4,
+          "level": 19,
+          "prompt": "For how many integers $k$ from 1 to 31 is there a factorial that ends in exactly $k$ zeros?",
+          "choices": [
+            "24",
+            "25",
+            "26",
+            "27",
+            "31"
+          ],
+          "answer": "B",
+          "hints": [
+            "The number of zeros goes up each time you pass a multiple of 5. By how much?",
+            "What happens at $25!$ and $125!$?"
+          ],
+          "solution": "The number of zeros at the end of $n!$ is the number of factors of 5 in it. It only changes at multiples of 5.\nIt normally goes up by 1. At 25, 50, 75 and 100 it goes up by 2, which skips one value each time: 5, 11, 17 and 23.\nAt 125 it goes up by 3, from 28 to 31, which skips 29 and 30.\nThat's 6 values skipped, so $31 - 6 = 25$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m20",
+          "marks": 4,
+          "level": 20,
+          "prompt": "A right-angled triangle has perimeter 40 and area 40. How long is its hypotenuse?",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "answer": "E",
+          "hints": [
+            "Call the shorter sides $a$ and $b$, and the hypotenuse $c$. Write down three facts.",
+            "Square $a + b = 40 - c$."
+          ],
+          "solution": "$a + b = 40 - c$, $ab = 80$ and $a^2 + b^2 = c^2$.\n$(a+b)^2 = c^2 + 160$, so $1600 - 80c + c^2 = c^2 + 160$.\n$80c = 1440$, so $c = 18$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m21",
+          "marks": 4,
+          "level": 21,
+          "prompt": "Let $f(x) = \\frac{9^x}{9^x + 3}$. What is the value of $f\\left(\\frac{1}{2026}\\right) + f\\left(\\frac{2}{2026}\\right) + f\\left(\\frac{3}{2026}\\right) + \\dots + f\\left(\\frac{2025}{2026}\\right)$?",
+          "choices": [
+            "$1012$",
+            "$1012\\frac{1}{2}$",
+            "$1013$",
+            "$2025$",
+            "$2026$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Work out $f(x) + f(1 - x)$."
+          ],
+          "solution": "$f(1 - x) = \\frac{9}{9 + 3 \\times 9^x} = \\frac{3}{3 + 9^x}$, so $f(x) + f(1-x) = 1$.\nWrite the sum forwards and backwards. Each of the 2025 pairs adds to 1, so twice the sum is 2025.\nThe sum is $1012\\frac{1}{2}$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m22",
+          "marks": 4,
+          "level": 22,
+          "prompt": "Each corner of a regular pentagon is coloured red, blue or green, so that corners joined by a side have different colours. In how many ways can this be done? (Colourings that are rotations or reflections of each other count as different.)",
+          "choices": [
+            "24",
+            "30",
+            "32",
+            "36",
+            "48"
+          ],
+          "answer": "B",
+          "hints": [
+            "Colour the corners in order. What goes wrong at the last one?",
+            "Compare a pentagon with a square."
+          ],
+          "solution": "Colour the corners in order round the pentagon, only making sure each is different from the one before: $3 \\times 2 \\times 2 \\times 2 \\times 2 = 48$.\nThis wrongly includes colourings where the last corner matches the first. Merging those two corners gives a correct colouring of a square, so there are as many as there are colourings of a square.\nIn the same way, a square has $3 \\times 2^3 = 24$, less the 6 colourings of a triangle, which is 18.\n$48 - 18 = 30$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m23",
+          "marks": 4,
+          "level": 23,
+          "prompt": "The three medians of a triangle have lengths 9, 12 and 15. What is the area of the triangle? (A median joins a corner to the midpoint of the opposite side.)",
+          "answer": "072",
+          "hints": [
+            "The medians cross at $G$, two thirds of the way along each one from its corner.",
+            "Extend the median $AM$ beyond $M$ to a point $H$ with $GM = MH$. What are the sides of triangle $GCH$?"
+          ],
+          "solution": "The medians meet at $G$, with $GA = 6$, $GB = 8$ and $GC = 10$ (two thirds of each).\nLet $M$ be the midpoint of $BC$, and extend $AM$ to $H$ with $MH = GM = 3$. Then $BGCH$ is a parallelogram, because its diagonals halve each other.\nTriangle $GCH$ has sides $GC = 10$, $CH = GB = 8$ and $GH = 6$. It is right-angled, with area 24.\nTriangle $GBC$ is also half the parallelogram, so it has area 24. $G$ splits the whole triangle into three equal areas, so the total is $3 \\times 24 = 72$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m24",
+          "marks": 4,
+          "level": 24,
+          "prompt": "What is the smallest positive integer $n$ for which $\\frac{n}{2}$ is a square number and $\\frac{n}{3}$ is a cube number?",
+          "answer": "648",
+          "hints": [
+            "Only the primes 2 and 3 are needed. Let $n = 2^a \\times 3^b$.",
+            "What do the two conditions say about $a$? What do they say about $b$?"
+          ],
+          "solution": "For the smallest $n$, use only the primes 2 and 3. Let $n = 2^a \\times 3^b$.\n$\\frac{n}{2}$ is a square, so $a - 1$ and $b$ are even. $\\frac{n}{3}$ is a cube, so $a$ and $b - 1$ are multiples of 3.\n$a$ is an odd multiple of 3, so the smallest is 3. $b$ is even and one more than a multiple of 3, so the smallest is 4.\n$n = 8 \\times 81 = 648$. Check: $324 = 18^2$ and $216 = 6^3$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "smc-m25",
+          "marks": 4,
+          "level": 25,
+          "prompt": "In how many ways can a 3 by 8 rectangle be completely covered with twelve 1 by 2 dominoes?",
+          "answer": "153",
+          "hints": [
+            "Start with a 3 by 2 rectangle, then a 3 by 4.",
+            "Look for the first place where a straight vertical line cuts right through the tiling without cutting a domino."
+          ],
+          "solution": "Let $t_n$ be the number of ways to cover a 3 by $2n$ rectangle, with $t_0 = 1$.\nLook at the shortest block at the left end that is completely covered by itself. A block of width 2 can be covered in 3 ways. Longer blocks of width 4, 6, 8, ... with no straight cut inside can each be covered in 2 ways.\n$t_1 = 3$\n$t_2 = 3t_1 + 2t_0 = 11$\n$t_3 = 3t_2 + 2t_1 + 2t_0 = 33 + 6 + 2 = 41$\n$t_4 = 3t_3 + 2t_2 + 2t_1 + 2t_0 = 123 + 22 + 6 + 2 = 153$",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    }
+  ]
+}

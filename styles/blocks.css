@@ -17,7 +17,7 @@
 [data-style="blocks"]{font-size-adjust:.56;font-synthesis-weight:none;}
 [data-style="blocks"] body.printing-paper,[data-style="blocks"] .paper-doc,[data-style="blocks"] mjx-container{font-size-adjust:none;font-synthesis-weight:auto;}
 /* Questions, answers and long text stay in the easy-to-read font */
-[data-style="blocks"] :is(.sub,.ans-help,.style-info p,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.about-card .sub,.ans-input,textarea){font-family:var(--read);}
+[data-style="blocks"] :is(.sub,.ans-help,.style-info p,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.about-card .sub,.ans-input,textarea,.mcq-text,.mcq-print){font-family:var(--read);}
 [data-style="blocks"] summary::after{font-family:var(--read);}
 [data-style="blocks"] :is(h1,h2,h3,.shelf-name){font-weight:700;}
 [data-style="blocks"][data-dark] :is(h1,h2,h3):not(.paper-doc *),[data-style="blocks"] :is(.cover,.hero,.book header,.pane-head) :is(h1,h2,h3){text-shadow:2px 2px 0 rgba(0,0,0,.55);}

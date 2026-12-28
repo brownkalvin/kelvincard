@@ -25,8 +25,30 @@ const dayFrom = iso=>new Date(iso+"T00:00").getTime();
 const addDays = (ts, n)=>{ const d = new Date(ts); d.setDate(d.getDate()+n); return d.getTime(); };
 const daysTo = iso=>Math.round((dayFrom(iso)-dayStart(Date.now()))/DAY_MS);
 const isAL = sid=>/^alevel/.test(sid);
-const yearChoices = sid=>isAL(sid) ? [["12", "Year 12"], ["13", "Year 13"]] : [["10", "Year 10"], ["11", "Year 11"]];
-function defaultExam(sid, year){ const now = new Date(), y = now.getFullYear()+(now.getMonth()>5 ? 1 : 0)+(year==="12" || year==="10" ? 1 : 0); return `${y}-05-15`; }
+const isAdm = sid=>/^admissions-/.test(sid), isComp = sid=>/^comp-/.test(sid);
+const yearChoices = sid=>isComp(sid) ? [["next", "Next one"], ["after", "Year after"]] : isAdm(sid) ? [["oct", "October sitting"], ["jan", "January sitting"]] : isAL(sid) ? [["12", "Year 12"], ["13", "Year 13"]] : [["10", "Year 10"], ["11", "Year 11"]];
+function defaultYear(sid){
+  if(isAdm(sid)){
+    const d = new Date(), m = d.getMonth(), day = d.getDate();
+    const janBookingOpen = (m===8 && day>=29) || m===9 || m===10 || (m===11 && day<=21);
+    return janBookingOpen ? "jan" : "oct";
+  }
+  return yearChoices(sid)[isComp(sid) ? 0 : 1][0];
+}
+function defaultExam(sid, year){
+  const now = new Date();
+  if(isComp(sid)){      // our estimate, from the 2026 dates: the first Wednesday of October, or the third of November for the other two
+    const smc = sid==="comp-maths-smc", day = y=>{ const d = new Date(y, smc ? 9 : 10, 1); d.setDate(1+(10-d.getDay())%7+(smc ? 0 : 14)); return d; };
+    let y = now.getFullYear(); if(day(y).getTime()<dayStart(Date.now())) y++; return isoDay(day(y+(year==="after" ? 1 : 0)).getTime());
+  }
+  if(isAdm(sid)){
+    const oct = year==="oct", m = oct ? 9 : 0, endDay = oct ? 16 : 8;
+    const y = now.getFullYear()+(now.getMonth()>m || (now.getMonth()===m && now.getDate()>endDay) ? 1 : 0);
+    return `${y}-${oct ? "10-15" : "01-04"}`;
+  }
+  const y = now.getFullYear()+(now.getMonth()>5 ? 1 : 0)+(year==="12" || year==="10" ? 1 : 0);
+  return `${y}-05-15`;
+}
 // Until you choose, your courses are the subjects you've practised most lately.
 function openCourses(){
   const p = loadPlan(), known = c=>c && SUBJECTS.some(s=>s.id===c.id);
@@ -35,7 +57,7 @@ function openCourses(){
   return [...seen].sort((a, b)=>b[1]-a[1]).map(([id])=>({ id })).filter(known).slice(0, 3);
 }
 const courseIsOpen = sid=>openCourses().some(c=>c.id===sid);
-function addCourse(id, year){ if(courseIsOpen(id)) return; savePlan({ courses:[...openCourses(), { id, year:year || yearChoices(id)[1][0] }] }); }
+function addCourse(id, year){ if(courseIsOpen(id)) return; savePlan({ courses:[...openCourses(), { id, year:year || defaultYear(id) }] }); }
 function changeCourse(id, change){ savePlan({ courses:openCourses().map(c=>c.id===id ? { ...c, ...change } : c) }); }
 function removeCourse(id){ savePlan({ courses:openCourses().filter(c=>c.id!==id) }); }
 function courseExam(sid){ const c = openCourses().find(c=>c.id===sid) || {}; return /^\d{4}-\d\d-\d\d$/.test(c.exam||"") ? c.exam : defaultExam(sid, c.year); }
@@ -80,7 +102,7 @@ function pathState(sid){
   // Lessons for a test that's coming up go first.
   const test = comingDates(sid).find(d=>d.unit && daysTo(d.d)<=TEST_SOON && left.some(s=>s.family===d.unit));
   const order = [...left.filter(s=>test && s.family===test.unit), ...left.filter(s=>!test || s.family!==test.unit)], free = order.filter(s=>!moved(s));
-  const end = addDays(dayFrom(courseExam(sid)), -28), gap = Math.max(0, Math.min(7, (end-today)/DAY_MS/Math.max(1, free.length)));
+  const end = addDays(dayFrom(courseExam(sid)), isAdm(sid) ? -7 : -28), gap = Math.max(0, Math.min(7, (end-today)/DAY_MS/Math.max(1, free.length)));
   free.forEach((s, i)=>{ s.date = addDays(today, Math.floor(i*gap)); }); order.forEach(s=>{ if(moved(s)) s.date = moved(s); });
   const patches = main.filter(s=>s.wrong.length && s.wrongAt<today).sort((a, b)=>b.wrong.length-a.wrong.length || a.wrongAt-b.wrongAt);
   const checks = main.filter(s=>s.done && s.seen && !patches.includes(s) && Date.now()-s.seen>=CHECK_AFTER*DAY_MS).sort((a, b)=>a.seen-b.seen);
@@ -127,7 +149,7 @@ function todayHtml(){
   return `<section class="quest">${head(left ? "Today's road" : "Road finished ★", left ? `${plural(left, "stop")}${left<items.length ? " left" : ""}, about ${[0, 10, 15, 25, 35, 45][left] || left*9} minutes` : "That's everything for today. Come back tomorrow for the next one.", seg)}${roadHtml(0, rows)}${left ? "" : `<div class="quest-foot"><button type="button" class="btn-ghost" id="moreStopsBtn">Add another stop</button></div>`}</section>`;
 }
 function soonHtml(){
-  const exams = openCourses().filter(c=>c.exam).map(c=>({ n:`${shortCourse(c.id)}, first exam`, d:c.exam })), all = [...comingDates(), ...exams].filter(d=>daysTo(d.d)>=0).sort((a, b)=>a.d<b.d ? -1 : 1).slice(0, 3);
+  const exams = openCourses().filter(c=>c.exam).map(c=>({ n:`${shortCourse(c.id)}, ${isAdm(c.id) ? "test date" : "first exam"}`, d:c.exam })), all = [...comingDates(), ...exams].filter(d=>daysTo(d.d)>=0).sort((a, b)=>a.d<b.d ? -1 : 1).slice(0, 3);
   if(!openCourses().length) return "";
   return `<div class="soon">${all.map(d=>`<span><b>${daysTo(d.d)===0 ? "Today" : plural(daysTo(d.d), "day")}</b>${esc(d.n)}</span>`).join("") || `<span>Got a class test or mock coming up? Add it and its lessons come first.</span>`}<button type="button" class="link-btn" data-go-courses="dates">${all.length ? "Change dates" : "Add a date"}</button></div>`;
 }
@@ -151,7 +173,19 @@ function streakInfo(){
   const monday = today-(new Date(today*DAY).getUTCDay()+6)%7, week = Array.from({ length:7 }, (_, i)=>({ on:days.has(monday+i), filled:filled.has(monday+i), today:monday+i===today, later:monday+i>today }));
   return { count:now.count, best, state, answered, week, missed, was:old+now.count };
 }
-const FLAME = lit=>`<svg class="flame" viewBox="0 0 13 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="${lit ? "#c2330f" : "#6d7180"}" d="M6 0h2v2h1v2h1v1h1v2h1v2h1v4h-1v1h-1v1h-2v1h-5v-1h-2v-1h-1v-1h-1v-4h1v-2h1v-1h1v1h1v-2h1v-2h1z"/><path fill="${lit ? "#ff8c1a" : "#a5a9b6"}" d="M6 3h1v2h1v1h1v2h1v2h1v3h-1v1h-1v1h-5v-1h-1v-1h-1v-3h1v-1h2v-2h1v-2h1z"/><path fill="${lit ? "#ffe14a" : "#d3d6de"}" d="M6 8h1v1h1v2h1v2h-1v1h-3v-1h-1v-2h1v-1h1z"/></svg>`;
+// The flame is drawn a row of pixels at a time, [y, left, right], so each frame can bend the tip. A lit one flickers through four frames (.flame in index.html); a grey one is only the first.
+const FLAME_ROWS = [
+  ["#c2330f", "#6d7180", [[0,6,8],[1,6,8],[2,6,9],[3,5,9],[4,5,10],[5,4,11],[6,2,3],[6,4,11],[7,1,12],[8,1,12],[9,0,13],[10,0,13],[11,0,13],[12,0,13],[13,1,12],[14,2,11],[15,4,9]]],
+  ["#ff8c1a", "#a5a9b6", [[3,6,7],[4,6,7],[5,6,8],[6,5,9],[7,5,9],[8,3,10],[9,2,10],[10,2,11],[11,2,11],[12,2,11],[13,3,10],[14,4,9]]],
+  ["#ffe14a", "#d3d6de", [[8,6,7],[9,6,8],[10,5,8],[11,4,9],[12,4,9],[13,5,8]]]
+];
+// For each frame: how far rows 0-1 and rows 2-4 lean, the first row of the outside and of the yellow middle, and a spark.
+const FLAME_FRAMES = [[0, 0, 0, 8], [2, 1, 0, 9, [3, 3]], [0, 0, 1, 8, [2, 1]], [-1, -1, 0, 10, [11, 3]]];
+const FLAME = lit=>{
+  const px = (y, a, b)=>`M${a} ${y}h${b-a}v1h${a-b}z`;
+  const frame = ([tip, neck, top, core, spark])=>`<g>${FLAME_ROWS.map(([on, off, rows], i)=>`<path fill="${lit ? on : off}" d="${rows.filter(([y])=>y>=(i===2 ? core : top)).map(([y, a, b])=>{ const d = y<2 ? tip : y<5 ? neck : 0; return px(y, a+d, b+d); }).join("")}"/>`).join("")}${spark ? `<path fill="#ff8c1a" d="${px(spark[1], spark[0], spark[0]+1)}"/>` : ""}</g>`;
+  return `<svg class="flame${lit ? " lit" : ""}" viewBox="0 0 13 16" shape-rendering="crispEdges" aria-hidden="true">${(lit ? FLAME_FRAMES : FLAME_FRAMES.slice(0, 1)).map(frame).join("")}</svg>`;
+};
 const canRestore = ()=>!!user && Array.isArray(walletCache().restored);      // until the database has streak-restore-setup.sql, the shop says it's coming
 function streakHtml(){
   const s = streakInfo(), line = s.state==="lit" ? "Done for today" : s.state==="due" ? "Do one stop today to keep it" : "Answer one question to start", letters = ["M", "T", "W", "T", "F", "S", "S"], names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
@@ -175,25 +209,53 @@ async function buyStreakRestore(){
 
 // ---------- learn: the course path ----------
 const wideLearn = ()=>matchMedia("(min-width:1000px)").matches;
+const COMP_STAGES = { "comp-maths-smc":[[0, "Questions 1 to 7"], [1, "8 to 14"], [3, "15 to 20"], [4, "21 to 25"]], "comp-maths-kangaroo":[[0, "All 20 questions"]], "comp-maths-bmo":[[0, "First proofs"], [1, "Number theory"], [2, "Algebra"], [3, "Geometry"], [4, "Combinatorics"]] };
+const COMP_NOTES = { "comp-maths-smc":"25 questions in 90 minutes. Every question from number 15 up has a video.", "comp-maths-kangaroo":"20 questions in 60 minutes. Every answer is a number from 000 to 999, so type it in.", "comp-maths-bmo":"Six problems in three and a half hours, with full proofs. Every problem has a video and a guide to marking yourself. It's best to do the Senior Maths Challenge course first." };
+function courseTerms(sid, st){
+  if(isComp(sid)) return COMP_STAGES[sid].map(([t, name])=>({ t, name, stops:st.main.filter(s=>st.units[s.unit].y===t) }));
+  if(sid==="admissions-tmua") return ["1. Algebra & graphs", "2. Geometry & trig", "3. Calculus & logs", "4. Logic & quantifiers", "5. Proof & flaws"].map((name, t)=>({ t, name, stops:st.main.filter(s=>st.units[s.unit].y===t) }));
+  if(sid==="admissions-esat") return ["Maths 1", "Maths 2", "Physics", "Chemistry", "Biology"].map((name, t)=>({ t, name, stops:st.stops.filter(s=>st.units[s.unit].y===t) }));
+  const years = isAL(sid) ? ["Y12", "Y13"] : ["Y10", "Y11"];
+  return [0, 1, 2, 3, 4, 5].map(t=>({ t, name:`${years[t>2 ? 1 : 0]} ${["autumn", "spring", "summer"][t%3]}`, stops:st.main.filter(s=>st.units[s.unit].y===t) }));
+}
+function esatModulesHtml(){
+  const chosen = loadPlan().options["admissions-esat"] || [];
+  const keyOf = arr=>[...arr].sort().join(",");
+  const activeKey = keyOf(chosen);
+  const mods = ["Mathematics 2", "Physics", "Chemistry", "Biology"];
+  const presets = [
+    ["Engineering / Physics / Ox. Chem Eng", "Mathematics 2,Physics"],
+    ["Chem Eng (Cam / Imperial)", "Mathematics 2,Chemistry"],
+    ["NatSci (Bio & Chem)", "Biology,Chemistry"],
+    ["NatSci (Phys & Chem)", "Physics,Chemistry"]
+  ];
+  const note = chosen.length ? `${chosen.length} optional module${chosen.length===1 ? "" : "s"} active` : "Maths 1 is compulsory — pick your 2 optional modules (check your course list at esat-tmua.ac.uk)";
+  return `<section class="esat-mods" aria-label="ESAT module choices"><div class="esat-mods-head"><strong>Your ESAT modules</strong><small>${note}</small></div>
+    <div class="esat-presets">${presets.map(([label, val])=>{ const on = activeKey===keyOf(val.split(",")); return `<button type="button" class="esat-preset" data-esat-preset="${val}" aria-pressed="${on}">${esc(label)}</button>`; }).join("")}</div>
+    <div class="esat-pills" role="group" aria-label="Optional modules"><span class="esat-mod-btn req">✓ Mathematics 1 (compulsory)</span>${mods.map(m=>{ const on = chosen.includes(m); return `<button type="button" class="esat-mod-btn" data-path-option="${esc(m)}" aria-pressed="${on}">${on ? "✓ " : "+ "}${esc(m)}</button>`; }).join("")}</div></section>`;
+}
 function renderLearn(){
   const sid = currentSubject(), st = pathState(sid), look = subjectLook(sid), tabs = courseTabsHtml(sid);
   if(!st) return `${tabs}${pathErrors[sid] ? `<div class="card"><p style="margin-top:0;">Couldn't load this course. Check your internet connection.</p><button type="button" class="btn-primary" id="pathRetry">Try again</button></div>` : `<p class="sub" role="status">Loading ${esc(shortCourse(sid))}…</p>`}`;
-  const years = isAL(sid) ? ["Y12", "Y13"] : ["Y10", "Y11"], terms = [0, 1, 2, 3, 4, 5].map(t=>({ t, name:`${years[t>2 ? 1 : 0]} ${["autumn", "spring", "summer"][t%3]}`, stops:st.main.filter(s=>st.units[s.unit].y===t) }));
-  const nextTerm = st.next ? st.units[st.next.unit].y : 5, picked = st.stops.find(s=>s.i===state.pathStop?.i && state.pathStop.sid===sid), term = state.pathTerm?.sid===sid ? state.pathTerm.t : picked ? st.units[picked.unit].y : nextTerm;
-  const show = picked || st.next || st.main[0], kind = picked ? state.pathStop.kind || "l" : "l", units = st.units.filter(u=>u.y===term), openUnit = units.some(u=>u.index===show?.unit) ? show.unit : units[0]?.index;
+  const terms = courseTerms(sid, st);
+  const nextTerm = st.next ? st.units[st.next.unit].y : terms[terms.length-1].t, picked = st.stops.find(s=>s.i===state.pathStop?.i && state.pathStop.sid===sid), term = state.pathTerm?.sid===sid ? state.pathTerm.t : picked ? st.units[picked.unit].y : nextTerm;
+  const units = st.units.filter(u=>u.y===term), inTerm = s=>!!s && units.some(u=>u.index===s.unit);
+  const show = inTerm(picked) ? picked : inTerm(st.next) ? st.next : units[0]?.stops[0] || picked || st.next || st.main[0], kind = picked && show===picked ? state.pathStop.kind || "l" : "l", openUnit = units.some(u=>u.index===show?.unit) ? show.unit : units[0]?.index;
+  const esatSkipNote = sid==="admissions-esat" && units.length && units.every(u=>u.skip) ? `<div class="road-note"><span>${esc(units[0].n)} isn't on your active ESAT path yet — add it to include it in Today's road, or open any lesson below.</span><button type="button" class="btn-primary" style="width:auto;" data-path-option="${esc(units[0].n)}">Add ${esc(units[0].n)}</button></div>` : "";
   const unitHtml = u=>{
     const open = state.pathOpen?.[sid+u.index] ?? u.index===openUnit, done = u.stops.filter(s=>s.done).length, dates = u.stops.filter(s=>!s.done && s.date).map(s=>s.date), nums = u.stops.map(s=>s.num);
     const rows = []; u.stops.forEach(s=>{ rows.push(["l", s]); });
     if(st.next && u.index===st.next.unit){ const at = rows.findIndex(([, s])=>s===st.next); if(st.checks[0]) rows.splice(Math.min(rows.length, at+3), 0, ["c", st.checks[0]]); if(st.patches[0]) rows.splice(Math.min(rows.length, at+1), 0, ["p", st.patches[0]]); }
     const map = ()=>roadHtml(u.index, rows.map(([k, s], j)=>roadStopHtml(s, { x:ROAD_BENDS[j%ROAD_BENDS.length], c:k==="p" ? PATCH_COLOUR : k==="c" ? CHECK_COLOUR : look.c, badge:k==="p" ? "+" : k==="c" ? "?" : s.num, name:stopName(s, k), done:k==="l" && s.done, next:k==="l" && s===st.next, on:wideLearn() && s===show && k===kind,
-      sub:k!=="l" ? stopSub(s, k) : s.done ? ({ baseline:"Placed past", jump:"Skipped ahead", quiz:"Passed the quiz" }[s.via] || "Done") : s===st.next ? "Today" : s.date ? shortDate(s.date) : s.v ? "Video and questions" : "Examples and questions", attrs:`data-pick-stop="${esc(s.i)}" data-pick-kind="${k}"` })), u.index===units[0].index ? "" : 50, u.index===units[units.length-1].index ? "" : 50);
+      sub:k!=="l" ? stopSub(s, k) : s.done ? ({ baseline:"Placed past", jump:"Skipped ahead", quiz:"Passed the quiz" }[s.via] || "Done") : s===st.next ? "Today" : s.date ? shortDate(s.date) : s.v ? "Video and questions" : isComp(sid) ? plural(s.q.length, "question") : "Examples and questions", attrs:`data-pick-stop="${esc(s.i)}" data-pick-kind="${k}"` })), u.index===units[0].index ? "" : 50, u.index===units[units.length-1].index ? "" : 50);
     return `<details class="road-week" data-path-unit="${u.index}" ${open ? "open" : ""}><summary><h3>${esc(u.n)}</h3><span>${nums.length>1 ? `Lessons ${nums[0]} to ${nums[nums.length-1]}` : `Lesson ${nums[0]}`}${dates.length ? `, ${dayMonth(Math.min(...dates))}${dates.length>1 && Math.max(...dates)!==Math.min(...dates) ? ` to ${dayMonth(Math.max(...dates))}` : ""}` : ""}</span>${u.o ? `<button type="button" class="learn-unit-jump" data-path-option="${esc(u.n)}">${u.skip ? "Add to my path" : "Remove from my path"}</button>` : ""}<b>${done===u.stops.length ? "Done ★" : `${done} of ${u.stops.length}`}</b></summary>${open ? map() : ""}</details>`;
   };
   const course = learnCourseFor(sid), fresh = !course.baseline?.done && st.done<3 && st.main.length>5;
   return `${tabs}${courseIsOpen(sid) ? "" : `<div class="road-note"><span>Add this course to see it on your Today page.</span><button type="button" class="btn-primary" style="width:auto;" id="keepCourse">Add to my courses</button></div>`}
+    ${sid==="admissions-esat" ? esatModulesHtml() : ""}${isComp(sid) ? `<p class="sub">${COMP_NOTES[sid]} We wrote all the questions, and the organisers aren't involved. The competition date is our estimate, so check it with your school.</p>` : ""}
     ${fresh ? `<section class="learn-banner"><div><h2>Already done some of this?</h2><p>Six quick questions find the right place to start.</p></div><div class="btn-row"><button type="button" class="btn-primary" id="placeBtn">Find my place</button><button type="button" class="btn-ghost" id="scratchBtn">Start from lesson 1</button></div></section>` : ""}
-    <div class="term-row hue" role="group" aria-label="Terms" style="--c:${look.c}">${terms.map(t=>{ const d = t.stops.filter(s=>s.done).length; return `<button type="button" class="${t.t===term ? "on" : ""}" aria-pressed="${t.t===term}" data-term="${t.t}">${t.name}<i style="--p:${t.stops.length ? Math.round(100*d/t.stops.length) : 0}%" role="img" aria-label="${d} of ${t.stops.length} done"></i></button>`; }).join("")}</div>
-    <div class="learn-cols"><div class="learn-path"><div class="learn-search-row"><input type="search" id="stopSearch" placeholder="Find any of ${st.stops.length} lessons" aria-label="Find a lesson" value="${esc(state.stopSearch || "")}"></div><div id="stopFound"></div><div id="stopUnits">${units.map(unitHtml).join("") || `<div class="card">There are no lessons in this term.</div>`}</div></div>
+    <div class="term-row hue" role="group" aria-label="${isAdm(sid) || isComp(sid) ? (sid==="admissions-esat" ? "Modules" : "Stages") : "Terms"}" style="--c:${look.c}">${terms.map(t=>{ const d = t.stops.filter(s=>s.done).length; return `<button type="button" class="${t.t===term ? "on" : ""}" aria-pressed="${t.t===term}" data-term="${t.t}">${t.name}<i style="--p:${t.stops.length ? Math.round(100*d/t.stops.length) : 0}%" role="img" aria-label="${d} of ${t.stops.length} done"></i></button>`; }).join("")}</div>
+    <div class="learn-cols"><div class="learn-path"><div class="learn-search-row"><input type="search" id="stopSearch" placeholder="Find any of ${st.stops.length} lessons" aria-label="Find a lesson" value="${esc(state.stopSearch || "")}"></div><div id="stopFound"></div><div id="stopUnits">${esatSkipNote}${units.map(unitHtml).join("") || `<div class="card">There are no lessons in this term.</div>`}</div></div>
     ${show ? `<aside class="card stop-side hue" style="--c:${look.c}" aria-label="Chosen lesson">${stopPanelHtml(st, show, kind)}</aside>` : ""}</div>
     <nav class="course-more" aria-label="More for this course"><button type="button" data-course-tab="paperSetup">Practice papers</button><button type="button" data-course-tab="stats">Stats</button><button type="button" data-course-tab="roadmap">${COURSE_SUBJECTS.includes(sid) ? "Revision courses" : "Revision roadmap"}</button><button type="button" data-go-courses="dates">Exam and test dates</button><button type="button" id="placeAgain">${course.baseline?.done ? "Find my place again" : "Find my place"}</button></nav>`;
 }
@@ -204,7 +266,7 @@ function stopPanelHtml(st, s, kind = "l"){
   return `<h2>${esc(stopName(s, kind))}</h2><p>${line}</p>
     ${family.length>1 ? `<div class="stop-nums" role="group" aria-label="Lessons in ${esc(s.family)}">${family.map(x=>`<button type="button" class="${x.i===s.i ? "n" : x.done ? "d" : ""}" data-pick-stop="${esc(x.i)}" data-pick-kind="l" aria-label="Lesson ${x.num}: ${esc(x.n)}${x.done ? ", done" : ""}" title="${esc(x.n)}">${x.num}</button>`).join("")}</div>` : ""}
     ${kind==="l" ? vids.map(play).join("") : ""}${vids.length && kind==="l" ? "" : kind!=="l" ? `<button type="button" class="btn-primary" data-stop-go="${esc(s.i)}" data-kind="${kind}" ${attrs}>Start</button>` : ""}
-    ${kind==="l" ? `<button type="button" class="${vids.length ? "btn-ghost" : "btn-primary"}" data-stop-learn="${esc(s.i)}" ${attrs}>Worked examples</button><button type="button" class="btn-ghost" data-stop-go="${esc(s.i)}" data-kind="l" ${attrs}>Practise</button>${s.done ? "" : `<button type="button" class="btn-ghost" data-stop-quiz="${esc(s.i)}" ${attrs}>Skip with a quiz</button>`}` : vids.map(play).join("")}
+    ${kind==="l" ? `<button type="button" ${isComp(st.sid) ? "hidden" : ""} class="${vids.length ? "btn-ghost" : "btn-primary"}" data-stop-learn="${esc(s.i)}" ${attrs}>Worked examples</button><button type="button" class="${isComp(st.sid) ? "btn-primary" : "btn-ghost"}" data-stop-go="${esc(s.i)}" data-kind="l" ${attrs}>Practise</button>${s.done ? "" : `<button type="button" class="btn-ghost" data-stop-quiz="${esc(s.i)}" ${attrs}>Skip with a quiz</button>`}` : vids.map(play).join("")}
     ${kind==="l" && !s.done && s.date ? `<p class="stop-when">Planned for ${today ? "today" : shortDate(s.date)}. <button type="button" class="link-btn" id="moveStop">Move it</button></p><div class="move-row" id="moveRow" hidden>${[[1, "Tomorrow"], [3, "In 3 days"], [7, "Next week"]].map(([n, l])=>`<button type="button" class="icon-btn" data-move="${isoDay(addDays(dayStart(Date.now()), n))}">${l}</button>`).join("")}<input type="date" id="moveDate" aria-label="Move to another day" min="${isoDay(Date.now())}" value="${isoDay(s.date)}"></div>` : ""}`;
 }
 function stopVideoHref(sid, s, [id, scene]){ return `lessons/index.html?${new URLSearchParams({ lesson:id, subject:sid, stop:s.i, name:s.n, ...(scene ? { scene } : {}) })}`; }
@@ -222,7 +284,7 @@ function stopQuestions(sid, s){ const all = getAllTopics(sid), t = all.find(t=>t
 function startStop(sid, i, kind = "l", from = "learn"){
   const s = findStop(sid, i); if(!s) return;
   withBank(sid, ()=>{
-    const did = attemptIndex(), pool = stopQuestions(sid, s).filter(q=>!getQState(q.id).suspended), wrong = pool.filter(q=>s.wrong.includes(q.id)), at = q=>did.get(q.id)?.ts || 0, marks = (a, b)=>(a.marks||1)-(b.marks||1);
+    const did = attemptIndex(), pool = stopQuestions(sid, s).filter(q=>!getQState(q.id).suspended), wrong = pool.filter(q=>s.wrong.includes(q.id)), at = q=>did.get(q.id)?.ts || 0, rank = q=>({ easy:1, medium:2, hard:3 }[q.level] || q.marks || 1), marks = (a, b)=>rank(a)-rank(b);
     const old = [...pool].sort((a, b)=>at(a)-at(b)), list = kind==="p" && wrong.length ? wrong.slice(0, 6) : kind==="c" ? old.slice(0, 4) : [...new Set([...pool.filter(q=>!at(q)).sort(marks), ...wrong, ...old])].slice(0, 6);
     if(!list.length){ alert("There are no questions left for this lesson. You may have hidden them all."); return; }
     list.sort(marks); Object.assign(state, { queue:list.map(q=>({ ...q, topic:s.t, subject:sid })), screen:"practice", lastAnswered:null, reviewing:null, practiceOrigin:"stop", stopRun:{ sid, i, kind, from }, session:{ possibleMarks:0, earnedPoints:0, answered:0 } });
@@ -267,14 +329,15 @@ function startPathQuiz(kind, i){
 
 // ---------- videos ----------
 function renderVideos(){
-  const level = state.videoLevel ??= isAL(openCourses()[0]?.id || currentSubject()) ? "A" : "G", term = (state.videoSearch||"").trim().toLowerCase(), done = loadJSON("alevel_maths_lessons_v1", {}) || {};
+  const cur = openCourses()[0]?.id || currentSubject(), level = state.videoLevel ??= isComp(cur) ? "C" : (isAL(cur) || isAdm(cur)) ? "A" : "G", term = (state.videoSearch||"").trim().toLowerCase(), done = loadJSON("alevel_maths_lessons_v1", {}) || {};
   const course = l=>[...openCourses().map(c=>c.id), currentSubject(), ...SUBJECTS.map(s=>s.id)].find(id=>l.on.test(id)), href = l=>`lessons/index.html?${new URLSearchParams({ lesson:l.id, subject:course(l), from:"videos" })}`;
-  const card = l=>{ const sid = course(l), t = l.topics[0]; return `<a class="video-card hue" style="--c:${subjectLook(sid).c}" href="${esc(href(l))}" data-video-name="${esc((l.title+" "+l.topics.join(" ")).toLowerCase())}">${stampHtml(topicSymbol(t, sid))}<span><strong>${esc(l.title)}</strong><small>${l.mins ? `${l.mins} min` : "Animated lesson"}${done[l.id] ? ". Watched ✓" : ""}</small></span></a>`; };
+  const card = l=>{ const sid = course(l), t = l.topics[0]; if(!t) return `<button type="button" class="video-card hue" style="--c:${subjectLook(sid).c};font:inherit;text-align:left;cursor:pointer;" data-walk="${esc(l.walks[0])}" data-video-name="${esc(l.title.toLowerCase())}">${stampHtml(subjectLook(sid).g)}<span><strong>${esc(l.title)}</strong><small>${l.mins} min${done[l.id] ? ". Watched ✓" : ""}</small></span></button>`;      // opens the question first, then its video
+    return `<a class="video-card hue" style="--c:${subjectLook(sid).c}" href="${esc(href(l))}" data-video-name="${esc((l.title+" "+l.topics.join(" ")).toLowerCase())}">${stampHtml(topicSymbol(t, sid))}<span><strong>${esc(l.title)}</strong><small>${l.mins ? `${l.mins} min` : "Animated lesson"}${done[l.id] ? ". Watched ✓" : ""}</small></span></a>`; };
   const up = openCourses().map(c=>pathState(c.id)?.order.find(s=>s.v)).filter(Boolean).map(s=>[LESSON_LIST.find(l=>l.id===s.v[0][0]), s]).filter(([l])=>l), lists = {};
-  LESSON_LIST.filter(l=>(l.id.startsWith("al-") ? "A" : "G")===level).forEach(l=>{ (lists[l.group || "Lessons"] ??= []).push(l); });
+  LESSON_LIST.filter(l=>(l.on.test("comp-maths-smc") || l.on.test("comp-maths-bmo") ? "C" : l.id.startsWith("al-") ? "A" : "G")===level).forEach(l=>{ (lists[l.group || "Lessons"] ??= []).push(l); });
   return `<div class="page-head"><h1>Videos</h1></div>
     ${up.length ? `<h2 class="shelf-name">Next in your courses</h2><div class="video-grid">${up.map(([l, s])=>`<a class="video-card next hue" style="--c:${subjectLook(s.sid).c}" href="${esc(stopVideoHref(s.sid, s, s.v[0]))}">${stampHtml(topicSymbol(s.t, s.sid))}<span><strong>${esc(s.n)}</strong><small>${esc(shortCourse(s.sid))}</small></span></a>`).join("")}</div>` : ""}
-    <div class="video-tools">${segHtml("Level", "data-video-level", [["G", "GCSE"], ["A", "A-Level"]], level)}<input type="search" id="videoSearch" placeholder="Find a video" aria-label="Find a video" value="${esc(state.videoSearch||"")}"></div>
+    <div class="video-tools">${segHtml("Level", "data-video-level", [["G", "GCSE"], ["A", "A-Level"], ["C", "Competitions"]], level)}<input type="search" id="videoSearch" placeholder="Find a video" aria-label="Find a video" value="${esc(state.videoSearch||"")}"></div>
     ${Object.entries(lists).map(([g, ls])=>`<section data-video-group><h2 class="shelf-name">${esc(g)}</h2><div class="video-grid">${ls.map(card).join("")}</div></section>`).join("")}
     <p class="sub" id="videoNone" hidden>No video has that in its name.</p><p class="sub">The animated lessons are for maths so far. Other subjects have worked examples in Learn.</p>`;
 }
@@ -283,10 +346,10 @@ function renderVideos(){
 function renderCourses(){
   const list = openCourses(), plan = loadPlan(), groups = [...new Set(SUBJECTS.map(s=>s.group))], sids = list.map(c=>c.id), dateSid = sids.includes(state.dateSid) ? state.dateSid : sids[0], fams = dateSid ? [...new Set((coursePath(dateSid)||[]).map(u=>u.k || u.n))] : [];
   return `<div class="learn-top"><button type="button" class="link-btn" id="coursesBack">‹ Back</button></div><div class="page-head"><h1>My courses</h1></div>
-    ${list.length ? `<section class="card my-courses">${list.map(c=>`<div class="my-course hue" style="--c:${subjectLook(c.id).c}">${stampHtml(subjectLook(c.id).g)}<div class="tile-text"><strong>${esc(shortCourse(c.id))}</strong></div>${segHtml(`Year for ${shortCourse(c.id)}`, `data-year-of="${esc(c.id)}" data-year`, yearChoices(c.id), c.exam ? "" : c.year || yearChoices(c.id)[1][0])}<label>First exam<input type="date" data-exam-of="${esc(c.id)}" value="${courseExam(c.id)}" min="${isoDay(Date.now())}"></label><button type="button" class="icon-btn" data-course-remove="${esc(c.id)}" aria-label="Remove ${esc(shortCourse(c.id))}">Remove</button></div>`).join("")}<p class="sub" style="margin:12px 0 0;">Your lessons are spread out so you finish about four weeks before the first exam. Removing a course keeps your progress.</p></section>` : ""}
+    ${list.length ? `<section class="card my-courses">${list.map(c=>`<div class="my-course hue" style="--c:${subjectLook(c.id).c}">${stampHtml(subjectLook(c.id).g)}<div class="tile-text"><strong>${esc(shortCourse(c.id))}</strong></div>${segHtml(`Year for ${shortCourse(c.id)}`, `data-year-of="${esc(c.id)}" data-year`, yearChoices(c.id), c.exam ? "" : c.year || defaultYear(c.id))}<label>${isAdm(c.id) ? "Test date" : "First exam"}<input type="date" data-exam-of="${esc(c.id)}" value="${courseExam(c.id)}" min="${isoDay(Date.now())}"></label><button type="button" class="icon-btn" data-course-remove="${esc(c.id)}" aria-label="Remove ${esc(shortCourse(c.id))}">Remove</button></div>`).join("")}<p class="sub" style="margin:12px 0 0;">Your lessons are spread out so you finish about four weeks before the first exam (one week for admissions tests). Removing a course keeps your progress.${list.some(c=>isAdm(c.id)) ? " Admissions test dates for October 2027 haven't been published yet — check esat-tmua.ac.uk and update the date if needed." : ""}</p></section>` : ""}
     ${list.length ? `<section class="card" id="datesCard"><h2>Tests and mocks</h2>${plan.dates.length ? `<ul class="date-list">${[...plan.dates].sort((a, b)=>a.d<b.d ? -1 : 1).map(d=>`<li><b>${daysTo(d.d)<0 ? "Past" : daysTo(d.d)===0 ? "Today" : plural(daysTo(d.d), "day")}</b><span>${esc(d.n)}<small>${longDate(dayFrom(d.d))}, ${esc(shortCourse(d.sid))}${d.unit ? `. ${esc(d.unit)} comes first` : ""}</small></span><button type="button" class="icon-btn" data-date-remove="${esc(d.id)}" aria-label="Remove ${esc(d.n)}">Remove</button></li>`).join("")}</ul>` : ""}
       <form id="dateForm" class="date-form"><label>Name<input type="text" id="dateName" maxlength="60" placeholder="e.g. Integration class test" value="${esc(state.dateName||"")}" required></label><label>Date<input type="date" id="dateDay" min="${isoDay(Date.now())}" value="${esc(state.dateDay||"")}" required></label><label>Course<select id="dateSid">${sids.map(id=>`<option value="${esc(id)}" ${id===dateSid ? "selected" : ""}>${esc(shortCourse(id))}</option>`).join("")}</select></label><label>What it's on<select id="dateUnit"><option value="">Everything so far</option>${fams.map(f=>`<option ${f===state.dateUnit ? "selected" : ""}>${esc(f)}</option>`).join("")}</select></label><button class="btn-primary">Add date</button></form></section>` : ""}
-    <h2 class="shelf-name" id="addCourses">Add a course</h2>${["GCSE", "A-Level"].map(lv=>`<div class="add-courses">${groups.filter(g=>g.startsWith(lv)).map(g=>`<section class="hue" style="--c:${groupLook(g).c}"><h3>${esc(g)}</h3>${SUBJECTS.filter(s=>s.group===g).map(s=>`<button type="button" class="add-course${sids.includes(s.id) ? " on" : ""}" data-course-toggle="${esc(s.id)}" aria-pressed="${sids.includes(s.id)}">${esc(s.name.replace(/^(GCSE|A-Level) /, ""))}<b aria-hidden="true">${sids.includes(s.id) ? "✓" : "+"}</b></button>`).join("")}</section>`).join("")}</div>`).join("")}`;
+    <h2 class="shelf-name" id="addCourses">Add a course</h2>${["GCSE", "A-Level", "Admissions", "Competitions"].map(lv=>`<div class="add-courses">${groups.filter(g=>g.startsWith(lv)).map(g=>`<section class="hue" style="--c:${groupLook(g).c}"><h3>${esc(g)}</h3>${SUBJECTS.filter(s=>s.group===g).map(s=>`<button type="button" class="add-course${sids.includes(s.id) ? " on" : ""}" data-course-toggle="${esc(s.id)}" aria-pressed="${sids.includes(s.id)}">${esc(s.name.replace(/^(GCSE|A-Level|Admissions|Competitions) /, ""))}<b aria-hidden="true">${sids.includes(s.id) ? "✓" : "+"}</b></button>`).join("")}</section>`).join("")}</div>`).join("")}`;
 }
 function renderMore(){
   const friends = user ? social.invites.length+social.friends.filter(f=>f.status==="incoming").length+inboxBadge() : 0, row = (attr, icon, name, text, n)=>`<button type="button" class="more-row" ${attr}><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icon}</svg><span><strong>${name}</strong><small>${text}</small></span>${n ? `<b class="new-pill">${n}</b>` : ""}<i aria-hidden="true">›</i></button>`;
@@ -320,6 +383,7 @@ function attachPath(){
   each("data-stop-quiz", i=>startPathQuiz("stop", i));
   each("data-term", v=>{ state.pathTerm = { sid, t:+v }; state.pathOpen = {}; const y = scrollY; render(); scrollTo(0, y); });
   each("data-path-option", n=>{ const o = loadPlan().options, mine = o[sid] || []; savePlan({ options:{ ...o, [sid]:mine.includes(n) ? mine.filter(x=>x!==n) : [...mine, n] } }); render(); });
+  each("data-esat-preset", v=>{ const o = loadPlan().options; savePlan({ options:{ ...o, [sid]:v.split(",").filter(Boolean) } }); render(); socialToast("ESAT modules updated."); });
   each("data-course-tab", tab=>{ openSubjectTab(tab); window.scrollTo(0,0); });
   each("data-more-tab", goTab);
   document.querySelectorAll("[data-path-unit]").forEach(d=>{ d.querySelector("summary").onclick = e=>{ if(e.target.closest("button")) return; e.preventDefault(); const y = scrollY; (state.pathOpen ??= {})[sid+d.dataset.pathUnit] = !d.open; render(); scrollTo(0, y); document.querySelector(`[data-path-unit="${d.dataset.pathUnit}"] summary`)?.focus({ preventScroll:true }); }; });
@@ -339,6 +403,7 @@ function attachPath(){
     box.querySelectorAll("[data-found]").forEach(b=>{ b.onclick = ()=>{ const i = b.dataset.found; state.stopSearch = ""; if(!wideLearn()) return openStop(sid, i); state.pathTerm = null; state.pathOpen = {}; state.pathStop = { sid, i, kind:"l", from:"learn" }; render(); window.scrollTo(0,0); }; }); }; find.oninput = run; if(find.value) run(); }
   // videos
   each("data-video-level", v=>{ state.videoLevel = v; render(); });
+  each("data-walk", async id=>{ await practiseIds([id], "browse"); const q = state.current; if(state.screen==="practice" && q?.id===id){ state.video = { qid:id, id:videosFor(q)[0].id }; render(); } });
   const vs = document.getElementById("videoSearch"); if(vs){ const run = ()=>{ const q = (state.videoSearch = vs.value).trim().toLowerCase(); let any = false; document.querySelectorAll("[data-video-group]").forEach(g=>{ let n = 0; g.querySelectorAll("[data-video-name]").forEach(a=>{ a.hidden = !!q && !a.dataset.videoName.includes(q); if(!a.hidden) n++; }); g.hidden = !n; any = any || !!n; }); document.getElementById("videoNone").hidden = any; }; vs.oninput = run; run(); }
   // courses and dates
   on("coursesBack", ()=>{ const to = state.coursesFrom; state.screen = ["learn", "more", "select"].includes(to) ? to : "home"; if(state.screen==="home") document.title = SITE_NAME; if(state.screen==="learn" && !courseIsOpen(sid) && openCourses().length) switchSubjectData(openCourses()[0].id); render(); window.scrollTo(0,0); });

@@ -1,0 +1,525 @@
+{
+  "subject": "comp-maths-bmo",
+  "topics": [
+    {
+      "topic": "Algebra",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "bmo-a01",
+          "marks": 10,
+          "level": 1,
+          "prompt": "Find all real numbers $x$, $y$ and $z$ that satisfy all three equations.\n$x^2 + 1 = 2y$\n$y^2 + 1 = 2z$\n$z^2 + 1 = 2x$",
+          "hints": [
+            "Don't substitute. What happens if you add all three equations?",
+            "Move everything to one side and look for perfect squares."
+          ],
+          "solution": "Adding the equations and moving everything to one side gives\n$(x^2 - 2x + 1) + (y^2 - 2y + 1) + (z^2 - 2z + 1) = 0$,\nso $(x-1)^2 + (y-1)^2 + (z-1)^2 = 0$.\nThe square of a real number is never negative, so each square must be 0. Hence $x = y = z = 1$.\nCheck: $1^2 + 1 = 2 \\times 1$, so all three equations hold. The only solution is $x = y = z = 1$.\n\nHow to mark it out of 10: 3 for adding the equations, 4 for reaching the sum of three squares, 2 for explaining why each square is zero, 1 for checking the solution works.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-a02",
+          "marks": 10,
+          "level": 3,
+          "prompt": "Find all functions $f$ from the real numbers to the real numbers such that $f(x + f(y)) = x + y$ for all real $x$ and $y$.",
+          "hints": [
+            "Choose $x$ in terms of $y$ so that the left-hand side becomes $f(0)$.",
+            "Once you know $f(y)$ up to a constant, find the constant. Then check your answer."
+          ],
+          "solution": "Put $x = -f(y)$. The left-hand side becomes $f(0)$, so $f(0) = -f(y) + y$, and\n$f(y) = y - c$ for all $y$, where $c = f(0)$.\nPutting $y = 0$ gives $c = f(0) = 0 - c$, so $2c = 0$ and $c = 0$.\nSo the only possible function is $f(y) = y$.\nCheck: if $f(y) = y$ for all $y$, then $f(x + f(y)) = f(x + y) = x + y$, as required.\nThe only function is $f(x) = x$.\n\nHow to mark it out of 10: 5 for a substitution that gives $f(y)$ up to a constant, 3 for finding the constant, 2 for checking that $f(x) = x$ works. The check is part of the proof, so leaving it out costs marks.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-a03",
+          "marks": 10,
+          "level": 4,
+          "prompt": "The polynomial $P$ has integer coefficients, and there are four different integers $a$, $b$, $c$ and $d$ with $P(a) = P(b) = P(c) = P(d) = 20$. Prove that there is no integer $n$ with $P(n) = 27$.",
+          "hints": [
+            "Look at $P(x) - 20$. What are four of its factors?",
+            "If $P(n) = 27$, you'd have four different integers multiplying to give a factor of 7."
+          ],
+          "solution": "The polynomial $P(x) - 20$ has $a$, $b$, $c$ and $d$ as roots, so\n$P(x) - 20 = (x-a)(x-b)(x-c)(x-d)Q(x)$.\nDividing a polynomial with integer coefficients by $x - a$ (which starts with $1x$) leaves integer coefficients, so $Q$ has integer coefficients.\nSuppose $P(n) = 27$ for some integer $n$. Then\n$(n-a)(n-b)(n-c)(n-d)Q(n) = 7$.\nThe four brackets are different integers, and each is a factor of 7. The only factors of 7 are $1$, $-1$, $7$ and $-7$, so the brackets are these four numbers in some order.\nTheir product is $1 \\times (-1) \\times 7 \\times (-7) = 49$. Then $49\\,Q(n) = 7$, which is impossible because $Q(n)$ is an integer.\nSo there is no such $n$.\n\nHow to mark it out of 10: 3 for factorising $P(x) - 20$, 1 for saying $Q$ has integer coefficients, 3 for showing the brackets are $\\pm 1$ and $\\pm 7$, 3 for the contradiction.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-a04",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Find all pairs of real numbers $x$ and $y$ that satisfy both equations.\n$x^3 + 2 = 3y$\n$y^3 + 2 = 3x$",
+          "hints": [
+            "Swapping $x$ and $y$ swaps the equations. What if you subtract them?",
+            "Show that $x^2 + xy + y^2$ is never negative."
+          ],
+          "solution": "Subtracting the equations gives $x^3 - y^3 = 3(y - x)$, so\n$(x - y)(x^2 + xy + y^2 + 3) = 0$.\nNow $x^2 + xy + y^2 = \\left(x + \\frac{y}{2}\\right)^2 + \\frac{3y^2}{4} \\ge 0$, so the second bracket is at least 3 and can't be 0. Hence $x = y$.\nThen $x^3 - 3x + 2 = 0$, which factorises as $(x - 1)^2(x + 2) = 0$. So $x = 1$ or $x = -2$.\nCheck: $1 + 2 = 3 \\times 1$ and $-8 + 2 = 3 \\times (-2)$. The pairs are $(1, 1)$ and $(-2, -2)$.\n\nHow to mark it out of 10: 3 for subtracting and factorising, 3 for proving the second bracket is never 0, 3 for solving the cubic, 1 for the check. Assuming $x = y$ with no reason scores at most 4.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-a05",
+          "marks": 10,
+          "level": 4,
+          "prompt": "Find all functions $f$ from the real numbers to the real numbers such that $f(x)f(y) = f(x + y) + xy$ for all real $x$ and $y$.",
+          "hints": [
+            "Put $x = y = 0$. One of the two possible values of $f(0)$ can't work.",
+            "Now choose $x$ and $y$ with $x + y = 0$ and $xy = -1$."
+          ],
+          "solution": "Put $x = y = 0$: $f(0)^2 = f(0)$, so $f(0)$ is 0 or 1.\nIf $f(0) = 0$, putting $y = 0$ gives $0 = f(x)$ for every $x$. Then the equation says $0 = xy$ for all $x$ and $y$, which is false. So $f(0) = 1$.\nPut $x = 1$, $y = -1$: $f(1)f(-1) = f(0) - 1 = 0$. So $f(1) = 0$ or $f(-1) = 0$.\nIf $f(1) = 0$, put $y = 1$: $0 = f(x + 1) + x$, so $f(x + 1) = -x$ and $f(x) = 1 - x$ for every $x$.\nIf $f(-1) = 0$, put $y = -1$: $0 = f(x - 1) - x$, so $f(x - 1) = x$ and $f(x) = 1 + x$ for every $x$.\nCheck: $(1 - x)(1 - y) = 1 - (x + y) + xy$, and $(1 + x)(1 + y) = 1 + (x + y) + xy$. Both work, so the functions are $f(x) = 1 - x$ and $f(x) = 1 + x$.\n\nHow to mark it out of 10: 2 for showing $f(0) = 1$, 3 for showing $f(1)f(-1) = 0$, 3 for finding both functions, 2 for checking both. Guessing both functions and checking them, with no more, scores 2.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Inequalities",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "bmo-i01",
+          "marks": 10,
+          "level": 1,
+          "prompt": "Let $a$, $b$ and $c$ be positive real numbers with $abc = 1$. Prove that $(1 + a)(1 + b)(1 + c) \\ge 8$, and find when equality holds.",
+          "hints": [
+            "Is there a lower bound for $1 + a$ that involves $\\sqrt{a}$?",
+            "$(1 - \\sqrt{a})^2 \\ge 0$."
+          ],
+          "solution": "For any positive $t$, $(1 - \\sqrt{t})^2 \\ge 0$, so $1 + t \\ge 2\\sqrt{t}$, with equality only when $t = 1$.\nApply this to $a$, $b$ and $c$. All the numbers are positive, so we can multiply the three inequalities:\n$(1+a)(1+b)(1+c) \\ge 2\\sqrt{a} \\times 2\\sqrt{b} \\times 2\\sqrt{c} = 8\\sqrt{abc} = 8$.\nEquality needs equality in all three, so $a = b = c = 1$. This does satisfy $abc = 1$, and it gives $2 \\times 2 \\times 2 = 8$.\n\nHow to mark it out of 10: 5 for proving (or quoting AM-GM for) the bound on one bracket, 3 for multiplying and using $abc = 1$, 2 for the equality case. Lose 1 if you never say the numbers being multiplied are positive.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-i02",
+          "marks": 10,
+          "level": 2,
+          "prompt": "The numbers $a$, $b$ and $c$ are the lengths of the sides of a triangle. Prove that $ab + bc + ca \\le a^2 + b^2 + c^2 < 2(ab + bc + ca)$.",
+          "hints": [
+            "Prove the two parts separately. The left part is true for any real numbers.",
+            "For the right part you must use the fact that it's a triangle: $a < b + c$. Multiply by something useful."
+          ],
+          "solution": "Left part. $(a-b)^2 + (b-c)^2 + (c-a)^2 \\ge 0$. Expanding,\n$2(a^2 + b^2 + c^2) - 2(ab + bc + ca) \\ge 0$, so $a^2 + b^2 + c^2 \\ge ab + bc + ca$.\nRight part. In a triangle each side is less than the sum of the other two, so $a < b + c$. Multiplying by $a$, which is positive, gives $a^2 < ab + ac$.\nIn the same way, $b^2 < ab + bc$ and $c^2 < ac + bc$.\nAdding all three, $a^2 + b^2 + c^2 < 2(ab + bc + ca)$.\n\nHow to mark it out of 10: 4 for the left part, 2 for using $a < b + c$, 3 for multiplying and adding, 1 for saying why you can multiply by $a$.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-i03",
+          "marks": 10,
+          "level": 3,
+          "prompt": "Positive real numbers $x$, $y$ and $z$ satisfy $x + y + z = 1$. Find the smallest possible value of $\\frac{1}{x} + \\frac{4}{y} + \\frac{16}{z}$.",
+          "hints": [
+            "Multiply the expression by $x + y + z$, which is 1, and expand.",
+            "Pair up terms such as $\\frac{y}{x}$ and $\\frac{4x}{y}$."
+          ],
+          "solution": "Since $x + y + z = 1$, the expression equals $(x + y + z)\\left(\\frac{1}{x} + \\frac{4}{y} + \\frac{16}{z}\\right)$. Expanding,\n$1 + 4 + 16 + \\left(\\frac{y}{x} + \\frac{4x}{y}\\right) + \\left(\\frac{z}{x} + \\frac{16x}{z}\\right) + \\left(\\frac{4z}{y} + \\frac{16y}{z}\\right)$.\nFor positive $s$ and $t$, $s + t \\ge 2\\sqrt{st}$. So the brackets are at least $2\\sqrt{4} = 4$, $2\\sqrt{16} = 8$ and $2\\sqrt{64} = 16$.\nThe expression is at least $21 + 4 + 8 + 16 = 49$.\nEquality needs $y = 2x$, $z = 4x$ and $z = 2y$, which agree. With $x + y + z = 1$ this gives $x = \\frac{1}{7}$, $y = \\frac{2}{7}$, $z = \\frac{4}{7}$.\nCheck: $7 + 14 + 28 = 49$. The smallest value is 49.\n\nHow to mark it out of 10: 3 for multiplying by $x + y + z$ and expanding, 4 for proving the expression is at least 49, 3 for showing 49 can be reached. A lower bound isn't a smallest value until you show it happens.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-i04",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Positive real numbers $a$ and $b$ satisfy $a + b = 1$. Prove that $\\left(1 + \\frac{1}{a}\\right)\\left(1 + \\frac{1}{b}\\right) \\ge 9$, and find when equality holds.",
+          "hints": [
+            "Expand the brackets, and use $a + b = 1$ to simplify.",
+            "How big can $ab$ be when $a + b = 1$?"
+          ],
+          "solution": "Expanding, $\\left(1 + \\frac{1}{a}\\right)\\left(1 + \\frac{1}{b}\\right) = 1 + \\frac{a + b}{ab} + \\frac{1}{ab} = 1 + \\frac{2}{ab}$, because $a + b = 1$.\nNow $(a - b)^2 \\ge 0$, so $(a + b)^2 \\ge 4ab$. This gives $ab \\le \\frac{1}{4}$.\n$ab$ is positive, so $\\frac{1}{ab} \\ge 4$ and the expression is at least $1 + 2 \\times 4 = 9$.\nEquality needs $(a - b)^2 = 0$, so $a = b = \\frac{1}{2}$. This gives $3 \\times 3 = 9$.\n\nHow to mark it out of 10: 4 for simplifying to $1 + \\frac{2}{ab}$, 3 for proving $ab \\le \\frac{1}{4}$, 1 for finishing (saying $ab$ is positive), 2 for the equality case.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-i05",
+          "marks": 10,
+          "level": 3,
+          "prompt": "Let $a$, $b$ and $c$ be positive real numbers. Prove that $\\frac{a^2}{b} + \\frac{b^2}{c} + \\frac{c^2}{a} \\ge a + b + c$.",
+          "hints": [
+            "Look for a simple lower bound for $\\frac{a^2}{b}$ on its own.",
+            "$(a - b)^2 \\ge 0$. Divide by $b$."
+          ],
+          "solution": "$(a - b)^2 \\ge 0$, so $a^2 \\ge 2ab - b^2$. Since $b$ is positive we can divide by it: $\\frac{a^2}{b} \\ge 2a - b$.\nIn the same way, $\\frac{b^2}{c} \\ge 2b - c$ and $\\frac{c^2}{a} \\ge 2c - a$.\nAdding the three inequalities, the left-hand side is at least $(2a - b) + (2b - c) + (2c - a) = a + b + c$.\n\nHow to mark it out of 10: 6 for proving a bound such as $\\frac{a^2}{b} \\ge 2a - b$, 1 for saying that $b$ is positive when dividing, 3 for adding the three and finishing. Trying numbers scores 0.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Combinatorics",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "bmo-c01",
+          "marks": 10,
+          "level": 1,
+          "prompt": "The numbers 1, 2, 3, ..., 2026 are written on a board. In one move, you choose two of the numbers, $a$ and $b$, rub them out, and write $|a - b|$ in their place. After 2025 moves only one number is left. Prove that it is odd.",
+          "hints": [
+            "Try it with a few small starting lists. What never changes?",
+            "Compare $a + b$ with $|a - b|$. Are they odd or even?"
+          ],
+          "solution": "Follow whether the total of the numbers on the board is odd or even.\nA move replaces $a + b$ in the total with $|a - b|$. The difference between these is $2\\min(a, b)$, which is even. So a move never changes whether the total is odd or even.\nAt the start the total is $\\frac{2026 \\times 2027}{2} = 1013 \\times 2027$, a product of two odd numbers, so it is odd.\nThe total is therefore odd after every move. At the end the total is the one number left, so that number is odd.\n\nHow to mark it out of 10: 3 for deciding to follow whether the total is odd or even, 4 for proving a move doesn't change it, 2 for the starting total, 1 for the conclusion. Small examples alone score 0 or 1.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c02",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Seven points are placed inside or on the edge of a regular hexagon with sides of length 1. Prove that there are two of the points whose distance apart is at most 1.",
+          "hints": [
+            "You have seven points. Can you cut the hexagon into six pieces?",
+            "What is the longest distance between two points of an equilateral triangle?"
+          ],
+          "solution": "Join the centre of the hexagon to its corners. This cuts it into six equilateral triangles with sides of length 1.\nThere are seven points and six triangles, so by the pigeonhole principle some triangle contains at least two of the points, counting its edges.\nThe furthest apart that two points of a triangle can be is the length of its longest side. Here is why. If $X$ and $Y$ are in the triangle, then for fixed $X$ the furthest point from $X$ is a corner, because a circle with centre $X$ that contains all the corners contains the whole triangle. Doing the same for the other point, the greatest distance is between two corners.\nSo the two points in the same triangle are at most 1 apart.\n\nHow to mark it out of 10: 4 for cutting the hexagon into six triangles, 3 for the pigeonhole principle, 3 for explaining why two points in a triangle of side 1 are at most 1 apart.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c03",
+          "marks": 10,
+          "level": 3,
+          "prompt": "Can a 6 by 6 board be completely covered by nine 1 by 4 tiles, with no gaps and no overlaps? The tiles may be turned. Prove your answer.",
+          "hints": [
+            "Colour the board so that every tile covers the same number of black squares.",
+            "The usual chessboard colouring doesn't help. Try colouring 2 by 2 blocks."
+          ],
+          "solution": "No.\nSplit the board into nine 2 by 2 blocks, and colour the blocks black and white like a 3 by 3 chessboard, with the corner blocks black.\nThere are 5 black blocks and 4 white blocks, so there are 20 black squares and 16 white squares.\nAlong any row or column the colours go in pairs: two black, two white, two black, or the opposite. So any four squares in a row, wherever they start, include exactly two black and two white.\nIf nine tiles covered the board, they would cover $9 \\times 2 = 18$ black squares. But there are 20. So the board can't be covered.\n\nHow to mark it out of 10: 4 for a colouring that works, 3 for proving every tile covers two of each colour, 2 for counting 20 and 16, 1 for the conclusion. If you used the ordinary chessboard colouring, there are 18 of each colour, so it proves nothing.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c04",
+          "marks": 10,
+          "level": 4,
+          "prompt": "Two players take turns to take counters from a pile of 100. On each turn a player must take exactly 1, 3 or 4 counters. The player who takes the last counter wins. Which player can be sure of winning, and how?",
+          "hints": [
+            "Start with small piles. For which sizes does the player about to move lose?",
+            "The losing piles are 0, 2, 7, 9, 14, 16, ... What's the pattern?"
+          ],
+          "solution": "The second player can be sure of winning.\nCall a pile size cold if it leaves remainder 0 or 2 when divided by 7, and hot if not. We prove two things.\n1. Every move from a cold pile leads to a hot pile. From remainder 0, taking 1, 3 or 4 leaves remainder 6, 4 or 3. From remainder 2 it leaves 1, 6 or 5. None of these is 0 or 2.\n2. From every hot pile there is a move to a cold pile. From remainder 1 take 1 (leaves 0). From 3 take 1 (leaves 2) or 3 (leaves 0). From 4 take 4 (leaves 0). From 5 take 3 (leaves 2). From 6 take 4 (leaves 2). In each case the pile has enough counters.\n$100 = 7 \\times 14 + 2$, so 100 is cold. Whatever the first player does leaves a hot pile, and the second player can always answer by leaving a cold one.\nSo the first player always faces a cold pile and always leaves a hot one. The empty pile is cold, so the first player never takes the last counter. The pile gets smaller every turn, so the game ends, and the second player wins.\n\nHow to mark it out of 10: 3 for finding the losing pile sizes, 2 for each of the two facts about hot and cold piles, 1 for placing 100, 2 for explaining the winning strategy. A list of small cases with no proof scores at most 3.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c05",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Prove that among any five integers there are always three whose sum is a multiple of 3.",
+          "hints": [
+            "Only the remainders on division by 3 matter.",
+            "Either all three remainders turn up, or at most two of them do."
+          ],
+          "solution": "Look at the remainder, 0, 1 or 2, when each integer is divided by 3.\nIf all three remainders appear, choose one integer with each. Their remainders add to $0 + 1 + 2 = 3$, so the sum is a multiple of 3.\nIf not, the five integers have at most two different remainders. By the pigeonhole principle at least three of them have the same remainder $r$. Their remainders add to $3r$, so the sum is a multiple of 3.\nOne of these two cases must happen, so there are always three such integers.\n\nHow to mark it out of 10: 2 for looking at remainders on division by 3, 3 for the case where all three appear, 4 for the other case with the pigeonhole principle, 1 for saying these are the only cases.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c06",
+          "marks": 10,
+          "level": 3,
+          "prompt": "There are $n$ people at a party, where $n \\ge 2$. Some pairs of them are friends, and friendship always goes both ways. Prove that two of the people have the same number of friends at the party.",
+          "hints": [
+            "What are the possible numbers of friends? There seem to be $n$ of them, one for each person.",
+            "Can one person have 0 friends while another has $n - 1$?"
+          ],
+          "solution": "Each person can have $0, 1, 2, \\dots, n - 1$ friends at the party. That is $n$ possible numbers.\nIf someone has 0 friends, then nobody is friends with everyone else, so nobody has $n - 1$ friends. So the numbers 0 and $n - 1$ can't both be used. (They are different numbers because $n \\ge 2$.)\nThis leaves at most $n - 1$ different numbers for the $n$ people. By the pigeonhole principle, two people have the same number of friends.\n\nHow to mark it out of 10: 2 for listing the possible numbers of friends, 5 for proving that 0 and $n - 1$ can't both happen, 3 for finishing with the pigeonhole principle.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-c07",
+          "marks": 10,
+          "level": 4,
+          "prompt": "There are two piles of counters, one with 20 counters and one with 26. Two players take turns. On each turn a player chooses one pile and takes any number of counters from it, but at least one. The player who takes the last counter wins. Which player can be sure of winning, and how?",
+          "hints": [
+            "Try very small piles, such as 1 and 1, or 2 and 2.",
+            "What can you do if the two piles are equal and it's the other player's turn?"
+          ],
+          "solution": "The first player can be sure of winning.\nOn the first turn they take 6 counters from the pile of 26, so both piles have 20. From then on, whenever the second player takes some counters from one pile, the first player takes the same number from the other pile.\nThis is always possible. The piles are equal before each of the second player's turns, so after the second player takes $k$ counters from one pile, the other pile still has at least $k$. After the first player's turn the piles are equal again.\nThe number of counters goes down on every turn, so the game must end. The first player always has a reply to the second player's move, so the second player can't take the last counter. The first player does.\n\nHow to mark it out of 10: 1 for saying the first player wins, 3 for making the piles equal, 3 for copying and explaining why it's always possible, 3 for proving that this wins, including that the game ends.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Number theory",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "bmo-n01",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Find all integers $n$ for which $n^2 + 7n + 3$ is a square number.",
+          "hints": [
+            "Multiply by 4 so you can complete the square without fractions.",
+            "You should get a difference of two squares equal to a prime number."
+          ],
+          "solution": "Let $n^2 + 7n + 3 = m^2$, where $m \\ge 0$ is an integer. Multiplying by 4,\n$(2n + 7)^2 - 37 = 4m^2$, so $(2n + 7 - 2m)(2n + 7 + 2m) = 37$.\n37 is prime, and the second factor is at least as big as the first. So the factors are 1 and 37, or $-37$ and $-1$.\nAdding the factors gives $2(2n + 7) = 38$ or $-38$, so $2n + 7 = 19$ or $-19$, and $n = 6$ or $n = -13$.\nCheck: $36 + 42 + 3 = 81 = 9^2$ and $169 - 91 + 3 = 81 = 9^2$.\nThe integers are $6$ and $-13$.\n\nHow to mark it out of 10: 3 for completing the square, 3 for factorising to get 37, 2 for both factor pairs, 2 for both answers with a check. Lose 2 if you miss the negative factors.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n02",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Prove that $n^8 - n^2$ is a multiple of 252 for every integer $n$.",
+          "hints": [
+            "$252 = 4 \\times 7 \\times 9$. You can deal with each factor separately.",
+            "What remainders can $n^6$ leave when divided by 7? What about by 9, when $n$ isn't a multiple of 3?"
+          ],
+          "solution": "$252 = 4 \\times 7 \\times 9$, and no two of these share a factor. So it is enough to prove that each divides $n^8 - n^2 = n^2(n^6 - 1)$.\nBy 4. If $n$ is even, 4 divides $n^2$. If $n$ is odd, $n^2$ leaves remainder 1 when divided by 4, so $n^6$ does too, and 4 divides $n^6 - 1$.\nBy 7. If 7 divides $n$, it divides $n^2$. If not, Fermat's little theorem says $n^6$ leaves remainder 1 when divided by 7, so 7 divides $n^6 - 1$.\nBy 9. If 3 divides $n$, 9 divides $n^2$. If not, $n = 3k \\pm 1$, and $n^3 = 27k^3 \\pm 27k^2 + 9k \\pm 1$, which is $\\pm 1$ more than a multiple of 9. Squaring, $n^6$ leaves remainder 1, so 9 divides $n^6 - 1$.\nEach of 4, 7 and 9 divides $n^8 - n^2$, so 252 does.\n\nHow to mark it out of 10: 1 for splitting 252 into 4, 7 and 9 (and saying they share no factors), 3 for each of the three cases.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n03",
+          "marks": 10,
+          "level": 3,
+          "prompt": "Find all non-negative integers $m$ and $n$ for which $3^m + 7 = n^2$.",
+          "hints": [
+            "Try $m$ even and $m$ odd separately.",
+            "If $m$ is even, $3^m$ is a square. If $m$ is odd, look at remainders on division by 4."
+          ],
+          "solution": "Suppose $m$ is odd. Powers of 3 leave remainders 1, 3, 1, 3, ... on division by 4, so $3^m$ leaves 3. Then $3^m + 7$ leaves the same remainder as $3 + 7 = 10$, which is 2. But a square leaves remainder 0 or 1 on division by 4, so this is impossible.\nSo $m$ is even. Let $m = 2k$, where $k \\ge 0$. Then\n$n^2 - 3^{2k} = 7$, so $(n - 3^k)(n + 3^k) = 7$.\nThe second factor is positive, so the first is too. 7 is prime, so $n - 3^k = 1$ and $n + 3^k = 7$.\nThis gives $n = 4$ and $3^k = 3$, so $k = 1$ and $m = 2$.\nCheck: $3^2 + 7 = 16 = 4^2$. The only solution is $m = 2$, $n = 4$.\n\nHow to mark it out of 10: 4 for proving $m$ can't be odd, 4 for factorising and solving when $m$ is even, 2 for the solution and a check. Finding $(2, 4)$ with no proof scores 1.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n04",
+          "marks": 10,
+          "level": 4,
+          "prompt": "Find all pairs of prime numbers $p$ and $q$ for which $p^2 + pq + q^2$ is a square number.",
+          "hints": [
+            "Compare it with $(p + q)^2$.",
+            "You can get a product of two brackets equal to $pq$. What are the factors of $pq$?"
+          ],
+          "solution": "Let $p^2 + pq + q^2 = r^2$ with $r > 0$. Then $(p + q)^2 - r^2 = pq$, so\n$(p + q - r)(p + q + r) = pq$.\nThe second factor is positive, so the first is too. The positive factors of $pq$ are $1$, $p$, $q$ and $pq$. Since $p + q + r$ is bigger than both $p$ and $q$, it must equal $pq$, and so $p + q - r = 1$.\nAdding these, $2(p + q) = pq + 1$, which rearranges to $(p - 2)(q - 2) = 3$.\nSince $p$ and $q$ are at least 2, the brackets are not negative, so they are 1 and 3 in some order. The primes are 3 and 5.\nCheck: $9 + 15 + 25 = 49 = 7^2$. The pairs are $(3, 5)$ and $(5, 3)$.\n\nHow to mark it out of 10: 3 for the factorisation, 3 for proving which factor is $pq$, 3 for solving the equation in $p$ and $q$, 1 for checking the answer.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n05",
+          "marks": 10,
+          "level": 1,
+          "prompt": "Prove that the sum of the squares of five consecutive integers is never a square number.",
+          "hints": [
+            "Call the middle integer $n$.",
+            "The sum is a multiple of 5. If it's a square, what else must it be a multiple of?"
+          ],
+          "solution": "Let the integers be $n - 2, n - 1, n, n + 1, n + 2$. The sum of their squares is $5n^2 + 2(1 + 4) = 5(n^2 + 2)$.\nSuppose this is a square. It is a multiple of 5, and 5 is prime, so it must be a multiple of 25. Then 5 divides $n^2 + 2$.\nOn division by 5, square numbers leave remainder 0, 1 or 4, so $n^2 + 2$ leaves remainder 2, 3 or 1. It is never a multiple of 5.\nThis is a contradiction, so the sum is never a square.\n\nHow to mark it out of 10: 3 for reaching $5(n^2 + 2)$, 3 for explaining why 5 must divide $n^2 + 2$, 3 for the remainders, 1 for the conclusion.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n06",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Find all positive integers $n$ for which $n^4 + n^2 + 1$ is a prime number.",
+          "hints": [
+            "It nearly equals $(n^2 + 1)^2$.",
+            "Write it as a difference of two squares."
+          ],
+          "solution": "$n^4 + n^2 + 1 = (n^2 + 1)^2 - n^2 = (n^2 - n + 1)(n^2 + n + 1)$.\nFor positive $n$ the second bracket is at least 3. So the product can only be prime if the first bracket is 1.\n$n^2 - n + 1 = 1$ gives $n(n - 1) = 0$, so $n = 1$.\nWhen $n = 1$ the value is 3, which is prime. So $n = 1$ is the only answer.\n\nHow to mark it out of 10: 5 for the factorisation, 3 for explaining why the smaller bracket must be 1, 1 for $n = 1$, 1 for checking that 3 is prime.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-n07",
+          "marks": 10,
+          "level": 4,
+          "prompt": "Find all pairs of positive integers $a$ and $b$ for which $2^a + 1 = 3^b$.",
+          "hints": [
+            "Try $b$ even and $b$ odd separately.",
+            "If $b$ is even, $3^b - 1$ is a difference of two squares. If $b$ is odd, look at remainders on division by 8."
+          ],
+          "solution": "Suppose $b$ is odd. $3^2 = 9$ leaves remainder 1 when divided by 8, so $3^b$ leaves remainder 3. Then $2^a = 3^b - 1$ leaves remainder 2 when divided by 8. For $a \\ge 3$, $2^a$ is a multiple of 8, and $2^2 = 4$ leaves remainder 4. So $a = 1$, which gives $3^b = 3$ and $b = 1$.\nSuppose $b$ is even, with $b = 2k$. Then $2^a = 3^{2k} - 1 = (3^k - 1)(3^k + 1)$.\nBoth brackets divide a power of 2, so both are powers of 2. They differ by 2, and the only powers of 2 that differ by 2 are 2 and 4. So $3^k - 1 = 2$, which gives $k = 1$, $b = 2$ and $2^a = 8$, so $a = 3$.\nCheck: $2 + 1 = 3$ and $8 + 1 = 9$. The pairs $(a, b)$ are $(1, 1)$ and $(3, 2)$.\n\nHow to mark it out of 10: 1 for finding both pairs, 4 for the odd case, 4 for the even case, 1 for checking both pairs work.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Geometry",
+      "category": "Practice",
+      "questions": [
+        {
+          "id": "bmo-g01",
+          "marks": 10,
+          "level": 2,
+          "prompt": "$ABCD$ is a square. The point $P$ lies on side $BC$ and the point $Q$ lies on side $CD$, so that angle $PAQ = 45°$. Prove that $PQ = BP + DQ$.",
+          "hints": [
+            "Put $BP$ and $DQ$ end to end. How could you move triangle $ABP$?",
+            "Rotate triangle $ABP$ by $90°$ about $A$."
+          ],
+          "solution": "Rotate triangle $ABP$ by $90°$ about $A$ so that $B$ moves to $D$. Let $P$ move to $R$.\nThen $DR = BP$, $AR = AP$, and angle $ADR = \\angle ABP = 90°$. Angle $ADQ$ is also $90°$, so $R$, $D$ and $Q$ lie on a straight line with $D$ between $R$ and $Q$. Hence $RQ = DR + DQ = BP + DQ$.\nNow angle $RAP = 90°$, because of the rotation, so angle $RAQ = 90° - \\angle PAQ = 45° = \\angle PAQ$.\nIn triangles $RAQ$ and $PAQ$: $AR = AP$, $AQ$ is shared, and the angles between them are both $45°$. So the triangles are congruent (SAS).\nTherefore $PQ = RQ = BP + DQ$.\n\nHow to mark it out of 10: 4 for the rotation (or for extending $CD$ and building $R$), 2 for proving $R$, $D$, $Q$ are in a straight line, 3 for the congruent triangles, 1 for the conclusion.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g02",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Two circles cross at the points $A$ and $B$. A straight line through $A$ meets the first circle again at $P$ and the second circle again at $Q$, with $A$ between $P$ and $Q$. Prove that the size of angle $PBQ$ is the same for every such line.",
+          "hints": [
+            "Join $AB$. Which angles in triangle $PBQ$ stand on the chord $AB$?",
+            "Angles in the same segment are equal."
+          ],
+          "solution": "Join $AB$, and look at triangle $PBQ$. Since $A$ lies on the side $PQ$, angle $BPQ$ is the same as angle $BPA$, and angle $BQP$ is the same as angle $BQA$.\nAngle $BPA$ stands on the fixed chord $AB$ of the first circle. For every line with $A$ between $P$ and $Q$, $P$ is on the arc of the first circle outside the second circle. So $P$ is always on the same arc $AB$, and angle $BPA$ has the same size $\\alpha$ for every line (angles in the same segment).\nIn the same way, $Q$ is always on the arc of the second circle outside the first, so angle $BQA$ has a fixed size $\\beta$.\nThe angles of triangle $PBQ$ add to $180°$, so angle $PBQ = 180° - \\alpha - \\beta$, which is the same for every line.\n\nHow to mark it out of 10: 2 for joining $AB$, 4 for showing the angles at $P$ and $Q$ are fixed (with reasons), 2 for saying why $P$ and $Q$ stay on the same arcs, 2 for the conclusion.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g03",
+          "marks": 10,
+          "level": 3,
+          "prompt": "The angle bisectors of triangle $ABC$ meet at $I$. The line $AI$ meets the circle through $A$, $B$ and $C$ again at $D$. Prove that $DB = DI = DC$.",
+          "hints": [
+            "Let the angles of the triangle be $2\\alpha$, $2\\beta$ and $2\\gamma$, and mark every angle you can.",
+            "Work out angles $DBI$ and $DIB$."
+          ],
+          "solution": "Let the angles at $A$, $B$ and $C$ be $2\\alpha$, $2\\beta$ and $2\\gamma$.\nAngles $DAB$ and $DAC$ are both $\\alpha$. By angles in the same segment, $\\angle DCB = \\angle DAB = \\alpha$ and $\\angle DBC = \\angle DAC = \\alpha$. So triangle $DBC$ is isosceles, with $DB = DC$.\nNow $\\angle DBI = \\angle DBC + \\angle CBI = \\alpha + \\beta$.\n$\\angle DIB$ is an exterior angle of triangle $ABI$, so $\\angle DIB = \\angle IAB + \\angle IBA = \\alpha + \\beta$.\nSo $\\angle DBI = \\angle DIB$, and triangle $DBI$ is isosceles with $DB = DI$.\nHence $DB = DI = DC$.\n\nHow to mark it out of 10: 4 for proving $DB = DC$, 2 for angle $DBI$, 2 for angle $DIB$, 2 for the conclusion. Give a reason for every angle.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g04",
+          "marks": 10,
+          "level": 4,
+          "prompt": "Triangle $ABC$ has three acute angles. The point $E$ is the foot of the perpendicular from $B$ to $AC$, and $F$ is the foot of the perpendicular from $C$ to $AB$. $M$ is the midpoint of $BC$. Prove that the line $ME$ is a tangent to the circle through $A$, $E$ and $F$.",
+          "hints": [
+            "Let $BE$ and $CF$ meet at $H$. Where is $H$ in relation to the circle $AEF$?",
+            "$M$ is the centre of a circle through $B$, $C$ and $E$, so $ME = MB$.",
+            "Use the converse of the alternate segment theorem."
+          ],
+          "solution": "Let $BE$ and $CF$ meet at $H$. Then $\\angle AEH = \\angle AFH = 90°$, so $E$ and $F$ lie on the circle with diameter $AH$. This is the circle through $A$, $E$ and $F$.\nThe altitudes of a triangle meet at one point, so $AH$ is perpendicular to $BC$. This gives $\\angle HAE = 90° - \\angle C$, from the right-angled triangle made by $A$, $C$ and the foot of that altitude.\nTriangle $BEC$ has a right angle at $E$, so $E$ lies on the circle with diameter $BC$, whose centre is $M$. So $ME = MB$, and $\\angle MEB = \\angle MBE = 90° - \\angle C$.\n$H$ lies on $EB$, so $\\angle MEH = \\angle MEB = 90° - \\angle C = \\angle HAE$.\nThe angle between $ME$ and the chord $EH$ equals the angle at $A$ standing on $EH$, and $M$ and $A$ are on opposite sides of the line $EH$. By the converse of the alternate segment theorem, $ME$ is a tangent to the circle.\n\nHow to mark it out of 10: 3 for bringing in $H$ and the circle on $AH$, 2 for angle $HAE$, 3 for $ME = MB$ and angle $MEB$, 2 for a clear use of the converse of the alternate segment theorem.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g05",
+          "marks": 10,
+          "level": 2,
+          "prompt": "Squares $ABDE$ and $ACFG$ are drawn on the outside of triangle $ABC$. Prove that $BG$ and $CE$ are equal in length and perpendicular to each other.",
+          "hints": [
+            "Which corner do the two squares share? Look for a rotation about it.",
+            "Where does a quarter turn about $A$ send $E$? Where does it send $C$?"
+          ],
+          "solution": "$ABDE$ is a square, so $AE = AB$ and angle $EAB = 90°$. $ACFG$ is a square, so $AC = AG$ and angle $CAG = 90°$.\nBoth squares are on the outside of the triangle, so the turn from $AE$ to $AB$ is in the same direction as the turn from $AC$ to $AG$.\nSo the rotation of 90° about $A$ in this direction sends $E$ to $B$ and $C$ to $G$. It sends the line segment $EC$ to $BG$.\nA rotation doesn't change lengths, so $BG = CE$. A rotation of 90° turns every line through 90°, so $BG$ is perpendicular to $CE$.\n\nHow to mark it out of 10: 3 for choosing the 90° rotation about $A$ (or congruent triangles $AEC$ and $ABG$), 3 for showing where $E$ and $C$ go (or proving the triangles are congruent), 2 for equal lengths, 2 for perpendicular.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g06",
+          "marks": 10,
+          "level": 3,
+          "prompt": "In triangle $ABC$, $AB > AC$. The tangent at $A$ to the circle through $A$, $B$ and $C$ meets the line $BC$ at $T$. The line that cuts angle $BAC$ in half meets $BC$ at $D$. Prove that $TA = TD$.",
+          "hints": [
+            "To prove two sides are equal, prove two angles are equal.",
+            "Use the alternate segment theorem for the angle between the tangent and $AC$."
+          ],
+          "solution": "$AB > AC$, so $T$ lies on $BC$ extended beyond $C$. Let angle $ABC = \\beta$, and let angle $BAD$ = angle $DAC = \\alpha$.\nBy the alternate segment theorem, the angle between the tangent $AT$ and the chord $AC$ equals the angle at $B$, so angle $CAT = \\beta$.\nSo angle $DAT$ = angle $DAC$ + angle $CAT = \\alpha + \\beta$.\nAngle $ADT$ is an exterior angle of triangle $ABD$, so it is angle $BAD$ + angle $ABD = \\alpha + \\beta$.\nTriangle $TAD$ has equal angles at $A$ and $D$, so $TA = TD$.\n\nHow to mark it out of 10: 3 for the alternate segment theorem, 2 for angle $DAT$, 3 for angle $ADT$, 2 for finishing with the isosceles triangle. Lose 1 if you don't say which side of $C$ the point $T$ is on.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-g07",
+          "marks": 10,
+          "level": 3,
+          "prompt": "$M$ is the midpoint of side $BC$ of triangle $ABC$. The line that cuts angle $AMB$ in half meets $AB$ at $P$, and the line that cuts angle $AMC$ in half meets $AC$ at $Q$. Prove that $PQ$ is parallel to $BC$.",
+          "hints": [
+            "How does an angle bisector split the opposite side of a triangle?",
+            "Compare $AP:PB$ with $AQ:QC$."
+          ],
+          "solution": "An angle bisector splits the opposite side of a triangle in the ratio of the two sides next to the angle.\nIn triangle $AMB$, $MP$ bisects the angle at $M$, so $\\frac{AP}{PB} = \\frac{AM}{MB}$.\nIn triangle $AMC$, $MQ$ bisects the angle at $M$, so $\\frac{AQ}{QC} = \\frac{AM}{MC}$.\n$M$ is the midpoint of $BC$, so $MB = MC$ and $\\frac{AP}{PB} = \\frac{AQ}{QC}$. It follows that $\\frac{AP}{AB} = \\frac{AQ}{AC}$.\nSo triangles $APQ$ and $ABC$ share the angle at $A$, and the sides next to it are in the same ratio. They are similar, so angle $APQ$ = angle $ABC$. These are corresponding angles, so $PQ$ is parallel to $BC$.\n\nHow to mark it out of 10: 4 for using the angle bisector theorem in both triangles, 2 for using $MB = MC$, 4 for a complete reason why equal ratios make the lines parallel.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    },
+    {
+      "topic": "Mock paper (save for last)",
+      "category": "Mock paper",
+      "questions": [
+        {
+          "id": "bmo-m01",
+          "marks": 10,
+          "level": 1,
+          "prompt": "In how many ways can 2026 be written as the sum of two or more consecutive positive integers? Prove that you have found them all.",
+          "hints": [
+            "If there are $k$ numbers starting at $a$, what is their sum?",
+            "You get two factors of 4052, one odd and one even."
+          ],
+          "solution": "Let the sum have $k \\ge 2$ numbers, starting at $a \\ge 1$. Then\n$\\frac{k(2a + k - 1)}{2} = 2026$, so $k(2a + k - 1) = 4052 = 2^2 \\times 1013$, and 1013 is prime.\nThe factors $k$ and $2a + k - 1$ differ by $2a - 1$, which is odd, so one is odd and the other is even. The odd one is 1 or 1013. Also $2a - 1 > 0$, so $k$ is the smaller factor.\nIf the odd factor is 1, then $k = 1$, which isn't allowed.\nIf the odd factor is 1013, the other is 4, so $k = 4$ and $2a + 3 = 1013$. This gives $a = 505$.\nCheck: $505 + 506 + 507 + 508 = 2026$.\nSo there is exactly 1 way.\n\nHow to mark it out of 10: 3 for the equation in $a$ and $k$, 3 for noticing that one factor is odd and one is even, 2 for going through the cases, 2 for the example and the answer.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-m02",
+          "marks": 10,
+          "level": 2,
+          "prompt": "A sequence is defined by $a_1 = 2$ and $a_{n+1} = a_n^2 - a_n + 1$ for $n \\ge 1$. Prove that no two terms of the sequence have a common factor bigger than 1.",
+          "hints": [
+            "Work out the first few terms, and compare $a_{n+1} - 1$ with the terms before it.",
+            "Prove that $a_{n+1} = a_1 a_2 \\cdots a_n + 1$."
+          ],
+          "solution": "First we prove by induction that $a_{n+1} - 1 = a_1 a_2 \\cdots a_n$ for all $n \\ge 1$.\nFor $n = 1$: $a_2 = 4 - 2 + 1 = 3$, and $a_2 - 1 = 2 = a_1$.\nSuppose it is true for $n = k$, so $a_{k+1} - 1 = a_1 a_2 \\cdots a_k$. The rule gives\n$a_{k+2} - 1 = a_{k+1}^2 - a_{k+1} = a_{k+1}(a_{k+1} - 1) = a_1 a_2 \\cdots a_k a_{k+1}$.\nSo it is true for $n = k + 1$, and by induction for all $n$.\nNow take two terms $a_i$ and $a_j$ with $i < j$, and suppose $d > 0$ divides both. $a_i$ is one of the numbers multiplied in $a_1 a_2 \\cdots a_{j-1} = a_j - 1$, so $d$ divides $a_j - 1$.\n$d$ divides both $a_j$ and $a_j - 1$, so it divides their difference, which is 1. So $d = 1$.\n\nHow to mark it out of 10: 3 for spotting that $a_{n+1} - 1$ is the product of the terms before, 4 for proving it, 3 for deducing that the common factor is 1.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-m03",
+          "marks": 10,
+          "level": 3,
+          "prompt": "The corners of the quadrilateral $ABCD$ lie on a circle, in that order. Its diagonals $AC$ and $BD$ cross at right angles at $X$. The line through $X$ perpendicular to $AB$ meets $CD$ at $M$. Prove that $M$ is the midpoint of $CD$.",
+          "hints": [
+            "Let the perpendicular meet $AB$ at $N$. Mark all the angles that are equal to angle $BAC$.",
+            "Show that triangles $MXD$ and $MXC$ are both isosceles."
+          ],
+          "solution": "Let the perpendicular from $X$ meet $AB$ at $N$, and let $\\angle BAC = \\theta$.\nBy angles in the same segment on chord $BC$, $\\angle BDC = \\angle BAC = \\theta$. So $\\angle XDM = \\theta$.\nIn the right-angled triangle $ANX$, $\\angle AXN = 90° - \\theta$. The angle $AXB$ is $90°$, so $\\angle NXB = \\theta$.\n$\\angle DXM$ and $\\angle NXB$ are vertically opposite, so $\\angle DXM = \\theta$.\nSo triangle $MXD$ has equal angles at $D$ and $X$, and $MD = MX$.\nTriangle $CXD$ has a right angle at $X$, so $\\angle XCM = 90° - \\theta$. Also $\\angle CXM = 90° - \\angle DXM = 90° - \\theta$. So triangle $MXC$ has equal angles at $C$ and $X$, and $MC = MX$.\nHence $MC = MX = MD$, and $M$ is the midpoint of $CD$.\n\nHow to mark it out of 10: 2 for using angles in the same segment, 3 for proving $MD = MX$, 3 for proving $MC = MX$, 2 for the conclusion with clear reasons.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-m04",
+          "marks": 10,
+          "level": 4,
+          "prompt": "In a tournament with $n$ players, where $n \\ge 2$, every player plays every other player once, and no game is a draw. Prove that, whatever the results, the players can be lined up so that each player (except the last) beat the player directly behind them.",
+          "hints": [
+            "Try induction on the number of players.",
+            "Take one player out and line up the rest. Where can the extra player go?"
+          ],
+          "solution": "We use induction on $n$.\nFor $n = 2$, put the winner of the one game in front.\nSuppose it can be done for any tournament of $k$ players, and take a tournament of $k + 1$ players. Leave out one player, $Z$. By assumption the others can be lined up as $P_1, P_2, \\dots, P_k$, where each $P_i$ beat $P_{i+1}$.\nIf $Z$ beat nobody in this line, then $P_k$ beat $Z$, so put $Z$ at the back.\nOtherwise, let $P_j$ be the first player in the line that $Z$ beat.\nIf $j = 1$, put $Z$ at the front.\nIf $j > 1$, then $Z$ did not beat $P_{j-1}$, so $P_{j-1}$ beat $Z$. Put $Z$ between $P_{j-1}$ and $P_j$. Then $P_{j-1}$ beat $Z$ and $Z$ beat $P_j$, and nothing else has changed.\nIn every case all $k + 1$ players are lined up correctly. By induction it is true for all $n \\ge 2$.\n\nHow to mark it out of 10: 1 for the starting case, 3 for setting up the induction by leaving out a player, 5 for fitting the player back in (all the cases), 1 for the conclusion.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-m05",
+          "marks": 10,
+          "level": 5,
+          "prompt": "Find all positive integers $n$ for which $2^n - 1$ is a multiple of $n$.",
+          "hints": [
+            "Check small values. What do you think the answer is?",
+            "Suppose $n > 1$ works, and let $p$ be the smallest prime factor of $n$.",
+            "Let $d$ be the smallest positive integer for which $p$ divides $2^d - 1$. What does $d$ divide?"
+          ],
+          "solution": "$n = 1$ works, because every integer is a multiple of 1. We prove nothing else does.\nSuppose $n > 1$ and $n$ divides $2^n - 1$. Let $p$ be the smallest prime factor of $n$. $2^n - 1$ is odd, so $p$ is odd.\nLet $d$ be the smallest positive integer for which $p$ divides $2^d - 1$. If $p$ divides $2^m - 1$, then $d$ divides $m$. To see this, write $m = qd + r$ with $0 \\le r < d$. Then $2^m$ leaves the same remainder as $2^r$ on division by $p$, so $p$ divides $2^r - 1$. Since $r < d$, $r$ must be 0.\n$p$ divides $n$, so $p$ divides $2^n - 1$, and so $d$ divides $n$.\nBy Fermat's little theorem $p$ divides $2^{p-1} - 1$, so $d$ divides $p - 1$, and $d < p$.\nSo $d$ is a factor of $n$ that is smaller than its smallest prime factor. This means $d = 1$.\nBut then $p$ divides $2^1 - 1 = 1$, which is impossible.\nSo the only answer is $n = 1$.\n\nHow to mark it out of 10: 1 for $n = 1$, 3 for choosing the smallest prime factor, 2 for bringing in $d$ and showing it divides $n$, 2 for Fermat's little theorem, 2 for the contradiction.",
+          "year": "",
+          "paper": ""
+        },
+        {
+          "id": "bmo-m06",
+          "marks": 10,
+          "level": 6,
+          "prompt": "Find all functions $f$ from the positive integers to the positive integers such that $f(f(n)) + f(n) = 2n$ for all positive integers $n$.",
+          "hints": [
+            "Find $f(1)$. Then try $n = 2$.",
+            "Can two different numbers have the same value of $f$?",
+            "Use strong induction: suppose $f(k) = k$ for every $k < n$, and prove that $f(n)$ and $f(f(n))$ are both at least $n$."
+          ],
+          "solution": "The function $f(n) = n$ works, because $n + n = 2n$. We prove it is the only one.\nFirst, $f$ never takes the same value twice. If $f(a) = f(b)$, then $2a = f(f(a)) + f(a) = f(f(b)) + f(b) = 2b$, so $a = b$.\nWe prove $f(n) = n$ by strong induction.\nFor $n = 1$: $f(f(1)) + f(1) = 2$, and both are at least 1, so both are 1. So $f(1) = 1$.\nNow let $n > 1$ and suppose $f(k) = k$ for every $k < n$. The values $1, 2, \\dots, n - 1$ are already taken by $f(1), \\dots, f(n-1)$. Since no value is taken twice, $f(m) \\ge n$ whenever $m \\ge n$.\nSo $f(n) \\ge n$. Applying the same fact with $m = f(n) \\ge n$ gives $f(f(n)) \\ge n$.\nBut $f(f(n)) + f(n) = 2n$, so both must be exactly $n$. Hence $f(n) = n$.\nBy induction $f(n) = n$ for all positive integers $n$.\n\nHow to mark it out of 10: 1 for saying $f(n) = n$ works, 2 for proving no value is taken twice, 1 for $f(1) = 1$, 3 for $f(n) \\ge n$, 3 for $f(f(n)) \\ge n$ and the conclusion.",
+          "year": "",
+          "paper": ""
+        }
+      ]
+    }
+  ]
+}

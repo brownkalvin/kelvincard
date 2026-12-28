@@ -22,8 +22,9 @@ for(const file of files){
     const no = (where, what)=>{ bad++; console.log(`${l.id} · ${where}: ${what}`); };
     if(seen.has(l.id)) no("id", "used twice"); seen.add(l.id); if(!/^[a-z0-9-]+$/.test(l.id)) no("id", "use small letters and dashes");
     for(const k of ["title", "group", "tier", "blurb", "subjects"]) if(!l[k]) no(k, "missing"); if(!l.card && !l.art) no("card", "give it a card (a line of maths) or art");
-    if(!l.topics?.length) no("topics", "missing"); for(const [s, t] of l.practise||[]) if(!bank(s).has(t)) no("practise", `${s} has no topic called "${t}"`); if(!l.practise?.length) no("practise", "missing");
-    const titles = l.scenes.map(s=>s.title); if(!titles.some(t=>/another way/i.test(t))) no("scenes", `no "Another way" scene`); if(!/now you try/i.test(titles.at(-1))) no("scenes", `the last scene should be "Now you try"`);
+    const solo = !!l.walks && !l.topics?.length;      // works through one question and nothing else, so it can be short
+    if(!solo && !l.topics?.length) no("topics", "missing"); for(const [s, t] of l.practise||[]) if(!bank(s).has(t)) no("practise", `${s} has no topic called "${t}"`); if(!solo && !l.practise?.length) no("practise", "missing");
+    const titles = l.scenes.map(s=>s.title); if(!solo && !titles.some(t=>/another way/i.test(t))) no("scenes", `no "Another way" scene`); if(!solo && !/now you try/i.test(titles.at(-1))) no("scenes", `the last scene should be "Now you try"`);
     if(l.id.startsWith("gf-") && l.id!=="gf-sampling" /* no report covers sampling, so it claims nothing */ && !titles.some(t=>/examiner/i.test(t))) no("scenes", "no scene about what examiners see"); if((l.prior||[]).length>3) no("prior", "keep it to 3 questions");
     const question = (q, w, prior)=>{ if(!q.q && q.q!=="") no(w, "question has no words");
       if(q.options){ if(q.options.filter(o=>o[1]===true).length!==1) no(w, "needs exactly one right option"); if(new Set(q.options.map(o=>o[0])).size!==q.options.length) no(w, "two options are the same"); for(const [o, f] of q.options) if(f!==true && typeof f!=="string") no(w, `"${o}" needs a reason why it's wrong`); }
@@ -35,7 +36,7 @@ for(const file of files){
     l.scenes.forEach((s, si)=>s.steps.forEach((t, i)=>{ const w = `step ${n++} ("${s.title}")`; if(!t.sub) return no(w, "no subtitle"); if(t.sub.length>150) no(w, `subtitle is ${t.sub.length} letters; keep it under 150`); words(t.sub, w);
       const said = t.say || spoken(t.sub), odd = said.match(/[^\x20-\x7e£’‘é]/g); if(odd) no(w, `the voice can't read ${[...new Set(odd)].join(" ")} in "${said}". Give it a say`); if(/\d-\d|[@{}^_*|=<>+/\\]/.test(said)) no(w, `the voice would trip over "${said}". Give it a say`);
       if(t.ask){ asks++; question(t.ask, w); if(i===s.steps.length-1) no(w, "a question needs a step after it that explains the answer"); } }));
-    if(asks<3) no("questions", `only ${asks}; ask at least 3`); if(n<14 || n>46) no("length", `${n} steps; aim for 20 to 40`);
+    if(asks<(solo ? 1 : 3)) no("questions", `only ${asks}; ask at least ${solo ? 1 : 3}`); if(n<(solo ? 7 : 14) || n>46) no("length", `${n} steps; aim for 20 to 40`);
   }
   // The lines of maths live inside the drawing functions, so read those from the file itself.
   fs.readFileSync(file, "utf8").split("\n").forEach((line, i)=>{ for(const m of line.matchAll(/"((?:[^"\\]|\\.)*)"/g)){ if(!/[=]/.test(m[1])) continue; for(const s of sums(m[1])){ bad++; console.log(`${file} line ${i+1}: check this sum: ${s}`); } } });
