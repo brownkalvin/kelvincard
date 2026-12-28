@@ -906,13 +906,47 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   :root[data-theme="dark"] :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);}
   @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) :is(.heat,.heat-setting){--shade:oklch(from var(--heat) max(l,.62) c h);} }
 }
-.home-top{display:grid;gap:14px;} @media (min-width:760px){ .home-top{grid-template-columns:minmax(0,1fr) 310px;} }
+.home-top{display:grid;gap:14px;} @media (min-width:760px){ .home-top{grid-template-columns:minmax(0,1fr) 330px;} }
 .jump{display:flex;flex-direction:column;gap:12px;padding:18px 20px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);} .jump>h2{margin:0;font-size:1.3rem;font-weight:800;} .jump>p{margin:0;color:var(--sub);}
 .jump-main{display:flex;align-items:center;flex-wrap:wrap;gap:12px 14px;} .jump-main .stamp{width:60px;height:60px;border-radius:12px;font-size:1.6rem;background:var(--c);color:#fff;} .jump-main .stamp.m{font-size:1.15rem;} .jump-main .stamp.s{font-size:.82rem;}
 .jump-text{flex:1 1 170px;min-width:0;} .jump-text strong{display:block;font-size:1.12rem;line-height:1.25;} .jump-text span{display:block;font-size:.86rem;color:var(--sub);margin-top:2px;}
 .jump-main .btn-primary{width:auto;padding-inline:26px;}
 .lessons-link{display:flex;align-items:center;gap:14px;margin:0 0 14px;padding:12px 16px 12px 12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);} .lessons-link:hover{opacity:1;border-color:var(--accent);} .lessons-link .play{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);} .lessons-link strong{display:block;line-height:1.3;} .lessons-link small{color:var(--sub);font-size:.86rem;}
 .learn-top{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 10px;} .learn-head{margin-bottom:14px;} .learn-tag{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--tint);color:var(--ct);font-weight:700;font-size:.74rem;}
+.learn-course-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 14px;margin:0 0 14px;padding:12px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);}
+.learn-course-top label{font-weight:700;font-size:.9rem;margin-right:6px;} .learn-course-top select{margin:0;flex:1 1 220px;max-width:420px;min-height:42px;}
+.learn-level-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.22);color:#fff;font-weight:700;font-size:.82rem;margin-bottom:6px;}
+.learn-banner{display:flex;align-items:center;flex-wrap:wrap;gap:14px 20px;margin:0 0 16px;padding:18px 20px;border:2px solid var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 8%,var(--panel));}
+.learn-banner>div{flex:1 1 260px;} .learn-banner h2{margin:0 0 4px;font-size:1.2rem;} .learn-banner p{margin:0;color:var(--sub);font-size:.92rem;}
+.learn-banner .btn-row{margin:0;flex:0 1 auto;}
+progress.learn-prog,progress.quiz-prog{appearance:none;border:0 solid;overflow:clip;display:block;width:100%;height:10px;border-radius:999px;}
+progress.learn-prog{margin:12px 0 7px;background:rgba(0,0,0,.28);}
+progress.learn-prog::-webkit-progress-bar{background:transparent;}
+progress.learn-prog::-webkit-progress-value{background:#fff;border-radius:999px;transition:inline-size .3s;}
+progress.learn-prog::-moz-progress-bar{background:#fff;border-radius:999px;transition:inline-size .3s;}
+progress.quiz-prog{height:12px;background:var(--fill);}
+progress.quiz-prog::-webkit-progress-bar{background:transparent;}
+progress.quiz-prog::-webkit-progress-value{background:var(--accent);border-radius:999px;transition:inline-size .3s;}
+progress.quiz-prog::-moz-progress-bar{background:var(--accent);border-radius:999px;transition:inline-size .3s;}
+.learn-search-row{display:flex;gap:10px;align-items:center;margin:0 0 14px;} .learn-search-row input{flex:1;margin:0;min-height:44px;}
+.learn-unit.locked>summary h3{color:var(--sub);}
+.learn-unit-jump{border:1.5px solid var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--panel));color:var(--accent);border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:700;cursor:pointer;white-space:nowrap;}
+.learn-unit-jump:hover{background:var(--accent);color:var(--accent-ink);}
+.road-stop.locked .road-level{filter:grayscale(.65) opacity(.85);}
+.road-stop.skipped .rl-edge{fill:#5fd3ea;}
+.learn-sign-acts{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:6px;}
+.learn-skip-pill{border:1.5px solid var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel));color:var(--accent);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:700;cursor:pointer;line-height:1.35;}
+.learn-skip-pill:hover{background:var(--accent);color:var(--accent-ink);}
+.learn-topic-quiz{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 16px;margin:0 0 14px;padding:14px 18px;border:1.5px solid var(--accent);border-radius:16px;background:color-mix(in srgb,var(--accent) 7%,var(--panel));}
+.learn-topic-quiz>div{flex:1 1 240px;} .learn-topic-quiz strong{display:block;font-size:1rem;} .learn-topic-quiz small{color:var(--sub);font-size:.86rem;}
+.learn-quiz-head{display:flex;align-items:center;gap:12px;margin:0 0 14px;flex-wrap:wrap;}
+.learn-quiz-head .quiz-bar-wrap{flex:1 1 180px;min-width:120px;}
+.learn-quiz-count{font-size:.86rem;font-weight:700;color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums;}
+.learn-result{max-width:680px;margin:0 auto;} .learn-result h2{margin:6px 0 8px;font-size:1.5rem;}
+.learn-result-list{list-style:none;margin:14px 0;padding:0;display:grid;gap:6px;}
+.learn-result-list li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;background:var(--fill-2);font-size:.92rem;}
+.learn-result-list .ok{color:var(--good);font-weight:700;} .learn-result-list .no{color:var(--bad);font-weight:700;}
+@media (max-width:480px){ .tab-bar{padding-inline:4px;} .tab-btn{padding:6px 2px;font-size:.64rem;} }
 .topic-tile .learn-open{flex:1;min-width:0;display:flex;align-items:center;gap:10px;padding:0;background:none;color:inherit;text-align:left;font-weight:inherit;} .topic-tile .learn-open::after{content:"";position:absolute;inset:0;}
 .steps{list-style:none;margin:14px 0 0;padding:0;} .steps li{padding:9px 0 9px 14px;border-left:3px solid var(--accent);margin-bottom:6px;white-space:pre-wrap;overflow-x:auto;} .steps li.hint{border-left-color:var(--warn);} .steps li[hidden]{display:none;}
 .exam-note{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin:0 0 14px;padding:11px 15px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);} .exam-note b{font-size:1.15rem;} .course-intro{margin:-4px 0 12px;} .week-note{margin:0;padding:0 16px 12px;} button.lessons-link{width:100%;text-align:left;font:inherit;cursor:pointer;}
@@ -925,6 +959,22 @@ a.btn-primary,a.btn-ghost{display:inline-flex;align-items:center;justify-content
 @media (max-width:480px){ .jump-main .btn-primary{width:100%;} }
 .heat{display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:15px 16px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);}
 .heat-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;} .heat-top h2{margin:0;font-size:1.05rem;} .heat-top span{font-size:.82rem;color:var(--sub);white-space:nowrap;}
+.streak-bar{--flame:#f97316;display:flex;align-items:center;gap:10px;padding:9px 11px;border:1.5px solid var(--line);border-radius:12px;background:var(--fill-2);}
+:root[data-theme="dark"] .streak-bar{--flame:#ff8c1a;}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .streak-bar{--flame:#ff8c1a;} }
+.streak-bar[data-state="lit"]{background:color-mix(in srgb,var(--flame) 11%,var(--panel));border-color:color-mix(in srgb,var(--flame) 32%,var(--line));}
+.streak-bar[data-state="due"]{background:color-mix(in srgb,var(--warn) 10%,var(--panel));border-color:color-mix(in srgb,var(--warn) 38%,var(--line));}
+.streak-icon{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--fill);color:var(--sub);}
+.streak-bar[data-state="lit"] .streak-icon{background:color-mix(in srgb,var(--flame) 18%,var(--panel));color:var(--flame);}
+.streak-bar[data-state="due"] .streak-icon{background:color-mix(in srgb,var(--warn) 18%,var(--panel));color:var(--warn);}
+.streak-icon svg{display:block;width:20px;height:20px;}
+.streak-body{flex:1;min-width:0;}
+.streak-row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;}
+.streak-count{font-size:.96rem;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;color:var(--ink);}
+.streak-tag{font-size:.72rem;font-weight:700;line-height:1.2;padding:3px 8px;border-radius:999px;white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--sub);}
+.streak-bar[data-state="lit"] .streak-tag{background:color-mix(in srgb,var(--good) 16%,var(--panel));border-color:color-mix(in srgb,var(--good) 35%,transparent);color:color-mix(in srgb,var(--good) 78%,var(--ink));}
+.streak-bar[data-state="due"] .streak-tag{background:color-mix(in srgb,var(--warn) 16%,var(--panel));border-color:color-mix(in srgb,var(--warn) 38%,transparent);color:color-mix(in srgb,var(--warn) 78%,var(--ink));}
+.streak-sub{font-size:.76rem;line-height:1.3;color:var(--sub);margin-top:2px;font-variant-numeric:tabular-nums;}
 .heat-months,.heat-grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px;} .heat-months{margin-left:30px;height:17px;font-size:.7rem;color:var(--sub);} .heat-months span{white-space:nowrap;width:0;}
 .heat-body{display:flex;} .heat-days{flex:0 0 30px;display:grid;grid-template-rows:repeat(7,1fr);gap:3px;font-size:.66rem;line-height:1;color:var(--sub);align-items:center;} .heat-days span:nth-child(2){grid-row:3;} .heat-days span:nth-child(3){grid-row:5;}
 .heat-grid{flex:1;grid-auto-flow:column;grid-template-rows:repeat(7,auto);}
@@ -1179,7 +1229,7 @@ function localHasData(){
   const b = localBlob();
   return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
 }
-function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
+function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY, LEARN_COURSE_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
 function maxMap(a, b){ const o = {...(a||{})}; for(const k in (b||{})) o[k] = Math.max(o[k]||0, b[k]||0); return o; }
 function deriveProgress(attempts){
   const by = {};
@@ -2489,7 +2539,7 @@ function greetingName(){ return String(loadPrefs().nickname||"").trim().slice(0,
 function dayKey(d){ return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; }
 function heatmapHtml(){
   const perDay = {}, today = new Date(dayStart(Date.now()));
-  loadAttempts().forEach(a=>{ if(a.ts){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
+  loadAttempts().forEach(a=>{ if(Number.isFinite(a.ts)){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
   const back = n=>{ const d = new Date(today); d.setDate(d.getDate()-n); return d; };
   const first = back((HEAT_WEEKS-1)*7 + (today.getDay()+6)%7);          // a Monday, so each column is one week
   const cells = [], months = []; let total = 0;
@@ -2500,9 +2550,24 @@ function heatmapHtml(){
     if(i%7===0 && d.getDate()<=7 && col<HEAT_WEEKS) months.push(`<span style="grid-column:${col}">${month}</span>`);
     cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
   }
-  let streak = 0; for(let n = perDay[dayKey(today)] ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
+  const todayCount = perDay[dayKey(today)]||0;
+  let streak = 0; for(let n = todayCount ? 0 : 1; perDay[dayKey(back(n))]; n++) streak++;
+  const dayNums = Object.keys(perDay).map(k=>{ const [y, m, d] = k.split("-").map(Number); return Math.floor(Date.UTC(y, m-1, d)/86400000); }).sort((a, b)=>a-b);
+  let bestStreak = 0, run = 0;
+  for(let i = 0; i<dayNums.length; i++){ run = i>0 && dayNums[i]===dayNums[i-1]+1 ? run+1 : 1; if(run>bestStreak) bestStreak = run; }
+  const streakState = todayCount ? "lit" : streak ? "due" : "off";
+  const flameSvg = streakState==="lit"
+    ? `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12.7 2.4c.5 3.1-1.3 5-2.6 6.6-1.4 1.7-2.4 3.1-2.4 5.2a4.3 4.3 0 0 0 8.6 0c0-2.1-1.1-3.9-2.2-5.4.1 1.6-.7 2.8-1.8 3.5.7-2.4 1.5-5.6.4-9.9Z"/><path fill="#fde047" d="M12 12.2c.9 1.1 1.7 2.1 1.7 3.5a2.1 2.1 0 1 1-4.2 0c0-1.3.8-2.3 1.7-3.4.3-.3.6-.3.8-.1Z"/></svg>`
+    : `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.4 3c.5 2.7-1 4.5-2.3 6.1C8.8 10.7 8 12.1 8 14a4.5 4.5 0 0 0 9 0c0-2.2-1.2-4-2.5-5.6.1 1.6-.6 2.8-1.7 3.5.6-2.2 1.1-5-.4-8.9Z"/></svg>`;
+  const streakTag = streakState==="lit" ? `<span aria-hidden="true">✓ </span>Done today` : streakState==="due" ? "Due today" : "Start today";
+  const streakSub = streakState==="lit"
+    ? (bestStreak>streak ? `${todayCount} today · Best: ${plural(bestStreak, "day")}` : streak>=2 ? `${todayCount} today · Personal best` : `${todayCount} today · Come back tomorrow`)
+    : streakState==="due"
+      ? (bestStreak>streak ? `Practise today · Best: ${plural(bestStreak, "day")}` : "Practise today to keep it going")
+      : (bestStreak>0 ? `Best: ${plural(bestStreak, "day")} · Answer 1 to start` : "Answer 1 question to start");
   const summary = `${plural(total, "question")} answered in the last ${HEAT_WEEKS} weeks`;
-  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>${streak>1 ? `${streak}-day streak` : "Your activity"}</h2><span>${plural(total, "question")}</span></div>
+  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>Your activity</h2><span>${plural(total, "question")}</span></div>
+    <div class="streak-bar" data-state="${streakState}"><span class="streak-icon" aria-hidden="true">${flameSvg}</span><div class="streak-body"><div class="streak-row"><strong class="streak-count">${streak}-day streak</strong><span class="streak-tag">${streakTag}</span></div><div class="streak-sub">${streakSub}</div></div></div>
     <div class="heat-wrap"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
       <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
     <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Last ${HEAT_WEEKS} weeks</span>
@@ -2691,6 +2756,202 @@ const LESSON_LIST = [
   { id:"gx-3d-trig", title:"3D trigonometry", on:/^gcse-maths-extended/, topics:["3D trigonometry"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
+const LEARN_COURSE_KEY = "alevel_maths_learn_v1";
+const LEARN_LOCK_ICON = `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:relative;vertical-align:middle;"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>`;
+function loadLearnCourses(){ return loadJSON(LEARN_COURSE_KEY, {}) || {}; }
+function learnCourseFor(sid = currentSubject()){ const c = loadLearnCourses()[sid]; return { baseline:c?.baseline || null, completed:c?.completed || {}, t:c?.t || 0 }; }
+function saveLearnCourse(sid, data){ const all = loadLearnCourses(); all[sid] = { ...data, t:Date.now() }; saveJSON(LEARN_COURSE_KEY, all); }
+function learnTopicDone(topic, sid = currentSubject()){
+  const c = learnCourseFor(sid);
+  if(c.completed[topic]) return c.completed[topic];
+  const stat = getTopicStat(state.progress, topicKey(sid, topic)), pct = pctFor(stat);
+  if(stat.seen>=3 && pct>=80) return { via:"practice", pct };
+  const anim = lessonsFor(topic, sid);
+  if(anim.length && anim.every(a=>lessonDone(a.id)) && stat.seen>=1 && pct>=70) return { via:"lesson", pct };
+  return null;
+}
+function learnUnits(sid = currentSubject()){
+  const all = getAllTopics(sid), cats = [...new Set(all.map(areaOf))], colours = areaColours();
+  let gIdx = 0, pIdx = 0;
+  const units = cats.map((cat, ui)=>{
+    const ts = all.filter(t=>areaOf(t)===cat).map(t=>{
+      const done = learnTopicDone(t.topic, sid), playable = t.questions.length>0, item = { topic:t.topic, obj:t, globalIdx:gIdx++, playIdx:playable ? pIdx++ : -1, playable, done, anim:lessonsFor(t.topic, sid) };
+      return item;
+    });
+    return { index:ui, name:cat, colour:colours[cat] || AREA_COLOURS[ui % AREA_COLOURS.length], topics:ts };
+  });
+  const flat = units.flatMap(u=>u.topics), nextItem = flat.find(x=>x.playable && !x.done) || null, nextIdx = nextItem ? nextItem.globalIdx : -1;
+  flat.forEach(x=>{
+    if(x.done) x.status = "done";
+    else if(x.globalIdx===nextIdx) x.status = "next";
+    else if(!x.playable || nextIdx<0 || x.globalIdx<nextIdx) x.status = "unlocked";
+    else x.status = "locked";
+  });
+  const playableCount = flat.filter(x=>x.playable).length, doneCount = flat.filter(x=>x.playable && x.done).length;
+  return { units, flat, nextItem, nextIdx, playableCount, doneCount };
+}
+function pickQuizQuestions(topicObjs, count, sid = currentSubject()){
+  const valid = topicObjs.filter(t=>t && t.questions.length);
+  if(!valid.length) return [];
+  const chooseFrom = (t, usedIds)=>{
+    const pool = t.questions.filter(q=>q.prompt && q.solution && !getQState(q.id).suspended && !usedIds.has(q.id));
+    const src = pool.length ? pool : t.questions.filter(q=>q.prompt && q.solution && !usedIds.has(q.id));
+    if(!src.length) return null;
+    const sorted = [...src].sort((a, b)=>{
+      const ta = usesTypedAnswer(a) ? 0 : 1, tb = usesTypedAnswer(b) ? 0 : 1;
+      if(ta!==tb) return ta-tb;
+      return Math.abs((a.marks||2)-2.5) - Math.abs((b.marks||2)-2.5);
+    });
+    return { ...sorted[0], topic:t.topic, subject:sid };
+  };
+  const used = new Set(), out = [];
+  if(valid.length===1){
+    const t = valid[0], pool = spreadFamilies(t.questions.filter(q=>q.prompt && q.solution && !getQState(q.id).suspended));
+    const list = (pool.length ? pool : t.questions.filter(q=>q.prompt && q.solution))
+      .sort((a, b)=>((usesTypedAnswer(a)?0:1)-(usesTypedAnswer(b)?0:1)) || ((a.marks||1)-(b.marks||1)));
+    const n = Math.min(count, list.length);
+    for(let i = 0; i<n; i++){
+      const q = list[n===1 ? 0 : Math.round(i*(list.length-1)/(n-1))];
+      if(q && !used.has(q.id)){ used.add(q.id); out.push({ q:{ ...q, topic:t.topic, subject:sid }, topic:t.topic }); }
+    }
+    return out;
+  }
+  const n = Math.min(count, valid.length);
+  for(let i = 0; i<n; i++){
+    const idx = n===1 ? 0 : Math.round(i*(valid.length-1)/(n-1));
+    const q = chooseFrom(valid[idx], used);
+    if(q){ used.add(q.id); out.push({ q, topic:valid[idx].topic, playIdx:idx }); }
+  }
+  return out;
+}
+function startLearnQuiz(kind, opts = {}){
+  const sid = currentSubject(), { units, flat } = learnUnits(sid);
+  let items = [], title = "", subtitle = "", passPct = 67;
+  if(kind==="baseline"){
+    const playable = flat.filter(x=>x.playable).map(x=>x.obj);
+    items = pickQuizQuestions(playable, 6, sid);
+    title = "Baseline placement quiz";
+    subtitle = "Answer these quick questions so we can set your level and skip topics you already know.";
+    passPct = 0;
+  }else if(kind==="topic"){
+    const t = getAllTopics(sid).find(x=>x.topic===opts.topic);
+    if(!t || !t.questions.length) return;
+    items = pickQuizQuestions([t], 3, sid);
+    title = `Topic quiz: ${t.topic}`;
+    subtitle = `Score at least 67% across ${plural(items.length, "question")} to complete and skip this topic.`;
+    passPct = items.length===1 ? 100 : 67;
+  }else if(kind==="unit"){
+    const ui = +opts.unitIdx, u = units[ui];
+    if(!u) return;
+    const firstIdx = u.topics[0]?.globalIdx ?? 0;
+    const before = flat.filter(x=>x.playable && !x.done && x.globalIdx<firstIdx).map(x=>x.obj);
+    items = pickQuizQuestions(before.length ? before : u.topics.filter(x=>x.playable).map(x=>x.obj), 4, sid);
+    title = `Jump to Unit ${ui+1}: ${u.name}`;
+    subtitle = `Score at least 75% to skip ahead and unlock Unit ${ui+1}.`;
+    passPct = 75;
+  }
+  if(!items.length){ alert("There are no questions available for this quiz yet."); return; }
+  state.learnQuiz = { kind, sid, title, subtitle, topic:opts.topic || null, unitIdx:opts.unitIdx ?? null, passPct, items, index:0, results:[], done:false, summary:null };
+  state.current = items[0].q; state.hintIndex = 0; state.solutionShown = false; state.reportOpen = false; resetAnswerState();
+  state.screen = "learnQuiz"; render(); window.scrollTo(0,0);
+}
+function advanceLearnQuiz(rating){
+  const lq = state.learnQuiz; if(!lq || lq.done) return;
+  const item = lq.items[lq.index], score = rating==="correct" ? 1 : rating==="silly" ? 0.5 : 0;
+  lq.results.push({ topic:item.topic, rating, score, playIdx:item.playIdx });
+  lq.index++;
+  if(lq.index>=lq.items.length){ finishLearnQuiz(); return; }
+  state.current = lq.items[lq.index].q; state.hintIndex = 0; state.solutionShown = false; resetAnswerState();
+  render(); window.scrollTo(0,0);
+}
+function finishLearnQuiz(){
+  const lq = state.learnQuiz; if(!lq) return;
+  const earned = lq.results.reduce((n, r)=>n+r.score, 0), total = lq.results.length || 1, pct = Math.round(100*earned/total);
+  const course = learnCourseFor(lq.sid), { units, flat } = learnUnits(lq.sid), playable = flat.filter(x=>x.playable);
+  let summary = { earned, total, pct, passed:pct>=lq.passPct, skippedCount:0 };
+  if(lq.kind==="baseline"){
+    const lvl = pct>=85 ? { level:"advanced", label:"Level 4 · Advanced", frac:.80 }
+      : pct>=60 ? { level:"confident", label:"Level 3 · Confident", frac:.55 }
+      : pct>=35 ? { level:"building", label:"Level 2 · Building", frac:.25 }
+      : { level:"starter", label:"Level 1 · Starter", frac:0 };
+    const placedIndex = Math.floor(playable.length * lvl.frac);
+    const wrongTopics = new Set(lq.results.filter(r=>r.rating==="wrong").map(r=>r.topic));
+    const rightTopics = new Set(lq.results.filter(r=>r.rating==="correct").map(r=>r.topic));
+    const completed = { ...course.completed };
+    let skipped = 0;
+    playable.forEach((x, idx)=>{
+      if((idx<placedIndex && !wrongTopics.has(x.topic)) || rightTopics.has(x.topic)){
+        if(!completed[x.topic]){ completed[x.topic] = { via:"baseline", pct, ts:Date.now() }; skipped++; }
+      }
+    });
+    saveLearnCourse(lq.sid, { baseline:{ done:true, level:lvl.level, label:lvl.label, score:earned, total, pct, placedIndex, ts:Date.now() }, completed });
+    summary = { ...summary, passed:true, levelLabel:lvl.label, skippedCount:skipped };
+  }else if(lq.kind==="topic" && pct>=lq.passPct){
+    const completed = { ...course.completed, [lq.topic]:{ via:"quiz", pct, ts:Date.now() } };
+    saveLearnCourse(lq.sid, { ...course, completed });
+    summary.skippedCount = 1;
+  }else if(lq.kind==="unit" && pct>=lq.passPct){
+    const u = units[lq.unitIdx], firstIdx = u?.topics[0]?.globalIdx ?? 0, completed = { ...course.completed };
+    let skipped = 0;
+    flat.filter(x=>x.playable && x.globalIdx<firstIdx).forEach(x=>{
+      if(!completed[x.topic]){ completed[x.topic] = { via:"jump", pct, ts:Date.now() }; skipped++; }
+    });
+    saveLearnCourse(lq.sid, { ...course, completed });
+    summary.skippedCount = skipped;
+  }
+  lq.done = true; lq.summary = summary; state.current = null; state.learnOpen = {};
+  render(); window.scrollTo(0,0);
+}
+function renderLearnQuiz(){
+  const lq = state.learnQuiz;
+  if(!lq){ state.screen = "learn"; return renderLearn(); }
+  if(lq.done){
+    const s = lq.summary, { nextItem } = learnUnits(lq.sid);
+    const heading = lq.kind==="baseline" ? `${esc(s.levelLabel)}`
+      : lq.kind==="unit" ? (s.passed ? `Unit ${lq.unitIdx+1} unlocked ★` : "Not quite enough to jump yet")
+      : (s.passed ? "Topic mastered ★" : "Almost there");
+    const msg = lq.kind==="baseline"
+      ? `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%). ${s.skippedCount ? `We've skipped ${plural(s.skippedCount, "topic")} you already know and placed you on your course path.` : "You'll start from Unit 1 and build up step by step."}`
+      : s.passed
+      ? `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%) and passed! ${lq.kind==="unit" ? `${plural(s.skippedCount, "earlier topic")} marked complete.` : "Your progress on the course path has been updated."}`
+      : `You scored ${fmtPoints(s.earned)} / ${s.total} (${s.pct}%). You need ${lq.passPct}% to skip this. Try the animated lesson or worked examples first, then have another go.`;
+    return `<section class="card learn-result" role="status" aria-live="polite">
+      <p class="pill" style="margin:0 0 8px;">${esc(lq.title)}</p>
+      <h2>${heading}</h2>
+      <p style="margin:0 0 12px;color:var(--sub);">${msg}</p>
+      <ul class="learn-result-list">${lq.results.map(r=>`<li><span>${esc(r.topic)}</span><span class="${r.rating==="wrong" ? "no" : "ok"}">${r.rating==="correct" ? "Correct ✓" : r.rating==="silly" ? "Half marks" : "Needs work"}</span></li>`).join("")}</ul>
+      <div class="btn-row">
+        ${lq.kind==="topic" && !s.passed ? `<button class="btn-primary" id="lqStudyTopicBtn">Watch lesson &amp; examples</button><button class="btn-ghost" id="lqRetryBtn">Try quiz again</button>` : ""}
+        ${lq.kind==="topic" && s.passed && nextItem ? `<button class="btn-primary" id="lqNextTopicBtn">Next: ${esc(nextItem.topic)}</button>` : ""}
+        ${lq.kind==="unit" && !s.passed ? `<button class="btn-primary" id="lqRetryBtn">Try again</button>` : ""}
+        <button class="${(lq.kind==="baseline" || (lq.kind==="unit" && s.passed) || (lq.kind==="topic" && s.passed && !nextItem)) ? "btn-primary" : "btn-ghost"}" id="lqDoneBtn">Go to course path</button>
+      </div></section>`;
+  }
+  const q = state.current, typed = usesTypedAnswer(q);
+  if(!state.ans) resetAnswerState();
+  const answerBox = typed ? answerBoxHtml(q) : "";
+  const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}</div>` : "";
+  const actions = typed
+    ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next question" : "See results"}</button>` : "")
+    : state.solutionShown
+    ? `<div><p>How did it go?</p><div class="btn-row"><button class="correct" data-lq-r="correct">Got it right</button><button class="silly" data-lq-r="silly">Right idea, silly mistake</button><button class="wrong" data-lq-r="wrong">Got it wrong</button></div></div>`
+    : `<div class="btn-row"><button class="btn-primary" id="lqSolBtn">Show solution</button></div>`;
+  return `
+    <div class="learn-quiz-head">
+      <button class="link-btn" id="lqExitBtn">‹ Exit quiz</button>
+      <div class="quiz-bar-wrap"><progress class="quiz-prog" value="${lq.index}" max="${lq.items.length}" aria-label="Quiz progress"></progress></div>
+      <span class="learn-quiz-count">${lq.index+1} / ${lq.items.length}</span>
+    </div>
+    <div class="qmeta">${esc(lq.title)} <span class="pill">${esc(q.topic)}</span> <span class="pill">${plural(Math.max(1, parseInt(q.marks)||1), "mark")}</span>${calcPill(q)}</div>
+    <div class="prac-grid">
+      <div class="card">${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card prac-side">
+        ${answerBox || (!state.solutionShown ? `<div class="sub" style="margin:0;">${esc(lq.subtitle)} Work it out, then show the solution to mark yourself.</div>` : "")}
+        ${solHtml}
+      </div>
+    </div>
+    <div class="prac-bar">${actions}</div>`;
+}
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
 function lessonDone(id){ return !!(loadJSON(LESSONS_DONE_KEY, {}) || {})[id]; }
 function lessonHref(id, back){ return `lessons/index.html?${new URLSearchParams({ lesson:id, subject:currentSubject(), ...back })}`; }
@@ -2701,20 +2962,69 @@ function workedExamples(t){
   const good = all.filter(q=>steps(q)>1), pool = (good.length ? good : all).sort((a, b)=>(a.marks||1)-(b.marks||1)), n = Math.min(4, pool.length);
   return Array.from({ length:n }, (_, i)=>pool[n===1 ? 0 : Math.round(i*(pool.length-1)/(n-1))]);
 }
+function learnSubjectPickerHtml(){
+  const cur = currentSubject(), groups = [...new Set(SUBJECTS.map(s=>s.group))];
+  return `<div class="learn-course-top"><label for="learnSubjectPick">Course</label><select id="learnSubjectPick" aria-label="Choose a subject course">${groups.map(g=>`<optgroup label="${esc(g)}">${SUBJECTS.filter(s=>s.group===g).map(s=>`<option value="${esc(s.id)}" ${s.id===cur?"selected":""}>${esc(s.name)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
+}
 function renderLearn(){
-  const topics = getAllTopics(), n = topics.filter(t=>lessonsFor(t.topic).length).length;
-  if(!topics.some(t=>t.questions.length)) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} topics to learn yet.</div>`;
-  const row = t=>{ const has = lessonsFor(t.topic).length;
-    return `${t.questions.length ? `<button type="button" class="learn-open" data-learn="${esc(t.topic)}">` : "<div>"}${stampHtml(topicSymbol(t.topic))}<span class="tile-text"><span class="topic-name">${esc(t.topic)}</span><span class="mastery">${t.questions.length ? `Worked examples${has ? `<span class="learn-tag">▶ Lesson</span>` : ""}` : "Coming soon"}</span></span>${t.questions.length ? "</button>" : "</div>"}`; };
-  return `${subjectHeadHtml()}<div class="learn-head"><h2>Learn a topic</h2><div class="sub" style="margin:0;">Pick any topic to go through worked examples one step at a time.${n ? ` Topics marked ▶ also have an animated lesson with a voiceover.` : ""}</div></div>${topicPickerHtml(topics, { row, isOn:()=>false })}`;
+  const sid = currentSubject(), topics = getAllTopics(sid);
+  if(!topics.some(t=>t.questions.length)) return `${subjectHeadHtml()}${learnSubjectPickerHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} topics to learn yet.</div>`;
+  const course = learnCourseFor(sid), { units, flat, nextItem, nextIdx, playableCount, doneCount } = learnUnits(sid);
+  const animCount = flat.filter(x=>x.anim.length).length, across = i=>ROAD_BENDS[i%ROAD_BENDS.length], total = flat.length;
+  const openUnitIdx = nextItem ? units.findIndex(u=>u.topics.some(x=>x.globalIdx===nextIdx)) : 0;
+  const showOnboarding = !course.baseline?.done && doneCount<3 && playableCount>=3;
+  const levelText = course.baseline?.label || (course.baseline?.skipped ? "Level 1 · Starter" : "Placement not taken");
+  const term = (state.learnSearch || "").trim().toLowerCase();
+  const stopRow = (x, u)=>{
+    const i = x.globalIdx, left = across(i)>50, skipped = x.done && (x.done.via==="baseline" || x.done.via==="jump" || x.done.via==="quiz");
+    const subText = !x.playable ? "Coming soon"
+      : x.done ? (x.done.via==="baseline" ? "Placed past ✓" : x.done.via==="jump" ? "Skipped via unit jump ✓" : x.done.via==="quiz" ? "Passed topic quiz ✓" : "Mastered ✓")
+      : x.status==="locked" ? (x.anim.length ? "Locked · ▶ Lesson or skip quiz" : "Locked · Skip with quiz")
+      : (x.anim.length ? "▶ Animated lesson + examples" : "Worked examples");
+    const badge = x.status==="locked" ? LEARN_LOCK_ICON : `<b aria-hidden="true">${i+1}</b>`;
+    return `<li class="road-stop hue${left ? " left" : ""}${x.done ? " done" : ""}${skipped ? " skipped" : ""}${x.status==="next" ? " next" : ""}${x.status==="locked" ? " locked" : ""}" data-learn-stop="${esc(x.topic.toLowerCase())}" style="--x:${across(i)};--c:${u.colour}">
+      <button type="button" class="road-level" data-learn="${esc(x.topic)}" aria-label="${esc(x.topic)} — ${esc(subText)}">${ROAD_BUTTON}${badge}${x.done ? ROAD_STAR : ""}${x.status==="next" ? `<span class="road-me" aria-hidden="true">${avatarHtml(myAvatar())}</span>` : ""}</button>
+      <div class="road-sign"><div class="tile-text"><span class="topic-name">${esc(x.topic)}</span><span class="mastery">${esc(subText)}</span>
+        ${x.playable && !x.done ? `<div class="learn-sign-acts"><button type="button" class="learn-skip-pill" data-learn-quiz="${esc(x.topic)}">${x.status==="locked" ? "Skip quiz" : "Topic quiz"}</button></div>` : ""}
+      </div></div></li>`;
+  };
+  const unitMap = u=>{
+    const a = u.topics[0].globalIdx, z = u.topics[u.topics.length-1].globalIdx, join = i=>(across(i)+across(i+1))/2;
+    return `<div class="road-map" data-world="${u.index}" data-from="${a ? join(a-1) : ""}" data-to="${z<total-1 ? join(z) : ""}"><canvas aria-hidden="true"></canvas><ol>${u.topics.map(x=>stopRow(x, u)).join("")}</ol></div>`;
+  };
+  return `${subjectHeadHtml()}${learnSubjectPickerHtml()}
+    <section class="hero hue road-hero" style="--c:${subjectLook(sid).c}">
+      <div class="hero-text">
+        <span class="learn-level-pill">${esc(levelText)}</span>
+        <h2>${nextItem ? `Next: ${esc(nextItem.topic)}` : "Course complete ★"}</h2>
+        <progress class="learn-prog" value="${doneCount}" max="${Math.max(1, playableCount)}" aria-label="${doneCount} of ${playableCount} topics mastered"></progress>
+        <p>${doneCount} of ${plural(playableCount, "topic")} mastered${animCount ? ` · ${animCount} with animated lessons` : ""}</p>
+      </div>
+      <div class="hero-actions">
+        ${nextItem ? `<button class="hero-main" id="learnContinueBtn">Continue</button>` : ""}
+        <button type="button" id="learnRetakeBaselineBtn">${course.baseline?.done ? "Retake baseline quiz" : "Take baseline quiz"}</button>
+      </div>
+    </section>
+    ${showOnboarding ? `<section class="learn-banner"><div><h2>Where should you start?</h2><p>Take a quick 6-question baseline quiz to set your level and skip topics you already know, or start from Unit 1.</p></div><div class="btn-row"><button type="button" class="btn-primary" id="learnBaselineBtn">Take baseline quiz</button><button type="button" class="btn-ghost" id="learnScratchBtn">Start from Unit 1</button></div></section>` : ""}
+    <div class="learn-search-row"><input type="search" id="learnSearch" placeholder="Search all ${total} topics" aria-label="Search course topics" value="${esc(state.learnSearch || "")}"></div>
+    ${units.map(u=>{
+      const doneInU = u.topics.filter(x=>x.playable && x.done).length, playInU = u.topics.filter(x=>x.playable).length;
+      const lockedU = nextIdx>=0 && u.topics.every(x=>x.status==="locked" || !x.playable) && playInU>0;
+      const open = term ? u.topics.some(x=>x.topic.toLowerCase().includes(term)) : (state.learnOpen?.[u.index] ?? (u.index===openUnitIdx || u.index===openUnitIdx+1));
+      return `<details class="road-week learn-unit${lockedU ? " locked" : ""}" data-learn-unit="${u.index}" ${open?"open":""}>
+        <summary><h3>Unit ${u.index+1}: ${esc(u.name)}</h3>${lockedU ? `<button type="button" class="learn-unit-jump" data-unit-jump="${u.index}">Jump here?</button>` : ""}<b>${playInU && doneInU===playInU ? "Done ★" : `${doneInU} of ${playInU}`}</b></summary>
+        ${unitMap(u)}
+      </details>`;
+    }).join("")}`;
 }
 function renderLearnTopic(){
   const l = state.learn || {}, t = getAllTopics().find(x=>x.topic===l.topic);
   if(!t){ state.screen = "learn"; return renderLearn(); }
   const list = workedExamples(t), q = list[l.ex], anim = lessonsFor(t.topic), road = l.level!==null, back = road ? { road:l.level } : { learn:t.topic };
-  const lines = q ? solutionLines(q.solution).filter(x=>x.text.trim()) : [];
-  return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="learnBack">‹ ${road ? `Level ${l.level+1}` : "All topics"}</button></div>
-    <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(t.topic)}</h2><p>${anim.length ? "Watch the lesson, go through the examples, or go straight to the questions." : "Go through the examples, or go straight to the questions."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
+  const lines = q ? solutionLines(q.solution).filter(x=>x.text.trim()) : [], done = !road && learnTopicDone(t.topic);
+  return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="learnBack">‹ ${road ? `Level ${l.level+1}` : "Course path"}</button></div>
+    <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(t.topic)}</h2><p>${anim.length ? "Watch the lesson, go through the examples, or pass the short end-of-topic quiz to move on." : "Go through the examples, or pass the short end-of-topic quiz to move on."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
+    ${!road && t.questions.length ? `<section class="learn-topic-quiz"><div><strong>${done ? "Topic mastered ✓" : "Ready to pass or skip this topic?"}</strong><small>${done ? "You've already completed this topic on your course path." : "Answer a short 3-question end-of-topic quiz (67% to pass) to mark it complete and jump ahead."}</small></div><button type="button" class="${done ? "btn-ghost" : "btn-primary"}" data-learn-quiz="${esc(t.topic)}">${done ? "Retake topic quiz" : "Take topic quiz"}</button></section>` : ""}
     ${anim.map(a=>`<a class="lessons-link" href="${esc(lessonHref(a.id, back))}"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>${esc(a.title)}</strong><small>Animated lesson with a voiceover and subtitles${lessonDone(a.id) ? ". Finished ✓" : ""}</small></span></a>`).join("")}
     ${q ? `<section class="card" id="example"><div class="q-card-head"><h2 style="margin:0;">Example ${l.ex+1} of ${list.length}</h2><span class="pill">${plural(q.marks||1, "mark")}</span></div>
       <div class="qprompt">${fmtPrompt(q.prompt)}</div>${tableHtml(q, "display")}${figureHtml(q)}
@@ -2742,10 +3052,48 @@ function renderRoadLevel(){
 }
 function attachLearn(){
   const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; }, l = state.learn;
+  if(state.screen==="learn"){
+    document.querySelectorAll(".road-map").forEach(m=>{ if(roadSizes) roadSizes.observe(m); else drawRoadMap(m); });
+    const pick = document.getElementById("learnSubjectPick");
+    if(pick) pick.onchange = ()=>{ state.learnOpen = {}; state.learnSearch = ""; switchSubject(pick.value); openSubjectTab("learn"); };
+    on("learnContinueBtn", ()=>{ const { nextItem } = learnUnits(); if(nextItem) openLearnTopic(nextItem.topic); });
+    on("learnBaselineBtn", ()=>startLearnQuiz("baseline"));
+    on("learnRetakeBaselineBtn", ()=>startLearnQuiz("baseline"));
+    on("learnScratchBtn", ()=>{ const c = learnCourseFor(); saveLearnCourse(currentSubject(), { ...c, baseline:{ done:true, skipped:true, level:"starter", label:"Level 1 · Starter", placedIndex:0, ts:Date.now() } }); render(); });
+    const srch = document.getElementById("learnSearch");
+    if(srch){
+      const filter = ()=>{
+        const q = srch.value.trim().toLowerCase();
+        state.learnSearch = srch.value;
+        document.querySelectorAll("[data-learn-unit]").forEach(u=>{
+          let hits = 0;
+          u.querySelectorAll("[data-learn-stop]").forEach(li=>{ const hide = !!q && !li.dataset.learnStop.includes(q); li.hidden = hide; if(!hide) hits++; });
+          u.hidden = !!q && !hits;
+          if(q && hits) u.open = true;
+          const m = u.querySelector(".road-map"); if(m && !u.hidden) drawRoadMap(m);
+        });
+      };
+      srch.oninput = filter;
+      if(state.learnSearch) filter();
+    }
+    document.querySelectorAll("[data-learn-unit]").forEach(u=>{ u.addEventListener("toggle", ()=>{ (state.learnOpen ??= {})[u.dataset.learnUnit] = u.open; if(u.open){ const m = u.querySelector(".road-map"); if(m) drawRoadMap(m); } }); });
+    document.querySelectorAll("[data-unit-jump]").forEach(b=>{ b.onclick = e=>{ e.preventDefault(); e.stopPropagation(); startLearnQuiz("unit", { unitIdx:+b.dataset.unitJump }); }; });
+  }
   document.querySelectorAll("[data-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.learn); });
+  document.querySelectorAll("[data-learn-quiz]").forEach(b=>{ b.onclick = e=>{ e.stopPropagation(); startLearnQuiz("topic", { topic:b.dataset.learnQuiz }); }; });
   document.querySelectorAll("[data-level-learn]").forEach(b=>{ b.onclick = ()=>openLearnTopic(b.dataset.levelLearn, state.roadLevel); });
   on("levelBack", ()=>{ state.screen = "roadmap"; render(); window.scrollTo(0,0); });
   on("levelGo", ()=>startRoadSession(state.roadLevel));
+  if(state.screen==="learnQuiz"){
+    on("lqExitBtn", ()=>{ state.learnQuiz = null; state.current = null; state.screen = "learn"; render(); window.scrollTo(0,0); });
+    on("lqSolBtn", ()=>{ state.solutionShown = true; render(); document.querySelector(".solbox")?.scrollIntoView({ block:"nearest" }); });
+    document.querySelectorAll("[data-lq-r]").forEach(b=>{ b.onclick = ()=>{ recordRating(b.dataset.lqR, 0); advanceLearnQuiz(b.dataset.lqR); }; });
+    on("lqDoneBtn", ()=>{ state.learnQuiz = null; state.screen = "learn"; render(); window.scrollTo(0,0); });
+    on("lqRetryBtn", ()=>{ const lq = state.learnQuiz; startLearnQuiz(lq.kind, { topic:lq.topic, unitIdx:lq.unitIdx }); });
+    on("lqStudyTopicBtn", ()=>{ const topic = state.learnQuiz?.topic; state.learnQuiz = null; if(topic) openLearnTopic(topic); else { state.screen = "learn"; render(); } });
+    on("lqNextTopicBtn", ()=>{ const { nextItem } = learnUnits(state.learnQuiz?.sid); state.learnQuiz = null; if(nextItem) openLearnTopic(nextItem.topic); else { state.screen = "learn"; render(); } });
+    return;
+  }
   if(state.screen!=="learnTopic") return;
   const questions = ()=>l.level!==null ? startRoadSession(l.level) : jumpInto(currentSubject(), l.topic);
   on("learnBack", ()=>{ if(l.level!==null) return openRoadLevel(l.level); state.screen = "learn"; render(); window.scrollTo(0,0); });
@@ -3254,16 +3602,18 @@ function attachInboxHandlers(){
 // ======================= TAB BAR (links every main page) =======================
 const TAB_ICONS = {
   home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  learn:'<path d="M3 5.5c3-1.3 6-1 9 1 3-2 6-2.3 9-1V19c-3-1.3-6-1-9 1-3-2-6-2.3-9-1z"/><path d="M12 6.5V20"/>',
   decks:'<rect x="4" y="7" width="14" height="13" rx="2"/><path d="M8 4h11a1 1 0 0 1 1 1v12"/>',
   inbox:'<path d="M4 5h16v11H9l-5 4z"/>',
   friends:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/>',
   shop:'<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
 };
 const TAB_FOR_SCREEN = { home:"home", select:"home", stats:"home", browse:"home", manage:"home", admin:"home", adminUser:"home",
-  decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home", roadmap:"home", learn:"home", learnTopic:"home", roadLevel:"home" };
+  decks:"decks", inbox:"inbox", sharedItem:"inbox", friends:"friends", group:"friends", shop:"shop", account:"home", report:"inbox", shareDeck:"decks", paperSetup:"home", paperView:"home", lessonSetup:"home", roadmap:"home", learn:"learn", learnTopic:"learn", learnQuiz:"learn", roadLevel:"home" };
 function goTab(tab){
   state.editForm = null; state.backTo = "home";
   if(tab==="home"){ state.screen = "home"; document.title = SITE_NAME; }
+  else if(tab==="learn"){ state.learnQuiz = null; state.screen = "learn"; document.title = "Learn · " + subjectInfo().name; }
   else if(tab==="decks"){ state.viewDeckId = null; state.screen = "decks"; }
   else if(tab==="inbox"){ state.screen = "inbox"; loadInbox(); if(!social.loaded) loadSocial(); }
   else if(tab==="friends"){ state.screen = "friends"; social.error = ""; loadSocial(); }
@@ -3274,14 +3624,14 @@ function updateTabBar(){
   let bar = document.getElementById("tabBar");
   if(!bar){ bar = document.createElement("nav"); bar.id = "tabBar"; bar.className = "tab-bar"; bar.setAttribute("aria-label", "Main"); document.body.appendChild(bar); }
   const appShown = document.getElementById("app").style.display!=="none";
-  const show = appShown && state.screen!=="practice";
+  const show = appShown && state.screen!=="practice" && state.screen!=="learnQuiz";
   bar.style.display = show ? "" : "none";
   document.body.classList.toggle("has-tabbar", show);
   if(!show) return;
-  const active = TAB_FOR_SCREEN[state.screen] || "home";
+  const active = (state.screen==="learnTopic" && state.learn?.level!=null) ? "home" : (TAB_FOR_SCREEN[state.screen] || "home");
   const friendAlerts = user ? (social.invites.length + social.friends.filter(f=>f.status==="incoming").length) : 0;
   const badge = { inbox: inboxBadge(), friends: friendAlerts };
-  bar.innerHTML = [["home","Home"],["decks","Decks"],["inbox","Shared"],["friends","Friends"],["shop","Shop"]].map(([k,l])=>`
+  bar.innerHTML = [["home","Home"],["learn","Learn"],["decks","Decks"],["inbox","Shared"],["friends","Friends"],["shop","Shop"]].map(([k,l])=>`
     <button class="tab-btn${active===k?" on":""}" data-tab="${k}" ${active===k?'aria-current="page"':""}>
       <span class="tab-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TAB_ICONS[k]}</svg>${badge[k] ? `<span class="tab-badge">${badge[k]>9 ? "9+" : badge[k]}</span>` : ""}</span>
       <span class="tab-label">${l}</span>
@@ -3889,7 +4239,7 @@ function insertAtCursor(el, text){
   state.ans.drafts[el.dataset.ans] = el.value;
 }
 function attachAnswerHandlers(){
-  if(state.screen!=="practice" || !state.current || !usesTypedAnswer(state.current)) return;
+  if((state.screen!=="practice" && state.screen!=="learnQuiz") || !state.current || !usesTypedAnswer(state.current)) return;
   const btn = document.getElementById("checkAnsBtn"); if(btn) btn.onclick = checkTypedAnswer;
   document.querySelectorAll("[data-ans]").forEach(el=>{
     el.oninput = ()=>{ readDrafts(); el.classList.remove("bad"); };
@@ -3920,7 +4270,7 @@ function attachAnswerHandlers(){
     };
   });
   const nb = document.getElementById("nextQBtn");
-  if(nb) nb.onclick = ()=>{ nextQuestion(); render(); window.scrollTo(0,0); };
+  if(nb) nb.onclick = ()=>{ if(state.screen==="learnQuiz"){ advanceLearnQuiz(state.ans.result); return; } nextQuestion(); render(); window.scrollTo(0,0); };
 }
 
 // ======================= GENERATE A PAPER =======================
@@ -4884,7 +5234,7 @@ function supportLineHtml(){
 // ======================= LOADING SUBJECT FILES =======================
 function bankScreenBlocked(){
   const sid = currentSubject();
-  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap","learn","learnTopic","roadLevel"].includes(state.screen) && !bankLoaded(sid)){
+  if(["select","stats","browse","manage","paperSetup","paperView","lessonSetup","roadmap","learn","learnTopic","learnQuiz","roadLevel"].includes(state.screen) && !bankLoaded(sid)){
     if(!bankErrors[sid]) loadSubject(sid).then(render, render);
     return bankLoadingHtml(sid);
   }
@@ -5851,6 +6201,7 @@ function render(){
   else if(state.screen === "roadmap") html = renderRoadmap();
   else if(state.screen === "learn") html = renderLearn();
   else if(state.screen === "learnTopic") html = renderLearnTopic();
+  else if(state.screen === "learnQuiz") html = renderLearnQuiz();
   else if(state.screen === "roadLevel") html = renderRoadLevel();
   html += footerHtml();
   html += renderToast();
@@ -5858,8 +6209,8 @@ function render(){
   app.innerHTML = html;
   questionInk.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
-  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnTopic","roadLevel"].includes(state.screen));
-  document.body.classList.toggle("practising", state.screen==="practice");
+  document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnTopic","learnQuiz","roadLevel"].includes(state.screen));
+  document.body.classList.toggle("practising", state.screen==="practice" || state.screen==="learnQuiz");
   document.body.classList.toggle("has-sheet", !!app.querySelector(".work-side"));
   attachHandlers();
   attachTopicPicker();

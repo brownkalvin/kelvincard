@@ -11,7 +11,7 @@ import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
-VOICE, SPEED, GAP, ASK_GAP = "bf_emma", 0.94, 0.45, 0.7
+VOICE, SPEED, GAP, ASK_GAP, SCENE_GAP = "bf_emma", 0.88, 0.75, 0.95, 1.35
 NODE = r"""
 const fs = require("fs"), vm = require("vm"), html = fs.readFileSync("index.html", "utf8");
 const spoken = require("./tools/spoken.js");
@@ -19,7 +19,7 @@ const files = [...html.matchAll(/src="([\w-]+)\.js/g)].map(m=>m[1]).filter(f=>![
 const box = { LESSONS:[] }; vm.createContext(box);
 vm.runInContext(fs.readFileSync("kit.js", "utf8"), box);
 for(const f of files) vm.runInContext(fs.readFileSync(f+".js", "utf8"), box);
-console.log(JSON.stringify(box.LESSONS.map(l=>({ id:l.id, lines:l.scenes.flatMap(s=>s.steps.map(t=>({ say:t.say||spoken(t.sub), ask:!!t.ask }))) }))));
+console.log(JSON.stringify(box.LESSONS.map(l=>({ id:l.id, lines:l.scenes.flatMap(s=>s.steps.map((t, i)=>({ say:t.say||spoken(t.sub), ask:!!t.ask, first:i===0 }))) }))));
 """
 lessons = json.loads(subprocess.run(["node", "-e", NODE], capture_output=True, check=True, encoding="utf8").stdout)
 folder = os.environ.get("KOKORO_DIR", ".")
@@ -29,11 +29,14 @@ for lesson in lessons:
     if sys.argv[1:] and lesson["id"] not in sys.argv[1:]:
         continue
     parts, marks, at, rate = [], [], 0, 24000
-    for line in lesson["lines"]:
+    lines = lesson["lines"]
+    for idx, line in enumerate(lines):
         sound, rate = kokoro.create(line["say"], voice=VOICE, speed=SPEED, lang="en-gb")
         loud = np.flatnonzero(np.abs(sound) > 0.004)              # trim the silence at each end
         sound = sound[max(0, loud[0] - 900): loud[-1] + 2400]
-        gap = np.zeros(int(rate * (ASK_GAP if line["ask"] else GAP)), dtype=np.float32)
+        next_first = idx + 1 < len(lines) and lines[idx + 1].get("first", False)
+        gap_sec = ASK_GAP if line["ask"] else (SCENE_GAP if next_first else GAP)
+        gap = np.zeros(int(rate * gap_sec), dtype=np.float32)
         marks.append([round(at / rate, 2), round((at + len(sound)) / rate, 2)])
         parts += [sound, gap]; at += len(sound) + len(gap)
     whole = np.concatenate(parts); whole = whole / np.abs(whole).max() * 0.89

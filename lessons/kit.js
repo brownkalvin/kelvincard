@@ -13,15 +13,23 @@ function scene(head, ...rows){
   const spare = Math.min(size*.55, (384-top-need*size)/Math.max(1, all.length)), base = []; let at = top; all.forEach(([u, d])=>{ base.push(at+u*size); at += (u+d+.42)*size+Math.max(0, spare); }); let n = 0;
   return { title:h.title, steps:norm.map(([sub, maths, extra], i)=>{
     const e = typeof extra==="function" ? { draw:extra } : extra && (extra.options || extra.answer!==undefined || extra.sliders) ? { ask:extra } : extra || {}, y = base[n], k = n; if(maths) n++;
-    return { sub, say:e.say, ask:e.ask, do(s){ if(e.draw) e.draw(s); if(!maths) return;
+    const step = { sub, say:e.say, ask:e.ask };
+    if(e.draw || maths) step.do = s=>{ if(e.draw) e.draw(s); if(!maths) return;
       const m = maths.match(/^[#!~]/), t = m ? maths.slice(1) : maths, c = { "#":"a", "!":"c", "~":"b" }[m && m[0]], o = { size:m && m[0]==="~" ? size*.82 : size, bold:!!m && m[0]!=="~", c };
-      s.at(e.at ?? (i ? .3 : .15), ()=>{ const two = t.split(" | "); two.forEach((p, j)=>s.math("w"+k+(j||""), p, two.length>1 ? x+(j ? 1 : -1)*(h.fig ? 90 : 150) : x, y, { ...o, fit:two.length>1 ? fit/2-10 : fit })); }); } }; }) };
+      s.at(e.at ?? (i ? .3 : .15), ()=>{
+        for(let p = 0; p<k; p++){ const op = p===0 ? .88 : .62; if(s.items["w"+p]) s.to("w"+p, { o:op }, 320); if(s.items["w"+p+"1"]) s.to("w"+p+"1", { o:op }, 320); }
+        const two = t.split(" | "), ids = [];
+        two.forEach((p, j)=>{ const id = "w"+k+(j||""); ids.push(id); s.math(id, p, two.length>1 ? x+(j ? 1 : -1)*(h.fig ? 90 : 150) : x, y, { ...o, fit:two.length>1 ? fit/2-10 : fit }); });
+        if(s.focusLine) s.focusLine(ids.length>1 ? ids : ids[0], m && m[0]==="!" ? "c" : m && m[0]==="~" ? "b" : "a");
+        if(m && m[0]==="!") s.pulse(...ids);
+      }); };
+    return step; }) };
 }
 // Graph paper for a drawing: axes, and curves from a function. box is [left, top, width, height] on the stage.
 function graph(s, id, [l, t, w, h], [x0, x1], [y0, y1], o = {}){
   const X = x=>l+(x-x0)/(x1-x0)*w, Y = y=>t+(y1-y)/(y1-y0)*h, put = (k, d, c)=>s.path(id+k, d, c);
   put("x", `M${l} ${Y(0)}H${l+w}`, { width:2.2, stroke:"sub", ms:300 }); put("y", `M${X(0)} ${t}V${t+h}`, { width:2.2, stroke:"sub", ms:300 });
   const track = (f, a, b)=>{ let d = "", on = false; for(let i = 0; i<=120; i++){ const x = a+(b-a)*i/120, y = f(x); if(!Number.isFinite(y) || y<y0-.02*(y1-y0) || y>y1+.02*(y1-y0)){ on = false; continue; } d += `${on ? "L" : "M"}${X(x).toFixed(1)} ${Y(y).toFixed(1)}`; on = true; } return d; };
-  return { X, Y, curve(k, f, c = {}){ put(k, track(f, c.from??x0, c.to??x1), { stroke:"a", width:3.6, ms:1100, ...c }); }, area(k, f, a, b, c = {}){ s.add(id+k, "path", { d:`M${X(a)} ${Y(0)}${track(f, a, b).replace("M", "L")}L${X(b)} ${Y(0)}Z` }, { fill:"b", fade:.35, ...c }); },
+  return { X, Y, curve(k, f, c = {}){ put(k, track(f, c.from??x0, c.to??x1), { stroke:"a", width:3.6, ms:1350, ...c }); }, area(k, f, a, b, c = {}){ s.add(id+k, "path", { d:`M${X(a)} ${Y(0)}${track(f, a, b).replace("M", "L")}L${X(b)} ${Y(0)}Z` }, { fill:"b", fade:.35, ...c }); },
     dot(k, x, y, label, c = {}){ s.dot(id+k, X(x), Y(y), 6.5, { fill:c.c||"c" }); if(label) s.math(id+k+"t", label, X(x)+(c.dx??14), Y(y)+(c.dy??-12), { size:c.size||24, c:c.c||"c", align:c.align||"left" }); } };
 }
