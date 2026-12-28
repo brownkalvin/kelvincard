@@ -2596,7 +2596,8 @@ const LESSON_LIST = [
   { id:"al-algebra", title:"Quadratics and the discriminant", on:/^alevel-maths/, topics:["Algebra and functions"] },
   { id:"al-functions", title:"Functions, inverses and transformations", on:/^alevel-maths/, topics:["Functions and graphs", "Graphs and transformations"] },
   { id:"al-circles", title:"Coordinate geometry: circles", on:/^alevel-maths/, topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"] },
-  { id:"al-parametric", title:"Parametric equations", on:/^alevel-maths/, topics:["Parametric equations"] }
+  { id:"al-parametric", title:"Parametric equations", on:/^alevel-maths/, topics:["Parametric equations"] },
+  { id:"al-sequences", title:"Sequences, series and the binomial expansion", on:/^alevel-maths/, topics:["Sequences and series"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
