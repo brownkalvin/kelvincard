@@ -2676,7 +2676,8 @@ const LESSON_LIST = [
   { id:"gh-circle-equation", title:"Equation of a circle and tangents", on:/^gcse-maths-higher/, topics:["Equation of a circle and tangents"] },
   { id:"gh-circle-theorems", title:"Circle theorems", on:/^gcse-maths-/, topics:["Circle theorems"] },
   { id:"gh-sine-cosine", title:"Sine and cosine rules", on:/^gcse-maths-/, topics:["Sine and cosine rules"] },
-  { id:"gh-solids", title:"Sectors, cones, spheres and frustums", on:/^gcse-maths-/, topics:["Area, volume and surface area", "Arcs and sectors", "Surface area and volume"] }
+  { id:"gh-solids", title:"Sectors, cones, spheres and frustums", on:/^gcse-maths-/, topics:["Area, volume and surface area", "Arcs and sectors", "Surface area and volume"] },
+  { id:"al-sampling", title:"Sampling", on:/^alevel-maths/, topics:["Statistical sampling", "Sampling", "Sampling and data", "Data presentation and interpretation"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
