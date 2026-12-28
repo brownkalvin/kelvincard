@@ -2653,7 +2653,8 @@ const LESSON_LIST = [
   { id:"gf-two-way", title:"Two-way tables", on:/^gcse-maths-foundation/, topics:["Two-way tables"] },
   { id:"gf-charts-more", title:"Pictograms, bar charts and time series", on:/^gcse-maths-/, topics:["Charts and diagrams"] },
   { id:"gf-combined-ratios", title:"Joining two ratios", on:/^gcse-maths-/, topics:["Ratio", "Ratio and proportion"] },
-  { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] }
+  { id:"gf-exact-trig", title:"Exact trig values", on:/^gcse-maths-/, topics:["Trigonometry", "Right-angled trigonometry"] },
+  { id:"gh-surds", title:"Surds", on:/^gcse-maths-/, topics:["Surds"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
