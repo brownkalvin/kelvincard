@@ -2588,6 +2588,7 @@ async function openLinkedTopic(){
 // Every topic can be learned from here: an animated lesson where there is one, and worked examples made from the topic's own questions.
 // To add an animated lesson, make its file in lessons/ (see lessons/index.html) and list it here with the topics it teaches.
 const LESSON_LIST = [
+  { id:"equations", title:"Solving linear equations", on:/^gcse-maths-/, topics:["Linear equations and inequalities"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
