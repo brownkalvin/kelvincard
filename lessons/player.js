@@ -59,9 +59,11 @@ class Stage {
     if(o.fill!==undefined) el.style.fill = paint(o.fill);
     if(o.fade) el.style.fillOpacity = o.fade;
     if(o.stroke){ el.style.stroke = paint(o.stroke); el.style.strokeWidth = o.width||3; el.style.strokeLinejoin = "round"; el.style.strokeLinecap = o.dash ? "butt" : "round"; if(o.dash) el.style.strokeDasharray = o.dash; }
-    (o.in ? this.items[o.in].el : this.svg).appendChild(el); this.put(it);
-    if(o.enter==="draw"){ el.setAttribute("pathLength", 1); it.drawn = true; it.p.draw = 0; this.put(it); this.to(id, { draw:1 }, o.ms||700); }
-    else if(o.enter!==false){ const y = it.p.y; it.p.o = 0; if(o.enter==="rise") it.p.y = y+14; this.put(it); this.to(id, { o:p.o??1, y }, o.ms||380); }
+    const parent = o.in ? this.items[o.in].el : this.svg;
+    if(o.back && parent.firstChild) parent.insertBefore(el, parent.firstChild); else parent.appendChild(el);
+    this.put(it);
+    if(o.enter==="draw"){ el.setAttribute("pathLength", 1); it.drawn = true; it.p.draw = 0; this.put(it); this.to(id, { draw:1 }, o.ms||950); }
+    else if(o.enter!==false){ const y = it.p.y; it.p.o = 0; if(o.enter==="rise") it.p.y = y+14; this.put(it); this.to(id, { o:p.o??1, y }, o.ms||520); }
     return it;
   }
   group(id, o = {}){ return this.add(id, "g", { x:o.x||0, y:o.y||0 }, { ...o, enter:o.enter||false }); }
@@ -97,8 +99,107 @@ class Stage {
     const it = this.add(id, "g", {}, { stroke:"ink", fill:null, width:2.5, ...o, enter:draw ? false : enter });
     it.arrow = [`M${x1} ${y1}L${x2} ${y2}`, `M${h(.5)}L${x2} ${y2}L${h(-.5)}`].map(d=>{ const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); it.el.appendChild(p); return p; });
     it.arrow[1].style.strokeDasharray = "none";
-    if(draw){ it.arrow[0].setAttribute("pathLength", 1); it.p.draw = 0; it.drawn = true; this.put(it); this.to(id, { draw:1 }, o.ms||700); }
+    if(draw){ it.arrow[0].setAttribute("pathLength", 1); it.p.draw = 0; it.drawn = true; this.put(it); this.to(id, { draw:1 }, o.ms||950); }
     return it;
+  }
+  _boxOf(target){
+    if(Array.isArray(target)) return { x:target[0], y:target[1], w:target[2], h:target[3] };
+    const ids = Array.isArray(target) ? target : [target];
+    let x1 = Infinity, y1 = Infinity, x2 = -Infinity, y2 = -Infinity;
+    for(const id of ids){
+      const it = this.items[id]; if(!it) continue;
+      let bb; try{ bb = it.el.getBBox(); }catch(e){ continue; }
+      if(!bb || (bb.width<=0 && bb.height<=0)) continue;
+      const gx = this.tweens.get(id+"/x")?.to ?? it.p.x, gy = this.tweens.get(id+"/y")?.to ?? it.p.y;
+      x1 = Math.min(x1, gx+bb.x); y1 = Math.min(y1, gy+bb.y); x2 = Math.max(x2, gx+bb.x+bb.width); y2 = Math.max(y2, gy+bb.y+bb.height);
+    }
+    return Number.isFinite(x1) ? { x:x1, y:y1, w:x2-x1, h:y2-y1 } : null;
+  }
+  focusLine(mathId, c = "a"){
+    const ids = Array.isArray(mathId) ? mathId : [mathId];
+    let x1 = Infinity, y1 = Infinity, x2 = -Infinity, y2 = -Infinity;
+    for(const id of ids){
+      const b = this._boxOf(id); if(!b) continue;
+      x1 = Math.min(x1, b.x); y1 = Math.min(y1, b.y); x2 = Math.max(x2, b.x+b.w); y2 = Math.max(y2, b.y+b.h);
+    }
+    if(!Number.isFinite(x1)) return;
+    const px = 14, py = 7, x = Math.max(16, x1-px), y = Math.max(4, y1-py), w = Math.min(634-x, x2-x1+px*2), h = Math.min(396-y, y2-y1+py*2);
+    const ptrX = Math.max(10, x-6), ptrY = y+h/2;
+    if(!this.items._hl){
+      const hl = this.add("_hl", "rect", { x, y, w, h, rx:10 }, { fill:c, fade:.09, stroke:c, width:1.5, enter:"fade", ms:320, back:true });
+      hl.el.style.strokeOpacity = ".24";
+      this.add("_ptr", "path", { x:ptrX, y:ptrY, d:"M-8 -5.5L2 0L-8 5.5Z" }, { fill:c, enter:"fade", ms:320 });
+    } else {
+      const hl = this.items._hl.el, ptr = this.items._ptr.el;
+      hl.style.transition = ptr.style.transition = this.instant ? "none" : "fill .3s,stroke .3s";
+      hl.style.fill = hl.style.stroke = ptr.style.fill = paint(c);
+      this.to("_hl", { x, y, w, h, o:1 }, 360);
+      this.to("_ptr", { x:ptrX, y:ptrY, o:1 }, 360);
+    }
+  }
+  _curveArrow(id, x1, y1, x2, y2, bend, o = {}){
+    const dx = x2-x1, dy = y2-y1, dist = Math.hypot(dx, dy) || 1, nx = -dy/dist, ny = dx/dist;
+    const cx = (x1+x2)/2 + nx*bend, cy = (y1+y2)/2 + ny*bend;
+    const a = Math.atan2(y2-cy, x2-cx), h = t=>`${(x2-11*Math.cos(a+t)).toFixed(1)} ${(y2-11*Math.sin(a+t)).toFixed(1)}`;
+    const shaft = bend ? `M${x1} ${y1}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2} ${y2}` : `M${x1} ${y1}L${x2} ${y2}`;
+    const enter = o.enter ?? (o.dash ? "fade" : "draw"), draw = enter==="draw";
+    const it = this.add(id, "g", {}, { stroke:o.c||"b", fill:null, width:o.width||2.8, dash:o.dash, in:o.in, enter:draw ? false : enter, ms:o.ms });
+    it.arrow = [shaft, `M${h(.5)}L${x2} ${y2}L${h(-.5)}`].map(d=>{ const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); it.el.appendChild(p); return p; });
+    it.arrow[1].style.strokeDasharray = "none";
+    if(draw){ it.arrow[0].setAttribute("pathLength", 1); it.p.draw = 0; it.drawn = true; this.put(it); this.to(id, { draw:1 }, o.ms||950); }
+    return it;
+  }
+  spot(id, target, o = {}){
+    const b = this._boxOf(target); if(!b) return null;
+    const pad = Array.isArray(target) ? (o.pad ?? 0) : (o.pad ?? 8), c = o.c || "b";
+    const w = b.w + pad*2, h = b.h + pad*2, cx = b.x - pad + w/2, cy = b.y - pad + h/2;
+    const it = this.add(id, "rect", { x:cx, y:cy, w, h, rx:o.rx ?? 10, mid:true }, { fill:c, fade:o.fade ?? .16, stroke:o.stroke ?? c, width:o.width ?? 2, enter:o.enter ?? "fade", ms:o.ms, in:o.in, back:true });
+    it.el.style.strokeOpacity = String(o.strokeOpacity ?? .5);
+    if(o.pulse!==false && !this.instant && !calm.matches) this.tweens.set(id+"/s", { it, k:"s", to:1, ms:650*this._scale(), start:performance.now()+220*this._scale(), from:1, bump:.06 });
+    return it;
+  }
+  point(id, x, y, fx, fy, label, o = {}){
+    const c = o.c || "b", bend = o.bend || 0, sz = o.size || 19;
+    const dx = x-fx, dy = y-fy, dist = Math.hypot(dx, dy) || 1, r = o.r || 4.5;
+    const tx = x - (dx/dist)*(r+3), ty = y - (dy/dist)*(r+3);
+    const g = this.group(id, { in:o.in, enter:false });
+    this._curveArrow(id+"_a", fx, fy, tx, ty, bend, { c, width:o.width||2.8, dash:o.dash, enter:o.enter, ms:o.ms, in:id });
+    this.dot(id+"_d", x, y, r, { fill:c, enter:o.enter===false ? false : "fade", ms:380, in:id });
+    if(label){
+      const horiz = Math.abs(fx-x) >= Math.abs(fy-y);
+      const align = o.align || (horiz ? (fx<x ? "right" : "left") : "middle");
+      const lx = fx + (o.dx ?? (horiz ? (fx<x ? -8 : 8) : 0)), ly = fy + (o.dy ?? (horiz ? sz*.32 : (fy<y ? -10 : sz+4)));
+      this.text(id+"_t", label, lx, ly, { size:sz, c, bold:o.bold ?? true, align, enter:o.enter===false ? false : "fade", in:id });
+    }
+    return g;
+  }
+  arc(id, x1, y1, x2, y2, bend = -36, label = "", o = {}){
+    const c = o.c || "b", sz = o.size || 19;
+    const dx = x2-x1, dy = y2-y1, dist = Math.hypot(dx, dy) || 1, nx = -dy/dist, ny = dx/dist;
+    const g = this.group(id, { in:o.in, enter:false });
+    this._curveArrow(id+"_a", x1, y1, x2, y2, bend, { c, width:o.width||2.8, dash:o.dash, enter:o.enter, ms:o.ms, in:id });
+    if(label){
+      const bx = (x1+x2)/2 + .5*nx*bend, by = (y1+y2)/2 + .5*ny*bend, sgn = bend<0 ? -1 : 1;
+      const lx = bx + sgn*nx*16 + (o.dx||0), ly = by + sgn*ny*16 + (sgn*ny>0 ? sz*.55 : 4) + (o.dy||0);
+      this.text(id+"_t", label, lx, ly, { size:sz, c, bold:o.bold ?? true, align:o.align || "middle", enter:o.enter===false ? false : "fade", in:id });
+    }
+    return g;
+  }
+  ring(id, x, y, r = 18, o = {}){
+    const d = `M${r} 0A${r} ${r} 0 1 0 ${-r} 0A${r} ${r} 0 1 0 ${r} 0`;
+    const it = this.add(id, "path", { x, y, d }, { stroke:o.stroke||o.c||"b", fill:null, width:o.width||3.2, dash:o.dash, enter:o.enter ?? (o.dash ? "fade" : "draw"), ms:o.ms||780, in:o.in });
+    if(o.pulse!==false && !this.instant && !calm.matches) this.tweens.set(id+"/s", { it, k:"s", to:1, ms:650*this._scale(), start:performance.now()+(o.enter===false ? 0 : 420*this._scale()), from:1, bump:.14 });
+    return it;
+  }
+  callout(id, x, y, text, o = {}){
+    const c = o.c || "b", sz = o.size || 19, px = o.px ?? 12, py = o.py ?? 6;
+    const css = `font-family:var(--font);font-size:${sz}px;font-weight:700;white-space:pre;`;
+    const w = textWidth(String(text), css) + px*2, h = sz + py*2;
+    const g = this.group(id, { x, y, in:o.in, enter:o.enter===undefined ? "rise" : o.enter, ms:o.ms });
+    const r = this.add(id+"_r", "rect", { x:0, y:0, w, h, rx:o.rx ?? h/2, mid:true }, { fill:c, fade:o.fade ?? .14, stroke:c, width:o.width ?? 2, enter:false, in:id });
+    r.el.style.strokeOpacity = String(o.strokeOpacity ?? .6);
+    this.text(id+"_t", text, 0, sz*.35, { size:sz, c, bold:true, enter:false, in:id });
+    return g;
   }
   put({ el, tag, p, drawn, arrow }){
     const set = (k, v)=>el.setAttribute(k, v);
@@ -110,17 +211,19 @@ class Stage {
     if(tag==="path"){ set("d", p.d); if(drawn) el.style.strokeDasharray = p.draw>=1 ? "none" : `${Math.max(.0001, p.draw)} 2`; }
   }
   // ---- changes
-  to(id, props, ms = 600, wait = 0){
+  _scale(){ return 1/Math.max(.75, Math.min(1.5, (typeof P!=="undefined" && P?.rate) || 1)); }
+  to(id, props, ms = 780, wait = 0){
     const it = this.items[id]; if(!it) throw new Error("Nothing on the stage called "+id);
     if(this.instant || calm.matches){ Object.assign(it.p, props); for(const k in props) this.tweens.delete(id+"/"+k); this.put(it); return; }
-    for(const k in props) this.tweens.set(id+"/"+k, { it, k, to:props[k], ms, start:performance.now()+wait, from:null });
+    const sc = this._scale();
+    for(const k in props) this.tweens.set(id+"/"+k, { it, k, to:props[k], ms:ms*sc, start:performance.now()+wait*sc, from:null });
     wake();
   }
   hide(...ids){ ids.forEach(id=>this.to(id, { o:0 }, 300)); }
   show(...ids){ ids.forEach(id=>this.to(id, { o:1 }, 300)); }
   dim(...ids){ ids.forEach(id=>this.to(id, { o:.35 }, 300)); }
   colour(id, c){ const { el:e, arrow } = this.items[id]; e.style.transition = this.instant ? "none" : "fill .3s,stroke .3s"; if(arrow || e.tagName==="path") e.style.stroke = paint(c); else e.style.fill = paint(c); }
-  pulse(...ids){ if(this.instant || calm.matches) return; ids.forEach(id=>this.tweens.set(id+"/s", { it:this.items[id], k:"s", to:1, ms:600, start:performance.now(), from:1, bump:.2 })); wake(); }
+  pulse(...ids){ if(this.instant || calm.matches) return; const sc = this._scale(); ids.forEach(id=>this.tweens.set(id+"/s", { it:this.items[id], k:"s", to:1, ms:650*sc, start:performance.now(), from:1, bump:.18 })); wake(); }
   at(part, fn){ this.later.push({ part, fn }); this.later.sort((a, b)=>a.part-b.part); }
   flush(){ while(this.later.length) this.later.shift().fn(); }          // run fn part-way (0 to 1) through the spoken line
   frame(now){
@@ -142,7 +245,20 @@ class Stage {
 
 let P = null, raf = 0;                          // the lesson being played
 function wake(){ if(!raf) raf = requestAnimationFrame(loop); }
-function loop(now){ raf = 0; if(!P) return; P.stage.frame(now); tick(); if(P.playing || P.stage.tweens.size) wake(); }
+function loop(now){ raf = 0; if(!P) return; P.stage.frame(now); tick(now); if(P.playing || P.stage.tweens.size) wake(); }
+const playRate = ()=>(P.lesson.paced ? 1 : .92)*P.rate;
+function clearHold(){
+  if(!P) return;
+  P.holdUntil = 0; P.holdStart = 0; P.holdKind = null; P.waitingStep = false;
+  const hb = $("#holdBar"); if(hb){ hb.classList.remove("on"); hb.firstElementChild.style.transform = "scaleX(0)"; }
+  const sn = $("#stepNext"); if(sn) sn.hidden = true;
+}
+function startHold(now, ms, kind){
+  P.holdStart = now; P.holdUntil = now + ms; P.holdKind = kind;
+  if(!P.silent && !P.audio.paused) P.audio.pause();
+  const hb = $("#holdBar"); if(hb){ hb.classList.add("on"); hb.firstElementChild.style.transform = "scaleX(0)"; }
+  wake();
+}
 
 function flatten(lesson){
   const cues = CUES[lesson.id] || [], out = [];
@@ -162,36 +278,57 @@ function run(i, instant){
 }
 // Puts the picture, subtitle and sound at one step, as if everything before it had already been watched.
 function goStep(i, play = P.playing, t){
-  i = Math.max(0, Math.min(P.steps.length-1, i)); closeAsk();
+  i = Math.max(0, Math.min(P.steps.length-1, i)); clearHold(); closeAsk();
   const st = P.steps[i]; let j = i; while(!P.steps[j].first) j--;
   for(; j<i; j++) run(j, true);
   P.i = i; P.time = t ?? st.from; P.audio.currentTime = P.time; run(i, false); paintNow(); play ? start() : pause();
 }
-function seekTo(t){ let i = P.steps.findIndex(s=>t<s.end); if(i<0) i = P.steps.length-1; goStep(i, P.playing, Math.max(t, P.steps[i].from)); if(!P.playing){ P.stage.flush(); P.stage.finish(); } }
+function seekTo(t){ clearHold(); let i = P.steps.findIndex(s=>t<s.end); if(i<0) i = P.steps.length-1; goStep(i, P.playing, Math.max(t, P.steps[i].from)); if(!P.playing){ P.stage.flush(); P.stage.finish(); } }
 function nowAt(){                               // if the sound can't load, a clock keeps the subtitles and pictures going
-  if(P.silent){ const n = performance.now(); if(P.playing) P.time += (n-P.tickAt)/1000*P.rate; P.tickAt = n; return P.time; }
+  if(P.silent){ const n = performance.now(); if(P.playing) P.time += (n-P.tickAt)/1000*playRate(); P.tickAt = n; return P.time; }
   return P.time = P.audio.currentTime;
 }
-function tick(){
+function tick(now = performance.now()){
   if(!P || !P.playing) return;
-  const t = nowAt(), st = P.steps[P.i], len = st.to-st.from;
+  const st = P.steps[P.i], len = Math.max(.01, st.to-st.from);
+  if(P.holdUntil){
+    const frac = Math.min(1, Math.max(0, (now-P.holdStart)/Math.max(1, P.holdUntil-P.holdStart)));
+    const hb = $("#holdBar"); if(hb){ hb.classList.add("on"); hb.firstElementChild.style.transform = `scaleX(${frac})`; }
+    if(now<P.holdUntil){ paintNow(); return; }
+    const kind = P.holdKind; clearHold();
+    if(kind==="ask"){ pause(); openAsk(st.ask, P.i); return; }
+    if(kind==="end"){ pause(); finished(); return; }
+    P.i++; const next = P.steps[P.i]; P.time = next.from;
+    if(!P.silent){ P.audio.currentTime = next.from; P.audio.playbackRate = playRate(); const p = P.audio.play(); if(p) p.catch(()=>{}); }
+    else P.tickAt = now;
+    run(P.i, false); paintNow(); return;
+  }
+  const t = nowAt();
   while(P.stage.later.length && t>=st.from+P.stage.later[0].part*len) P.stage.later.shift().fn();
-  if(t>=st.end-.06 || P.audio.ended){
+  if(t>=st.to || P.audio.ended){
     P.stage.flush();
-    if(st.ask && !P.answered.has(P.i)){ pause(); openAsk(st.ask, P.i); return; }
-    if(P.i===P.steps.length-1){ pause(); finished(); return; }
-    P.i++; run(P.i, false);
+    const nextStep = P.steps[P.i+1], audioGap = nextStep ? Math.max(0, nextStep.from-st.to) : 0;
+    if(st.ask && !P.answered.has(P.i)){ startHold(now, (.25/P.rate)*1000, "ask"); return; }
+    if(P.i===P.steps.length-1){ startHold(now, (.40/P.rate)*1000, "end"); return; }
+    if(P.stepPause){ pause(); P.waitingStep = true; const sn = $("#stepNext"); if(sn) sn.hidden = false; return; }
+    const target = nextStep.first ? 2.10 : (st.do ? 1.35 : 1.00);
+    const extraHold = Math.max(0, target-audioGap)/P.rate;
+    if(t>=st.end-.06 || P.audio.ended){
+      if(extraHold>.04){ startHold(now, extraHold*1000, "next"); return; }
+      P.i++; run(P.i, false);
+    }
   }
   paintNow();
 }
 function start(){
+  clearHold();
   P.playing = true; P.tickAt = performance.now(); $(".big-play").hidden = true; $("#finish").hidden = true;
-  if(!P.silent){ P.audio.playbackRate = P.rate; const p = P.audio.play(); if(p) p.catch(e=>{ if(!P || e.name==="AbortError") return; if(e.name==="NotAllowedError") pause(); else goSilent(); }); }
+  if(!P.silent){ P.audio.playbackRate = playRate(); const p = P.audio.play(); if(p) p.catch(e=>{ if(!P || e.name==="AbortError") return; if(e.name==="NotAllowedError") pause(); else goSilent(); }); }
   paintNow(); wake();
 }
 function goSilent(){ if(P.silent) return; P.silent = true; P.tickAt = performance.now(); $("#note").textContent = "The voiceover couldn't load, so this is playing with subtitles only."; if(P.playing) wake(); }
-function pause(){ P.playing = false; P.audio.pause(); paintNow(); }
-function toggle(){ if(P.playing) return pause(); if(!$("#ask").hidden){ skipAsk(); return; } if(P.over){ P.over = false; P.answered.clear(); P.first = {}; return goStep(0, true); } start(); }
+function pause(){ clearHold(); P.playing = false; P.audio.pause(); paintNow(); }
+function toggle(){ if(P.playing) return pause(); if(P.waitingStep) return goStep(P.i+1, true); if(!$("#ask").hidden){ skipAsk(); return; } if(P.over){ P.over = false; P.answered.clear(); P.first = {}; return goStep(0, true); } start(); }
 
 const $ = s=>document.querySelector(s);
 const ICON = { full:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v2.5H6.5V10H4zM14 4h6v6h-2.5V6.5H14zM4 14h2.5v3.5H10V20H4zM17.5 14H20v6h-6v-2.5h3.5z"/></svg>', play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>', pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z"/></svg>', back:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h3v14H5zM20 5v14L9.5 12z"/></svg>', next:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h3v14h-3zM4 5l10.5 7L4 19z"/></svg>' };
@@ -225,6 +362,7 @@ function readNumber(text){
   return /^-?\s*(\d+\.?\d*|\.\d+)$/.test(t) ? Number(t.replace(/\s/g, "")) : NaN;
 }
 function openAsk(q, i){
+  clearHold();
   const box = $("#ask"); P.asking = i; box.hidden = false;
   const body = q.options ? `<div class="opts">${q.options.map((o, k)=>`<button class="opt" data-k="${k}">${esc(o[0])}</button>`).join("")}</div>`
     : q.sliders ? q.sliders.map((s, k)=>`<label class="slide"><span>${esc(s.label)}</span><input type="range" data-k="${k}" min="${s.min}" max="${s.max}" step="${s.step||1}" value="${s.value}"><output></output></label>`).join("")
@@ -270,34 +408,36 @@ function listPage(){
 }
 function lessonPage(l){
   document.title = `${l.title} · kelvincard`;
-  const steps = flatten(l), length = steps[steps.length-1].end, set = { rate:1, subs:true, ...load(SET_KEY, {}) };
+  const steps = flatten(l), length = steps[steps.length-1].end, set = { rate:1, subs:true, stepPause:false, ...load(SET_KEY, {}) };
   $("#app").innerHTML = `<nav class="crumbs"><a href="${esc(backLink()[1])}">${esc(backLink()[0])}</a>${questionLinks(l).length===1 ? `<a href="${esc(questionLinks(l)[0][1])}">Skip to questions ›</a>` : `<a href="${HOME}">kelvincard</a>`}</nav><h1>${esc(l.title)}</h1>
     <div class="lesson"><div>
-      <section class="card screen" aria-label="Lesson player"><div class="stage"><svg id="svg" viewBox="0 0 640 400" role="img" aria-label="Animated drawing. The transcript describes each step."></svg><div class="big-play">${l.prior ? `<button class="btn" id="quizBtn">Quick check first (${l.prior.length} questions)</button>` : ""}<button class="btn${l.prior ? " quiet" : ""}" id="startBtn">Start lesson</button></div></div>
+      <section class="card screen" aria-label="Lesson player"><div class="stage"><svg id="svg" viewBox="0 0 640 400" role="img" aria-label="Animated drawing. The transcript describes each step."></svg><div class="hold-bar" id="holdBar" aria-hidden="true"><span></span></div><div class="step-next" id="stepNext" hidden><button class="btn" id="stepNextBtn">Next step ›</button></div><div class="big-play">${l.prior ? `<button class="btn" id="quizBtn">Quick check first (${l.prior.length} questions)</button>` : ""}<button class="btn${l.prior ? " quiet" : ""}" id="startBtn">Start lesson</button></div></div>
         <p class="caption" id="cap"></p>
         <div class="ask" id="ask" hidden></div>
         <div class="seek"><input type="range" id="seek" min="0" max="${length}" step="0.1" value="0" aria-label="Position in lesson"><span class="time" id="time"></span></div>
         <div class="controls"><button class="ctl" id="back" aria-label="Previous line">${ICON.back}</button><button class="ctl main" id="play" aria-label="Play">${ICON.play}</button><button class="ctl" id="next" aria-label="Next line">${ICON.next}</button><span class="gap"></span>
-          <button class="ctl" id="rate" aria-label="Speed"></button><button class="ctl" id="subs" aria-pressed="true" aria-label="Subtitles" title="Subtitles">CC</button><button class="ctl" id="full" aria-label="Full screen" title="Full screen">${ICON.full}</button></div></section>
+          <button class="ctl" id="stepPause" aria-pressed="false" title="Pause after each step"></button><button class="ctl" id="rate" aria-label="Speed"></button><button class="ctl" id="subs" aria-pressed="true" aria-label="Subtitles" title="Subtitles">CC</button><button class="ctl" id="full" aria-label="Full screen" title="Full screen">${ICON.full}</button></div></section>
       <p class="lead" id="note" role="status" style="margin:8px 4px;font-size:.9rem;"></p>
       <section class="card finish" id="finish" hidden></section></div>
       <div class="side"><section class="card"><h2>In this lesson</h2><ol class="chaps">${l.scenes.map((s, i)=>`<li><button data-i="${steps.findIndex(x=>x.scene===i)}">${esc(s.title)}<span>${clockText(steps.find(x=>x.scene===i).from)}</span></button></li>`).join("")}</ol></section>
         <details class="card" ${innerWidth>860 ? "open" : ""}><summary>Transcript</summary><div class="script">${steps.map((s, i)=>`<button data-i="${i}">${esc(s.sub)}</button>`).join("")}</div></details></div></div>`;
   const audio = new Audio(); audio.preload = "auto"; audio.preservesPitch = true;
-  P = { lesson:l, steps, length, audio, stage:new Stage($("#svg")), i:0, time:0, rate:set.rate, playing:false, answered:new Set(), first:{} };
-  audio.addEventListener("error", goSilent); audio.addEventListener("timeupdate", tick); audio.addEventListener("ended", tick);
+  P = { lesson:l, steps, length, audio, stage:new Stage($("#svg")), i:0, time:0, rate:set.rate, stepPause:!!set.stepPause, holdUntil:0, holdStart:0, holdKind:null, waitingStep:false, playing:false, answered:new Set(), first:{} };
+  audio.addEventListener("error", goSilent); audio.addEventListener("timeupdate", ()=>tick()); audio.addEventListener("ended", ()=>tick());
   audio.src = `audio/${l.id}.mp3?v=${l.sound||1}`;
   goStep(0, false); P.stage.flush(); P.stage.finish();
   const keep = c=>save(SET_KEY, Object.assign(set, c)), rateText = ()=>{ $("#rate").textContent = P.rate+"×"; $("#rate").setAttribute("aria-label", `Speed ${P.rate} times. Press to change`); }, subs = ()=>{ $("#cap").hidden = !set.subs; $("#subs").setAttribute("aria-pressed", set.subs); };
-  rateText(); subs();
-  $("#startBtn").onclick = ()=>goStep(P.i, true); if(l.prior) $("#quizBtn").onclick = ()=>quiz(0); $("#play").onclick = toggle; $("#next").onclick = ()=>goStep(P.i+1);
+  const stepText = ()=>{ const b = $("#stepPause"); b.textContent = P.stepPause ? "Step" : "Auto"; b.setAttribute("aria-pressed", String(P.stepPause)); b.setAttribute("aria-label", P.stepPause ? "Step-by-step pause is on. Press for automatic play" : "Automatic play. Press to pause after each step"); };
+  rateText(); subs(); stepText();
+  $("#startBtn").onclick = ()=>goStep(P.i, true); if(l.prior) $("#quizBtn").onclick = ()=>quiz(0); $("#play").onclick = toggle; $("#next").onclick = ()=>goStep(P.i+1, P.playing || P.waitingStep); $("#stepNextBtn").onclick = ()=>goStep(P.i+1, true);
   $("#back").onclick = ()=>goStep(P.time-P.steps[P.i].from>1.5 ? P.i : P.i-1);
-  $("#rate").onclick = ()=>{ const r = [1, 1.25, 1.5, .75]; P.rate = r[(r.indexOf(P.rate)+1)%r.length]; P.audio.playbackRate = P.rate; keep({ rate:P.rate }); rateText(); };
+  $("#stepPause").onclick = ()=>{ P.stepPause = !P.stepPause; keep({ stepPause:P.stepPause }); stepText(); if(!P.stepPause && P.waitingStep) goStep(P.i+1, true); };
+  $("#rate").onclick = ()=>{ const r = [.75, .85, 1, 1.25, 1.5]; P.rate = r[(r.indexOf(P.rate)+1)%r.length]; P.audio.playbackRate = playRate(); keep({ rate:P.rate }); rateText(); };
   $("#subs").onclick = ()=>{ keep({ subs:!set.subs }); subs(); };
   if(!document.fullscreenEnabled) $("#full").remove(); else $("#full").onclick = ()=>document.fullscreenElement ? document.exitFullscreen() : $(".screen").requestFullscreen();
   const sk = $("#seek"); sk.onpointerdown = ()=>{ P.dragging = true; }; sk.onchange = sk.onpointerup = ()=>{ P.dragging = false; }; sk.oninput = ()=>{ P.over = false; $("#finish").hidden = true; seekTo(+sk.value); $(".big-play").hidden = true; };
   document.querySelectorAll(".chaps button,.script button").forEach(b=>{ b.onclick = ()=>{ P.over = false; goStep(+b.dataset.i, true); }; });
   document.addEventListener("keydown", e=>{ if(e.key===" " && P.asking!=null || e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input,button,summary,a") && (e.key===" " || e.target.matches("input"))) return;
-    const f = { " ":toggle, k:toggle, ArrowRight:()=>goStep(P.i+1), ArrowLeft:()=>$("#back").click(), c:()=>$("#subs").click() }[e.key]; if(f){ e.preventDefault(); f(); } });
+    const f = { " ":toggle, k:toggle, ArrowRight:()=>goStep(P.i+1, P.playing || P.waitingStep), ArrowLeft:()=>$("#back").click(), c:()=>$("#subs").click() }[e.key]; if(f){ e.preventDefault(); f(); } });
 }
 async function startLessons(){ try{ await Promise.race([Promise.all(["500", "700", "italic 500", "italic 700"].map(f=>document.fonts.load(f+" 30px Lexend"))), new Promise(r=>setTimeout(r, 2500))]); }catch(e){} const l = LESSONS.find(x=>x.id===new URLSearchParams(location.search).get("lesson")); l ? lessonPage(l) : listPage(); }

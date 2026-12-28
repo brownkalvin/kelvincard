@@ -13,7 +13,7 @@ Don't use an image or video model for these. They garble equations, can't stay i
 5. **Has a "What examiners see" scene** (GCSE lessons). Show one or two real mistakes from the examiners' reports, and how to get those marks.
 6. **Ends with "Now you try"**, with two questions. The second is harder.
 
-Aim for 18 to 24 steps, which is about two minutes.
+Aim for 20 to 40 steps, giving each idea room to breathe.
 
 ## The words
 
@@ -84,6 +84,13 @@ s.math("id", "@f{1}{2}", x, y, { size:26, c:"a" })
 s.at(.5, ()=>{ ... })                 // do this half-way through the sentence
 s.to("id", { x:20, y:0, w:100, o:1 }, 600)   // move or change it over 600 ms. x and y are a shift for lines, paths and shapes, and the position for rect, dot, text and math
 s.hide("id"); s.show("id"); s.dim("id"); s.colour("id", "c"); s.pulse("id")
+
+// Eye-tracking pointers (grouped so s.hide("id") hides the whole pointer):
+s.spot("id", "w1", { c:"b", fade:.16, pad:8, pulse:true })        // highlight box around an existing element id or [x, y, w, h]
+s.point("id", x, y, fx, fy, "label", { c:"b", width:2.8, size:19 }) // pointer arrow from (fx, fy) to target dot at (x, y)
+s.arc("id", x1, y1, x2, y2, -36, "× 2", { c:"b", width:2.8, size:19 }) // curved transfer arrow bowed by bend px
+s.ring("id", x, y, 18, { stroke:"b", width:3.2, pulse:true })     // animated attention ring around (x, y)
+s.callout("id", x, y, "same base", { c:"b", size:19 })            // rounded pill badge centered at (x, y)
 
 const g = graph(s, "g", [30, 80, 250, 260], [-1, 5], [-2, 8]);   // [left, top, width, height], x from and to, y from and to
 g.curve("c", x=>2*x+1, { stroke:"a" }); g.dot("p", 2, 5, "(2, 5)", { c:"c" }); g.X(2); g.Y(5);
