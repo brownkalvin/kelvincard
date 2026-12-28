@@ -2598,7 +2598,8 @@ const LESSON_LIST = [
   { id:"al-circles", title:"Coordinate geometry: circles", on:/^alevel-maths/, topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"] },
   { id:"al-parametric", title:"Parametric equations", on:/^alevel-maths/, topics:["Parametric equations"] },
   { id:"al-sequences", title:"Sequences, series and the binomial expansion", on:/^alevel-maths/, topics:["Sequences and series"] },
-  { id:"al-trig", title:"Trigonometric identities and equations", on:/^alevel-maths/, topics:["Trigonometry"] }
+  { id:"al-trig", title:"Trigonometric identities and equations", on:/^alevel-maths/, topics:["Trigonometry"] },
+  { id:"al-logs", title:"Exponentials and logarithms", on:/^alevel-maths/, topics:["Exponentials and logarithms"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
