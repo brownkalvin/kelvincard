@@ -2602,7 +2602,8 @@ const LESSON_LIST = [
   { id:"al-logs", title:"Exponentials and logarithms", on:/^alevel-maths/, topics:["Exponentials and logarithms"] },
   { id:"al-numerical", title:"Numerical methods", on:/^alevel-maths/, topics:["Numerical methods"] },
   { id:"al-differentiation", title:"Differentiation", on:/^alevel-maths/, topics:["Differentiation"] },
-  { id:"al-integration", title:"Integration", on:/^alevel-maths/, topics:["Integration"] }
+  { id:"al-integration", title:"Integration", on:/^alevel-maths/, topics:["Integration"] },
+  { id:"al-differential", title:"Differential equations", on:/^alevel-maths/, topics:["Differential equations"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 function lessonsFor(topic, sid = currentSubject()){ return LESSON_LIST.filter(l=>l.on.test(sid) && l.topics.includes(topic)); }
