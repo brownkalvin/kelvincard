@@ -137,7 +137,7 @@ const working = (()=>{
     return [...row("qwertyuiop"), { k:null, w:1 }, ...row("asdfghjkl"), { k:null, w:1 }, { k:go("⇧", "shift", "Capitals"), w:3 }, ...row("zxcvbnm"), { k:MOVE[2], w:3 }, { k:MOVE[0], w:3 }, { k:MOVE[1], w:3 }, { k:["space", "\\ ", " ", "Space"], w:10 }, { k:MOVE[3], w:4 }];
   }
   function drawKeys(){
-    if(!board){ board = make("div", "mkb no-print"); board.id = "mathsKeys"; board.setAttribute("role", "group"); board.setAttribute("aria-label", "Maths keyboard"); board.addEventListener("pointerdown", e=>{ if(e.target.closest("button")) e.preventDefault(); }); board.addEventListener("mousedown", e=>e.preventDefault()); document.body.append(board); }
+    if(!board){ board = make("div", "mkb no-print"); board.id = "mathsKeys"; board.hidden = true; board.setAttribute("role", "group"); board.setAttribute("aria-label", "Maths keyboard"); board.addEventListener("pointerdown", e=>{ if(e.target.closest("button")) e.preventDefault(); }); board.addEventListener("mousedown", e=>e.preventDefault()); document.body.append(board); }
     const wrap = make("div", "mkb-in"), tabs = make("div", "mkb-tabs"), grid = make("div", "mkb-keys");
     Object.keys(TABS).forEach(t=>{ const b = make("button", "", t); b.setAttribute("aria-label", { "123":"Numbers", "sin log":"Functions", "∫ Σ":"Calculus and vectors", "≤ £ α":"Symbols and Greek letters", abc:"Letters" }[t]); b.setAttribute("aria-pressed", String(t===tab)); b.onclick = ()=>{ tab = t; drawKeys(); const el = field || answerBox(); if(el) reveal(el); }; tabs.append(b); });
     const shut = make("button"); shut.innerHTML = toolIcon("hide"); shut.title = "Hide the maths keyboard"; shut.setAttribute("aria-label", "Hide the maths keyboard"); shut.onclick = ()=>switchKeys(false); tabs.append(shut);
@@ -145,7 +145,7 @@ const working = (()=>{
     keys.forEach(({ k, w })=>{ if(!k){ const gap = make("span"); gap.style.gridColumn = `span ${w}`; return grid.append(gap); }
       const b = make("button"), act = !Array.isArray(k), show = act ? k.show : k[0]; b.innerHTML = `<span>${show}</span>`; b.style.gridColumn = `span ${w}`; b.setAttribute("aria-label", act ? k.name : k[3] || show); if(act) b.classList.add("act"); if(show.replace(/<[^>]+>/g, "").length>3) b.classList.add("sm");
       if(act && k.act==="shift") b.setAttribute("aria-pressed", String(shift)); if(!act && k[2]===null) b.dataset.wkOnly = "1"; b.onclick = ()=>act ? press(k.act) : type(k); grid.append(b); });
-    wrap.append(tabs, grid); board.replaceChildren(wrap); paintKeys(); document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px");
+    wrap.append(tabs, grid); board.replaceChildren(wrap); paintKeys(); if(board.offsetHeight) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px");
   }
   function paintKeys(){ if(!board) return; const plain = !!answerBox() || !!(field && field.dataset.words); board.querySelectorAll("[data-wk-only]").forEach(b=>{ b.disabled = plain; }); }
   function reveal(el){ if(!keysOn || !board) return; const r = el.getBoundingClientRect(), bar = app.querySelector(".prac-bar"), low = innerHeight-board.offsetHeight-(bar && getComputedStyle(bar).position==="sticky" ? bar.offsetHeight : 0)-10; if(r.bottom>low || r.top<0) scrollBy({ top:r.bottom-low+20, behavior:"smooth" }); }
@@ -180,7 +180,42 @@ const working = (()=>{
   }
   // With our keyboard up, the phone's own one stays down.
   function phoneKeys(){ app.querySelectorAll("input[data-ans]").forEach(el=>{ if(el.dataset.mode===undefined) el.dataset.mode = el.getAttribute("inputmode") || ""; const m = keysOn && slot() ? "none" : el.dataset.mode; if(m) el.setAttribute("inputmode", m); else el.removeAttribute("inputmode"); }); }
-  function showKeys(){ const up = keysOn && !!slot(); if(up) drawKeys(); if(board) board.hidden = !up; document.body.classList.toggle("maths-keys", up); if(up) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px"); phoneKeys(); }
+  let canDisplayTrans, closeSeq = 0;
+  function canTransitionDisplay(){
+    if(canDisplayTrans!==undefined) return canDisplayTrans;
+    if(!window.CSS?.supports?.("transition-behavior", "allow-discrete") || !document.body) return false;
+    const probe = document.createElement("div");
+    probe.style.cssText = "transition:display 1s allow-discrete !important;display:block;";
+    document.body.appendChild(probe);
+    getComputedStyle(probe).display;
+    probe.style.display = "none";
+    canDisplayTrans = getComputedStyle(probe).display==="block";
+    probe.remove();
+    return canDisplayTrans;
+  }
+  async function hideKeys(){
+    if(!board || board.hidden || board.hasAttribute("data-closing")) return;
+    const token = ++closeSeq;
+    board.inert = true;
+    if(canTransitionDisplay()){ board.hidden = true; return; }
+    board.setAttribute("data-closing", "");
+    const anims = board.getAnimations ? board.getAnimations() : [];
+    if(anims.length) await Promise.race([Promise.allSettled(anims.map(a=>a.finished)), new Promise(r=>setTimeout(r, 600))]);
+    if(token===closeSeq && board.hasAttribute("data-closing")){ board.removeAttribute("data-closing"); board.hidden = true; }
+  }
+  function showKeys(){
+    const up = keysOn && !!slot();
+    if(up){
+      ++closeSeq;
+      drawKeys();
+      board.removeAttribute("data-closing");
+      board.inert = false;
+      board.hidden = false;
+      if(board.offsetHeight) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px");
+    } else hideKeys();
+    document.body.classList.toggle("maths-keys", up);
+    phoneKeys();
+  }
   function openKeys(){ if(!keysOn){ keysOn = auto = true; showKeys(); } }
   function switchKeys(to){ auto = false; keysOn = to; put(KEYS_ON, to); if(!to && field && matchMedia("(pointer:coarse)").matches) finish(true); showKeys(); if(field) return paint(); draw(); }
   app.addEventListener("focusin", e=>{ if(isAnswer(e.target)){ target = e.target; if(field) finish(); paintKeys(); reveal(e.target); } else if(e.target.classList.contains("wk-edit")){ target = null; paintKeys(); } });
@@ -198,6 +233,6 @@ const working = (()=>{
     target = null; waiting = []; if(box) draw(false); showKeys();
   }
   document.addEventListener("visibilitychange", ()=>{ if(document.hidden && on) stop("The microphone went off when you left the page. Tap the microphone to carry on."); });
-  addEventListener("pagehide", ()=>{ if(on) stop(); }); addEventListener("resize", ()=>{ if(board && !board.hidden) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px"); });
+  addEventListener("pagehide", ()=>{ if(on) stop(); }); addEventListener("resize", ()=>{ if(board && !board.hidden && !board.hasAttribute("data-closing") && board.offsetHeight) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px"); });
   return { buttons, restore };
 })();

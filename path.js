@@ -161,10 +161,10 @@ function courseTabsHtml(on, screen = "learn"){
 
 // ---------- the streak ----------
 const RESTORE_PRICE = 100, RESTORE_MAX = 3;     // coins for each missed day, and the most days. The server has its own copy and sets the real price.
-// Days in a row with at least one question answered. A restored day joins the days either side of it without adding to the count.
+// Days in a row with at least one question answered right. A restored day joins the days either side of it without adding to the count.
 function streakInfo(){
   const DAY = 86400000, num = iso=>Math.round(Date.parse(iso+"T00:00Z")/DAY), iso = n=>new Date(n*DAY).toISOString().slice(0, 10), days = new Set(), today = num(isoDay(Date.now())); let answered = 0;
-  loadAttempts().forEach(a=>{ if(Number.isFinite(a.ts)){ const n = num(isoDay(a.ts)); days.add(n); if(n===today) answered++; } });
+  loadAttempts().forEach(a=>{ if(a.rating==="correct" && Number.isFinite(a.ts)){ const n = num(isoDay(a.ts)); days.add(n); if(n===today) answered++; } });
   const filled = new Set((walletCache().restored||[]).map(num)), on = n=>days.has(n) || filled.has(n), runBack = n=>{ let count = 0; for(; on(n); n--) if(days.has(n)) count++; return { count, before:n }; };
   let best = 0, run = 0, last = null; [...new Set([...days, ...filled])].sort((a, b)=>a-b).forEach(n=>{ if(last===null || n!==last+1) run = 0; if(days.has(n)) run++; best = Math.max(best, run); last = n; });
   const now = runBack(days.has(today) ? today : today-1), state = answered ? "lit" : now.count ? "due" : "off";
@@ -188,9 +188,9 @@ const FLAME = lit=>{
 };
 const canRestore = ()=>!!user && Array.isArray(walletCache().restored);      // until the database has streak-restore-setup.sql, the shop says it's coming
 function streakHtml(){
-  const s = streakInfo(), line = s.state==="lit" ? "Done for today" : s.state==="due" ? "Do one stop today to keep it" : "Answer one question to start", letters = ["M", "T", "W", "T", "F", "S", "S"], names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+  const s = streakInfo(), line = s.state==="lit" ? "Done for today" : s.state==="due" ? "Get a question right today to keep it" : "Get a question right to start", letters = ["M", "T", "W", "T", "F", "S", "S"], names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
   return `<section class="streak" data-state="${s.state}" aria-label="Your streak">${FLAME(s.state!=="off")}<div class="streak-text"><h2><b>${s.count}</b> day streak</h2><p>${line}${s.best>s.count ? `. Best: ${s.best}` : ""}</p></div>
-    <ol class="streak-week">${s.week.map((d, i)=>`<li class="${d.on ? "on" : d.filled ? "filled" : ""}${d.today ? " today" : ""}" aria-label="${names[i]}: ${d.on ? "done" : d.filled ? "restored" : d.later ? "not yet" : "nothing answered"}"><i aria-hidden="true">${d.on ? "✓" : d.filled ? "+" : ""}</i><span aria-hidden="true">${letters[i]}</span></li>`).join("")}</ol>
+    <ol class="streak-week">${s.week.map((d, i)=>`<li class="${d.on ? "on" : d.filled ? "filled" : ""}${d.today ? " today" : ""}" aria-label="${names[i]}: ${d.on ? "done" : d.filled ? "restored" : d.later ? "not yet" : "no right answers"}"><i aria-hidden="true">${d.on ? "✓" : d.filled ? "+" : ""}</i><span aria-hidden="true">${letters[i]}</span></li>`).join("")}</ol>
     ${s.missed && canRestore() ? `<button type="button" class="btn-ghost" id="streakRestore">Restore your ${s.was}-day streak</button>` : ""}</section>`;
 }
 function streakShopHtml(){
