@@ -197,6 +197,7 @@ button:active:not(:disabled){transform:scale(.975);}
 .ink-bar button:not(.ink-swatch){color:var(--ink);}
 .ink-bar button:disabled{opacity:.45;cursor:default;}
 .ink-bar [data-ink-toggle][aria-pressed="true"],.ink-bar [data-ink-tool][aria-pressed="true"],.ink-bar [data-ink-finger][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.ink-bar button:not(.ink-swatch),.wk-foot button{display:inline-flex;align-items:center;justify-content:center;width:44px;min-height:44px;padding:0;}
 .ink-bar [hidden]{display:none;}
 .ink-set{display:inline-flex;gap:6px;align-items:center;}
 .ink-bar .ink-swatch{width:36px;padding:0;display:inline-flex;align-items:center;justify-content:center;}
@@ -224,9 +225,10 @@ button:active:not(:disabled){transform:scale(.975);}
 .wk-lines{list-style:none;margin:0;padding:0;}
 .wk-line{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line);min-height:46px;}
 .wk-n{flex:none;width:22px;font-size:.78rem;color:var(--sub);}
-.wk-tex{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:7px 0;}
+.wk-tex{cursor:text;border-radius:8px;flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:7px 0;}
 .wk-line button,.wk-foot button,.wk-ask button{min-height:36px;padding:5px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font:600 .82rem var(--font);cursor:pointer;}
 .wk-line button{flex:none;width:36px;padding:0;}
+.wk-empty{color:var(--sub);}
 .wk-foot,.wk-ask .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
 .wk-foot button:disabled{opacity:.45;cursor:default;}
 .wk-note{margin:8px 0 0;font-size:.86rem;color:var(--sub);min-height:1.4em;}
@@ -244,6 +246,7 @@ math-field.wk-edit::part(menu-toggle),math-field.wk-edit::part(virtual-keyboard-
 .mkb-tabs{display:flex;gap:4px;margin-bottom:5px;}
 .mkb-tabs button{flex:1;min-width:0;min-height:36px;border:none;border-radius:8px;background:transparent;color:var(--ink);font:600 .8rem var(--font);cursor:pointer;}
 .mkb-tabs [aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);}
+.mkb-tabs svg{display:block;margin:auto;}
 .mkb-keys{display:grid;gap:4px;}
 .mkb-keys button{min-width:0;height:44px;padding:0 2px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:500 1rem system-ui,"Segoe UI",sans-serif !important;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;white-space:nowrap;}
 .mkb-keys button.sm{font-size:.8rem !important;}
@@ -407,6 +410,7 @@ a.reset:hover{color:var(--bad);opacity:1;}
 .diagram svg{max-width:100%;height:auto;}
 .diagram figcaption{font-size:.8rem;color:var(--sub);margin-top:6px;}
 mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;margin:.65em 0 !important;}
+@media screen and (max-width:700px){ .qprompt,.solbox{overflow-x:auto;overflow-y:hidden;} .qprompt{padding-bottom:4px;} }   /* a long line of maths scrolls instead of running off the card */
 
 /* Account Utility Bar */
 .acct-bar{
@@ -1597,7 +1601,7 @@ function setBar(status){
   };
   let right = "";
   if(user) right = `<span class="acct-who"><button class="link-btn acct-name" data-go-account title="Your settings">${user.username ? "@"+esc(user.username) : esc(user.email||"")}</button><button class="link-btn" id="logoutBtn">Log out</button></span>`;
-  else if(barStatus==="guest") right = `<button class="link-btn" id="showLoginBtn">Log in or create account</button>`;
+  else if(barStatus==="guest") right = `<button class="link-btn" id="showLoginBtn">Log in</button>`;
   el.innerHTML = `<div class="acct-status">${msgs[barStatus]||""}</div>${right}`;
   const lo = document.getElementById("logoutBtn"); if(lo) lo.onclick = logOut;
   const sl = document.getElementById("showLoginBtn"); if(sl) sl.onclick = ()=>showAuth("login");
@@ -2422,12 +2426,12 @@ function attachAdminHandlers(){
 </script>
 
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
-<script src="question-ink.js?v=3"></script>
+<script src="question-ink.js?v=4"></script>
 <script src="maths-speech.js?v=2"></script>
-<script src="working.js?v=1"></script>
+<script src="working.js?v=2"></script>
 <script src="roads.js?v=1"></script>
 <script src="extreme.js?v=2"></script>
-<script src="path.js?v=7"></script>
+<script src="path.js?v=8"></script>
 <script src="nav.js?v=1"></script>
 <script>
 
@@ -3020,10 +3024,10 @@ function renderLearnQuiz(){
   const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}</div>` : "";
   const actions = (mcq || typed)
-    ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next question" : "See results"}</button>` : "")
+    ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next" : "Results"}</button>` : "")
     : state.solutionShown
     ? `<div><p>How did it go?</p><div class="btn-row"><button class="correct" data-lq-r="correct">Got it right</button><button class="silly" data-lq-r="silly">Right idea, silly mistake</button><button class="wrong" data-lq-r="wrong">Got it wrong</button></div></div>`
-    : `<div class="btn-row"><button class="btn-primary" id="lqSolBtn">Show solution</button></div>`;
+    : `<div class="btn-row"><button class="btn-primary" id="lqSolBtn">Solution</button></div>`;
   return `
     <div class="learn-quiz-head">
       <button class="link-btn" id="lqExitBtn">‹ Exit quiz</button>
@@ -3221,7 +3225,7 @@ function socialTabsHtml(on){ const unseen = inboxBadge(); return `<div class="au
 function renderFriendsPage(){
   const tabs = socialTabsHtml(social.tab);
   const head = `<div class="toprow"><h2>Friends &amp; groups</h2><button class="link-btn" id="backSelectBtn">Back</button></div>`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to add friends, join groups and compare scores.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to add friends, join groups and compare scores.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const err = social.error ? `<div class="auth-msg err">${esc(social.error)}</div>` : "";
   if(!social.loaded) return `${head}${tabs}<div class="sub">Loading…</div>`;
   if(social.tab==="friends"){
@@ -3497,7 +3501,7 @@ function openSharedItem(item, from){
 }
 function renderInbox(){
   const head = `<div class="toprow"><h2>Friends &amp; groups</h2></div>${user ? socialTabsHtml("shared") : ""}`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to receive decks from friends.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to receive decks from friends.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const unseen = unseenShares();
   const err = inbox.error ? `<div class="auth-msg err">${esc(inbox.error)}</div>` : "";
   if(!inbox.loaded) return `${head}<div class="sub">Loading…</div>`;
@@ -3729,7 +3733,7 @@ async function loadAccount(){
 }
 function goAccount(){ state.nickDraft = null; state.backTo = state.screen; state.screen = "account"; render(); window.scrollTo(0,0); if(user) loadAccount(); }
 function renderAccount(){
-  if(!user) return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>${yourSettingsHtml()}<h2 class="shelf-name">Account</h2><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>${HELP_BOX}`;
+  if(!user) return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>${yourSettingsHtml()}<h2 class="shelf-name">Account</h2><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>${HELP_BOX}`;
   const since = user.created_at ? new Date(user.created_at).toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"}) : "";
   return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>
     ${yourSettingsHtml()}
@@ -3849,7 +3853,7 @@ async function postDeck(deck, kind, recipient, button){
 }
 function renderShareDeck(){
   const head = `<div class="toprow"><h2>Share a deck</h2><button class="link-btn" id="shareBackBtn">Back</button></div>`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to share decks with friends.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to share decks with friends.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const decks = loadDecks().filter(d=>d.questionIds.length>0);
   if(!decks.length) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">You don't have any decks with questions in yet. Make one on the Decks page, then share it here.</div><button class="btn-ghost" id="goDecksBtn">Go to Decks</button></div>`;
   if(!decks.some(d=>d.id===shareUI.deckId)) shareUI.deckId = decks[0].id;
@@ -4155,7 +4159,7 @@ function choiceBoxHtml(q){
     : `<div class="mcq-head"><span>Choose one answer</span><span>${q.calculator===false ? "No calculator" : ""}</span></div>`;
   return `<div class="mcq-box">${head}<div class="mcq-list" role="group" aria-label="Answer choices">${rows}</div>
     ${a.feedback ? `<div class="ans-feedback" role="status">${esc(a.feedback)}</div>` : ""}
-    ${a.result ? "" : `<button type="button" class="btn-primary" id="checkChoiceBtn" ${a.choice ? "" : "disabled"}>Check answer</button>`}</div>`;
+    ${a.result ? "" : `<button type="button" class="btn-primary" id="checkChoiceBtn" ${a.choice ? "" : "disabled"}>Check</button>`}</div>`;
 }
 function checkChoiceAnswer(){
   const q = state.current, a = state.ans;
@@ -4227,7 +4231,7 @@ function answerBoxHtml(q){
     <div class="ans-head"><span>${hasTable ? (spec.some(p=>!p.table) ? "Complete the table and your answers" : "Complete the table above") : spec.length>1 ? "Your answers" : "Your answer"}</span><span class="try-dots" aria-label="${left} tries left">${dots}</span></div>
     ${rows}
     ${a.feedback ? `<div class="ans-feedback" role="status">${esc(a.feedback)}</div>` : ""}
-    <button class="btn-primary" id="checkAnsBtn">Check answer</button>
+    <button class="btn-primary" id="checkAnsBtn">Check</button>
     <div class="ans-help">${help}</div>
   </div>`;
 }
@@ -5730,7 +5734,7 @@ function renderShop(){
     </div>`;
   };
   const top = !user
-    ? `<div class="card shop-balance"><div class="coin-big">🪙</div><div class="sub" style="margin:4px 0 12px;">Coins are saved to your account. Log in or create an account to start earning them.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`
+    ? `<div class="card shop-balance"><div class="coin-big">🪙</div><div class="sub" style="margin:4px 0 12px;">Coins are saved to your account. Log in or create an account to start earning them.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`
     : `<div class="card shop-balance">
       <div class="coin-big">🪙 ${bal}</div>
       <div class="sub" style="margin:4px 0 0;">You earn a coin for every whole mark you score on a question, so 2.5 marks earns 2 coins. Hints cost marks, so they cost coins too. Each question pays out once every 20 hours, and questions you add yourself don't earn coins.</div>
@@ -5922,18 +5926,18 @@ function diagramHtml(q, tableMode){
 }
 function inkToolbarHtml(extra = ""){
   return `<div class="ink-bar no-print" role="toolbar" aria-label="Drawing tools">
-    <button type="button" data-ink-toggle aria-pressed="false">✏️ Draw</button>${extra}
+    <button type="button" data-ink-toggle aria-pressed="false" aria-label="Draw" title="Draw">${toolIcon("draw")}</button>${extra}
     <span class="ink-set" data-ink-active hidden>
-      <button type="button" data-ink-tool="pen" aria-pressed="true">Pen</button>
-      <button type="button" data-ink-tool="eraser" aria-pressed="false">Eraser</button>
+      <button type="button" data-ink-tool="pen" aria-pressed="true" aria-label="Pen" title="Pen">${toolIcon("pen")}</button>
+      <button type="button" data-ink-tool="eraser" aria-pressed="false" aria-label="Eraser" title="Eraser">${toolIcon("eraser")}</button>
     </span>
     <span class="ink-set" data-ink-active hidden role="group" aria-label="Pen colour">
       ${questionInk.colors.map(c=>`<button type="button" class="ink-swatch ink-${c}" data-ink-color="${c}" aria-pressed="false" aria-label="${c[0].toUpperCase()+c.slice(1)} pen" title="${c[0].toUpperCase()+c.slice(1)}"></button>`).join("")}
     </span>
     <span class="ink-set" data-ink-active hidden>
-      <button type="button" data-ink-undo disabled>Undo</button>
-      <button type="button" data-ink-clear disabled>Clear</button>
-      <button type="button" data-ink-finger aria-pressed="false" title="When off, fingers scroll and only the pen draws">Finger draws</button>
+      <button type="button" data-ink-undo disabled aria-label="Undo" title="Undo">${toolIcon("undo")}</button>
+      <button type="button" data-ink-clear disabled aria-label="Clear drawing" title="Clear drawing">${toolIcon("clear")}</button>
+      <button type="button" data-ink-finger aria-pressed="false" aria-label="Draw with a finger" title="Draw with a finger. When off, fingers scroll and only the pen draws">${toolIcon("finger")}</button>
     </span>
   </div>`;
 }
@@ -6531,7 +6535,7 @@ function renderSelect(){
   if(!names.length) return `${subjectHeadHtml()}<div class="card"><strong>Questions for ${esc(subjectInfo().name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Each topic opens up as soon as it has questions.</div></div>`;
   const multi = new Set(topics.map(areaOf)).size > 1;
   const main = topicPickerHtml(topics, { row, isOn:t=>state.selected.includes(t.topic),
-    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all topics"}</button>`,
+    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all"}</button>`,
     paneTools:c=>multi && categoryTopicNames(c).length ? `<button class="link-btn" data-select-cat="${esc(c)}">${esc(categorySelectLabel(c, categoryTopicNames(c)))}</button>` : "" });
   const bands = difficultyBands();
   const options = `${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
@@ -6544,7 +6548,7 @@ function renderSelect(){
       <label class="field" for="targetMarksInput">Target marks (optional)</label>
       <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${esc(state.targetMarks||"")}">`;
   return subjectHeadHtml() + workHtml(main, options,
-    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start practice</button>`);
+    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start</button>`);
 }
 
 function renderStats(){
@@ -6620,7 +6624,7 @@ function browseListHtml(){
       ${practiceInkHtml(q, "display")}
       <div class="btn-row">
         <button class="btn-primary" data-practice-q="${esc(q.id)}">Practice this question</button>
-        <button class="btn-ghost" data-deck-open="${esc(q.id)}">Save to deck</button>
+        <button class="btn-ghost" data-deck-open="${esc(q.id)}" title="Save to a deck">Save</button>
       </div>
       ${deckPickerHtml(q.id)}
     </div>`;
@@ -6760,19 +6764,19 @@ function renderPractice(){
     ? q.hints.slice(0, state.hintIndex).map((h,i)=>`<div class="hintbox"><strong>Hint ${i+1}:</strong> ${esc(h)}</div>`).join("")
     : "";
   const hintBtn = state.hintIndex < q.hints.length && !state.solutionShown
-    ? `<button class="btn-ghost" id="hintBtn">Show hint (${state.hintIndex}/${q.hints.length} used, −1 pt each)</button>` : "";
+    ? `<button class="btn-ghost" id="hintBtn" aria-label="Show a hint. ${state.hintIndex} of ${q.hints.length} used. Each one costs 1 point">Hint <small>−1 pt</small></button>` : "";
   const mcq = usesChoices(q), typed = usesTypedAnswer(q);
   if(!state.ans) resetAnswerState();
-  const solBtn = !state.solutionShown && !typed && !mcq ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
+  const solBtn = !state.solutionShown && !typed && !mcq ? `<button class="btn-ghost" id="solBtn">Solution</button>` : "";
   const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
-  const assess = (typed || mcq) ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
+  const assess = (typed || mcq) ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next" : "Finish"}</button>` : "") : state.solutionShown ? `
     <div>
       <p>How did it go?</p>
       <div class="btn-row">
-        <button class="correct" data-r="correct">Got it right</button>
-        <button class="silly" data-r="silly">Right idea, silly mistake</button>
-        <button class="wrong" data-r="wrong">Got it wrong</button>
+        <button class="correct" data-r="correct">Right</button>
+        <button class="silly" data-r="silly">Silly mistake</button>
+        <button class="wrong" data-r="wrong">Wrong</button>
       </div>
     </div>` : "";
   const reportHtml = state.reportOpen ? `
@@ -6793,21 +6797,21 @@ function renderPractice(){
   const actions = (typed || mcq) ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
     : state.solutionShown ? assess : `<div class="btn-row">${hintBtn}${solBtn}</div>`;
   return `
-    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
+    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End</button>${prevLink}</div>
     <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
     <div class="prac-grid">
       <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display", true)}</div>
       <div class="card prac-side">
-        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
+        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or draw on the page. Then show the solution and mark yourself.</div>` : "")}
         ${hintsHtml}
         ${solHtml}
         ${reportHtml}
         ${deckPickerHtml(q.id)}
         ${videoButtonHtml(q)}
         <div class="prac-links">
-          <button class="skip-link" id="suspendBtn">Don't ask again</button>
-          <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
-          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
+          <button class="skip-link" id="suspendBtn" title="Don't ask this question again">Hide</button>
+          <button class="skip-link" data-deck-open="${esc(q.id)}" title="Save to a deck">Save</button>
+          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn" title="Report a problem with this question">Report</button>` : ""}
         </div>
       </div>
     </div>
@@ -6820,7 +6824,7 @@ function videosFor(q){ const walk = LESSON_LIST.filter(l=>(l.walks||[]).includes
 function videoButtonHtml(q){
   const list = videosFor(q); if(!list.length) return "";
   const open = state.video?.qid===q.id, walk = (list[0].walks||[]).includes(q.id);
-  return `<button type="button" class="btn-ghost video-btn" id="videoBtn" aria-expanded="${open}" aria-controls="videoDock"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg>${open ? "Close video" : walk ? "Watch this question worked through" : "Watch the video on this topic"}</button>`;
+  return `<button type="button" class="btn-ghost video-btn" id="videoBtn" aria-expanded="${open}" aria-controls="videoDock"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg>${open ? "Close" : walk ? "Worked video" : "Topic video"}</button>`;
 }
 // The video sits outside #app, so it keeps playing when the question above it is redrawn (a hint, an answer, a coin).
 function syncVideo(){
@@ -6904,7 +6908,7 @@ function saveDeckTags(id, change){
 }
 function openDeckHtml(d){
   const n = d.questionIds.length, tags = deckTags(d), unused = allDeckTags().filter(t=>!tags.includes(t));
-  const list = !n ? `<div class="sub">No questions in this deck yet. Use “Save to deck” on any question to add one.</div>`
+  const list = !n ? `<div class="sub">No questions in this deck yet. Use “Save” on any question to add one.</div>`
     : !questionsReadyFor(d.questionIds) ? `<div class="sub">Loading questions…</div>`
     : `<div class="deck-list">${d.questionIds.map(qid=>{ const q = findQuestionById(qid); return `<div class="qlist-row"><div class="qlist-text">${q ? `<div class="deck-q">${esc(q.prompt)}</div>` : `<span class="sub">(question no longer in the bank)</span>`}</div><button class="icon-btn" data-deck-remove-q="${esc(d.id)}|${esc(qid)}">Remove</button></div>`; }).join("")}</div>`;
   return `<section class="deck-open hue" style="--c:${deckColour(d)}" aria-label="${esc(d.name)}">
@@ -7163,7 +7167,7 @@ function attachHandlers(){
     });
     const updateSelection = ()=>{
       syncSelectionFromDOM();
-      selectAllBtn.textContent = topicChecks.every(box=>box.checked) ? "Clear all" : "Select all topics";
+      selectAllBtn.textContent = topicChecks.every(box=>box.checked) ? "Clear all" : "Select all";
       categoryButtons.forEach(({button, category, names})=>{
         button.textContent = categorySelectLabel(category, names);
       });

@@ -7,7 +7,7 @@ const working = (()=>{
   const TROUBLE = { "not-allowed":"The microphone is blocked. Allow it in your browser's site settings, or use the maths keys.", "service-not-allowed":"Speech isn't switched on in this browser. Use the maths keys instead.", "audio-capture":"No microphone was found. Use the maths keys instead.", network:"Speech needs an internet connection. Use the maths keys instead." };
   const app = document.getElementById("app"), Ear = window.SpeechRecognition || window.webkitSpeechRecognition;
   const get = (k, fb)=>{ try{ return JSON.parse(localStorage.getItem(k)) ?? fb; }catch(e){ return fb; } }, put = (k, v)=>{ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} };
-  let id = null, lines = [], past = [], editing = -1, field = null, note = "", asking = false, keysOn = !!get(KEYS_ON, false);
+  let id = null, lines = [], past = [], editing = -1, field = null, note = "", asking = false, keysOn = !!get(KEYS_ON, false), auto = false;       // auto: the maths keyboard came up because a line was tapped, so it goes away again with the line
 
   // ---- the lines ----
   const slot = ()=>app.querySelector("[data-working]");
@@ -27,23 +27,27 @@ const working = (()=>{
     mathQueue = mathQueue.then(async ()=>{ try{ if(await mathReady && box.isConnected) await window.MathJax.typesetPromise([box]); }catch(e){ console.warn("Working couldn't be displayed:", e); } });
   }
   const make = (tag, cls, text)=>{ const e = document.createElement(tag); if(cls) e.className = cls; if(text!==undefined) e.textContent = text; if(tag==="button") e.type = "button"; return e; };
+  // A line of working is tapped to change it.
+  function tapLine(text, label, run){ const t = make("span", "wk-tex", text); t.tabIndex = 0; t.setAttribute("role", "button"); t.setAttribute("aria-label", label); t.onclick = run; t.onkeydown = e=>{ if(e.key==="Enter" || e.key===" "){ e.preventDefault(); run(); } }; return t; }
   function draw(typesetNow = true){
+    if(auto && editing<0){ auto = keysOn = false; showKeys(); }
     const box = slot(); if(!box) return; clearTypesetMath(box); field = null; box.replaceChildren(); paint();
-    if(!lines.length && !note && !asking && !listening() && !keysOn && editing<0) return;
+    const bare = !lines.length && !note && !asking && !listening() && !past.length;       // nothing written yet: just an empty line to tap
     box.append(make("div", "wk-head", "Your working (not marked)"));
     const list = make("ol", "wk-lines");
     lines.forEach((tex, k)=>{
       const li = make("li", "wk-line"); li.append(make("span", "wk-n", String(k+1)));
       if(k===editing){ const hold = make("span", "wk-edit"); hold.textContent = "Loading…"; li.append(hold); editor(hold, tex, k); }
-      else { const t = make("span", "wk-tex", `$\\displaystyle ${tex}$`); t.ondblclick = ()=>edit(k); li.append(t);
-        const e = make("button", "", "✎"); e.setAttribute("aria-label", `Change line ${k+1}`); e.title = "Change"; e.onclick = ()=>edit(k); li.append(e); }
+      else li.append(tapLine(`$\\displaystyle ${tex}$`, `Change line ${k+1}`, ()=>edit(k)));
       const x = make("button", "", "✕"); x.setAttribute("aria-label", `Delete line ${k+1}`); x.title = "Delete"; x.onmousedown = v=>v.preventDefault(); x.onclick = ()=>{ if(k!==editing || lines[k]) remember(); lines = lines.filter((_, j)=>j!==k); editing = editing===k ? -1 : editing>k ? editing-1 : editing; store(); draw(); }; li.append(x);
       list.append(li);
     });
-    if(lines.length) box.append(list);
+    if(!lines.length){ const li = make("li", "wk-line"), t = tapLine("Tap to write", "Write a line", newLine); t.classList.add("wk-empty"); li.append(t); list.append(li); }
+    box.append(list);
     if(asking) box.append(askBox());
-    const foot = make("div", "wk-foot"), add = (label, run, off)=>{ const b = make("button", "", label); b.disabled = !!off; b.onclick = run; foot.append(b); return b; };
-    add("+ Add a line", ()=>newLine()); add("Undo", undo, !past.length); add("Clear", ()=>{ editing = -1; change([]); draw(); }, !lines.some(Boolean)); add("Copy LaTeX", copy, !lines.some(Boolean));
+    if(bare) return;
+    const foot = make("div", "wk-foot"), add = (icon, label, run, off)=>{ const b = make("button"); b.innerHTML = toolIcon(icon); b.title = label; b.setAttribute("aria-label", label); b.disabled = !!off; b.onclick = run; foot.append(b); return b; };
+    add("add", "Add a line", ()=>newLine()); add("undo", "Undo", undo, !past.length); add("clear", "Clear all lines", ()=>{ editing = -1; change([]); draw(); }, !lines.some(Boolean)); add("copy", "Copy as LaTeX", copy, !lines.some(Boolean));
     const n = make("p", "wk-note", note); n.setAttribute("role", "status"); box.append(foot, n);
     if(typesetNow) typeset(list);
   }
@@ -61,8 +65,8 @@ const working = (()=>{
         const s = document.createElement("script"); s.src = base+"mathlive.min.js"; s.integrity = EDITOR.hash; s.crossOrigin = "anonymous"; s.onerror = ()=>{ s.remove(); next(); };
         s.onload = ()=>{ const M = window.MathfieldElement; if(!M) return next(); M.fontsDirectory = base+"fonts"; M.soundsDirectory = null; ok(true); }; document.head.append(s); }; next(); });
   }
-  function newLine(){ if(field) finish(true); remember(); lines = [...lines, ""]; editing = lines.length-1; draw(); }
-  function edit(k){ if(field){ const gone = finish(true); if(gone>=0 && gone<k) k--; } remember(); editing = k; draw(); }
+  function newLine(){ if(field) finish(true); remember(); lines = [...lines, ""]; editing = lines.length-1; openKeys(); draw(); }
+  function edit(k){ if(field){ const gone = finish(true); if(gone>=0 && gone<k) k--; } remember(); editing = k; openKeys(); draw(); }
   // Puts the line being changed away. Empty lines go. Returns the index of a line that went, or -1.
   function finish(quiet){ const k = editing; if(k<0) return -1; waiting = []; editing = -1; field = null; const empty = !lines[k]; if(empty) lines = lines.filter((_, j)=>j!==k); const was = past[past.length-1]; if(was && was.join("\n")===lines.join("\n") && was.length===lines.length) past.pop(); store(); if(!quiet) draw(); return empty ? k : -1; }
   async function editor(hold, tex, k){
@@ -86,7 +90,7 @@ const working = (()=>{
       for(let k = r.resultIndex; k<r.results.length; k++){ const x = r.results[k]; if(x.isFinal) heard([...x].map(a=>a.transcript)); else soFar += x[0].transcript; if(ear!==e) return; }
       if(soFar.trim()) say(`Hearing: “${soFar.trim()}”`); };
     e.onerror = r=>{ if(ear!==e || r.error==="no-speech" || r.error==="aborted") return; if(TROUBLE[r.error]) stop(TROUBLE[r.error]); };
-    e.onend = ()=>{ if(ear!==e) return; ear = null; if(!on) return; if(Date.now()-heardAt>QUIET) return stop("It's been quiet for a while, so the microphone is off. Tap Speak to carry on."); again = setTimeout(()=>{ if(on && !ear) openEar(); }, 300); };
+    e.onend = ()=>{ if(ear!==e) return; ear = null; if(!on) return; if(Date.now()-heardAt>QUIET) return stop("It's been quiet for a while, so the microphone is off. Tap the microphone to carry on."); again = setTimeout(()=>{ if(on && !ear) openEar(); }, 300); };
     try{ e.start(); }catch(x){ stop(TROUBLE["service-not-allowed"]); }
   }
   function start(){ asking = false; on = true; heardAt = Date.now(); if(field) finish(true); note = "Listening… say one line, then pause. Try “x squared plus 5 equals 9”."; draw(); openEar(); }
@@ -98,7 +102,7 @@ const working = (()=>{
   }
   function askBox(){
     const p = make("div", "wk-ask");
-    p.innerHTML = `<p><strong>Before you speak your working</strong></p><p>The microphone is on from when you tap Speak until you tap it again. It also turns off when you change question, leave the page, or stay quiet for a minute.</p><p>Your browser turns what you say into text. Some browsers send the recording to their own company to do that. Chrome sends it to Google, for example. That can include other voices near you. kelvincard never gets the recording.</p><p>Just say your maths, not your name or anything personal.</p><div class="row"><button type="button" class="yes">Switch on the microphone</button><button type="button" class="no">Not now</button></div>`;
+    p.innerHTML = `<p><strong>Before you speak your working</strong></p><p>The microphone is on from when you tap the microphone until you tap it again. It also turns off when you change question, leave the page, or stay quiet for a minute.</p><p>Your browser turns what you say into text. Some browsers send the recording to their own company to do that. Chrome sends it to Google, for example. That can include other voices near you. kelvincard never gets the recording.</p><p>Just say your maths, not your name or anything personal.</p><div class="row"><button type="button" class="yes">Switch on the microphone</button><button type="button" class="no">Not now</button></div>`;
     p.querySelector(".yes").onclick = ()=>{ put(VOICE_OK, true); start(); }; p.querySelector(".no").onclick = ()=>{ asking = false; draw(); }; return p;
   }
 
@@ -136,7 +140,7 @@ const working = (()=>{
     if(!board){ board = make("div", "mkb no-print"); board.id = "mathsKeys"; board.setAttribute("role", "group"); board.setAttribute("aria-label", "Maths keyboard"); board.addEventListener("pointerdown", e=>{ if(e.target.closest("button")) e.preventDefault(); }); board.addEventListener("mousedown", e=>e.preventDefault()); document.body.append(board); }
     const wrap = make("div", "mkb-in"), tabs = make("div", "mkb-tabs"), grid = make("div", "mkb-keys");
     Object.keys(TABS).forEach(t=>{ const b = make("button", "", t); b.setAttribute("aria-label", { "123":"Numbers", "sin log":"Functions", "∫ Σ":"Calculus and vectors", "≤ £ α":"Symbols and Greek letters", abc:"Letters" }[t]); b.setAttribute("aria-pressed", String(t===tab)); b.onclick = ()=>{ tab = t; drawKeys(); const el = field || answerBox(); if(el) reveal(el); }; tabs.append(b); });
-    const shut = make("button", "", "Hide"); shut.setAttribute("aria-label", "Hide the maths keyboard"); shut.onclick = ()=>switchKeys(false); tabs.append(shut);
+    const shut = make("button"); shut.innerHTML = toolIcon("hide"); shut.title = "Hide the maths keyboard"; shut.setAttribute("aria-label", "Hide the maths keyboard"); shut.onclick = ()=>switchKeys(false); tabs.append(shut);
     const { cols } = TABS[tab], keys = tab==="abc" ? letters() : TABS[tab].keys.map(k=>({ k, w:1 })); grid.style.gridTemplateColumns = `repeat(${cols},minmax(0,1fr))`;
     keys.forEach(({ k, w })=>{ if(!k){ const gap = make("span"); gap.style.gridColumn = `span ${w}`; return grid.append(gap); }
       const b = make("button"), act = !Array.isArray(k), show = act ? k.show : k[0]; b.innerHTML = `<span>${show}</span>`; b.style.gridColumn = `span ${w}`; b.setAttribute("aria-label", act ? k.name : k[3] || show); if(act) b.classList.add("act"); if(show.replace(/<[^>]+>/g, "").length>3) b.classList.add("sm");
@@ -177,12 +181,13 @@ const working = (()=>{
   // With our keyboard up, the phone's own one stays down.
   function phoneKeys(){ app.querySelectorAll("input[data-ans]").forEach(el=>{ if(el.dataset.mode===undefined) el.dataset.mode = el.getAttribute("inputmode") || ""; const m = keysOn && slot() ? "none" : el.dataset.mode; if(m) el.setAttribute("inputmode", m); else el.removeAttribute("inputmode"); }); }
   function showKeys(){ const up = keysOn && !!slot(); if(up) drawKeys(); if(board) board.hidden = !up; document.body.classList.toggle("maths-keys", up); if(up) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px"); phoneKeys(); }
-  function switchKeys(to){ keysOn = to; put(KEYS_ON, to); if(!to && field && matchMedia("(pointer:coarse)").matches) finish(true); showKeys(); if(field) return paint(); draw(); }
+  function openKeys(){ if(!keysOn){ keysOn = auto = true; showKeys(); } }
+  function switchKeys(to){ auto = false; keysOn = to; put(KEYS_ON, to); if(!to && field && matchMedia("(pointer:coarse)").matches) finish(true); showKeys(); if(field) return paint(); draw(); }
   app.addEventListener("focusin", e=>{ if(isAnswer(e.target)){ target = e.target; if(field) finish(); paintKeys(); reveal(e.target); } else if(e.target.classList.contains("wk-edit")){ target = null; paintKeys(); } });
 
   // ---- joining the page ----
-  const buttons = ()=>`${Ear ? `<button type="button" data-wk="speak" aria-pressed="false">🎤 Speak</button>` : ""}<button type="button" data-wk="keys" aria-pressed="false">⌨️ Maths keys</button>`;
-  function paint(){ const s = app.querySelector('[data-wk="speak"]'), k = app.querySelector('[data-wk="keys"]'); if(s){ s.setAttribute("aria-pressed", String(on)); s.classList.toggle("live", on); s.textContent = on ? "🎤 Stop" : "🎤 Speak"; } if(k) k.setAttribute("aria-pressed", String(keysOn)); }
+  const buttons = ()=>`${Ear ? `<button type="button" data-wk="speak" aria-pressed="false" aria-label="Speak" title="Speak">${toolIcon("speak")}</button>` : ""}<button type="button" data-wk="keys" aria-pressed="false" aria-label="Maths keyboard" title="Maths keyboard">${toolIcon("keys")}</button>`;
+  function paint(){ const s = app.querySelector('[data-wk="speak"]'), k = app.querySelector('[data-wk="keys"]'); if(s){ s.setAttribute("aria-pressed", String(on)); s.classList.toggle("live", on); s.innerHTML = toolIcon(on ? "stop" : "speak"); s.title = on ? "Stop listening" : "Speak"; s.setAttribute("aria-label", s.title); } if(k) k.setAttribute("aria-pressed", String(keysOn)); }
   app.addEventListener("click", e=>{ const b = e.target.closest("[data-wk]"); if(!b) return;
     if(b.dataset.wk==="keys") return switchKeys(!keysOn);
     if(on) return stop(); if(get(VOICE_OK, false)===true) return start(); asking = !asking; draw(); if(asking) slot()?.querySelector(".yes")?.focus(); });
@@ -192,7 +197,7 @@ const working = (()=>{
     else if(editing>=0) finish(true);
     target = null; waiting = []; if(box) draw(false); showKeys();
   }
-  document.addEventListener("visibilitychange", ()=>{ if(document.hidden && on) stop("The microphone went off when you left the page. Tap Speak to carry on."); });
+  document.addEventListener("visibilitychange", ()=>{ if(document.hidden && on) stop("The microphone went off when you left the page. Tap the microphone to carry on."); });
   addEventListener("pagehide", ()=>{ if(on) stop(); }); addEventListener("resize", ()=>{ if(board && !board.hidden) document.documentElement.style.setProperty("--mk-h", board.offsetHeight+"px"); });
   return { buttons, restore };
 })();
