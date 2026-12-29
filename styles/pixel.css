@@ -5,7 +5,7 @@
 [data-world] body:not(.printing-paper)::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--scene) 50% 100%/cover no-repeat;image-rendering:pixelated;}
 :root[data-world]::after,[data-world] body::after{image-rendering:pixelated;}
 /* Questions, answers and long text stay in the easy-to-read font */
-[data-world] :is(p,small,.sub,.ans-help,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.ans-input,textarea):not(.paper-doc *){font-family:var(--read);}
+[data-world] :is(p,small,.sub,.ans-help,.qprompt,.hintbox,.solbox,.qtable,.deck-q,.ans-input,textarea,.mcq-text,.mcq-print):not(.paper-doc *){font-family:var(--read);}
 [data-world] body :not(.paper-doc,.paper-doc *,.ink-layer *){border-radius:0 !important;}
 [data-world] summary::after{font-family:var(--read);}
 /* The pixel font is small for its size, so everything is scaled to match the normal one */

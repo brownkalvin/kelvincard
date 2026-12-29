@@ -7,6 +7,7 @@ Live site: [kelvincard.co.uk](https://www.kelvincard.co.uk)
 ## Features
 
 - Practice questions across GCSE and A-Level subjects and exam boards
+- Senior Maths Challenge, Senior Kangaroo and British Maths Olympiad courses, with our own questions and walkthrough videos for the harder ones
 - Hints and worked solutions
 - Daily Extreme: a very hard A-Level Maths and Further Maths question each day, with leaderboards
 - Animated GCSE and A-Level Maths lessons with a voiceover, subtitles and questions to answer
@@ -40,6 +41,8 @@ Then open [http://localhost:8000](http://localhost:8000).
 - `questions/` — subject question banks, loaded by subject ID
 - `lessons/` — animated lessons: one script per lesson, a shared player, and sound made by `lessons/tools/voice.py`
 - `courses/` — dated revision courses and examiners' tips, built by `courses/make.mjs`. Change the exam dates there each year
+- `courses/paths/` — the order of topics on Learn, built by `node courses/build-paths.mjs`
+- `papers/` — ready-made full papers. The competition ones (`comp-maths-…`) must only use original questions: UKMT past papers are under copyright. Competition dates are worked out in `path.js` (`defaultExam`), so check them each year
 - `privacy.html` and `terms.html` — legal pages
 - `CNAME` — custom domain for GitHub Pages
 - `ads.txt` — advertising publisher declaration

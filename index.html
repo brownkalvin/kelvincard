@@ -356,6 +356,7 @@ a.reset:hover{color:var(--bad);opacity:1;}
   border:1.5px solid;flex-shrink:0;letter-spacing:0;font-variant-numeric:tabular-nums;
 }
 .grade-badge.sm{width:42px;height:42px;font-size:1.12rem;border-radius:12px;}
+.grade-badge.wide{font-size:1.28rem;} .grade-badge.sm.wide{font-size:.92rem;}
 .grade-badge.none{color:var(--sub);border:1.5px dashed var(--line);font-weight:600;font-size:1.2rem;background:var(--fill-2);}
 
 .q-card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;}
@@ -836,7 +837,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .book-grade{padding:2px 8px;border-radius:6px;color:var(--ink);} .book-option:hover .book-grade{color:#fff;}
 @media (min-width:700px){
   .books{grid-template-columns:repeat(6,minmax(0,1fr));} .book{grid-column:span 2;}
-  .shelf-gcse .book{grid-column:span 3;}
+  .shelf-gcse .book,.shelf-admissions .book{grid-column:span 3;}
   .book-sci .book-options{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 @media (max-width:640px){
@@ -1056,7 +1057,7 @@ html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 .auto-actions{display:flex;gap:8px;padding:12px;} .auto-actions button{flex:1;width:auto;min-height:44px;padding:8px 10px;} .auto-deck .btn-primary{background:var(--c);color:#fff;box-shadow:none;} .auto-deck .btn-ghost{background:var(--tint);color:var(--ct);}
 .auto-list{padding:0 14px 8px;max-height:340px;overflow-y:auto;border-top:1.5px solid var(--edge);}
 @media (max-width:699px){
-  .level-seg{display:flex;margin:20px 0 0;} .level-seg button{flex:1;min-height:44px;font-size:1rem;} .shelf.off{display:none;} .shelf{margin-top:16px;} .shelf-home .shelf-name{display:none;}
+  .level-seg{display:flex;margin:20px 0 0;} .level-seg button{flex:1;min-width:0;min-height:44px;padding:6px 4px;font-size:.88rem;white-space:nowrap;} .shelf.off{display:none;} .shelf{margin-top:16px;} .shelf-home .shelf-name{display:none;}
   .road-q{padding:18px 16px;}
 }
 /* Practice: question beside the answer on wide screens, actions pinned to the bottom */
@@ -1065,6 +1066,43 @@ html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 .prac-grid .card{margin:0;}
 .prac-side>:first-child{margin-top:0;}
 .prac-links{display:flex;gap:4px;margin-top:10px;} .prac-links .skip-link{margin:0;padding:8px 4px;}
+/* Multiple-choice (TMUA & ESAT) and ESAT module picker */
+.mcq-box{display:flex;flex-direction:column;gap:10px;}
+.mcq-head{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.86rem;font-weight:700;color:var(--sub);}
+.mcq-list{display:grid;gap:8px;}
+.mcq-opt{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel-2);color:var(--ink);font:inherit;font-size:.96rem;text-align:left;cursor:pointer;transition:border-color .15s var(--ease),background-color .15s var(--ease);}
+.mcq-opt:hover:not(:disabled){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,var(--panel));}
+.mcq-opt:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.mcq-opt.picked{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,var(--panel));box-shadow:inset 0 0 0 1px var(--accent);}
+.mcq-opt.ok{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,var(--panel));color:var(--ink);}
+.mcq-opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 13%,var(--panel));color:var(--ink);}
+.mcq-opt:disabled{cursor:default;opacity:.92;}
+.mcq-letter{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:.86rem;font-weight:800;background:var(--fill);color:var(--ink);}
+.mcq-opt.picked .mcq-letter{background:var(--accent);color:var(--accent-ink);}
+.mcq-opt.ok .mcq-letter{background:var(--good);color:#fff;}
+.mcq-opt.bad .mcq-letter{background:var(--bad);color:#fff;}
+.mcq-text{flex:1;min-width:0;overflow-wrap:anywhere;}
+.mcq-mark{flex:none;font-weight:800;font-size:1rem;}
+.mcq-opt.ok .mcq-mark{color:var(--good);} .mcq-opt.bad .mcq-mark{color:var(--bad);}
+.mcq-print{list-style:none;margin:10px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:6px 14px;}
+.mcq-print li{display:flex;align-items:baseline;gap:7px;padding:4px 0;font-size:.96rem;}
+.mcq-print li.ok{color:var(--good);font-weight:700;} .mcq-print li.bad{color:var(--bad);text-decoration:line-through;}
+.mcq-print b{font-weight:800;color:var(--sub);white-space:nowrap;}
+.mcq-paper-ans{margin-top:8px;font-size:.92rem;color:var(--sub);letter-spacing:.02em;}
+.mcq-paper-ans span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-left:8px;border:1.5px solid currentColor;border-radius:50%;font-weight:700;font-size:.82rem;color:var(--ink);}
+.esat-mods{margin:0 0 14px;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);}
+.esat-mods-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;margin-bottom:10px;}
+.esat-mods-head strong{font-size:.96rem;} .esat-mods-head small{color:var(--sub);font-size:.82rem;}
+.esat-presets,.esat-pills{display:flex;flex-wrap:wrap;gap:6px;}
+.esat-presets{margin-bottom:8px;}
+.esat-preset{border:1px solid var(--line);border-radius:999px;padding:5px 11px;background:var(--fill-2);color:var(--ink);font:inherit;font-size:.78rem;font-weight:600;cursor:pointer;min-height:36px;}
+.esat-preset:hover,.esat-preset[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);}
+.esat-preset[aria-pressed="true"]{background:color-mix(in srgb,var(--accent) 14%,var(--panel));}
+.esat-preset:focus-visible,.esat-mod-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.esat-mod-btn{border:1.5px solid var(--line);border-radius:10px;padding:6px 12px;background:var(--panel-2);color:var(--ink);font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;min-height:44px;}
+.esat-mod-btn[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--panel));color:var(--accent);}
+.esat-mod-btn.req{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--panel));color:var(--ink);cursor:default;}
+:is([data-world],[data-style="blocks"]) :is(.mcq-text,.mcq-print,.esat-mods){font-family:var(--read);}
 .prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);}
 .prac-bar:empty{display:none;}
 /* the lesson video that opens under a question */
@@ -2253,7 +2291,7 @@ function bankStats(sid){
     c.q += qs.length; c.m += marks; c.topics.push({ name:t.topic, q:qs.length, m:marks });
     st.q += qs.length; st.m += marks; st.topics++; if(qs.length) st.filled++;
     qs.forEach(q=>{
-      st[difficultyOf(q.marks||1, sid).key]++;
+      st[difficultyOf(q, sid).key]++;
       if(q.calculator===true) st.calc++; else if(q.calculator===false) st.noncalc++;
       if(answerSpec(q)) st.typed++;
       if(q.diagram || q.table) st.diagrams++;
@@ -2348,7 +2386,7 @@ function attachAdminHandlers(){
 <script src="question-ink.js?v=3"></script>
 <script src="roads.js?v=1"></script>
 <script src="extreme.js?v=2"></script>
-<script src="path.js?v=1"></script>
+<script src="path.js?v=6"></script>
 <script src="nav.js?v=1"></script>
 <script>
 
@@ -2410,7 +2448,10 @@ const SUBJECTS = [
   { id:"alevel-physics-ocr-a", name:"A-Level Physics (OCR A)", group:"A-Level Physics", grades:"alevel", idPrefix:"phys-ocra-" },
   { id:"alevel-physics-ocr-b", name:"A-Level Physics (OCR B Advancing Physics)", group:"A-Level Physics", grades:"alevel", idPrefix:"phys-ocrb-" },
   { id:"alevel-computer-science-aqa", name:"A-Level Computer Science (AQA)", group:"A-Level Computer Science", grades:"alevel", idPrefix:"cs-aqa-" },
-  { id:"alevel-computer-science-ocr", name:"A-Level Computer Science (OCR)", group:"A-Level Computer Science", grades:"alevel", idPrefix:"cs-ocr-" }
+  { id:"alevel-computer-science-ocr", name:"A-Level Computer Science (OCR)", group:"A-Level Computer Science", grades:"alevel", idPrefix:"cs-ocr-" },
+  { id:"comp-maths-smc", name:"Senior Maths Challenge", group:"Competitions Maths", grades:"comp-smc", idPrefix:"smc-" },
+  { id:"comp-maths-kangaroo", name:"Senior Kangaroo", group:"Competitions Maths", grades:"comp-kangaroo", idPrefix:"kang-" },
+  { id:"comp-maths-bmo", name:"British Maths Olympiad Round 1", group:"Competitions Maths", grades:"comp-bmo", idPrefix:"bmo-" }
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
@@ -2483,13 +2524,14 @@ function topicKey(subject, topic){ subject = subject || "alevel-maths"; return s
 // Colours are dark enough for white text. Topic areas take theirs in order, so an area keeps its colour on every page.
 const AREA_COLOURS = ["#2456c7","#b3265e","#17784a","#b8420f","#7a2fa8","#0f7285","#8a5a00","#4a3bb5","#a61b1b"];
 const SUBJECT_LOOKS = {
+  tmua:{ c:"#4a3bb5", g:"P⇒Q" }, esat:{ c:"#0f7285", g:"STEM" },
   further:{ c:"#4a3bb5", g:"Σ" }, combined:{ c:"#17784a", g:"2×" }, triple:{ c:"#b3265e", g:"3×" },
   maths:{ c:"#2456c7", g:"√x" }, biology:{ c:"#17784a", g:"DNA" }, chemistry:{ c:"#b8420f", g:"H₂O" },
   physics:{ c:"#7a2fa8", g:"E=mc²" }, computer:{ c:"#0f7285", g:"</>" }
 };
-function subjectFamily(sid){ return ["further","biology","chemistry","physics","computer","maths"].find(k=>sid.includes(k)) || "maths"; }
+function subjectFamily(sid){ return ["tmua","esat","further","biology","chemistry","physics","computer","maths"].find(k=>sid.includes(k)) || "maths"; }
 function subjectLook(sid){ return SUBJECT_LOOKS[subjectFamily(sid)]; }
-function groupLook(g){ const k = g.toLowerCase(); return SUBJECT_LOOKS[["further","combined","triple","biology","chemistry","physics","computer"].find(x=>k.includes(x)) || "maths"]; }
+function groupLook(g){ const k = g.toLowerCase(); return SUBJECT_LOOKS[["tmua","esat","further","combined","triple","biology","chemistry","physics","computer"].find(x=>k.includes(x)) || "maths"]; }
 // Each topic gets a small symbol from its own subject, so it can be spotted before its name is read. The first match wins.
 const TOPIC_SYMBOLS = {
   maths:[[/surd/,"√2"],[/order of op/,"( )"],[/place value/,"−3"],[/number types/,"π"],[/recurring/,"0.3…"],[/fractions, dec/,"½"],[/powers|indices/,"2ⁿ"],[/factors|number theory/,"2×3"],[/error interval|bounds/,"≤"],
@@ -2542,6 +2584,8 @@ Wave properties=λ;The wave equation=v=fλ;Measuring waves=Hz;The electromagneti
 Magnets and magnetic fields=N  S;Electromagnets=coil;The motor effect=BIl;Generators and transformers=Vₚ⁄Vₛ
 The solar system=Sun;Orbits=orbit;The life cycle of stars=★;Red-shift and the Big Bang=Δλ`.split(/[;\n]/).map(x=>[x.slice(0, x.indexOf("=")).trim(), x.slice(x.indexOf("=")+1).trim()]));
 TOPIC_SYMBOLS.further = TOPIC_SYMBOLS.maths;
+TOPIC_SYMBOLS.tmua = [[/logic|statement/,"P⇒Q"],[/quantifier|negat/,"all?"],[/error|flaw/,"✗?"],[/proof|counter/,"∴"],...TOPIC_SYMBOLS.maths];
+TOPIC_SYMBOLS.esat = [[/^p:.*mech/,"F=ma"],[/^p:.*ener/,"½mv²"],[/^p:.*elec/,"V=IR"],[/^p:.*wave/,"λ"],[/^p:.*therm/,"pV"],[/^c:.*atom/,"¹²C"],[/^c:.*stoich/,"mol"],[/^c:.*ener/,"ΔH"],[/^c:.*equil/,"⇌"],[/^c:.*org/,"C=C"],[/^b:.*cell/,"µm"],[/^b:.*mol/,"E+S"],[/^b:.*gen/,"DNA"],[/^b:.*phys/,"♥"],[/^b:.*imm/,"IgG"],...TOPIC_SYMBOLS.maths];
 function topicSymbol(topic, sid){
   if(/^gcse-/.test(sid || currentSubject()) && TOPIC_STAMPS[topic]) return TOPIC_STAMPS[topic];
   const name = topic.toLowerCase(), hit = TOPIC_SYMBOLS[subjectFamily(sid || currentSubject())].find(([re])=>re.test(name));
@@ -2762,7 +2806,87 @@ const LESSON_LIST = [
   { id:"gx-line-segments", title:"Gradient, midpoint and length", group:"Extended: Geometry", mins:2, on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
   { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
   { id:"gx-trig-graphs", title:"Trig graphs and equations", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Trigonometric graphs and equations"] },
-  { id:"gx-3d-trig", title:"3D trigonometry", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["3D trigonometry"] }
+  { id:"gx-3d-trig", title:"3D trigonometry", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["3D trigonometry"] },
+  { id:"walk-smc-n09", title:"When is a fraction a whole number?", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-n09"] },
+  { id:"walk-smc-n10", title:"Turning fractions into factors", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-n10"] },
+  { id:"walk-smc-n11", title:"Remainders of huge powers", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-n11"] },
+  { id:"walk-smc-a08", title:"An equation that is really a circle", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-a08"] },
+  { id:"walk-smc-a09", title:"Two equations from one rule", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-a09"] },
+  { id:"walk-smc-a10", title:"A product that nearly all cancels", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-a10"] },
+  { id:"walk-smc-g09", title:"A semicircle inside a triangle", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-g09"] },
+  { id:"walk-smc-g10", title:"Where two quarter circles overlap", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-g10"] },
+  { id:"walk-smc-g11", title:"Sharing out the area of a triangle", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-g11"] },
+  { id:"walk-smc-c08", title:"Putting twos in the gaps", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-c08"] },
+  { id:"walk-smc-c09", title:"One die equal to the other two", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-c09"] },
+  { id:"walk-smc-c10", title:"Routes that miss a point", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-c10"] },
+  { id:"walk-smc-f01", title:"When is a quadratic a square?", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f01"] },
+  { id:"walk-smc-f02", title:"19 times its digit sum", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f02"] },
+  { id:"walk-smc-f03", title:"Take away the pattern", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f03"] },
+  { id:"walk-smc-f04", title:"Rounding down square roots", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f04"] },
+  { id:"walk-smc-f05", title:"Three circles in a circle", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f05"] },
+  { id:"walk-smc-f06", title:"Slide a side of a trapezium", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f06"] },
+  { id:"walk-smc-f07", title:"No three heads in a row", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f07"] },
+  { id:"walk-smc-f08", title:"Let the last digit do the work", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f08"] },
+  { id:"walk-smc-m15", title:"Multiples of 12 from two neighbours", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m15"] },
+  { id:"walk-smc-m16", title:"Use the roots without finding them", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m16"] },
+  { id:"walk-smc-m17", title:"How long is the fold?", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m17"] },
+  { id:"walk-smc-m18", title:"The fussy friend", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m18"] },
+  { id:"walk-smc-m19", title:"Missing numbers of zeros", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m19"] },
+  { id:"walk-smc-m20", title:"Perimeter 40, area 40", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m20"] },
+  { id:"walk-smc-m21", title:"Add it forwards and backwards", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m21"] },
+  { id:"walk-smc-m22", title:"Colouring a pentagon", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m22"] },
+  { id:"walk-smc-m23", title:"A triangle from its medians", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m23"] },
+  { id:"walk-smc-m24", title:"Half a square, a third of a cube", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m24"] },
+  { id:"walk-smc-m25", title:"Covering with dominoes", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-m25"] },
+  { id:"walk-smc-n15", title:"Seven at a time", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-n15"] },
+  { id:"walk-smc-n16", title:"Which numbers are gaps between squares?", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-n16"] },
+  { id:"walk-smc-f09", title:"Sums that end in 00", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f09"] },
+  { id:"walk-smc-a14", title:"Fold the graph up", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-a14"] },
+  { id:"walk-smc-a15", title:"Make the bottom simpler", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-a15"] },
+  { id:"walk-smc-f10", title:"Find the easy root first", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f10"] },
+  { id:"walk-smc-g15", title:"Slide the tangent", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-g15"] },
+  { id:"walk-smc-g16", title:"Three small triangles", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-g16"] },
+  { id:"walk-smc-f11", title:"How long is the bisector?", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f11"] },
+  { id:"walk-smc-c14", title:"Right angles in a circle", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-c14"] },
+  { id:"walk-smc-c15", title:"The game that starts again", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-c15"] },
+  { id:"walk-smc-f12", title:"Exactly two right hats", group:"Maths competitions: Senior Maths Challenge", mins:1, on:/^comp-maths-smc/, topics:[], walks:["smc-f12"] },
+  { id:"walk-bmo-a01", title:"Three equations at once", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-a01"] },
+  { id:"walk-bmo-i01", title:"One bracket at a time", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-i01"] },
+  { id:"walk-bmo-c01", title:"What never changes?", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c01"] },
+  { id:"walk-bmo-n01", title:"Trapping a square", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n01"] },
+  { id:"walk-bmo-n02", title:"Break up the 252", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n02"] },
+  { id:"walk-bmo-n03", title:"Odd and even powers", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n03"] },
+  { id:"walk-bmo-n04", title:"Only four factors", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n04"] },
+  { id:"walk-bmo-a02", title:"Choose what to put in", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-a02"] },
+  { id:"walk-bmo-a03", title:"Four different factors of 7", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-a03"] },
+  { id:"walk-bmo-i02", title:"Two inequalities in one", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-i02"] },
+  { id:"walk-bmo-i03", title:"Multiply by one", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-i03"] },
+  { id:"walk-bmo-g01", title:"Turn a triangle round", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g01"] },
+  { id:"walk-bmo-g02", title:"Angles that can't change", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g02"] },
+  { id:"walk-bmo-g03", title:"Three equal lengths", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g03"] },
+  { id:"walk-bmo-g04", title:"Proving a tangent", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g04"] },
+  { id:"walk-bmo-c02", title:"Seven points, six triangles", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c02"] },
+  { id:"walk-bmo-c03", title:"A colouring that helps", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c03"] },
+  { id:"walk-bmo-c04", title:"Hot and cold piles", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c04"] },
+  { id:"walk-bmo-m01", title:"Runs that add to 2026", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m01"] },
+  { id:"walk-bmo-m02", title:"A sequence with no shared factors", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m02"] },
+  { id:"walk-bmo-m03", title:"A right angle finds a midpoint", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m03"] },
+  { id:"walk-bmo-m04", title:"Fitting in one more player", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m04"] },
+  { id:"walk-bmo-m05", title:"Start with the smallest prime", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m05"] },
+  { id:"walk-bmo-m06", title:"Squeezed between two bounds", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-m06"] },
+  { id:"walk-bmo-a04", title:"Subtract the twins", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-a04"] },
+  { id:"walk-bmo-a05", title:"Choose your inputs", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-a05"] },
+  { id:"walk-bmo-i04", title:"Simplify before you prove", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-i04"] },
+  { id:"walk-bmo-i05", title:"One fraction at a time", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-i05"] },
+  { id:"walk-bmo-n05", title:"Five squares in a row", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n05"] },
+  { id:"walk-bmo-n06", title:"Primes don't factorise", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n06"] },
+  { id:"walk-bmo-n07", title:"Powers next door", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-n07"] },
+  { id:"walk-bmo-g05", title:"A quarter turn", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g05"] },
+  { id:"walk-bmo-g06", title:"Tangent and bisector", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g06"] },
+  { id:"walk-bmo-g07", title:"Two bisectors, one ratio", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-g07"] },
+  { id:"walk-bmo-c05", title:"Three out of five", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c05"] },
+  { id:"walk-bmo-c06", title:"Friends at a party", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c06"] },
+  { id:"walk-bmo-c07", title:"Copy the other player", group:"Maths competitions: British Maths Olympiad", mins:1, on:/^comp-maths-bmo/, topics:[], walks:["bmo-c07"] }
 ];
 const LESSONS_DONE_KEY = "alevel_maths_lessons_v1";                  // written by lessons/player.js when a lesson is finished
 const LEARN_COURSE_KEY = "alevel_maths_learn_v1";
@@ -2848,11 +2972,11 @@ function renderLearnQuiz(){
         <button class="${(lq.kind==="baseline" || (lq.kind==="topic" && s.passed && !nextItem)) ? "btn-primary" : "btn-ghost"}" id="lqDoneBtn">Go to course path</button>
       </div></section>`;
   }
-  const q = state.current, typed = usesTypedAnswer(q);
+  const q = state.current, mcq = usesChoices(q), typed = usesTypedAnswer(q);
   if(!state.ans) resetAnswerState();
-  const answerBox = typed ? answerBoxHtml(q) : "";
+  const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}</div>` : "";
-  const actions = typed
+  const actions = (mcq || typed)
     ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next question" : "See results"}</button>` : "")
     : state.solutionShown
     ? `<div><p>How did it go?</p><div class="btn-row"><button class="correct" data-lq-r="correct">Got it right</button><button class="silly" data-lq-r="silly">Right idea, silly mistake</button><button class="wrong" data-lq-r="wrong">Got it wrong</button></div></div>`
@@ -2865,7 +2989,7 @@ function renderLearnQuiz(){
     </div>
     <div class="qmeta">${esc(lq.title)} <span class="pill">${esc(q.topic)}</span> <span class="pill">${plural(Math.max(1, parseInt(q.marks)||1), "mark")}</span>${calcPill(q)}</div>
     <div class="prac-grid">
-      <div class="card">${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
       <div class="card prac-side">
         ${answerBox || (!state.solutionShown ? `<div class="sub" style="margin:0;">${esc(lq.subtitle)} Work it out, then show the solution to mark yourself.</div>` : "")}
         ${solHtml}
@@ -2892,7 +3016,7 @@ function renderLearnTopic(){
     <section class="hero hue" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><h2>${esc(stop ? stop.n : t.topic)}</h2><p>${anim.length ? "Watch the lesson or go through the examples, then try the questions." : "Go through the examples, then try the questions."}</p></div><div class="hero-actions"><button class="hero-main" id="learnSkip">Skip to questions</button></div></section>
     ${anim.map(a=>`<a class="lessons-link" href="${esc(lessonHref(a.id, back))}"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 4.5v15l12-7.5z"/></svg></span><span><strong>${esc(a.title)}</strong><small>Animated lesson with a voiceover and subtitles${lessonDone(a.id) ? ". Finished ✓" : ""}</small></span></a>`).join("")}
     ${q ? `<section class="card" id="example"><div class="q-card-head"><h2 style="margin:0;">Example ${l.ex+1} of ${list.length}</h2><span class="pill">${plural(q.marks||1, "mark")}</span></div>
-      <div class="qprompt">${fmtPrompt(q.prompt)}</div>${tableHtml(q, "display")}${figureHtml(q)}
+      <div class="qprompt">${fmtPrompt(q.prompt)}</div>${choicesDisplayHtml(q)}${tableHtml(q, "display")}${figureHtml(q)}
       <ol class="steps" aria-live="polite">${(q.hints||[]).map(h=>`<li class="hint" hidden><strong>Hint:</strong> ${esc(h)}</li>`).join("")}${lines.map(x=>`<li class="step" hidden>${esc(x.text.trim())}</li>`).join("")}</ol>
       <div class="btn-row"><button class="btn-primary" id="stepBtn">Show the first step</button>${(q.hints||[]).length ? `<button class="btn-ghost" id="hintBtn">Give me a hint</button>` : ""}<button class="btn-ghost" id="stepAllBtn">Show it all</button>
       <button class="btn-primary" id="exNextBtn" hidden>${l.ex+1<list.length ? "Next example" : "Start the questions"}</button>${l.ex ? `<button class="btn-ghost" id="exBackBtn">Previous example</button>` : ""}</div></section>` : `<div class="card">There are no worked examples for this topic yet.</div>`}${examinerTipsHtml([t.topic])}`;
@@ -2952,7 +3076,7 @@ function renderHome(){
   const optionName = s=>{
     const science = s.name.match(/(Biology|Chemistry|Physics) \(AQA (?:Trilogy|Triple), (\w+)\)/);
     if(science) return `${science[1]} <small>${science[2]}</small>`;
-    const [, letter, board] = s.name.match(/ ?([AB])? \((.+)\)$/) || [];
+    const [, letter, board] = s.name.match(/(?: ([AB]))? \((.+)\)$/) || [];
     return esc(board ? board + (letter ? " " + letter : "") : s.name);
   };
   const option = s=>{
@@ -2960,12 +3084,12 @@ function renderHome(){
     return `<button class="book-option hue" style="--c:${subjectLook(s.id).c}" data-open-subject="${s.id}" aria-label="${esc(s.name)}"><span>${optionName(s)}</span>${g ? `<b class="book-grade" style="background:${g.color}26;" title="${sm.pct}% from ${sm.count} answered">${g.grade}</b>` : `<i aria-hidden="true">›</i>`}</button>`;
   };
   // Phones show one level at a time, so the page stays short.
-  state.homeLevel ??= lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
-  const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level"].map(level=>{
+  state.homeLevel ??= lastSid && isCompetition(lastSid) ? "Competitions" : lastSid && subjectInfo(lastSid).group.startsWith("Admissions") ? "Admissions" : lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
+  const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"],["Competitions","Contests"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level","Competitions"].map(level=>{
     const books = [...new Set(SUBJECTS.filter(s=>s.group.startsWith(level)).map(s=>s.group))];
-    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml() : ""}<div class="books">${books.map(g=>{
+    return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : level==="Admissions" ? " shelf-admissions" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml() : ""}<div class="books">${books.map(g=>{
       const look = groupLook(g), subs = SUBJECTS.filter(s=>s.group===g);
-      return `<article class="book hue${/Science \(/.test(g) ? " book-sci" : ""}" style="--c:${look.c}"><header>${stampHtml(look.g)}<h3>${esc(g.replace(/^(GCSE|A-Level) /,"").replace(" (AQA)"," AQA"))}</h3></header><div class="book-options">${subs.map(option).join("")}</div></article>`;
+      return `<article class="book hue${/Science \(/.test(g) ? " book-sci" : ""}" style="--c:${look.c}"><header>${stampHtml(look.g)}<h3>${esc(g.replace(/^(GCSE|A-Level|Admissions|Competitions) /,"").replace(" (AQA)"," AQA"))}</h3></header><div class="book-options">${subs.map(option).join("")}</div></article>`;
     }).join("")}</div></section>`;
   }).join("");
   return `
@@ -3882,7 +4006,8 @@ function acceptedList(o){
   if(o.answer!==undefined && o.answer!==null && o.answer!=="") out.push(o.answer);
   return out.map(String).filter(s=>s.trim()!=="");
 }
-function usesTypedAnswer(q){ return !!(q && isGcseMaths(subjectOf(q)) && answerSpec(q)); }
+function usesChoices(q){ return !!(q && Array.isArray(q.choices) && q.choices.length>=2 && /^[A-H]$/i.test(String(q.answer||"").trim())); }
+function usesTypedAnswer(q){ return !!(q && !usesChoices(q) && (isGcseMaths(subjectOf(q)) || isCompetition(subjectOf(q))) && answerSpec(q)); }
 
 // ---- answer checking ----
 function normAns(raw){
@@ -3962,7 +4087,45 @@ function partFilled(i, p){
 }
 
 // ---- state for the current card ----
-function resetAnswerState(){ state.ans = { tries:0, drafts:{}, ok:{}, sup:{}, bad:{}, result:null, feedback:"", attempt:null }; }
+function resetAnswerState(){ state.ans = { tries:0, drafts:{}, ok:{}, sup:{}, bad:{}, choice:null, result:null, feedback:"", attempt:null }; }
+function choicesDisplayHtml(q, showResult = false){
+  if(!usesChoices(q)) return "";
+  const right = String(q.answer||"").trim().toUpperCase(), picked = String(q.choice||"").trim().toUpperCase();
+  return `<ol class="mcq-print">${q.choices.map((c, i)=>{
+    const letter = String.fromCharCode(65+i);
+    const cls = showResult ? (letter===right ? ' class="ok"' : picked===letter ? ' class="bad"' : "") : "";
+    const tag = showResult ? (letter===right ? " ✓" : picked===letter ? " ✗" : "") : "";
+    return `<li${cls}><b>(${letter})</b><span>${esc(c)}${tag}</span></li>`;
+  }).join("")}</ol>`;
+}
+function choiceBoxHtml(q){
+  const a = state.ans || (resetAnswerState(), state.ans);
+  const right = String(q.answer||"").trim().toUpperCase();
+  const rows = q.choices.map((c, i)=>{
+    const letter = String.fromCharCode(65+i), picked = a.choice===letter, isRight = letter===right;
+    const cls = a.result ? (isRight ? " ok" : picked ? " bad" : "") : (picked ? " picked" : "");
+    const mark = a.result ? (isRight ? '<span class="mcq-mark" aria-hidden="true">✓</span>' : picked ? '<span class="mcq-mark" aria-hidden="true">✗</span>' : "") : "";
+    return `<button type="button" class="mcq-opt${cls}" data-mcq="${letter}" aria-pressed="${picked}" ${a.result ? "disabled" : ""}><span class="mcq-letter">${letter}</span><span class="mcq-text">${esc(c)}</span>${mark}</button>`;
+  }).join("");
+  const head = a.result
+    ? `<div class="ans-result ${a.result==="correct" ? "ok" : "bad"}" role="status" aria-live="polite">${a.result==="correct" ? `✓ Correct — option ${right}!` : `✗ Not quite — you chose ${a.choice}, correct answer is ${right}.`}</div>`
+    : `<div class="mcq-head"><span>Choose one answer</span><span>${q.calculator===false ? "No calculator" : ""}</span></div>`;
+  return `<div class="mcq-box">${head}<div class="mcq-list" role="group" aria-label="Answer choices">${rows}</div>
+    ${a.feedback ? `<div class="ans-feedback" role="status">${esc(a.feedback)}</div>` : ""}
+    ${a.result ? "" : `<button type="button" class="btn-primary" id="checkChoiceBtn" ${a.choice ? "" : "disabled"}>Check answer</button>`}</div>`;
+}
+function checkChoiceAnswer(){
+  const q = state.current, a = state.ans;
+  if(!q || !usesChoices(q) || a.result) return;
+  if(!a.choice){ a.feedback = "Pick an option first."; render(); return; }
+  const right = String(q.answer||"").trim().toUpperCase();
+  const result = a.choice===right ? "correct" : "wrong";
+  a.result = result; a.feedback = "";
+  state.solutionShown = true;
+  a.attempt = recordRating(result, state.hintIndex, { auto:true, choice:a.choice, hintsUsed:state.hintIndex });
+  render();
+  const nb = document.getElementById("nextQBtn"); if(nb) nb.focus();
+}
 function prettyAnswer(s){
   const str = String(s);
   const m = str.trim().match(/^(-?\d+\s+)?(-?\d+)\s*\/\s*(\d+)$/);
@@ -4086,7 +4249,23 @@ function insertAtCursor(el, text){
   state.ans.drafts[el.dataset.ans] = el.value;
 }
 function attachAnswerHandlers(){
-  if((state.screen!=="practice" && state.screen!=="learnQuiz") || !state.current || !usesTypedAnswer(state.current)) return;
+  if((state.screen!=="practice" && state.screen!=="learnQuiz") || !state.current) return;
+  const mcq = usesChoices(state.current), typed = usesTypedAnswer(state.current);
+  if(!mcq && !typed) return;
+  if(mcq){
+    document.querySelectorAll("[data-mcq]").forEach(b=>{ b.onclick = ()=>{
+      if(state.ans.result) return;
+      state.ans.choice = b.dataset.mcq; state.ans.feedback = "";
+      document.querySelectorAll("[data-mcq]").forEach(x=>{
+        const on = x.dataset.mcq===state.ans.choice;
+        x.classList.toggle("picked", on); x.setAttribute("aria-pressed", String(on));
+      });
+      document.querySelector(".mcq-box .ans-feedback")?.remove();
+      const cb = document.getElementById("checkChoiceBtn"); if(cb) cb.disabled = false;
+    }; });
+    const cb = document.getElementById("checkChoiceBtn"); if(cb) cb.onclick = checkChoiceAnswer;
+  }
+  if(typed){
   const btn = document.getElementById("checkAnsBtn"); if(btn) btn.onclick = checkTypedAnswer;
   document.querySelectorAll("[data-ans]").forEach(el=>{
     el.oninput = ()=>{ readDrafts(); el.classList.remove("bad"); };
@@ -4116,6 +4295,7 @@ function attachAnswerHandlers(){
       if(el) el.focus();
     };
   });
+  }
   const nb = document.getElementById("nextQBtn");
   if(nb) nb.onclick = ()=>{ if(state.screen==="learnQuiz"){ advanceLearnQuiz(state.ans.result); return; } nextQuestion(); render(); window.scrollTo(0,0); };
 }
@@ -4184,7 +4364,7 @@ function paperQuestionFilter(){
   const cutoffs = bandCutoffs(sid);
   const states = loadQStates();
   return q => calcAllows(q) && !states[q.id]?.suspended &&
-    (!paper.difficulties || paper.difficulties.has(difficultyOf(q.marks, sid, cutoffs).key));
+    (!paper.difficulties || paper.difficulties.has(difficultyOf(q, sid, cutoffs).key));
 }
 // Ready-made papers: papers/<subject id>.json lists fixed sets of question ids. The paper and mark scheme
 // are built from the question bank when opened, and saved as a PDF with the same print button as other papers.
@@ -4214,9 +4394,11 @@ function readyPapersHtml(){
       <div class="rp-links"><button type="button" class="link-btn" data-ready-paper="${key}" data-ready-view="paper" aria-label="Open ${name}">Paper</button><button type="button" class="link-btn" data-ready-paper="${key}" data-ready-view="ms" aria-label="Open the mark scheme for ${name}">Mark scheme</button></div></li>`;
   };
   const group = (kind, title, text)=>`<section><h3>${title}</h3><p class="sub">${text}</p><ul class="rp-list">${list.filter(p=>p.kind===kind).map(row).join("")}</ul></section>`;
-  return `<div class="card rp-card">${group("practice","Practice papers","Full papers with the length, timing and topic split of the real exam. Open one to work on screen, print it or save it as a PDF.")}${group("grade","Target grade papers","Shorter papers pitched around one grade. Grades are estimates, and some questions also appear in the practice papers.")}</div>`;
+  return `<div class="card rp-card">${group("practice","Practice papers","Full papers with the length, timing and topic split of the real exam. Open one to work on screen, print it or save it as a PDF.")}${!list.some(p=>p.kind==="grade") ? "" : isAdmissions(sid) ? group("grade","Focused practice sets","Shorter practice sets pitched by difficulty. Some questions also appear in the full practice papers.") : group("grade","Target grade papers","Shorter papers pitched around one grade. Grades are estimates, and some questions also appear in the practice papers.")}</div>`;
 }
 function readyMaterials(sid, calc){
+  if(isCompetition(sid)) return "pen, pencil, eraser, rough paper, ruler"+(sid==="comp-maths-bmo" ? " and a pair of compasses" : "")+". No calculator.";
+  if(isAdmissions(sid)) return "rough working paper or an erasable notebook (the real test is taken on a computer with an erasable booklet). No calculator or formula booklet.";
   const out = ["black pen", "HB pencil", "eraser", "ruler"];
   if(sid.startsWith("gcse-maths")) out.push("protractor", "pair of compasses");
   if(sid.startsWith("alevel") && sid.includes("maths")) out.push("your exam board's formulae booklet");
@@ -4227,26 +4409,30 @@ function readyMaterials(sid, calc){
 }
 function readyHeaderHtml(doc, kind){
   const s = subjectInfo(doc.subject), p = doc.ready, scale = (GRADE_SCALES[s.grades] || GRADE_BOUNDARIES).filter(g=>g.grade!=="U");
+  const comp = isCompetition(doc.subject), adm = isAdmissions(doc.subject), own = comp ? "This is a kelvincard practice paper with our own questions. The competition's organisers did not write it and have not approved it." : "This is a kelvincard practice paper. It is not an exam board paper, and no exam board has approved it.";
   const about = p.kind==="grade"
-    ? `This paper is pitched around grade ${esc(p.grade)}. The level of each question is our estimate.`
-    : "This paper follows the length, timing and topic split of the real exam. Question styles may differ.";
-  const own = "This is a kelvincard practice paper. It is not an exam board paper, and no exam board has approved it.";
+    ? (adm ? `This is a shorter practice set pitched at ${esc(p.grade)} difficulty. The difficulty of each question is our estimate.` : `This paper is pitched around grade ${esc(p.grade)}. The level of each question is our estimate.`)
+    : (adm ? "This paper follows the length, timing and topic mix of the real exam. The real test is computer-based with an erasable booklet." : "This paper follows the length, timing and topic split of the real exam. Question styles may differ.");
   const used = new Set(doc.questions.flatMap(q=>solutionLines(q.solution).flatMap(l=>l.marks.map(m=>m[0]))));
   if(kind==="ms") return `<div class="pd-head"><div class="pd-site">kelvincard.co.uk</div><h1>${esc(s.name)}</h1><div class="pd-title">${esc(p.title)}: mark scheme</div>
     <div class="pd-meta">${doc.questions.length} questions · <strong>Total ${doc.total} marks</strong></div>
-    <div class="pd-key"><strong>Key:</strong> ${Object.entries(MARK_INFO).filter(([k])=>used.has(k)).map(([k,v])=>`<span class="mk mk-${k}">${k}</span> ${esc(v)}`).join(" · ")}. The badge shows the mark earned on that line.</div>
-    ${p.kind==="practice" ? `<h3 class="pd-sub">Estimated grade boundaries</h3><table class="ls-plan"><tr><th>Grade</th>${scale.map(g=>`<td>${esc(g.grade)}</td>`).join("")}</tr><tr><th>Marks out of ${doc.total}</th>${scale.map(g=>`<td>${Math.ceil(doc.total*g.min/100)}</td>`).join("")}</tr></table><p class="pd-meta">These are rough guides. Real boundaries change every year.</p>` : ""}
+    ${comp || adm ? `<div class="pd-key">${esc(p.note || "1 mark per correct option; no negative marking.")}</div>` : `<div class="pd-key"><strong>Key:</strong> ${Object.entries(MARK_INFO).filter(([k])=>used.has(k)).map(([k,v])=>`<span class="mk mk-${k}">${k}</span> ${esc(v)}`).join(" · ")}. The badge shows the mark earned on that line.</div>`}
+    ${p.kind==="practice" && !comp ? `<h3 class="pd-sub">Estimated grade boundaries</h3><table class="ls-plan"><tr><th>Grade</th>${scale.map(g=>`<td>${esc(g.grade)}</td>`).join("")}</tr><tr><th>Marks out of ${doc.total}</th>${scale.map(g=>`<td>${Math.ceil(doc.total*g.min/100)}</td>`).join("")}</tr></table><p class="pd-meta">These are rough guides. Real boundaries change every year.</p>` : ""}
     <p class="pd-meta">${own}</p></div>`;
   const calcText = doc.calc==="noncalc" ? "You must not use a calculator." : doc.calc==="calc" ? "You may use a calculator." : "";
   return `<div class="pd-head rp-cover"><div class="pd-site">kelvincard.co.uk</div><h1>${esc(s.name)}</h1><div class="pd-title">${esc(p.title)}</div>
     <div class="rp-facts"><span>Time: <strong>${readyTime(p.minutes)}</strong></span><span>Total: <strong>${doc.total} marks</strong></span></div>
     <div class="pd-cand"><span>Name ______________________________</span><span>Date ______________</span><span>Score ______ / ${doc.total}</span></div>
     <div class="pd-instr"><strong>You will need</strong><p>${esc(readyMaterials(doc.subject, doc.calc).replace(/^./, c=>c.toUpperCase()))}</p></div>
-    <div class="pd-instr"><strong>Instructions</strong><ul><li>Answer all the questions in the spaces provided.</li>${calcText ? `<li>${calcText}</li>` : ""}<li>Show all your working.</li><li>Check your answers if you have time at the end.</li></ul></div>
+    <div class="pd-instr"><strong>Instructions</strong><ul>${adm ? `<li>Choose one option for each question. There is no negative marking.</li>` : `<li>Answer all the questions in the spaces provided.</li>`}${calcText ? `<li>${calcText}</li>` : ""}${adm || (comp && doc.subject!=="comp-maths-bmo") ? "" : `<li>Show all your working.</li>`}<li>Check your answers if you have time at the end.</li></ul></div>
     <div class="pd-instr"><strong>Information</strong><ul><li>There are ${doc.questions.length} questions. The marks for each one are shown in brackets.</li><li>${about}</li>${p.note ? `<li>${esc(p.note)}</li>` : ""}<li>${own}</li></ul></div></div>`;
 }
 function readySectionHtml(doc, i){ const x = doc.heads?.[i]; return x ? `<div class="ls-head"><div>${esc(x.name)}</div><span>${x.marks} marks</span></div>` : ""; }
+function mcqPaperAnswerHtml(q){
+  return `<div class="pd-work" style="min-height:44px"></div><div class="mcq-paper-ans">Circle one:${q.choices.map((_,i)=>`<span>${String.fromCharCode(65+i)}</span>`).join("")}</div>`;
+}
 function readyAnswerHtml(q, sid){
+  if(usesChoices(q)) return mcqPaperAnswerHtml(q);
   if(sid.includes("maths")) return answerLinesHtml(q, 34);
   const m = q.marks||1; return `<div class="rp-lines" style="height:${8.5*Math.min(18, m*2 + (m>1 ? 1 : 0))}mm"></div>`;
 }
@@ -4272,7 +4458,7 @@ function renderPaperSetup(){
   const options = `${!isGcseMaths() && paperCategories().length>1 ? `<label class="field" for="paperCat">Paper</label>
       <select id="paperCat" class="paper-select">${paperCategories().map(c=>`<option value="${esc(c)}" ${c===paperCategory()?"selected":""}>${esc(paperCategoryName(c))}</option>`).join("")}</select>` : ""}
       <label class="field" for="paperMarks">Total marks</label>
-      <div class="paper-chips">${[20,40,60,80,100].map(n=>`<button type="button" class="icon-btn${paper.marks===n?" accent":""}" data-paper-marks="${n}">${n}</button>`).join("")}</div>
+      <div class="paper-chips">${(isAdmissions() ? [10,15,20,27,40] : [20,40,60,80,100]).map(n=>`<button type="button" class="icon-btn${paper.marks===n?" accent":""}" data-paper-marks="${n}">${n}</button>`).join("")}</div>
       <input type="number" id="paperMarks" min="5" max="200" value="${paper.marks}" aria-label="Total marks">
       <fieldset class="paper-difficulty">
         <legend>Difficulty</legend>
@@ -4280,7 +4466,7 @@ function renderPaperSetup(){
           ${bands.map(([key, label])=>`<label class="chk"><input type="checkbox" data-paper-difficulty="${key}" ${paper.difficulties.has(key)?"checked":""}> <span>${esc(label)}</span></label>`).join("")}
         </div>
       </fieldset>
-      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() ? extraPagesToggleHtml() : "")}`;
+      ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : (!isGcse() && !isAdmissions() ? extraPagesToggleHtml() : "")}`;
   return subjectHeadHtml() + readyPapersHtml() + workHtml(main, options, `<div class="side-count">${paper.topics.length} topic${paper.topics.length===1?"":"s"} selected · up to ${avail} marks</div>
     ${paper.error ? `<div class="auth-msg err" role="alert">${esc(paper.error)}</div>` : ""}
     <button class="btn-primary" id="paperGoBtn">Generate paper</button>`);
@@ -4369,6 +4555,7 @@ function buildPaper(){
 }
 function suggestedMinutes(total, sid){ return Math.max(5, Math.round(total*minutesPerMark(sid)/5)*5); }
 function answerLinesHtml(q, perMark = 30){
+  if(usesChoices(q)) return mcqPaperAnswerHtml(q);
   const spec = answerSpec(q);
   const parts = spec ? spec.filter(p=>!p.table) : [];
   const space = Math.min(260, Math.max(perMark<30 ? 30 : 56, (q.marks||1) * perMark));
@@ -4378,8 +4565,8 @@ function answerLinesHtml(q, perMark = 30){
 }
 function paperHeaderHtml(doc, kind){
   if(doc.ready) return readyHeaderHtml(doc, kind);
-  const s = subjectInfo(doc.subject);
-  const calcText = doc.calc==="calc" ? "Calculator allowed" : doc.calc==="noncalc" ? "Non-calculator: you must not use a calculator" : doc.calc==="mixed" ? "Calculator allowed only for questions marked 🧮" : "";
+  const s = subjectInfo(doc.subject), adm = isAdmissions(doc.subject);
+  const calcText = adm ? "Non-calculator: you must not use a calculator or formula booklet" : doc.calc==="calc" ? "Calculator allowed" : doc.calc==="noncalc" ? "Non-calculator: you must not use a calculator" : doc.calc==="mixed" ? "Calculator allowed only for questions marked 🧮" : "";
   return `<div class="pd-head">
     <div class="pd-site">kelvincard.co.uk</div>
     <h1>${esc(s.name)}</h1>
@@ -4387,9 +4574,9 @@ function paperHeaderHtml(doc, kind){
     <div class="pd-meta">Paper ${esc(doc.code)} · ${new Date(doc.created).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})} · ${doc.questions.length} questions · <strong>Total ${doc.total} marks</strong>${kind==="ms" ? "" : ` · Suggested time ${suggestedMinutes(doc.total, doc.subject)} minutes`}</div>
     ${kind==="ms" ? "" : `<div class="pd-cand"><span>Name ______________________________</span><span>Score ______ / ${doc.total}</span></div>
     <div class="pd-instr"><strong>Instructions</strong><ul>
-      <li>Answer all questions in the spaces provided.</li><li>Show all your working: marks are given for method.</li>
+      ${adm ? `<li>Choose one option for each question. There is no negative marking.</li>` : `<li>Answer all questions in the spaces provided.</li><li>Show all your working: marks are given for method.</li>`}
       ${calcText ? `<li>${esc(calcText)}</li>` : ""}<li>The marks for each question are shown in brackets.</li></ul></div>`}
-    ${kind==="ms" ? `<div class="pd-key"><strong>Key:</strong> ${Object.entries(MARK_INFO).map(([k,v])=>`<span class="mk mk-${k}">${k}</span> ${esc(v)}`).join(" · ")}. The badge shows the mark earned on that line.</div>` : ""}
+    ${kind==="ms" ? (adm ? `<div class="pd-key">1 mark per correct option; no negative marking.</div>` : `<div class="pd-key"><strong>Key:</strong> ${Object.entries(MARK_INFO).map(([k,v])=>`<span class="mk mk-${k}">${k}</span> ${esc(v)}`).join(" · ")}. The badge shows the mark earned on that line.</div>`) : ""}
   </div>`;
 }
 // A-Level papers: each question starts on a new lined page, plus one extra lined page for every
@@ -4414,7 +4601,7 @@ function alevelPaperHtml(doc){
   return `<article class="paper-doc al-paper" id="paperDoc">${paperHeaderHtml(doc,"paper")}${pages}</article>`;
 }
 function paperDocHtml(doc){
-  if(!isGcse(doc.subject) && !doc.lesson && !doc.ready) return alevelPaperHtml(doc);
+  if(!isGcse(doc.subject) && !isAdmissions(doc.subject) && !doc.lesson && !doc.ready) return alevelPaperHtml(doc);
   const qs = doc.questions.map((q,i)=>`${lessonSectionHtml(doc, i, true)}${readySectionHtml(doc, i)}<section class="pd-q" data-ink-group="${esc(paperInkKey(doc, q))}">
       <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${doc.ready ? "" : esc(q.topic)}${isGcseMaths(doc.subject) && typeof q.calculator==="boolean" && doc.calc==="mixed" ? (q.calculator ? " · 🧮 calculator" : " · ✏️ non-calculator") : ""}${doc.lesson ? ` · ${q.marks||1} mark${(q.marks||1)===1?"":"s"}` : ""}</span></div>
       ${inkQuestionHtml(q, "display")}
@@ -4425,6 +4612,10 @@ function paperDocHtml(doc){
 }
 function msDocHtml(doc){
   const summary = doc.questions.map((q,i)=>{
+    if(usesChoices(q)){
+      const letter = String(q.answer||"").trim().toUpperCase(), idx = letter.charCodeAt(0)-65, opt = q.choices[idx];
+      return `<tr><td>${i+1}</td><td><strong>${esc(letter)}</strong>${opt ? ` — ${esc(opt)}` : ""}</td><td>${q.marks||1}</td></tr>`;
+    }
     const spec = answerSpec(q);
     const ans = spec ? spec.filter(p=>!p.table).map(p=>`${p.prefix ? esc(p.prefix)+" " : p.label && p.label!=="answer" ? `(${esc(p.label)}) ` : ""}${prettyAnswer(p.display)}`).join(spec.some(p=>p.group) ? ", " : "; ") : "";
     return `<tr><td>${i+1}</td><td>${ans || (spec && spec.some(p=>p.table) ? "Table: see below" : "See worked solution")}${spec && spec.some(p=>p.table) && ans ? "; table: see below" : ""}</td><td>${q.marks||1}</td></tr>`;
@@ -4433,14 +4624,14 @@ function msDocHtml(doc){
     const tagged = hasMarkTags(q);
     return `${lessonSectionHtml(doc, i)}${readySectionHtml(doc, i)}<section class="pd-q ms-q">
       <div class="pd-qhead"><span class="pd-num">${i+1}</span><span class="pd-qmeta">${esc(q.topic)} · ${q.marks||1} mark${(q.marks||1)===1?"":"s"}${q.inspiredBy ? ` · ${esc(q.inspiredBy)}` : ""}</span></div>
-      ${doc.lesson ? `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${figureHtml(q)}` : ""}
+      ${doc.lesson ? `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${choicesDisplayHtml(q)}${figureHtml(q)}` : ""}
       ${q.table ? diagramHtml({table:q.table}, "answers") : ""}
       ${doc.lesson && (q.hints||[]).length ? `<div class="ls-hints"><strong>Prompts if stuck:</strong><ul style="margin:0;padding-left:18px;">${q.hints.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
       <div class="ms-sol">${solutionHtml(q.solution)}${altHtml(q, true)}</div>
-      ${tagged ? "" : `<div class="ms-note">Total ${q.marks||1} mark${(q.marks||1)===1?"":"s"}. A line-by-line mark breakdown isn't available for this question yet: award marks for correct method and a correct final answer.</div>`}
+      ${tagged || isCompetition(doc.subject) || isAdmissions(doc.subject) || usesChoices(q) ? "" : `<div class="ms-note">Total ${q.marks||1} mark${(q.marks||1)===1?"":"s"}. A line-by-line mark breakdown isn't available for this question yet: award marks for correct method and a correct final answer.</div>`}
     </section>`;
   }).join("");
-  const glance = !doc.ready || doc.questions.some(q=>answerSpec(q));
+  const glance = !doc.ready || doc.questions.some(q=>answerSpec(q) || usesChoices(q));
   return `<article class="paper-doc${doc.ready ? " rp-doc" : ""}" id="msDoc">${doc.lesson ? lessonHeaderHtml(doc,"ms") : paperHeaderHtml(doc,"ms")}
     ${glance ? `<h3 class="pd-sub">Answers at a glance</h3>
     <div class="qtable-wrap"><table class="qtable pd-summary"><tr><th>Q</th><th>Answer</th><th>Marks</th></tr>${summary}</table></div>` : ""}
@@ -4459,7 +4650,7 @@ function renderPaperView(){
         ${doc.assigned || doc.ready ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
       </div>
       ${isAdmin && students.view && doc.lesson && !doc.assigned ? `<div class="btn-row"><button class="btn-primary" id="paperAssignBtn">Set for @${esc(students.view.username)}</button></div>` : ""}
-      ${!isGcse(doc.subject) && !doc.lesson && !doc.ready && paper.view==="paper" ? extraPagesToggleHtml() : ""}
+      ${!isGcse(doc.subject) && !isAdmissions(doc.subject) && !doc.lesson && !doc.ready && paper.view==="paper" ? extraPagesToggleHtml() : ""}
       <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save as a deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise on screen</button></div>
     </div>
     <div class="paper-pages">${paper.view==="ms" ? msDocHtml(doc) : paperDocHtml(doc)}</div>`;
@@ -4541,16 +4732,21 @@ function openLesson(){
   if(!lesson.topics.length && state.selected.length<=LESSON.maxTopics) lesson.topics = [...state.selected];
   lesson.error = "";
 }
-function minutesPerMark(sid){ return isGcse(sid) ? 1.1 : 1.2; }
+function minutesPerMark(sid){ return sid==="comp-maths-smc" ? .9 : sid==="comp-maths-kangaroo" ? .6 : sid==="comp-maths-bmo" ? 3.5 : sid==="admissions-tmua" ? 3.75 : sid==="admissions-esat" ? 1.5 : isGcse(sid) ? 1.1 : 1.2; }
 function markUsed(q, used){ used.add(questionFamily(q)); used.add(questionShape(q)); }
 function isUsed(q, used){ return used.has(questionFamily(q)) || used.has(questionShape(q)); }
 function lessonPool(topics, used){
   const states = loadQStates();
   return shuffleArr(topics.flatMap(t=>t.questions.filter(q=>calcAllows(q) && !states[q.id]?.suspended && !isUsed(q, used)).map(q=>({...q, topic:t.topic}))));
 }
+function lessonTarget(sid = currentSubject()){
+  if(sid==="admissions-tmua") return { marks:15, starter:3, mins:"55 to 65" };
+  if(sid==="admissions-esat") return { marks:27, starter:5, mins:"45 to 55" };
+  return { marks:LESSON.marks, starter:LESSON.starterQuestions, mins:isGcse(sid) ? "65 to 75" : "70 to 80" };
+}
 // Random short questions, from different topics where possible.
-function pickStarter(topics, used){
-  const pool = lessonPool(topics, used), want = LESSON.starterQuestions;
+function pickStarter(topics, used, want = LESSON.starterQuestions){
+  const pool = lessonPool(topics, used);
   const families = max=>new Set(pool.filter(q=>(q.marks||1)<=max).map(questionFamily)).size;
   let cap = 2;
   while(cap<20 && families(cap)<(cap<3 ? want*2 : want)) cap++;       // some subjects have few 1–2 mark questions
@@ -4572,7 +4768,7 @@ function pickLadder(topic, marks, used, usedIds){
   const fill = (taken, stopAt)=>{
     for(let i=0, misses=0; misses<3 && left>stopAt; i++){
       const band = ["easy","medium","hard"][i%3];
-      const q = pool.find(x=>difficultyOf(x.marks, sid, cut).key===band && (x.marks||1)<=left && !out.includes(x) && !taken(x));
+      const q = pool.find(x=>difficultyOf(x, sid, cut).key===band && (x.marks||1)<=left && !out.includes(x) && !taken(x));
       if(q){ take(q); misses = 0; } else misses++;
     }
   };
@@ -4585,22 +4781,22 @@ function buildLesson(){
   const all = getAllTopics().filter(t=>t.questions.length>0);
   const chosen = lesson.topics.map(n=>all.find(t=>t.topic===n)).filter(Boolean);
   if(chosen.length<LESSON.minTopics || chosen.length>LESSON.maxTopics) return { error:"Pick 2 or 3 topics." };
-  const sid = currentSubject(), used = new Set(), perMark = minutesPerMark(sid);
+  const sid = currentSubject(), used = new Set(), perMark = minutesPerMark(sid), lt = lessonTarget(sid);
   const others = all.filter(t=>!lesson.topics.includes(t.topic));
   // The starter leaves a chosen topic alone when it only has a few questions, so its own section can use them.
   const familiesOf = t=>new Set(lessonPool([t], new Set()).map(questionFamily));
   const reserved = new Set(chosen.map(familiesOf).filter(f=>f.size<8).flatMap(f=>[...f]));
-  const starterFrom = ts=>{ const taken = new Set(reserved), qs = pickStarter(ts, taken); if(qs.length===LESSON.starterQuestions) qs.forEach(q=>markUsed(q, used)); return qs; };
+  const starterFrom = ts=>{ const taken = new Set(reserved), qs = pickStarter(ts, taken, lt.starter); if(qs.length===lt.starter) qs.forEach(q=>markUsed(q, used)); return qs; };
   let starter = starterFrom(lesson.starter==="same" ? chosen : others);
-  if(starter.length<LESSON.starterQuestions) starter = starterFrom(all);
-  if(starter.length<LESSON.starterQuestions) return { error:"There aren't enough questions for a starter with these settings. Try the Both paper type." };
+  if(starter.length<lt.starter) starter = starterFrom(all);
+  if(starter.length<lt.starter) return { error:"There aren't enough questions for a starter with these settings. Try the Both paper type." };
   const sum = qs=>qs.reduce((n,q)=>n+(q.marks||1),0);
   const starterMinutes = Math.min(20, Math.max(10, Math.round(sum(starter)*perMark/5)*5));
   const sections = [{ title:"Starter", questions:starter, from:0, to:starterMinutes }];
-  const inLesson = ()=>new Set(sections.flatMap(s=>s.questions.map(q=>q.id))), marksLeft = ()=>LESSON.marks - sum(sections.flatMap(s=>s.questions));
+  const inLesson = ()=>new Set(sections.flatMap(s=>s.questions.map(q=>q.id))), marksLeft = ()=>lt.marks - sum(sections.flatMap(s=>s.questions));
   for(let i=0; i<chosen.length; i++){
     // Share what's left between the topics still to come. A long starter must not squeeze them out.
-    const qs = pickLadder(chosen[i], Math.max(10, Math.round(marksLeft()/(chosen.length-i))), used, inLesson());
+    const qs = pickLadder(chosen[i], Math.max(isAdmissions(sid) ? 4 : 10, Math.round(marksLeft()/(chosen.length-i))), used, inLesson());
     if(!qs.length) return { error:`There aren't enough ${chosen[i].topic} questions with these settings.` };
     sections.push({ title:chosen[i].topic, questions:qs });
   }
@@ -4639,15 +4835,16 @@ function renderLessonSetup(){
   const main = topicPickerHtml(topics, { isOn:t=>lesson.topics.includes(t.topic),
     tools: n ? `<button class="btn-ghost" id="lessonClearBtn">Clear</button>` : "",
     row:t=>{ const on = lesson.topics.includes(t.topic); return topicTileHtml(t, "data-lesson-topic", on, !on && n>=LESSON.maxTopics, `${t.questions.length} questions`); } });
+  const lt = lessonTarget(currentSubject());
   const options = `<label class="field">Starter questions from</label>
       <div class="seg" role="group" aria-label="Starter questions from">${[["other","Other topics"],["same","These topics"]].map(([v,l])=>`<button type="button" data-lesson-starter="${v}" class="${lesson.starter===v?"on":""}" aria-pressed="${lesson.starter===v}">${l}</button>`).join("")}</div>
       ${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
       <label class="field">What's in the lesson</label>
-      <ul class="plan-list"><li><b>Length</b><span>About ${LESSON.marks} marks, usually ${isGcse(currentSubject()) ? "65 to 75" : "70 to 80"} minutes</span></li><li><b>Starter</b><span>5 random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
+      <ul class="plan-list"><li><b>Length</b><span>About ${lt.marks} marks, usually ${lt.mins} minutes</span></li><li><b>Starter</b><span>${lt.starter} random short questions</span></li><li><b>Main</b><span>${n>=2 ? lesson.topics.map(esc).join(", then ") : "2 or 3 topics"}, each from easier to harder</span></li><li><b>Review</b><span>Last 5 minutes</span></li></ul>`;
   const status = n===0 ? "Pick 2 or 3 topics" : n===1 ? "1 topic picked. Pick 1 or 2 more" : `${n} topics picked${n===LESSON.maxTopics ? "" : ". You can add 1 more"}`;
   return subjectHeadHtml() + workHtml(main, options, `<div class="side-count" aria-live="polite">${status}</div>
     ${lesson.error ? `<div class="auth-msg err" role="alert">${esc(lesson.error)}</div>` : ""}
-    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan a ${LESSON.marks}-mark lesson</button>`);
+    <button class="btn-primary" id="lessonGoBtn" ${n<LESSON.minTopics?"disabled":""}>Plan a ${lt.marks}-mark lesson</button>`);
 }
 // Works for lessons set before the length changed too: the review follows the last topic.
 function lessonMinutes(doc){ return doc.lesson.plan[doc.lesson.plan.length-1].to + LESSON.review; }
@@ -5596,7 +5793,16 @@ const GRADE_SCALES = {
     {grade:"3", min:13, color:"#c96a3e"}, {grade:"U", min:0,  color:"#b4432f"}],
   "gcse-foundation": [
     {grade:"5", min:70, color:"#14b8a6"}, {grade:"4", min:52, color:"#2e7d4f"}, {grade:"3", min:35, color:"#b8860b"},
-    {grade:"2", min:20, color:"#cf9a3e"}, {grade:"1", min:7,  color:"#c96a3e"}, {grade:"U", min:0,  color:"#b4432f"}]
+    {grade:"2", min:20, color:"#cf9a3e"}, {grade:"1", min:7,  color:"#c96a3e"}, {grade:"U", min:0,  color:"#b4432f"}],
+  // Maths competitions: the 2026 awards as rough percentages. The certificates go up to Gold, and the top band is the score that led to BMO Round 1.
+  "comp-smc": [{grade:"Gold+", min:81, color:"#14b8a6"}, {grade:"Gold", min:57, color:"#b8860b"}, {grade:"Silver", min:43, color:"#6b7a8f"}, {grade:"Bronze", min:33, color:"#a8612f"}, {grade:"U", min:0, color:"#b4432f"}],
+  "comp-kangaroo": [{grade:"Gold", min:55, color:"#b8860b"}, {grade:"Silver", min:45, color:"#6b7a8f"}, {grade:"Bronze", min:35, color:"#a8612f"}, {grade:"U", min:0, color:"#b4432f"}],
+  "comp-bmo": [{grade:"Gold", min:77, color:"#b8860b"}, {grade:"Silver", min:67, color:"#6b7a8f"}, {grade:"Bronze", min:58, color:"#a8612f"}, {grade:"Dist.", min:40, color:"#2e7d4f"}, {grade:"Merit", min:18, color:"#5f8f3e"}, {grade:"U", min:0, color:"#b4432f"}],
+  // TMUA and ESAT use UAT-UK's 1.0–9.0 scale (rough raw-% guide; real boundaries are equated per sitting).
+  "admissions": [
+    {grade:"9.0", min:88, color:"#14b8a6"}, {grade:"8.0", min:78, color:"#1ea87a"}, {grade:"7.0", min:68, color:"#2e7d4f"},
+    {grade:"6.0", min:58, color:"#5f8f3e"}, {grade:"5.0", min:48, color:"#8a9a3e"}, {grade:"4.0", min:38, color:"#b8860b"},
+    {grade:"3.0", min:28, color:"#cf9a3e"}, {grade:"2.0", min:18, color:"#c96a3e"}, {grade:"1.0", min:0,  color:"#b4432f"}]
 };
 function gradeForPct(pct, sid){
   if(pct===null || pct===undefined) return null;
@@ -5692,8 +5898,9 @@ function inkAreaHtml(name, html, className = "", collapsible = false){
   return `<div class="ink-surface ${className}" ${collapsible ? "data-ink-working hidden" : ""}>${html}<svg class="ink-layer" data-ink-layer="${name}" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg></div>`;
 }
 function inkQuestionHtml(q, tableMode){
-  const table = tableHtml(q, tableMode), figure = figureHtml(q);
-  return inkAreaHtml("prompt", `<div class="qprompt">${fmtPrompt(q.prompt)}</div>`)
+  const table = tableHtml(q, tableMode==="mcq" ? "display" : tableMode), figure = figureHtml(q);
+  const choices = (tableMode==="display" || tableMode==="answers") ? choicesDisplayHtml(q, tableMode==="answers") : "";
+  return inkAreaHtml("prompt", `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${choices}`)
     + (table ? inkAreaHtml("table", table) : "")
     + (figure ? inkAreaHtml("figure", figure) : "")
     + inkToolbarHtml();
@@ -5772,6 +5979,8 @@ function themeSwitchHtml(){
 // change the split, e.g. [0.4, 0.4, 0.2] for fewer Hard questions.
 function isGcse(sid){ return String(sid || currentSubject()).startsWith("gcse-"); }
 function isGcseMaths(sid){ return String(sid || currentSubject()).startsWith("gcse-maths-"); }
+function isCompetition(sid){ return String(sid || currentSubject()).startsWith("comp-"); }
+function isAdmissions(sid){ return String(sid || currentSubject()).startsWith("admissions-"); }
 const DIFFICULTY_SPLIT = [1/3, 1/3, 1/3];   // Easy, Medium, Hard
 const bandCache = {};
 // Works out a subject's mark cut-offs from its built-in questions (questions students add don't count).
@@ -5807,9 +6016,16 @@ function bandCutoffs(sid){
   return cut;
 }
 function marksText(lo, hi){ return lo===hi ? `${lo} mark${lo===1?"":"s"}` : `${lo}–${hi} marks`; }
+// Every question in a competition is worth the same, so these go by "level" instead of marks: the last easy level, then the last medium one.
+const COMP_BANDS = { "comp-maths-smc":[7, 14], "comp-maths-kangaroo":[7, 14], "comp-maths-bmo":[2, 3] };
 // Labels for the difficulty tick boxes. medium is null when a subject has no middle band
 // (e.g. every question is worth 6 or 7 marks), and that box is hidden.
 function difficultyBands(sid){
+  if(isAdmissions(sid)) return { easy:"Warm-up", medium:"Exam standard", hard:"Stretch" };
+  sid = sid || currentSubject();
+  const cb = COMP_BANDS[sid];
+  if(sid==="comp-maths-bmo") return { easy:"Easy", medium:"Medium", hard:"Hard" };
+  if(cb) return { easy:`Easy (questions 1–${cb[0]})`, medium:`Medium (questions ${cb[0]+1}–${cb[1]})`, hard:`Hard (question ${cb[1]+1} onwards)` };
   const c = bandCutoffs(sid);
   if(c) return {
     easy: `Easy (${c.easyMax===1 ? "1 mark" : c.min===1 ? marksText(1, c.easyMax) : "up to " + c.easyMax + " marks"})`,
@@ -5820,8 +6036,17 @@ function difficultyBands(sid){
     : { easy:"Easy (1–3 marks)", medium:"Medium (4–6 marks)", hard:"Hard (7+ marks)" };
 }
 function difficultyOf(marks, sid, cutoffs = bandCutoffs(sid)){
+  const adm = isAdmissions(sid);
+  const E = {key:"easy",label:adm?"Warm-up":"Easy"}, M = {key:"medium",label:adm?"Exam standard":"Medium"}, H = {key:"hard",label:adm?"Stretch":"Hard"};
+  if(marks && typeof marks==="object"){
+    if(marks.level==="easy") return E;
+    if(marks.level==="medium") return M;
+    if(marks.level==="hard") return H;
+    const cb = COMP_BANDS[sid || currentSubject()];
+    if(cb && typeof marks.level==="number") return marks.level<=cb[0] ? E : marks.level<=cb[1] ? M : H;
+    marks = marks.marks;
+  }
   const m = marks||1;
-  const E = {key:"easy",label:"Easy"}, M = {key:"medium",label:"Medium"}, H = {key:"hard",label:"Hard"};
   const c = cutoffs;
   if(c){
     if(m >= c.hardMin) return H;
@@ -5843,7 +6068,7 @@ function calcAllows(q){
   return true;
 }
 function calcPill(q){
-  if(!isGcseMaths(subjectOf(q)) || typeof q.calculator!=="boolean") return "";
+  if((!isGcseMaths(subjectOf(q)) && !isAdmissions(subjectOf(q))) || typeof q.calculator!=="boolean") return "";
   return q.calculator ? `<span class="pill calc-pill">🧮 Calculator</span>` : `<span class="pill calc-pill non">✏️ Non-calculator</span>`;
 }
 function calcToggleHtml(){
@@ -5861,7 +6086,7 @@ document.addEventListener("click", (e)=>{
 });
 function gradeBadge(pct, small, sid){
   const g = gradeForPct(pct, sid);
-  const cls = "grade-badge" + (small ? " sm" : "");
+  const cls = "grade-badge" + (small ? " sm" : "") + (g && g.grade.length>=3 ? " wide" : "");
   if(!g) return `<div class="${cls} none" title="Not attempted">—</div>`;
   return `<div class="${cls}" style="color:${g.color};border-color:${g.color};background:${g.color}1f;" title="${pct}%">${g.grade}</div>`;
 }
@@ -6338,7 +6563,7 @@ function browseListHtml(){
         <div class="q-card-tags">
           <strong>Q${it.idx}</strong>
           <span class="pill">${marks} mark${marks===1?"":"s"}</span>
-          <span class="pill">${difficultyOf(marks, subjectOf(q)).label}</span>
+          <span class="pill">${difficultyOf(q, subjectOf(q)).label}</span>
           ${calcPill(q)}
           ${hidden ? '<span class="pill">Hidden</span>' : ""}
           ${source}
@@ -6400,8 +6625,7 @@ function collectPool(dueOnly){
   const now = Date.now();
   getAllTopics().filter(t=>state.selected.includes(t.topic)).forEach(t=>{
     t.questions.forEach(q=>{
-      const marks = q.marks||1;
-      if(!difficultyAllows(marks)) return;
+      if(!difficultyAllows(q)) return;
       if(!calcAllows(q)) return;
       const qs = getQState(q.id);
       if(qs.suspended) return;
@@ -6459,7 +6683,7 @@ function renderReview(){
       ${q.inspiredBy ? `<div class="sub" style="font-style:italic;margin-top:-6px;">${esc(q.inspiredBy)}</div>` : ""}
       ${hintsHtml}
       <div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>
-      ${q.rating ? (q.auto ? `<div class="sub" style="margin-top:8px;">Marked automatically: ${q.rating==="correct" ? `correct${q.wrongTries ? ` after ${q.wrongTries} wrong ${q.wrongTries===1?"try":"tries"}` : ""}` : "not answered correctly"}.</div>` : ratingBlock) : ""}
+      ${q.rating ? (q.auto ? `<div class="sub" style="margin-top:8px;">Marked automatically: ${q.choice ? (q.rating==="correct" ? `correct (option ${esc(q.choice)})` : `you chose ${esc(q.choice)}, correct answer is ${esc(String(q.answer||"").toUpperCase())}`) : (q.rating==="correct" ? `correct${q.wrongTries ? ` after ${q.wrongTries} wrong ${q.wrongTries===1?"try":"tries"}` : ""}` : "not answered correctly")}.</div>` : ratingBlock) : ""}
       <button class="btn-primary" id="returnPracticeBtn" style="margin-top:14px;">Back to practice</button>
     </div>`;
 }
@@ -6490,12 +6714,12 @@ function renderPractice(){
     : "";
   const hintBtn = state.hintIndex < q.hints.length && !state.solutionShown
     ? `<button class="btn-ghost" id="hintBtn">Show hint (${state.hintIndex}/${q.hints.length} used, −1 pt each)</button>` : "";
-  const typed = usesTypedAnswer(q);
+  const mcq = usesChoices(q), typed = usesTypedAnswer(q);
   if(!state.ans) resetAnswerState();
-  const solBtn = !state.solutionShown && !typed ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
-  const answerBox = typed ? answerBoxHtml(q) : "";
+  const solBtn = !state.solutionShown && !typed && !mcq ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
+  const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
-  const assess = typed ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
+  const assess = (typed || mcq) ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
     <div>
       <p>How did it go?</p>
       <div class="btn-row">
@@ -6519,13 +6743,13 @@ function renderPractice(){
         <button class="btn-ghost" id="cancelReportBtn">Cancel</button>
       </div>
     </div>` : "";
-  const actions = typed ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
+  const actions = (typed || mcq) ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
     : state.solutionShown ? assess : `<div class="btn-row">${hintBtn}${solBtn}</div>`;
   return `
     <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
     <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
     <div class="prac-grid">
-      <div class="card">${practiceInkHtml(q, typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
       <div class="card prac-side">
         ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
         ${hintsHtml}
@@ -6826,7 +7050,7 @@ function recordRating(rating, penalty, extra){
   state.session.answered++;
   state.session.lastAttemptId = attempt.id;
 
-  state.lastAnswered = { ...q, rating, attemptId: attempt.id, hintsUsed: (extra && extra.hintsUsed!==undefined) ? extra.hintsUsed : hints, auto: !!(extra && extra.auto), wrongTries: extra && extra.wrongTries };
+  state.lastAnswered = { ...q, rating, attemptId: attempt.id, hintsUsed: (extra && extra.hintsUsed!==undefined) ? extra.hintsUsed : hints, auto: !!(extra && extra.auto), wrongTries: extra && extra.wrongTries, choice: extra && extra.choice };
   requestCoins(q, rating, hints);
   return attempt;
 }

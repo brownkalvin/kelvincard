@@ -7,7 +7,7 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), ".."), read
 const box = { LESSONS:[] }; vm.createContext(box);
 for(const f of [...read("lessons/index.html").matchAll(/src="([\w-]+)\.js/g)].map(m=>m[1]).filter(f=>!["player", "cues", "theme"].includes(f))) vm.runInContext(read(`lessons/${f}.js`), box);
 const lessonsFor = (sid, t)=>box.LESSONS.filter(l=>sid.startsWith(l.subjects) && [...l.topics].includes(t));
-const sids = [...read("index.html").matchAll(/^  \{ id:"((?:gcse|alevel)-[a-z-]+)", name/gm)].map(m=>m[1]);
+const sids = [...read("index.html").matchAll(/^  \{ id:"((?:gcse|alevel|comp|admissions)-[a-z-]+)", name/gm)].map(m=>m[1]);
 const problems = [];
 
 // ---------- A-Level Maths, in textbook order. [unit, topic, stop name, which questions, which lesson scene] ----------
@@ -130,6 +130,13 @@ Graphs and functions|Graphs of functions;Functions (composite and inverse);Diffe
 More trigonometry|Sine and cosine rules;Trigonometric graphs and equations;3D trigonometry
 Circles and data|Circle theorems;Cumulative frequency and box plots;Histograms`
 };
+// ---------- maths competitions: by difficulty, then topic. The mock papers stay off the path, so they're new when students sit them. ----------
+const SMC = ["Number", "Algebra", "Geometry", "Counting and logic"];
+const COMP = {
+ "comp-maths-smc":[["Questions 1 to 7", 0, SMC.map(t=>[t, t, 1, 7])], ["Questions 8 to 14", 1, SMC.map(t=>[t, t, 8, 14])], ["Questions 15 to 20", 3, SMC.map(t=>[t, t, 15, 20])], ["The last five", 4, SMC.map(t=>[t, t, 21, 25])]],
+ "comp-maths-kangaroo":[["Senior Kangaroo", 0, ["Questions 1 to 5", "Questions 6 to 10", "Questions 11 to 15", "Questions 16 to 20"].map(t=>[t, t, 1, 20])]],
+ "comp-maths-bmo":[["Your first proofs", 0, [["Algebra", "Sums of squares", 1, 1], ["Inequalities", "Bounding one bracket", 1, 1], ["Combinatorics", "What never changes", 1, 1]]], ["Number theory", 1, [["Number theory", "Factorising and remainders", 1, 2], ["Number theory", "Equations in integers", 3, 4]]], ["Algebra", 2, [["Algebra", "Functions and polynomials", 2, 4], ["Inequalities", "Harder inequalities", 2, 4]]], ["Geometry", 3, [["Geometry", "Circles and rotations", 2, 2], ["Geometry", "Bisectors and tangents", 3, 4]]], ["Combinatorics", 4, [["Combinatorics", "Pigeonholes and colourings", 2, 3], ["Combinatorics", "Winning a game", 4, 4]]]]
+};
 const SPLIT = /fractions, decimals|powers, roots|money|percent|growth|trigonometry$|^ratio|proportion|compound|area|volume|bounds|error/i;      // worth doing both without and with a calculator
 const LATE = [["alevel-chemistry-aqa", /^(Thermodynamics|Rate equations|Redox and electrode|Acid-base|Period 3|Transition|Reactions of ions|Optical|Aldehydes|Carboxylic|Aromatic|Amines|Polymers|Amino|Organic synthesis|NMR)/]];
 const SKILLS = /practical skill|maths and practical|biology maths|statistics and evaluating|literacy|data analysis|comprehension|challenge problems|working as a physicist|Development of practical/i;
@@ -179,9 +186,89 @@ function alevelMaths(sid, topics){
   topics.forEach(t=>{ const left = t.questions.filter(q=>q.prompt && q.solution && !used.has(q.id)); if(!left.length) return; const u = { n:clean(t.topic), y:2, s:[] }; for(let i = 0, size = left.length>12 ? 7 : 99, k = 1; i<left.length; i += size, k++) u.s.push({ t:t.topic, n:left.length>12 ? `${clean(t.topic)} ${k}` : clean(t.topic), q:left.slice(i, i+size).map(q=>q.id), v:k===1 ? videos(sid, t.topic) : [] }); units.push(u); });
   return units;
 }
+const TMUA_PATH = [
+  [0, "Algebra and graphs", [
+    ["Algebra and functions", "Algebra, quadratics and polynomials", ["al-algebra", 0]],
+    ["Graphs and transformations", "Graphs, modulus and transformations", ["al-functions", 0]]
+  ]],
+  [1, "Geometry, sequences and trig", [
+    ["Sequences and series", "Sequences, series and binomial", ["al-sequences", 0]],
+    ["Coordinate geometry", "Coordinate geometry and circles", ["al-circles", 0]],
+    ["Trigonometry", "Trigonometry and radians", ["al-trig", 0]]
+  ]],
+  [2, "Calculus and logarithms", [
+    ["Exponentials and logarithms", "Exponentials and logarithms", ["al-logs", 0]],
+    ["Differentiation", "Differentiation and turning points", ["al-differentiation", 0]],
+    ["Integration", "Integration and areas", ["al-integration", 0]]
+  ]],
+  [3, "Paper 2: Logic and quantifiers", [
+    ["Logic and statements", "Necessary, sufficient and iff", ["al-proof", 0]],
+    ["Quantifiers and negation", "Quantifiers and negation", null]
+  ]],
+  [4, "Paper 2: Proof and errors", [
+    ["Proof and counter-examples", "Proof and counter-examples", ["al-proof", 2]],
+    ["Spotting errors in proofs", "Spotting errors in proofs", null]
+  ]]
+];
+const ESAT_PATH = [
+  [0, "Maths 1: Number and algebra", false, [
+    ["M1: Number, indices and surds", "Number, indices and surds", ["gh-surds", 0]],
+    ["M1: Ratio, proportion and percentages", "Ratio, proportion and percentages", ["percentages", 0]],
+    ["M1: Algebra, quadratics and inequalities", "Algebra, quadratics and inequalities", ["quadratics", 0]]
+  ]],
+  [0, "Maths 1: Graphs, geometry and stats", false, [
+    ["M1: Sequences, graphs and functions", "Sequences, graphs and functions", ["gh-graphs", 0]],
+    ["M1: Geometry and trigonometry", "Geometry and trigonometry", ["gh-sine-cosine", 0]],
+    ["M1: Statistics and probability", "Statistics and probability", ["gh-conditional", 0]]
+  ]],
+  [1, "Mathematics 2", true, [
+    ["M2: Advanced algebra and binomial", "Advanced algebra and binomial", ["al-algebra", 0]],
+    ["M2: Coordinate geometry and circles", "Coordinate geometry and circles", ["al-circles", 0]],
+    ["M2: Exponentials and logarithms", "Exponentials and logarithms", ["al-logs", 0]],
+    ["M2: Trigonometry and vectors", "Trigonometry and vectors", ["al-trig", 0]],
+    ["M2: Differentiation and integration", "Differentiation and integration", ["al-differentiation", 0]]
+  ]],
+  [2, "Physics", true, [
+    ["P: Mechanics and motion", "Mechanics and motion", ["al-kinematics", 0]],
+    ["P: Work, energy and power", "Work, energy and power", ["al-forces", 0]],
+    ["P: Electricity and circuits", "Electricity and circuits", null],
+    ["P: Waves and optics", "Waves and optics", null],
+    ["P: Thermal, matter, fields and nuclear", "Thermal, matter, fields and nuclear", null]
+  ]],
+  [3, "Chemistry", true, [
+    ["C: Atomic structure and bonding", "Atomic structure and bonding", null],
+    ["C: Stoichiometry and moles", "Stoichiometry and moles", null],
+    ["C: Energetics and kinetics", "Energetics and kinetics", null],
+    ["C: Equilibria, acids and redox", "Equilibria, acids and redox", null],
+    ["C: Organic chemistry", "Organic chemistry", null]
+  ]],
+  [4, "Biology", true, [
+    ["B: Cell biology and transport", "Cell biology and transport", null],
+    ["B: Biological molecules and enzymes", "Biological molecules and enzymes", null],
+    ["B: Genetics and evolution", "Genetics and evolution", null],
+    ["B: Animal and plant physiology", "Animal and plant physiology", null],
+    ["B: Immunity and ecology", "Immunity and ecology", null]
+  ]]
+];
+function admissionsUnits(sid, topics){
+  const spec = sid==="admissions-tmua" ? TMUA_PATH : ESAT_PATH;
+  const byName = new Map(topics.map(t=>[t.topic, t]));
+  return spec.map(entry=>{
+    const [y, n, opt, list] = sid==="admissions-tmua" ? [entry[0], entry[1], false, entry[2]] : entry;
+    const s = list.map(([topicName, stopName, vid])=>{
+      const t = byName.get(topicName);
+      if(!t){ problems.push(`${sid}: missing topic "${topicName}"`); return null; }
+      const v = vid && box.LESSONS.some(l=>l.id===vid[0]) ? [vid] : [];
+      return { t:t.topic, n:stopName, q:t.questions.filter(q=>q.prompt && q.solution).map(q=>q.id), v };
+    }).filter(Boolean);
+    return { n, y, fixedY:true, ...(opt ? { o:1 } : {}), s };
+  });
+}
 function build(sid){
   const j = JSON.parse(read(`questions/${sid}.json`)), topics = (Array.isArray(j) ? j : j.topics).filter(t=>t.questions?.some(q=>q.prompt && q.solution)); let units = [];
-  if(/^alevel-maths/.test(sid)) units = alevelMaths(sid, topics);
+  if(/^admissions-/.test(sid)) units = admissionsUnits(sid, topics);
+  else if(COMP[sid]) units = COMP[sid].map(([n, y, list])=>({ n, y, s:list.map(([t, name, a, b])=>({ t, n:name, v:[], q:(topics.find(x=>x.topic===t)?.questions||[]).filter(q=>q.level>=a && q.level<=b).map(q=>q.id) })) }));
+  else if(/^alevel-maths/.test(sid)) units = alevelMaths(sid, topics);
   else if(GCSE[sid]){
     const seen = new Set(); units = GCSE[sid].split("\n").map(line=>{ const [n, list] = line.split("|"); return { n, s:list.split(";").flatMap(name=>{ const t = topics.find(t=>t.topic===name); if(!t){ problems.push(`${sid}: no topic "${name}"`); return []; } seen.add(name); return mathsStops(t, sid); }) }; });
     topics.filter(t=>!seen.has(t.topic)).forEach(t=>{ if(!SKILLS.test(t.topic)) problems.push(`${sid}: "${t.topic}" isn't in the order`); units.push({ n:clean(t.topic), s:autoStops(sid, t) }); });
@@ -197,9 +284,11 @@ function build(sid){
   units.forEach(u=>u.s.forEach(s=>{ let i = slug(s.n===clean(s.t) ? s.t : `${s.t} ${s.n}`), k = 2; while(ids.has(i)) i = i.replace(/-\d+$/, "")+"-"+k++; ids.add(i); s.i = i; }));
   // Terms: share the stops out over two years. A-Level Maths keeps its first-year units in the first three terms.
   const spread = (list, from, terms)=>{ const n = list.reduce((a, u)=>a+u.s.length, 0); let at = 0; list.forEach(u=>{ u.y = from+Math.min(terms-1, Math.floor((at+u.s.length/2)/n*terms)); at += u.s.length; }); }, main = units.filter(u=>!u.o);
-  if(main.some(u=>u.y)){ const one = main.filter(u=>u.y===1), two = main.filter(u=>u.y===2); spread(one, 0, 3); spread(two, 3, 3); } else spread(main, 0, 6);
-  units.filter(u=>u.o).forEach(u=>{ u.y = 5; });
-  const all = new Set(topics.flatMap(t=>t.questions.filter(q=>q.prompt && q.solution).map(q=>q.id))), got = units.flatMap(u=>u.s.flatMap(s=>s.q)); if(got.length!==all.size || new Set(got).size!==all.size) problems.push(`${sid}: ${got.length} questions placed, ${all.size} in the bank`);
+  if(COMP[sid] || units.some(u=>u.fixedY)); else {
+    if(main.some(u=>u.y)){ const one = main.filter(u=>u.y===1), two = main.filter(u=>u.y===2); spread(one, 0, 3); spread(two, 3, 3); } else spread(main, 0, 6);
+    units.filter(u=>u.o).forEach(u=>{ u.y = 5; });
+  }
+  const all = new Set(topics.filter(t=>!(COMP[sid] && /^Mock/.test(t.topic))).flatMap(t=>t.questions.filter(q=>q.prompt && q.solution).map(q=>q.id))), got = units.flatMap(u=>u.s.flatMap(s=>s.q)); if(got.length!==all.size || new Set(got).size!==all.size) problems.push(`${sid}: ${got.length} questions placed, ${all.size} in the bank`);
   return units.map(u=>({ n:u.n, ...(u.k && u.k!==u.n ? { k:u.k } : {}), y:u.y, ...(u.o ? { o:1 } : {}), s:u.s.map(s=>({ i:s.i, n:s.n, t:s.t, q:s.q, ...(s.v.length ? { v:s.v } : {}) })) }));
 }
 if(!check) fs.mkdirSync(path.join(ROOT, "courses/paths"), { recursive:true });
