@@ -13,6 +13,7 @@ const MathsSpeech = (()=>{
   const GREEK = { alpha:"\\alpha", beta:"\\beta", gamma:"\\gamma", theta:"\\theta", lambda:"\\lambda", mu:"\\mu", mew:"\\mu", sigma:"\\sigma", phi:"\\phi", omega:"\\omega", rho:"\\rho", epsilon:"\\epsilon", delta:"\\Delta", pi:"\\pi", pie:"\\pi", infinity:"\\infty", "π":"\\pi", "θ":"\\theta", "∞":"\\infty", "α":"\\alpha", "β":"\\beta", "λ":"\\lambda", "μ":"\\mu", "σ":"\\sigma", "Δ":"\\Delta", "δ":"\\delta" };
   const UNITS = { cm:"cm", centimetre:"cm", centimetres:"cm", centimeters:"cm", mm:"mm", millimetres:"mm", millimeters:"mm", km:"km", kilometres:"km", kilometers:"km", metre:"m", metres:"m", meters:"m", kg:"kg", kilograms:"kg", grams:"g", ml:"ml", millilitres:"ml", litres:"litres", seconds:"s", second:"s", minutes:"minutes", hours:"hours", hour:"h", newtons:"N", joules:"J" };
   const HEARD = { ex:"x", eggs:"x", axe:"x", why:"y", wye:"y", see:"c", sea:"c", be:"b", bee:"b", tea:"t", tee:"t", you:"u", pea:"p", pee:"p", are:"r", en:"n", em:"m", for:"4", to:"2", too:"2", won:"1", ate:"8" };
+  const FN_HEARD = { gee:"g", jee:"g", ef:"f", eff:"f", aitch:"h", haitch:"h" };
   // Phrases, longest first. Each becomes one of the plain tokens the reader below knows.
   const PHRASES = [
     ["(?:is |are )?(?:greater|more|bigger) than or equals?(?: to)?", " ≥ "], ["(?:is |are )?(?:less|smaller) than or equals?(?: to)?", " ≤ "], ["(?:is |are )?(?:greater|more|bigger) than", " > "], ["(?:is |are )?(?:less|smaller) than", " < "],
@@ -62,12 +63,25 @@ const MathsSpeech = (()=>{
     if(l.length===2 && prev && prev.t==="op" && /^[=+×-]$/.test(prev.v) && !own(UNITS, l) && !/^(of|is|it|to|or|no|so|we|an|be|by|my|in|on|if|he|me|go|do|oh|ex|en|em)$/.test(l)) return [...w].forEach((c, k)=>out.push({ t:"id", v:c, raw:c, glued:true }));      // F = ma
     out.push({ t:"word", v:l, raw:w });
   }
+  // "G of 2", "gee of to", "F prime of X": capitals and sound-alikes made into g(2), g(2) and f'(x). "G = 9.8" keeps its capital.
+  function functions(a){
+    a.forEach((k, i)=>{
+      const name = k.t==="word" ? own(FN_HEARD, k.v) : k.t==="id" && /^[fghP]$/i.test(k.v) && k.v!=="p" ? (k.v==="P" ? "P" : k.v.toLowerCase()) : ""; if(!name) return;
+      let j = i+1; while(a[j] && (a[j].t==="op" && a[j].v==="'" || a[j].t==="word" && a[j].v==="inverse")) j++;
+      const of = a[j], x = a[j+1], after = a[j+2]; if(!of || of.t!=="word" || !/^(of|off)$/.test(of.v) || !x) return;
+      const heard = x.t==="word" && (!after || after.t!=="word") ? own(HEARD, x.v) : undefined;
+      if(x.t==="word" && heard===undefined && !isNumWord(x) && own(PARTS, x.v)===undefined && !own(FN_HEARD, x.v)) return;
+      Object.assign(k, { t:"id", v:name, raw:name }); of.v = "of";
+      if(heard!==undefined) Object.assign(x, /\d/.test(heard) ? { t:"num", v:heard } : { t:"id", v:heard, raw:heard });
+      if(x.t==="id" && x.raw && x.raw.length===1){ if(name!=="P") x.v = x.raw = x.raw.toLowerCase(); if(!after || after.t!=="word") x.soft = false; }
+    });
+  }
   const isNumWord = k=>k && k.t==="word" && (own(NUM, k.v)!==undefined || own(TENS, k.v)!==undefined);
   const mathsy = k=>!!k && (k.t!=="word" || isNumWord(k) || own(PARTS, k.v)!==undefined);
   const opener = k=>k.t==="op" && /^([-+×÷·/^=<>≤≥≠≈±√(]|ALLOVER|CBRT)$/.test(k.v);      // something has to come next
   // Sound-alikes, small words, and numbers in words, once the neighbours are known.
   function settle(raw){
-    const a = raw.map(k=>({ ...k }));
+    const a = raw.map(k=>({ ...k })); functions(a);
     a.forEach((k, i)=>{ if(k.t!=="word") return; const p = a[i-1], n = a[i+1];
       const opNext = n && n.t==="op" && /^([-+×÷/^=<>≤≥≠±)]|ALLOVER|ALL)$/.test(n.v), fits = (!p || p.t==="op" || p.t==="num") && opNext || p && opener(p) && (!n || opNext || n.t==="num" || n.t==="id");
       if((k.v==="sign" || k.v==="cause") && (mathsy(n) && n.t!=="op")) Object.assign(k, { t:"func", v:FUNCS[k.v] });
@@ -113,8 +127,52 @@ const MathsSpeech = (()=>{
     return { k:{ t:"num", v:w.v, glued:k.glued }, end:w.end };
   }
 
+  // ---- which spoken words are kept ----
+  // SUBJECT words are kept, with their usual endings. LINK words join steps ("so", "or"). SMALL words only stay beside a subject word.
+  const list = s=>new Set(s.trim().split(/\s+/));
+  const LINK = list("so or and then hence thus since because as if when where let but given for");
+  const SMALL = list("a an the is are was be been it its it's this that these those there of to in on at by with from into both each every all any no not isn't aren't doesn't don't can can't cannot must we i you do does did has have per than up down out which will would same other only also one ones between after before again about under above below through using use used need needs get gets find work working");
+  const SUBJECT = list(`
+    accuracy accurate add addition adjacent algebra algebraic alternate amplitude angle answer apex approximate approximation arc area arithmetic ascending asymptote average axis axes
+    bar base bearing bidmas binomial bisect bisector bound boundary box bracket calculate calculation calculator cancel capacity cartesian centre center chain change chord circle circular circumference class coefficient collinear column combination combine common compare complement complete complex component composite compound concave conclusion condition conditional cone congruent conjugate consecutive consistent constant constraint continuous contradiction converge convergent convert convex coordinate correlation corresponding cosine cross cube cubic cuboid cumulative curve cyclic cylinder
+    data decagon decimal decrease deduce define definite definition degree denominator density dependent depreciation derivative derive descending determinant deviation diagonal diagram diameter difference differentiable differential differentiate differentiation digit dimension direct direction directrix discrete discriminant displacement distance distinct distribute distribution diverge divergent divide divisible division divisor domain double draw drawn edge eigenvalue eigenvector element eliminate elimination ellipse enlarge enlargement equal equally equate equation equidistant equilateral equilibrium equivalent error estimate estimation evaluate even event exact exactly expand expansion expect expected exponent exponential express expression exterior external extrapolate
+    face factor factorise factorize factorial false finite first foci focus formula formulae fraction frequency frustum function general geometric geometry gradient graph greater greatest group growth half harmonic height hemisphere heptagon hexagon highest histogram horizontal hyperbola hyperbolic hypotenuse hypothesis hypotheses
+    identical identity image imaginary improper increase increasing independent index indices indefinite induction inequality inequalities infinite infinity inflection initial input inscribed integer integral integrand integrate integration intercept interest interior internal interpolate interquartile intersect intersection interval invariant inverse irrational isosceles iterate iteration iterative kite known last law least left length less limit line linear local locus loci logarithm logarithmic long lower lowest
+    magnitude major map mapping mass mathematical maths matrix matrices maximum maxima mean measure median method midpoint minimum minima minor minus mixed modal mode model modulus monotonic multiple multiplication multiplier multiply mutually exclusive natural negative net newton next nonagon normal notation nth null number numerator numerical
+    obtuse octagon odd operation opposite optimal order origin original orthogonal outcome outlier output parabola parallel parallelogram parameter parametric part partial particle pascal pattern pentagon percent percentage perfect perimeter period periodic permutation perpendicular pi place plane plot plus point poisson polar polygon polyhedron polynomial population position positive possible power power prime principal prism probability problem product progression proof proportion proportional prove pyramid pythagoras pythagoras' pythagorean
+    quadrant quadratic quadrilateral quantity quartic quartile quarter question quotient radian radical radius radii random range rank rate ratio rational rationalise rationalize real rearrange reciprocal rectangle rectangular recur recurrence reduce reflect reflection reflex region regression regular reject related relation remainder repeated represent required result resolve reverse rhombus right root rotate rotation round rounded row rule
+    sample satisfy satisfies scalar scale scalene second section sector segment semicircle separate sequence series set shape share short shortest show side sides sign significant figure figures similar simple simplify simplified simplifies simultaneous sine single skew sketch slope smaller smallest larger largest solid solution solve sphere spherical spread square standard state stationary statistic stem subject subset substitute substitution subtract subtraction sufficient evidence suitable sum summation supplementary surd surface suvat swap symmetric symmetry symmetrical
+    table tangent term terminate test theorem third total transform transformation translate translation transpose transversal trapezium trapezoid trial triangle triangular trigonometric trigonometry trig true turning two-tailed tail tailed uniform union unique unit universal unknown upper value variable variance vary vector velocity venn verify vertex vertices vertical vertically volume whole width zero
+    qed lhs rhs hcf lcm sohcahtoa cosec cos sin tan
+    absorb absorption acceleration accelerate acid acidic activation adiabatic air alkali alkaline alkane alkene alcohol alloy alpha alternating aluminium amino ammonia ammeter amount ampere amp anion anode antibody antibodies antigen aqueous artery arteries atom atomic atmosphere attract attraction bacteria balance battery beam beta boil boiling bond bonding brake braking buffer burn calcium calorimeter cancer capacitance capacitor carbohydrate carbon carbonate carrier catalyst cathode cation cell cellulose charge chemical chemistry chlorine chloride chlorophyll chloroplast chromatography chromosome circuit clone coil collide collision combustion compress compression concentrated concentration concentric condense conduct conduction conductor conserve conserved conservation contact control convection copper coulomb covalent crystal current cytoplasm
+    damping decay decompose decomposition deceleration decelerate diffraction diffuse diffusion digestion dilute diode dioxide dipole displace dissolve dna drag earth ecosystem efficiency elastic electric electrical electricity electrode electrolysis electrolyte electromagnetic electron electronegativity electrostatic elongation emf emission emit empirical endothermic energy enthalpy entropy enzyme equator ester ethane ethanol ethene evaporate evaporation evolution excite excess exothermic experiment extension
+    fat fatty ferment field filter filtration fission flow fluid flux force formation free freeze frequency friction fuel fungi fusion galvanometer gamma gas gases gene genetic genotype glucose glycogen gravitational gravity glass haemoglobin half-life halogen heat helium heterozygous homozygous hormone hydrocarbon hydrogen hydroxide ideal impulse impedance impurity inelastic inertia infrared inhibitor insulator insulin intensity interference ion ionic ionisation ionise iron isotope
+    joule kelvin kinetic lactic lamp laser latent lattice lens lever light lipid liquid load lithium magnesium magnet magnetic magnetism material mechanical mechanism medium meiosis melt melting membrane metal metallic methane microscope mirror mitochondria mitosis molar mole molar molecular molecule moles moment momentum motion motor move moving moved mutation natural nerve neuron neutral neutralise neutralisation neutron newton nitrate nitrogen noble nuclear nuclei nucleus nucleon nucleotide
+    object ohm orbit orbital organ organic organism oscillate oscillation osmosis oxide oxidation oxidise oxygen parent pathogen pendulum peptide periodic permeability permittivity phase phenotype phosphate phosphorus photon photoelectric photosynthesis physics pipette pivot planet plant plasma polarise pole pollution polymer polymerisation potassium potential precipitate predator prey pressure projectile protein proton pulley pure
+    radiation radical radioactive radioactivity radium reactant react reaction reactive reactivity receptor redox reduction refract refraction refractive rest repel repulsion resistance resistor resonance respiration respire resultant reversible ribosome rna rope rough smooth salt satellite saturated selection semiconductor sensor sodium soluble solute solvent sound species specific spectrum spectra speed spring star starch static steam stiffness strain stress string strong submerged substrate sulfate sulfur sulphur sun supply synthesis
+    taut temperature tensile tension terminal thermal thermistor thermometer thrust time tissue titration torque transfer transformer transition transmit transpiration turbine ultraviolet unsaturated upthrust vaccine vacuole vacuum van valency vapour vein vessel virus viscosity viscous visible volt voltage voltmeter water watt wave wavelength weak weight wire work yield young
+    centimetre millimetre kilometre metre gram kilogram tonne litre millilitre minute hour day week month year mile inch foot feet pound pounds pence penny hundred thousand million billion tenth hundredth pascals hertz radians dozen cost price profit loss
+    acyl aldehyde alkyl amide amine ammine anhydride aromatic arene bidentate buret burette cation chiral chirality chromium cobalt condenser corrode crucible crystallise dative delocalised diol distil distillation dropwise electrophile electrophilic enantiomer equimolar exhaust fume haloalkane halogenoalkane hexadentate homolytic heterolytic isomer isomerism ketone ligand litmus manganese moiety monomer neon nickel nitrile nitration nucleophile nucleophilic nylon octahedral octet oxidant petrol phenol phenolphthalein precipitate propagation initiation protonate protonated purify quantised quench racemic recrystallise reductant reflux singlet doublet triplet quartet silver spin spectroscopy spectator sulfuric sulphuric tetrahedral titanium titrate tollens tungsten unreactive vanadium vapour zinc zwitterion instrument decimetre strength
+    algorithm array binary boolean hexadecimal loop recursive subroutine variable pseudocode float integer
+  `);
+  const CHEMICAL = /^(?:di|tri|tetra)?(?:cyclo|chloro|bromo|iodo|fluoro|nitro|hydroxy|amino|phenyl|benz|poly|stereo|electro|thermo|photo|(?:meth|eth|prop|but|pent|hex|hept|oct)(?:an|en|yl))[a-z]{2,}$/;      // methylpropane, bromobutane, propanoic
+  const inSubject = w=>{
+    if(SUBJECT.has(w) || CHEMICAL.test(w) || own(UNITS, w) || own(PARTS, w)!==undefined || own(NUM, w)!==undefined || own(TENS, w)!==undefined) return true;
+    if(w.length<5) return w.length===4 && w.endsWith("s") && SUBJECT.has(w.slice(0, -1));
+    return [[/'s$/, ""], [/s$/, ""], [/es$/, ""], [/ies$/, "y"], [/ied$/, "y"], [/ed$/, ""], [/ed$/, "e"], [/ing$/, ""], [/ing$/, "e"], [/([a-z])\1(?:ed|ing)$/, "$1"], [/ly$/, ""]].some(([end, to])=>end.test(w) && SUBJECT.has(w.replace(end, to)));
+  };
+  const known = w=>LINK.has(w) || SMALL.has(w) || inSubject(w);
+  function subjectWords(words, more){                 // more: maths comes straight after
+    const low = words.map(w=>w.toLowerCase()), about = low.some(inSubject);
+    if(about) return words.filter((_, k)=>known(low[k]));
+    if(low.every(known) && more) return words;
+    const link = words.filter((_, k)=>LINK.has(low[k]));
+    return more ? link.slice(0, 1) : [];
+  }
+
   // ---- tokens to LaTeX ----   A piece is { s, bare }; bare is what's inside if the piece is one pair of brackets.
-  function toLatex(text){
+  // spoken: leave out words that aren't about maths or science
+  function toLatex(text, spoken){
     const T = lex(text); let i = 0;
     const at = (v, k = T[i])=>!!k && k.t==="op" && k.v===v, take = v=>at(v) ? (i++, true) : false, word = (v, k = T[i])=>!!k && k.t==="word" && k.v===v, takeWord = v=>word(v) ? (i++, true) : false;
     const inner = p=>p ? p.bare ?? p.s : "", empty = "\\ldots ", frac = (a, b)=>({ s:`\\frac{${inner(a) || empty}}{${inner(b) || empty}}` }), glue = (a, b)=>a+(/\\[a-zA-Z]+$/.test(a) && /^[a-zA-Z]/.test(b) ? " " : "")+b;
@@ -130,6 +188,11 @@ const MathsSpeech = (()=>{
     }
     function argument(){                              // what a function acts on: "sin 2x", "log of 8"
       takeWord("of"); if(at("-")){ i++; return "-"+(starts() ? product(true).s : ""); } return starts() ? (at("(") ? factor().s : product(true).s) : "";
+    }
+    function input(){                                 // what goes in f( ): "x", "minus 2", "2x"
+      const m = take("-") ? "-" : "", n = T[i]; let s = factor().s;
+      if(n.t==="num" || n.t==="frac") while(T[i] && T[i].t==="id" && isLetter() && !/^[fghP]$/.test(T[i].v)) s = glue(s, factor().s);
+      return m+s;
     }
     function power(base){
       const k = T[i]; let e;
@@ -153,7 +216,7 @@ const MathsSpeech = (()=>{
       if(k.t==="func"){ let s = k.v; if(k.v==="\\log" && take("_")) s += `_{${bound()}}`; if(take("^")) s += `^{${power("x")}}`; return { s:glue(s, argument()) }; }
       if(k.t==="id"){
         if(/^[fgh]$/.test(k.v) || /^[P]$/.test(k.v)){ let s = k.v, j = i; while(take("'")) s += "'"; if(takeWord("inverse")) s += "^{-1}";
-          if(word("of") && starts(i+1) && !(T[i+1].t==="num" && !/'|\^/.test(s) && k.soft)){ i++; if(take("(")) return { s:s+bracket().s }; return { s:`${s}\\left(${factor().s}\\right)` }; } if(j!==i) return { s }; }
+          if(word("of") && (starts(i+1) || at("-", T[i+1]) && starts(i+2))){ i++; if(take("(")) return { s:s+bracket().s }; return { s:`${s}\\left(${input()}\\right)` }; } if(j!==i) return { s }; }
         return { s:k.v };
       }
       switch(k.v){
@@ -221,7 +284,7 @@ const MathsSpeech = (()=>{
     }
     function row(inBracket){                          // expressions, relations and ordinary words, in the order said
       let out = "", words = [];
-      const flush = after=>{ if(!words.length) return; out += `\\text{${out ? " " : ""}${words.join(" ")}${after ? " " : ""}}`; words = []; };
+      const flush = after=>{ if(spoken) words = subjectWords(words, after); if(!words.length) return; out += `\\text{${out ? " " : ""}${words.join(" ")}${after ? " " : ""}}`; words = []; };
       while(i<T.length){
         const k = T[i], from = i;
         if(at(")")){ if(inBracket) break; i++; continue; }
@@ -235,10 +298,11 @@ const MathsSpeech = (()=>{
     return row(false).trim();
   }
 
-  const lines = text=>String(text ?? "").split(/\b(?:next|new) line\b/i).map(toLatex).filter(Boolean);
-  // The browser offers a few guesses. Fewest leftover words wins, and the browser's order settles ties.
-  const doubt = l=>l.reduce((n, s)=>n+(s.match(/\\text\{([^}]*)\}/g)||[]).join(" ").replace(/\\text|[{}£]/g, " ").split(/\s+/).filter(w=>w.length>0).length+(s.match(/\\ldots/g)||[]).length*2, 0);
-  const best = said=>said.map(lines).filter(l=>l.length).map((l, k)=>({ l, k, d:doubt(l) })).sort((a, b)=>a.d-b.d || a.k-b.k)[0]?.l || [];
+  const lines = (text, spoken)=>String(text ?? "").split(/\b(?:next|new) line\b/i).map(t=>toLatex(t, spoken)).filter(Boolean);
+  // The browser offers a few guesses. Fewest leftover words wins, a word off the subject counts double, and the browser's order settles ties.
+  const leftover = l=>l.flatMap(s=>(s.match(/\\text\{([^}]*)\}/g)||[]).join(" ").replace(/\\text|[{}£]/g, " ").split(/\s+/).filter(Boolean));
+  const doubt = l=>leftover(l).reduce((n, w)=>n+(known(w.toLowerCase()) ? 1 : 2), 0)+l.join(" ").split("\\ldots").length*2-2;
+  const best = said=>said.map(t=>({ l:lines(t, true), all:lines(t) })).filter(g=>g.l.length).map((g, k)=>({ l:g.l, k, d:doubt(g.all) })).sort((a, b)=>a.d-b.d || a.k-b.k)[0]?.l || [];
   const command = text=>{ const s = String(text ?? "").toLowerCase().replace(/[^a-z ]/g, "").trim(); return /^(undo|undo that|scratch that|delete that|delete (the )?last line)$/.test(s) ? "undo" : /^(stop|stop listening|finish|finished|im done)$/.test(s) ? "stop" : ""; };
   return { toLatex, lines, best, command };
 })();
