@@ -36,6 +36,17 @@ const cases = {
     ["x equals 2 or x equals 3", "x=2\\text{ or }x=3"], ["I need to find x", "\\text{I need to find }x"]]
 };
 for(const [name, list] of Object.entries(cases)) for(const [said, tex] of list) test(`${name}: ${said}`, ()=>assert.equal(flat(S.toLatex(said)), flat(tex)));
+// Speech gives capitals and sound-alikes, so "g of 2" can arrive as "G of 2" or "gee of to".
+for(const [said, tex] of [["g of 2", "g(2)"], ["G of 2", "g(2)"], ["G of two.", "g(2)"], ["gee of 2", "g(2)"], ["g of to", "g(2)"], ["G off 2", "g(2)"], ["F of X equals 3", "f(x)=3"], ["H of 3 equals 5", "h(3)=5"], ["F of G of 2", "f(g(2))"],
+  ["g of minus 2", "g(-2)"], ["g of 2x", "g(2x)"], ["g of 2 x plus 1", "g(2x)+1"], ["f of 2 g of 3", "f(2)g(3)"], ["g of a", "g(a)"], ["P of A", "P(A)"], ["G inverse of 2", "g^{-1}(2)"], ["F prime of 2", "f'(2)"], ["G equals 9.8", "G=9.8"], ["F(x) = 2", "F(x)=2"]])
+  test(`function of: ${said}`, ()=>assert.equal(flat(S.toLatex(said)).replace(/\\left|\\right/g, ""), tex));
+// Lines that were spoken keep maths and science words only. Typed words are left alone.
+for(const [said, tex] of [["so I think x equals 5 because the dog is nice", "\\text{so }x=5"], ["x equals 2 or maybe x equals 3", "x=2\\text{ or }x=3"], ["using Pythagoras", "\\text{using Pythagoras}"], ["speed equals 5 metres per second", "\\text{speed}=5\\text{m/s}"],
+  ["divide both sides by 3", "\\text{divide both sides by }3"], ["this is a right angle", "\\text{this is a right angle}"], ["x equals 5 thanks mate", "x=5"], ["the kinetic energy is conserved", "\\text{the kinetic energy is conserved}"], ["hello g of 2 equals 7", "g(2)=7"]])
+  test(`spoken: ${said}`, ()=>assert.equal(flat(S.best([said]).join("|")).replace(/\\left|\\right/g, ""), flat(tex)));
+test("chat alone gives no line", ()=>{ for(const s of ["can we get pizza tonight", "hello there mate", "is it the dog"]) assert.deepEqual(S.best([s]), [], s); });
+test("a guess in maths words beats one that isn't", ()=>assert.deepEqual(S.best(["pizza equals 5", "gradient equals 5"]).map(flat), ["\\text{gradient}=5"]));
+test("typed words are kept", ()=>assert.equal(flat(S.toLatex("pizza costs 5")), "\\text{pizzacosts}5"));
 test("nothing said gives nothing", ()=>{ for(const s of ["", "   ", null, "…"]) assert.equal(S.toLatex(s), ""); });
 test("commands", ()=>{ assert.equal(S.command("Undo."), "undo"); assert.equal(S.command("scratch that"), "undo"); assert.equal(S.command("stop listening"), "stop"); assert.equal(S.command("x equals 2"), ""); });
 test("next line splits", ()=>assert.deepEqual(S.lines("x equals 2 next line y equals 3").map(flat), ["x=2", "y=3"]));
