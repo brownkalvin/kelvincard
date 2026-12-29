@@ -356,8 +356,8 @@ function celebrate(from, n = 24){
   Promise.allSettled(falls).then(()=>layer.remove());
 }
 const sayRight = ["That's right.", "Correct.", "Yes, well done."];
-function closeAsk(){ $("#ask").hidden = true; $("#ask").replaceChildren(); P.asking = null; }
-function skipAsk(){ const i = P.asking; if(typeof i==="string"){ const q = P.lesson.prior[+i.slice(1)]; P.first[i] = false; const fb = $("#ask .fb"); fb.className = "fb"; fb.textContent = q.why; const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); return; } if(!(i in P.first)) P.first[i] = false; moveOn(i); }
+function closeAsk(){ if(typeof Voice!=="undefined") Voice.stop(); $("#ask").hidden = true; $("#ask").replaceChildren(); P.asking = null; }
+function skipAsk(){ const i = P.asking; if(typeof i==="string"){ const q = P.lesson.prior[+i.slice(1)]; P.first[i] = false; const fb = $("#ask .fb"); fb.className = "fb"; fb.textContent = q.why; if(typeof Voice!=="undefined") Voice.tell(q.why); const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); return; } if(!(i in P.first)) P.first[i] = false; moveOn(i); }
 function moveOn(i){ if(typeof i==="string") return quiz(+i.slice(1)+1); P.answered.add(i); if(i+1<P.steps.length) goStep(i+1, true); else { closeAsk(); finished(); } $("#play").focus({ preventScroll:true }); if(innerWidth<860) $(".screen").scrollIntoView({ block:"start", behavior:calm.matches ? "auto" : "smooth" }); }
 // The quick check before a lesson: a few questions on what it builds on, and where to go for anything shaky.
 function quiz(k){
@@ -378,15 +378,24 @@ function openAsk(q, i){
   const box = $("#ask"); P.asking = i; box.hidden = false;
   const body = q.options ? `<div class="opts">${q.options.map((o, k)=>`<button class="opt" data-k="${k}">${esc(o[0])}</button>`).join("")}</div>`
     : q.sliders ? q.sliders.map((s, k)=>`<label class="slide"><span>${esc(s.label)}</span><input type="range" data-k="${k}" min="${s.min}" max="${s.max}" step="${s.step||1}" value="${s.value}"><output></output></label>`).join("")
+    : typeof q.answer==="object" ? `<form class="num many">${Object.keys(q.answer).map((l, k)=>`<label>${esc(l)}<input inputmode="text" autocomplete="off" autocapitalize="off" enterkeyhint="${k ? "done" : "next"}"></label>`).join("")}<button class="btn">Check</button></form>`   // one box for each unknown
     : `<form class="num"><label for="numIn">${esc(q.label||"Your answer")}</label><input id="numIn" inputmode="text" autocomplete="off" autocapitalize="off" enterkeyhint="done"><span>${esc(q.unit||"")}</span><button class="btn">Check</button></form>`;
   box.innerHTML = `<h2 tabindex="-1">${esc(q.q)}</h2>${body}<p class="fb" role="status"></p><div class="row"><button class="btn quiet" id="skip">${q.sliders ? "Carry on" : "Show me"}</button></div>`;
-  const fb = box.querySelector(".fb"), say = (t, c)=>{ fb.className = "fb "+c; fb.textContent = t; };
-  const right = msg=>{ const firstGo = !(i in P.first); if(firstGo) P.first[i] = true; P.streak = firstGo ? (P.streak||0)+1 : 0; say((msg || sayRight[(+i||0)%3])+(P.streak>2 ? ` That's ${P.streak} in a row.` : ""), "good"); celebrate(box.querySelector(".opt.right") || box.querySelector(".num input") || box, firstGo ? 26 : 12); box.querySelectorAll(".opt,.num input,.num button").forEach(e=>e.disabled = true); const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); s.focus({ preventScroll:true }); };
+  const fb = box.querySelector(".fb"), say = (t, c)=>{ fb.className = "fb "+c; fb.textContent = t; if(voice) Voice.tell(t); };
+  const voice = typeof Voice!=="undefined" ? Voice.attach(box, q) : null;       // the microphone button; the offline app leaves voice.js out
+  const right = msg=>{ const firstGo = !(i in P.first); if(firstGo) P.first[i] = true; P.streak = firstGo ? (P.streak||0)+1 : 0; say((msg || sayRight[(+i||0)%3])+(P.streak>2 ? ` That's ${P.streak} in a row.` : ""), "good"); celebrate(box.querySelector(".opt.right") || box.querySelector(".num input") || box, firstGo ? 26 : 12); box.querySelectorAll(".opt,.num input,.num button").forEach(e=>e.disabled = true); if(voice) voice.done(); const s = $("#skip"); s.textContent = "Carry on"; s.classList.remove("quiet"); s.onclick = ()=>moveOn(i); s.focus({ preventScroll:true }); };
   const wrong = msg=>{ P.first[i] = false; P.streak = 0; say(msg, "bad"); };
   $("#skip").onclick = ()=>{ if(q.sliders){ P.answered.add(i); moveOn(i); } else skipAsk(); };
   box.querySelectorAll(".opt").forEach(b=>{ b.onclick = ()=>{ const o = q.options[b.dataset.k]; if(o[1]===true){ b.classList.add("right"); right(o[2]); } else { b.classList.add("wrong"); b.disabled = true; wrong(o[1]); } }; });
   const form = box.querySelector("form");
-  if(form) form.onsubmit = e=>{ e.preventDefault(); const v = readNumber($("#numIn").value);
+  if(form && typeof q.answer==="object") form.onsubmit = e=>{ e.preventDefault();
+    const ins = [...form.querySelectorAll("input")], want = Object.values(q.answer), got = ins.map(x=>readNumber(x.value)), same = (a, b)=>Math.abs(a-b)<=(q.within||0)+1e-9, gap = got.findIndex(Number.isNaN);
+    if(gap>=0){ ins[gap].focus(); return say("Type a number in every box, such as 12 or 4.5.", "bad"); }
+    const ok = got.map((v, k)=>same(v, want[k])); if(ok.every(Boolean)){ ins.forEach(x=>{ x.className = "ok"; x.removeAttribute("aria-invalid"); }); return right(q.right); }
+    const known = (q.slips||[]).find(s=>s[0].every((v, k)=>same(v, got[k]))), good = Object.keys(q.answer).filter((l, k)=>ok[k]).map((l, k)=>l.replace(/\s*[=£]$/, ""));
+    ins.forEach((x, k)=>{ x.className = ok[k] ? "ok" : "no"; x.setAttribute("aria-invalid", !ok[k]); });
+    wrong(known ? known[1] : (good.length ? `${good.join(" and ")} is right. ` : "")+q.hint); const bad = ins[ok.indexOf(false)]; bad.focus(); bad.select(); };
+  else if(form) form.onsubmit = e=>{ e.preventDefault(); const v = readNumber($("#numIn").value);
     if(Number.isNaN(v)) return say("Type a number, such as 12 or 4.5.", "bad");
     if(Math.abs(v-q.answer)<=(q.within||0)+1e-9) return right(q.right);
     const far = s=>Math.abs(s[0]-v), known = (q.slips||[]).filter(s=>far(s)<=Math.max(1e-9, Math.min(.051, Math.abs(s[0])*.01))).sort((a, b)=>far(a)-far(b))[0]; wrong(known ? known[1] : q.hint); $("#numIn").select(); };
@@ -441,6 +450,7 @@ function lessonPage(l){
   audio.addEventListener("error", goSilent); audio.addEventListener("timeupdate", ()=>tick()); audio.addEventListener("ended", ()=>tick());
   audio.src = `audio/${l.id}.mp3?v=${l.sound||1}`;
   if(!recorded(l)){ P.silent = true; $("#note").textContent = "The voiceover for this lesson is being re-recorded, so it plays with subtitles only for now."; }
+  if(typeof Voice!=="undefined") Voice.button();
   const chapter = +FROM.get("scene") || 0;
   goStep(Math.max(0, steps.findIndex(x=>x.scene===chapter)), false); P.stage.flush(); P.stage.finish();
   const keep = c=>save(SET_KEY, Object.assign(set, c)), rateText = ()=>{ $("#rate").textContent = P.rate+"×"; $("#rate").setAttribute("aria-label", `Speed ${P.rate} times. Press to change`); }, subs = ()=>{ $("#cap").hidden = !set.subs; $("#subs").setAttribute("aria-pressed", set.subs); };

@@ -173,7 +173,19 @@ function streakInfo(){
   const monday = today-(new Date(today*DAY).getUTCDay()+6)%7, week = Array.from({ length:7 }, (_, i)=>({ on:days.has(monday+i), filled:filled.has(monday+i), today:monday+i===today, later:monday+i>today }));
   return { count:now.count, best, state, answered, week, missed, was:old+now.count };
 }
-const FLAME = lit=>`<svg class="flame" viewBox="0 0 13 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="${lit ? "#c2330f" : "#6d7180"}" d="M6 0h2v2h1v2h1v1h1v2h1v2h1v4h-1v1h-1v1h-2v1h-5v-1h-2v-1h-1v-1h-1v-4h1v-2h1v-1h1v1h1v-2h1v-2h1z"/><path fill="${lit ? "#ff8c1a" : "#a5a9b6"}" d="M6 3h1v2h1v1h1v2h1v2h1v3h-1v1h-1v1h-5v-1h-1v-1h-1v-3h1v-1h2v-2h1v-2h1z"/><path fill="${lit ? "#ffe14a" : "#d3d6de"}" d="M6 8h1v1h1v2h1v2h-1v1h-3v-1h-1v-2h1v-1h1z"/></svg>`;
+// The flame is drawn a row of pixels at a time, [y, left, right], so each frame can bend the tip. A lit one flickers through four frames (.flame in index.html); a grey one is only the first.
+const FLAME_ROWS = [
+  ["#c2330f", "#6d7180", [[0,6,8],[1,6,8],[2,6,9],[3,5,9],[4,5,10],[5,4,11],[6,2,3],[6,4,11],[7,1,12],[8,1,12],[9,0,13],[10,0,13],[11,0,13],[12,0,13],[13,1,12],[14,2,11],[15,4,9]]],
+  ["#ff8c1a", "#a5a9b6", [[3,6,7],[4,6,7],[5,6,8],[6,5,9],[7,5,9],[8,3,10],[9,2,10],[10,2,11],[11,2,11],[12,2,11],[13,3,10],[14,4,9]]],
+  ["#ffe14a", "#d3d6de", [[8,6,7],[9,6,8],[10,5,8],[11,4,9],[12,4,9],[13,5,8]]]
+];
+// For each frame: how far rows 0-1 and rows 2-4 lean, the first row of the outside and of the yellow middle, and a spark.
+const FLAME_FRAMES = [[0, 0, 0, 8], [2, 1, 0, 9, [3, 3]], [0, 0, 1, 8, [2, 1]], [-1, -1, 0, 10, [11, 3]]];
+const FLAME = lit=>{
+  const px = (y, a, b)=>`M${a} ${y}h${b-a}v1h${a-b}z`;
+  const frame = ([tip, neck, top, core, spark])=>`<g>${FLAME_ROWS.map(([on, off, rows], i)=>`<path fill="${lit ? on : off}" d="${rows.filter(([y])=>y>=(i===2 ? core : top)).map(([y, a, b])=>{ const d = y<2 ? tip : y<5 ? neck : 0; return px(y, a+d, b+d); }).join("")}"/>`).join("")}${spark ? `<path fill="#ff8c1a" d="${px(spark[1], spark[0], spark[0]+1)}"/>` : ""}</g>`;
+  return `<svg class="flame${lit ? " lit" : ""}" viewBox="0 0 13 16" shape-rendering="crispEdges" aria-hidden="true">${(lit ? FLAME_FRAMES : FLAME_FRAMES.slice(0, 1)).map(frame).join("")}</svg>`;
+};
 const canRestore = ()=>!!user && Array.isArray(walletCache().restored);      // until the database has streak-restore-setup.sql, the shop says it's coming
 function streakHtml(){
   const s = streakInfo(), line = s.state==="lit" ? "Done for today" : s.state==="due" ? "Do one stop today to keep it" : "Answer one question to start", letters = ["M", "T", "W", "T", "F", "S", "S"], names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];

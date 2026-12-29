@@ -1,0 +1,288 @@
+{
+  "subject": "admissions-esat",
+  "papers": [
+    {
+      "key": "maths-1",
+      "kind": "practice",
+      "title": "Mathematics 1 (Compulsory Module)",
+      "minutes": 40,
+      "marks": 27,
+      "calc": false,
+      "note": "Compulsory module for all ESAT candidates. No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 27,
+          "ids": [
+            "esat-m1-alg-01",
+            "esat-m1-geo-01",
+            "esat-m1-num-01",
+            "esat-m1-num-02",
+            "esat-m1-rat-01",
+            "esat-m1-seq-01",
+            "esat-m1-stat-01",
+            "esat-m1-alg-003",
+            "esat-m1-alg-04",
+            "esat-m1-geo-03",
+            "esat-m1-geo-04",
+            "esat-m1-grp-003",
+            "esat-m1-num-03",
+            "esat-m1-num-04",
+            "esat-m1-rat-02",
+            "esat-m1-rat-03",
+            "esat-m1-seq-03",
+            "esat-m1-stat-02",
+            "esat-m1-stat-03",
+            "esat-m1-alg-05",
+            "esat-m1-geo-05",
+            "esat-m1-num-006",
+            "esat-m1-num-05",
+            "esat-m1-rat-006",
+            "esat-m1-rat-04",
+            "esat-m1-seq-04",
+            "esat-m1-stat-04"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "maths-2",
+      "kind": "practice",
+      "title": "Mathematics 2 Module",
+      "minutes": 40,
+      "marks": 27,
+      "calc": false,
+      "note": "Optional ESAT module. No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 27,
+          "ids": [
+            "esat-m2-alg-01",
+            "esat-m2-calc-01",
+            "esat-m2-coord-01",
+            "esat-m2-exp-01",
+            "esat-m2-geo-001",
+            "esat-m2-pol-002",
+            "esat-m2-trig-01",
+            "esat-m2-alg-02",
+            "esat-m2-alg-03",
+            "esat-m2-calc-02",
+            "esat-m2-calc-03",
+            "esat-m2-coord-02",
+            "esat-m2-coord-03",
+            "esat-m2-exp-02",
+            "esat-m2-exp-03",
+            "esat-m2-geo-003",
+            "esat-m2-pol-003",
+            "esat-m2-trg-003",
+            "esat-m2-trig-02",
+            "esat-m2-alg-04",
+            "esat-m2-calc-04",
+            "esat-m2-coord-04",
+            "esat-m2-exp-04",
+            "esat-m2-geo-006",
+            "esat-m2-log-006",
+            "esat-m2-pol-006",
+            "esat-m2-trig-04"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "physics",
+      "kind": "practice",
+      "title": "Physics Module",
+      "minutes": 40,
+      "marks": 27,
+      "calc": false,
+      "note": "Optional ESAT module. No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 27,
+          "ids": [
+            "esat-p-elec-01",
+            "esat-p-ener-01",
+            "esat-p-mech-01",
+            "esat-p-mod-01",
+            "esat-p-wave-01",
+            "esat-phy-elc-002",
+            "esat-phy-kin-001",
+            "esat-p-elec-02",
+            "esat-p-elec-03",
+            "esat-p-ener-02",
+            "esat-p-ener-03",
+            "esat-p-mech-02",
+            "esat-p-mech-03",
+            "esat-p-mod-02",
+            "esat-p-mod-03",
+            "esat-p-wave-02",
+            "esat-p-wave-03",
+            "esat-phy-ene-003",
+            "esat-phy-kin-003",
+            "esat-p-elec-04",
+            "esat-p-ener-04",
+            "esat-p-mech-04",
+            "esat-p-mod-04",
+            "esat-p-wave-04",
+            "esat-phy-elc-006",
+            "esat-phy-ene-006",
+            "esat-phy-kin-006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chemistry",
+      "kind": "practice",
+      "title": "Chemistry Module",
+      "minutes": 40,
+      "marks": 27,
+      "calc": false,
+      "note": "Optional ESAT module. No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 27,
+          "ids": [
+            "esat-c-atom-01",
+            "esat-c-ener-02",
+            "esat-c-eq-01",
+            "esat-c-mol-01",
+            "esat-c-mol-02",
+            "esat-c-org-01",
+            "esat-chm-atb-001",
+            "esat-c-atom-02",
+            "esat-c-atom-03",
+            "esat-c-ener-01",
+            "esat-c-eq-02",
+            "esat-c-eq-03",
+            "esat-c-mol-03",
+            "esat-c-org-02",
+            "esat-c-org-03",
+            "esat-chm-atb-003",
+            "esat-chm-enr-003",
+            "esat-chm-qnt-003",
+            "esat-chm-qnt-004",
+            "esat-c-atom-04",
+            "esat-c-ener-04",
+            "esat-c-eq-04",
+            "esat-c-mol-04",
+            "esat-c-org-04",
+            "esat-chm-acd-006",
+            "esat-chm-atb-006",
+            "esat-chm-qnt-006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biology",
+      "kind": "practice",
+      "title": "Biology Module",
+      "minutes": 40,
+      "marks": 27,
+      "calc": false,
+      "note": "Optional ESAT module. No calculators or formula booklets. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 27,
+          "ids": [
+            "esat-b-cell-01",
+            "esat-b-cell-02",
+            "esat-b-eco-01",
+            "esat-b-gen-01",
+            "esat-b-mol-01",
+            "esat-b-mol-02",
+            "esat-b-phys-01",
+            "esat-b-cell-03",
+            "esat-b-eco-03",
+            "esat-b-gen-02",
+            "esat-b-gen-03",
+            "esat-b-mol-03",
+            "esat-b-phys-02",
+            "esat-b-phys-03",
+            "esat-bio-cel-003",
+            "esat-bio-cel-004",
+            "esat-bio-enz-003",
+            "esat-bio-enz-004",
+            "esat-bio-gen-004",
+            "esat-b-cell-04",
+            "esat-b-eco-04",
+            "esat-b-gen-04",
+            "esat-b-mol-04",
+            "esat-b-phys-04",
+            "esat-bio-cel-006",
+            "esat-bio-enz-005",
+            "esat-bio-gen-006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grade-7",
+      "kind": "grade",
+      "grade": "Exam standard",
+      "title": "Maths 1 Exam-Standard Drill",
+      "minutes": 20,
+      "marks": 12,
+      "calc": false,
+      "note": "1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 12,
+          "ids": [
+            "esat-m1-alg-005",
+            "esat-m1-trg-004",
+            "esat-m1-num-004",
+            "esat-m1-rat-003",
+            "esat-m1-grp-005",
+            "esat-m1-stp-004",
+            "esat-m1-alg-006",
+            "esat-m1-trg-006",
+            "esat-m1-num-007",
+            "esat-m1-rat-007",
+            "esat-m1-grp-006",
+            "esat-m1-stp-006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "grade-75-stem",
+      "kind": "grade",
+      "grade": "Stretch",
+      "title": "STEM Stretch Drill",
+      "minutes": 25,
+      "marks": 15,
+      "calc": false,
+      "note": "Mixed stretch questions across all five ESAT modules. 1 mark per question, no negative marking.",
+      "sections": [
+        {
+          "name": "",
+          "marks": 15,
+          "ids": [
+            "esat-m1-alg-007",
+            "esat-m1-geo-007",
+            "esat-m1-stp-007",
+            "esat-m2-pol-007",
+            "esat-m2-cal-006",
+            "esat-m2-log-007",
+            "esat-phy-kin-007",
+            "esat-phy-ene-007",
+            "esat-phy-nuc-005",
+            "esat-chm-ana-005",
+            "esat-chm-enr-006",
+            "esat-chm-org-006",
+            "esat-bio-cel-007",
+            "esat-bio-dna-005",
+            "esat-bio-ani-006"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3983 @@
+{
+  "subject": "admissions-tmua",
+  "topics": [
+    {
+      "topic": "Algebra and functions",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-alg-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "Find the sum of all real values of $k$ for which the equation $x^2 + (k - 2)x + (k + 1) = 0$ has exactly one real root.",
+          "choices": [
+            "$0$",
+            "$4$",
+            "$8$",
+            "$10$",
+            "$12$"
+          ],
+          "answer": "C",
+          "hints": [
+            "A quadratic has exactly one real root when its discriminant $b^2 - 4ac = 0$.",
+            "Expand $(k - 2)^2 - 4(k + 1) = 0$ and solve for $k$."
+          ],
+          "solution": "Setting the discriminant to zero gives $(k - 2)^2 - 4(1)(k + 1) = 0$. [M1]\nExpanding: $k^2 - 4k + 4 - 4k - 4 = 0\\implies k^2 - 8k = 0\\implies k(k - 8) = 0$.\nSo $k = 0$ or $k = 8$, giving sum $0 + 8 = 8$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-alg-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Factor and remainder theorem",
+          "prompt": "The polynomial $p(x) = 2x^3 - 3x^2 + ax - 6$ has $(x - 2)$ as a factor. What is the remainder when $p(x)$ is divided by $(x + 1)$?",
+          "choices": [
+            "$-12$",
+            "$-10$",
+            "$-6$",
+            "$0$",
+            "$6$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Use the factor theorem: $p(2) = 0$ lets you find $a$.",
+            "By the remainder theorem, the remainder on division by $(x + 1)$ is $p(-1)$."
+          ],
+          "solution": "Since $(x - 2)$ is a factor, $p(2) = 16 - 12 + 2a - 6 = 0\\implies 2a = 2\\implies a = 1$. [M1]\nThen $p(-1) = 2(-1)^3 - 3(-1)^2 + 1(-1) - 6 = -2 - 3 - 1 - 6 = -12$ (A). [A1]"
+        },
+        {
+          "id": "tmua-p1-alg-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Surds and indices",
+          "prompt": "Simplify $\\dfrac{(\\sqrt{27} + \\sqrt{12})^2}{\\sqrt{75}}$.",
+          "choices": [
+            "$3\\sqrt{3}$",
+            "$5\\sqrt{3}$",
+            "$15$",
+            "$5\\sqrt{5}$",
+            "$25\\sqrt{3}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Write $\\sqrt{27}$, $\\sqrt{12}$ and $\\sqrt{75}$ as multiples of $\\sqrt{3}$.",
+            "Notice the numerator and denominator share a factor of $5\\sqrt{3}$."
+          ],
+          "solution": "$\\sqrt{27} = 3\\sqrt{3}$, $\\sqrt{12} = 2\\sqrt{3}$ and $\\sqrt{75} = 5\\sqrt{3}$. [M1]\nSo $\\dfrac{(3\\sqrt{3} + 2\\sqrt{3})^2}{5\\sqrt{3}} = \\dfrac{(5\\sqrt{3})^2}{5\\sqrt{3}} = 5\\sqrt{3}$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-alg-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Quadratic inequalities",
+          "prompt": "How many integers $x$ satisfy the inequality $2x^2 - 5x - 3 < 0$?",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Factorise $2x^2 - 5x - 3$ to find the critical values.",
+            "Check which integers lie strictly between $-\\frac{1}{2}$ and $3$."
+          ],
+          "solution": "$2x^2 - 5x - 3 = (2x + 1)(x - 3) < 0$, which holds for $-\\frac{1}{2} < x < 3$. [M1]\nThe integers in this interval are $0, 1, 2$ — that is $3$ integers (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-alg-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Hidden quadratics",
+          "prompt": "Find the product of all real solutions to $4^x - 5 \\cdot 2^{x+1} + 16 = 0$.",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$4$",
+            "$8$",
+            "$16$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Substitute $u = 2^x$, noting that $4^x = u^2$ and $2^{x+1} = 2u$.",
+            "Solve the quadratic for $u$, then convert each root back to $x$ before multiplying."
+          ],
+          "solution": "Let $u = 2^x > 0$. The equation becomes $u^2 - 10u + 16 = 0\\implies (u - 2)(u - 8) = 0$. [M1]\nSo $2^x = 2\\implies x = 1$ or $2^x = 8\\implies x = 3$. Their product is $1 \\times 3 = 3$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-alg-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Indices and surds",
+          "prompt": "Express $\\dfrac{6}{\\sqrt{5} - \\sqrt{2}}$ in the form $a\\sqrt{5} + b\\sqrt{2}$, where $a$ and $b$ are integers. What is $a + b$?",
+          "choices": [
+            "$4$",
+            "$3$",
+            "$2$",
+            "$6$",
+            "$12$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Multiply numerator and denominator by the conjugate $\\sqrt{5} + \\sqrt{2}$.",
+            "Use $(\\sqrt{5} - \\sqrt{2})(\\sqrt{5} + \\sqrt{2}) = 5 - 2 = 3$."
+          ],
+          "solution": "Multiply top and bottom by $\\sqrt{5} + \\sqrt{2}$: $\\dfrac{6(\\sqrt{5}+\\sqrt{2})}{5-2} = 2\\sqrt{5} + 2\\sqrt{2}$.\nSo $a = 2$ and $b = 2$, giving $a + b = 4$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Indices and surds",
+          "prompt": "Given that $8^{x+1} = 4^{2x-1}$, find the value of $x$.",
+          "choices": [
+            "$1$",
+            "$5$",
+            "$4$",
+            "$3$",
+            "$7$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Rewrite both bases as powers of $2$: $8 = 2^3$ and $4 = 2^2$.",
+            "Equate the exponents of $2$ and solve the linear equation."
+          ],
+          "solution": "$8^{x+1} = 2^{3x+3}$ and $4^{2x-1} = 2^{4x-2}$.\nEquating powers gives $3x + 3 = 4x - 2$, so $x = 5$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-alg-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Indices and surds",
+          "prompt": "Simplify $\\sqrt{11 - 6\\sqrt{2}}$ into the form $p - \\sqrt{q}$ where $p$ and $q$ are positive integers. Find $p + q$.",
+          "choices": [
+            "$4$",
+            "$6$",
+            "$9$",
+            "$7$",
+            "$5$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Write $(p - \\sqrt{q})^2 = p^2 + q - 2p\\sqrt{q}$ and compare with $11 - 6\\sqrt{2}$.",
+            "Match $2p\\sqrt{q} = 6\\sqrt{2}$, so $p\\sqrt{q} = 3\\sqrt{2}$, and check $p^2 + q = 11$ with $p > \\sqrt{q}$."
+          ],
+          "solution": "Notice $(3 - \\sqrt{2})^2 = 9 + 2 - 6\\sqrt{2} = 11 - 6\\sqrt{2}$, and $3 > \\sqrt{2}$ so $3 - \\sqrt{2} > 0$.\nThus $p = 3$ and $q = 2$, so $p + q = 5$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Indices and surds",
+          "prompt": "If $x + x^{-1} = 3$, what is the value of $x^3 + x^{-3}$?",
+          "choices": [
+            "$9$",
+            "$24$",
+            "$21$",
+            "$18$",
+            "$27$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Cube both sides of $x + x^{-1} = 3$.",
+            "Use $(x + x^{-1})^3 = x^3 + x^{-3} + 3(x + x^{-1})$."
+          ],
+          "solution": "$(x + x^{-1})^3 = x^3 + 3x + 3x^{-1} + x^{-3} = x^3 + x^{-3} + 3(x + x^{-1})$.\nSubstituting $x + x^{-1} = 3$: $27 = x^3 + x^{-3} + 9$, so $x^3 + x^{-3} = 18$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-alg-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Indices and surds",
+          "prompt": "Find the value of $\\dfrac{2^{15} + 2^{13}}{2^{12} - 2^{10}}$.",
+          "choices": [
+            "$5$",
+            "$\\dfrac{10}{3}$",
+            "$\\dfrac{20}{3}$",
+            "$8$",
+            "$\\dfrac{40}{3}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Factor out the smallest power of $2$ from the numerator and from the denominator.",
+            "Numerator: $2^{13}(2^2 + 1)$; denominator: $2^{10}(2^2 - 1)$."
+          ],
+          "solution": "$\\dfrac{2^{13}(4 + 1)}{2^{10}(4 - 1)} = 2^3 \\cdot \\dfrac{5}{3} = \\dfrac{40}{3}$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Indices and surds",
+          "prompt": "Real numbers $a, b > 0$ satisfy $a^{\\frac{1}{2}} + b^{\\frac{1}{2}} = 5$ and $ab = 16$. What is the value of $a + b$?",
+          "choices": [
+            "$17$",
+            "$19$",
+            "$21$",
+            "$23$",
+            "$25$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Square the equation $\\sqrt{a} + \\sqrt{b} = 5$.",
+            "Use $\\sqrt{a}\\sqrt{b} = \\sqrt{ab} = 4$."
+          ],
+          "solution": "Squaring gives $a + b + 2\\sqrt{ab} = 25$.\nSince $ab = 16$ and $a, b > 0$, $\\sqrt{ab} = 4$, so $a + b = 25 - 8 = 17$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Indices and surds",
+          "prompt": "How many positive integers $n$ satisfy $2^n < 1000 < 3^n$?",
+          "choices": [
+            "$1$",
+            "$3$",
+            "$2$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find the largest integer $n$ with $2^n < 1000$ using $2^{10} = 1024$.",
+            "Find the smallest integer $n$ with $3^n > 1000$ using $3^6 = 729$ and $3^7 = 2187$."
+          ],
+          "solution": "$2^9 = 512 < 1000 < 1024 = 2^{10}$, so $n \\le 9$.\n$3^6 = 729 < 1000 < 2187 = 3^7$, so $n \\ge 7$.\nThe valid integers are $n = 7, 8, 9$, which is $3$ values. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-alg-008",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "For which values of the real constant $k$ does the quadratic $x^2 + kx + 9 = 0$ have no real roots?",
+          "choices": [
+            "$k < -6$ or $k > 6$",
+            "$-3 < k < 3$",
+            "$-6 < k < 6$",
+            "$k < 6$",
+            "$-6 \\le k \\le 6$"
+          ],
+          "answer": "C",
+          "hints": [
+            "A quadratic $ax^2 + bx + c = 0$ has no real roots when its discriminant $b^2 - 4ac < 0$.",
+            "Solve $k^2 - 36 < 0$."
+          ],
+          "solution": "The discriminant is $\\Delta = k^2 - 4(1)(9) = k^2 - 36$.\nFor no real roots, $k^2 < 36$, which gives $-6 < k < 6$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-alg-009",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "Find the minimum value of the expression $2x^2 - 12x + 23$ for real $x$.",
+          "choices": [
+            "$3$",
+            "$11$",
+            "$7$",
+            "$5$",
+            "$23$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Factor out $2$ from the $x^2$ and $x$ terms and complete the square.",
+            "Write $2x^2 - 12x + 23 = 2(x - 3)^2 + c$."
+          ],
+          "solution": "$2x^2 - 12x + 23 = 2(x^2 - 6x) + 23 = 2(x - 3)^2 - 18 + 23 = 2(x - 3)^2 + 5$.\nSince $(x-3)^2 \\ge 0$, the minimum value is $5$ (at $x = 3$). Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-alg-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "What is the sum of all real solutions to the equation $x^4 - 13x^2 + 36 = 0$?",
+          "choices": [
+            "$36$",
+            "$5$",
+            "$10$",
+            "$13$",
+            "$0$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Set $u = x^2$ to obtain a quadratic in $u$.",
+            "If $x = r$ is a solution, then $x = -r$ is also a solution."
+          ],
+          "solution": "Setting $u = x^2$ gives $u^2 - 13u + 36 = (u - 4)(u - 9) = 0$, so $x^2 = 4$ or $x^2 = 9$.\nThe real solutions are $-3, -2, 2, 3$, whose sum is $0$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "The equation $3^{2x} - 10 \\cdot 3^x + 9 = 0$ has two real solutions. What is their sum?",
+          "choices": [
+            "$2$",
+            "$1$",
+            "$0$",
+            "$3$",
+            "$10$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Let $u = 3^x$, noting $3^{2x} = u^2$.",
+            "Solve the quadratic for $u$, then convert each positive root back to $x$."
+          ],
+          "solution": "With $u = 3^x$, $u^2 - 10u + 9 = (u - 1)(u - 9) = 0$, so $3^x = 1$ or $3^x = 9$.\nThus $x = 0$ or $x = 2$, and their sum is $0 + 2 = 2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "The roots of $x^2 - 7x + 11 = 0$ are $\\alpha$ and $\\beta$. Find the value of $\\alpha^2 + \\beta^2$.",
+          "choices": [
+            "$38$",
+            "$71$",
+            "$49$",
+            "$60$",
+            "$27$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Use Vieta's relations: $\\alpha + \\beta = 7$ and $\\alpha\\beta = 11$.",
+            "Rewrite $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$."
+          ],
+          "solution": "From the quadratic, $\\alpha + \\beta = 7$ and $\\alpha\\beta = 11$.\nTherefore $\\alpha^2 + \\beta^2 = 7^2 - 2(11) = 49 - 22 = 27$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-013",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "Find the complete set of real values of $m$ such that $mx^2 + 4x + (m + 3) > 0$ for all real $x$.",
+          "choices": [
+            "$m > 1$",
+            "$m > 0$",
+            "$m < -4$ or $m > 1$",
+            "$-4 < m < 1$",
+            "$m \\ge 1$"
+          ],
+          "answer": "A",
+          "hints": [
+            "A quadratic is strictly positive for all real $x$ iff its leading coefficient is positive and its discriminant is negative.",
+            "Solve $m > 0$ together with $16 - 4m(m + 3) < 0$."
+          ],
+          "solution": "If $m = 0$, $4x + 3$ takes negative values. For $m \\neq 0$, we need $m > 0$ and $\\Delta < 0$.\n$\\Delta = 16 - 4m(m + 3) = -4(m^2 + 3m - 4) = -4(m + 4)(m - 1) < 0$.\nSo $m < -4$ or $m > 1$. Combining with $m > 0$ gives $m > 1$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Quadratics and discriminants",
+          "prompt": "How many distinct real solutions does the equation $(x^2 - 5x + 5)^{x^2 - 9x + 20} = 1$ have?",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$4$",
+            "$5$",
+            "$6$"
+          ],
+          "answer": "D",
+          "hints": [
+            "$A^B = 1$ occurs in three cases: $B = 0$ (with $A \\neq 0$), $A = 1$, or $A = -1$ with $B$ an even integer.",
+            "Remember not to double-count any value of $x$ that appears in more than one case."
+          ],
+          "solution": "Case 1: Exponent $x^2 - 9x + 20 = (x - 4)(x - 5) = 0 \\implies x = 4, 5$ (base is nonzero for both).\nCase 2: Base $x^2 - 5x + 5 = 1 \\implies (x - 1)(x - 4) = 0 \\implies x = 1, 4$.\nCase 3: Base $x^2 - 5x + 5 = -1 \\implies (x - 2)(x - 3) = 0 \\implies x = 2, 3$. At $x = 2$ the exponent is $6$ (even); at $x = 3$ it is $2$ (even).\nThe distinct real solutions are $x \\in \\{1, 2, 3, 4, 5\\}$, giving $5$ solutions in total. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-alg-016",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "Find the remainder when $2x^3 + 3x^2 - 5x + 7$ is divided by $(x + 2)$.",
+          "choices": [
+            "$13$",
+            "$-3$",
+            "$-11$",
+            "$17$",
+            "$29$"
+          ],
+          "answer": "A",
+          "hints": [
+            "By the remainder theorem, dividing $f(x)$ by $(x + 2)$ leaves remainder $f(-2)$.",
+            "Carefully evaluate $(-2)^3 = -8$ and $(-2)^2 = 4$."
+          ],
+          "solution": "$f(-2) = 2(-8) + 3(4) - 5(-2) + 7 = -16 + 12 + 10 + 7 = 13$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-017",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "A polynomial $f(x)$ leaves remainder $5$ when divided by $(x - 1)$ and remainder $11$ when divided by $(x - 3)$. What is the remainder when $f(x)$ is divided by $(x - 1)(x - 3)$?",
+          "choices": [
+            "$3x - 2$",
+            "$3x + 5$",
+            "$2x + 3$",
+            "$6x - 1$",
+            "$3x + 2$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Write $f(x) = (x - 1)(x - 3)q(x) + ax + b$, since the remainder has degree at most $1$.",
+            "Substitute $x = 1$ and $x = 3$ to get two simultaneous equations for $a$ and $b$."
+          ],
+          "solution": "Let the remainder be $ax + b$. Then $a + b = f(1) = 5$ and $3a + b = f(3) = 11$.\nSubtracting gives $2a = 6 \\implies a = 3$, so $b = 2$. The remainder is $3x + 2$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-018",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "The cubic $p(x) = x^3 + ax^2 + bx - 12$ is divisible by $(x - 2)$ and $(x + 3)$. What is the third root of $p(x) = 0$?",
+          "choices": [
+            "$1$",
+            "$-1$",
+            "$-2$",
+            "$2$",
+            "$4$"
+          ],
+          "answer": "C",
+          "hints": [
+            "For a monic cubic $x^3 + ax^2 + bx + c = (x - r_1)(x - r_2)(x - r_3)$, the product of the roots is $-c$.",
+            "Here $r_1 r_2 r_3 = 12$ with $r_1 = 2$ and $r_2 = -3$."
+          ],
+          "solution": "Since the constant term is $-12$ and the leading coefficient is $1$, the product of the three roots is $12$.\nWith roots $2$ and $-3$, the third root satisfies $2(-3)r_3 = 12 \\implies r_3 = -2$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-alg-019",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "Given that $(2x - 1)$ is a factor of $4x^3 + ax^2 - 7x + 2$, find the value of $a$.",
+          "choices": [
+            "$-4$",
+            "$0$",
+            "$2$",
+            "$4$",
+            "$6$"
+          ],
+          "answer": "D",
+          "hints": [
+            "$(2x - 1)$ is a factor iff $p\\left(\\frac{1}{2}\\right) = 0$.",
+            "Substitute $x = \\frac{1}{2}$ and simplify the fractions carefully."
+          ],
+          "solution": "$p\\left(\\frac{1}{2}\\right) = 4\\left(\\frac{1}{8}\\right) + \\frac{a}{4} - \\frac{7}{2} + 2 = \\frac{1}{2} - \\frac{7}{2} + 2 + \\frac{a}{4} = -1 + \\frac{a}{4} = 0$.\nHence $a = 4$. The correct answer is D."
+        },
+        {
+          "id": "tmua-p1-alg-020",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "The polynomial $P(x) = x^4 - 2x^3 + ax + b$ is divisible by $(x - 1)^2$. Find the value of $a - b$.",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$4$",
+            "$3$"
+          ],
+          "answer": "E",
+          "hints": [
+            "If $(x - 1)^2$ divides $P(x)$, then both $P(1) = 0$ and $P'(1) = 0$.",
+            "Find $a$ from $P'(1) = 0$, then find $b$ from $P(1) = 0$."
+          ],
+          "solution": "$P'(x) = 4x^3 - 6x^2 + a$, so $P'(1) = 4 - 6 + a = 0 \\implies a = 2$.\nThen $P(1) = 1 - 2 + 2 + b = 0 \\implies b = -1$. Thus $a - b = 2 - (-1) = 3$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-021",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Polynomials and factor theorem",
+          "prompt": "When $x^{2027} - 3x^2 + 5$ is divided by $x^2 - 1$, what is the remainder?",
+          "choices": [
+            "$x + 2$",
+            "$x - 2$",
+            "$-x + 2$",
+            "$2x + 1$",
+            "$3$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write $x^{2027} - 3x^2 + 5 = (x^2 - 1)Q(x) + ax + b$.",
+            "Substitute $x = 1$ and $x = -1$."
+          ],
+          "solution": "Let the remainder be $ax + b$. At $x = 1$: $a + b = 1 - 3 + 5 = 3$.\nAt $x = -1$: $-a + b = (-1)^{2027} - 3(1) + 5 = -1 - 3 + 5 = 1$.\nAdding gives $2b = 4 \\implies b = 2$, and $a = 1$. The remainder is $x + 2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-023",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Inequalities and simultaneous equations",
+          "prompt": "Find the complete set of real values of $x$ satisfying $\\dfrac{x + 2}{x - 1} > 2$.",
+          "choices": [
+            "$1 < x < 4$",
+            "$x < 1$ or $x > 4$",
+            "$x < 4$",
+            "$x > 4$",
+            "$1 < x < 2$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Do not multiply both sides by $x - 1$ without knowing its sign; subtract $2$ first.",
+            "Combine over the common denominator $x - 1$ and check signs."
+          ],
+          "solution": "$\\dfrac{x + 2}{x - 1} - 2 > 0 \\implies \\dfrac{x + 2 - 2(x - 1)}{x - 1} > 0 \\implies \\dfrac{4 - x}{x - 1} > 0$.\nNumerator and denominator have the same sign iff $1 < x < 4$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-alg-024",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Inequalities and simultaneous equations",
+          "prompt": "How many real solutions $(x, y)$ does the system $x + y = 5$ and $x^2 + y^2 = 13$ have?",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$3$",
+            "$2$",
+            "$4$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Substitute $y = 5 - x$ into $x^2 + y^2 = 13$.",
+            "Alternatively, find $xy$ from $(x + y)^2 = x^2 + y^2 + 2xy$."
+          ],
+          "solution": "$(x + y)^2 = 25$ and $x^2 + y^2 = 13$, so $2xy = 12 \\implies xy = 6$.\nThus $x, y$ are roots of $t^2 - 5t + 6 = 0$, giving $(2, 3)$ and $(3, 2)$: $2$ solutions. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-alg-025",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Inequalities and simultaneous equations",
+          "prompt": "For which real values of $x$ is $|2x - 3| < x + 1$?",
+          "choices": [
+            "$x < 4$",
+            "$\\dfrac{1}{3} < x < 4$",
+            "$-1 < x < 4$",
+            "$x > \\dfrac{2}{3}$",
+            "$\\dfrac{2}{3} < x < 4$"
+          ],
+          "answer": "E",
+          "hints": [
+            "$|A| < B$ requires $B > 0$ and $-B < A < B$.",
+            "Solve $-(x + 1) < 2x - 3 < x + 1$."
+          ],
+          "solution": "We need $-(x + 1) < 2x - 3 < x + 1$.\nLeft inequality: $-x - 1 < 2x - 3 \\implies 3x > 2 \\implies x > \\frac{2}{3}$.\nRight inequality: $2x - 3 < x + 1 \\implies x < 4$.\nTogether: $\\frac{2}{3} < x < 4$ (which also ensures $x + 1 > 0$). Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-alg-027",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Inequalities and simultaneous equations",
+          "prompt": "Find the complete set of real values of $x$ satisfying $x^3 - 4x \\ge x^2 - 4$.",
+          "choices": [
+            "$x \\ge 2$",
+            "$-2 \\le x \\le 1$ or $x \\ge 2$",
+            "$x \\le -2$ or $1 \\le x \\le 2$",
+            "$-2 \\le x \\le 2$",
+            "$x \\ge 1$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Move all terms to one side and factorise by grouping.",
+            "Note $x^3 - x^2 - 4x + 4 = (x - 1)(x^2 - 4) = (x - 1)(x - 2)(x + 2)$."
+          ],
+          "solution": "Rearranging gives $x^3 - x^2 - 4x + 4 = (x + 2)(x - 1)(x - 2) \\ge 0$.\nA positive cubic with roots $-2, 1, 2$ is $\\ge 0$ for $-2 \\le x \\le 1$ or $x \\ge 2$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-alg-028",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Inequalities and simultaneous equations",
+          "prompt": "Real numbers $x$ and $y$ satisfy $x + 2y = 10$. What is the maximum possible value of $xy$?",
+          "choices": [
+            "$10$",
+            "$12$",
+            "$\\dfrac{25}{2}$",
+            "$25$",
+            "$\\dfrac{25}{4}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Express $xy$ in terms of $y$ alone using $x = 10 - 2y$.",
+            "Complete the square on $10y - 2y^2$ (or apply AM–GM to $x$ and $2y$)."
+          ],
+          "solution": "$xy = y(10 - 2y) = -2y^2 + 10y = -2\\left(y - \\frac{5}{2}\\right)^2 + \\frac{25}{2}$.\nThe maximum value is $\\dfrac{25}{2}$ (at $y = \\frac{5}{2}, x = 5$). Hence the correct answer is C."
+        }
+      ]
+    },
+    {
+      "topic": "Sequences and series",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-seq-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Arithmetic progressions",
+          "prompt": "In an arithmetic progression, the 3rd term is $11$ and the 8th term is $26$. Find the sum of the first $10$ terms.",
+          "choices": [
+            "$155$",
+            "$170$",
+            "$185$",
+            "$200$",
+            "$215$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Use $u_8 - u_3 = 5d$ to find the common difference $d$.",
+            "Find $a$ from $a + 2d = 11$, then use $S_{10} = \\frac{10}{2}(2a + 9d)$."
+          ],
+          "solution": "$5d = 26 - 11 = 15\\implies d = 3$, so $a = 11 - 2(3) = 5$. [M1]\n$S_{10} = 5(2(5) + 9(3)) = 5 \\times 37 = 185$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-seq-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Geometric series",
+          "prompt": "A geometric series has first term $12$ and sum to infinity $18$. What is the 3rd term of the series?",
+          "choices": [
+            "$\\frac{4}{9}$",
+            "$\\frac{4}{3}$",
+            "$2$",
+            "$4$",
+            "$\\frac{16}{3}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Use $S_\\infty = \\frac{a}{1 - r}$ to find the common ratio $r$.",
+            "The 3rd term is $ar^2$."
+          ],
+          "solution": "$\\frac{12}{1 - r} = 18\\implies 1 - r = \\frac{2}{3}\\implies r = \\frac{1}{3}$. [M1]\nThe 3rd term is $12 \\times (\\frac{1}{3})^2 = \\frac{12}{9} = \\frac{4}{3}$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-seq-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Sigma notation",
+          "prompt": "Evaluate $\\displaystyle\\sum_{r=1}^{20} (3r - 2)$.",
+          "choices": [
+            "$550$",
+            "$570$",
+            "$590$",
+            "$610$",
+            "$630$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Split into $3\\sum_{r=1}^{20} r - \\sum_{r=1}^{20} 2$, or treat as an arithmetic series.",
+            "The first term is $1$ and the 20th term is $58$."
+          ],
+          "solution": "The terms form an AP with $a = 1$, $l = 3(20) - 2 = 58$, and $n = 20$. [M1]\n$S_{20} = \\frac{20}{2}(1 + 58) = 10 \\times 59 = 590$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-seq-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Periodic recurrence relations",
+          "prompt": "A sequence is defined by $u_1 = 2$ and $u_{n+1} = \\dfrac{1}{1 - u_n}$ for $n \\ge 1$. Find $u_{100}$.",
+          "choices": [
+            "$-1$",
+            "$\\frac{1}{2}$",
+            "$1$",
+            "$2$",
+            "$-2$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Compute $u_2$, $u_3$ and $u_4$ to spot a repeating cycle.",
+            "Find the remainder when $100$ is divided by the period."
+          ],
+          "solution": "$u_1 = 2$, $u_2 = \\frac{1}{1-2} = -1$, $u_3 = \\frac{1}{1-(-1)} = \\frac{1}{2}$, $u_4 = \\frac{1}{1-1/2} = 2$. [M1]\nThe sequence has period $3$. Since $100 = 3 \\times 33 + 1$, $u_{100} = u_1 = 2$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-seq-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Binomial expansion",
+          "prompt": "Find the coefficient of $x^3$ in the expansion of $\\left(2 - \\dfrac{x}{2}\\right)^5$.",
+          "choices": [
+            "$-20$",
+            "$-10$",
+            "$-5$",
+            "$5$",
+            "$10$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The $x^3$ term is $\\binom{5}{3} 2^2 \\left(-\\frac{x}{2}\\right)^3$.",
+            "Remember the minus sign raised to an odd power stays negative."
+          ],
+          "solution": "The $x^3$ term is $\\binom{5}{3} (2)^2 \\left(-\\frac{1}{2}\\right)^3 x^3 = 10 \\times 4 \\times \\left(-\\frac{1}{8}\\right) x^3 = -5x^3$. [M1]\nSo the coefficient is $-5$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-seq-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Recurrence relations",
+          "prompt": "A sequence is defined by $u_1 = 3$ and $u_{n+1} = 3u_n - 4$ for $n \\ge 1$. What is the value of $u_6$?",
+          "choices": [
+            "$83$",
+            "$165$",
+            "$245$",
+            "$249$",
+            "$731$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Compute the first few terms step by step, or notice the pattern in $u_n - 2$.",
+            "Since $u_{n+1} - 2 = 3(u_n - 2)$ and $u_1 - 2 = 1$, we have $u_n = 3^{n-1} + 2$."
+          ],
+          "solution": "Computing directly: $u_1 = 3$, $u_2 = 5$, $u_3 = 11$, $u_4 = 29$, $u_5 = 83$, and $u_6 = 3(83) - 4 = 245$.\n(Equivalently, $u_n - 2 = 3^{n-1}$, so $u_6 = 3^5 + 2 = 243 + 2 = 245$.) Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-seq-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Probability",
+          "prompt": "A bag contains $3$ red counters and $5$ blue counters. Two counters are drawn at random without replacement. What is the probability that both counters are the same colour?",
+          "choices": [
+            "$\\dfrac{17}{32}$",
+            "$\\dfrac{13}{28}$",
+            "$\\dfrac{15}{28}$",
+            "$\\dfrac{11}{28}$",
+            "$\\dfrac{1}{2}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Consider the two mutually exclusive cases: both red, or both blue.",
+            "Compute $P(\\text{both red}) = \\dfrac{3}{8} \\times \\dfrac{2}{7}$ and $P(\\text{both blue}) = \\dfrac{5}{8} \\times \\dfrac{4}{7}$."
+          ],
+          "solution": "The probability that both counters are red is $\\dfrac{3}{8} \\times \\dfrac{2}{7} = \\dfrac{6}{56}$.\nThe probability that both counters are blue is $\\dfrac{5}{8} \\times \\dfrac{4}{7} = \\dfrac{20}{56}$.\nAdding these mutually exclusive probabilities gives $\\dfrac{26}{56} = \\dfrac{13}{28}$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-seq-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Arithmetic and geometric series",
+          "prompt": "The sum of the first $n$ terms of a sequence is $S_n = 3n^2 - 2n$. What is the 10th term of the sequence?",
+          "choices": [
+            "$225$",
+            "$58$",
+            "$61$",
+            "$280$",
+            "$55$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Recall that $u_n = S_n - S_{n-1}$ for $n \\ge 2$.",
+            "Compute $S_{10} - S_9$."
+          ],
+          "solution": "$S_{10} = 3(100) - 20 = 280$ and $S_9 = 3(81) - 18 = 225$.\nThus $u_{10} = 280 - 225 = 55$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-seq-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Arithmetic and geometric series",
+          "prompt": "Three numbers $a, b, c$ with $a < b < c$ form an arithmetic progression with $a + b + c = 18$. If $a, b, c + 8$ form a geometric progression, find $a$.",
+          "choices": [
+            "$2$",
+            "$1$",
+            "$3$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Since $a, b, c$ is an AP with sum $18$, the middle term is $b = 6$.",
+            "Write $a = 6 - d$ and $c = 6 + d$ ($d > 0$), then solve $6^2 = (6 - d)(14 + d)$."
+          ],
+          "solution": "$3b = 18 \\implies b = 6$, so $a = 6 - d$ and $c = 6 + d$ with $d > 0$.\nGP condition: $36 = (6 - d)(14 + d) = 84 - 8d - d^2 \\implies d^2 + 8d - 48 = (d + 12)(d - 4) = 0$.\nSince $d > 0$, $d = 4$ and $a = 6 - 4 = 2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-seq-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Arithmetic and geometric series",
+          "prompt": "A geometric progression has positive terms, with $u_2 = 6$ and $u_5 = 48$. Find the sum of the first $6$ terms.",
+          "choices": [
+            "$93$",
+            "$378$",
+            "$186$",
+            "$192$",
+            "$189$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Divide $u_5$ by $u_2$ to find $r^3$.",
+            "Find $a$ and use $S_6 = a\\dfrac{r^6 - 1}{r - 1}$."
+          ],
+          "solution": "$r^3 = \\frac{48}{6} = 8 \\implies r = 2$, so $a = \\frac{6}{2} = 3$.\n$S_6 = 3(2^6 - 1) = 3 \\times 63 = 189$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-seq-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Arithmetic and geometric series",
+          "prompt": "An infinite geometric series has sum to infinity $10$, and the sum of the squares of its terms is $25$. Find the common ratio $r$.",
+          "choices": [
+            "$\\dfrac{1}{5}$",
+            "$\\dfrac{1}{3}$",
+            "$\\dfrac{3}{5}$",
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{2}{3}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The squares of the terms form a geometric series with first term $a^2$ and ratio $r^2$.",
+            "Use $\\dfrac{a}{1 - r} = 10$ and $\\dfrac{a^2}{1 - r^2} = 25$, dividing the second by the square of the first."
+          ],
+          "solution": "$\\dfrac{a}{1 - r} = 10$ and $\\dfrac{a^2}{(1 - r)(1 + r)} = 25$.\nSquaring the first gives $\\dfrac{a^2}{(1 - r)^2} = 100$. Dividing gives $\\dfrac{1 - r}{1 + r} = \\dfrac{25}{100} = \\dfrac{1}{4}$.\nThus $4 - 4r = 1 + r \\implies 5r = 3 \\implies r = \\dfrac{3}{5}$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-seq-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Arithmetic and geometric series",
+          "prompt": "Find the sum of all integers between $1$ and $200$ inclusive that are divisible by $3$ or $5$.",
+          "choices": [
+            "$9200$",
+            "$9500$",
+            "$9400$",
+            "$9368$",
+            "$10683$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Use inclusion–exclusion: $(\\text{multiples of } 3) + (\\text{multiples of } 5) - (\\text{multiples of } 15)$.",
+            "There are $66$ multiples of $3$, $40$ multiples of $5$, and $13$ multiples of $15$."
+          ],
+          "solution": "Multiples of $3$: $3(1 + 2 + \\dots + 66) = 3 \\times \\frac{66 \\times 67}{2} = 6633$.\nMultiples of $5$: $5(1 + 2 + \\dots + 40) = 5 \\times 820 = 4100$.\nMultiples of $15$: $15(1 + 2 + \\dots + 13) = 15 \\times 91 = 1365$.\nTotal $= 6633 + 4100 - 1365 = 9368$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-seq-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Conditional probability",
+          "prompt": "Box A contains $2$ gold coins and $1$ silver coin. Box B contains $1$ gold coin and $3$ silver coins. A box is chosen at random (each equally likely) and one coin is drawn from it. Given that the coin drawn is gold, what is the probability that it came from Box A?",
+          "choices": [
+            "$\\dfrac{2}{3}$",
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{5}{8}$",
+            "$\\dfrac{3}{4}$",
+            "$\\dfrac{8}{11}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Draw a tree diagram: first branch chooses Box A or Box B (each probability $1/2$).",
+            "Find $P(\\text{Box A and gold})$ and divide by the total probability $P(\\text{gold})$."
+          ],
+          "solution": "$P(\\text{Box A and gold}) = \\dfrac{1}{2} \\times \\dfrac{2}{3} = \\dfrac{1}{3}$.\n$P(\\text{Box B and gold}) = \\dfrac{1}{2} \\times \\dfrac{1}{4} = \\dfrac{1}{8}$.\nSo $P(\\text{gold}) = \\dfrac{1}{3} + \\dfrac{1}{8} = \\dfrac{11}{24}$.\nTherefore $P(\\text{Box A} \\mid \\text{gold}) = \\dfrac{1/3}{11/24} = \\dfrac{8}{11}$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-seq-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Sigma notation, recurrences and binomial",
+          "prompt": "Find the constant term (independent of $x$) in the expansion of $\\left(x^2 + \\dfrac{2}{x}\\right)^6$.",
+          "choices": [
+            "$60$",
+            "$120$",
+            "$480$",
+            "$160$",
+            "$240$"
+          ],
+          "answer": "E",
+          "hints": [
+            "The general term is $\\binom{6}{r} (x^2)^{6-r} \\left(\\frac{2}{x}\\right)^r = \\binom{6}{r} 2^r x^{12 - 3r}$.",
+            "Set the power of $x$ equal to $0$ to find $r$."
+          ],
+          "solution": "$12 - 3r = 0 \\implies r = 4$.\nThe constant term is $\\binom{6}{4} 2^4 = 15 \\times 16 = 240$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-seq-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Sigma notation, recurrences and binomial",
+          "prompt": "Evaluate the telescoping sum $\\displaystyle \\sum_{k=1}^{49} \\frac{1}{\\sqrt{k} + \\sqrt{k+1}}$.",
+          "choices": [
+            "$5\\sqrt{2}$",
+            "$6$",
+            "$7$",
+            "$5\\sqrt{2} - 1$",
+            "$49$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Rationalise the denominator of each term by multiplying by $\\sqrt{k+1} - \\sqrt{k}$.",
+            "Watch almost all terms cancel pairwise."
+          ],
+          "solution": "$\\dfrac{1}{\\sqrt{k} + \\sqrt{k+1}} = \\sqrt{k+1} - \\sqrt{k}$.\nSumming from $k = 1$ to $49$ gives $(\\sqrt{2} - \\sqrt{1}) + (\\sqrt{3} - \\sqrt{2}) + \\dots + (\\sqrt{50} - \\sqrt{49}) = \\sqrt{50} - 1 = 5\\sqrt{2} - 1$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-seq-013",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Sigma notation, recurrences and binomial",
+          "prompt": "In the expansion of $(1 + ax)(1 + 2x)^5$, the coefficient of $x^2$ is $20$. Find the value of $a$.",
+          "choices": [
+            "$-4$",
+            "$-6$",
+            "$2$",
+            "$4$",
+            "$-2$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Expand $(1 + 2x)^5$ up to the $x^2$ term: $1 + 10x + 40x^2 + \\dots$",
+            "Collect the $x^2$ terms from $1 \\cdot 40x^2 + ax \\cdot 10x$."
+          ],
+          "solution": "$(1 + 2x)^5 = 1 + 5(2x) + 10(2x)^2 + \\dots = 1 + 10x + 40x^2 + \\dots$\nThe coefficient of $x^2$ is $40 + 10a = 20 \\implies 10a = -20 \\implies a = -2$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-seq-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Sigma notation, recurrences and binomial",
+          "prompt": "A sequence satisfies $u_1 = 3$ and $u_{n+1} = 2u_n - 1$ for $n \\ge 1$. Find $u_8$.",
+          "choices": [
+            "$257$",
+            "$129$",
+            "$255$",
+            "$127$",
+            "$513$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Look at $v_n = u_n - 1$: what recurrence does $v_n$ satisfy?",
+            "$v_{n+1} = 2v_n$ with $v_1 = 2$, so $v_n = 2^n$."
+          ],
+          "solution": "Let $v_n = u_n - 1$. Then $v_{n+1} = u_{n+1} - 1 = 2u_n - 2 = 2v_n$, with $v_1 = 2$.\nHence $v_n = 2^n$ and $u_n = 2^n + 1$, giving $u_8 = 2^8 + 1 = 257$. Hence the correct answer is A."
+        }
+      ]
+    },
+    {
+      "topic": "Coordinate geometry",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-coord-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Perpendicular bisectors",
+          "prompt": "Find the $y$-intercept of the perpendicular bisector of the line segment joining $A(1, 2)$ and $B(5, 10)$.",
+          "choices": [
+            "$6$",
+            "$\\frac{13}{2}$",
+            "$7$",
+            "$\\frac{15}{2}$",
+            "$8$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Find the midpoint of $AB$ and the gradient of $AB$.",
+            "The perpendicular gradient is $-\\frac{1}{m}$; write the line equation and set $x = 0$."
+          ],
+          "solution": "Midpoint is $(3, 6)$ and $m_{AB} = \\frac{10-2}{5-1} = 2$, so the perpendicular gradient is $-\\frac{1}{2}$. [M1]\nEquation: $y - 6 = -\\frac{1}{2}(x - 3)$. Setting $x = 0$ gives $y = 6 + \\frac{3}{2} = \\frac{15}{2}$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-coord-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Circle equations",
+          "prompt": "What is the radius of the circle with equation $x^2 + y^2 - 6x + 8y - 11 = 0$?",
+          "choices": [
+            "$\\sqrt{11}$",
+            "$5$",
+            "$36$",
+            "$\\sqrt{37}$",
+            "$6$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Complete the square for both $x$ and $y$.",
+            "Remember $r^2$ is on the right-hand side, so take the square root."
+          ],
+          "solution": "$(x - 3)^2 - 9 + (y + 4)^2 - 16 - 11 = 0\\implies (x - 3)^2 + (y + 4)^2 = 36$. [M1]\nHence the radius is $\\sqrt{36} = 6$ (E). [A1]"
+        },
+        {
+          "id": "tmua-p1-coord-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Distance from a point to a circle",
+          "prompt": "Find the shortest distance from the point $P(9, 4)$ to the circle $(x - 1)^2 + (y + 2)^2 = 16$.",
+          "choices": [
+            "$4$",
+            "$6$",
+            "$8$",
+            "$10$",
+            "$14$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find the distance from $P$ to the circle's centre $(1, -2)$.",
+            "Subtract the radius of the circle from that distance."
+          ],
+          "solution": "Centre $C(1, -2)$, radius $r = 4$. Distance $PC = \\sqrt{(9 - 1)^2 + (4 - (-2))^2} = \\sqrt{64 + 36} = 10$. [M1]\nShortest distance to the circle is $10 - 4 = 6$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-coord-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Tangents to a circle",
+          "prompt": "The line $y = mx + 5$ is tangent to the circle $x^2 + y^2 = 5$, where $m > 0$. Find the value of $m$.",
+          "choices": [
+            "$1$",
+            "$\\sqrt{2}$",
+            "$\\sqrt{3}$",
+            "$2$",
+            "$\\sqrt{5}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Substitute $y = mx + 5$ into $x^2 + y^2 = 5$ and set the discriminant to $0$.",
+            "Alternatively, use the perpendicular distance from $(0,0)$ to $mx - y + 5 = 0$ equals $\\sqrt{5}$."
+          ],
+          "solution": "Substituting gives $(1 + m^2)x^2 + 10mx + 20 = 0$. [M1]\nTangency requires $\\Delta = (10m)^2 - 4(1 + m^2)(20) = 20m^2 - 80 = 0\\implies m^2 = 4$. Since $m > 0$, $m = 2$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-coord-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Area in coordinate geometry",
+          "prompt": "A triangle has vertices at $(0, 0)$, $(6, 2)$ and $(2, 6)$. What is its area?",
+          "choices": [
+            "$12$",
+            "$16$",
+            "$18$",
+            "$20$",
+            "$32$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Enclose the triangle inside the $6 \\times 6$ square $[0, 6] \\times [0, 6]$ and subtract the three right-angled corner triangles.",
+            "Or use $\\frac{1}{2}|x_1 y_2 - x_2 y_1|$."
+          ],
+          "solution": "The bounding $6 \\times 6$ square has area $36$. The three outer right triangles have areas $\\frac{1}{2}(6)(2) = 6$, $\\frac{1}{2}(2)(6) = 6$, and $\\frac{1}{2}(4)(4) = 8$. [M1]\nTriangle area $= 36 - (6 + 6 + 8) = 16$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-geo-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Straight lines and areas",
+          "prompt": "The line $L$ passes through $(1, 5)$ and is perpendicular to $2x + 3y = 6$. Where does $L$ cross the $x$-axis?",
+          "choices": [
+            "$\\left(-\\dfrac{11}{3}, 0\\right)$",
+            "$\\left(-\\dfrac{5}{3}, 0\\right)$",
+            "$\\left(\\dfrac{7}{3}, 0\\right)$",
+            "$\\left(-\\dfrac{7}{3}, 0\\right)$",
+            "$\\left(-5, 0\\right)$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Find the gradient of $2x + 3y = 6$, then take its negative reciprocal.",
+            "Write the equation of $L$ and set $y = 0$."
+          ],
+          "solution": "$2x + 3y = 6$ has gradient $-\\frac{2}{3}$, so $L$ has gradient $\\frac{3}{2}$.\nEquation of $L$: $y - 5 = \\frac{3}{2}(x - 1)$. Setting $y = 0$ gives $-5 = \\frac{3}{2}(x - 1) \\implies x = 1 - \\frac{10}{3} = -\\frac{7}{3}$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-geo-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Straight lines and areas",
+          "prompt": "Find the area of the triangle bounded by the lines $y = 2x$, $y = -x + 6$, and the $x$-axis.",
+          "choices": [
+            "$6$",
+            "$8$",
+            "$10$",
+            "$18$",
+            "$12$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Find the $x$-intercepts of both lines and their point of intersection.",
+            "Use $\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}$."
+          ],
+          "solution": "The lines meet the $x$-axis at $(0, 0)$ and $(6, 0)$, so the base is $6$.\nThey intersect when $2x = -x + 6 \\implies x = 2, y = 4$, giving height $4$.\nArea $= \\frac{1}{2} \\times 6 \\times 4 = 12$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-geo-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Straight lines and areas",
+          "prompt": "Points $A(1, 2)$, $B(5, 4)$, and $C(3, k)$ form a triangle with a right angle at $B$. What is the value of $k$?",
+          "choices": [
+            "$8$",
+            "$6$",
+            "$0$",
+            "$10$",
+            "$-2$"
+          ],
+          "answer": "A",
+          "hints": [
+            "The gradient of $AB$ multiplied by the gradient of $BC$ must equal $-1$.",
+            "Compute $m_{AB} = \\frac{4 - 2}{5 - 1} = \\frac{1}{2}$."
+          ],
+          "solution": "$m_{AB} = \\frac{4-2}{5-1} = \\frac{1}{2}$, so $m_{BC} = -2$.\nThus $\\frac{k - 4}{3 - 5} = -2 \\implies k - 4 = 4 \\implies k = 8$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-geo-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Straight lines and areas",
+          "prompt": "Find the perpendicular distance from the point $(3, 1)$ to the line $3x + 4y = 28$.",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$\\dfrac{15}{4}$",
+            "$4$",
+            "$5$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find the line through $(3, 1)$ perpendicular to $3x + 4y = 28$, or use the point-to-line distance formula.",
+            "With $\\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$, note $\\sqrt{3^2 + 4^2} = 5$."
+          ],
+          "solution": "Using the distance formula for $3x + 4y - 28 = 0$: $d = \\dfrac{|3(3) + 4(1) - 28|}{\\sqrt{3^2 + 4^2}} = \\dfrac{|-15|}{5} = 3$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-geo-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Straight lines and areas",
+          "prompt": "The reflection of the point $(4, 1)$ in the line $y = x + 1$ is $(p, q)$. Find $p + q$.",
+          "choices": [
+            "$3$",
+            "$4$",
+            "$5$",
+            "$6$",
+            "$7$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The segment joining $(4, 1)$ and $(p, q)$ is perpendicular to $y = x + 1$ (gradient $-1$).",
+            "Its midpoint lies on $y = x + 1$."
+          ],
+          "solution": "Perpendicular gradient gives $\\frac{q - 1}{p - 4} = -1 \\implies p + q = 5$ immediately!\n(In fact $(p, q) = (0, 5)$, midpoint $(2, 3)$ lies on $y = x + 1$.) Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-geo-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Straight lines and areas",
+          "prompt": "A line through $(2, 3)$ with negative gradient cuts the positive $x$- and $y$-axes at $A$ and $B$. What is the minimum possible area of triangle $OAB$?",
+          "choices": [
+            "$6$",
+            "$9$",
+            "$15$",
+            "$12$",
+            "$18$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Write the line as $\\frac{x}{a} + \\frac{y}{b} = 1$ with $a, b > 0$, so $\\frac{2}{a} + \\frac{3}{b} = 1$.",
+            "Use AM–GM or express $b$ in terms of $a$ and minimise $\\frac{1}{2}ab$."
+          ],
+          "solution": "Let the intercepts be $(a, 0)$ and $(0, b)$ with $a > 2, b > 3$. Then $\\frac{2}{a} + \\frac{3}{b} = 1$.\nBy AM–GM, $1 = \\frac{2}{a} + \\frac{3}{b} \\ge 2\\sqrt{\\frac{6}{ab}} \\implies ab \\ge 24$, with equality at $a = 4, b = 6$.\nThus the minimum area is $\\frac{1}{2}ab = 12$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-geo-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Straight lines and areas",
+          "prompt": "For what value of $k$ do the three lines $x + y = 3$, $2x - y = 3$, and $kx + 2y = 8$ all pass through a single point?",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$6$",
+            "$4$",
+            "$3$"
+          ],
+          "answer": "E",
+          "hints": [
+            "First find the intersection of $x + y = 3$ and $2x - y = 3$.",
+            "Substitute that point into $kx + 2y = 8$."
+          ],
+          "solution": "Adding $x + y = 3$ and $2x - y = 3$ gives $3x = 6 \\implies x = 2$, so $y = 1$.\nSubstituting $(2, 1)$ into $kx + 2y = 8$ gives $2k + 2 = 8 \\implies k = 3$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-geo-008",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Circles and chords",
+          "prompt": "A circle has equation $(x - 2)^2 + (y + 1)^2 = 36$. A chord of the circle has midpoint $M(5, 3)$. What is the equation of the line containing this chord?",
+          "choices": [
+            "$3x + 4y = 27$",
+            "$4x - 3y = 11$",
+            "$3x - 4y = 3$",
+            "$4x + 3y = 29$",
+            "$3x + 4y = 23$"
+          ],
+          "answer": "A",
+          "hints": [
+            "The line from the centre of a circle to the midpoint of a chord is perpendicular to the chord.",
+            "Find the gradient from centre $C(2, -1)$ to $M(5, 3)$, then take its negative reciprocal."
+          ],
+          "solution": "The centre of the circle is $C(2, -1)$. The gradient of $CM$ is $\\dfrac{3 - (-1)}{5 - 2} = \\dfrac{4}{3}$.\nSince the chord is perpendicular to $CM$, its gradient is $-\\dfrac{3}{4}$.\nUsing $M(5, 3)$: $y - 3 = -\\dfrac{3}{4}(x - 5) \\implies 4y - 12 = -3x + 15 \\implies 3x + 4y = 27$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-geo-009",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Circles, tangents and chords",
+          "prompt": "The point $P(4, 3)$ lies on the circle $x^2 + y^2 = 25$. What is the $y$-intercept of the tangent to the circle at $P$?",
+          "choices": [
+            "$\\dfrac{25}{4}$",
+            "$\\dfrac{25}{3}$",
+            "$7$",
+            "$\\dfrac{16}{3}$",
+            "$8$"
+          ],
+          "answer": "B",
+          "hints": [
+            "The radius $OP$ has gradient $\\frac{3}{4}$, so the tangent has gradient $-\\frac{4}{3}$.",
+            "Alternatively, the tangent to $x^2 + y^2 = r^2$ at $(x_1, y_1)$ is $x_1 x + y_1 y = r^2$."
+          ],
+          "solution": "The tangent is $4x + 3y = 25$. Setting $x = 0$ gives $y = \\dfrac{25}{3}$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-geo-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Circles, tangents and chords",
+          "prompt": "Find the length of the chord cut off by the line $y = x + 1$ on the circle $x^2 + y^2 = 13$.",
+          "choices": [
+            "$5\\sqrt{2}$",
+            "$3\\sqrt{2}$",
+            "$2\\sqrt{6}$",
+            "$5$",
+            "$10$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Substitute $y = x + 1$ into $x^2 + y^2 = 13$ to find the intersection points.",
+            "Use the distance formula between the two points."
+          ],
+          "solution": "$x^2 + (x+1)^2 = 13 \\implies 2x^2 + 2x - 12 = 0 \\implies (x + 3)(x - 2) = 0$.\nThe points are $(-3, -2)$ and $(2, 3)$, so the chord length is $\\sqrt{5^2 + 5^2} = 5\\sqrt{2}$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-geo-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Circles, tangents and chords",
+          "prompt": "The circles $(x - 1)^2 + (y - 2)^2 = 9$ and $(x - 7)^2 + (y - 10)^2 = R^2$ touch externally ($R > 0$). Find $R$.",
+          "choices": [
+            "$5$",
+            "$6$",
+            "$8$",
+            "$7$",
+            "$10$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Two circles touch externally when the distance between their centres equals the sum of their radii.",
+            "Compute the distance between $(1, 2)$ and $(7, 10)$."
+          ],
+          "solution": "Distance between centres $= \\sqrt{(7-1)^2 + (10-2)^2} = \\sqrt{36 + 64} = 10$.\nSince the first radius is $3$, external tangency gives $3 + R = 10 \\implies R = 7$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-geo-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Circles, tangents and chords",
+          "prompt": "A circle passes through $(0, 0)$, $(6, 0)$, and $(0, 8)$. What is its area?",
+          "choices": [
+            "$16\\pi$",
+            "$100\\pi$",
+            "$36\\pi$",
+            "$50\\pi$",
+            "$25\\pi$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Notice the angle at $(0, 0)$ between $(6, 0)$ and $(0, 8)$ is $90^\\circ$.",
+            "By Thales' theorem, the segment joining $(6, 0)$ and $(0, 8)$ is a diameter."
+          ],
+          "solution": "Since the triangle is right-angled at the origin, the diameter is the hypotenuse of length $\\sqrt{6^2 + 8^2} = 10$.\nThus the radius is $5$ and the area is $25\\pi$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-geo-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Circles, tangents and chords",
+          "prompt": "Two tangents are drawn from the point $P(7, 1)$ to the circle $x^2 + y^2 = 25$. What is the length of each tangent segment from $P$ to the point of contact?",
+          "choices": [
+            "$4$",
+            "$5$",
+            "$5\\sqrt{2}$",
+            "$\\sqrt{30}$",
+            "$2\\sqrt{6}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Use Pythagoras on the right-angled triangle formed by the centre $O$, point $P$, and point of tangency $T$.",
+            "$PT^2 = OP^2 - r^2$."
+          ],
+          "solution": "$OP^2 = 7^2 + 1^2 = 50$ and $r^2 = 25$.\nSince $\\angle OTP = 90^\\circ$, $PT = \\sqrt{50 - 25} = 5$. Hence the correct answer is B."
+        }
+      ]
+    },
+    {
+      "topic": "Trigonometry",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-trig-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Solving trigonometric equations",
+          "prompt": "How many solutions does the equation $2\\sin^2 x + \\cos x = 1$ have in the interval $0 \\le x < 2\\pi$?",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$",
+            "$4$",
+            "$6$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Replace $\\sin^2 x$ with $1 - \\cos^2 x$ to get a quadratic in $\\cos x$.",
+            "Count every solution in $[0, 2\\pi)$ carefully — remember $\\cos x = 1$ has only one solution in $[0, 2\\pi)$."
+          ],
+          "solution": "$2(1 - \\cos^2 x) + \\cos x = 1\\implies 2\\cos^2 x - \\cos x - 1 = 0\\implies (2\\cos x + 1)(\\cos x - 1) = 0$. [M1]\n$\\cos x = 1$ gives $x = 0$; $\\cos x = -\\frac{1}{2}$ gives $x = \\frac{2\\pi}{3}, \\frac{4\\pi}{3}$. Total: $3$ solutions (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-trig-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Trig identities and quadrants",
+          "prompt": "Given that $\\cos\\theta = -\\dfrac{3}{5}$ and $\\pi < \\theta < \\dfrac{3\\pi}{2}$, find $\\tan\\theta$.",
+          "choices": [
+            "$-\\frac{4}{3}$",
+            "$-\\frac{3}{4}$",
+            "$\\frac{3}{4}$",
+            "$\\frac{4}{3}$",
+            "$\\frac{4}{5}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "In the third quadrant ($\\pi < \\theta < \\frac{3\\pi}{2}$), both $\\sin\\theta$ and $\\cos\\theta$ are negative.",
+            "Use $\\sin^2\\theta + \\cos^2\\theta = 1$ and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$."
+          ],
+          "solution": "$\\sin^2\\theta = 1 - \\frac{9}{25} = \\frac{16}{25}$. In the third quadrant $\\sin\\theta = -\\frac{4}{5}$. [M1]\nHence $\\tan\\theta = \\frac{-4/5}{-3/5} = \\frac{4}{3}$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-trig-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Cosine rule",
+          "prompt": "In triangle $ABC$, $AB = 5$, $AC = 7$ and $\\angle BAC = 60^\\circ$. Find the exact length of $BC$.",
+          "choices": [
+            "$\\sqrt{34}$",
+            "$\\sqrt{39}$",
+            "$\\sqrt{49}$",
+            "$\\sqrt{59}$",
+            "$\\sqrt{109}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Use the cosine rule $a^2 = b^2 + c^2 - 2bc\\cos A$.",
+            "Recall $\\cos 60^\\circ = \\frac{1}{2}$."
+          ],
+          "solution": "$BC^2 = 5^2 + 7^2 - 2(5)(7)\\cos 60^\\circ = 25 + 49 - 70 \\times \\frac{1}{2} = 74 - 35 = 39$. [M1]\nTherefore $BC = \\sqrt{39}$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-trig-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Maximum and minimum of trig expressions",
+          "prompt": "What is the maximum possible value of $5 - 3\\sin\\left(2x + \\dfrac{\\pi}{6}\\right)$ for real $x$?",
+          "choices": [
+            "$2$",
+            "$5$",
+            "$6$",
+            "$8$",
+            "$11$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Since $-1 \\le \\sin(\\cdots) \\le 1$, what value of $\\sin(2x + \\frac{\\pi}{6})$ makes $5 - 3\\sin(\\cdots)$ largest?",
+            "Subtracting a negative makes the expression larger."
+          ],
+          "solution": "The sine function attains a minimum of $-1$ (for instance when $2x + \\frac{\\pi}{6} = \\frac{3\\pi}{2}$). [M1]\nSo the maximum value is $5 - 3(-1) = 8$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-trig-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Radians, arcs and sectors",
+          "prompt": "A sector of a circle of radius $6\\text{ cm}$ has total perimeter $18\\text{ cm}$. What is the area of the sector?",
+          "choices": [
+            "$9\\text{ cm}^2$",
+            "$12\\text{ cm}^2$",
+            "$18\\text{ cm}^2$",
+            "$24\\text{ cm}^2$",
+            "$36\\text{ cm}^2$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The perimeter of a sector is $2r + r\\theta$, where $\\theta$ is in radians.",
+            "Once you know $\\theta$, use $\\text{Area} = \\frac{1}{2}r^2\\theta$."
+          ],
+          "solution": "$2(6) + 6\\theta = 18\\implies 6\\theta = 6\\implies \\theta = 1\\text{ rad}$. [M1]\nArea $= \\frac{1}{2}(6)^2(1) = 18\\text{ cm}^2$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-trg-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "A sector of a circle of radius $6\\text{ cm}$ has arc length $5\\pi\\text{ cm}$. What is the area of the sector in $\\text{cm}^2$?",
+          "choices": [
+            "$10\\pi$",
+            "$15\\pi$",
+            "$12\\pi$",
+            "$18\\pi$",
+            "$30\\pi$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Recall arc length $s = r\\theta$ and area $A = \\frac{1}{2}r^2\\theta = \\frac{1}{2}rs$.",
+            "Use $A = \\frac{1}{2} \\times 6 \\times 5\\pi$."
+          ],
+          "solution": "Since $A = \\frac{1}{2}r^2\\theta = \\frac{1}{2}rs$, we have $A = \\frac{1}{2}(6)(5\\pi) = 15\\pi\\text{ cm}^2$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-trg-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Sine rule ambiguous case",
+          "prompt": "In triangle $ABC$, $AB = 6$, $BC = 3\\sqrt{2}$, and $\\angle BAC = 30^\\circ$. What are the two possible values of $\\angle ACB$?",
+          "choices": [
+            "$30^\\circ$ and $150^\\circ$",
+            "$45^\\circ$ and $135^\\circ$",
+            "$60^\\circ$ and $120^\\circ$",
+            "$45^\\circ$ and $90^\\circ$",
+            "There is only one possible value, $45^\\circ$."
+          ],
+          "answer": "B",
+          "hints": [
+            "Apply the sine rule: $\\dfrac{\\sin C}{AB} = \\dfrac{\\sin A}{BC}$.",
+            "Check that both acute and obtuse solutions for $C$ satisfy $A + C < 180^\\circ$."
+          ],
+          "solution": "By the sine rule, $\\dfrac{\\sin C}{6} = \\dfrac{\\sin 30^\\circ}{3\\sqrt{2}} = \\dfrac{1/2}{3\\sqrt{2}} = \\dfrac{1}{6\\sqrt{2}}$.\nThus $\\sin C = \\dfrac{1}{\\sqrt{2}}$, giving $C = 45^\\circ$ or $C = 135^\\circ$.\nSince $30^\\circ + 45^\\circ = 75^\\circ < 180^\\circ$ and $30^\\circ + 135^\\circ = 165^\\circ < 180^\\circ$, both triangles are valid. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-trg-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "A triangle has sides $4, 5, 6$. What is the cosine of its largest angle?",
+          "choices": [
+            "$\\dfrac{9}{16}$",
+            "$\\dfrac{1}{4}$",
+            "$\\dfrac{3}{8}$",
+            "$\\dfrac{1}{8}$",
+            "$-\\dfrac{1}{8}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "The largest angle is opposite the longest side ($6$).",
+            "Use $\\cos C = \\dfrac{a^2 + b^2 - c^2}{2ab}$."
+          ],
+          "solution": "$\\cos C = \\dfrac{4^2 + 5^2 - 6^2}{2(4)(5)} = \\dfrac{16 + 25 - 36}{40} = \\dfrac{5}{40} = \\dfrac{1}{8}$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-trg-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "A sector of radius $r$ and angle $\\theta$ radians has perimeter $20\\text{ cm}$ and area $25\\text{ cm}^2$. Find $\\theta$.",
+          "choices": [
+            "$1$",
+            "$\\dfrac{3}{2}$",
+            "$4$",
+            "$\\dfrac{5}{2}$",
+            "$2$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Perimeter is $2r + r\\theta = 20$ and area is $\\frac{1}{2}r^2\\theta = 25$.",
+            "Eliminate $r\\theta = 20 - 2r$ into the area equation to get a quadratic in $r$."
+          ],
+          "solution": "From $r\\theta = 20 - 2r$, $25 = \\frac{1}{2}r(20 - 2r) = 10r - r^2 \\implies (r - 5)^2 = 0 \\implies r = 5$.\nThen $5\\theta = 20 - 10 = 10 \\implies \\theta = 2$ radians. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-trg-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "In triangle $PQR$, $PQ = 6$, $PR = 4\\sqrt{3}$, and $\\angle PQR = 60^\\circ$. Find the exact value of $\\sin(\\angle PRQ)$.",
+          "choices": [
+            "$\\dfrac{3}{4}$",
+            "$\\dfrac{\\sqrt{3}}{4}$",
+            "$\\dfrac{1}{2}$",
+            "$\\dfrac{\\sqrt{2}}{2}$",
+            "$\\dfrac{\\sqrt{3}}{2}$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Apply the sine rule: $\\dfrac{\\sin R}{PQ} = \\dfrac{\\sin Q}{PR}$.",
+            "Use $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$."
+          ],
+          "solution": "$\\sin R = \\dfrac{6 \\sin 60^\\circ}{4\\sqrt{3}} = \\dfrac{6 \\cdot \\frac{\\sqrt{3}}{2}}{4\\sqrt{3}} = \\dfrac{3}{4}$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-trg-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "Find the area of the minor segment cut off by a chord of length $6\\sqrt{3}$ in a circle of radius $6$.",
+          "choices": [
+            "$12\\pi - 18\\sqrt{3}$",
+            "$12\\pi - 9\\sqrt{3}$",
+            "$6\\pi - 9\\sqrt{3}$",
+            "$12\\pi + 9\\sqrt{3}$",
+            "$24\\pi - 9\\sqrt{3}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find the central angle $\\theta$ using the cosine rule (or splitting the isosceles triangle into two right triangles).",
+            "Segment area $= \\frac{1}{2}r^2(\\theta - \\sin\\theta)$."
+          ],
+          "solution": "Half the chord is $3\\sqrt{3}$, so $\\sin(\\theta/2) = \\frac{3\\sqrt{3}}{6} = \\frac{\\sqrt{3}}{2} \\implies \\frac{\\theta}{2} = \\frac{\\pi}{3}$, hence $\\theta = \\frac{2\\pi}{3}$.\nArea $= \\frac{1}{2}(36)\\left(\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}\\right) = 12\\pi - 9\\sqrt{3}$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-trg-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Triangles, radians and sectors",
+          "prompt": "In triangle $ABC$, the sides satisfy $a^2 + b^2 - c^2 = ab\\sqrt{3}$ and $ab = 8$. Find the area of triangle $ABC$.",
+          "choices": [
+            "$4$",
+            "$2\\sqrt{3}$",
+            "$2$",
+            "$4\\sqrt{3}$",
+            "$8$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Compare $a^2 + b^2 - c^2 = ab\\sqrt{3}$ with the cosine rule $a^2 + b^2 - c^2 = 2ab\\cos C$.",
+            "Find $\\cos C$, then $\\sin C$, and compute $\\frac{1}{2}ab\\sin C$."
+          ],
+          "solution": "By the cosine rule, $2ab\\cos C = ab\\sqrt{3} \\implies \\cos C = \\frac{\\sqrt{3}}{2}$, so $C = 30^\\circ$ and $\\sin C = \\frac{1}{2}$.\nArea $= \\frac{1}{2}ab\\sin C = \\frac{1}{2}(8)\\left(\\frac{1}{2}\\right) = 2$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-trg-008",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Trig identities and equations",
+          "prompt": "How many solutions does the equation $\\sin(2x) = \\dfrac{1}{2}$ have in the interval $0 \\le x \\le 2\\pi$?",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$6$",
+            "$4$",
+            "$8$"
+          ],
+          "answer": "D",
+          "hints": [
+            "As $x$ goes from $0$ to $2\\pi$, $2x$ goes from $0$ to $4\\pi$ (two full cycles).",
+            "Count how many times $\\sin u = \\frac{1}{2}$ in each cycle of length $2\\pi$."
+          ],
+          "solution": "Let $u = 2x \\in [0, 4\\pi]$. In each period $[0, 2\\pi)$ and $[2\\pi, 4\\pi)$, $\\sin u = \\frac{1}{2}$ has $2$ solutions.\nTotal: $4$ solutions ($x = \\frac{\\pi}{12}, \\frac{5\\pi}{12}, \\frac{13\\pi}{12}, \\frac{17\\pi}{12}$). Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-trg-009",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Trig identities and equations",
+          "prompt": "Given that $\\sin\\theta = \\dfrac{3}{5}$ and $\\dfrac{\\pi}{2} < \\theta < \\pi$, find the value of $\\tan\\theta$.",
+          "choices": [
+            "$-\\dfrac{4}{3}$",
+            "$-\\dfrac{3}{5}$",
+            "$\\dfrac{3}{4}$",
+            "$\\dfrac{4}{3}$",
+            "$-\\dfrac{3}{4}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "In the second quadrant, $\\cos\\theta$ is negative.",
+            "Use $\\cos\\theta = -\\sqrt{1 - \\sin^2\\theta}$ and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$."
+          ],
+          "solution": "Since $\\frac{\\pi}{2} < \\theta < \\pi$, $\\cos\\theta = -\\sqrt{1 - \\frac{9}{25}} = -\\frac{4}{5}$.\nTherefore $\\tan\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-trg-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Trig identities and equations",
+          "prompt": "Find the sum of all solutions of $2\\cos^2 x + \\sin x - 1 = 0$ for $0 \\le x < 2\\pi$.",
+          "choices": [
+            "$\\dfrac{7\\pi}{2}$",
+            "$2\\pi$",
+            "$\\dfrac{5\\pi}{2}$",
+            "$3\\pi$",
+            "$\\dfrac{3\\pi}{2}$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Replace $\\cos^2 x$ with $1 - \\sin^2 x$ to obtain a quadratic in $\\sin x$.",
+            "Factorise $2\\sin^2 x - \\sin x - 1 = 0$."
+          ],
+          "solution": "$2(1 - \\sin^2 x) + \\sin x - 1 = 0 \\implies 2\\sin^2 x - \\sin x - 1 = (2\\sin x + 1)(\\sin x - 1) = 0$.\n$\\sin x = 1 \\implies x = \\frac{\\pi}{2}$; $\\sin x = -\\frac{1}{2} \\implies x = \\frac{7\\pi}{6}, \\frac{11\\pi}{6}$.\nSum $= \\frac{\\pi}{2} + \\frac{7\\pi}{6} + \\frac{11\\pi}{6} = \\dfrac{7\\pi}{2}$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-trg-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Trig identities and equations",
+          "prompt": "If $\\sin x + \\cos x = \\dfrac{4}{3}$, what is the value of $\\sin x \\cos x$?",
+          "choices": [
+            "$\\dfrac{5}{18}$",
+            "$\\dfrac{7}{18}$",
+            "$\\dfrac{7}{9}$",
+            "$\\dfrac{1}{3}$",
+            "$\\dfrac{2}{9}$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Square both sides of $\\sin x + \\cos x = \\frac{4}{3}$.",
+            "Use $\\sin^2 x + \\cos^2 x = 1$."
+          ],
+          "solution": "$(\\sin x + \\cos x)^2 = 1 + 2\\sin x \\cos x = \\dfrac{16}{9}$.\nThus $2\\sin x \\cos x = \\dfrac{7}{9}$, so $\\sin x \\cos x = \\dfrac{7}{18}$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-trg-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Trig identities and equations",
+          "prompt": "What is the maximum value of $5 - 3\\sin^2 x + 6\\cos x$ for real $x$?",
+          "choices": [
+            "$8$",
+            "$9$",
+            "$11$",
+            "$10$",
+            "$14$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Rewrite $\\sin^2 x = 1 - \\cos^2 x$ so the expression is a quadratic in $c = \\cos x \\in [-1, 1]$.",
+            "Check the vertex and endpoints of $[-1, 1]$."
+          ],
+          "solution": "$5 - 3(1 - c^2) + 6c = 3c^2 + 6c + 2 = 3(c + 1)^2 - 1$, where $c = \\cos x \\in [-1, 1]$.\nThis is increasing on $[-1, 1]$, so its maximum occurs at $c = 1$, giving $3(2)^2 - 1 = 11$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-trg-013",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Trig identities and equations",
+          "prompt": "How many solutions does $\\tan^2 x = 3$ have in the interval $-\\pi < x < 2\\pi$?",
+          "choices": [
+            "$3$",
+            "$4$",
+            "$5$",
+            "$6$",
+            "$8$"
+          ],
+          "answer": "D",
+          "hints": [
+            "$\\tan^2 x = 3 \\iff \\tan x = \\sqrt{3}$ or $\\tan x = -\\sqrt{3}$.",
+            "$\\tan x$ has period $\\pi$; count solutions in each interval of length $\\pi$."
+          ],
+          "solution": "The interval $(-\\pi, 2\\pi)$ has length $3\\pi$, consisting of three full periods of $\\tan x$.\nIn each period, $\\tan x = \\sqrt{3}$ has $1$ solution and $\\tan x = -\\sqrt{3}$ has $1$ solution (none at endpoints).\nTotal: $3 \\times 2 = 6$ solutions. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-trg-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Trig identities and equations",
+          "prompt": "Find the value of $\\sin^4 x - \\cos^4 x$ when $\\cos x = \\dfrac{2}{3}$.",
+          "choices": [
+            "$-\\dfrac{1}{9}$",
+            "$\\dfrac{7}{9}$",
+            "$\\dfrac{5}{9}$",
+            "$-\\dfrac{5}{9}$",
+            "$\\dfrac{1}{9}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Factorise $\\sin^4 x - \\cos^4 x$ as a difference of two squares.",
+            "Use $\\sin^2 x + \\cos^2 x = 1$ and $\\sin^2 x = 1 - \\cos^2 x$."
+          ],
+          "solution": "$\\sin^4 x - \\cos^4 x = (\\sin^2 x + \\cos^2 x)(\\sin^2 x - \\cos^2 x) = 1 - 2\\cos^2 x$.\nSubstituting $\\cos x = \\frac{2}{3}$ gives $1 - 2\\left(\\frac{4}{9}\\right) = \\dfrac{1}{9}$. Hence the correct answer is E."
+        }
+      ]
+    },
+    {
+      "topic": "Exponentials and logarithms",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-exp-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Laws of logarithms",
+          "prompt": "Solve $\\log_2(x) + \\log_2(x - 6) = 4$ for real $x$.",
+          "choices": [
+            "$x = -2$ or $x = 8$",
+            "$x = 2$",
+            "$x = 16$",
+            "$x = 10$",
+            "$x = 8$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Combine the logs into $\\log_2(x(x - 6)) = 4$ and rewrite in index form.",
+            "Check the domain: both $x > 0$ and $x - 6 > 0$ must hold."
+          ],
+          "solution": "$\\log_2(x(x - 6)) = 4\\implies x^2 - 6x = 16\\implies (x - 8)(x + 2) = 0$. [M1]\nSince $\\log_2(x - 6)$ requires $x > 6$, the only valid solution is $x = 8$ (E). [A1]"
+        },
+        {
+          "id": "tmua-p1-exp-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Exponential equations",
+          "prompt": "Find the value of $x$ such that $3^{2x - 1} = 27^{x - 2}$.",
+          "choices": [
+            "$1$",
+            "$3$",
+            "$5$",
+            "$7$",
+            "$9$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Write $27$ as a power of $3$.",
+            "Equate the exponents once both sides have base $3$."
+          ],
+          "solution": "$27^{x - 2} = (3^3)^{x - 2} = 3^{3x - 6}$. [M1]\nEquating powers: $2x - 1 = 3x - 6\\implies x = 5$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-exp-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Logarithm definitions",
+          "prompt": "Find $x$ given that $\\log_4(x) + \\log_2(x) = 6$.",
+          "choices": [
+            "$4$",
+            "$8$",
+            "$16$",
+            "$32$",
+            "$64$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Let $y = \\log_4(x)$, so $x = 4^y$.",
+            "Write $4^y$ as a power of $2$ to find $\\log_2(x)$ in terms of $y$."
+          ],
+          "solution": "Let $y = \\log_4(x)$. By the definition of a logarithm, $x = 4^y = (2^2)^y = 2^{2y}$.\nHence $\\log_2(x) = 2y$.\nSubstituting into the equation gives $y + 2y = 6$, so $3y = 6$ and $y = 2$.\nTherefore $x = 4^2 = 16$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-exp-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Logarithmic manipulation",
+          "prompt": "If $\\log_{10} 2 = a$ and $\\log_{10} 3 = b$, express $\\log_{10} 15$ in terms of $a$ and $b$.",
+          "choices": [
+            "$1 + b - a$",
+            "$1 + a - b$",
+            "$a + b - 1$",
+            "$1 - a - b$",
+            "$b - a$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write $15$ using $10$, $3$ and $2$: $15 = \\frac{30}{2} = \\frac{10 \\times 3}{2}$.",
+            "Apply the product and quotient rules for logarithms."
+          ],
+          "solution": "$\\log_{10} 15 = \\log_{10}\\left(\\frac{10 \\times 3}{2}\\right) = \\log_{10} 10 + \\log_{10} 3 - \\log_{10} 2 = 1 + b - a$ (A). [M1 A1]"
+        },
+        {
+          "id": "tmua-p1-exp-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Hidden quadratics in exponentials",
+          "prompt": "Find the sum of all real roots of $9^x - 4 \\cdot 3^x + 3 = 0$.",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$3$",
+            "$4$",
+            "$\\log_3 4$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Let $u = 3^x$, so $9^x = u^2$.",
+            "Remember to find the sum of $x$, not the sum of $u$!"
+          ],
+          "solution": "Setting $u = 3^x$ gives $u^2 - 4u + 3 = (u - 1)(u - 3) = 0$. [M1]\nSo $3^x = 1\\implies x = 0$, or $3^x = 3\\implies x = 1$. The sum of the roots is $0 + 1 = 1$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-log-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Laws of logs and exponential equations",
+          "prompt": "Evaluate $\\log_9 27 + \\log_4 8$.",
+          "choices": [
+            "$3$",
+            "$2$",
+            "$\\dfrac{5}{2}$",
+            "$\\dfrac{7}{2}$",
+            "$4$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Write each base and argument as powers of $3$ or $2$.",
+            "$9^{3/2} = 27$ and $4^{3/2} = 8$."
+          ],
+          "solution": "$\\log_9 27 = \\frac{\\log_3 27}{\\log_3 9} = \\frac{3}{2}$, and $\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4} = \\frac{3}{2}$.\nTheir sum is $\\frac{3}{2} + \\frac{3}{2} = 3$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-log-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Laws of logs and exponential equations",
+          "prompt": "Find the product of all real solutions to $(\\log_3 x)^2 - 5\\log_3 x + 6 = 0$.",
+          "choices": [
+            "$6$",
+            "$15$",
+            "$243$",
+            "$81$",
+            "$36$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Let $u = \\log_3 x$ and solve the quadratic in $u$.",
+            "Alternatively, if the roots for $u$ are $u_1, u_2$, then $x_1 x_2 = 3^{u_1 + u_2}$."
+          ],
+          "solution": "$(u - 2)(u - 3) = 0 \\implies \\log_3 x = 2$ or $3$, so $x = 9$ or $x = 27$.\nTheir product is $9 \\times 27 = 243$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-log-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Logarithm laws",
+          "prompt": "Find the sum of all real solutions to $2\\log_3(x) - \\log_3(x - 2) = 2$.",
+          "choices": [
+            "$3$",
+            "$6$",
+            "$8$",
+            "$9$",
+            "$11$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Combine the left-hand side into a single logarithm using $2\\log_3(x) = \\log_3(x^2)$ and $\\log_3 A - \\log_3 B = \\log_3(A/B)$.",
+            "Rewrite $\\log_3\\!\\left(\\dfrac{x^2}{x - 2}\\right) = 2$ in exponential form and check that all solutions satisfy $x > 2$."
+          ],
+          "solution": "Using the laws of logarithms (for $x > 2$), $\\log_3\\!\\left(\\dfrac{x^2}{x - 2}\\right) = 2$.\nTherefore $\\dfrac{x^2}{x - 2} = 3^2 = 9$, so $x^2 - 9x + 18 = 0$.\nFactorising gives $(x - 3)(x - 6) = 0$, so $x = 3$ or $x = 6$.\nBoth satisfy $x > 2$, so their sum is $3 + 6 = 9$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-log-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Laws of logs and exponential equations",
+          "prompt": "Given that $2^x = 5$ and $5^y = 8$, find the exact value of $xy$.",
+          "choices": [
+            "$2$",
+            "$8$",
+            "$4$",
+            "$\\log_2 5$",
+            "$3$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Substitute $5 = 2^x$ into $5^y = 8$.",
+            "Rewrite $8$ as a power of $2$."
+          ],
+          "solution": "$(2^x)^y = 8 \\implies 2^{xy} = 2^3 \\implies xy = 3$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-log-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Laws of logs and exponential equations",
+          "prompt": "Find the value of $x > 0$ satisfying $x^{\\log_{10} x} = 100x$.",
+          "choices": [
+            "$100$ or $\\dfrac{1}{10}$",
+            "$100$ only",
+            "$10$ only",
+            "$10$ or $\\dfrac{1}{100}$",
+            "$1000$ or $\\dfrac{1}{10}$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Take $\\log_{10}$ of both sides of the equation.",
+            "Let $u = \\log_{10} x$ and solve the resulting quadratic."
+          ],
+          "solution": "Taking $\\log_{10}$ gives $(\\log_{10} x)^2 = \\log_{10}(100x) = 2 + \\log_{10} x$.\nLet $u = \\log_{10} x$: $u^2 - u - 2 = (u - 2)(u + 1) = 0 \\implies u = 2$ or $u = -1$.\nThus $x = 100$ or $x = \\dfrac{1}{10}$ (both positive). Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-log-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Laws of logs and exponential equations",
+          "prompt": "For which real values of $x$ is $\\log_2(x^2 - 5x + 6) < 1$?",
+          "choices": [
+            "$1 < x < 4$",
+            "$1 < x < 2$ or $3 < x < 4$",
+            "$2 < x < 3$",
+            "$x < 1$ or $x > 4$",
+            "$0 < x < 4$"
+          ],
+          "answer": "B",
+          "hints": [
+            "We need BOTH $x^2 - 5x + 6 > 0$ (domain of log) AND $x^2 - 5x + 6 < 2^1 = 2$.",
+            "Solve both quadratic inequalities and take their intersection."
+          ],
+          "solution": "Domain: $(x - 2)(x - 3) > 0 \\implies x < 2$ or $x > 3$.\nInequality: $x^2 - 5x + 6 < 2 \\implies x^2 - 5x + 4 = (x - 1)(x - 4) < 0 \\implies 1 < x < 4$.\nIntersecting gives $1 < x < 2$ or $3 < x < 4$. Hence the correct answer is B."
+        }
+      ]
+    },
+    {
+      "topic": "Differentiation",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-diff-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Stationary points",
+          "prompt": "Find the $y$-coordinate of the local maximum of the curve $y = x^3 - 6x^2 + 9x + 2$.",
+          "choices": [
+            "$2$",
+            "$4$",
+            "$6$",
+            "$8$",
+            "$10$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Solve $\\frac{dy}{dx} = 0$ to find the stationary $x$-values.",
+            "Use $\\frac{d^2y}{dx^2} < 0$ to identify the local maximum."
+          ],
+          "solution": "$\\frac{dy}{dx} = 3x^2 - 12x + 9 = 3(x - 1)(x - 3) = 0\\implies x = 1$ or $3$. [M1]\n$\\frac{d^2y}{dx^2} = 6x - 12$, which is $-6 < 0$ at $x = 1$. Thus the local maximum is at $x = 1$, where $y = 1 - 6 + 9 + 2 = 6$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-diff-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Tangents and normals",
+          "prompt": "Find the $x$-intercept of the normal to the curve $y = x^2 - 3x + 4$ at the point where $x = 2$.",
+          "choices": [
+            "$0$",
+            "$2$",
+            "$3$",
+            "$4$",
+            "$6$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Find $y$ and $\\frac{dy}{dx}$ at $x = 2$.",
+            "The normal gradient is $-1 / m_{\\text{tan}}$; write its equation and set $y = 0$."
+          ],
+          "solution": "At $x = 2$, $y = 4 - 6 + 4 = 2$ and $\\frac{dy}{dx} = 2x - 3 = 1$, so the normal has gradient $-1$. [M1]\nNormal: $y - 2 = -(x - 2)\\implies y = 4 - x$, whose $x$-intercept is $x = 4$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-diff-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Increasing functions",
+          "prompt": "Find the complete set of real values of $k$ for which $f(x) = x^3 + kx^2 + 3x + 1$ is increasing for all real $x$.",
+          "choices": [
+            "$k \\ge 3$",
+            "$-3 \\le k \\le 3$",
+            "$-3 < k < 3$",
+            "$k \\le -3$ or $k \\ge 3$",
+            "$0 \\le k \\le 9$"
+          ],
+          "answer": "B",
+          "hints": [
+            "A cubic is increasing everywhere when $f'(x) \\ge 0$ for all real $x$.",
+            "A positive quadratic $3x^2 + 2kx + 3$ is $\\ge 0$ everywhere iff its discriminant $\\le 0$."
+          ],
+          "solution": "$f'(x) = 3x^2 + 2kx + 3 \\ge 0$ for all $x \\in \\mathbb{R}$. [M1]\nThis holds iff $\\Delta = (2k)^2 - 4(3)(3) = 4k^2 - 36 \\le 0\\implies k^2 \\le 9\\implies -3 \\le k \\le 3$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-diff-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Optimisation",
+          "prompt": "A rectangle has perimeter $24\\text{ cm}$. What is its maximum possible area?",
+          "choices": [
+            "$36\\text{ cm}^2$",
+            "$32\\text{ cm}^2$",
+            "$24\\text{ cm}^2$",
+            "$48\\text{ cm}^2$",
+            "$144\\text{ cm}^2$"
+          ],
+          "answer": "A",
+          "hints": [
+            "If width is $w$, then length is $12 - w$, so area $A(w) = w(12 - w)$.",
+            "Differentiate $A(w)$ or complete the square."
+          ],
+          "solution": "$A(w) = 12w - w^2$, so $A'(w) = 12 - 2w = 0\\implies w = 6$. [M1]\nSince $A''(w) = -2 < 0$, the maximum area is $6 \\times 6 = 36\\text{ cm}^2$ (A). [A1]"
+        },
+        {
+          "id": "tmua-p1-diff-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Fractional powers",
+          "prompt": "Find the minimum value of $y = 2x^{3/2} - 6x^{1/2}$ for $x > 0$.",
+          "choices": [
+            "$-8$",
+            "$-6$",
+            "$-4$",
+            "$-2$",
+            "$0$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Differentiate term by term using $\\frac{d}{dx}(x^n) = nx^{n-1}$.",
+            "Set $3x^{1/2} - 3x^{-1/2} = 0$ and multiply through by $x^{1/2}$."
+          ],
+          "solution": "$\\frac{dy}{dx} = 3x^{1/2} - 3x^{-1/2} = 0\\implies 3x - 3 = 0\\implies x = 1$. [M1]\nAt $x = 1$, $\\frac{d^2y}{dx^2} = \\frac{3}{2} + \\frac{3}{2} = 3 > 0$, so the minimum is $y(1) = 2 - 6 = -4$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-dif-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "Find the equation of the normal to the curve $y = x^3 - 2x + 1$ at the point where $x = 1$.",
+          "choices": [
+            "$y = -x + 2$",
+            "$y = x - 1$",
+            "$y = -x$",
+            "$y = \\dfrac{1}{3}x - \\dfrac{1}{3}$",
+            "$y = -x + 1$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Differentiate to find the tangent gradient at $x = 1$, then take the negative reciprocal.",
+            "First evaluate $y(1)$."
+          ],
+          "solution": "At $x = 1$, $y = 1 - 2 + 1 = 0$, and $\\frac{dy}{dx} = 3x^2 - 2 = 1$.\nThe normal has gradient $-1$ and passes through $(1, 0)$, so $y = -(x - 1) = -x + 1$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-dif-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "For what range of $x$ is the function $f(x) = x^3 - 6x^2 + 9x + 2$ strictly decreasing?",
+          "choices": [
+            "$x < 1$",
+            "$-3 < x < -1$",
+            "$x > 3$",
+            "$1 < x < 3$",
+            "$x < 1$ or $x > 3$"
+          ],
+          "answer": "D",
+          "hints": [
+            "A differentiable function is strictly decreasing where $f'(x) < 0$.",
+            "Factorise $f'(x) = 3x^2 - 12x + 9$."
+          ],
+          "solution": "$f'(x) = 3(x^2 - 4x + 3) = 3(x - 1)(x - 3) < 0 \\iff 1 < x < 3$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-dif-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "The curve $y = x^3 + ax^2 + bx$ has a stationary point at $(2, -4)$. Find $a + b$.",
+          "choices": [
+            "$-6$",
+            "$6$",
+            "$0$",
+            "$3$",
+            "$-3$"
+          ],
+          "answer": "E",
+          "hints": [
+            "You have two conditions: $y(2) = -4$ and $y'(2) = 0$.",
+            "Solve the simultaneous equations for $a$ and $b$."
+          ],
+          "solution": "$y(2) = 8 + 4a + 2b = -4 \\implies 2a + b = -6$.\n$y'(2) = 12 + 4a + b = 0 \\implies 4a + b = -12$.\nSubtracting gives $2a = -6 \\implies a = -3$, so $b = 0$. Thus $a + b = -3$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-dif-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "A closed box with a square base of side $x\\text{ cm}$ and height $h\\text{ cm}$ has volume $64\\text{ cm}^3$. What is its minimum possible total surface area in $\\text{cm}^2$?",
+          "choices": [
+            "$96$",
+            "$80$",
+            "$64$",
+            "$112$",
+            "$128$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Express $h = \\frac{64}{x^2}$ and substitute into $S = 2x^2 + 4xh$.",
+            "Differentiate $S(x) = 2x^2 + \\frac{256}{x}$ and set $S'(x) = 0$."
+          ],
+          "solution": "$S(x) = 2x^2 + \\frac{256}{x}$, so $S'(x) = 4x - \\frac{256}{x^2} = 0 \\implies x^3 = 64 \\implies x = 4$.\nThen $h = 4$ and $S = 2(16) + \\frac{256}{4} = 32 + 64 = 96\\text{ cm}^2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-dif-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "Find the $x$-coordinate of the local minimum of $y = 4x + \\dfrac{9}{x}$ for $x > 0$.",
+          "choices": [
+            "$\\dfrac{2}{3}$",
+            "$\\dfrac{3}{2}$",
+            "$1$",
+            "$2$",
+            "$3$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Differentiate $4x + 9x^{-1}$ with respect to $x$.",
+            "Set $4 - \\frac{9}{x^2} = 0$ and take the positive root."
+          ],
+          "solution": "$\\frac{dy}{dx} = 4 - \\frac{9}{x^2} = 0 \\implies x^2 = \\frac{9}{4} \\implies x = \\frac{3}{2}$ (since $x > 0$).\nSince $\\frac{d^2y}{dx^2} = \\frac{18}{x^3} > 0$, this is a local minimum. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p1-dif-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "For which values of $k$ does the cubic $y = x^3 - 3kx^2 + 12x + 5$ have NO stationary points?",
+          "choices": [
+            "$-2 \\le k \\le 2$",
+            "$k < -2$ or $k > 2$",
+            "$-2 < k < 2$",
+            "$k < 2$",
+            "$-4 < k < 4$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Stationary points occur where $\\frac{dy}{dx} = 0$.",
+            "Set the discriminant of $3x^2 - 6kx + 12 = 0$ to be strictly negative."
+          ],
+          "solution": "$\\frac{dy}{dx} = 3(x^2 - 2kx + 4) = 0$ has no real roots iff $(-2k)^2 - 16 < 0 \\iff k^2 < 4 \\iff -2 < k < 2$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-dif-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Tangents, normals and stationary points",
+          "prompt": "The tangent to $y = x^3 - 3x$ at the point $P(1, -2)$ meets the curve again at $Q$. Find the $x$-coordinate of $Q$.",
+          "choices": [
+            "$2$",
+            "$-1$",
+            "$0$",
+            "$-2$",
+            "$3$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Find the tangent line at $x = 1$ (notice $y'(1) = 0$, so the tangent is horizontal!).",
+            "Solve $x^3 - 3x = -2$ using the fact that $(x - 1)^2$ is a factor."
+          ],
+          "solution": "$y'(x) = 3x^2 - 3$, so $y'(1) = 0$ and the tangent is $y = -2$.\nMeeting the curve: $x^3 - 3x + 2 = (x - 1)^2(x + 2) = 0$, so $Q$ has $x = -2$. Hence the correct answer is D."
+        }
+      ]
+    },
+    {
+      "topic": "Integration",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-int-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Definite integrals",
+          "prompt": "Evaluate $\\displaystyle\\int_1^3 (3x^2 - 2x + 1)\\,dx$.",
+          "choices": [
+            "$18$",
+            "$20$",
+            "$22$",
+            "$24$",
+            "$26$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Integrate term by term to get $[x^3 - x^2 + x]_1^3$.",
+            "Substitute $x = 3$ and subtract the value at $x = 1$."
+          ],
+          "solution": "$\\left[x^3 - x^2 + x\\right]_1^3 = (27 - 9 + 3) - (1 - 1 + 1) = 21 - 1 = 20$ (B). [M1 A1]"
+        },
+        {
+          "id": "tmua-p1-int-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Integration and transformations",
+          "prompt": "Given that $\\displaystyle\\int_0^2 f(x)\\,dx = 5$, evaluate $\\displaystyle\\int_3^5 \\bigl(2f(x - 3) + 1\\bigr)\\,dx$.",
+          "choices": [
+            "$10$",
+            "$11$",
+            "$12$",
+            "$13$",
+            "$15$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Notice that shifting $f(x)$ right by $3$ units moves the interval $[0, 2]$ to $[3, 5]$.",
+            "Don't forget to integrate the constant $+1$ across the interval of width $2$."
+          ],
+          "solution": "$\\int_3^5 f(x - 3)\\,dx = \\int_0^2 f(u)\\,du = 5$, and $\\int_3^5 1\\,dx = 2$. [M1]\nSo the integral equals $2(5) + 2 = 12$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-int-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Area under a curve",
+          "prompt": "Find the area of the finite region enclosed by the curve $y = 4 - x^2$ and the $x$-axis.",
+          "choices": [
+            "$\\frac{16}{3}$",
+            "$8$",
+            "$\\frac{32}{3}$",
+            "$16$",
+            "$\\frac{64}{3}$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Find where $4 - x^2 = 0$ to get the limits $x = -2$ and $x = 2$.",
+            "Use symmetry: $2\\int_0^2 (4 - x^2)\\,dx$."
+          ],
+          "solution": "Roots are $x = \\pm 2$. By symmetry, Area $= 2\\int_0^2 (4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_0^2$. [M1]\n$= 2\\left(8 - \\frac{8}{3}\\right) = \\frac{32}{3}$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-int-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Symmetry in definite integrals",
+          "prompt": "Evaluate $\\displaystyle\\int_{-2}^2 (x^5 - 3x^3 + 2x^2 + 1)\\,dx$.",
+          "choices": [
+            "$\\frac{22}{3}$",
+            "$\\frac{32}{3}$",
+            "$\\frac{40}{3}$",
+            "$\\frac{44}{3}$",
+            "$16$"
+          ],
+          "answer": "D",
+          "hints": [
+            "On a symmetric interval $[-2, 2]$, odd powers of $x$ integrate to $0$.",
+            "Double the integral of the even part $2x^2 + 1$ from $0$ to $2$."
+          ],
+          "solution": "Since $x^5$ and $-3x^3$ are odd functions, their integrals over $[-2, 2]$ vanish. [M1]\nWe are left with $2\\int_0^2 (2x^2 + 1)\\,dx = 2\\left[\\frac{2x^3}{3} + x\\right]_0^2 = 2\\left(\\frac{16}{3} + 2\\right) = \\frac{44}{3}$ (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-int-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Reverse differentiation",
+          "prompt": "A curve satisfies $f'(x) = 4x - \\dfrac{3}{x^2}$ for $x > 0$ and passes through $(1, 5)$. Find $f(3)$.",
+          "choices": [
+            "$15$",
+            "$17$",
+            "$19$",
+            "$21$",
+            "$23$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Write $-\\frac{3}{x^2} = -3x^{-2}$ before integrating.",
+            "Use $f(1) = 5$ to find the constant of integration $c$."
+          ],
+          "solution": "$f(x) = 2x^2 + \\frac{3}{x} + c$. Since $f(1) = 2 + 3 + c = 5$, we have $c = 0$. [M1]\nThus $f(3) = 2(9) + \\frac{3}{3} = 19$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-int-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Definite integrals, areas and trapezium rule",
+          "prompt": "Evaluate $\\displaystyle \\int_1^4 \\left(3\\sqrt{x} - \\frac{2}{x^2}\\right) dx$.",
+          "choices": [
+            "$15$",
+            "$\\dfrac{27}{2}$",
+            "$14$",
+            "$\\dfrac{29}{2}$",
+            "$\\dfrac{25}{2}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Write the integrand as $3x^{1/2} - 2x^{-2}$ and integrate term by term.",
+            "Antiderivative is $2x^{3/2} + 2x^{-1}$."
+          ],
+          "solution": "$\\left[2x^{3/2} + \\frac{2}{x}\\right]_1^4 = \\left(16 + \\frac{1}{2}\\right) - (2 + 2) = 16.5 - 4 = \\dfrac{25}{2}$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-int-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Definite integrals, areas and trapezium rule",
+          "prompt": "Find the total area enclosed between the curve $y = 4x - x^2$ and the $x$-axis.",
+          "choices": [
+            "$\\dfrac{32}{3}$",
+            "$\\dfrac{16}{3}$",
+            "$12$",
+            "$\\dfrac{40}{3}$",
+            "$16$"
+          ],
+          "answer": "A",
+          "hints": [
+            "The curve crosses the $x$-axis at $x = 0$ and $x = 4$, and is positive between them.",
+            "Evaluate $\\int_0^4 (4x - x^2)\\,dx$."
+          ],
+          "solution": "$\\int_0^4 (4x - x^2)\\,dx = \\left[2x^2 - \\frac{x^3}{3}\\right]_0^4 = 32 - \\frac{64}{3} = \\dfrac{32}{3}$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-int-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Trapezium rule",
+          "prompt": "The trapezium rule with $4$ equal strips is used to estimate $\\displaystyle \\int_0^4 x^2\\,dx$. What is the estimate, and is it an overestimate or an underestimate?",
+          "choices": [
+            "$20$, underestimate",
+            "$21$, underestimate",
+            "$22$, overestimate",
+            "$22$, underestimate",
+            "$24$, overestimate"
+          ],
+          "answer": "C",
+          "hints": [
+            "With $4$ strips on $[0, 4]$, the strip width is $h = 1$ and the $y$-values at $x = 0, 1, 2, 3, 4$ are $0, 1, 4, 9, 16$.",
+            "Since $y = x^2$ bends upwards ($f''(x) = 2 > 0$), every chord lies above the curve."
+          ],
+          "solution": "With $h = 1$, the trapezium rule gives $\\dfrac{1}{2}\\bigl(0 + 2(1 + 4 + 9) + 16\\bigr) = \\dfrac{1}{2}(44) = 22$.\nBecause $y = x^2$ is concave upwards ($\\dfrac{d^2y}{dx^2} = 2 > 0$), the straight top edge of each trapezium lies above the curve, so $22$ is an overestimate (the exact integral is $\\frac{64}{3} \\approx 21.33$). Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-int-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Definite integrals, areas and trapezium rule",
+          "prompt": "Given that $\\displaystyle \\int_0^a (3x^2 - 4x)\\,dx = 0$ with $a > 0$, find the value of $a$.",
+          "choices": [
+            "$2$",
+            "$\\dfrac{4}{3}$",
+            "$1$",
+            "$3$",
+            "$4$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Integrate $3x^2 - 4x$ to get $x^3 - 2x^2$.",
+            "Solve $a^3 - 2a^2 = 0$ for $a > 0$."
+          ],
+          "solution": "$\\left[x^3 - 2x^2\\right]_0^a = a^2(a - 2) = 0$. Since $a > 0$, $a = 2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-int-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Definite integrals, areas and trapezium rule",
+          "prompt": "Find the area of the finite region bounded by the curve $y = x^2$ and the line $y = 2x + 3$.",
+          "choices": [
+            "$\\dfrac{28}{3}$",
+            "$10$",
+            "$12$",
+            "$\\dfrac{32}{3}$",
+            "$\\dfrac{64}{3}$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Find the intersections by solving $x^2 = 2x + 3$.",
+            "Integrate $(2x + 3 - x^2)$ from $x = -1$ to $x = 3$."
+          ],
+          "solution": "$x^2 - 2x - 3 = (x - 3)(x + 1) = 0$, so the limits are $-1$ and $3$.\nArea $= \\int_{-1}^3 (2x + 3 - x^2)\\,dx = \\left[x^2 + 3x - \\frac{x^3}{3}\\right]_{-1}^3 = (9 + 9 - 9) - \\left(1 - 3 + \\frac{1}{3}\\right) = 9 + \\frac{5}{3} = \\dfrac{32}{3}$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-int-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Trapezium rule concavity",
+          "prompt": "For which of the following integrals does the trapezium rule ALWAYS produce an UNDERESTIMATE, regardless of how many equal strips are used?",
+          "choices": [
+            "$\\displaystyle \\int_1^4 x^3\\,dx$",
+            "$\\displaystyle \\int_1^4 \\frac{1}{x}\\,dx$",
+            "$\\displaystyle \\int_1^4 \\sqrt{x}\\,dx$",
+            "$\\displaystyle \\int_0^3 2^x\\,dx$",
+            "$\\displaystyle \\int_0^3 (x^2 + 1)\\,dx$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The trapezium rule gives an underestimate when the curve bends downwards ($f''(x) < 0$) across the whole interval.",
+            "Differentiate each integrand twice and check the sign of $f''(x)$ on the given interval."
+          ],
+          "solution": "The trapezium rule underestimates when the curve is concave downwards ($f''(x) < 0$) throughout the interval.\nFor $f(x) = x^{1/2}$ on $[1, 4]$, $f'(x) = \\frac{1}{2}x^{-1/2}$ and $f''(x) = -\\frac{1}{4}x^{-3/2} < 0$.\nFor all the other options, $f''(x) > 0$ on the interval, so the trapezium rule gives an overestimate. Hence the correct answer is C."
+        }
+      ]
+    },
+    {
+      "topic": "Graphs and transformations",
+      "category": "Paper 1: Applications",
+      "questions": [
+        {
+          "id": "tmua-p1-graph-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Modulus equations",
+          "prompt": "Find the sum of all real solutions to $|2x - 3| = x + 1$.",
+          "choices": [
+            "$\\frac{10}{3}$",
+            "$4$",
+            "$\\frac{16}{3}$",
+            "$5$",
+            "$\\frac{14}{3}$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Solve $2x - 3 = x + 1$ and $2x - 3 = -(x + 1)$.",
+            "Verify that $x + 1 \\ge 0$ for each candidate solution."
+          ],
+          "solution": "$2x - 3 = x + 1\\implies x = 4$, and $2x - 3 = -x - 1\\implies 3x = 2\\implies x = \\frac{2}{3}$. [M1]\nBoth satisfy $x + 1 \\ge 0$, so their sum is $4 + \\frac{2}{3} = \\frac{14}{3}$ (E). [A1]"
+        },
+        {
+          "id": "tmua-p1-graph-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Graph transformations",
+          "prompt": "The graph of $y = f(x)$ has a single minimum at $(2, -5)$. What are the coordinates of the minimum of $y = 2f(x - 3) + 1$?",
+          "choices": [
+            "$(-1, -9)$",
+            "$(5, -10)$",
+            "$(5, -9)$",
+            "$(5, -4)$",
+            "$(-1, -4)$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Replacing $x$ with $x - 3$ translates the graph $3$ units right.",
+            "Multiplying $f$ by $2$ and adding $1$ transforms $y \\mapsto 2y + 1$."
+          ],
+          "solution": "The $x$-coordinate shifts from $2$ to $2 + 3 = 5$. [M1]\nThe $y$-coordinate maps from $-5$ to $2(-5) + 1 = -9$, giving $(5, -9)$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p1-graph-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Counting roots graphically",
+          "prompt": "Find the set of real values of $k$ for which the equation $x^3 - 3x = k$ has exactly three distinct real roots.",
+          "choices": [
+            "$-3 < k < 3$",
+            "$-2 < k < 2$",
+            "$-2 \\le k \\le 2$",
+            "$-1 < k < 1$",
+            "$k > 2$ or $k < -2$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Find the $y$-values of the local maximum and local minimum of $y = x^3 - 3x$.",
+            "A horizontal line $y = k$ cuts the cubic three times iff $k$ lies strictly between the turning points."
+          ],
+          "solution": "$y' = 3x^2 - 3 = 0\\implies x = \\pm 1$. At $x = -1$, $y = 2$ (max); at $x = 1$, $y = -2$ (min). [M1]\nThe line $y = k$ intersects the cubic in $3$ distinct points iff $-2 < k < 2$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-graph-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Horizontal stretches",
+          "prompt": "The point $(6, 4)$ lies on the curve $y = f(x)$. Which point must lie on the curve $y = f(2x)$?",
+          "choices": [
+            "$(12, 4)$",
+            "$(3, 4)$",
+            "$(6, 8)$",
+            "$(6, 2)$",
+            "$(3, 8)$"
+          ],
+          "answer": "B",
+          "hints": [
+            "For $y = f(2x)$ to equal $f(6)$, what value must $x$ take?",
+            "A horizontal stretch of scale factor $\\frac{1}{2}$ halves the $x$-coordinate and leaves $y$ unchanged."
+          ],
+          "solution": "Setting $2x = 6$ gives $x = 3$, at which $y = f(2 \\times 3) = f(6) = 4$. [M1]\nSo $(3, 4)$ lies on $y = f(2x)$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p1-graph-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Modulus graphs",
+          "prompt": "How many distinct real solutions does the equation $|x^2 - 4| = 3$ have?",
+          "choices": [
+            "$1$",
+            "$2$",
+            "$3$",
+            "$4$",
+            "$6$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Rewrite $|x^2 - 4| = 3$ as two equations: $x^2 - 4 = 3$ or $x^2 - 4 = -3$.",
+            "Count the real roots of $x^2 = 7$ and $x^2 = 1$."
+          ],
+          "solution": "$x^2 - 4 = 3\\implies x^2 = 7\\implies x = \\pm\\sqrt{7}$, and $x^2 - 4 = -3\\implies x^2 = 1\\implies x = \\pm 1$. [M1]\nAll $4$ values are real and distinct (D). [A1]"
+        },
+        {
+          "id": "tmua-p1-grp-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Graph sketching, transformations and roots",
+          "prompt": "The graph of $y = x^2 - 4x + 5$ is reflected in the $y$-axis and then translated by $\\begin{pmatrix} 0 \\\\ -2 \\end{pmatrix}$. What is its new equation?",
+          "choices": [
+            "$y = -x^2 + 4x - 7$",
+            "$y = x^2 - 4x + 3$",
+            "$y = x^2 + 4x + 3$",
+            "$y = x^2 + 4x + 7$",
+            "$y = -x^2 - 4x + 3$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Reflecting in the $y$-axis replaces $x$ by $-x$.",
+            "Translating by $(0, -2)$ subtracts $2$ from $y$."
+          ],
+          "solution": "Replacing $x$ by $-x$ gives $y = (-x)^2 - 4(-x) + 5 = x^2 + 4x + 5$.\nSubtracting $2$ gives $y = x^2 + 4x + 3$. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p1-grp-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Graph sketching, transformations and roots",
+          "prompt": "How many distinct real roots does the equation $x^3 - 3x = 1$ have?",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$2$",
+            "$3$",
+            "$4$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Sketch $y = x^3 - 3x$ by finding its local maximum and local minimum.",
+            "Compare the horizontal line $y = 1$ with those turning-point heights."
+          ],
+          "solution": "$y' = 3x^2 - 3 = 0 \\implies x = \\pm 1$. Local max is $(-1, 2)$ and local min is $(1, -2)$.\nSince $-2 < 1 < 2$, the horizontal line $y = 1$ crosses the cubic $3$ times. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p1-grp-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Graph sketching, transformations and roots",
+          "prompt": "The graph of $y = f(x)$ is stretched parallel to the $x$-axis by scale factor $\\dfrac{1}{2}$ and then translated by $\\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix}$. Which equation describes the resulting graph?",
+          "choices": [
+            "$y = f(2x - 3)$",
+            "$y = f(2x + 3)$",
+            "$y = f(2x + 6)$",
+            "$y = f\\left(\\dfrac{x - 3}{2}\\right)$",
+            "$y = f(2x - 6)$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Stretch parallel to $x$-axis by factor $\\frac{1}{2}$ replaces $x$ by $2x$: $y = f(2x)$.",
+            "Then translating right by $3$ replaces every $x$ by $(x - 3)$."
+          ],
+          "solution": "After the stretch: $y = f(2x)$. After translating right by $3$: $y = f(2(x - 3)) = f(2x - 6)$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p1-grp-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Graph sketching, transformations and roots",
+          "prompt": "For how many real values of $x$ does $2^x = x^2$ hold?",
+          "choices": [
+            "$3$",
+            "$2$",
+            "$1$",
+            "$4$",
+            "$0$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Sketch $y = 2^x$ and $y = x^2$ on the same axes.",
+            "Check $x = 2$, $x = 4$, and look at negative $x$ using the intermediate value theorem."
+          ],
+          "solution": "For $x > 0$, $x = 2$ and $x = 4$ are exact solutions (and $2^x$ grows faster than $x^2$ beyond $4$).\nFor $x < 0$, $2^x$ is strictly increasing from $0$ to $1$ while $x^2$ decreases from $\\infty$ to $0$, giving exactly $1$ negative root (near $-0.77$).\nTotal: $3$ real solutions. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p1-grp-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Graph sketching, transformations and roots",
+          "prompt": "The function $g(x) = x^4 - 4x^3 + k$ has exactly $2$ distinct real roots. Which of the following is the complete set of possible values of $k$?",
+          "choices": [
+            "$k = 0$ or $k = 27$",
+            "$0 < k < 27$",
+            "$k < 27$",
+            "$k < 0$ or $k > 27$",
+            "$k < 27$ and $k \\neq 0$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Find the stationary points of $h(x) = x^4 - 4x^3$ by solving $h'(x) = 0$.",
+            "$h'(x) = 4x^2(x - 3) = 0$ gives an inflection point at $(0, 0)$ and a global minimum at $(3, -27)$!"
+          ],
+          "solution": "$h(x) = x^4 - 4x^3$ has $h'(x) = 4x^2(x - 3)$, so $h$ decreases on $(-\\infty, 3)$ (with a horizontal inflection at $x = 0$) and increases on $(3, \\infty)$.\nIts unique global minimum is $h(3) = -27$. Thus $h(x) + k = 0$ has $2$ real roots iff $-k > -27 \\iff k < 27$. Hence the correct answer is C."
+        }
+      ]
+    },
+    {
+      "topic": "Logic and statements",
+      "category": "Paper 2: Reasoning",
+      "questions": [
+        {
+          "id": "tmua-p2-log-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Necessary and sufficient conditions",
+          "prompt": "Let $n$ be an integer. Consider the statements:\n$P$: $n$ is a multiple of $6$.\n$Q$: $n$ is even.\nWhich of the following is true?",
+          "choices": [
+            "$P$ is necessary and sufficient for $Q$",
+            "$P$ is sufficient for $Q$, but not necessary",
+            "$P$ is necessary for $Q$, but not sufficient",
+            "$P$ is neither necessary nor sufficient for $Q$",
+            "If $Q$ is true, then $P$ must be true"
+          ],
+          "answer": "B",
+          "hints": [
+            "Check whether $P \\Rightarrow Q$ is always true, and whether $Q \\Rightarrow P$ is always true.",
+            "Try $n = 2$ to test $Q \\Rightarrow P$."
+          ],
+          "solution": "Every multiple of $6$ is even, so $P \\Rightarrow Q$ ($P$ is sufficient for $Q$). [M1]\nHowever $n = 2$ is even but not a multiple of $6$, so $Q \\nRightarrow P$ ($P$ is not necessary for $Q$). Hence B. [A1]"
+        },
+        {
+          "id": "tmua-p2-log-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Contrapositives",
+          "prompt": "Which statement is logically equivalent to: \"If $x^2 > 9$, then $x > 3$ or $x < -3$\"?",
+          "choices": [
+            "If $x > 3$ or $x < -3$, then $x^2 > 9$",
+            "If $-3 \\le x \\le 3$, then $x^2 \\le 9$",
+            "If $x^2 \\le 9$, then $-3 \\le x \\le 3$",
+            "If $x \\le 3$ or $x \\ge -3$, then $x^2 \\le 9$",
+            "If $-3 < x < 3$, then $x^2 < 9$"
+          ],
+          "answer": "B",
+          "hints": [
+            "The contrapositive of $A \\Rightarrow B$ is $(\\text{not } B) \\Rightarrow (\\text{not } A)$.",
+            "By De Morgan's law, the negation of ($x > 3$ OR $x < -3$) is ($x \\le 3$ AND $x \\ge -3$)."
+          ],
+          "solution": "The contrapositive negates both parts and reverses the arrow. [M1]\nThe negation of \"$x > 3$ or $x < -3$\" is \"$-3 \\le x \\le 3$\", and the negation of \"$x^2 > 9$\" is \"$x^2 \\le 9$\". Thus B is logically equivalent. [A1]"
+        },
+        {
+          "id": "tmua-p2-log-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "If and only if",
+          "prompt": "For real numbers $a$ and $b$, which condition is necessary and sufficient for $a^2 = b^2$?",
+          "choices": [
+            "$a = b$",
+            "$a = -b$",
+            "$|a| = |b|$",
+            "$a > 0$ and $b > 0$",
+            "$a + b = 0$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Test both directions: does $a^2 = b^2$ force the condition, and does the condition force $a^2 = b^2$?",
+            "$a^2 = b^2 \\iff (a - b)(a + b) = 0$."
+          ],
+          "solution": "$a^2 = b^2 \\iff a = b \\text{ or } a = -b \\iff |a| = |b|$. [M1]\nBoth $a = b$ and $a = -b$ are sufficient but not necessary; $|a| = |b|$ is both necessary and sufficient (C). [A1]"
+        },
+        {
+          "id": "tmua-p2-log-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Logical chains and cards",
+          "prompt": "Four cards each have a number on one side and a colour on the other. The rule is: \"If a card has an even number, then its other side is blue.\" The visible faces show: `4`, `7`, `Blue`, `Red`. Which cards must you turn over to test the rule?",
+          "choices": [
+            "Only `4`",
+            "`4` and `Blue`",
+            "All four cards",
+            "`7` and `Red`",
+            "`4` and `Red`"
+          ],
+          "answer": "E",
+          "hints": [
+            "A rule $P \\Rightarrow Q$ can only be broken when $P$ is true AND $Q$ is false.",
+            "Which visible cards could possibly have an even number on one side and a non-blue colour on the other?"
+          ],
+          "solution": "`4` has $P$ true, so we must check that its other side is blue. [M1]\n`Red` has $Q$ false, so we must check that its other side is not even. `7` ($P$ false) and `Blue` ($Q$ true) cannot break the rule. Thus `4` and `Red` (E). [A1]"
+        },
+        {
+          "id": "tmua-p2-log-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Necessary and sufficient with quadratics",
+          "prompt": "Let $f(x) = x^2 + bx + c$. Consider:\n$P$: $c < 0$.\n$Q$: $f(x) = 0$ has two distinct real roots.\nWhich statement is true?",
+          "choices": [
+            "$P$ is necessary and sufficient for $Q$",
+            "$P$ is sufficient for $Q$, but not necessary",
+            "$P$ is necessary for $Q$, but not sufficient",
+            "$P$ is neither necessary nor sufficient for $Q$",
+            "$Q$ implies $P$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Check the discriminant $\\Delta = b^2 - 4c$ when $c < 0$.",
+            "Can $f(x) = 0$ have two distinct real roots when $c > 0$? Try $(x - 1)(x - 2)$."
+          ],
+          "solution": "If $c < 0$, then $-4c > 0$, so $\\Delta = b^2 - 4c > 0$ always, meaning $P \\Rightarrow Q$ ($P$ is sufficient). [M1]\nHowever, $x^2 - 3x + 2 = (x-1)(x-2)$ has $c = 2 > 0$ and two distinct real roots, so $Q \\nRightarrow P$ ($P$ is not necessary). Hence B. [A1]"
+        },
+        {
+          "id": "tmua-p2-log-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "What is the logical negation of the statement: \"The integer $n$ is even and $n > 10$\"?",
+          "choices": [
+            "The integer $n$ is odd and $n \\le 10$.",
+            "The integer $n$ is even and $n \\le 10$.",
+            "The integer $n$ is odd or $n < 10$.",
+            "The integer $n$ is odd or $n \\le 10$.",
+            "If $n$ is odd, then $n \\le 10$."
+          ],
+          "answer": "D",
+          "hints": [
+            "By De Morgan's law, $\\neg(P \\text{ and } Q)$ is equivalent to $(\\neg P) \\text{ or } (\\neg Q)$.",
+            "The negation of $n > 10$ is $n \\le 10$ (not $n < 10$)."
+          ],
+          "solution": "By De Morgan's law, negating \"$P$ and $Q$\" gives \"not $P$, or not $Q$\".\nThe negation of \"$n$ is even\" is \"$n$ is odd\", and the negation of \"$n > 10$\" is \"$n \\le 10$\".\nSo the negation is \"The integer $n$ is odd or $n \\le 10$\". Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-log-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "What is the negation of the statement: \"Either $x \\le 2$ or $x \\ge 5$\"?",
+          "choices": [
+            "$2 < x \\le 5$",
+            "$2 \\le x \\le 5$",
+            "$x > 2$ or $x < 5$",
+            "$x < 2$ and $x > 5$",
+            "$2 < x < 5$"
+          ],
+          "answer": "E",
+          "hints": [
+            "By De Morgan's law, $\\neg(P \\text{ or } Q)$ is equivalent to $(\\neg P) \\text{ and } (\\neg Q)$.",
+            "Negate each inequality carefully: $\\neg(x \\le 2)$ is $x > 2$, and $\\neg(x \\ge 5)$ is $x < 5$."
+          ],
+          "solution": "$\\neg(x \\le 2 \\text{ or } x \\ge 5) \\iff (x > 2 \\text{ and } x < 5) \\iff 2 < x < 5$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-log-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "Let $P$ and $Q$ be statements. Suppose the statement \"If $P$, then $Q$\" is FALSE. Which of the following must be TRUE?",
+          "choices": [
+            "$P$ is true and $Q$ is false.",
+            "$P$ is false and $Q$ is false.",
+            "$P$ is false and $Q$ is true.",
+            "$P$ is true and $Q$ is true.",
+            "\"If $Q$, then $P$\" is also false."
+          ],
+          "answer": "A",
+          "hints": [
+            "When is an implication $P \\implies Q$ false?",
+            "An implication fails only when the hypothesis holds yet the conclusion fails."
+          ],
+          "solution": "The implication $P \\implies Q$ is false in exactly one case: $P$ is true and $Q$ is false.\n(In that case $Q \\implies P$ is actually true!) Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-log-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "Which of the following statements is logically equivalent to \"It is NOT the case that (if $A$ then $B$)\"?",
+          "choices": [
+            "$A$ and not $B$.",
+            "If $A$, then not $B$.",
+            "If not $A$, then not $B$.",
+            "Not $A$, or $B$.",
+            "Not $A$, and $B$."
+          ],
+          "answer": "A",
+          "hints": [
+            "$A \\implies B$ is equivalent to $(\\neg A) \\text{ or } B$.",
+            "Apply De Morgan's law to negate $(\\neg A) \\text{ or } B$."
+          ],
+          "solution": "$\\neg(A \\implies B) \\iff \\neg((\\neg A) \\text{ or } B) \\iff A \\text{ and } (\\neg B)$.\nNote that \"If $A$, then not $B$\" is NOT the negation (both are true when $A$ is false). Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-log-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "Consider the three statements about a real number $x$:\nI. $x^2 > 4$\nII. $x > 2$\nIII. $x^3 > 8$\nWhich of the following is TRUE for ALL real numbers $x$?",
+          "choices": [
+            "If I holds, then II holds.",
+            "II and III are logically equivalent.",
+            "If I fails, then III holds.",
+            "I and III are logically equivalent.",
+            "If III fails, then I fails."
+          ],
+          "answer": "B",
+          "hints": [
+            "Test negative numbers such as $x = -3$ for Statement I.",
+            "Since $f(x) = x^3$ is strictly increasing on $\\mathbb{R}$, compare $x^3 > 8$ with $x > 2$."
+          ],
+          "solution": "For $x = -3$, I is true ($9 > 4$) while II and III are false, eliminating A, D, and E.\nFor $x = 0$, I fails and III also fails, eliminating C.\nBecause $x \\mapsto x^3$ is strictly increasing on $\\mathbb{R}$, $x^3 > 8 \\iff x > 2$, so II and III are equivalent. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-log-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Negation, and/or and truth values",
+          "prompt": "Suppose that for statements $P, Q, R$, the compound statement \"If ($P$ and $Q$), then $R$\" is TRUE, and $R$ is FALSE. Which of the following MUST be true?",
+          "choices": [
+            "Both $P$ and $Q$ are false.",
+            "At least one of $P$ and $Q$ is false.",
+            "Exactly one of $P$ and $Q$ is false.",
+            "If $P$ is false, then $Q$ is true.",
+            "$P$ is false."
+          ],
+          "answer": "B",
+          "hints": [
+            "Take the contrapositive of $(P \\text{ and } Q) \\implies R$.",
+            "Since $R$ is false, $(P \\text{ and } Q)$ must be false."
+          ],
+          "solution": "By the contrapositive, $(\\neg R) \\implies \\neg(P \\text{ and } Q)$, which by De Morgan's law is $(\\neg P) \\text{ or } (\\neg Q)$.\nSo at least one of $P$ and $Q$ must be false (possibly both). Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-log-008",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "What is the contrapositive of the statement: \"If $n^2$ is divisible by $3$, then $n$ is divisible by $3$\"?",
+          "choices": [
+            "If $n$ is not divisible by $3$, then $n^2$ is not divisible by $3$.",
+            "If $n^2$ is not divisible by $3$, then $n$ is not divisible by $3$.",
+            "If $n$ is divisible by $3$, then $n^2$ is divisible by $3$.",
+            "If $n$ is not divisible by $3$, then $n^2$ is divisible by $3$.",
+            "$n$ is divisible by $3$ only if $n^2$ is divisible by $3$."
+          ],
+          "answer": "A",
+          "hints": [
+            "The contrapositive of $P \\implies Q$ is $(\\neg Q) \\implies (\\neg P)$.",
+            "Swap hypothesis and conclusion, and negate both."
+          ],
+          "solution": "Swapping and negating both parts gives: \"If $n$ is not divisible by $3$, then $n^2$ is not divisible by $3$\". Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-log-009",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "Which of the following has the SAME meaning as \"$P$ only if $Q$\"?",
+          "choices": [
+            "If $Q$, then $P$.",
+            "If $P$, then $Q$.",
+            "If not $P$, then not $Q$.",
+            "$P$ if and only if $Q$.",
+            "$Q$ only if $P$."
+          ],
+          "answer": "B",
+          "hints": [
+            "\"$P$ only if $Q$\" means $P$ cannot happen without $Q$ happening.",
+            "So whenever $P$ is true, $Q$ must be true."
+          ],
+          "solution": "\"$P$ only if $Q$\" means $P \\implies Q$, i.e. \"If $P$, then $Q$\". Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-log-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "Consider the statement $S$: \"If a quadrilateral is a rhombus, then its diagonals are perpendicular.\" Which of the following statements about $S$ is TRUE?",
+          "choices": [
+            "Both $S$ and its converse are true.",
+            "$S$ is true, and its converse is false.",
+            "$S$ is false, and its converse is true.",
+            "Both $S$ and its contrapositive are false.",
+            "$S$ is true, and its contrapositive is false."
+          ],
+          "answer": "B",
+          "hints": [
+            "A statement and its contrapositive always have the same truth value.",
+            "Think of a kite: its diagonals are perpendicular, but is it always a rhombus?"
+          ],
+          "solution": "Every rhombus has perpendicular diagonals, so $S$ is true (and its contrapositive is also true).\nThe converse (\"if diagonals are perpendicular, then it is a rhombus\") is false — a non-rhombus kite is a counterexample. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-log-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "Statement $T$ says: \"If $f'(a) = 0$ and $f''(a) > 0$, then $f$ has a local minimum at $a$.\" What is the contrapositive of $T$?",
+          "choices": [
+            "If $f$ does not have a local minimum at $a$, then $f'(a) \\neq 0$ and $f''(a) \\le 0$.",
+            "If $f$ has a local minimum at $a$, then $f'(a) = 0$ and $f''(a) > 0$.",
+            "If $f'(a) \\neq 0$ or $f''(a) \\le 0$, then $f$ does not have a local minimum at $a$.",
+            "If $f$ does not have a local minimum at $a$, then $f'(a) \\neq 0$ or $f''(a) \\le 0$.",
+            "If $f$ does not have a local minimum at $a$, then $f'(a) \\neq 0$ or $f''(a) < 0$."
+          ],
+          "answer": "D",
+          "hints": [
+            "Swap and negate both sides of $(P \\text{ and } Q) \\implies R$.",
+            "Remember $\\neg(f''(a) > 0)$ is $f''(a) \\le 0$, and \"and\" becomes \"or\"."
+          ],
+          "solution": "The contrapositive is $\\neg R \\implies \\neg(P \\text{ and } Q)$, i.e. \"If $f$ does not have a local minimum at $a$, then $f'(a) \\neq 0$ or $f''(a) \\le 0$\". Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-log-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "Suppose the following three statements are all TRUE:\n(1) If it rains, I take an umbrella.\n(2) I walk to school only if I do not take an umbrella.\n(3) Today I walked to school.\nWhich of the following MUST be true today?",
+          "choices": [
+            "It rained today.",
+            "It did not rain today.",
+            "I took an umbrella today.",
+            "If it did not rain, I took an umbrella.",
+            "None of the above can be deduced."
+          ],
+          "answer": "B",
+          "hints": [
+            "Rewrite (2) as an implication: walk $\\implies$ no umbrella.",
+            "Combine with the contrapositive of (1): no umbrella $\\implies$ no rain."
+          ],
+          "solution": "From (3) and (2), walking implies I did not take an umbrella.\nBy the contrapositive of (1), not taking an umbrella implies it did not rain. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-log-013",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "Which of the following statements is logically equivalent to: \"If $x > 0$, then ($y > 0$ or $z > 0$)\"?",
+          "choices": [
+            "If $y \\le 0$ and $z \\le 0$, then $x \\le 0$.",
+            "If $y \\le 0$ or $z \\le 0$, then $x \\le 0$.",
+            "If $x \\le 0$, then $y \\le 0$ and $z \\le 0$.",
+            "If $y > 0$ and $z > 0$, then $x > 0$.",
+            "If $x > 0$ and $y > 0$, then $z > 0$."
+          ],
+          "answer": "A",
+          "hints": [
+            "Take the contrapositive of $P \\implies (Q \\text{ or } R)$.",
+            "Negating $(Q \\text{ or } R)$ gives $(\\neg Q) \\text{ and } (\\neg R)$."
+          ],
+          "solution": "The contrapositive is $\\neg(y > 0 \\text{ or } z > 0) \\implies \\neg(x > 0)$, which simplifies to \"If $y \\le 0$ and $z \\le 0$, then $x \\le 0$\". Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-log-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Implications, converses and contrapositives",
+          "prompt": "For a fixed real number $c$, consider:\n$S_1$: If $x^2 = c$, then $x = 2$.\n$S_2$: If $x = 2$, then $x^2 = c$.\nFor how many real values of $c$ is $S_1$ TRUE for all real $x$?",
+          "choices": [
+            "$0$",
+            "Every real number $c$",
+            "$2$",
+            "$1$",
+            "Infinitely many"
+          ],
+          "answer": "E",
+          "hints": [
+            "When $c < 0$, can $x^2 = c$ ever be true for a real number $x$?",
+            "An implication with a false hypothesis is vacuously true! Also check $c = 4$."
+          ],
+          "solution": "If $c = 4$, $x = -2$ satisfies $x^2 = 4$ but $x \\neq 2$, so $S_1$ is FALSE for $c = 4$ (and similarly for every $c \\ge 0$, since $x = -\\sqrt{c} \\neq 2$).\nHowever, for EVERY $c < 0$, $x^2 = c$ is false for all real $x$, making $S_1$ vacuously TRUE! Thus there are infinitely many such $c$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-ns-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $n$ be an integer. For $n$ to be divisible by $6$, the condition \"$n$ is divisible by $2$\" is:",
+          "choices": [
+            "necessary and sufficient.",
+            "sufficient, but not necessary.",
+            "necessary, but not sufficient.",
+            "neither necessary nor sufficient.",
+            "equivalent to $n$ being divisible by $3$."
+          ],
+          "answer": "C",
+          "hints": [
+            "Check both directions: does $6 \\mid n \\implies 2 \\mid n$? Does $2 \\mid n \\implies 6 \\mid n$?",
+            "$Q$ is necessary for $P$ when $P \\implies Q$."
+          ],
+          "solution": "If $n$ is divisible by $6$, it must be divisible by $2$ (so the condition is necessary).\nHowever, $n = 4$ is divisible by $2$ but not by $6$ (so it is not sufficient). Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p2-ns-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $x$ be a real number. For $x^2 > 9$, the condition \"$x > 4$\" is:",
+          "choices": [
+            "necessary and sufficient.",
+            "necessary, but not sufficient.",
+            "neither necessary nor sufficient.",
+            "sufficient, but not necessary.",
+            "false for all $x$."
+          ],
+          "answer": "D",
+          "hints": [
+            "If $x > 4$, must $x^2 > 9$? Yes!",
+            "If $x^2 > 9$, must $x > 4$? Test $x = -5$ or $x = 3.5$."
+          ],
+          "solution": "$x > 4 \\implies x^2 > 16 > 9$, so $x > 4$ is sufficient.\nIt is not necessary because $x = -5$ satisfies $x^2 = 25 > 9$ without $x > 4$. Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-ns-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $a$ and $b$ be real numbers. For $a^2 + b^2 = 0$, the condition \"$a = 0$ and $b = 0$\" is:",
+          "choices": [
+            "only necessary if $a, b \\ge 0$.",
+            "necessary, but not sufficient.",
+            "sufficient, but not necessary.",
+            "neither necessary nor sufficient.",
+            "necessary and sufficient."
+          ],
+          "answer": "E",
+          "hints": [
+            "For real numbers, $a^2 \\ge 0$ and $b^2 \\ge 0$.",
+            "When can the sum of two non-negative numbers be zero?"
+          ],
+          "solution": "Since $a^2 \\ge 0$ and $b^2 \\ge 0$, $a^2 + b^2 = 0 \\iff (a = 0 \\text{ and } b = 0)$.\nBoth directions hold, so the condition is necessary and sufficient. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-ns-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $x$ and $y$ be real numbers. For $xy > 0$, the condition \"$x + y > 0$\" is:",
+          "choices": [
+            "neither necessary nor sufficient.",
+            "necessary, but not sufficient.",
+            "sufficient, but not necessary.",
+            "necessary and sufficient.",
+            "sufficient when $x > 0$."
+          ],
+          "answer": "A",
+          "hints": [
+            "Test $x = -1, y = -1$ for necessity.",
+            "Test $x = 5, y = -1$ for sufficiency."
+          ],
+          "solution": "If $x = -1, y = -1$, then $xy = 1 > 0$ but $x + y = -2 < 0$, so $x + y > 0$ is not necessary.\nIf $x = 5, y = -1$, then $x + y = 4 > 0$ but $xy = -5 < 0$, so it is not sufficient.\nThus it is neither necessary nor sufficient. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-ns-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $p(x) = ax^2 + bx + c$ with $a > 0$. For $p(x) = 0$ to have two distinct positive real roots, which of the following is a NECESSARY AND SUFFICIENT condition?",
+          "choices": [
+            "$b^2 - 4ac > 0$ and $c > 0$",
+            "$b^2 - 4ac > 0$, $b < 0$, and $c > 0$",
+            "$b^2 - 4ac > 0$ and $b < 0$",
+            "$b < 0$ and $c > 0$",
+            "$b^2 - 4ac \\ge 0$, $b < 0$, and $c > 0$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Two distinct real roots requires $b^2 - 4ac > 0$.",
+            "Two numbers $\\alpha, \\beta$ are both positive iff $\\alpha + \\beta > 0$ AND $\\alpha\\beta > 0$."
+          ],
+          "solution": "Distinct real roots $\\iff b^2 - 4ac > 0$. With $a > 0$, both roots are positive iff their sum $-\\frac{b}{a} > 0$ (so $b < 0$) and their product $\\frac{c}{a} > 0$ (so $c > 0$).\nAll three conditions together are necessary and sufficient. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-ns-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $f(x)$ be a polynomial. For $f(x)$ to have a local minimum at $x = 0$, the condition \"$f'(0) = 0$ and $f''(0) > 0$\" is:",
+          "choices": [
+            "necessary and sufficient.",
+            "necessary, but not sufficient.",
+            "sufficient, but not necessary.",
+            "neither necessary nor sufficient.",
+            "sufficient only if $f$ has degree $2$."
+          ],
+          "answer": "C",
+          "hints": [
+            "By the second derivative test, $f'(0) = 0$ and $f''(0) > 0$ guarantees a local minimum.",
+            "Consider $f(x) = x^4$ at $x = 0$ to test necessity!"
+          ],
+          "solution": "By the second derivative test, $f'(0) = 0$ and $f''(0) > 0$ is sufficient for a local minimum.\nHowever, $f(x) = x^4$ has a local minimum at $x = 0$ yet $f''(0) = 0$, so the condition is not necessary. Hence the correct answer is C."
+        },
+        {
+          "id": "tmua-p2-ns-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Necessary, sufficient and iff",
+          "prompt": "Let $a, b$ be real numbers. For the equation $ax = b$ to have a unique real solution $x$, which condition is necessary and sufficient?",
+          "choices": [
+            "$a \\neq 0$ and $b \\neq 0$",
+            "$b = 0$",
+            "$a \\neq 0$ or $b \\neq 0$",
+            "$a \\neq 0$",
+            "$a > 0$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Check what happens when $a = 0$ (both $b = 0$ and $b \\neq 0$).",
+            "Check what happens when $a \\neq 0$ and $b = 0$."
+          ],
+          "solution": "If $a \\neq 0$, then $x = \\frac{b}{a}$ is the unique solution (even when $b = 0$, where $x = 0$ is unique).\nIf $a = 0$, there are either infinitely many solutions ($b = 0$) or no solutions ($b \\neq 0$).\nThus $a \\neq 0$ alone is necessary and sufficient. Hence the correct answer is D."
+        }
+      ]
+    },
+    {
+      "topic": "Quantifiers and negation",
+      "category": "Paper 2: Reasoning",
+      "questions": [
+        {
+          "id": "tmua-p2-quant-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Negating universal statements",
+          "prompt": "What is the logical negation of the statement: \"For every real number $x$, if $x > 1$ then $x^2 > x$\"?",
+          "choices": [
+            "For every real number $x$, if $x > 1$ then $x^2 \\le x$",
+            "For every real number $x$, if $x \\le 1$ then $x^2 \\le x$",
+            "There exists a real number $x$ such that $x > 1$ and $x^2 \\le x$",
+            "There exists a real number $x$ such that $x \\le 1$ and $x^2 > x$",
+            "There exists a real number $x$ such that $x > 1$ or $x^2 \\le x$"
+          ],
+          "answer": "C",
+          "hints": [
+            "The negation of \"For all $x$, $S(x)$\" is \"There exists $x$ such that not $S(x)$\".",
+            "The negation of \"$A \\Rightarrow B$\" is \"$A$ and not $B$\"."
+          ],
+          "solution": "Flipping $\\text{for all }$ to $\\text{there exists }$ and negating ($x > 1 \\Rightarrow x^2 > x$) gives: there exists $x \\in \\mathbb{R}$ such that $x > 1$ and $x^2 \\le x$ (C). [M1 A1]"
+        },
+        {
+          "id": "tmua-p2-quant-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Nested quantifiers",
+          "prompt": "Consider the two statements about real numbers $x$ and $y$:\n(I) For every $x \\in \\mathbb{R}$, there exists $y \\in \\mathbb{R}$ such that $x + y = 0$.\n(II) There exists $y \\in \\mathbb{R}$ such that for every $x \\in \\mathbb{R}$, $x + y = 0$.\nWhich of (I) and (II) are true?",
+          "choices": [
+            "Neither (I) nor (II)",
+            "Only (I)",
+            "Only (II)",
+            "Both (I) and (II)",
+            "It depends on the value of $x$"
+          ],
+          "answer": "B",
+          "hints": [
+            "In (I), $y$ is allowed to depend on $x$.",
+            "In (II), one single fixed $y$ must satisfy $x + y = 0$ for EVERY $x$ simultaneously."
+          ],
+          "solution": "In (I), given any $x$, choose $y = -x$; then $x + y = 0$, so (I) is true. [M1]\nIn (II), a single $y$ would need $y = -x$ for all $x$ (impossible since $0 + y = 0\\implies y = 0$, which fails for $x = 1$). So only (I) is true (B). [A1]"
+        },
+        {
+          "id": "tmua-p2-quant-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Negating nested quantifiers",
+          "prompt": "What is the negation of: \"There exists an integer $n$ such that for all integers $m$, $n < m^2$\"?",
+          "choices": [
+            "For all integers $n$, there exists an integer $m$ such that $n \\ge m^2$",
+            "For all integers $n$ and all integers $m$, $n \\ge m^2$",
+            "There exists an integer $n$ and an integer $m$ such that $n \\ge m^2$",
+            "For all integers $n$, there exists an integer $m$ such that $n > m^2$",
+            "There exists an integer $n$ such that for all integers $m$, $n \\ge m^2$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Flip every quantifier in order: $\\text{there exists } n\\, \\text{for all } m$ becomes $\\text{for all } n\\, \\text{there exists } m$.",
+            "The negation of $n < m^2$ is $n \\ge m^2$ (don't forget equality!)."
+          ],
+          "solution": "Negating $\\text{there exists } n\\, \\text{for all } m\\, (n < m^2)$ yields $\\text{for all } n\\, \\text{there exists } m\\, (n \\ge m^2)$ (A). [M1 A1]"
+        },
+        {
+          "id": "tmua-p2-quant-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Evaluating quantified inequalities",
+          "prompt": "Which of the following statements about real numbers is FALSE?",
+          "choices": [
+            "For every real number $x$, $x^2 + 1 > 0$.",
+            "There exists a real number $x$ such that $x^2 = 2$.",
+            "For every real number $x > 0$, $x + \\frac{1}{x} \\ge 2$.",
+            "For every real number $x$, there exists a real number $y$ such that $y^2 = x$.",
+            "There exists a real number $y$ such that, for every real number $x$, $x^2 \\ge y$."
+          ],
+          "answer": "D",
+          "hints": [
+            "Check each statement for negative real numbers $x$.",
+            "In D, what happens if $x = -1$?"
+          ],
+          "solution": "For $x = -1$, there is no real number $y$ with $y^2 = -1$, so D is false. [M1]\n(All others are true: in C, $(x - 1)^2/x \\ge 0$; in E, choose $y = 0$.) Hence D. [A1]"
+        },
+        {
+          "id": "tmua-p2-quant-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Disproving existential vs universal claims",
+          "prompt": "A student wants to disprove the statement: \"Every prime number $p > 2$ satisfies $p^2 + 2$ is also prime.\" What is the minimum needed to disprove it?",
+          "choices": [
+            "Show that $p^2 + 2$ is composite for all primes $p > 3$",
+            "Find one prime $p > 2$ such that $p^2 + 2$ is not prime",
+            "Show that $2^2 + 2 = 6$ is not prime",
+            "Find two primes $p > 2$ where $p^2 + 2$ is composite",
+            "Prove $p^2 + 2$ is always divisible by $3$"
+          ],
+          "answer": "B",
+          "hints": [
+            "How do you disprove a universal statement $\\text{for all } p > 2, \\dots$?",
+            "Note that $p = 2$ does not satisfy $p > 2$, so $p = 2$ is NOT a valid counter-example!"
+          ],
+          "solution": "To disprove a universal statement, a single valid counter-example suffices (e.g. $p = 5$ gives $5^2 + 2 = 27 = 3 \\times 9$). [M1]\n$p = 2$ is excluded by $p > 2$, so B is the exact minimum required. [A1]"
+        },
+        {
+          "id": "tmua-p2-qnt-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Quantifiers and counterexamples",
+          "prompt": "Which value of $p$ is a counterexample to the claim: \"For every prime number $p$, $2^p - 1$ is also prime\"?",
+          "choices": [
+            "$p = 11$",
+            "$p = 5$",
+            "$p = 7$",
+            "$p = 3$",
+            "$p = 13$"
+          ],
+          "answer": "A",
+          "hints": [
+            "Check $2^p - 1$ for $p = 3, 5, 7, 11$.",
+            "Test whether $2^{11} - 1 = 2047$ is divisible by $23$."
+          ],
+          "solution": "$2^3 - 1 = 7$, $2^5 - 1 = 31$, $2^7 - 1 = 127$ are all prime.\nFor $p = 11$, $2^{11} - 1 = 2047 = 23 \\times 89$, which is composite! Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-qnt-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Quantifiers and counterexamples",
+          "prompt": "Consider the claim: \"For all real numbers $a$ and $b$, if $a < b$ then $a^2 < b^2$.\" Which pair $(a, b)$ is a valid counterexample?",
+          "choices": [
+            "$a = 2, b = 3$",
+            "$a = -1, b = 2$",
+            "$a = 3, b = -2$",
+            "$a = -3, b = 2$",
+            "$a = 0, b = 1$"
+          ],
+          "answer": "D",
+          "hints": [
+            "A counterexample to \"if $P$ then $Q$\" must make $P$ TRUE and $Q$ FALSE.",
+            "Check which pair has $a < b$ AND $a^2 \\ge b^2$."
+          ],
+          "solution": "We need $a < b$ and $a^2 \\ge b^2$.\nFor $a = -3, b = 2$, we have $-3 < 2$ (hypothesis true) yet $(-3)^2 = 9 \\not< 4 = 2^2$ (conclusion false).\n(Note $a = 3, b = -2$ does not satisfy $a < b$.) Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-qnt-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Quantifiers and counterexamples",
+          "prompt": "How many of the following three statements about real numbers are TRUE?\n(1) For every real number $x$, there exists a real number $y$ such that $y^2 = x$.\n(2) For every real number $x$, there exists a real number $y$ such that $y^3 = x$.\n(3) There exists a real number $x$ such that for every real number $y$, $xy = x$.",
+          "choices": [
+            "$0$",
+            "$1$",
+            "$4$",
+            "$3$",
+            "$2$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Test negative values of $x$ in (1) and (2).",
+            "For (3), try $x = 0$: does $0 \\cdot y = 0$ hold for every real number $y$?"
+          ],
+          "solution": "(1) FALSE: take $x = -1$; no real $y$ satisfies $y^2 = -1$.\n(2) TRUE: every real number has a real cube root $y = x^{1/3}$.\n(3) TRUE: take $x = 0$; then $0 \\cdot y = 0$ for every real number $y$.\nSo exactly $2$ of the statements are true."
+        },
+        {
+          "id": "tmua-p2-qnt-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Quantifiers and counterexamples",
+          "prompt": "Let $S$ be the statement: \"Every student in the club who plays chess also plays piano.\" Which of the following is the negation of $S$?",
+          "choices": [
+            "There is a student in the club who plays chess and does not play piano.",
+            "No student in the club who plays chess plays piano.",
+            "There is a student in the club who plays piano and does not play chess.",
+            "Every student in the club who plays piano does not play chess.",
+            "There is a student in the club who neither plays chess nor plays piano."
+          ],
+          "answer": "A",
+          "hints": [
+            "Write $S$ formally: $\\text{for all } s \\in \\text{Club},\\, (\\text{Chess}(s) \\implies \\text{Piano}(s))$.",
+            "Negate for all $s$ to there exists $s$, and negate $(C \\implies P)$ to $(C \\text{ and } \\neg P)$."
+          ],
+          "solution": "$\\neg(\\text{for all } s,\\, C(s) \\implies P(s)) \\iff \\text{there exists } s,\\, (C(s) \\text{ and } \\neg P(s))$.\nThat is: \"There is a student in the club who plays chess and does not play piano.\" Hence the correct answer is A."
+        }
+      ]
+    },
+    {
+      "topic": "Proof and counter-examples",
+      "category": "Paper 2: Reasoning",
+      "questions": [
+        {
+          "id": "tmua-p2-proof-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Counter-examples",
+          "prompt": "Which value of $n$ is a counter-example to the statement: \"If $n$ is a positive integer, then $n^2 + n + 11$ is prime\"?",
+          "choices": [
+            "$n = 1$",
+            "$n = 3$",
+            "$n = 5$",
+            "$n = 9$",
+            "$n = 10$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Test each option in $n^2 + n + 11$ — or look for $n$ that makes $n^2 + n + 11$ divisible by $11$!",
+            "Notice $n^2 + n + 11 = n(n + 1) + 11$."
+          ],
+          "solution": "For $n = 10$: $10^2 + 10 + 11 = 121 = 11^2$, which is not prime. [M1]\n(For $n = 1, 3, 5, 9$ the values are $13, 23, 41, 101$, all prime.) Hence E. [A1]"
+        },
+        {
+          "id": "tmua-p2-proof-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Proof by exhaustion",
+          "prompt": "For every integer $n$, what are all possible remainders when $n^2$ is divided by $4$?",
+          "choices": [
+            "$0$ only",
+            "$0$ or $1$",
+            "$0$, $1$ or $2$",
+            "$0$, $1$ or $3$",
+            "$1$ or $3$"
+          ],
+          "answer": "B",
+          "hints": [
+            "Split all integers into even ($n = 2k$) and odd ($n = 2k + 1$).",
+            "Expand $(2k)^2$ and $(2k + 1)^2$ and look at the remainder modulo $4$."
+          ],
+          "solution": "If $n = 2k$, $n^2 = 4k^2$ (remainder $0$). [M1]\nIf $n = 2k + 1$, $n^2 = 4k^2 + 4k + 1 = 4(k^2 + k) + 1$ (remainder $1$). Thus only $0$ or $1$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p2-proof-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Proof by contradiction",
+          "prompt": "To prove by contradiction that \"for all integers $n$, if $n^2$ is divisible by $3$, then $n$ is divisible by $3$\", what should you assume at the start?",
+          "choices": [
+            "There exists an integer $n$ such that $n^2$ is not divisible by $3$ and $n$ is divisible by $3$",
+            "For all integers $n$, $n^2$ is divisible by $3$ and $n$ is not divisible by $3$",
+            "There exists an integer $n$ such that $n^2$ is divisible by $3$ and $n$ is not divisible by $3$",
+            "For all integers $n$, if $n$ is divisible by $3$ then $n^2$ is not divisible by $3$",
+            "There exists an integer $n$ such that $n^2$ is not divisible by $3$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Proof by contradiction assumes the exact logical negation of the statement.",
+            "Negate $\\text{for all } n\\, (A \\Rightarrow B)$ to $\\text{there exists } n\\, (A \\text{ and not } B)$."
+          ],
+          "solution": "The negation of \"for all $n$, $A \\Rightarrow B$\" is \"there exists $n$ such that $A$ is true and $B$ is false\": there exists an integer $n$ with $3 \\mid n^2$ and $3 \\nmid n$ (C). [M1 A1]"
+        },
+        {
+          "id": "tmua-p2-proof-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Parity and algebraic deduction",
+          "prompt": "Suppose $a$ and $b$ are integers such that $a^2 + b^2 = 4k + 3$ for some integer $k$. Which conclusion is valid?",
+          "choices": [
+            "Both $a$ and $b$ must be odd",
+            "Exactly one of $a$ and $b$ must be odd",
+            "Both $a$ and $b$ must be even",
+            "No such integers $a$ and $b$ exist",
+            "$k$ must be odd"
+          ],
+          "answer": "D",
+          "hints": [
+            "Recall that any square leaves remainder $0$ or $1$ when divided by $4$.",
+            "What are the possible remainders of $a^2 + b^2$ modulo $4$?"
+          ],
+          "solution": "Each of $a^2$ and $b^2$ is $0$ or $1 \\pmod 4$, so $a^2 + b^2$ can only be $0, 1,$ or $2 \\pmod 4$. [M1]\nIt can never equal $4k + 3 \\equiv 3 \\pmod 4$, so no such integers exist (D). [A1]"
+        },
+        {
+          "id": "tmua-p2-proof-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Divisibility of consecutive integers",
+          "prompt": "For every integer $n$, which is the largest integer $d$ guaranteed to divide $n^3 - n$?",
+          "choices": [
+            "$2$",
+            "$3$",
+            "$6$",
+            "$12$",
+            "$24$"
+          ],
+          "answer": "C",
+          "hints": [
+            "Factorise $n^3 - n = (n - 1)n(n + 1)$, the product of three consecutive integers.",
+            "Test $n = 2$ to see the largest possible value of $d$."
+          ],
+          "solution": "$n^3 - n = (n - 1)n(n + 1)$ is the product of three consecutive integers, so at least one is even and one is a multiple of $3$, guaranteeing divisibility by $6$. [M1]\nAt $n = 2$, $2^3 - 2 = 6$, so no integer larger than $6$ always divides $n^3 - n$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p2-prf-001",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "To prove by contradiction that \"If $n^2$ is even, then $n$ is even\" (for an integer $n$), what should your opening assumption be?",
+          "choices": [
+            "Assume $n^2$ is odd and $n$ is even.",
+            "Assume that for all integers $n$, $n^2$ is odd.",
+            "Assume $n^2$ is odd and $n$ is odd.",
+            "Assume $n$ is even and $n^2$ is even.",
+            "Assume $n^2$ is even and $n$ is odd."
+          ],
+          "answer": "E",
+          "hints": [
+            "Proof by contradiction assumes the negation of the statement to be proved.",
+            "Recall $\\neg(P \\implies Q)$ is $(P \\text{ and } \\neg Q)$."
+          ],
+          "solution": "The negation of \"$n^2$ is even $\\implies n$ is even\" is \"$n^2$ is even and $n$ is odd\".\nWriting $n = 2k + 1$ then gives $n^2 = 4k^2 + 4k + 1$ (odd), a contradiction. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-prf-002",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Ordering proof steps",
+          "prompt": "A student wants to prove that if $n$ is an odd integer, then $n^2 - 1$ is divisible by $8$. Four proof steps are written out of order:\n(P) Factorise to obtain $4k(k + 1)$.\n(Q) Since $k$ and $k + 1$ are consecutive integers, one of them is even, so $4k(k + 1)$ is divisible by $8$.\n(R) Write $n = 2k + 1$ for some integer $k$.\n(S) Substitute into $n^2 - 1$ to get $(2k + 1)^2 - 1 = 4k^2 + 4k$.\nWhich sequence places all four steps in a valid deductive order?",
+          "choices": [
+            "R, then S, then P, then Q",
+            "S, then R, then P, then Q",
+            "R, then P, then S, then Q",
+            "P, then S, then R, then Q",
+            "R, then S, then Q, then P"
+          ],
+          "answer": "A",
+          "hints": [
+            "A direct proof begins by defining $n$ using the hypothesis that $n$ is odd.",
+            "Expand $(2k + 1)^2 - 1$ before factorising and using the parity of consecutive integers."
+          ],
+          "solution": "Start with the definition of an odd integer: (R) $n = 2k + 1$. Next substitute and expand: (S) $n^2 - 1 = 4k^2 + 4k$. Then factorise: (P) $4k(k + 1)$. Finally deduce divisibility by $8$: (Q) one of $k, k + 1$ is even, so $k(k + 1)$ is even and $4k(k + 1)$ is a multiple of $8$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-prf-003",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "Let $p$ be a prime number with $p > 3$. Which of the following MUST be divisible by $24$?",
+          "choices": [
+            "$p^2 + 1$",
+            "$p^2 + 5$",
+            "$p^2 - 4$",
+            "$p^2 - 1$",
+            "$p^2 + 11$"
+          ],
+          "answer": "D",
+          "hints": [
+            "Factorise $p^2 - 1 = (p - 1)(p + 1)$.",
+            "Since $p > 3$ is prime, $p$ is odd (so $p - 1, p + 1$ are consecutive even numbers) and $p$ is not divisible by $3$."
+          ],
+          "solution": "$p^2 - 1 = (p - 1)(p + 1)$. Since $p$ is odd, one of $p - 1, p + 1$ is divisible by $2$ and the other by $4$, so $8 \\mid (p^2 - 1)$.\nAmong the three consecutive integers $p - 1, p, p + 1$, one is divisible by $3$; since $p > 3$ is prime, $3 \\mid (p - 1)(p + 1)$.\nSince $\\gcd(8, 3) = 1$, $24 \\mid (p^2 - 1)$ (testing $p = 5$ eliminates all other options). Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-prf-004",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "Suppose $a$ and $b$ are rational numbers and $\\sqrt{2}$ is irrational. If $a + b\\sqrt{2} = 0$, which of the following MUST be true?",
+          "choices": [
+            "No such rational numbers $a, b$ exist",
+            "$a = 0$ or $b = 0$, possibly only one",
+            "$a = -b\\sqrt{2}$ with $b \\neq 0$ possible",
+            "$a$ and $b$ must be integers",
+            "$a = 0$ and $b = 0$"
+          ],
+          "answer": "E",
+          "hints": [
+            "Suppose for contradiction that $b \\neq 0$.",
+            "Then $\\sqrt{2} = -\\frac{a}{b}$, which is a ratio of two rationals!"
+          ],
+          "solution": "If $b \\neq 0$, then $\\sqrt{2} = -\\frac{a}{b}$ would be rational, contradicting the irrationality of $\\sqrt{2}$.\nHence $b = 0$, and substituting back gives $a = 0$. Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-prf-005",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "Which of the following statements about any two irrational numbers $x$ and $y$ is ALWAYS true?",
+          "choices": [
+            "The sum $x + y$ must be irrational.",
+            "The product $xy$ must be irrational.",
+            "The square $x^2$ must be irrational.",
+            "If $x + y$ is rational, $x - y$ is irrational.",
+            "Either $x + y$ or $xy$ must be irrational."
+          ],
+          "answer": "D",
+          "hints": [
+            "Test $x = \\sqrt{2}, y = -\\sqrt{2}$ on options A, B, C, and E!",
+            "For D, suppose $x + y = r$ and $x - y = s$ were both rational, then add them."
+          ],
+          "solution": "For $x = \\sqrt{2}, y = -\\sqrt{2}$, we have $x + y = 0$, $xy = -2$, $x^2 = 2$ — all rational, refuting A, B, C, and E.\nFor D: if $x + y$ and $x - y$ were both rational, then $x = \\frac{(x+y) + (x-y)}{2}$ would be rational, contradiction! Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-prf-006",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "A student wants to prove that $n^3 - n$ is divisible by $6$ for every integer $n$. Which of the following is a COMPLETE and valid proof?",
+          "choices": [
+            "Test $n = 0, 1, 2, 3$: the values $0, 0, 6, 24$ are all multiples of $6$, so the result holds for all integers $n$.",
+            "Factor as $(n - 1)n(n + 1)$: three consecutive integers include a multiple of $2$ and a multiple of $3$, so $6$ divides it.",
+            "Since $n^3$ and $n$ always have the same parity, $n^3 - n$ is even for every integer $n$, so it must be divisible by $6$.",
+            "When $n$ is a multiple of $6$, both $n^3$ and $n$ are multiples of $6$, so their difference $n^3 - n$ is divisible by $6$.",
+            "Write $n = 6k$ for an integer $k$; substituting gives $216k^3 - 6k = 6(36k^3 - k)$, which is always divisible by $6$."
+          ],
+          "answer": "B",
+          "hints": [
+            "A proof for all integers cannot rely on checking a few examples or only $n = 6k$.",
+            "Use the factorisation $(n - 1)n(n + 1)$ and the fact that $\\gcd(2, 3) = 1$."
+          ],
+          "solution": "Factoring $n^3 - n = (n - 1)n(n + 1)$ gives three consecutive integers, which always include at least one multiple of $2$ and one multiple of $3$. Since $\\gcd(2, 3) = 1$, their product is always a multiple of $6$. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-prf-007",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Deduction, exhaustion and contradiction",
+          "prompt": "How many pairs of integers $(x, y)$ satisfy $x^2 - y^2 = 2026$?",
+          "choices": [
+            "$4$",
+            "$2$",
+            "$0$",
+            "$8$",
+            "Infinitely many"
+          ],
+          "answer": "C",
+          "hints": [
+            "Look at $x^2 - y^2 = (x - y)(x + y)$ modulo $4$ (or note that $x - y$ and $x + y$ have the same parity).",
+            "If both factors are even, their product is a multiple of $4$; if both are odd, their product is odd!"
+          ],
+          "solution": "Note that $(x + y) - (x - y) = 2y$ is even, so $x + y$ and $x - y$ have the same parity.\nIf both are odd, their product is odd; if both are even, their product is divisible by $4$.\nSince $2026 \\equiv 2 \\pmod 4$, no integer solutions exist! Hence the correct answer is C."
+        }
+      ]
+    },
+    {
+      "topic": "Spotting errors in proofs",
+      "category": "Paper 2: Reasoning",
+      "questions": [
+        {
+          "id": "tmua-p2-flaw-01",
+          "marks": 1,
+          "calculator": false,
+          "level": "easy",
+          "subtopic": "Hidden division by zero",
+          "prompt": "A student writes the following \"proof\" that $2 = 1$:\nLine 1: Let $a = b$ (with $a \\ne 0$).\nLine 2: Then $a^2 = ab$.\nLine 3: So $a^2 - b^2 = ab - b^2$.\nLine 4: Factorising gives $(a - b)(a + b) = b(a - b)$.\nLine 5: Dividing by $(a - b)$ gives $a + b = b$, so $2b = b$ and $2 = 1$.\nOn which line does the first error occur?",
+          "choices": [
+            "Line 2",
+            "Line 3",
+            "Line 4",
+            "Line 5",
+            "There is no error"
+          ],
+          "answer": "D",
+          "hints": [
+            "Check each algebraic step carefully using the assumption $a = b$.",
+            "What is the value of $a - b$?"
+          ],
+          "solution": "Lines 1 to 4 are all valid identities when $a = b$. [M1]\nSince $a = b$, $a - b = 0$, so dividing both sides by $(a - b)$ on Line 5 is division by zero (D). [A1]"
+        },
+        {
+          "id": "tmua-p2-flaw-02",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Squaring both sides",
+          "prompt": "A student solves $\\sqrt{x + 6} = x$ as follows:\nLine 1: Square both sides: $x + 6 = x^2$.\nLine 2: Rearrange: $x^2 - x - 6 = 0$.\nLine 3: Factorise: $(x - 3)(x + 2) = 0$.\nLine 4: Therefore $x = 3$ or $x = -2$.\nWhat is wrong with this argument?",
+          "choices": [
+            "Line 1 is algebraically false when squaring both sides.",
+            "Line 3 factorises the quadratic expression incorrectly.",
+            "Line 1 is one-way, introducing the extraneous root $x = -2$.",
+            "Both $x = 3$ and $x = -2$ satisfy the original equation.",
+            "You cannot square an equation containing a square root."
+          ],
+          "answer": "C",
+          "hints": [
+            "Substitute both $x = 3$ and $x = -2$ back into the original equation $\\sqrt{x + 6} = x$.",
+            "Remember $\\sqrt{u} \\ge 0$ denotes the principal (non-negative) square root."
+          ],
+          "solution": "If $\\sqrt{x+6} = x$, then $x+6 = x^2$, but the converse can fail when $x < 0$. [M1]\nAt $x = -2$, $\\sqrt{-2+6} = \\sqrt{4} = 2 \\ne -2$, so $x = -2$ is extraneous (C). [A1]"
+        },
+        {
+          "id": "tmua-p2-flaw-03",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Assuming what is to be proved",
+          "prompt": "A student wants to prove that $a + \\dfrac{1}{a} \\ge 2$ for all $a > 0$, and writes:\nLine 1: $a + \\frac{1}{a} \\ge 2$\nLine 2: $a^2 + 1 \\ge 2a$\nLine 3: $a^2 - 2a + 1 \\ge 0$\nLine 4: $(a - 1)^2 \\ge 0$, which is true, so the result is proved.\nWhy is this proof flawed as written?",
+          "choices": [
+            "Line 2 is invalid because $a$ could be negative and reverse the inequality.",
+            "Line 4 fails when $a = 1$ because $(1 - 1)^2$ equals zero rather than positive.",
+            "It assumes the conclusion to deduce a true statement without reversing steps.",
+            "Line 4 expands $(a - 1)^2$ incorrectly instead of matching $a^2 - 2a + 1$.",
+            "The original inequality $a + \\frac{1}{a} \\ge 2$ is false for $0 < a < 1$."
+          ],
+          "answer": "C",
+          "hints": [
+            "Does $P \\Rightarrow \\text{True}$ prove that $P$ is true?",
+            "To make a backwards derivation valid, every step must be explicitly reversible ($\\iff$), or written in reverse starting from $(a - 1)^2 \\ge 0$."
+          ],
+          "solution": "Starting from $P$ and deducing a true statement $Q$ does not prove $P$ (for example, $1 = -1 \\Rightarrow 1^2 = (-1)^2$ is true!). [M1]\nUnless each step is justified as an equivalence ($\\iff$), the proof is invalid (C). [A1]"
+        },
+        {
+          "id": "tmua-p2-flaw-04",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Multiplying an inequality by an unknown",
+          "prompt": "A student solves $\\dfrac{6}{x} < 2$ (for $x \\ne 0$) as follows:\nLine 1: Multiply both sides by $x$ to get $6 < 2x$.\nLine 2: Divide both sides by $2$ to get $x > 3$.\nWhat is the flaw in this solution?",
+          "choices": [
+            "Line 2 divides incorrectly and should give $x < 3$.",
+            "Line 1 assumes $x > 0$, missing negative roots $x < 0$.",
+            "You must multiply by $x^2$ to obtain $0 < x < 3$.",
+            "The original inequality has no negative solutions.",
+            "Line 1 reverses the sign to give $6 > 2x$ for all $x$."
+          ],
+          "answer": "B",
+          "hints": [
+            "Test $x = -1$ in $\\frac{6}{x} < 2$: is $-6 < 2$?",
+            "Multiplying an inequality by a negative number reverses the inequality sign."
+          ],
+          "solution": "When $x < 0$, $\\frac{6}{x} < 0 < 2$ is ALWAYS true, so every $x < 0$ is a solution! [M1]\nMultiplying by $x$ on Line 1 silently assumed $x > 0$, losing all $x < 0$ (B). [A1]"
+        },
+        {
+          "id": "tmua-p2-flaw-05",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Invalid square-root step",
+          "prompt": "Consider the \"proof\":\nLine 1: $(-3)^2 = 3^2$.\nLine 2: Taking the square root of both sides gives $\\sqrt{(-3)^2} = \\sqrt{3^2}$.\nLine 3: Since $\\sqrt{a^2} = a$, this gives $-3 = 3$.\nWhere is the first error?",
+          "choices": [
+            "Line 1",
+            "Line 2",
+            "Line 3",
+            "Lines 2 and 3 are both false",
+            "There is no error"
+          ],
+          "answer": "C",
+          "hints": [
+            "Is $\\sqrt{(-3)^2} = \\sqrt{3^2}$ actually true? Evaluate both sides as numbers!",
+            "What is $\\sqrt{a^2}$ for a real number $a$?"
+          ],
+          "solution": "Line 1 ($9 = 9$) and Line 2 ($\\sqrt{9} = \\sqrt{9}$, i.e. $3 = 3$) are both true! [M1]\nThe first error is Line 3: $\\sqrt{a^2} = |a|$, NOT $a$, so $\\sqrt{(-3)^2} = |-3| = 3$ (C). [A1]"
+        },
+        {
+          "id": "tmua-p2-prf-008",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Ordering proof steps",
+          "prompt": "The four steps below form a proof by contradiction that there is no largest prime number, but they are shuffled:\n(1) Then $N$ leaves remainder $1$ when divided by every prime $p_i$, so none of $p_1, \\dots, p_k$ divides $N$.\n(2) Suppose for contradiction that there are only finitely many primes, $p_1, p_2, \\dots, p_k$.\n(3) Hence $N$ is either prime itself or divisible by a prime not in our list, contradicting that the list was complete.\n(4) Consider the integer $N = p_1 p_2 \\cdots p_k + 1$, which satisfies $N > 1$.\nWhat is the correct order of the steps?",
+          "choices": [
+            "(2), (4), (1), (3)",
+            "(4), (2), (1), (3)",
+            "(2), (1), (4), (3)",
+            "(2), (4), (3), (1)",
+            "(1), (4), (2), (3)"
+          ],
+          "answer": "A",
+          "hints": [
+            "A proof by contradiction begins by stating the assumption to be contradicted.",
+            "Before you can deduce properties of $N$, you must define $N$."
+          ],
+          "solution": "First assume finitely many primes exist (2). Next define $N = p_1 p_2 \\cdots p_k + 1$ (4). Then deduce that none of the listed primes divides $N$ (1). Finally conclude that $N$ has a prime factor outside the list, giving a contradiction (3).\nThe correct order is (2), (4), (1), (3). Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-prf-009",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Spotting errors in proofs",
+          "prompt": "A student solves $\\log_2(x^2) = 4$ as follows:\nLine I: Apply the power law: $2\\log_2(x) = 4$.\nLine II: Divide by $2$: $\\log_2(x) = 2$.\nLine III: Rewrite in exponential form: $x = 2^2 = 4$.\nLine IV: Conclude that $x = 4$ is the ONLY real solution.\nWhere is the FIRST error in the student's argument?",
+          "choices": [
+            "Line I, since $\\log_2(x^2) = 2\\log_2(x)$ needs $x > 0$ (losing $-4$).",
+            "Line II, because dividing a logarithm by $2$ halves the base.",
+            "Line III, because $\\log_2(x) = 2$ means $x = 2^4 = 16$ instead.",
+            "Line IV, because $x = 4$ does not satisfy the original equation.",
+            "There is no error; $x = 4$ is the only real solution to it."
+          ],
+          "answer": "A",
+          "hints": [
+            "Test $x = -4$ in the original equation $\\log_2(x^2) = 4$.",
+            "Is $\\log_2(x)$ defined when $x < 0$?"
+          ],
+          "solution": "For $x = -4$, $x^2 = 16$ and $\\log_2(16) = 4$, so $x = -4$ is also a valid real solution.\nThe power law $\\log_2(x^2) = 2\\log_2(x)$ in Line I assumes $x > 0$ (in general $\\log_2(x^2) = 2\\log_2|x|$), so Line I silently discards negative solutions. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-prf-010",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Spotting the first error in a proof",
+          "prompt": "A student tries to prove that $\\log_{10}(0.1) > \\log_{10}(0.01)$ implies $1 > 2$:\nLine I: Since $0.1 > 0.01$, we have $\\log_{10}(0.1) > \\log_{10}(0.01)$.\nLine II: Note $0.01 = (0.1)^2$, so $\\log_{10}(0.1) > 2\\log_{10}(0.1)$.\nLine III: Divide both sides by $\\log_{10}(0.1)$ to get $1 > 2$.\nLine IV: Therefore $1 > 2$.\nOn which line does the FIRST error occur?",
+          "choices": [
+            "Line III",
+            "Line II",
+            "Line I",
+            "Line IV",
+            "There is no error."
+          ],
+          "answer": "A",
+          "hints": [
+            "Is $\\log_{10}(0.1)$ positive or negative?",
+            "What happens to an inequality when you divide by a negative number?"
+          ],
+          "solution": "Lines I and II are true ($\\log_{10}(0.1) = -1 > -2 = 2\\log_{10}(0.1)$).\nOn Line III, dividing by $\\log_{10}(0.1) = -1 < 0$ MUST reverse the inequality sign to $1 < 2$. Hence the correct answer is A."
+        },
+        {
+          "id": "tmua-p2-prf-011",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Spotting the first error in a proof",
+          "prompt": "A student tries to prove that for all real $x$, $\\sqrt{x^2} = x$:\nLine I: Let $x$ be any real number.\nLine II: Clearly $x^2 = (x)^2$.\nLine III: Taking the square root of both sides gives $\\sqrt{x^2} = x$.\nLine IV: Hence $\\sqrt{x^2} = x$ for all real $x$.\nOn which line does the FIRST error occur?",
+          "choices": [
+            "Line I",
+            "Line II",
+            "The proof is valid.",
+            "Line IV",
+            "Line III"
+          ],
+          "answer": "E",
+          "hints": [
+            "Test $x = -3$ in Line III.",
+            "For real $x$, $\\sqrt{x^2} = |x|$, not $x$."
+          ],
+          "solution": "On Line III, taking the principal (non-negative) square root of $x^2$ yields $|x|$, not $x$ (when $x < 0$, $\\sqrt{x^2} = -x \\neq x$). Hence the correct answer is E."
+        },
+        {
+          "id": "tmua-p2-prf-012",
+          "marks": 1,
+          "calculator": false,
+          "level": "medium",
+          "subtopic": "Spotting the first error in a proof",
+          "prompt": "A student attempts to find all solutions of $\\sin x \\cos x = \\sin x$ for $0 \\le x < 2\\pi$:\nLine I: Start with $\\sin x \\cos x = \\sin x$.\nLine II: Divide both sides by $\\sin x$ to obtain $\\cos x = 1$.\nLine III: In $[0, 2\\pi)$, $\\cos x = 1$ has the unique solution $x = 0$.\nLine IV: Therefore the only solution is $x = 0$.\nWhere does the FIRST error occur?",
+          "choices": [
+            "Line I",
+            "Line II",
+            "Line III",
+            "Line IV",
+            "There is no error."
+          ],
+          "answer": "B",
+          "hints": [
+            "What happens if $\\sin x = 0$?",
+            "Check $x = \\pi$: does it satisfy the original equation?"
+          ],
+          "solution": "On Line II, dividing by $\\sin x$ assumes $\\sin x \\neq 0$ and loses the solutions of $\\sin x = 0$ (namely $x = 0$ and $x = \\pi$). Factorising as $\\sin x(\\cos x - 1) = 0$ is required. Hence the correct answer is B."
+        },
+        {
+          "id": "tmua-p2-prf-013",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Spotting errors in proofs",
+          "prompt": "A student claims that the curve $y = x^3$ has a local minimum or local maximum at $x = 0$, writing:\nLine I: Differentiate: $\\dfrac{dy}{dx} = 3x^2$.\nLine II: Set $\\dfrac{dy}{dx} = 0$ to get $3x^2 = 0$, so $x = 0$.\nLine III: Therefore $x = 0$ is a stationary point of $y = x^3$.\nLine IV: Since every stationary point is either a local maximum or a local minimum, $y = x^3$ has a local extremum at $x = 0$.\nWhich line contains the FIRST error?",
+          "choices": [
+            "Line I",
+            "Line II",
+            "Line III",
+            "Line IV",
+            "None of the lines contain an error."
+          ],
+          "answer": "D",
+          "hints": [
+            "Check whether the derivative and stationary point calculation in Lines I–III are accurate.",
+            "Can a stationary point have $\\dfrac{dy}{dx} \\ge 0$ on both sides?"
+          ],
+          "solution": "Lines I, II, and III are completely correct: $x = 0$ is indeed a stationary point of $y = x^3$.\nLine IV is false because a stationary point can be a stationary point of inflection (here $\\dfrac{dy}{dx} = 3x^2 > 0$ on both sides of $x = 0$, so $y = x^3$ is strictly increasing and has no local extremum). Hence the correct answer is D."
+        },
+        {
+          "id": "tmua-p2-prf-014",
+          "marks": 1,
+          "calculator": false,
+          "level": "hard",
+          "subtopic": "Spotting the first error in a proof",
+          "prompt": "A student tries to prove that $\\displaystyle \\int_{-1}^{1} \\frac{1}{x^2}\\,dx = -2$:\nLine I: Write $\\dfrac{1}{x^2} = x^{-2}$.\nLine II: An antiderivative of $x^{-2}$ is $-x^{-1} = -\\dfrac{1}{x}$.\nLine III: By the Fundamental Theorem of Calculus, $\\displaystyle \\int_{-1}^{1} x^{-2}\\,dx = \\left[-\\frac{1}{x}\\right]_{-1}^{1}$.\nLine IV: Evaluate: $-\\dfrac{1}{1} - \\left(-\\dfrac{1}{-1}\\right) = -1 - 1 = -2$.\nOn which line does the FIRST error occur?",
+          "choices": [
+            "Line III",
+            "Line II",
+            "Line I",
+            "Line IV",
+            "There is no error."
+          ],
+          "answer": "A",
+          "hints": [
+            "The integrand $\\frac{1}{x^2}$ is always positive, so its integral cannot be $-2$!",
+            "What condition is required to apply the Fundamental Theorem of Calculus on $[-1, 1]$?"
+          ],
+          "solution": "Lines I and II are valid for $x \\neq 0$, and Line IV's arithmetic is correct.\nOn Line III, the Fundamental Theorem of Calculus cannot be applied across $[-1, 1]$ because $x^{-2}$ is undefined (has a vertical asymptote) at $x = 0 \\in [-1, 1]$. Hence the correct answer is A."
+        }
+      ]
+    }
+  ]
+}

@@ -75,8 +75,11 @@ Each step is `["What the voice says.", "line of maths", extra]`. The maths goes 
 
 - `pick("Question?", "right answer", "wrong 1", "why it's wrong", "wrong 2", "why it's wrong")`. The wrong answers should be mistakes people really make.
 - `type("Question?", 42, "a hint", { unit:"cm", label:"£", slips:[[24, "what they did wrong"]], within:.005 })`. The answer is always a number. `within` allows for rounding. `slips` spot common wrong answers.
+- `type("What are x and y?", { "x =":5, "y =":4 }, "a hint", { slips:[[[4, 5], "what they did wrong"]] })` gives each unknown its own box. Use it whenever a question has more than one answer, such as simultaneous equations. A slip lists one number for each box, in order.
 - `s=>{ ...drawing... }`
 - `{ draw:s=>{...}, ask:pick(...), say:"What the voice says instead", at:.5 }`
+
+**Spoken answers** work on every `pick` and `type` question without any extra writing (`voice.js`). After adding lessons, run `node tools/voice-test.mjs` from the lessons folder: it checks that reading each option out picks that option.
 
 **The voice** reads `sub` through `tools/spoken.js`, which knows x², £5, 3/4, %, cm, = and so on. Add `say` when that would sound wrong, such as for times, ratios (say "3 to 2"), coordinates (say "three, two"), a negative number or an unusual unit. In `say`, spell the letter A as "Eh".
 

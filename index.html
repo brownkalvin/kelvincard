@@ -217,6 +217,45 @@ button:active:not(:disabled){transform:scale(.975);}
 .ink-blue{color:#1660bd;} .ink-black{color:#1d1d1f;} .ink-red{color:#d92d20;} .ink-green{color:#178a3c;} .ink-purple{color:#8a3ffc;} .ink-orange{color:#d9730d;}
 :root[data-theme="dark"] :not(.paper-doc *).ink-blue{color:#76bbff;} :root[data-theme="dark"] :not(.paper-doc *).ink-black{color:#f5f5f7;} :root[data-theme="dark"] :not(.paper-doc *).ink-red{color:#ff7b72;} :root[data-theme="dark"] :not(.paper-doc *).ink-green{color:#56d374;} :root[data-theme="dark"] :not(.paper-doc *).ink-purple{color:#c79bff;} :root[data-theme="dark"] :not(.paper-doc *).ink-orange{color:#ffb057;}
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) :not(.paper-doc *).ink-blue{color:#76bbff;} :root:not([data-theme="light"]) :not(.paper-doc *).ink-black{color:#f5f5f7;} :root:not([data-theme="light"]) :not(.paper-doc *).ink-red{color:#ff7b72;} :root:not([data-theme="light"]) :not(.paper-doc *).ink-green{color:#56d374;} :root:not([data-theme="light"]) :not(.paper-doc *).ink-purple{color:#c79bff;} :root:not([data-theme="light"]) :not(.paper-doc *).ink-orange{color:#ffb057;} }
+/* Spoken working and the maths keyboard (working.js) */
+.working{margin:12px 0 0;}
+.working:empty{display:none;}
+.wk-head{font-weight:600;font-size:.86rem;color:var(--sub);margin-bottom:4px;}
+.wk-lines{list-style:none;margin:0;padding:0;}
+.wk-line{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line);min-height:46px;}
+.wk-n{flex:none;width:22px;font-size:.78rem;color:var(--sub);}
+.wk-tex{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:7px 0;}
+.wk-line button,.wk-foot button,.wk-ask button{min-height:36px;padding:5px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font:600 .82rem var(--font);cursor:pointer;}
+.wk-line button{flex:none;width:36px;padding:0;}
+.wk-foot,.wk-ask .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.wk-foot button:disabled{opacity:.45;cursor:default;}
+.wk-note{margin:8px 0 0;font-size:.86rem;color:var(--sub);min-height:1.4em;}
+.wk-ask{margin-top:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:.88rem;}
+.wk-ask p{margin:0 0 8px;}
+.wk-ask .yes{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.wk-edit{flex:1;min-width:0;font-size:1.15rem;padding:6px 8px;border:1px solid var(--accent);border-radius:9px;background:var(--panel);color:var(--ink);--caret-color:var(--accent);--selection-background-color:color-mix(in srgb,var(--accent) 25%,transparent);--selection-color:var(--ink);--contains-highlight-background-color:transparent;--placeholder-color:var(--accent);}
+math-field.wk-edit::part(menu-toggle),math-field.wk-edit::part(virtual-keyboard-toggle){display:none;}
+.ink-bar [data-wk][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.ink-bar [data-wk="speak"].live::after{content:"";display:inline-block;width:8px;height:8px;margin-left:7px;border-radius:50%;background:currentColor;animation:wk-pulse 1.2s ease-in-out infinite;}
+@keyframes wk-pulse{50%{opacity:.25;}}
+.mkb{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--panel-2);border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(0,0,0,.14);touch-action:manipulation;user-select:none;-webkit-user-select:none;}
+.mkb[hidden]{display:none;}
+.mkb-in{max-width:720px;margin:0 auto;}
+.mkb-tabs{display:flex;gap:4px;margin-bottom:5px;}
+.mkb-tabs button{flex:1;min-width:0;min-height:36px;border:none;border-radius:8px;background:transparent;color:var(--ink);font:600 .8rem var(--font);cursor:pointer;}
+.mkb-tabs [aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);}
+.mkb-keys{display:grid;gap:4px;}
+.mkb-keys button{min-width:0;height:44px;padding:0 2px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:500 1rem system-ui,"Segoe UI",sans-serif !important;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;white-space:nowrap;}
+.mkb-keys button.sm{font-size:.8rem !important;}
+.mkb-keys button.act{background:var(--fill);}
+.mkb-keys button:active{background:var(--accent);color:var(--accent-ink);}
+.mkb-keys button:disabled{opacity:.3;cursor:default;}
+.mkb .mf{display:inline-flex;vertical-align:middle;flex-direction:column;line-height:1;font-size:.72rem;text-align:center;}
+.mkb .mf b{font-weight:500;border-bottom:1.5px solid currentColor;padding:0 3px 2px;} .mkb .mf i{font-style:normal;padding:2px 3px 0;}
+.mkb sup,.mkb sub{font-size:.66em;line-height:0;}
+body.maths-keys{padding-bottom:var(--mk-h,270px);}
+body.maths-keys .prac-bar{bottom:var(--mk-h,270px);} @media (max-width:700px),(max-height:700px){ body.maths-keys .prac-bar{position:static;} }
+@media print{ .working,.mkb{display:none !important;} }
 .hintbox{
   margin-top:14px;padding:12px 16px;
   background:color-mix(in srgb,var(--accent) 8%,var(--panel));
@@ -993,7 +1032,7 @@ a.btn-primary,a.btn-ghost{display:inline-flex;align-items:center;justify-content
 :root .home-board :is(.quest,.heat,.streak,.soon){margin:0;border:0 !important;border-radius:0;box-shadow:none !important;background:none;} .home-board .quest{display:flex;flex-direction:column;} .home-board .road-map{flex:1;display:grid;align-content:center;} .home-board .road-map ol{width:100%;}
 .home-side{display:flex;flex-direction:column;border-top:3px solid var(--ink);} :root .home-board .home-side .heat{border-top:3px solid var(--ink) !important;} :root .home-board>.soon{border-top:3px solid var(--ink) !important;padding:13px 18px;}
 @media (min-width:760px){ .home-board{grid-template-columns:minmax(0,1fr) 326px;} .home-side{border-top:0;border-left:3px solid var(--ink);} .home-board .soon{grid-column:1/-1;} }
-.streak{flex:1;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;align-items:center;gap:12px 14px;padding:16px;} .flame{display:block;width:52px;height:64px;} .streak h2{margin:0;font-size:1.15rem;} .streak h2 b{font-size:2.1rem;line-height:1;margin-right:3px;} .streak p{margin:3px 0 0;color:var(--sub);font-size:.88rem;line-height:1.3;}
+.streak{flex:1;display:grid;grid-template-columns:auto minmax(0,1fr);align-content:center;align-items:center;gap:12px 14px;padding:16px;} .flame{display:block;width:52px;height:64px;} .flame g+g{opacity:0;} @media (prefers-reduced-motion:no-preference){ .flame.lit g{animation:flame .64s step-end infinite;} .flame.lit g:nth-child(2){animation-delay:-.48s;} .flame.lit g:nth-child(3){animation-delay:-.32s;} .flame.lit g:nth-child(4){animation-delay:-.16s;} } @keyframes flame{0%{opacity:1;}25%,100%{opacity:0;}} .streak h2{margin:0;font-size:1.15rem;} .streak h2 b{font-size:2.1rem;line-height:1;margin-right:3px;} .streak p{margin:3px 0 0;color:var(--sub);font-size:.88rem;line-height:1.3;}
 .streak-week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:5px;list-style:none;margin:0;padding:0;text-align:center;} .streak-week i{display:grid;place-items:center;height:30px;border:2px solid var(--line);background:var(--fill-2);font-style:normal;font-weight:800;color:#5a2500;} .streak-week .on i{background:#ffb02e;border-color:#c96a00;} .streak-week .filled i{background:#8fdcf0;border-color:#2f7f9c;color:#0b3543;} .streak-week .today i{outline:2px solid var(--ink);outline-offset:1px;} .streak-week span{display:block;margin-top:5px;font-size:.74rem;color:var(--sub);}
 .streak .btn-ghost{grid-column:1/-1;width:100%;margin:0;}
 .streak-shop{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px 18px;} .streak-shop p{margin:4px 0 0;} .streak-shop .shop-btn{grid-column:1/-1;}
@@ -1297,7 +1336,7 @@ function localHasData(){
   const b = localBlob();
   return b.attempts.length>0 || b.custom.length>0 || b.decks.length>0 || Object.keys(b.roadmaps).length>0 || Object.keys(b.learn).length>0 || !!b.plan.courses || b.reports.length>0 || Object.keys(b.qstate).length>0 || Object.keys(b.progress).length>0;
 }
-function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY, LEARN_COURSE_KEY, PLAN_KEY, TODAY_KEY].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
+function clearLocalData(){ [PROGRESS_KEY, CUSTOM_KEY, QSTATE_KEY, REPORTS_KEY, ATTEMPTS_KEY, DECKS_KEY, ROADMAP_KEY, PREFS_KEY, SHOP_KEY, META_KEY, REPORT_QUEUE_KEY, USERNAME_KEY, WALLET_KEY, AWARD_QUEUE_KEY, INBOX_SEEN_KEY, LEARN_COURSE_KEY, PLAN_KEY, TODAY_KEY, "workings_v1"].forEach(k=>{ try{ localStorage.removeItem(k); }catch(e){} }); }
 function maxMap(a, b){ const o = {...(a||{})}; for(const k in (b||{})) o[k] = Math.max(o[k]||0, b[k]||0); return o; }
 function deriveProgress(attempts){
   const by = {};
@@ -2384,9 +2423,11 @@ function attachAdminHandlers(){
 
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
 <script src="question-ink.js?v=3"></script>
+<script src="maths-speech.js?v=1"></script>
+<script src="working.js?v=1"></script>
 <script src="roads.js?v=1"></script>
 <script src="extreme.js?v=2"></script>
-<script src="path.js?v=6"></script>
+<script src="path.js?v=7"></script>
 <script src="nav.js?v=1"></script>
 <script>
 
@@ -2449,13 +2490,15 @@ const SUBJECTS = [
   { id:"alevel-physics-ocr-b", name:"A-Level Physics (OCR B Advancing Physics)", group:"A-Level Physics", grades:"alevel", idPrefix:"phys-ocrb-" },
   { id:"alevel-computer-science-aqa", name:"A-Level Computer Science (AQA)", group:"A-Level Computer Science", grades:"alevel", idPrefix:"cs-aqa-" },
   { id:"alevel-computer-science-ocr", name:"A-Level Computer Science (OCR)", group:"A-Level Computer Science", grades:"alevel", idPrefix:"cs-ocr-" },
+  { id:"admissions-tmua", name:"TMUA (Papers 1 & 2)", group:"Admissions TMUA", grades:"admissions", idPrefix:"tmua-" },
+  { id:"admissions-esat", name:"ESAT (Maths & Sciences)", group:"Admissions ESAT", grades:"admissions", idPrefix:"esat-" },
   { id:"comp-maths-smc", name:"Senior Maths Challenge", group:"Competitions Maths", grades:"comp-smc", idPrefix:"smc-" },
   { id:"comp-maths-kangaroo", name:"Senior Kangaroo", group:"Competitions Maths", grades:"comp-kangaroo", idPrefix:"kang-" },
   { id:"comp-maths-bmo", name:"British Maths Olympiad Round 1", group:"Competitions Maths", grades:"comp-bmo", idPrefix:"bmo-" }
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "50";
+const QUESTIONS_VERSION = "58";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -2989,7 +3032,7 @@ function renderLearnQuiz(){
     </div>
     <div class="qmeta">${esc(lq.title)} <span class="pill">${esc(q.topic)}</span> <span class="pill">${plural(Math.max(1, parseInt(q.marks)||1), "mark")}</span>${calcPill(q)}</div>
     <div class="prac-grid">
-      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display", true)}</div>
       <div class="card prac-side">
         ${answerBox || (!state.solutionShown ? `<div class="sub" style="margin:0;">${esc(lq.subtitle)} Work it out, then show the solution to mark yourself.</div>` : "")}
         ${solHtml}
@@ -3085,7 +3128,7 @@ function renderHome(){
   };
   // Phones show one level at a time, so the page stays short.
   state.homeLevel ??= lastSid && isCompetition(lastSid) ? "Competitions" : lastSid && subjectInfo(lastSid).group.startsWith("Admissions") ? "Admissions" : lastSid && subjectInfo(lastSid).group.startsWith("A-Level") ? "A-Level" : "GCSE";
-  const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"],["Competitions","Contests"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level","Competitions"].map(level=>{
+  const groups = segHtml("Level", "data-home-level", [["GCSE","GCSE"],["A-Level","A-Level"],["Admissions","Admissions"],["Competitions","Contests"]], state.homeLevel).replace('class="seg"', 'class="seg level-seg"') + ["GCSE","A-Level","Admissions","Competitions"].map(level=>{
     const books = [...new Set(SUBJECTS.filter(s=>s.group.startsWith(level)).map(s=>s.group))];
     return `<section class="shelf shelf-home${level==="GCSE" ? " shelf-gcse" : level==="Admissions" ? " shelf-admissions" : ""}${level===state.homeLevel ? "" : " off"}"><h2 class="shelf-name">${level}</h2>${level==="GCSE" ? coursesLinkHtml() : ""}<div class="books">${books.map(g=>{
       const look = groupLook(g), subs = SUBJECTS.filter(s=>s.group===g);
@@ -5877,9 +5920,9 @@ function snip(s,n){ const t=String(s||"").replace(/\$+/g,"").replace(/\s+/g," ")
 function diagramHtml(q, tableMode){
   return tableHtml(q, tableMode||"display") + figureHtml(q);
 }
-function inkToolbarHtml(){
+function inkToolbarHtml(extra = ""){
   return `<div class="ink-bar no-print" role="toolbar" aria-label="Drawing tools">
-    <button type="button" data-ink-toggle aria-pressed="false">✏️ Draw</button>
+    <button type="button" data-ink-toggle aria-pressed="false">✏️ Draw</button>${extra}
     <span class="ink-set" data-ink-active hidden>
       <button type="button" data-ink-tool="pen" aria-pressed="true">Pen</button>
       <button type="button" data-ink-tool="eraser" aria-pressed="false">Eraser</button>
@@ -5897,18 +5940,21 @@ function inkToolbarHtml(){
 function inkAreaHtml(name, html, className = "", collapsible = false){
   return `<div class="ink-surface ${className}" ${collapsible ? "data-ink-working hidden" : ""}>${html}<svg class="ink-layer" data-ink-layer="${name}" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"></svg></div>`;
 }
-function inkQuestionHtml(q, tableMode){
+function inkQuestionHtml(q, tableMode, extra = ""){
   const table = tableHtml(q, tableMode==="mcq" ? "display" : tableMode), figure = figureHtml(q);
   const choices = (tableMode==="display" || tableMode==="answers") ? choicesDisplayHtml(q, tableMode==="answers") : "";
   return inkAreaHtml("prompt", `<div class="qprompt">${fmtPrompt(q.prompt)}</div>${choices}`)
     + (table ? inkAreaHtml("table", table) : "")
     + (figure ? inkAreaHtml("figure", figure) : "")
-    + inkToolbarHtml();
+    + inkToolbarHtml(extra);
 }
-function practiceInkHtml(q, tableMode){
+const hasWorking = typeof working!=="undefined";
+function practiceInkHtml(q, tableMode, withWorking = false){
+  withWorking = withWorking && hasWorking;
   return `<div data-ink-group="${esc("question:"+q.id)}">
-    ${inkQuestionHtml(q, tableMode)}
+    ${inkQuestionHtml(q, tableMode, withWorking ? working.buttons() : "")}
     ${inkAreaHtml("working", "", "ink-working", true)}
+    ${withWorking ? `<div class="working no-print" data-working="${esc(q.id)}"></div>` : ""}
   </div>`;
 }
 function figureHtml(q){
@@ -6285,6 +6331,7 @@ function render(){
   clearTypesetMath(app);
   app.innerHTML = html;
   questionInk.restore(app);
+  if(hasWorking) working.restore(app);
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
   document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnStop","videos","courses","learnTopic","learnQuiz","roadLevel"].includes(state.screen));
   document.body.classList.toggle("practising", state.screen==="practice" || state.screen==="learnQuiz");
@@ -6749,7 +6796,7 @@ function renderPractice(){
     <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
     <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
     <div class="prac-grid">
-      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display")}</div>
+      <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display", true)}</div>
       <div class="card prac-side">
         ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
         ${hintsHtml}

@@ -224,9 +224,9 @@ add({ id:"gf-simultaneous", title:"Simultaneous equations", topics:["Simultaneou
     ["Both sides have to be doubled to stay equal.", "!4x + 10y = 38"],
     ["Before you move on, put your x and y back into both equations. It helps you catch slips.", "~\"check it in both equations\""]),
   scene("Now you try",
-    ["Your turn. Solve these two equations.", "#3x + y = 19 | x + y = 9", type("What is x?", 5, "Both have + y, so subtract. You get 2x = 10.", { label:"x =", slips:[[4, "That's y. The question asks for x."], [10, "That's 2x. Now halve it."], [7, "Subtract the equations, because both have + y."]] })],
+    ["Your turn. Solve these two equations.", "#3x + y = 19 | x + y = 9", type("What are x and y?", { "x =":5, "y =":4 }, "Both have + y, so subtract to get 2x = 10. Then put x into x + y = 9.", { slips:[[[4, 5], "You've got them the wrong way round. Check them in 3x + y = 19."]] })],
     ["Subtract to get 2x = 10, so x is 5. Then y must be 4.", "!x = 5,  y = 4"],
-    ["Last one. 2 adults and 3 children pay £36. 1 adult and 1 child pay £15.", "#2a + 3c = 36 | a + c = 15", { say:"Last one. Two adults and three children pay thirty six pounds. One adult and one child pay fifteen pounds.", ask:type("How much is a child's ticket?", 6, "Double the second equation. Then compare it with the first.", { label:"£", slips:[[9, "That's the adult ticket. Read what the question asks for."], [21, "Double all of the second equation before you subtract."]] }) }],
+    ["Last one. 2 adults and 3 children pay £36. 1 adult and 1 child pay £15.", "#2a + 3c = 36 | a + c = 15", { say:"Last one. Two adults and three children pay thirty six pounds. One adult and one child pay fifteen pounds.", ask:type("How much is each ticket?", { "Adult £":9, "Child £":6 }, "Double the second equation, then compare it with the first.", { slips:[[[6, 9], "You've got them the wrong way round. Check them in 2a + 3c = 36."]] }) }],
     ["Double the second one, so 2 adults and 2 children pay £30.", "2a + 2c = 30"],
     ["The first group has one more child, and pays £6 more. So a child is £6, and an adult is £9.", "!c = 6,  a = 9"]) ]});
 }

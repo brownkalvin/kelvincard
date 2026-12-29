@@ -1581,7 +1581,10 @@
           ],
           "solution": "Add the equations to remove $y$: $3x = 6$ [M1]\n$x = 2$ [M1]\nSubstitute into $2x + y = 7$: $4 + y = 7$, so $y = 3$ [A1]\nCheck in the other equation: $2 - 3 = -1$",
           "subtopic": "Linear simultaneous equations",
-          "answer": "x=2, y=3",
+          "parts": [
+            { "label": "x", "prefix": "x =", "answer": "2" },
+            { "label": "y", "prefix": "y =", "answer": "3" }
+          ],
           "id": "gcse-f-2017jun-p1-q18a",
           "alt": [
             {
