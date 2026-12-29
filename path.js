@@ -262,7 +262,7 @@ function renderLearn(){
 function stopPanelHtml(st, s, kind = "l"){
   const family = st.stops.filter(x=>x.family===s.family), today = s.date && s.date<=dayStart(Date.now()), vids = (s.v||[]).filter(([id])=>LESSON_LIST.some(l=>l.id===id)), attrs = `data-stop-sid="${esc(st.sid)}"`;
   const line = kind==="p" ? `You got ${plural(s.wrong.length, "question")} wrong here before. Have another go.` : kind==="c" ? `${stopSub(s, "c")}. A few questions to check it's still there.` : `Lesson ${s.num} of ${family.length} in ${esc(s.family)}`;
-  const title = ([id])=>LESSON_LIST.find(l=>l.id===id).title, play = (v, i)=>`<a class="${i || kind!=="l" ? "btn-ghost" : "btn-primary"}" href="${esc(stopVideoHref(st.sid, s, v))}">▶ ${vids.length>1 ? esc(title(v)) : "Watch lesson"}</a>`;
+  const title = ([id])=>LESSON_LIST.find(l=>l.id===id).title, play = (v, i)=>`<a class="${i || kind!=="l" ? "btn-ghost" : "btn-primary"}" href="${esc(stopVideoHref(st.sid, s, v))}">▶︎ ${vids.length>1 ? esc(title(v)) : "Watch"}</a>`;
   return `<h2>${esc(stopName(s, kind))}</h2><p>${line}</p>
     ${family.length>1 ? `<div class="stop-nums" role="group" aria-label="Lessons in ${esc(s.family)}">${family.map(x=>`<button type="button" class="${x.i===s.i ? "n" : x.done ? "d" : ""}" data-pick-stop="${esc(x.i)}" data-pick-kind="l" aria-label="Lesson ${x.num}: ${esc(x.n)}${x.done ? ", done" : ""}" title="${esc(x.n)}">${x.num}</button>`).join("")}</div>` : ""}
     ${kind==="l" ? vids.map(play).join("") : ""}${vids.length && kind==="l" ? "" : kind!=="l" ? `<button type="button" class="btn-primary" data-stop-go="${esc(s.i)}" data-kind="${kind}" ${attrs}>Start</button>` : ""}

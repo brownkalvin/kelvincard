@@ -3086,7 +3086,7 @@ function renderRoadLevel(){
   return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="levelBack">‹ Roadmap</button></div>
     <section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><p>Level ${i+1}</p><h2>${esc(topics.map(t=>t.topic).join(" + "))}</h2><p>Learn it first, or skip to the questions if you already know it.</p></div><div class="hero-actions"><button class="hero-main" id="levelGo">Skip to questions</button></div></section>
     <section class="card hue" style="--c:${subjectLook(currentSubject()).c}"><h2>Learn it first</h2><ul class="level-list">${topics.map(t=>{ const anim = lessonsFor(t.topic);
-      return `<li>${stampHtml(topicSymbol(t.topic))}<div class="tile-text"><span class="topic-name">${esc(t.topic)}</span><small>${anim.length ? anim.some(a=>!lessonDone(a.id)) ? "Animated lesson, then questions" : "Lesson finished ✓" : "Worked examples, one step at a time"}</small></div><div class="btn-row">${anim.map(a=>`<a class="btn-primary" href="${esc(lessonHref(a.id, { road:i }))}">▶ ${anim.length>1 ? esc(a.title) : "Watch lesson"}</a>`).join("")}<button class="${anim.length ? "btn-ghost" : "btn-primary"}" data-level-learn="${esc(t.topic)}">Worked examples</button></div></li>`; }).join("")}</ul></section>${examinerTipsHtml(topics.map(t=>t.topic), topics.length>1 ? 3 : 9)}`;
+      return `<li>${stampHtml(topicSymbol(t.topic))}<div class="tile-text"><span class="topic-name">${esc(t.topic)}</span><small>${anim.length ? anim.some(a=>!lessonDone(a.id)) ? "Animated lesson, then questions" : "Lesson finished ✓" : "Worked examples, one step at a time"}</small></div><div class="btn-row">${anim.map(a=>`<a class="btn-primary" href="${esc(lessonHref(a.id, { road:i }))}">▶︎ ${anim.length>1 ? esc(a.title) : "Watch"}</a>`).join("")}<button class="${anim.length ? "btn-ghost" : "btn-primary"}" data-level-learn="${esc(t.topic)}">Examples</button></div></li>`; }).join("")}</ul></section>${examinerTipsHtml(topics.map(t=>t.topic), topics.length>1 ? 3 : 9)}`;
 }
 function attachLearn(){
   const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; }, l = state.learn;
@@ -3537,7 +3537,7 @@ function renderSharedItem(){
       <div class="card"><div class="qlist-topic" style="margin-bottom:4px;">${src} · ${fmtWhen(it.created_at)}</div>
         <div class="sub" style="margin:0 0 12px;">A lesson with ${(p.questionIds||[]).length} questions, going from easier to harder in each topic.</div>
         <ul class="plan-list">${(Array.isArray(p.sections) ? p.sections : []).map(s=>`<li><b>${Number(s.from)||0}–${Number(s.to)||0} min</b><span>${esc(plainLabel(s.title,120))} (${(s.ids||[]).length} questions)</span></li>`).join("")}</ul>
-        <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise on screen</button></div>
+        <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise</button></div>
         <button class="skip-link" id="sharedDeleteBtn">Remove from my Shared list</button></div>`;
   if(it.kind==="deck"){
     const ids = (p.questionIds||[]).map(String);
@@ -4693,12 +4693,12 @@ function renderPaperView(){
       <div class="sub" style="margin:0 0 10px;">${doc.questions.length} questions · ${doc.total} marks${short ? ` (the closest to ${doc.target} these topics allow)` : ""}. To make a PDF, press Save and choose <strong>Save as PDF</strong> (on a phone: Print, then Share → Save to Files).</div>
       <div class="auth-tabs"><button type="button" data-paper-view="paper" class="${paper.view==="paper"?"on":""}">${what[0]}</button><button type="button" data-paper-view="ms" class="${paper.view==="ms"?"on":""}">${what[1]}</button></div>
       <div class="btn-row" style="margin-top:0;">
-        <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} as PDF</button>
+        <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} PDF</button>
         ${doc.assigned || doc.ready ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
       </div>
       ${isAdmin && students.view && doc.lesson && !doc.assigned ? `<div class="btn-row"><button class="btn-primary" id="paperAssignBtn">Set for @${esc(students.view.username)}</button></div>` : ""}
       ${!isGcse(doc.subject) && !isAdmissions(doc.subject) && !doc.lesson && !doc.ready && paper.view==="paper" ? extraPagesToggleHtml() : ""}
-      <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save as a deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise on screen</button></div>
+      <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise</button></div>
     </div>
     <div class="paper-pages">${paper.view==="ms" ? msDocHtml(doc) : paperDocHtml(doc)}</div>`;
 }
@@ -6125,7 +6125,7 @@ function calcToggleHtml(){
   if(!isGcseMaths()) return "";
   const f = calcFilter();
   const b = (v, l)=>`<button type="button" data-calc="${v}" class="${f===v?"on":""}" aria-pressed="${f===v}">${l}</button>`;
-  return `<div class="seg" role="group" aria-label="Calculator or non-calculator">${b("all","Both")}${b("calc","🧮 Calculator")}${b("noncalc","✏️ Non-calc")}</div>`;
+  return `<div class="seg" role="group" aria-label="Calculator or non-calculator">${b("all","Both")}${b("calc","Calculator")}${b("noncalc","Non-calc")}</div>`;
 }
 document.addEventListener("click", (e)=>{
   const b = e.target.closest("[data-calc]"); if(!b) return;
