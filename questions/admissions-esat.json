@@ -3486,7 +3486,7 @@
           ],
           "answer": "E",
           "hints": [
-            "Recall the common properties of all electromagnetic waves in P6.5.",
+            "Recall the common properties of all electromagnetic waves.",
             "Do EM waves need a medium, and are they transverse or longitudinal?"
           ],
           "solution": "All electromagnetic waves are transverse waves, transfer energy without net movement of matter, and travel at the same speed ($3.0 \\times 10^8\\text{ m s}^{-1}$) in a vacuum. Hence the correct answer is E."
@@ -5028,7 +5028,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall C14.5: common properties of transition metals.",
+            "Recall: common properties of transition metals.",
             "Think of iron (catalyst in the Haber process, $\\text{Fe}^{2+}$ and $\\text{Fe}^{3+}$) and copper(II) sulfate (blue)."
           ],
           "solution": "Transition metals typically have high melting points and densities, form ions with variable oxidation states, form coloured compounds, and frequently act as catalysts. Hence the correct answer is B."
@@ -5418,7 +5418,7 @@
           ],
           "answer": "D",
           "hints": [
-            "Recall B3.1c: how cancer relates to the mitotic cell cycle.",
+            "Recall: how cancer relates to the mitotic cell cycle.",
             "What happens when control of the cell cycle is lost due to mutations?"
           ],
           "solution": "Cancer results from changes in cells, including mutations, that lead to uncontrolled cell division by mitosis, forming a tumour. Hence the correct answer is D."
@@ -5613,7 +5613,7 @@
           ],
           "answer": "E",
           "hints": [
-            "Recall B9.1c: in animal cells, anaerobic respiration follows $\\text{glucose} \\to \\text{lactic acid}$.",
+            "Recall: in animal cells, anaerobic respiration follows $\\text{glucose} \\to \\text{lactic acid}$.",
             "Because glucose is only partially broken down, less energy is released."
           ],
           "solution": "In human muscle cells, anaerobic respiration occurs without oxygen, breaks glucose down incompletely into lactic acid, and releases much less energy per glucose molecule than aerobic respiration. Hence the correct answer is E."
@@ -5676,7 +5676,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B6.2: totipotent (early embryo) $>$ pluripotent (most embryonic stem cells) $>$ multipotent (adult stem cells).",
+            "Recall: totipotent (early embryo) $>$ pluripotent (most embryonic stem cells) $>$ multipotent (adult stem cells).",
             "Check which cells can form a complete multicellular organism."
           ],
           "solution": "Some early embryonic cells are totipotent (able to develop into a complete multicellular organism), most embryonic stem cells are pluripotent (able to differentiate into any cell type), and adult stem cells are multipotent (able to form only a limited range of cell types). Hence the correct answer is B."
@@ -5739,7 +5739,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B6.2d: benefits and risks of stem cells in medical applications.",
+            "Recall: benefits and risks of stem cells in medical applications.",
             "Consider immune rejection, infection transmission, and uncontrolled division."
           ],
           "solution": "Key medical risks of stem cell therapy include immune rejection of donor cells, transmission of pathogens, and the risk of uncontrolled cell division leading to tumours. Hence the correct answer is B."
@@ -5808,7 +5808,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B7.1: random variation exists in a population before the selection pressure acts.",
+            "Recall: random variation exists in a population before the selection pressure acts.",
             "Individuals with advantageous alleles are more likely to survive and reproduce."
           ],
           "solution": "Random mutations create genetic variation within a bacterial population. When an antibiotic is used, bacteria carrying a resistance allele survive, reproduce, and pass the allele on, increasing its frequency in the population over generations. Hence the correct answer is B."
@@ -5860,21 +5860,21 @@
           "marks": 1,
           "calculator": false,
           "level": "easy",
-          "subtopic": "Human sex determination",
-          "prompt": "In humans, females have sex chromosomes XX and males have XY. A couple already have three daughters. What is the probability that their fourth child will be a boy?",
+          "subtopic": "Alleles, genotype and phenotype",
+          "prompt": "In pea plants, the allele for tall stems ($T$) is dominant to the allele for short stems ($t$). Which statement about a plant with genotype $Tt$ is correct?",
           "choices": [
-            "$0$",
-            "$\\dfrac{1}{4}$",
-            "$1$",
-            "$\\dfrac{3}{4}$",
-            "$\\dfrac{1}{2}$"
+            "It is homozygous and tall.",
+            "It is homozygous and short.",
+            "It is heterozygous and short.",
+            "It is heterozygous and tall.",
+            "It is heterozygous and medium in height."
           ],
-          "answer": "E",
+          "answer": "D",
           "hints": [
-            "Each fertilisation is an independent event.",
-            "Draw a Punnett square for $\\text{XX} \\times \\text{XY}$."
+            "Are the two alleles in $Tt$ the same or different?",
+            "A dominant allele shows in the phenotype even when only one copy is present."
           ],
-          "solution": "From $\\text{XX} \\times \\text{XY}$, each egg carries X and each sperm is equally likely to carry X or Y. Because each pregnancy is independent of previous children, the probability of a boy (XY) is $\\dfrac{1}{2}$. Hence the correct answer is E."
+          "solution": "The two alleles are different, so the plant is heterozygous. The dominant allele $T$ is expressed even with only one copy, so the plant is tall. Hence the correct answer is D."
         },
         {
           "id": "esat-bio-gen-004",
@@ -5976,7 +5976,7 @@
           ],
           "answer": "E",
           "hints": [
-            "Recall B5.2c: DNA is a polymer of nucleotides.",
+            "Recall: DNA is a polymer of nucleotides.",
             "Every nucleotide has a common sugar-phosphate part plus one of four bases (A, T, C, G)."
           ],
           "solution": "Each DNA nucleotide consists of a common sugar, a phosphate group, and one of four nitrogenous bases (adenine, thymine, cytosine, or guanine). Hence the correct answer is E."
@@ -6018,7 +6018,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B7.1b: evolution acts on populations over generations, not on a single individual's lifetime.",
+            "Recall: evolution acts on populations over generations, not on a single individual's lifetime.",
             "Natural selection is distinct from selective breeding (artificial selection)."
           ],
           "solution": "Evolution is a change in the inherited characteristics of a population over time through natural selection of advantageous variants, which may ultimately result in a new species. Hence the correct answer is B."
@@ -6081,7 +6081,7 @@
           ],
           "answer": "A",
           "hints": [
-            "Recall B6.3b: impact of selective breeding on populations.",
+            "Recall: impact of selective breeding on populations.",
             "Breeding closely related individuals narrows the gene pool."
           ],
           "solution": "Repeated selective breeding narrows the gene pool (reducing genetic variation), making populations more prone to recessive inherited disorders and less likely to contain resistant variants if a new pathogen appears. Hence the correct answer is A."
@@ -6129,7 +6129,7 @@
           ],
           "answer": "A",
           "hints": [
-            "Recall B9.3d: compare insulin production vs cellular response to insulin.",
+            "Recall: compare insulin production vs cellular response to insulin.",
             "Type 1 diabetes requires insulin injections; Type 2 is linked to nutrition/lifestyle and insulin resistance."
           ],
           "solution": "In Type 1 diabetes the pancreas produces little or no insulin, so it is treated with insulin injections. In Type 2 diabetes, body cells become resistant and no longer respond effectively to insulin. Hence the correct answer is A."
@@ -6171,7 +6171,7 @@
           ],
           "answer": "E",
           "hints": [
-            "Recall the four menstrual cycle hormones in B9.4c: FSH matures the egg, oestrogen repairs the lining, LH surge triggers ovulation, and progesterone maintains the lining.",
+            "Recall the four menstrual cycle hormones: FSH matures the egg, oestrogen repairs the lining, LH surge triggers ovulation, and progesterone maintains the lining.",
             "Match ovulation trigger and lining maintenance."
           ],
           "solution": "A surge in luteinising hormone (LH) stimulates ovulation (release of the mature egg), and progesterone (secreted after ovulation) maintains the thick uterus lining ready for implantation. Hence the correct answer is E."
@@ -6360,7 +6360,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B3.3: number of parents and genetic variation of offspring.",
+            "Recall: number of parents and genetic variation of offspring.",
             "Asexual uses mitosis; sexual uses meiosis and fertilisation."
           ],
           "solution": "Asexual reproduction involves a single parent dividing by mitosis to produce genetically identical offspring (barring mutations), whereas sexual reproduction fuses gametes from two parents to produce genetically varied offspring. Hence the correct answer is B."
@@ -6450,7 +6450,7 @@
           ],
           "answer": "E",
           "hints": [
-            "Recall B10.2: the carbon cycle.",
+            "Recall: the carbon cycle.",
             "Respiration, decomposition, and combustion all RELEASE $\\text{CO}_2$ into the atmosphere."
           ],
           "solution": "Photosynthesis absorbs atmospheric $\\text{CO}_2$ and converts it into glucose and other organic molecules in plants, whereas respiration, decay/decomposition, and combustion release $\\text{CO}_2$ back into the air. Hence the correct answer is E."
@@ -6492,7 +6492,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B9.5a: antibiotics treat bacterial diseases, not viral diseases.",
+            "Recall: antibiotics treat bacterial diseases, not viral diseases.",
             "Viruses lack cell walls and cellular machinery of their own."
           ],
           "solution": "Antibiotics kill or inhibit bacteria by targeting bacterial structures or processes (like cell wall synthesis). Viruses lack these structures and replicate inside host cells, so antibiotics cannot destroy them. Hence the correct answer is B."
@@ -6513,7 +6513,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B9.5b: surgical procedures (stents, bypass) vs lifelong medication (statins).",
+            "Recall: surgical procedures (stents, bypass) vs lifelong medication (statins).",
             "Stents act mechanically on the blocked coronary artery; statins act biochemically on cholesterol."
           ],
           "solution": "A stent is a small mesh tube placed in a narrowed coronary artery to hold it open and restore blood flow to heart muscle, while statins are drugs that reduce blood cholesterol levels to slow further plaque formation. Hence the correct answer is B."
@@ -6534,7 +6534,7 @@
           ],
           "answer": "B",
           "hints": [
-            "Recall B9.5a(iv): discovery and development of new medicines and vaccines.",
+            "Recall: discovery and development of new medicines and vaccines.",
             "Think about why safety is tested before efficacy, and why a placebo/blinding is used."
           ],
           "solution": "Pre-clinical testing checks basic toxicity and biological effect before human exposure. Clinical trials first test safety and dosage in healthy volunteers, then efficacy in patients; placebos and double-blind designs prevent psychological or observer bias. Hence the correct answer is B."

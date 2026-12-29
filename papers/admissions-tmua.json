@@ -163,18 +163,18 @@
           "name": "",
           "marks": 12,
           "ids": [
-            "tmua-p1-alg-01",
-            "tmua-p1-coord-01",
+            "tmua-p1-alg-023",
+            "tmua-p1-alg-009",
             "tmua-p1-diff-01",
-            "tmua-p1-exp-01",
-            "tmua-p1-seq-01",
-            "tmua-p1-trig-02",
-            "tmua-p1-alg-03",
-            "tmua-p1-coord-03",
-            "tmua-p1-diff-03",
-            "tmua-p1-exp-03",
-            "tmua-p1-seq-03",
-            "tmua-p1-trig-01"
+            "tmua-p1-geo-009",
+            "tmua-p1-int-03",
+            "tmua-p1-trg-001",
+            "tmua-p1-dif-003",
+            "tmua-p1-geo-010",
+            "tmua-p1-log-003",
+            "tmua-p1-seq-003",
+            "tmua-p1-seq-005",
+            "tmua-p1-trg-010"
           ]
         }
       ]
@@ -193,18 +193,18 @@
           "name": "",
           "marks": 12,
           "ids": [
-            "tmua-p1-alg-03",
-            "tmua-p1-coord-03",
-            "tmua-p1-seq-03",
-            "tmua-p1-trig-01",
-            "tmua-p1-alg-05",
-            "tmua-p1-coord-04",
-            "tmua-p1-diff-05",
-            "tmua-p1-exp-05",
+            "tmua-p1-alg-018",
+            "tmua-p1-geo-011",
+            "tmua-p1-seq-004",
+            "tmua-p1-trg-012",
+            "tmua-p1-alg-020",
+            "tmua-p1-geo-014",
+            "tmua-p1-dif-007",
+            "tmua-p1-log-007",
             "tmua-p1-graph-03",
-            "tmua-p1-int-04",
-            "tmua-p1-seq-05",
-            "tmua-p1-trig-05"
+            "tmua-p1-int-007",
+            "tmua-p1-seq-013",
+            "tmua-p1-trg-007"
           ]
         }
       ]

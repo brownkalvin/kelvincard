@@ -1262,7 +1262,7 @@
           "calculator": false,
           "level": "medium",
           "subtopic": "Circles and chords",
-          "prompt": "A circle has equation $(x - 2)^2 + (y + 1)^2 = 25$. A chord of the circle has midpoint $M(5, 3)$. What is the equation of the line containing this chord?",
+          "prompt": "A circle has equation $(x - 2)^2 + (y + 1)^2 = 36$. A chord of the circle has midpoint $M(5, 3)$. What is the equation of the line containing this chord?",
           "choices": [
             "$3x + 4y = 27$",
             "$4x - 3y = 11$",
@@ -3343,11 +3343,11 @@
           "subtopic": "Evaluating quantified inequalities",
           "prompt": "Which of the following statements about real numbers is FALSE?",
           "choices": [
-            "$for every real number$x$,\\; x^2 + 1 > 0$",
-            "$there exists a real number$x$,\\; x^2 = 2$",
-            "$\\text{for all } x > 0,\\; x + \\frac{1}{x} \\ge 2$",
-            "$for every real number$x$,\\; there exists a real number$y$,\\; y^2 = x$",
-            "$there exists a real number$y$,\\; for every real number$x$,\\; x^2 \\ge y$"
+            "For every real number $x$, $x^2 + 1 > 0$.",
+            "There exists a real number $x$ such that $x^2 = 2$.",
+            "For every real number $x > 0$, $x + \\frac{1}{x} \\ge 2$.",
+            "For every real number $x$, there exists a real number $y$ such that $y^2 = x$.",
+            "There exists a real number $y$ such that, for every real number $x$, $x^2 \\ge y$."
           ],
           "answer": "D",
           "hints": [
@@ -3383,7 +3383,7 @@
           "calculator": false,
           "level": "easy",
           "subtopic": "Quantifiers and counterexamples",
-          "prompt": "Which value of $n$ is a counterexample to the claim: \"For every prime number $p$, $2^p - 1$ is also prime\"?",
+          "prompt": "Which value of $p$ is a counterexample to the claim: \"For every prime number $p$, $2^p - 1$ is also prime\"?",
           "choices": [
             "$p = 11$",
             "$p = 5$",

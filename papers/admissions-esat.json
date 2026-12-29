@@ -235,18 +235,18 @@
           "name": "",
           "marks": 12,
           "ids": [
-            "esat-m1-alg-04",
-            "esat-m1-geo-03",
-            "esat-m1-num-03",
-            "esat-m1-rat-02",
-            "esat-m1-seq-03",
-            "esat-m1-stat-02",
-            "esat-m1-alg-05",
-            "esat-m1-geo-05",
-            "esat-m1-num-05",
-            "esat-m1-rat-04",
-            "esat-m1-seq-04",
-            "esat-m1-stat-04"
+            "esat-m1-alg-005",
+            "esat-m1-trg-004",
+            "esat-m1-num-004",
+            "esat-m1-rat-003",
+            "esat-m1-grp-005",
+            "esat-m1-stp-004",
+            "esat-m1-alg-006",
+            "esat-m1-trg-006",
+            "esat-m1-num-007",
+            "esat-m1-rat-007",
+            "esat-m1-grp-006",
+            "esat-m1-stp-006"
           ]
         }
       ]
@@ -265,21 +265,21 @@
           "name": "",
           "marks": 15,
           "ids": [
-            "esat-m1-alg-05",
-            "esat-m1-num-05",
-            "esat-m1-rat-04",
-            "esat-m2-alg-04",
-            "esat-m2-coord-04",
-            "esat-m2-exp-04",
-            "esat-p-elec-04",
-            "esat-p-ener-04",
-            "esat-p-mech-04",
-            "esat-c-atom-04",
-            "esat-c-ener-04",
-            "esat-c-mol-04",
-            "esat-b-cell-04",
-            "esat-b-gen-04",
-            "esat-b-mol-04"
+            "esat-m1-alg-007",
+            "esat-m1-geo-007",
+            "esat-m1-stp-007",
+            "esat-m2-pol-007",
+            "esat-m2-cal-006",
+            "esat-m2-log-007",
+            "esat-phy-kin-007",
+            "esat-phy-ene-007",
+            "esat-phy-nuc-005",
+            "esat-chm-ana-005",
+            "esat-chm-enr-006",
+            "esat-chm-org-006",
+            "esat-bio-cel-007",
+            "esat-bio-dna-005",
+            "esat-bio-ani-006"
           ]
         }
       ]
