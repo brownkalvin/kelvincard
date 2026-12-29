@@ -4,6 +4,28 @@
 // Safari does not tell web pages about Apple Pencil double-tap or squeeze, so on iPad the
 // eraser is the button in the toolbar. Once a pen has been used, fingers scroll the page
 // instead of drawing, unless "Finger draws" is switched on.
+// Toolbar buttons are pictures without words. Each one still needs an aria-label and a title that say what it does.
+const toolIcon = (() => {
+  const shapes = {
+    draw:'<path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/>',
+    done:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    pen:'<path d="M3 16.500c2.500-9 6-11 7-8.500s-3.500 8-1 8.500 4-6 6-5.500-.5 4.500 1.500 5 3-1.500 4.500-3"/>',
+    eraser:'<path d="M8.500 19.500L3.800 14.800a1.500 1.500 0 0 1 0-2.100l8.400-8.400a1.500 1.500 0 0 1 2.100 0l5 5a1.500 1.500 0 0 1 0 2.100L11.200 19.500z"/><path d="M8.500 8.500l6.700 6.700M8 19.500h12"/>',
+    undo:'<path d="M8 5L4 9l4 4"/><path d="M4 9h10a5.500 5.500 0 0 1 0 11H9"/>',
+    clear:'<path d="M4 7h16M9.500 7V4.500h5V7M6.500 7l1 13h9l1-13M10.500 11v5.500M13.500 11v5.500"/>',
+    finger:'<path d="M9 12.500V5a1.700 1.700 0 0 1 3.400 0v6l5 1.200a2 2 0 0 1 1.500 2.300l-.9 4.500a2 2 0 0 1-2 1.500h-4.300a2.500 2.500 0 0 1-2-1L5.500 14.800a1.600 1.600 0 0 1 2.400-2z"/>',
+    speak:'<rect x="9" y="3" width="6" height="11.500" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>',
+    stop:'<rect x="6.500" y="6.500" width="11" height="11" rx="1.500" fill="currentColor"/>',
+    listen:'<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>',
+    slow:'<path d="M4.500 17.500a8.500 8.500 0 1 1 15 0"/><path d="M12 14L7.500 10.500"/>',
+    keys:'<rect x="2.500" y="6" width="19" height="12.500" rx="2"/><path d="M6.500 10h.01M10.200 10h.01M13.800 10h.01M17.500 10h.01M7.500 14.500h9"/>',
+    hide:'<path d="M6 9.500l6 6 6-6"/>',
+    add:'<path d="M12 5v14M5 12h14"/>',
+    copy:'<rect x="8.500" y="8.500" width="11.500" height="11.500" rx="2"/><path d="M15.500 8.500V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.500a2 2 0 0 0 2 2h2.500"/>'
+  };
+  return name => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name]}</svg>`;
+})();
+
 const questionInk = (() => {
   const app = document.getElementById("app");
   const namespace = "http://www.w3.org/2000/svg";
@@ -57,7 +79,9 @@ const questionInk = (() => {
     group.classList.toggle("ink-erasing", active && tool === "eraser");
     const toggle = group.querySelector("[data-ink-toggle]");
     toggle.setAttribute("aria-pressed", String(active));
-    toggle.textContent = active ? "Done" : "✏️ Draw";
+    toggle.innerHTML = toolIcon(active ? "done" : "draw");
+    toggle.title = active ? "Done drawing" : "Draw";
+    toggle.setAttribute("aria-label", toggle.title);
     group.querySelectorAll("[data-ink-active]").forEach(el => { el.hidden = !active; });
     group.querySelectorAll("[data-ink-tool]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.inkTool === tool)));
     group.querySelectorAll("[data-ink-color]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.inkColor === color)));

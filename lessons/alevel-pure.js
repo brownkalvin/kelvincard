@@ -3,7 +3,7 @@ const boards = (e, a = e, o = a, m = o)=>[["alevel-maths", e, "Edexcel"], ["alev
 const add = l=>LESSONS.push({ group:"A-Level Maths: Pure", tier:"A-Level", subjects:"alevel-maths", paced:1, ...l });
 
 // 1. PROOF
-add({ id:"al-proof", paced:1, title:"Proof", card:"n^{2} + n = n(n + 1)", blurb:"Proof by deduction, exhaustion, counter-example and contradiction.", topics:["Proof"], practise:boards("Proof"),
+add({ id:"al-proof", sound:2, paced:1, title:"Proof", card:"n^{2} + n = n(n + 1)", blurb:"Proof by deduction, exhaustion, counter-example and contradiction.", topics:["Proof"], practise:boards("Proof"),
   prior:[{ ...pick("If n is any whole number, which is always odd?", "2n + 1", "2n", "2n is always even.", "n + 1", "If n is odd, n + 1 is even."), why:"2n is always even, so 2n + 1 is always odd." }, { ...pick("Expand (2n + 1)²", "4n² + 4n + 1", "4n² + 1", "You need the middle terms: 2n + 2n."), why:"(2n + 1)(2n + 1) = 4n² + 2n + 2n + 1 = 4n² + 4n + 1." }],
   scenes:[
   scene({ title:"Example 1: deduction", fig:true, gap:54, size:30 },
@@ -87,7 +87,7 @@ add({ id:"al-proof", paced:1, title:"Proof", card:"n^{2} + n = n(n + 1)", blurb:
     ["It's 4n + 4, which factorises to 4(n + 1), a multiple of 4.", "!4n + 4 = 4(n + 1)", { say:"It's four n plus four, which factorises to four times n plus one, a multiple of four.", draw:s=>s.at(.45, ()=>s.spot("sp4", "w3", { c:"c", pad:8 })) }])] });
 
 // 2. ALGEBRA (QUADRATICS AND DISCRIMINANT)
-add({ id:"al-algebra", paced:1, title:"Quadratics and the discriminant", card:"b^{2} − 4ac", blurb:"Complete the square, count the roots, and use the factor theorem.", topics:["Algebra and functions"], practise:boards("Algebra and functions"),
+add({ id:"al-algebra", sound:2, paced:1, title:"Quadratics and the discriminant", card:"b^{2} − 4ac", blurb:"Complete the square, count the roots, and use the factor theorem.", topics:["Algebra and functions"], practise:boards("Algebra and functions"),
   prior:[{ ...pick("Expand (x + 3)²", "x² + 6x + 9", "x² + 9", "There are two middle terms of 3x."), why:"(x + 3)² = x² + 3x + 3x + 9 = x² + 6x + 9." }, { ...type("If f(x) = x² − 4x, what is f(−1)?", 5, "Be careful: (−1)² = 1 and −4 × −1 = 4."), why:"f(−1) = 1 + 4 = 5." }],
   scenes:[
   scene({ title:"Example 1: completing the square", fig:true, gap:56, size:30 },
@@ -135,7 +135,7 @@ add({ id:"al-algebra", paced:1, title:"Quadratics and the discriminant", card:"b
     ["It's (x + 4)² − 13, because 16 − 13 = 3.", "!(x + 4)^{2} − 13", { say:"It's x plus four, all squared, minus thirteen, because sixteen minus thirteen is three.", draw:s=>s.at(.45, ()=>s.spot("sp5", "w3", { c:"c", pad:8 })) }])] });
 
 // 3. FUNCTIONS, INVERSES AND TRANSFORMATIONS
-add({ id:"al-functions", paced:1, title:"Functions, inverses and transformations", card:"fg(x) = f(g(x))", blurb:"Composite and inverse functions, and how to shift and stretch graphs.", topics:["Functions and graphs", "Graphs and transformations"], practise:boards("Functions and graphs", "Algebra and functions", "Algebra and functions", "Graphs and transformations"),
+add({ id:"al-functions", sound:2, paced:1, title:"Functions, inverses and transformations", card:"fg(x) = f(g(x))", blurb:"Composite and inverse functions, and how to shift and stretch graphs.", topics:["Functions and graphs", "Graphs and transformations"], practise:boards("Functions and graphs", "Algebra and functions", "Algebra and functions", "Graphs and transformations"),
   prior:[{ ...type("If f(x) = 3x − 1, what is f(4)?", 11, "Put 4 in place of x."), why:"f(4) = 3 × 4 − 1 = 11." }, { ...pick("Make x the subject of y = 2x + 5", "x = (y − 5)/2", "x = y/2 − 5", "Subtract 5 first, then divide everything by 2."), why:"Subtract 5, then divide by 2: x = (y − 5)/2." }],
   scenes:[
   scene({ title:"Example 1: composite functions", fig:true, gap:54, size:30 },
@@ -189,7 +189,7 @@ add({ id:"al-functions", paced:1, title:"Functions, inverses and transformations
     ["The inverse is 3x − 1, so f⁻¹(4) = 11.", "!f^{−1}(4) = 3 × 4 − 1 = 11", s=>s.at(.45, ()=>s.spot("sp2", "w4", { c:"c", pad:8 }))])] });
 
 // 4. COORDINATE GEOMETRY: CIRCLES
-add({ id:"al-circles", paced:1, title:"Coordinate geometry: circles", card:"(x − a)^{2} + (y − b)^{2} = r^{2}", blurb:"Find the centre and radius, and the equation of a tangent.", topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"], practise:boards("Coordinate geometry in the (x, y) plane", "Coordinate geometry", "Coordinate geometry", "Graphs and transformations"),
+add({ id:"al-circles", sound:2, paced:1, title:"Coordinate geometry: circles", card:"(x − a)^{2} + (y − b)^{2} = r^{2}", blurb:"Find the centre and radius, and the equation of a tangent.", topics:["Coordinate geometry in the (x, y) plane", "Coordinate geometry"], practise:boards("Coordinate geometry in the (x, y) plane", "Coordinate geometry", "Coordinate geometry", "Graphs and transformations"),
   prior:[{ ...pick("A line has gradient 2. What's the gradient at right angles to it?", "−1/2", "−2", "Flip it as well as changing the sign.", "1/2", "Change the sign as well."), why:"Perpendicular gradients multiply to −1, so it's −1/2." }, { ...pick("Complete the square: x² − 4x", "(x − 2)² − 4", "(x − 4)² − 16", "Halve the 4 first.", "(x − 2)²", "That gives an extra 4. Take it off."), why:"Half of −4 is −2, and (x − 2)² has an extra 4, so subtract it." }],
   scenes:[
   scene({ title:"Example 1: centre and radius", fig:true, gap:50, size:26 },
@@ -235,7 +235,7 @@ add({ id:"al-circles", paced:1, title:"Coordinate geometry: circles", card:"(x �
     ["Move 9 across: (x − 3)² + y² = 9, so r = 3.", "!(x − 3)^{2} + y^{2} = 9", { say:"Move nine across. That leaves nine on the right, so the radius is three.", draw:s=>s.at(.45, ()=>s.spot("sp2", "w5", { c:"c", pad:8 })) }])] });
 
 // 5. PARAMETRIC EQUATIONS
-add({ id:"al-parametric", paced:1, title:"Parametric equations", card:"x = 2t,  y = t^{2}", blurb:"Turn parametric equations into Cartesian ones, and find their gradients.", topics:["Parametric equations"], practise:boards("Parametric equations", "Coordinate geometry", "Coordinate geometry", "Graphs and transformations"),
+add({ id:"al-parametric", sound:2, paced:1, title:"Parametric equations", card:"x = 2t,  y = t^{2}", blurb:"Turn parametric equations into Cartesian ones, and find their gradients.", topics:["Parametric equations"], practise:boards("Parametric equations", "Coordinate geometry", "Coordinate geometry", "Graphs and transformations"),
   prior:[{ ...pick("What is sin²θ + cos²θ?", "1", "0", "Think of Pythagoras in a circle of radius 1.", "sin 2θ", "That's 2 sinθ cosθ."), why:"sin²θ + cos²θ = 1 for every angle." }, { ...pick("Differentiate t³", "3t²", "3t", "Bring the power down, then take one off it.", "t²", "Don't forget to multiply by the 3."), why:"Bring the power down and take one off it: 3t².", see:"Differentiation" }],
   scenes:[
   scene({ title:"What a parameter does", fig:true, gap:58, size:30 },
@@ -287,7 +287,7 @@ add({ id:"al-parametric", paced:1, title:"Parametric equations", card:"x = 2t,  
     ["dy/dt = 4t and dx/dt = 4, so dy/dx = t.", "!@f{4t}{4} = t", s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:6 }))])] });
 
 // 6. SEQUENCES, SERIES AND BINOMIAL EXPANSION
-add({ id:"al-sequences", paced:1, title:"Sequences, series and the binomial expansion", card:"a + ar + ar^{2} + …", blurb:"Arithmetic and geometric series, sums to infinity, and expanding brackets with big powers.", topics:["Sequences and series"], practise:boards("Sequences and series"),
+add({ id:"al-sequences", sound:2, paced:1, title:"Sequences, series and the binomial expansion", card:"a + ar + ar^{2} + …", blurb:"Arithmetic and geometric series, sums to infinity, and expanding brackets with big powers.", topics:["Sequences and series"], practise:boards("Sequences and series"),
   prior:[{ ...type("What is the next term of 3, 7, 11, 15?", 19, "It goes up by the same amount each time."), why:"It goes up by 4 each time, so the next is 19." }, { ...type("What is 8 × (1/2)³?", 1, "(1/2)³ is 1/8."), why:"(1/2)³ = 1/8, and 8 × 1/8 = 1." }],
   scenes:[
   scene({ title:"Example 1: arithmetic series", fig:true, gap:54, size:28 },
@@ -344,7 +344,7 @@ add({ id:"al-sequences", paced:1, title:"Sequences, series and the binomial expa
     ["r is 1/3, so the sum is 12 divided by 2/3, which is 18.", "!@f{12}{1 − 1/3} = 18", { say:"The ratio is a third. So the sum is twelve divided by two thirds, which is eighteen.", draw:s=>s.at(.45, ()=>s.spot("sp5", "w3", { c:"c", pad:8 })) }])] });
 
 // 7. TRIGONOMETRIC IDENTITIES AND EQUATIONS
-add({ id:"al-trig", paced:1, title:"Trigonometric identities and equations", card:"sin^{2}θ + cos^{2}θ = 1", blurb:"Find every solution, use identities, and write a sin θ + b cos θ as one wave.", topics:["Trigonometry"], practise:boards("Trigonometry"),
+add({ id:"al-trig", sound:2, paced:1, title:"Trigonometric identities and equations", card:"sin^{2}θ + cos^{2}θ = 1", blurb:"Find every solution, use identities, and write a sin θ + b cos θ as one wave.", topics:["Trigonometry"], practise:boards("Trigonometry"),
   prior:[{ ...type("What is sin 30°?", 0.5, "It's one of the exact values to learn."), why:"sin 30° = 1/2. It's worth learning the exact values." }, { ...pick("Factorise 2s² − s", "s(2s − 1)", "2s(s − 1)", "That gives 2s² − 2s."), why:"Both terms have an s: s(2s − 1)." }],
   scenes:[
   scene({ title:"Example 1: find every solution", fig:true, gap:58, size:30 },
@@ -399,7 +399,7 @@ add({ id:"al-trig", paced:1, title:"Trigonometric identities and equations", car
     ["It's √(25 + 144) = 13.", "!R = @r{25 + 144} = 13", { say:"It's the square root of one hundred and sixty nine, which is thirteen.", draw:s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 })) }])] });
 
 // 8. EXPONENTIALS AND LOGARITHMS
-add({ id:"al-logs", paced:1, title:"Exponentials and logarithms", card:"a^{x} = n  ⟺  x = log_{a}n", blurb:"What a logarithm is, the log laws, and solving growth and decay problems.", topics:["Exponentials and logarithms"], practise:boards("Exponentials and logarithms"),
+add({ id:"al-logs", sound:2, paced:1, title:"Exponentials and logarithms", card:"a^{x} = n  ⟺  x = log_{a}n", blurb:"What a logarithm is, the log laws, and solving growth and decay problems.", topics:["Exponentials and logarithms"], practise:boards("Exponentials and logarithms"),
   prior:[{ ...type("2 to the power of what makes 8?", 3, "2 × 2 × 2"), why:"2³ = 8." }, { ...pick("Simplify x³ × x⁴", "x⁷", "x¹²", "Add the powers when you multiply."), why:"When you multiply, add the powers: 3 + 4 = 7." }],
   scenes:[
   scene({ title:"What a log is", fig:true, gap:58, size:30 },
@@ -467,7 +467,7 @@ add({ id:"al-logs", paced:1, title:"Exponentials and logarithms", card:"a^{x} = 
     ["2x = ln 7, so x = 0.97.", "!x = @f{ln 7}{2} = 0.97", s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 }))])] });
 
 // 9. NUMERICAL METHODS
-add({ id:"al-numerical", paced:1, title:"Numerical methods", card:"x_{n+1} = x_{n} − @f{f(x_{n})}{f′(x_{n})}", blurb:"Find roots you can't find exactly: change of sign, iteration and Newton-Raphson.", topics:["Numerical methods"], practise:boards("Numerical methods"),
+add({ id:"al-numerical", sound:2, paced:1, title:"Numerical methods", card:"x_{n+1} = x_{n} − @f{f(x_{n})}{f′(x_{n})}", blurb:"Find roots you can't find exactly: change of sign, iteration and Newton-Raphson.", topics:["Numerical methods"], practise:boards("Numerical methods"),
   prior:[{ ...pick("Differentiate x³ − 2x", "3x² − 2", "3x² − 2x", "−2x differentiates to −2.", "x² − 2", "Bring the 3 down in front."), why:"x³ gives 3x², and −2x gives −2.", see:"Differentiation" }, { ...type("If f(x) = x³ − 5, what is f(2)?", 3, "2³ is 8."), why:"f(2) = 8 − 5 = 3." }],
   scenes:[
   scene({ title:"Example 1: change of sign", fig:true, gap:54, size:28 },
@@ -525,7 +525,7 @@ add({ id:"al-numerical", paced:1, title:"Numerical methods", card:"x_{n+1} = x_{
     ["At least one root. A continuous curve could cross more than once.", `!"at least one root"`, s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 }))])] });
 
 // 10. DIFFERENTIATION
-add({ id:"al-differentiation", paced:1, title:"Differentiation", card:"@f{dy}{dx}", blurb:"What a gradient is, turning points, and the chain, product and quotient rules.", topics:["Differentiation"], practise:boards("Differentiation"),
+add({ id:"al-differentiation", sound:2, paced:1, title:"Differentiation", card:"@f{dy}{dx}", blurb:"What a gradient is, turning points, and the chain, product and quotient rules.", topics:["Differentiation"], practise:boards("Differentiation"),
   prior:[{ ...pick("Write 1/x² as a power of x", "x⁻²", "x²", "That's the other way up.", "−x²", "The minus goes in the power."), why:"1/x² = x⁻²." }, { ...type("What is the gradient of y = 4x − 1?", 4, "It's the number in front of x."), why:"In y = mx + c, the gradient is m, so it's 4." }],
   scenes:[
   scene({ title:"The gradient of a curve", fig:true, gap:54, size:28 },
@@ -589,7 +589,7 @@ add({ id:"al-differentiation", paced:1, title:"Differentiation", card:"@f{dy}{dx
     ["By the chain rule, multiply by the derivative of 4x, which is 4.", "!4e^{4x}", s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 }))])] });
 
 // 11. INTEGRATION
-add({ id:"al-integration", paced:1, title:"Integration", card:"@i{a}{b} f(x) dx", blurb:"Areas under curves, substitution, and integration by parts.", topics:["Integration"], practise:boards("Integration"),
+add({ id:"al-integration", sound:2, paced:1, title:"Integration", card:"@i{a}{b} f(x) dx", blurb:"Areas under curves, substitution, and integration by parts.", topics:["Integration"], practise:boards("Integration"),
   prior:[{ ...pick("Differentiate x⁴", "4x³", "x⁵/5", "That's integrating.", "4x⁴", "Take one off the power."), why:"Bring the power down and take one off it: 4x³.", see:"Differentiation" }, { ...pick("Differentiate ln x", "1/x", "eˣ", "That's the derivative of eˣ.", "x", "It's one over x."), why:"The derivative of ln x is 1/x.", see:"Differentiation" }],
   scenes:[
   scene({ title:"Area from thin strips", fig:true, gap:58, size:28 },
@@ -637,7 +637,7 @@ add({ id:"al-integration", paced:1, title:"Integration", card:"@i{a}{b} f(x) dx"
     ["Differentiating sin 2x gives 2 cos 2x, so divide by 2.", "!@f{1}{2}sin 2x + c", s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 }))])] });
 
 // 12. DIFFERENTIAL EQUATIONS
-add({ id:"al-differential", paced:1, title:"Differential equations", card:"@f{dy}{dx} = ky", blurb:"Set one up from words, separate the variables, and find the constant.", topics:["Differential equations"], practise:boards("Differential equations", "Integration", "Integration", "Integration"),
+add({ id:"al-differential", sound:2, paced:1, title:"Differential equations", card:"@f{dy}{dx} = ky", blurb:"Set one up from words, separate the variables, and find the constant.", topics:["Differential equations"], practise:boards("Differential equations", "Integration", "Integration", "Integration"),
   prior:[{ ...pick("What is ∫ 1/y dy?", "ln |y| + c", "y⁰ + c", "The power rule fails for y⁻¹.", "−1/y² + c", "That's the derivative."), why:"The integral of 1/y is ln |y| + c.", see:"Integration" }, { ...pick("If ln y = 2x, what is y?", "e²ˣ", "2eˣ", "The whole of 2x goes in the power."), why:"Take e to both sides: y = e²ˣ.", see:"Exponentials and logarithms" }],
   scenes:[
   scene({ title:"What one says", fig:true, gap:54, size:28 },
@@ -703,7 +703,7 @@ add({ id:"al-differential", paced:1, title:"Differential equations", card:"@f{dy
     ["y² = 9 + 4 = 13, so y = 3.61.", "!y = @r{13} = 3.61", s=>s.at(.45, ()=>s.spot("sp2", "w3", { c:"c", pad:8 }))])] });
 
 // 13. VECTORS
-add({ id:"al-vectors", paced:1, title:"Vectors", card:"|@b{a}| = @r{x^{2} + y^{2} + z^{2}}", blurb:"Lengths, unit vectors, and proving that points lie on a line, in 2D and 3D.", topics:["Vectors"], practise:boards("Vectors"),
+add({ id:"al-vectors", sound:2, paced:1, title:"Vectors", card:"|@b{a}| = @r{x^{2} + y^{2} + z^{2}}", blurb:"Lengths, unit vectors, and proving that points lie on a line, in 2D and 3D.", topics:["Vectors"], practise:boards("Vectors"),
   prior:[{ ...type("A right-angled triangle has short sides 6 and 8. How long is the hypotenuse?", 10, "36 + 64 = 100"), why:"√(6² + 8²) = √100 = 10." }, { ...type("What is 2 − (−3)?", 5, "Taking away a negative means adding."), why:"2 − (−3) = 2 + 3 = 5." }],
   scenes:[
   scene({ title:"Example 1: from A to B", fig:true, gap:54, size:28 },

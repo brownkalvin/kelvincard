@@ -25,7 +25,7 @@ const vennBase = s=>{
   s.text("st", "S", 268, 122, { size:25, c:"b", bold:true });
 };
 
-stats({ id:"al-probability", title:"Probability and Venn diagrams", card:"P(A|B) = @f{P(A ∩ B)}{P(B)}", blurb:"Venn diagrams, independence and conditional probability.", topics:["Probability"], practise:boards("Probability"),
+stats({ id:"al-probability", sound:2, title:"Probability and Venn diagrams", card:"P(A|B) = @f{P(A ∩ B)}{P(B)}", blurb:"Venn diagrams, independence and conditional probability.", topics:["Probability"], practise:boards("Probability"),
   prior:[{ ...type("P(rain) = 0.3. What is P(no rain)?", 0.7, "They add up to 1."), why:"The two probabilities add up to 1, so it's 1 − 0.3 = 0.7." }, { ...type("What is 0.4 × 0.5?", 0.2, "4 × 5 = 20, then two decimal places."), why:"0.4 × 0.5 = 0.20." }],
   scenes:[
   scene({ title:"Example 1: a Venn diagram", fig:true, gap:60 },
@@ -72,7 +72,7 @@ stats({ id:"al-probability", title:"Probability and Venn diagrams", card:"P(A|B)
     ["That matches P(A) on its own, so A and B are independent.", "~P(A ∣ B) = P(A)", { say:"That matches the probability of Eh on its own, so Eh and B are independent.", draw:s=>s.at(.5, ()=>s.spot("sind", "w4", { c:"c" })) }])] });
 
 const normF = (mu, sd)=>x=>Math.exp(-(((x-mu)/sd)**2)/2)/(sd*Math.sqrt(2*Math.PI));
-stats({ id:"al-distributions", title:"Binomial and normal distributions", card:"X ~ N(μ, σ^{2})", blurb:"When to use each one, how to find probabilities, and working backwards.", topics:["Statistical distributions", "Distributions"], practise:boards("Statistical distributions", "Statistical distributions", "Distributions", "Distributions"),
+stats({ id:"al-distributions", sound:2, title:"Binomial and normal distributions", card:"X ~ N(μ, σ^{2})", blurb:"When to use each one, how to find probabilities, and working backwards.", topics:["Statistical distributions", "Distributions"], practise:boards("Statistical distributions", "Statistical distributions", "Distributions", "Distributions"),
   prior:[{ ...type("How many ways can you choose 2 things from 5?", 10, "It's ⁵C₂ on your calculator."), why:"⁵C₂ = 10." }, { ...type("What is 0.2² to 2 decimal places?", 0.04, "0.2 × 0.2"), why:"0.2 × 0.2 = 0.04." }],
   scenes:[
   scene({ title:"Example 1: binomial", fig:true, gap:58 },
@@ -105,7 +105,7 @@ stats({ id:"al-distributions", title:"Binomial and normal distributions", card:"
     ["First subtract the mean: 44 minus 50 is −6.", "44 − 50 = −6", { say:"First subtract the mean: forty four minus fifty is minus six." }],
     ["Now divide by the standard deviation 4 to get −1.5.", "!z = @f{−6}{4} = −1.5", { say:"Now divide by the standard deviation four to get minus one point five." }])] });
 
-stats({ id:"al-hypothesis", title:"Hypothesis testing", card:"H_{0}: p = 0.5", blurb:"Set up a test, find the probability, and write a conclusion that gets the marks.", topics:["Statistical hypothesis testing", "Hypothesis testing"], practise:boards("Statistical hypothesis testing", "Statistical hypothesis testing", "Hypothesis testing", "Hypothesis testing"),
+stats({ id:"al-hypothesis", sound:2, title:"Hypothesis testing", card:"H_{0}: p = 0.5", blurb:"Set up a test, find the probability, and write a conclusion that gets the marks.", topics:["Statistical hypothesis testing", "Hypothesis testing"], practise:boards("Statistical hypothesis testing", "Statistical hypothesis testing", "Hypothesis testing", "Hypothesis testing"),
   prior:[{ ...pick("X is B(10, 0.5). Which event is \"at least 8\"?", "X ≥ 8", "X > 8", "That misses out 8 itself.", "X ≤ 8", "That's at most 8."), why:"\"At least 8\" includes 8, so it's X ≥ 8.", see:"Statistical distributions" }],
   scenes:[
   scene({ title:"The idea", fig:true, gap:60 },
@@ -138,7 +138,7 @@ stats({ id:"al-hypothesis", title:"Hypothesis testing", card:"H_{0}: p = 0.5", b
     ["Last one. Which is the best conclusion when you reject H₀?", `#"writing a conclusion"`, { say:"Last one. Which is the best conclusion when you reject the null hypothesis?", ask:pick("Choose one.", "There is evidence that more than half of throws are heads", "The coin is definitely biased", "A test never proves it for certain.", "H₀ is false", "Say it in context, and not as a certainty.") }],
     ["Always put it in context, and say there is evidence, never proof.", `!"evidence, not proof"`])] });
 
-mech({ id:"al-kinematics", title:"Kinematics", card:"v^{2} = u^{2} + 2as", blurb:"The suvat equations, velocity-time graphs, and using calculus when acceleration changes.", topics:["Kinematics"], practise:boards("Kinematics"),
+mech({ id:"al-kinematics", sound:2, title:"Kinematics", card:"v^{2} = u^{2} + 2as", blurb:"The suvat equations, velocity-time graphs, and using calculus when acceleration changes.", topics:["Kinematics"], practise:boards("Kinematics"),
   prior:[{ ...pick("Differentiate 2t³", "6t²", "6t³", "Take one off the power.", "2t²", "Multiply by the 3."), why:"3 × 2 = 6, and the power drops to 2: 6t²." }, { ...type("Solve 20 = 2a", 10, "Divide by 2."), why:"a = 20 ÷ 2 = 10." }],
   scenes:[
   scene({ title:"Example 1: suvat", fig:true, gap:58 },
@@ -182,7 +182,7 @@ mech({ id:"al-kinematics", title:"Kinematics", card:"v^{2} = u^{2} + 2as", blurb
     ["Substitute t = 2: 3 times 4 minus 3 is 9.", "!v = 3 × 4 − 3 = 9"])] });
 
 const slope = (s, k, o = {})=>{ s.path(k, "M30 320H290L290 170Z", { width:4, stroke:"ink" }); s.path(k+"an", "M82 320A52 52 0 0 0 75 294", { width:2.5, stroke:"sub" }); s.math(k+"t", o.angle||"30°", 118, 312, { size:21, c:"sub" }); };
-mech({ id:"al-forces", title:"Forces and Newton's laws", card:"F = ma", blurb:"Connected objects, slopes and friction, starting from a good diagram.", topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"], practise:boards("Forces and Newton's laws", "Forces and Newton’s laws", "Forces and Newton’s laws", "Forces and motion"),
+mech({ id:"al-forces", sound:2, title:"Forces and Newton's laws", card:"F = ma", blurb:"Connected objects, slopes and friction, starting from a good diagram.", topics:["Forces and Newton's laws", "Forces and Newton’s laws", "Forces and motion"], practise:boards("Forces and Newton's laws", "Forces and Newton’s laws", "Forces and Newton’s laws", "Forces and motion"),
   prior:[{ ...type("What is the weight of a 5 kg box, in newtons? Take g = 9.8.", 49, "W = mg"), why:"W = mg = 5 × 9.8 = 49 N." }, { ...type("What is 20 sin 30°?", 10, "sin 30° = 0.5"), why:"sin 30° = 0.5, so it's 10.", see:"Trigonometry" }],
   scenes:[
   scene({ title:"Example 1: a car and trailer", gap:58, top:180 },
@@ -221,7 +221,7 @@ mech({ id:"al-forces", title:"Forces and Newton's laws", card:"F = ma", blurb:"C
     ["Last one. R = 50 newtons and μ = 0.3. What's the most friction there can be?", "#R = 50,  μ = 0.3", type("Friction =", 15, "μ × R", { unit:"N" })],
     ["0.3 times 50 gives 15 newtons.", `!F = 15 "N"`])] });
 
-mech({ id:"al-projectiles", title:"Projectiles", card:"x = ut cosθ", blurb:"Split the motion into across and up, then solve each one on its own.", topics:["Projectiles"], practise:boards("Projectiles", "Kinematics", "Kinematics", "Kinematics"),
+mech({ id:"al-projectiles", sound:2, title:"Projectiles", card:"x = ut cosθ", blurb:"Split the motion into across and up, then solve each one on its own.", topics:["Projectiles"], practise:boards("Projectiles", "Kinematics", "Kinematics", "Kinematics"),
   prior:[{ ...pick("A 20 m/s velocity is at 30° above horizontal. What's its horizontal part?", "20 cos 30°", "20 sin 30°", "That's the vertical part."), why:"The side next to the angle uses cos, so it's 20 cos 30°.", see:"Trigonometry" }, { ...type("An object falls from rest. How far does it fall in 2 s? Take g = 9.8.", 19.6, "s = ½gt²"), why:"s = ½ × 9.8 × 2² = 19.6 m.", see:"Kinematics" }],
   scenes:[
   scene({ title:"Two motions at once", fig:true, gap:60 },
@@ -264,7 +264,7 @@ const beam2 = s=>{
   s.text("at", "A", 90, 174, { size:24, c:"c", bold:true }); s.text("bt", "B", 412, 174, { size:24, c:"c", bold:true });
   s.arrow("w", 320, 52, 320, 112, { stroke:"d", width:4 }); s.text("wt", "200 N", 320, 40, { size:22, c:"d", bold:true });
 };
-mech({ id:"al-moments", title:"Moments", card:`"moment" = Fd`, blurb:"Turning effects, balanced beams, and choosing the best point to take moments about.", topics:["Moments"], practise:boards("Moments"),
+mech({ id:"al-moments", sound:2, title:"Moments", card:`"moment" = Fd`, blurb:"Turning effects, balanced beams, and choosing the best point to take moments about.", topics:["Moments"], practise:boards("Moments"),
   prior:[{ ...type("Solve 3x + 12 = 30", 6, "Take off 12, then divide by 3."), why:"3x = 18, so x = 6." }, { ...pick("A beam is at rest. What's true of the forces?", "Upward and downward forces are equal", "There are no forces", "Its weight still acts."), why:"At rest, the forces balance: up equals down.", see:"Forces and Newton's laws" }],
   scenes:[
   scene({ title:"Example 1: a see-saw", gap:58, top:242 },

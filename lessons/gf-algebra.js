@@ -7,7 +7,7 @@ const strike = (s, id, at = .5)=>s.at(at, ()=>{ const b = s.items[id].el.getBBox
 // ---------- Expressions ----------
 const tile = (s, id, x, y, k)=>{ s.group(id, { x, y, enter:"fade" }); s.rect(id+"r", 0, 0, k==="a" ? 60 : 32, 32, { in:id, fill:k==="a" ? "a" : "b", fade:.3, stroke:k==="a" ? "a" : "b", width:2.5, enter:false }); s.math(id+"t", k, k==="a" ? 30 : 16, 23, { in:id, size:22, enter:false }); };
 const card = (s, id, x, y, t, c, w = 96)=>{ s.group(id, { x, y, enter:"fade" }); s.rect(id+"r", -w/2, -24, w, 48, { in:id, fill:c, fade:.18, stroke:c, width:2.5, rx:9, enter:false }); s.math(id+"t", t, 0, 10, { in:id, size:26, c, bold:true, enter:false }); };
-add({ id:"gf-simplify", title:"Simplifying expressions", topics:["Expressions and simplifying"], card:"5a + 3b", blurb:"Collect like terms, multiply terms, and write your own expressions.",
+add({ id:"gf-simplify", sound:2, title:"Simplifying expressions", topics:["Expressions and simplifying"], card:"5a + 3b", blurb:"Collect like terms, multiply terms, and write your own expressions.",
   prior:[
     { ...type("What is 3 − 8?", -5, "Start at 3 and count down 8. You go past zero.", { slips:[[5, "That's 8 − 3. Start at 3 and go down 8."], [-11, "The 3 is positive, so start at 3, not at −3."]] }), why:"Start at 3 and go down 8. You pass zero and stop at −5.", see:"Place value, ordering and negatives" },
     { ...type("What is 2 × 2 × 2?", 8, "Do 2 × 2 first, then times by 2 again.", { slips:[[6, "That's 2 + 2 + 2. This is a multiplication."]] }), why:"2 × 2 = 4 and 4 × 2 = 8. We can write it as 2³.", see:"Powers, roots and standard form" } ],
@@ -52,7 +52,7 @@ add({ id:"gf-simplify", title:"Simplifying expressions", topics:["Expressions an
 // ---------- Formulae ----------
 const P1 = 10, bx = 20;       // one pound is 10 wide
 const pill = (s, id, x, y, t, c = "a", w = 110)=>{ s.rect(id, x-w/2, y-28, w, 56, { fill:c, fade:.16, stroke:c, width:3, rx:9 }); s.text(id+"t", t, x, y+10, { size:29, bold:true }); };
-add({ id:"gf-formulae", title:"Using and rearranging formulae", topics:["Formulae and substitution"], card:"C = 4h + 6", blurb:"Put numbers into a formula, work backwards, and change the subject.",
+add({ id:"gf-formulae", sound:2, title:"Using and rearranging formulae", topics:["Formulae and substitution"], card:"C = 4h + 6", blurb:"Put numbers into a formula, work backwards, and change the subject.",
   prior:[
     { ...type("What is 3 × −4?", -12, "3 × 4 = 12. One of the numbers is negative, so what's the sign?", { slips:[[12, "A positive times a negative gives a negative."], [-1, "That's 3 + −4. This is a multiplication."]] }), why:"3 lots of −4 is −12.", see:"Place value, ordering and negatives" },
     { ...type("Solve 3x + 2 = 14", 4, "Take away 2 first, then divide by 3.", { label:"x =", slips:[[12, "That's 3x. Now divide by 3."]] }), why:"Take 2 from both sides to get 3x = 12. Then divide by 3, so x = 4.", see:"Linear equations and inequalities" } ],
@@ -100,7 +100,7 @@ const machine = (s, ops, i, o, y = 110)=>{ s.text("li", "input", 62, y-34, { siz
 const mid = (s, t, y = 110)=>s.text("mid", t, 318, y-14, { size:26, c:"b", bold:true });
 const back = (s, ops, y = 205)=>{ s.arrow("q1", 540, y, 488, y, { stroke:"b" }); s.arrow("q2", 362, y, 278, y, { stroke:"b" }); s.arrow("q3", 152, y, 98, y, { stroke:"b" }); pill(s, "n2", 425, y, ops[1], "b"); pill(s, "n1", 215, y, ops[0], "b"); };
 const ends = (s, i, m, o, y = 205)=>{ if(o) s.text("bo", o, 578, y+12, { size:36, c:"b", bold:true }); if(m) s.text("bm", m, 322, y-14, { size:26, c:"b", bold:true }); if(i) s.text("bi", i, 62, y+12, { size:36, c:"b", bold:true }); };
-add({ id:"gf-machines", title:"Number machines", topics:["Number machines"], card:"× 3  →  − 4", blurb:"Find the output, work back to the input, and fill in a missing box.",
+add({ id:"gf-machines", sound:2, title:"Number machines", topics:["Number machines"], card:"× 3  →  − 4", blurb:"Find the output, work back to the input, and fill in a missing box.",
   prior:[
     { ...pick("What undoes × 3?", "÷ 3", "− 3", "Subtracting undoes adding.", "× 3", "That multiplies by 3 again."), why:"Dividing undoes multiplying, so ÷ 3 undoes × 3." },
     { ...type("What is −2 + 6?", 4, "Start at −2 and go up 6.", { slips:[[8, "The 2 is negative. Start below zero, at −2."], [-8, "That's going down 6. Adding goes up."], [-4, "You go up past zero, so the answer is positive."]] }), why:"Start at −2 and go up 6. You pass zero and stop at 4.", see:"Place value, ordering and negatives" } ],
@@ -144,7 +144,7 @@ add({ id:"gf-machines", title:"Number machines", topics:["Number machines"], car
 // ---------- Sequences ----------
 const cross = (s, id, n, x, y, d = 14)=>{ s.dot(id+"c", x, y, 6, { fill:"b" }); for(let k = 1; k<=n; k++) [[1, 0], [-1, 0], [0, 1], [0, -1]].forEach(([a, b], j)=>s.dot(id+k+j, x+a*k*d, y+b*k*d, 5.5, { fill:"a" })); s.text(id+"t", String(n), x, 275, { size:22, c:"sub" }); };
 const cols = [270, 350, 430, 510], line4 = (s, id, label, y, v, c)=>{ s.math(id, label, 150, y, { size:27, c }); v.forEach((t, i)=>s.text(id+i, String(t), cols[i], y, { size:30, c, bold:c!=="sub" })); };
-add({ id:"gf-sequences", title:"Sequences and the nth term", topics:["Sequences"], subjects:"gcse-maths-", practise:both("Sequences"), card:"5, 9, 13, …, 4n + 1", blurb:"Find the nth term, use it, and spot whether a number is in a sequence.",
+add({ id:"gf-sequences", sound:2, title:"Sequences and the nth term", topics:["Sequences"], subjects:"gcse-maths-", practise:both("Sequences"), card:"5, 9, 13, …, 4n + 1", blurb:"Find the nth term, use it, and spot whether a number is in a sequence.",
   prior:[
     { ...type("What is 4 × 5 + 1?", 21, "Multiply before you add.", { slips:[[24, "You added first. Do 4 × 5, then add 1."]] }), why:"Multiply first. 4 × 5 = 20, and one more is 21.", see:"Order of operations" },
     { ...pick("What does 3n mean?", "3 × n", "3 + n", "A number next to a letter means multiply.", "A number in the thirties", "The n isn't a digit. It stands for a number."), why:"A number next to a letter means multiply, so 3n is 3 × n.", see:"Expressions and simplifying" } ],
@@ -190,7 +190,7 @@ add({ id:"gf-sequences", title:"Sequences and the nth term", topics:["Sequences"
 // ---------- Simultaneous equations ----------
 const Q = 38;                  // one pound is 38 wide: pasty £2.50, juice £2
 const food = (s, id, x, y, k)=>{ const w = (k==="p" ? 2.5 : 2)*Q; s.rect(id, x, y, w, 50, { fill:k==="p" ? "a" : "b", fade:.25, stroke:k==="p" ? "a" : "b" }); s.text(id+"t", k==="p" ? "pasty" : "juice", x+w/2, y+33, { size:22 }); };
-add({ id:"gf-simultaneous", title:"Simultaneous equations", topics:["Simultaneous equations"], subjects:"gcse-maths-", practise:both("Simultaneous equations"), card:"5x + 2y = 24,  3x + 2y = 16", blurb:"Find two unknowns at once, by making one of them disappear.",
+add({ id:"gf-simultaneous", sound:2, title:"Simultaneous equations", topics:["Simultaneous equations"], subjects:"gcse-maths-", practise:both("Simultaneous equations"), card:"5x + 2y = 24,  3x + 2y = 16", blurb:"Find two unknowns at once, by making one of them disappear.",
   prior:[
     { ...type("2x + y = 10 and x = 3. What is y?", 4, "2x is 6. What do you add to get 10?", { label:"y =", slips:[[7, "2x means 2 × 3, which is 6."], [-13, "2x is 6, not 23."]] }), why:"2 × 3 = 6, and 6 + 4 = 10. So y = 4.", see:"Formulae and substitution" },
     { ...pick("Multiply x + 2y by 3", "3x + 6y", "3x + 2y", "The 2y needs multiplying as well.", "x + 6y", "The x needs multiplying as well.", "9xy", "x and 2y aren't like terms, so they can't be joined."), why:"Multiply both terms by 3. That gives 3x + 6y.", see:"Expanding and factorising" } ],

@@ -15,7 +15,6 @@
         "year": "",
         "paper": "",
         "subtopic": "Tracing integer division and remainders",
-        "inspiredBy": "AQA GCSE Computer Science Paper 1A (June 2023) style: Tracing integer division and remainders",
         "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-1/June%202023%20QP%20-%20Paper%201A%20AQA%20Computer%20Science%20GCSE.pdf"
       },
       {
@@ -26,10 +25,9 @@
           "Work through the loop one value at a time."
         ],
         "solution": "The values tested are 4, 7, 2 and 9. [B1]\nOnly 7 and 9 satisfy the condition. [B1]\nThe output is 16. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Tracing algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-01b",
@@ -39,10 +37,9 @@
           "Keep a running value of count."
         ],
         "solution": "The values greater than 5 are identified. [B1]\n6 and 8 satisfy the condition. [B1]\nThe output is 2. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Tracing algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-01c",
@@ -52,10 +49,9 @@
           "Make a small trace table for x and y."
         ],
         "solution": "The loop runs while x is 3, 6 and 9. [B1]\ny changes 1 → 2 → 4 → 8. [B1]\nThe output is 8. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Tracing algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-02a",
@@ -65,10 +61,9 @@
           "State the key requirement for binary search."
         ],
         "solution": "Binary search checks the middle item. [B1]\nIt discards half of the remaining search area after each comparison. [B1]\nLinear search may inspect items one by one from the start. [B1]\nTherefore binary search grows much more slowly in comparisons for a sorted list. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Searching algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-02b",
@@ -78,10 +73,9 @@
           "Think: middle, discard half, repeat."
         ],
         "solution": "Compare 372 with the middle ID. [B1]\nIf 372 is smaller, continue with the lower half; if larger, use the upper half. [B1]\nRepeat by checking the middle of the remaining half. [B1]\nStop when 372 is found or no items remain. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Searching algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-02c",
@@ -91,10 +85,9 @@
           "What condition does binary search require?"
         ],
         "solution": "Linear search does not require the data to be sorted. [B1]\nIt can therefore be used directly on an unsorted collection. [B1]\nSorting first could add unnecessary work for a small or one-off search. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Searching algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-03a",
@@ -105,10 +98,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Compare 7 and 3 and swap → [3,7,5,2]. [B1]\nCompare 7 and 5 and swap → [3,5,7,2]. [B1]\nCompare 7 and 2 and swap → [3,5,2,7]. [B1]\nThe list after one pass is [3,5,2,7]. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Sorting algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-03b",
@@ -119,10 +111,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "The sorted part before inserting 4 is [2,6,9]. [B1]\nMove 9 one position right. [B1]\nMove 6 one position right. [B1]\nInsert 4 after 2, giving [2,4,6,9,8]. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Sorting algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-03c",
@@ -133,10 +124,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "The original list is divided into smaller sublists. [B1]\nThe sublists are repeatedly divided until very small. [B1]\nSmall sorted lists are merged together in order. [B1]\nThe solution is built by combining the results of the smaller problems. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Sorting algorithms",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-04a",
@@ -147,10 +137,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Decomposition splits the system into smaller parts such as login, club search and booking. [B1]\nEach smaller part can be designed or tested separately. [B1]\nAbstraction removes details that are not relevant to the current problem. [B1]\nThis reduces complexity and helps developers focus on essential data and behaviour. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Decomposition and abstraction",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-04b",
@@ -161,10 +150,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Decomposition could separate map loading from route calculation. [B1]\nDecomposition could separate route calculation from displaying directions. [B1]\nAbstraction could model a junction as a node rather than every physical detail. [B1]\nAbstraction could keep only route-relevant properties such as distance or travel time. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Decomposition and abstraction",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-algorithms-04c",
@@ -175,10 +163,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "Decomposition breaks the game into smaller tasks or modules. [B1]\nFor example, input, scoring and collision detection can be separate modules. [B1]\nAbstraction represents only important features and hides unnecessary detail. [B1]\nFor example, a player can be represented by position, health and score rather than every real-world property. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Decomposition and abstraction",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Fundamentals of algorithms family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-merge",
@@ -224,7 +211,6 @@
         "year": "",
         "paper": "",
         "subtopic": "String functions and conditional validation",
-        "inspiredBy": "AQA GCSE Computer Science Paper 1A (June 2023) style: String functions and conditional validation",
         "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-1/June%202023%20QP%20-%20Paper%201A%20AQA%20Computer%20Science%20GCSE.pdf"
       },
       {
@@ -236,10 +222,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Input n. [B1]\nUse a condition equivalent to n >= 10 AND n <= 20. [B1]\nOutput \"valid\" when the condition is true. [B1]\nUse an ELSE branch or no output when false. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Selection and iteration",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-01b",
@@ -250,10 +235,9 @@
           "Break the task into input, processing/condition, and output before writing the final statement or algorithm."
         ],
         "solution": "Create a variable to store the input. [B1]\nUse a loop that continues while the password is not ORBIT7. [B1]\nInput a new password inside the loop. [B1]\nThe loop stops once the correct value is entered. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Selection and iteration",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-01c",
@@ -264,10 +248,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Use a count-controlled loop from 1 to 5. [B1]\nCalculate i × i inside the loop. [B1]\nOutput the result for each iteration. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Selection and iteration",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-02a",
@@ -278,10 +261,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Set largest to the first array element. [B1]\nLoop through the remaining elements. [B1]\nReplace largest whenever the current value is greater. [B1]\nOutput largest after the loop. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Arrays and lists",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-02b",
@@ -292,10 +274,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "Initialise a counter to zero. [B1]\nLoop through every array element. [B1]\nTest whether the first character is A. [B1]\nIncrement the counter when the test is true. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Arrays and lists",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-02c",
@@ -306,10 +287,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Use one loop to visit each day. [B1]\nUse a second loop inside it to visit each reading for that day. [B1]\nAccess the element using both indexes. [B1]\nThis visits all 7 × 4 = 28 readings. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Arrays and lists",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-03a",
@@ -320,10 +300,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "The validation code is written once rather than duplicated. [B1]\nCalls to the subroutine make the main program easier to read. [B1]\nA correction can be made in one place and reused everywhere. [B1]\nThe subroutine can be tested independently. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Subroutines",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-03b",
@@ -334,10 +313,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "8 and 3 are passed as arguments. [B1]\nThey are received by the parameters length and width. [B1]\nThe calculation is 8 × 3. [B1]\nThe returned value is 24. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Subroutines",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-03c",
@@ -348,10 +326,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "A parameter supplies input data to a subroutine. [B1]\nIt is available for the subroutine to use in its processing. [B1]\nA return value is data sent back to the calling part of the program. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Subroutines",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-04a",
@@ -362,10 +339,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "A normal value could be 15 and should be accepted. [B1]\nA boundary value could be 11 or 18 and should be accepted. [B1]\nAn invalid value could be 10 or 19 and should be rejected. [B1]\nExpected results should be recorded so actual output can be compared with them. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Testing and debugging",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-04b",
@@ -376,10 +352,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "The failure happens while the program is running, so it is a runtime error. [B1]\nCheck whether count is zero before division. [B1]\nHandle the zero case separately or prevent invalid input. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Testing and debugging",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-programming-04c",
@@ -390,10 +365,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "The program runs but gives an incorrect result, so this is a logic error. [B1]\nThe VAT amount alone should be price × 0.2. [B1]\nTesting with a known price would reveal the incorrect output. [B1]",
-        "paper": "Paper 1 – Computational thinking and programming skills",
+        "paper": "",
         "subtopic": "Testing and debugging",
-        "inspiredBy": "AQA 8525 Paper 1 – Computational thinking and programming skills – Programming family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-twod",
@@ -439,7 +413,6 @@
         "year": "",
         "paper": "",
         "subtopic": "Sampled audio and storage",
-        "inspiredBy": "AQA GCSE Computer Science Paper 2 (June 2023) style: Sampled audio and storage",
         "link": "https://pmt.physicsandmathstutor.com/download/Computer-Science/GCSE/Past-Papers/AQA/New-Spec/Paper-2/June%202023%20QP%20-%20Paper%202%20AQA%20Computer%20Science%20GCSE.pdf"
       },
       {
@@ -451,10 +424,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Use place values 128, 64, 32, 16, 8, 4, 2, 1. [B1]\nAdd the place values for the 1 bits: 128 + 32 + 16 + 4 + 2. [B1]\nThe denary value is 182. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary and hexadecimal",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-01b",
@@ -465,10 +437,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "93 = 64 + 16 + 8 + 4 + 1. [B1]\nSet those place-value bits to 1. [B1]\nThe 8-bit result is 01011101. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary and hexadecimal",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-01c",
@@ -479,10 +450,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "7 in hexadecimal is 0111 in binary. [B1]\nD is 13, which is 1101 in binary. [B1]\nSo 7D = 01111101 in binary. [B1]\nIts denary value is 7×16 + 13 = 125. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary and hexadecimal",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-02a",
@@ -493,10 +463,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "01101101 is 109. [B1]\n00010111 is 23. [B1]\n109 + 23 = 132. [B1]\n132 in 8-bit binary is 10000100. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary arithmetic and overflow",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-02b",
@@ -507,10 +476,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "11110000 is 240. [B1]\n00110000 is 48. [B1]\nThe sum is 288. [B1]\nThe largest 8-bit unsigned value is 255, so 288 cannot be represented in 8 bits. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary arithmetic and overflow",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-02c",
@@ -521,10 +489,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "11111111 represents 255. [B1]\nAdding 1 gives 256. [B1]\n256 requires a ninth bit. [B1]\nThe 8-bit result wraps to 00000000 and an overflow/carry condition occurs. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Binary arithmetic and overflow",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-03a",
@@ -535,10 +502,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Number of pixels = 800 × 600 = 480000. [B1]\nEach pixel uses 24 bits. [B1]\nSize = 480000 × 24. [B1]\nThe uncompressed size is 11520000 bits. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Images and sound",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-03b",
@@ -549,10 +515,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "There are 44000 × 10 = 440000 samples. [B1]\nEach sample uses 16 bits. [B1]\nSize = 440000 × 16. [B1]\nThe uncompressed size is 7040000 bits. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Images and sound",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-03c",
@@ -563,10 +528,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A greater colour depth allows more distinct colours to be represented. [B1]\nThis can make colour changes more accurate or smoother. [B1]\nMore bits are stored for every pixel. [B1]\nTherefore the uncompressed file size increases. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Images and sound",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-04a",
@@ -577,10 +541,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "Lossless compression allows the original data to be reconstructed exactly. [B1]\nIt is suitable for program files or text where every bit matters. [B1]\nLossy compression permanently removes some data. [B1]\nIt is suitable for media such as photographs or audio where a small quality loss may be acceptable. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Compression",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-04b",
@@ -591,10 +554,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "AAAAA becomes A5. [B1]\nBB becomes B2. [B1]\nCCCCCC becomes C6. [B1]\nOne valid encoded form is A5 B2 C6. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Compression",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-data-representation-04c",
@@ -605,10 +567,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Compression reduces the number of bits that need to be sent. [B1]\nAt the same transmission rate, fewer bits take less time to transmit. [B1]\nThe benefit must be balanced against the processing needed to compress and decompress the data. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Compression",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of data representation family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-huffman",
@@ -655,10 +616,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "The PC stores the address of the next instruction. [B1]\nThe address is copied from the PC to the MAR. [B1]\nThe instruction at that memory address is fetched. [B1]\nThe fetched instruction is placed in the CIR ready to be decoded. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "CPU and fetch-decode-execute",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 01",
-        "year": "Current specification",
+        "year": "",
         "diagram": {
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 140\" width=\"100%\" role=\"img\"><text x=\"310\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-family=\"Arial\">Simplified fetch-decode-execute data path</text><rect x=\"20\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"68.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">PC</text><line x1=\"120\" y1=\"69\" x2=\"137\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 137 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"141\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"189.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">MAR</text><line x1=\"241\" y1=\"69\" x2=\"258\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 258 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"262\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"310.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">Memory</text><line x1=\"362\" y1=\"69\" x2=\"379\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 379 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"383\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"431.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">MDR</text><line x1=\"483\" y1=\"69\" x2=\"500\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 500 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"504\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"552.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">CIR</text></svg>",
           "alt": "Simplified CPU register and memory data path"
@@ -673,10 +633,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Cache stores frequently or recently used instructions/data close to the CPU. [B1]\nCache access is faster than accessing main memory. [B1]\nThis reduces the time the CPU waits for data. [B1]\nA larger/faster effective cache can therefore increase throughput for suitable workloads. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "CPU and fetch-decode-execute",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 01",
-        "year": "Current specification",
+        "year": "",
         "diagram": {
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 620 140\" width=\"100%\" role=\"img\"><text x=\"310\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-family=\"Arial\">Simplified fetch-decode-execute data path</text><rect x=\"20\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"68.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">PC</text><line x1=\"120\" y1=\"69\" x2=\"137\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 137 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"141\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"189.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">MAR</text><line x1=\"241\" y1=\"69\" x2=\"258\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 258 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"262\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"310.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">Memory</text><line x1=\"362\" y1=\"69\" x2=\"379\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 379 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"383\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"431.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">MDR</text><line x1=\"483\" y1=\"69\" x2=\"500\" y2=\"69\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 500 69 l -7 -5 v 10 z\" fill=\"currentColor\"/><rect x=\"504\" y=\"45\" width=\"96\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"552.0\" y=\"74\" text-anchor=\"middle\" font-size=\"14\" font-family=\"Arial\">CIR</text></svg>",
           "alt": "Simplified CPU register and memory data path"
@@ -691,10 +650,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "The control unit coordinates processor operations and issues control signals. [B1]\nIt decodes instructions and manages the fetch-decode-execute cycle. [B1]\nThe ALU performs arithmetic operations. [B1]\nThe ALU also performs logical/comparison operations. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "CPU and fetch-decode-execute",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-02a",
@@ -705,10 +663,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "RAM is usually volatile and loses its contents when power is removed. [B1]\nRAM stores programs and data currently in use. [B1]\nROM is non-volatile. [B1]\nROM can store instructions such as firmware that must persist. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Memory and storage",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-02b",
@@ -719,10 +676,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "An SSD has no moving mechanical parts. [B1]\nIt usually has lower access latency and faster random access. [B1]\nIt is more resistant to shock and usually quieter. [B1]\nThe trade-offs can include higher cost per GB or limited write endurance. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Memory and storage",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-02c",
@@ -733,10 +689,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Virtual memory uses secondary storage when there is insufficient RAM. [B1]\nIt allows more/larger programs to continue running than would fit in physical RAM alone. [B1]\nSecondary storage is much slower than RAM. [B1]\nHeavy use can therefore reduce performance substantially. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Memory and storage",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-03a",
@@ -747,10 +702,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "It manages memory. [B1]\nIt schedules/process-manages running programs. [B1]\nIt manages files and secondary storage. [B1]\nIt provides interfaces and manages peripheral devices/users. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Systems software",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-03b",
@@ -761,10 +715,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Utility software performs maintenance, protection or management tasks. [B1]\nAnti-malware software is an example. [B1]\nBackup software is an example. [B1]\nCompression, encryption or disk tools are also valid examples. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Systems software",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-03c",
@@ -775,10 +728,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Different hardware devices expose different interfaces or commands. [B1]\nA driver provides software that lets the operating system communicate with a particular device. [B1]\nThis hides hardware-specific details from application software. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Systems software",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-04a",
@@ -789,10 +741,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "A compiler translates a whole program before execution. [B1]\nIt can produce executable/object code that can be run again without retranslating. [B1]\nAn interpreter translates and executes code statement by statement. [B1]\nInterpreters can make testing/debugging convenient but usually add translation overhead during execution. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Translators and languages",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-04b",
@@ -803,10 +754,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "High-level code is closer to human-readable notation. [B1]\nComplex tasks can be expressed using fewer statements. [B1]\nIt is usually more portable across processor architectures. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Translators and languages",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-04c",
@@ -817,10 +767,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Assembly language uses mnemonics and symbolic operands. [B1]\nAn assembler translates assembly instructions into machine code. [B1]\nThe resulting machine code can be executed by the processor. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Translators and languages",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-05a",
@@ -831,10 +780,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "A AND B gives 0, 0, 0, 1. [B1]\nNOT inverts each result. [B1]\nQ is therefore 1, 1, 1, 0. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Boolean logic",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 05",
-        "year": "Current specification",
+        "year": "",
         "diagram": {
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"100%\"><text x=\"25\" y=\"50\" font-family=\"Arial\" font-size=\"16\">A</text><text x=\"25\" y=\"120\" font-family=\"Arial\" font-size=\"16\">B</text><line x1=\"45\" y1=\"45\" x2=\"120\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"45\" y1=\"115\" x2=\"120\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"120\" y=\"25\" width=\"85\" height=\"110\" rx=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"162\" y=\"85\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15\">AND</text><line x1=\"205\" y1=\"80\" x2=\"265\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"80\" r=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"282\" y=\"85\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">NOT</text><line x1=\"299\" y1=\"80\" x2=\"380\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"390\" y=\"85\" font-family=\"Arial\" font-size=\"16\">Q</text></svg>",
           "alt": "Two inputs feed an AND gate whose output is inverted by a NOT gate"
@@ -849,10 +797,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "Both parts of an AND condition must be true. [B1]\nThe person must be at least 18. [B1]\nThe person must also have ID. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Boolean logic",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 05",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-computer-systems-05c",
@@ -863,10 +810,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "OR is false only when both inputs are false. [B1]\nThe outputs are 0, 1, 1, 1. [B1]\nEither open sensor is sufficient to trigger the alarm. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Boolean logic",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Computer systems family 05",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-xor",
@@ -914,10 +860,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "In client-server, dedicated servers provide services or resources to clients. [B1]\nCentral management can make backups, accounts and security easier to control. [B1]\nIn peer-to-peer, devices can act as both clients and servers. [B1]\nPeer-to-peer can be simpler/cheaper for small networks but is harder to manage centrally. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Network types and models",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 01",
-        "year": "Current specification",
+        "year": "",
         "diagram": {
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"100%\"><circle cx=\"210\" cy=\"110\" r=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"210\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Switch</text><line x1=\"210\" y1=\"110\" x2=\"70\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"32\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"350\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"315\" y=\"32\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"350\" y=\"55\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"70\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"157\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"350\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"315\" y=\"157\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"350\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text></svg>",
           "alt": "A star network with four devices connected to a central switch"
@@ -932,10 +877,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "A LAN covers a relatively small/local geographic area. [B1]\nA LAN is typically owned or managed by one organisation. [B1]\nA WAN connects networks over a large geographic area. [B1]\nWAN links may rely on infrastructure owned by telecommunications providers. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Network types and models",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-01c",
@@ -946,10 +890,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "The network spans a large geographic area. [B1]\nIt connects separate local networks/sites. [B1]\nCommunication between the sites uses long-distance links rather than a single local network. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Network types and models",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-02a",
@@ -960,10 +903,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "HTTP/HTTPS defines how web requests and responses are exchanged. [B1]\nHTTPS adds encrypted/authenticated transport for web traffic. [B1]\nTCP provides reliable ordered delivery between applications. [B1]\nIP provides addressing and routing of packets across networks. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Protocols and layers",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-02b",
@@ -974,10 +916,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Each layer has a defined responsibility/interface. [B1]\nChanges within one layer can often be made without redesigning every other layer. [B1]\nDifferent manufacturers can implement compatible standards. [B1]\nLayering reduces complexity and supports modular design/troubleshooting. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Protocols and layers",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-02c",
@@ -988,10 +929,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "SMTP is used to send/transfer email between mail systems. [B1]\nIMAP is used by a client to access/manage email stored on a server. [B1]\nFTP is used to transfer files between systems. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Protocols and layers",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-03a",
@@ -1002,10 +942,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Use time = data size ÷ data rate. [B1]\nTime = 24 Mb ÷ 6 Mb/s. [B1]\nThe minimum time is 4 seconds. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Transmission calculations",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-03b",
@@ -1016,10 +955,9 @@
           "Work through the values in order and keep each intermediate step so you can check the final result."
         ],
         "solution": "Use time = size ÷ rate. [B1]\n900 ÷ 60 = 15. [B1]\nThe ideal transfer time is 15 seconds. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Transmission calculations",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-03c",
@@ -1030,10 +968,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "Latency is the delay before/while data travels through the network. [B1]\nBandwidth is the maximum amount of data that can be transmitted per unit time. [B1]\nA connection can have high bandwidth but still noticeable latency. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Transmission calculations",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-04a",
@@ -1044,10 +981,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "Failure of one end-device cable normally affects only that device. [B1]\nDevices can be added or removed without breaking a shared loop/bus. [B1]\nThe central switch is a single point whose failure can stop the network. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Topology and hardware",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 04",
-        "year": "Current specification",
+        "year": "",
         "diagram": {
           "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"100%\"><circle cx=\"210\" cy=\"110\" r=\"28\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"210\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Switch</text><line x1=\"210\" y1=\"110\" x2=\"70\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"32\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"55\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"350\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"315\" y=\"32\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"350\" y=\"55\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"70\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35\" y=\"157\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text><line x1=\"210\" y1=\"110\" x2=\"350\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"315\" y=\"157\" width=\"70\" height=\"36\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"350\" y=\"180\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12\">Device</text></svg>",
           "alt": "A star network with four devices connected to a central switch"
@@ -1062,10 +998,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A switch forwards frames between devices on the same local network. [B1]\nIt can use hardware/MAC addresses to direct local traffic. [B1]\nA router forwards packets between different networks. [B1]\nIt uses network/IP addresses and routing information to choose a path. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Topology and hardware",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-fundamentals-of-computer-networks-04c",
@@ -1076,10 +1011,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Wireless signals can suffer interference. [B1]\nSignal strength can decrease with distance or physical obstacles. [B1]\nShared radio channels can suffer congestion. [B1]\nWired links are generally less affected by these radio conditions. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Topology and hardware",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Fundamentals of computer networks family 04",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-tcpip",
@@ -1122,10 +1056,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "This is a phishing/social-engineering attack. [B1]\nThe attacker is trying to trick the user into revealing credentials. [B1]\nWarning signs can include a mismatched sender/domain or suspicious URL. [B1]\nUrgent language, unexpected attachments or requests for secrets are also warning signs. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Threats and social engineering",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-01b",
@@ -1136,10 +1069,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "Malware is malicious software designed to damage, disrupt or gain unauthorised access. [B1]\nExamples include ransomware, spyware or viruses. [B1]\nSocial engineering manipulates people into carrying out unsafe actions or revealing information. [B1]\nIt exploits human trust rather than only technical vulnerabilities. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Threats and social engineering",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-01c",
@@ -1150,10 +1082,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A brute-force attack repeatedly guesses passwords until one works. [B1]\nUse longer/strong passwords to increase the search space. [B1]\nRate limiting or account lockout slows repeated guesses. [B1]\nMulti-factor authentication can stop a guessed password being sufficient on its own. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Threats and social engineering",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-02a",
@@ -1164,10 +1095,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A firewall applies rules to incoming and outgoing network traffic. [B1]\nIt can block unwanted connections, ports or addresses. [B1]\nIt reduces exposure to unauthorised network access. [B1]\nIt does not remove the need for other controls such as patching and authentication. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Security controls",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-02b",
@@ -1178,10 +1108,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Updates can patch known vulnerabilities. [B1]\nAttackers may exploit unpatched weaknesses. [B1]\nApplying updates reduces the window in which known flaws can be used. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Security controls",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-02c",
@@ -1192,10 +1121,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "It requires evidence from more than one factor/category. [B1]\nA stolen or guessed password alone is therefore insufficient. [B1]\nAn attacker would also need the second factor such as a token/device/biometric. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Security controls",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-03a",
@@ -1206,10 +1134,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Encryption converts plaintext into ciphertext using a key. [B1]\nAn interceptor who does not have the required key should not be able to read the original data easily. [B1]\nThis protects confidentiality while data is in transit. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Encryption and authentication",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-03b",
@@ -1220,10 +1147,9 @@
           "Make a paired comparison: state what each term does, then give a clear difference between them."
         ],
         "solution": "Authentication checks who a user/entity is. [B1]\nAuthorisation determines what an authenticated user is allowed to access or do. [B1]\nA user can be authenticated successfully but still not be authorised for a particular resource. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Encryption and authentication",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-cyber-security-03c",
@@ -1234,10 +1160,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A hash is a one-way digest rather than the original password. [B1]\nThe site can compare a hash of an attempted password with the stored hash. [B1]\nIf the database is stolen, the exact plaintext passwords are not directly exposed. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Encryption and authentication",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Cyber security family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-pentest",
@@ -1280,10 +1205,9 @@
           "Use the wording of the question to decide which facts are relevant, then answer one mark point at a time."
         ],
         "solution": "STUDENT.StudentID is a suitable primary key for STUDENT. [B1]\nENTRY.EntryID is a suitable primary key for ENTRY. [B1]\nENTRY.StudentID is a foreign key referencing STUDENT.StudentID. [B1]\nThe relationship allows each entry to be linked to a student. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Relational database keys",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-relational-databases-and-sql-01b",
@@ -1294,10 +1218,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A primary key is used to distinguish one row from every other row. [B1]\nDuplicate key values would make a row ambiguous. [B1]\nUnique values allow reliable relationships and updates to target the intended record. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Relational database keys",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-relational-databases-and-sql-01c",
@@ -1308,10 +1231,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "A foreign key stores a value that refers to a primary key in another table. [B1]\nIt links related records across tables. [B1]\nIt can help enforce referential integrity between the tables. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Relational database keys",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-relational-databases-and-sql-02a",
@@ -1322,10 +1244,9 @@
           "Break the task into input, processing/condition, and output before writing the final statement or algorithm."
         ],
         "solution": "Use SELECT Title, Price. [B1]\nUse FROM BOOK. [B1]\nUse a WHERE condition on Genre. [B1]\nOne valid query is: SELECT Title, Price FROM BOOK WHERE Genre = 'Science'; [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "SQL SELECT queries",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-relational-databases-and-sql-02b",
@@ -1336,10 +1257,9 @@
           "Break the task into input, processing/condition, and output before writing the final statement or algorithm."
         ],
         "solution": "Select the Name field. [B1]\nUse a WHERE condition Mark >= 70. [B1]\nUse ORDER BY Name ASC. [B1]\nOne valid query is: SELECT Name FROM RESULT WHERE Mark >= 70 ORDER BY Name ASC; [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "SQL SELECT queries",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-relational-databases-and-sql-02c",
@@ -1350,10 +1270,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "SELECT specifies the fields/columns to return. [B1]\nFROM specifies the table or tables being queried. [B1]\nWHERE filters rows according to a condition. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "SQL SELECT queries",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Relational databases and SQL family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-join",
@@ -1397,10 +1316,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Location histories can reveal sensitive routines or places visited. [B1]\nA data breach could expose this information to unauthorised people. [B1]\nCollect only data that is necessary and give users meaningful control/consent. [B1]\nEncryption/access controls can also reduce the risk of unauthorised disclosure. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Privacy and ethics",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-01b",
@@ -1411,10 +1329,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Training data may contain bias that produces unfair decisions. [B1]\nApplicants may not understand how an automated decision was made. [B1]\nIncorrect rankings can materially affect people. [B1]\nHuman oversight, testing for bias and transparent criteria can reduce these concerns. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Privacy and ethics",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-01c",
@@ -1425,10 +1342,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Removing direct identifiers reduces the chance of linking records to named individuals. [B1]\nCombinations of remaining attributes may still allow re-identification. [B1]\nAnonymisation therefore needs careful design and may need aggregation or removal of rare attributes. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Privacy and ethics",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 01",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-02a",
@@ -1439,10 +1355,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Software source code and other creative works can be protected by copyright. [B1]\nUsers generally need permission/licensing to copy or distribute protected software. [B1]\nDevelopers must also respect licences for third-party code they use. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Legal and intellectual property",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-02b",
@@ -1453,10 +1368,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Personal data should be processed for legitimate/specified purposes. [B1]\nOnly necessary data should be collected and protected appropriately. [B1]\nPeople have rights relating to their personal data and organisations have responsibilities for security and handling. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Legal and intellectual property",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-02c",
@@ -1467,10 +1381,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "The copy may infringe copyright or the software licence. [B1]\nThe creator/rightsholder may lose revenue or control of distribution. [B1]\nUnauthorised files may also create security risks for the user. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Legal and intellectual property",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 02",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-03a",
@@ -1481,10 +1394,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Servers and cooling systems consume significant electrical energy. [B1]\nManufacture and replacement of hardware use raw materials and create electronic waste. [B1]\nUse efficient cooling/hardware and low-carbon energy sources. [B1]\nExtending hardware life and responsible recycling can reduce material impacts. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Environmental impacts",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-03b",
@@ -1495,10 +1407,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "It can reduce travel and associated fuel use/emissions. [B1]\nNetwork and data-centre infrastructure still consumes electricity. [B1]\nThe overall impact depends on factors such as travel avoided and energy source. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Environmental impacts",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-ethical-legal-and-environmental-impacts-03c",
@@ -1509,10 +1420,9 @@
           "Link each point to why it matters or what effect it has, rather than only naming the term."
         ],
         "solution": "Manufacturing requires energy and mined raw materials. [B1]\nDiscarded devices contribute to electronic waste. [B1]\nSome components contain materials that are difficult or hazardous to process. [B1]\nRepair, reuse and recycling can reduce these impacts. [B1]",
-        "paper": "Paper 2 – Computing concepts",
+        "paper": "",
         "subtopic": "Environmental impacts",
-        "inspiredBy": "AQA 8525 Paper 2 – Computing concepts – Ethical, legal and environmental impacts family 03",
-        "year": "Current specification"
+        "year": ""
       },
       {
         "id": "gcse-cs-aqa-bs-autonomous",

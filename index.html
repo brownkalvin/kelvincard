@@ -197,6 +197,7 @@ button:active:not(:disabled){transform:scale(.975);}
 .ink-bar button:not(.ink-swatch){color:var(--ink);}
 .ink-bar button:disabled{opacity:.45;cursor:default;}
 .ink-bar [data-ink-toggle][aria-pressed="true"],.ink-bar [data-ink-tool][aria-pressed="true"],.ink-bar [data-ink-finger][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.ink-bar button:not(.ink-swatch),.wk-foot button{display:inline-flex;align-items:center;justify-content:center;width:44px;min-height:44px;padding:0;}
 .ink-bar [hidden]{display:none;}
 .ink-set{display:inline-flex;gap:6px;align-items:center;}
 .ink-bar .ink-swatch{width:36px;padding:0;display:inline-flex;align-items:center;justify-content:center;}
@@ -224,9 +225,10 @@ button:active:not(:disabled){transform:scale(.975);}
 .wk-lines{list-style:none;margin:0;padding:0;}
 .wk-line{display:flex;align-items:center;gap:6px;border-bottom:1px solid var(--line);min-height:46px;}
 .wk-n{flex:none;width:22px;font-size:.78rem;color:var(--sub);}
-.wk-tex{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:7px 0;}
+.wk-tex{cursor:text;border-radius:8px;flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;padding:7px 0;}
 .wk-line button,.wk-foot button,.wk-ask button{min-height:36px;padding:5px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);font:600 .82rem var(--font);cursor:pointer;}
 .wk-line button{flex:none;width:36px;padding:0;}
+.wk-empty{color:var(--sub);}
 .wk-foot,.wk-ask .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
 .wk-foot button:disabled{opacity:.45;cursor:default;}
 .wk-note{margin:8px 0 0;font-size:.86rem;color:var(--sub);min-height:1.4em;}
@@ -235,15 +237,19 @@ button:active:not(:disabled){transform:scale(.975);}
 .wk-ask .yes{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
 .wk-edit{flex:1;min-width:0;font-size:1.15rem;padding:6px 8px;border:1px solid var(--accent);border-radius:9px;background:var(--panel);color:var(--ink);--caret-color:var(--accent);--selection-background-color:color-mix(in srgb,var(--accent) 25%,transparent);--selection-color:var(--ink);--contains-highlight-background-color:transparent;--placeholder-color:var(--accent);}
 math-field.wk-edit::part(menu-toggle),math-field.wk-edit::part(virtual-keyboard-toggle){display:none;}
-.ink-bar [data-wk][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
+.ink-bar [data-wk][aria-pressed="true"],.ink-bar [data-read][aria-pressed="true"],.ink-bar [data-read-slow][aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
 .ink-bar [data-wk="speak"].live::after{content:"";display:inline-block;width:8px;height:8px;margin-left:7px;border-radius:50%;background:currentColor;animation:wk-pulse 1.2s ease-in-out infinite;}
 @keyframes wk-pulse{50%{opacity:.25;}}
-.mkb{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--panel-2);border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(0,0,0,.14);touch-action:manipulation;user-select:none;-webkit-user-select:none;}
+.mkb{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--panel-2);border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(0,0,0,.14);touch-action:manipulation;user-select:none;-webkit-user-select:none;display:block;opacity:1;translate:0 0;transition:translate .28s var(--spring),opacity .2s var(--ease),display .28s;transition-behavior:allow-discrete;}
+@starting-style{ .mkb{opacity:0;translate:0 100%;} }
+.mkb:where([hidden],[data-closing]){opacity:0;translate:0 100%;pointer-events:none;transition-duration:.22s,.18s,.22s;}
 .mkb[hidden]{display:none;}
+@media (prefers-reduced-motion:reduce){ .mkb{translate:none;transition-duration:.1s;} @starting-style{ .mkb{translate:none;} } .mkb:where([hidden],[data-closing]){translate:none;} }
 .mkb-in{max-width:720px;margin:0 auto;}
 .mkb-tabs{display:flex;gap:4px;margin-bottom:5px;}
 .mkb-tabs button{flex:1;min-width:0;min-height:36px;border:none;border-radius:8px;background:transparent;color:var(--ink);font:600 .8rem var(--font);cursor:pointer;}
 .mkb-tabs [aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);}
+.mkb-tabs svg{display:block;margin:auto;}
 .mkb-keys{display:grid;gap:4px;}
 .mkb-keys button{min-width:0;height:44px;padding:0 2px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:500 1rem system-ui,"Segoe UI",sans-serif !important;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;white-space:nowrap;}
 .mkb-keys button.sm{font-size:.8rem !important;}
@@ -254,7 +260,7 @@ math-field.wk-edit::part(menu-toggle),math-field.wk-edit::part(virtual-keyboard-
 .mkb .mf b{font-weight:500;border-bottom:1.5px solid currentColor;padding:0 3px 2px;} .mkb .mf i{font-style:normal;padding:2px 3px 0;}
 .mkb sup,.mkb sub{font-size:.66em;line-height:0;}
 body.maths-keys{padding-bottom:var(--mk-h,270px);}
-body.maths-keys .prac-bar{bottom:var(--mk-h,270px);} @media (max-width:700px),(max-height:700px){ body.maths-keys .prac-bar{position:static;} }
+body.maths-keys .prac-bar{bottom:var(--mk-h,270px);transition:bottom .28s var(--spring);} @media (max-width:700px),(max-height:700px){ body.maths-keys .prac-bar{position:static;} }
 @media print{ .working,.mkb{display:none !important;} }
 .hintbox{
   margin-top:14px;padding:12px 16px;
@@ -407,6 +413,7 @@ a.reset:hover{color:var(--bad);opacity:1;}
 .diagram svg{max-width:100%;height:auto;}
 .diagram figcaption{font-size:.8rem;color:var(--sub);margin-top:6px;}
 mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;margin:.65em 0 !important;}
+@media screen and (max-width:700px){ .qprompt,.solbox{overflow-x:auto;overflow-y:hidden;} .qprompt{padding-bottom:4px;} }   /* a long line of maths scrolls instead of running off the card */
 
 /* Account Utility Bar */
 .acct-bar{
@@ -611,7 +618,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
   :root:not([data-theme="light"]) .calc-pill.non{background:rgba(255,159,10,.2);color:#ffbf52;}
 }
 
-/* GCSE Typed Answers & Tables */
+/* Typed Answers & Tables */
 .answer-box{
   margin:14px 0 4px;padding:16px;border:.5px solid var(--line);
   border-radius:16px;background:var(--fill-2);
@@ -621,8 +628,9 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 .try-dots{display:inline-flex;gap:6px;}
 .try-dot{width:10px;height:10px;border-radius:50%;background:var(--line);}
 .try-dot.used{background:var(--bad);}
-.ans-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;}
-.ans-row input{margin:0;flex:1;font-size:1.05rem;background:var(--panel);border:.5px solid var(--line);}
+.ans-row{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+.ans-row input{margin:0;flex:1 1 120px;min-width:110px;font-size:max(1rem,1.05em);background:var(--panel);border:.5px solid var(--line);}
+.ans-unit{font-size:.9rem;font-weight:600;color:var(--sub);white-space:nowrap;}
 .ans-input.ok{border-color:var(--good);background:var(--panel);}
 .ans-prefix{min-width:auto;white-space:nowrap;font-style:italic;font-family:Georgia,serif;}
 .ans-label{font-weight:700;min-width:2.2em;}
@@ -1142,7 +1150,7 @@ html,body{overflow-x:clip;}   /* slide-in animations must not widen the page */
 .esat-mod-btn[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,var(--panel));color:var(--accent);}
 .esat-mod-btn.req{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,var(--panel));color:var(--ink);cursor:default;}
 :is([data-world],[data-style="blocks"]) :is(.mcq-text,.mcq-print,.esat-mods){font-family:var(--read);}
-.prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);}
+.prac-bar{position:sticky;bottom:0;z-index:4;margin:12px -18px 0;padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid var(--glass-border);transition:bottom .22s var(--spring);}
 .prac-bar:empty{display:none;}
 /* the lesson video that opens under a question */
 .video-dock{max-width:1120px;margin:14px auto 28px;padding:0 18px;} @media (max-width:600px){ .video-dock{padding:0 6px;} .video-dock .card{padding:8px;} }
@@ -1597,7 +1605,7 @@ function setBar(status){
   };
   let right = "";
   if(user) right = `<span class="acct-who"><button class="link-btn acct-name" data-go-account title="Your settings">${user.username ? "@"+esc(user.username) : esc(user.email||"")}</button><button class="link-btn" id="logoutBtn">Log out</button></span>`;
-  else if(barStatus==="guest") right = `<button class="link-btn" id="showLoginBtn">Log in or create account</button>`;
+  else if(barStatus==="guest") right = `<button class="link-btn" id="showLoginBtn">Log in</button>`;
   el.innerHTML = `<div class="acct-status">${msgs[barStatus]||""}</div>${right}`;
   const lo = document.getElementById("logoutBtn"); if(lo) lo.onclick = logOut;
   const sl = document.getElementById("showLoginBtn"); if(sl) sl.onclick = ()=>showAuth("login");
@@ -2351,7 +2359,7 @@ function questionBankHtml(){
       const tags = [
         `<span class="pill">Easy ${st.easy}</span>`, `<span class="pill">Medium ${st.medium}</span>`, `<span class="pill">Hard ${st.hard}</span>`,
         isGcseMaths(s.id) ? `<span class="pill">🧮 ${st.calc}</span><span class="pill">✏️ ${st.noncalc}</span>` : "",
-        isGcseMaths(s.id) && st.q ? `<span class="pill">Typed answer ${st.typed}/${st.q}</span>` : "",
+        (isGcseMaths(s.id) || isALevel(s.id) || st.typed > 0) && st.q ? `<span class="pill">Typed answer ${st.typed}/${st.q}</span>` : "",
         st.diagrams ? `<span class="pill">Diagram/table ${st.diagrams}</span>` : ""
       ].join("");
       const cats = Object.entries(st.cats).map(([cat, c])=>`
@@ -2422,12 +2430,16 @@ function attachAdminHandlers(){
 </script>
 
 <!-- Change the number after ?v= whenever question-ink.js changes, so browsers fetch the new copy. -->
-<script src="question-ink.js?v=3"></script>
+<script src="question-ink.js?v=5"></script>
+<!-- Same for these two: spoken working and the maths keyboard. -->
 <script src="maths-speech.js?v=2"></script>
-<script src="working.js?v=1"></script>
+<script src="working.js?v=3"></script>
+<!-- And these two: reading a question out loud. -->
+<script src="read-words.js?v=1"></script>
+<script src="read-aloud.js?v=1"></script>
 <script src="roads.js?v=1"></script>
 <script src="extreme.js?v=2"></script>
-<script src="path.js?v=7"></script>
+<script src="path.js?v=9"></script>
 <script src="nav.js?v=1"></script>
 <script>
 
@@ -2439,9 +2451,9 @@ function attachAdminHandlers(){
 //      "solution": "$\\sqrt{50} = 5\\sqrt{2}$", "year": "2023", "paper": "Edexcel 1MA1 Paper 1H", "calculator": false }
 // GCSE questions also need "calculator": true (calculator paper) or "calculator": false (non-calculator paper),
 // so the calculator filter can find them. Easy / Medium / Hard is worked out per subject from the marks (see DIFFICULTY_SPLIT).
-// GCSE questions should also have "answer" (or "answers" / "parts"), so students type their answer to unlock
-// the solution. See "GCSE: TYPED ANSWERS" further down for the format.
-// Any question can include a "table"; blank cells become answer boxes on GCSE. See "QUESTION TABLES".
+// GCSE and A-Level questions should also have "answer" (or "answers" / "parts"), so students type their answer to unlock
+// the solution. See "TYPED ANSWERS" further down for the format.
+// Any question can include a "table"; blank cells become answer boxes. See "QUESTION TABLES".
 // Rules that protect everyone's saved progress:
 //  - Every id must be unique across the WHOLE site and must never change once published.
 //    Start ids with the subject's prefix: gcse-h-, gcse-f-, alp-, fm-, bio- (A-Level Maths keeps its existing ids).
@@ -2498,7 +2510,7 @@ const SUBJECTS = [
 ];
 // Each subject's questions live in their own file: questions/<subject id>.json
 // Change QUESTIONS_VERSION whenever you edit a question file, so browsers fetch the new copy straight away.
-const QUESTIONS_VERSION = "58";
+const QUESTIONS_VERSION = "60";
 const SUBJECT_BANKS = {};
 const bankLoads = {}, bankErrors = {};
 function bankLoaded(sid){ return !!SUBJECT_BANKS[sid]; }
@@ -2650,7 +2662,7 @@ function ago(ts){
   const d = Math.floor((Date.now()-ts)/DAY_MS);
   return d<=0 ? "today" : d===1 ? "yesterday" : d<7 ? `${d} days ago` : d<14 ? "last week" : `${Math.floor(d/7)} weeks ago`;
 }
-// ---- questions answered each day, over the last 16 weeks ----
+// ---- questions answered right each day, over the last 16 weeks ----
 const HEAT_WEEKS = 16;
 const HEAT_COLOURS = { Green:"#2da44e", Blue:"#2f6fed", Purple:"#8b46d6", Pink:"#d63384", Red:"#d9382b", Orange:"#e8710a", Gold:"#c99700", Teal:"#12908e" };
 // Nickname and heatmap colour, set on the Settings page and saved with the student's progress.
@@ -2662,7 +2674,7 @@ function greetingName(){ return String(loadPrefs().nickname||"").trim().slice(0,
 function dayKey(d){ return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`; }
 function heatmapHtml(){
   const perDay = {}, today = new Date(dayStart(Date.now()));
-  loadAttempts().forEach(a=>{ if(Number.isFinite(a.ts)){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
+  loadAttempts().forEach(a=>{ if(a.rating==="correct" && Number.isFinite(a.ts)){ const k = dayKey(new Date(a.ts)); perDay[k] = (perDay[k]||0)+1; } });
   const back = n=>{ const d = new Date(today); d.setDate(d.getDate()-n); return d; };
   const first = back((HEAT_WEEKS-1)*7 + (today.getDay()+6)%7);          // a Monday, so each column is one week
   const cells = [], months = []; let total = 0;
@@ -2671,10 +2683,10 @@ function heatmapHtml(){
     total += n;
     const col = Math.floor(i/7)+1, month = d.toLocaleDateString("en-GB", { month:"short" });
     if(i%7===0 && d.getDate()<=7 && col<HEAT_WEEKS) months.push(`<span style="grid-column:${col}">${month}</span>`);
-    cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
+    cells.push(`<i data-l="${level}" data-heat="${plural(n, "question")} right on ${d.toLocaleDateString("en-GB", { weekday:"short", day:"numeric", month:"short", year:"numeric" })}"></i>`);
   }
-  const summary = `${plural(total, "question")} answered in the last ${HEAT_WEEKS} weeks`;
-  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>Your activity</h2><span>${plural(total, "question")}</span></div>
+  const summary = `${plural(total, "question")} right in the last ${HEAT_WEEKS} weeks`;
+  return `<section class="heat" style="--heat:${heatColour()}"><div class="heat-top"><h2>Your activity</h2><span>${plural(total, "question")} right</span></div>
     <div class="heat-wrap"><div class="heat-months" aria-hidden="true">${months.join("")}</div>
       <div class="heat-body"><div class="heat-days" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div><div class="heat-grid" role="img" aria-label="${summary}">${cells.join("")}</div></div></div>
     <div class="heat-foot"><span class="heat-note" id="heatNote" aria-live="polite">Last ${HEAT_WEEKS} weeks</span>
@@ -3020,10 +3032,10 @@ function renderLearnQuiz(){
   const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}</div>` : "";
   const actions = (mcq || typed)
-    ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next question" : "See results"}</button>` : "")
+    ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${lq.index+1<lq.items.length ? "Next" : "Results"}</button>` : "")
     : state.solutionShown
     ? `<div><p>How did it go?</p><div class="btn-row"><button class="correct" data-lq-r="correct">Got it right</button><button class="silly" data-lq-r="silly">Right idea, silly mistake</button><button class="wrong" data-lq-r="wrong">Got it wrong</button></div></div>`
-    : `<div class="btn-row"><button class="btn-primary" id="lqSolBtn">Show solution</button></div>`;
+    : `<div class="btn-row"><button class="btn-primary" id="lqSolBtn">Solution</button></div>`;
   return `
     <div class="learn-quiz-head">
       <button class="link-btn" id="lqExitBtn">‹ Exit quiz</button>
@@ -3082,7 +3094,7 @@ function renderRoadLevel(){
   return `${subjectHeadHtml()}<div class="learn-top"><button class="link-btn" id="levelBack">‹ Roadmap</button></div>
     <section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c};margin-bottom:14px;"><div class="hero-text"><p>Level ${i+1}</p><h2>${esc(topics.map(t=>t.topic).join(" + "))}</h2><p>Learn it first, or skip to the questions if you already know it.</p></div><div class="hero-actions"><button class="hero-main" id="levelGo">Skip to questions</button></div></section>
     <section class="card hue" style="--c:${subjectLook(currentSubject()).c}"><h2>Learn it first</h2><ul class="level-list">${topics.map(t=>{ const anim = lessonsFor(t.topic);
-      return `<li>${stampHtml(topicSymbol(t.topic))}<div class="tile-text"><span class="topic-name">${esc(t.topic)}</span><small>${anim.length ? anim.some(a=>!lessonDone(a.id)) ? "Animated lesson, then questions" : "Lesson finished ✓" : "Worked examples, one step at a time"}</small></div><div class="btn-row">${anim.map(a=>`<a class="btn-primary" href="${esc(lessonHref(a.id, { road:i }))}">▶ ${anim.length>1 ? esc(a.title) : "Watch lesson"}</a>`).join("")}<button class="${anim.length ? "btn-ghost" : "btn-primary"}" data-level-learn="${esc(t.topic)}">Worked examples</button></div></li>`; }).join("")}</ul></section>${examinerTipsHtml(topics.map(t=>t.topic), topics.length>1 ? 3 : 9)}`;
+      return `<li>${stampHtml(topicSymbol(t.topic))}<div class="tile-text"><span class="topic-name">${esc(t.topic)}</span><small>${anim.length ? anim.some(a=>!lessonDone(a.id)) ? "Animated lesson, then questions" : "Lesson finished ✓" : "Worked examples, one step at a time"}</small></div><div class="btn-row">${anim.map(a=>`<a class="btn-primary" href="${esc(lessonHref(a.id, { road:i }))}">▶︎ ${anim.length>1 ? esc(a.title) : "Watch"}</a>`).join("")}<button class="${anim.length ? "btn-ghost" : "btn-primary"}" data-level-learn="${esc(t.topic)}">Examples</button></div></li>`; }).join("")}</ul></section>${examinerTipsHtml(topics.map(t=>t.topic), topics.length>1 ? 3 : 9)}`;
 }
 function attachLearn(){
   const on = (id, fn)=>{ const el = document.getElementById(id); if(el) el.onclick = fn; }, l = state.learn;
@@ -3221,7 +3233,7 @@ function socialTabsHtml(on){ const unseen = inboxBadge(); return `<div class="au
 function renderFriendsPage(){
   const tabs = socialTabsHtml(social.tab);
   const head = `<div class="toprow"><h2>Friends &amp; groups</h2><button class="link-btn" id="backSelectBtn">Back</button></div>`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to add friends, join groups and compare scores.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to add friends, join groups and compare scores.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const err = social.error ? `<div class="auth-msg err">${esc(social.error)}</div>` : "";
   if(!social.loaded) return `${head}${tabs}<div class="sub">Loading…</div>`;
   if(social.tab==="friends"){
@@ -3497,7 +3509,7 @@ function openSharedItem(item, from){
 }
 function renderInbox(){
   const head = `<div class="toprow"><h2>Friends &amp; groups</h2></div>${user ? socialTabsHtml("shared") : ""}`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to receive decks from friends.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to receive decks from friends.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const unseen = unseenShares();
   const err = inbox.error ? `<div class="auth-msg err">${esc(inbox.error)}</div>` : "";
   if(!inbox.loaded) return `${head}<div class="sub">Loading…</div>`;
@@ -3533,7 +3545,7 @@ function renderSharedItem(){
       <div class="card"><div class="qlist-topic" style="margin-bottom:4px;">${src} · ${fmtWhen(it.created_at)}</div>
         <div class="sub" style="margin:0 0 12px;">A lesson with ${(p.questionIds||[]).length} questions, going from easier to harder in each topic.</div>
         <ul class="plan-list">${(Array.isArray(p.sections) ? p.sections : []).map(s=>`<li><b>${Number(s.from)||0}–${Number(s.to)||0} min</b><span>${esc(plainLabel(s.title,120))} (${(s.ids||[]).length} questions)</span></li>`).join("")}</ul>
-        <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise on screen</button></div>
+        <div class="btn-row"><button class="btn-primary" id="setLessonOpenBtn">Open lesson</button><button class="btn-ghost" id="setLessonPractiseBtn">Practise</button></div>
         <button class="skip-link" id="sharedDeleteBtn">Remove from my Shared list</button></div>`;
   if(it.kind==="deck"){
     const ids = (p.questionIds||[]).map(String);
@@ -3729,7 +3741,7 @@ async function loadAccount(){
 }
 function goAccount(){ state.nickDraft = null; state.backTo = state.screen; state.screen = "account"; render(); window.scrollTo(0,0); if(user) loadAccount(); }
 function renderAccount(){
-  if(!user) return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>${yourSettingsHtml()}<h2 class="shelf-name">Account</h2><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>${HELP_BOX}`;
+  if(!user) return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>${yourSettingsHtml()}<h2 class="shelf-name">Account</h2><div class="card"><div class="sub" style="margin:0 0 12px;">You're not logged in. Progress is saved on this device only.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>${HELP_BOX}`;
   const since = user.created_at ? new Date(user.created_at).toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"}) : "";
   return `<div class="toprow"><h1>Settings</h1><button class="link-btn" id="accountBackBtn">Back</button></div>
     ${yourSettingsHtml()}
@@ -3849,7 +3861,7 @@ async function postDeck(deck, kind, recipient, button){
 }
 function renderShareDeck(){
   const head = `<div class="toprow"><h2>Share a deck</h2><button class="link-btn" id="shareBackBtn">Back</button></div>`;
-  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to share decks with friends.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`;
+  if(!user) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">Log in to share decks with friends.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`;
   const decks = loadDecks().filter(d=>d.questionIds.length>0);
   if(!decks.length) return `${head}<div class="card"><div class="sub" style="margin:0 0 12px;">You don't have any decks with questions in yet. Make one on the Decks page, then share it here.</div><button class="btn-ghost" id="goDecksBtn">Go to Decks</button></div>`;
   if(!decks.some(d=>d.id===shareUI.deckId)) shareUI.deckId = decks[0].id;
@@ -3895,7 +3907,7 @@ function attachShareDeckHandlers(){
 
 // ======================= QUESTION TABLES =======================
 // A question can include a table. Write it as text, one row per line, cells separated by "|".
-// A cell in [square brackets] is a blank the student fills in; on GCSE pages each one gets its own
+// A cell in [square brackets] is a blank the student fills in; each one gets its own
 // answer box. Put alternative answers inside the brackets separated by "//", e.g. [3/4 // 0.75].
 // [] on its own is a blank with nothing to fill in.
 //   "table": "x | -2 | -1 | 0 | 1 | 2\ny | 6 | [3] | 2 | [3] | 6"
@@ -3977,20 +3989,24 @@ function tableHtml(q, mode){
   return `<div class="qtable-wrap"><table class="qtable">${t.rows.map((row, r)=>`<tr>${row.map((cell, c)=>cellHtml(cell, r, c)).join("")}</tr>`).join("")}</table></div>`;
 }
 
-// ======================= GCSE: TYPED ANSWERS =======================
-// On GCSE pages, a question with an answer shows an answer box instead of "Show solution".
+// ======================= TYPED ANSWERS (GCSE & A-LEVEL) =======================
+// A question with an answer shows an answer box instead of "Show solution".
 // The solution appears once the answer is right, or after MAX_TRIES wrong tries.
-// Wrong tries cost nothing, except that running out of tries (the last wrong try) costs 1 point. Questions without an answer use the old
+// Wrong tries cost nothing, except that running out of tries (the last wrong try) costs 1 point. Questions without an answer use
 // "Show solution" + self-marking.
 // Question fields (in the subject's JSON file):
 //   "answer": "12"                          one accepted answer, or
 //   "answers": ["3/4", "0.75"]              several accepted answers
 //   "parts": [ {"label":"a", "answers":["12"]}, {"label":"b", "answer":"3/4", "exact":true} ]
-//   "exact": true      must match the text (no "6/8 = 3/4" equivalence), e.g. "simplest form"
-//   "tolerance": 0.01  how close a number has to be (default: essentially exact)
+//   "exact": true       must match the text (no "6/8 = 3/4" equivalence), e.g. "simplest form" or binary strings
+//   "exact": "symbolic" must be an exact symbolic expression (rejects bare rounded decimals, accepts equivalent forms)
+//   "tolerance": 0.01   how close a number has to be (absolute)
+//   "relTol": 0.02      relative tolerance (e.g. 0.02 = ±2% for 2-3 s.f. science/maths answers)
+//   "unit": "m s⁻¹"     optional unit label shown beside the input box and in summaries
+//   "partial": true     marks a multi-part question that also has non-typed proof/explanation parts
 // Answers that are fractions ("3/4", "-2/5", "1 3/4") get separate numerator/denominator boxes
 // (plus a whole-number box for mixed numbers). Add "fraction": false to use a normal box instead.
-// Powers can be written as x^2 or x² and standard form as 3.2x10^4 or 3.2×10⁴.
+// Powers can be written as x^2 or x² and standard form as 3.2x10^4, 3.2×10⁴ or 3.2e4.
 //   "roots": ["-5", "2"]    one "x =" box per solution (e.g. a quadratic), accepted in any order.
 //   "variable": "y"         changes the label from "x =" (optional)
 //   "ordered": true         a list answer must be in the given order (e.g. "write in order of size")
@@ -4010,6 +4026,7 @@ function texClean(s){
     .replace(/(\d)\s*\\frac\{(\d+)\}\{(\d+)\}/g,"$1 $2/$3")          // 3\frac{5}{12} -> 3 5/12
     .replace(/\\(?:quad|qquad|,|;|:|!| )/g," ")
     .replace(/\\%/g,"%")
+    .replace(/\\pm/g,"±")
     .replace(/\\left|\\right/g,"");
 }
 function supToCaret(s){ return String(s||"").replace(SUP_RUN, run=>"^" + [...run].map(c=>SUP_BACK[c]||"").join("")); }
@@ -4022,20 +4039,25 @@ function fractionKind(p){
   if(/^-?\d+\s+\d+\s*\/\s*\d+$/.test(first)) return "mixed";
   return "";
 }
+function exactMode(v){ return v==="symbolic" ? "symbolic" : !!v; }
 function answerSpec(q){
   if(!q) return null;
   let parts = [];
-  if(Array.isArray(q.parts) && q.parts.length) parts = q.parts.map((p,i)=>({ label:p.label || String.fromCharCode(97+i), prefix:p.prefix, answers:acceptedList(p), exact:!!(p.exact ?? q.exact), ordered:!!(p.ordered ?? q.ordered), tolerance:p.tolerance ?? q.tolerance, fraction:p.fraction ?? q.fraction }));
+  if(Array.isArray(q.parts) && q.parts.length) parts = q.parts.map((p,i)=>({
+    label:p.label || String.fromCharCode(97+i), prefix:p.prefix, unit:p.unit ?? "",
+    answers:acceptedList(p), exact:exactMode(p.exact ?? q.exact), ordered:!!(p.ordered ?? q.ordered),
+    tolerance:p.tolerance ?? q.tolerance, relTol:p.relTol ?? q.relTol, fraction:p.fraction ?? q.fraction
+  }));
   else {
     const list = acceptedList(q);
-    if(list.length) parts = [{ label:"", answers:list, exact:!!q.exact, ordered:!!q.ordered, tolerance:q.tolerance, fraction:q.fraction }];
+    if(list.length) parts = [{ label:"", unit:q.unit || "", answers:list, exact:exactMode(q.exact), ordered:!!q.ordered, tolerance:q.tolerance, relTol:q.relTol, fraction:q.fraction }];
   }
   parts.forEach(p=>{ p.kind = fractionKind(p); });
   // "roots": ["-5", "2"] -> one "x =" box per solution; they can be typed in either order.
   const roots = Array.isArray(q.roots) ? q.roots.map(String).filter(x=>x.trim()) : [];
   if(roots.length){
     const v = String(q.variable || "x");
-    parts = roots.map((r,i)=>({ label:"", prefix:`${v} =`, answers:roots, display:r, group:"roots", exact:!!q.exact, tolerance:q.tolerance, fraction:false, kind:"" })).concat(parts);
+    parts = roots.map((r)=>({ label:"", prefix:`${v} =`, unit:q.unit || "", answers:roots, display:r, group:"roots", exact:exactMode(q.exact), tolerance:q.tolerance, relTol:q.relTol, fraction:false, kind:"" })).concat(parts);
   }
   const cells = tableParts(q);
   if(cells.length && parts.length===1 && !parts[0].label) parts[0].label = "answer";
@@ -4050,7 +4072,7 @@ function acceptedList(o){
   return out.map(String).filter(s=>s.trim()!=="");
 }
 function usesChoices(q){ return !!(q && Array.isArray(q.choices) && q.choices.length>=2 && /^[A-H]$/i.test(String(q.answer||"").trim())); }
-function usesTypedAnswer(q){ return !!(q && !usesChoices(q) && (isGcseMaths(subjectOf(q)) || isCompetition(subjectOf(q))) && answerSpec(q)); }
+function usesTypedAnswer(q){ return !!(q && !usesChoices(q) && answerSpec(q)); }
 
 // ---- answer checking ----
 function normAns(raw){
@@ -4058,8 +4080,9 @@ function normAns(raw){
   s = s.replace(/\$/g,"").replace(/\\left|\\right|\\,|\\;|\\!|\\ /g,"");
   s = s.replace(/\\sqrt\{([^{}]*)\}/g,"√($1)").replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g,"($1)/($2)");
   s = s.replace(/\\times|×/g,"*").replace(/\\div|÷/g,"/").replace(/\\pi/g,"π").replace(/\\%/g,"%").replace(/\\cdot/g,"*").replace(/[{}]/g,"").replace(/\\/g,"");
-  s = s.replace(/[−–—]/g,"-");
-  s = s.replace(/<\s*=|⩽/g,"≤").replace(/>\s*=|⩾/g,"≥");      // <= is how most people type ≤
+  s = s.replace(/[−–—]/g,"-").replace(/\+-|-\+/g,"±");
+  s = s.replace(/<\s*=|⩽|≤/g,"≤").replace(/>\s*=|⩾|≥/g,"≥");      // <= is how most people type ≤
+  s = s.replace(/\bnot\s+/g,"!").replace(/[¬~]/g,"!");
   s = s.replace(/\s+(and|or)\s+/g,",").replace(/;/g,",");
   s = s.replace(/square\s*root\s*(of)?|sqrt|root/g,"√").replace(/\bpi\b/g,"π");
   s = s.replace(/\s+/g,"");
@@ -4071,42 +4094,381 @@ function normAns(raw){
   s = s.replace(/\.$/,"");
   return s;
 }
-function stripVar(s){ return s.replace(/^[a-z]=(?=.)/,""); }  // "x=3" -> "3"
-function toNumber(raw){
-  let t = supToCaret(texClean(raw)).trim().toLowerCase().replace(/[−–—]/g,"-").replace(/^[a-z]\s*=\s*/,"").replace(/^£\s*/,"").replace(/,(?=\d{3}(?!\d))/g,"");
+function stripVar(s){
+  return s.replace(/^(?:d[a-z]\/d[a-z]|[a-z](?:'|′|\^-1)?\([a-z]\)|[a-zα-ωδΔ][a-z0-9_⁻⁺]{0,4})=(?=.)/i,"");
+}
+const SI_UNIT_TOKEN = /^(?:%|°c?|deg(?:rees?)?|rad(?:ians?)?|percent|pence|p|times|years?|yrs?|hours?|hrs?|h|minutes?|mins?|min|seconds?|secs?|sec|days?|bytes?|bits?|kib|mib|gib|kb|mb|gb|litres?|l|counts?|cells?|molecules?|atoms?|electrons?|photons?|steps?|calls?|units?|per|m|km|cm|mm|µm|μm|um|nm|pm|fm|dm|kg|g|mg|µg|μg|ug|mol|mmol|µmol|μmol|umol|n|kn|mn|j|kj|mj|ev|kev|mev|gev|w|kw|mw|v|kv|mv|a|ma|µa|μa|ua|na|ω|ohm|ohms|kω|mω|pa|kpa|mpa|gpa|hz|khz|mhz|ghz|c|mc|µc|μc|uc|nc|f|mf|µf|μf|uf|nf|pf|t|mt|µt|μt|ut|wb|bq|kbq|mbq|gy|sv|k|s|ms|µs|μs|us|ns|ps|au|ly|pc|mpc|u)(?:\^[+-]?\d+(?:\.\d+)?)?$/i;
+function isUnitTail(tail){
+  const s = String(tail||"").trim();
+  if(!s) return true;
+  if(/[=+√π]|(?:\b(?:pi|ln|log|sin|cos|tan|sqrt|cbrt|exp|sinh|cosh|tanh)\b)/i.test(s)) return false;
+  const toks = s.replace(/[·*]/g," ").replace(/\//g," ").replace(/([a-zµμω°%]+)(\^[+-]?\d+(?:\.\d+)?)/gi," $1$2 ").trim().split(/\s+/).filter(Boolean);
+  if(!toks.length) return true;
+  return toks.every(tok=>SI_UNIT_TOKEN.test(tok) || /^(?:nm|ms|ns|cm|mm|km|dm|kg|mg|kj|mj|kw|mw|kv|mv|ma|kpa|mpa|khz|mhz|ghz|mol|mmol|µmol|umol|kib|mib|gib)(?:\^[+-]?\d+(?:\.\d+)?)?$/i.test(tok));
+}
+function stripUnitHint(s, unitHint){
+  if(!unitHint) return s;
+  const u = supToCaret(texClean(unitHint)).trim().toLowerCase().replace(/[−–—]/g,"-");
+  if(!u) return s;
+  const escRe = x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const variants = [u, u.replace(/\s+/g,""), u.replace(/\s+([a-zµμ]+)\^-1\b/g,"/$1"), u.replace(/\s+([a-zµμ]+)\^-(\d+)\b/g,"/$1^$2")];
+  for(const v of variants){
+    const re = new RegExp("\\s*" + escRe(v) + "$", "i");
+    if(re.test(s)) return s.replace(re, "").trim();
+  }
+  return s;
+}
+function toNumber(raw, unitHint){
+  let t = supToCaret(texClean(raw)).trim().toLowerCase().replace(/[−–—]/g,"-").replace(/,(?=\d{3}(?!\d))/g,"").replace(/(\d) (?=\d{3}(?!\d|\s*\/))/g,"$1");
+  t = t.replace(/^(?:d[a-z]\/d[a-z]|[a-z](?:'|′|\^-1)?\([a-z]\)|[a-zα-ωδΔ][a-z0-9_]{0,4})\s*=\s*/i,"");
+  t = t.replace(/^£\s*/,"").replace(/^\+\s*/,"").replace(/^[×x]\s*(?=\d)/,"");
   t = t.replace(/\$/g,"").replace(/\\times|×|\\cdot/g,"*").replace(/[{}]/g,"").replace(/\\frac(\d+)(\d+)$/,"$1/$2");
-  let m = t.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);                       // mixed number 1 3/4
-  if(m){ const w = +m[1], f = +m[2]/+m[3]; return (w<0 || m[1]==="-0") ? w - f : w + f; }
-  t = t.replace(/\s+/g,"");
-  m = t.match(/^(-?\d*\.?\d+)(?:\*|x)10\^(-?\d+)$/);                       // standard form 3.2x10^4
-  if(m) return +m[1] * Math.pow(10, +m[2]);
-  m = t.match(/^(-?\d*\.?\d+)\^(-?\d*\.?\d+)$/);                           // power 2^5
-  if(m) return Math.pow(+m[1], +m[2]);
-  t = t.replace(/(%|°|pence|p|[a-z]+(\^-?\d+)?)$/,"");                     // trailing units (cm, cm^2, %, °)
-  m = t.match(/^(-?\d*\.?\d+)\/(-?\d*\.?\d+)$/);                          // fraction
-  if(m){ const d = +m[2]; return d===0 ? null : +m[1]/d; }
-  m = t.match(/^-?\d*\.?\d+(e-?\d+)?$/);
-  return m ? +t : null;
+  if(unitHint) t = stripUnitHint(t, unitHint);
+  let m = t.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)(.*)$/);                   // mixed number 1 3/4
+  if(m && isUnitTail(m[4])){ const w = +m[1], f = +m[2]/+m[3]; return (w<0 || m[1]==="-0") ? w - f : w + f; }
+  m = t.match(/^([+-]?(?:\d+\.?\d*|\.\d+))\s*(?:\*|x)\s*10\s*\^\s*\(?([+-]?\d+)\)?(.*)$/);   // standard form 3.2x10^4
+  if(m && isUnitTail(m[3])) return +m[1] * Math.pow(10, +m[2]);
+  m = t.match(/^([+-]?(?:\d+\.?\d*|\.\d+))\s*\^\s*\(?([+-]?\d+\.?\d*)\)?(.*)$/);             // power 2^5, 10^-5
+  if(m && isUnitTail(m[3])) return Math.pow(+m[1], +m[2]);
+  m = t.match(/^([+-]?(?:\d+\.?\d*|\.\d+))\s*\/\s*([+-]?(?:\d+\.?\d*|\.\d+))(.*)$/);         // fraction 3/4
+  if(m && isUnitTail(m[3])){ const d = +m[2]; return d===0 ? null : +m[1]/d; }
+  m = t.match(/^([+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?)(.*)$/);
+  if(m && isUnitTail(m[2])) return +m[1];
+  return null;
+}
+
+// ---- safe recursive-descent math & complex evaluator ----
+const C = {
+  mk:(r, i=0)=>[r, i],
+  add:(a, b)=>[a[0]+b[0], a[1]+b[1]],
+  sub:(a, b)=>[a[0]-b[0], a[1]-b[1]],
+  mul:(a, b)=>[a[0]*b[0]-a[1]*b[1], a[0]*b[1]+a[1]*b[0]],
+  div:(a, b)=>{ const d = b[0]*b[0]+b[1]*b[1]; return d===0 ? [NaN, NaN] : [(a[0]*b[0]+a[1]*b[1])/d, (a[1]*b[0]-a[0]*b[1])/d]; },
+  neg:a=>[-a[0], -a[1]],
+  abs:a=>Math.hypot(a[0], a[1]),
+  exp:a=>{ const er = Math.exp(a[0]); return [er*Math.cos(a[1]), er*Math.sin(a[1])]; },
+  ln:a=>[Math.log(Math.hypot(a[0], a[1])), Math.atan2(a[1], a[0])],
+  pow:(a, b)=>{
+    if(a[1]===0 && b[1]===0){
+      if(a[0]===0) return [b[0]>0 ? 0 : NaN, 0];
+      if(a[0]>0 || Number.isInteger(b[0])) return [Math.pow(a[0], b[0]), 0];
+    }
+    if(a[0]===0 && a[1]===0) return [b[0]>0 && b[1]===0 ? 0 : NaN, 0];
+    return C.exp(C.mul(b, C.ln(a)));
+  },
+  sqrt:a=>a[1]===0 && a[0]>=0 ? [Math.sqrt(a[0]), 0] : C.pow(a, [0.5, 0]),
+  sin:a=>[Math.sin(a[0])*Math.cosh(a[1]), Math.cos(a[0])*Math.sinh(a[1])],
+  cos:a=>[Math.cos(a[0])*Math.cosh(a[1]), -Math.sin(a[0])*Math.sinh(a[1])],
+  tan:a=>C.div(C.sin(a), C.cos(a)),
+  sinh:a=>[Math.sinh(a[0])*Math.cos(a[1]), Math.cosh(a[0])*Math.sin(a[1])],
+  cosh:a=>[Math.cosh(a[0])*Math.cos(a[1]), Math.sinh(a[0])*Math.sin(a[1])],
+  tanh:a=>C.div(C.sinh(a), C.cosh(a))
+};
+const MATH_FNS = /^(arsinh|arcsinh|arcosh|arccosh|artanh|arctanh|arcsin|arccos|arctan|asin|acos|atan|sinh|cosh|tanh|cosec|sqrt|cbrt|log10|sin|cos|tan|sec|csc|cot|exp|abs|ln|lg|log)/;
+function preprocessExpr(raw, allowSciE = true){
+  let s = supToCaret(texClean(raw)).trim();
+  s = s.replace(/[−–—]/g,"-").replace(/[×·]/g,"*").replace(/÷/g,"/").replace(/π/g," pi ").replace(/∛/g," cbrt ").replace(/√/g," sqrt ").replace(/\[/g,"(").replace(/\]/g,")");
+  s = s.replace(/\\(?:times|cdot)/g,"*").replace(/\\div/g,"/").replace(/\\pi\b/g," pi ").replace(/\\theta\b/g," theta ");
+  s = s.replace(/\\(arcsin|arccos|arctan|sinh|cosh|tanh|cosec|sin|cos|tan|sec|csc|cot|ln|log|exp|sqrt)\b/g," $1 ");
+  for(let prev; prev!==s;){
+    prev = s;
+    s = s.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g,"(($1)/($2))").replace(/\\sqrt\{([^{}]+)\}/g,"sqrt($1)");
+  }
+  s = s.replace(/log_\{?(\d+)\}?\s*\(([^()]+)\)/gi,"(ln($2)/ln($1))").replace(/log_\{?(\d+)\}?\s*(\d+(?:\.\d+)?|[a-z])/gi,"(ln($2)/ln($1))");
+  s = s.replace(/\|([^|]+)\|/g,"abs($1)");
+  s = s.replace(/([a-z]+)\^(-1)\s*\(/gi, (_, f)=>({sin:"arcsin",cos:"arccos",tan:"arctan",sinh:"arsinh",cosh:"arcosh",tanh:"artanh"}[f.toLowerCase()] || f+"^-1") + "(");
+  s = s.replace(/\b(sin|cos|tan|sec|csc|cosec|cot|sinh|cosh|tanh|ln)\^(\d+)\s*\(([^()]+)\)/gi,"($1($3))^$2");
+  s = s.replace(/\b(sin|cos|tan|sec|csc|cosec|cot|sinh|cosh|tanh|ln)\^(\d+)\s*([a-zα-ωθ])/gi,"($1($3))^$2");
+  s = s.replace(/(\d+(?:\.\d+)?)°/g,"($1*pi/180)");
+  s = s.replace(/(\d),(?=\d{3}(?!\d))/g,"$1").replace(/[{}]/g,"").replace(/\\/g,"");
+  return s.toLowerCase();
+}
+function tokenizeExpr(raw, allowSciE = true){
+  let s = preprocessExpr(raw, allowSciE);
+  const tokens = [];
+  const numRe = allowSciE ? /^(\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?/ : /^(\d+\.?\d*|\.\d+)/;
+  while((s = s.trimStart())){
+    const n = s.match(numRe);
+    if(n){ tokens.push({ t:"n", v:+n[0] }); s = s.slice(n[0].length); continue; }
+    const fn = s.match(MATH_FNS);
+    if(fn){ tokens.push({ t:"f", v:fn[0] }); s = s.slice(fn[0].length); continue; }
+    const con = s.match(/^(pi|theta)\b/);
+    if(con){ tokens.push({ t:con[0]==="pi" ? "c" : "v", v:con[0] }); s = s.slice(con[0].length); continue; }
+    const c = s[0];
+    if(c==="e"){ tokens.push({ t:"c", v:"e" }); s = s.slice(1); continue; }
+    if(/[a-zα-ωθ]/.test(c)){ tokens.push({ t:"v", v:c }); s = s.slice(1); continue; }
+    if("+-*/^()!".includes(c)){ tokens.push({ t:"o", v:c }); s = s.slice(1); continue; }
+    return null;
+  }
+  return tokens.length ? tokens : null;
+}
+function exprVars(raw, complexMode = false, allowSciE = true){
+  const toks = tokenizeExpr(raw, allowSciE); if(!toks) return null;
+  const set = new Set();
+  toks.forEach(tk=>{ if(tk.t==="v" && !(complexMode && tk.v==="i")) set.add(tk.v); });
+  return set;
+}
+function evalMathExpr(raw, vars = {}, complexMode = false, allowSciE = true){
+  const toks = tokenizeExpr(raw, allowSciE); if(!toks) return null;
+  let i = 0;
+  const at = o=>toks[i] && toks[i].t==="o" && toks[i].v===o;
+  const bad = ()=>{ throw new Error("parse"); };
+  const realFn = (f, a)=>{
+    if(complexMode && a[1]!==0) bad();
+    const x = a[0];
+    const r = f==="cbrt" ? Math.cbrt(x) : f==="log" || f==="log10" || f==="lg" ? Math.log10(x)
+      : f==="arcsin" || f==="asin" ? Math.asin(x) : f==="arccos" || f==="acos" ? Math.acos(x) : f==="arctan" || f==="atan" ? Math.atan(x)
+      : f==="arsinh" || f==="arcsinh" ? Math.asinh(x) : f==="arcosh" || f==="arccosh" ? Math.acosh(x) : f==="artanh" || f==="arctanh" ? Math.atanh(x) : NaN;
+    return [r, 0];
+  };
+  const applyFn = (f, a)=>{
+    if(f==="sqrt") return C.sqrt(a);
+    if(f==="ln") return C.ln(a);
+    if(f==="exp") return C.exp(a);
+    if(f==="sin") return C.sin(a);
+    if(f==="cos") return C.cos(a);
+    if(f==="tan") return C.tan(a);
+    if(f==="sec") return C.div([1,0], C.cos(a));
+    if(f==="csc" || f==="cosec") return C.div([1,0], C.sin(a));
+    if(f==="cot") return C.div(C.cos(a), C.sin(a));
+    if(f==="sinh") return C.sinh(a);
+    if(f==="cosh") return C.cosh(a);
+    if(f==="tanh") return C.tanh(a);
+    if(f==="abs") return [C.abs(a), 0];
+    return realFn(f, a);
+  };
+  const sum = ()=>{ let a = prod(); while(at("+") || at("-")){ const o = toks[i++].v, b = prod(); a = o==="+" ? C.add(a, b) : C.sub(a, b); } return a; };
+  const prod = ()=>{
+    let a = signed();
+    for(;;){
+      const o = at("*") || at("/") ? toks[i++].v : (toks[i] && (toks[i].t!=="o" || at("("))) ? "*" : null;
+      if(!o) return a;
+      const b = signed();
+      a = o==="*" ? C.mul(a, b) : C.div(a, b);
+    }
+  };
+  const signed = ()=>{ if(at("-")){ i++; return C.neg(signed()); } if(at("+")){ i++; return signed(); } return power(); };
+  const power = ()=>{
+    let a = postfix();
+    if(at("^")){ i++; a = C.pow(a, signed()); }
+    return a;
+  };
+  const postfix = ()=>{
+    let a = atom();
+    while(at("!")){
+      i++;
+      if(a[1]!==0 || a[0]<0 || a[0]>170 || !Number.isInteger(a[0])) bad();
+      let r = 1; for(let k=2; k<=a[0]; k++) r *= k;
+      a = [r, 0];
+    }
+    return a;
+  };
+  const atom = ()=>{
+    const tk = toks[i++]; if(!tk) bad();
+    if(tk.t==="n") return [tk.v, 0];
+    if(tk.t==="c") return [tk.v==="pi" ? Math.PI : Math.E, 0];
+    if(tk.t==="v"){
+      if(complexMode && tk.v==="i") return [0, 1];
+      if(Object.prototype.hasOwnProperty.call(vars, tk.v)) return [vars[tk.v], 0];
+      bad();
+    }
+    if(tk.t==="f"){
+      const a = at("(") ? (i++, (()=>{ const x = sum(); if(!at(")")) bad(); i++; return x; })()) : signed();
+      return applyFn(tk.v, a);
+    }
+    if(tk.t==="o" && tk.v==="("){ const a = sum(); if(!at(")")) bad(); i++; return a; }
+    bad();
+  };
+  try{
+    const r = sum();
+    if(i<toks.length || !Number.isFinite(r[0]) || !Number.isFinite(r[1])) return null;
+    return complexMode ? r : (Math.abs(r[1])<1e-12 ? r[0] : null);
+  }catch(e){ return null; }
+}
+
+function splitTopLevel(s, sep = ","){
+  const out = []; let cur = "", depth = 0;
+  for(let i=0; i<s.length; i++){
+    const c = s[i];
+    if(c==="(" || c==="[") depth++;
+    else if(c===")" || c==="]") depth = Math.max(0, depth-1);
+    if(depth===0 && c===sep){ out.push(cur.trim()); cur = ""; }
+    else cur += c;
+  }
+  if(cur.trim()) out.push(cur.trim());
+  return out;
+}
+function isWrappedTuple(s){
+  const t = s.trim();
+  if(!t.startsWith("(") || !t.endsWith(")")) return false;
+  let depth = 0;
+  for(let i=0; i<t.length; i++){
+    if(t[i]==="(") depth++;
+    else if(t[i]===")"){ depth--; if(depth===0 && i<t.length-1) return false; }
+  }
+  return depth===0 && splitTopLevel(t.slice(1, -1)).length>=2;
+}
+function expandPlusMinus(raw){
+  const t = texClean(raw).trim().replace(/^\+-|^-\+/,"±");
+  if(!t.startsWith("±")) return null;
+  const body = t.slice(1).trim();
+  return body ? [body, `-(${body})`] : null;
+}
+function parseIneq(raw){
+  const s = normAns(String(raw||"").replace(/\b[fg]\s*\(\s*x\s*\)/gi,"y"));
+  const m3 = s.match(/^([^<>≤≥=]+)([<≤>≥])([^<>≤≥=]+)([<≤>≥])([^<>≤≥=]+)$/);
+  if(m3){
+    const [, a, op1, mid, op2, b] = m3;
+    if((op1==="<" || op1==="≤") && (op2==="<" || op2==="≤")) return { n:3, a, op1, mid, op2, b };
+    if((op1===">" || op1==="≥") && (op2===">" || op2==="≥")) return { n:3, a:b, op1:op2===">"?"<":"≤", mid, op2:op1===">"?"<":"≤", b:a };
+    return null;
+  }
+  const m2 = s.match(/^([^<>≤≥=]+)([<≤>≥])([^<>≤≥=]+)$/);
+  if(m2){
+    const [, a, op, b] = m2;
+    if(op==="<" || op==="≤") return { n:2, a, op, b };
+    return { n:2, a:b, op:op===">"?"<":"≤", b:a };
+  }
+  return null;
+}
+function hasEulerE(s){ return /\be\b|e\^|\de(?![+-]?\d)/i.test(texClean(s)); }
+function isBareDecimalLiteral(raw){
+  const t = supToCaret(texClean(raw)).trim().replace(/[−–—]/g,"-");
+  return /^[+-]?(?:\d+\.\d+|\.\d+)$/.test(t);
+}
+function vectorTupleToExpr(raw){
+  if(!isWrappedTuple(raw)) return null;
+  const parts = splitTopLevel(raw.trim().slice(1, -1));
+  if(parts.length===2) return `(${parts[0]})*i+(${parts[1]})*j`;
+  if(parts.length===3) return `(${parts[0]})*i+(${parts[1]})*j+(${parts[2]})*k`;
+  return null;
+}
+const TEST_PTS = [1.3719, 2.1843, 0.6197, 3.4129, 0.4317, 1.8921, 2.7315];
+function algebraSame(inRaw, expRaw, isVec){
+  const cMode = !isVec && (/\bi\b|\di/i.test(inRaw) || /\bi\b|\di/i.test(expRaw));
+  const v1 = exprVars(inRaw, cMode), v2 = exprVars(expRaw, cMode);
+  if(!v1 || !v2) return false;
+  const all = [...new Set([...v1, ...v2])];
+  if(!all.length) return false;
+  let ok = 0;
+  for(let p=0; p<TEST_PTS.length; p++){
+    const env = {};
+    all.forEach((v, idx)=>{ env[v] = TEST_PTS[(p + idx * 2) % TEST_PTS.length] + idx * 0.137; });
+    const a = evalMathExpr(inRaw, env, cMode), b = evalMathExpr(expRaw, env, cMode);
+    if(a===null || b===null) continue;
+    const diff = cMode ? C.abs(C.sub(a, b)) : Math.abs(a - b);
+    const mag = cMode ? C.abs(b) : Math.abs(b);
+    if(diff > 1e-6 * Math.max(1, mag) + 1e-9) return false;
+    ok++;
+  }
+  return ok >= 4;
+}
+function equationSame(inRaw, expRaw){
+  const spIn = inRaw.split("="), spExp = expRaw.split("=");
+  if(spIn.length!==2 || spExp.length!==2) return false;
+  const fIn = `(${spIn[0]})-(${spIn[1]})`, fExp = `(${spExp[0]})-(${spExp[1]})`;
+  const v1 = exprVars(fIn, false), v2 = exprVars(fExp, false);
+  if(!v1 || !v2) return false;
+  const all = [...new Set([...v1, ...v2])];
+  if(!all.length) return false;
+  let ratio = null, ok = 0;
+  for(let p=0; p<TEST_PTS.length; p++){
+    const env = {};
+    all.forEach((v, idx)=>{ env[v] = TEST_PTS[(p + idx * 2) % TEST_PTS.length] + idx * 0.173; });
+    const a = evalMathExpr(fIn, env, false), b = evalMathExpr(fExp, env, false);
+    if(a===null || b===null || Math.abs(b)<1e-9) continue;
+    const r = a / b;
+    if(!Number.isFinite(r) || Math.abs(r)<1e-9) return false;
+    if(ratio===null) ratio = r;
+    else if(Math.abs(r - ratio) > 1e-5 * Math.max(1, Math.abs(ratio))) return false;
+    ok++;
+  }
+  return ok >= 4;
 }
 function sameValue(input, expected, part){
   const a = stripVar(normAns(input)), b = stripVar(normAns(expected));
   if(a===b) return true;
-  if(part.exact) return false;
-  const x = toNumber(input), y = toNumber(expected);
-  if(x===null || y===null) return false;
-  const tol = part.tolerance!==undefined ? Math.abs(+part.tolerance) : 1e-9 * Math.max(1, Math.abs(y));
-  return Math.abs(x - y) <= tol + 1e-12;
+  if(part.exact===true) return false;
+
+  // Coordinates / ordered tuples like (-7, 6) or (2, -1, 3)
+  const inTrim = texClean(input).trim(), expTrim = texClean(expected).trim();
+  if(isWrappedTuple(inTrim) && isWrappedTuple(expTrim)){
+    const xs = splitTopLevel(inTrim.slice(1, -1)), ys = splitTopLevel(expTrim.slice(1, -1));
+    if(xs.length===ys.length) return xs.every((x, idx)=>sameValue(x, ys[idx], part));
+  }
+
+  // Inequalities like x > 2, -1 < x < 3, f(x) > 2
+  const iq1 = parseIneq(input), iq2 = parseIneq(expected);
+  if(iq1 && iq2 && iq1.n===iq2.n){
+    if(iq1.n===2) return iq1.op===iq2.op && sameValue(iq1.a, iq2.a, part) && sameValue(iq1.b, iq2.b, part);
+    return iq1.op1===iq2.op1 && iq1.op2===iq2.op2 && sameValue(iq1.a, iq2.a, part) && sameValue(iq1.mid, iq2.mid, part) && sameValue(iq1.b, iq2.b, part);
+  }
+
+  // Exact symbolic mode rejects bare rounded decimal literals (e.g. 2.094 for 2pi/3)
+  if(part.exact==="symbolic" && isBareDecimalLiteral(input)) return false;
+
+  const tolOf = y=>{
+    const absT = part.tolerance!==undefined ? Math.abs(+part.tolerance) : 0;
+    const relT = part.relTol!==undefined ? Math.abs(+part.relTol) * Math.abs(y) : 0;
+    return Math.max(absT, relT, 1e-9 * Math.max(1, Math.abs(y))) + 1e-12;
+  };
+
+  // Numeric comparison (with compound SI units & scientific notation)
+  const x = toNumber(input, part.unit), y = toNumber(expected, part.unit);
+  if(x!==null && y!==null) return Math.abs(x - y) <= tolOf(y);
+
+  // Constant symbolic / complex evaluation (e.g. 2pi/3, 9 ln 3 - 26/9, 3 + 4i)
+  const isVec = /\b[jk]\b|\d[jk]\b/i.test(inTrim + " " + expTrim);
+  const cMode = !isVec && (/\bi\b|\di/i.test(inTrim) || /\bi\b|\di/i.test(expTrim));
+  const tryConst = (allowSciE)=>{
+    const evIn = evalMathExpr(inTrim.replace(/^[a-z]\s*=\s*/i,""), {}, cMode, allowSciE);
+    const evExp = evalMathExpr(expTrim.replace(/^[a-z]\s*=\s*/i,""), {}, cMode, allowSciE);
+    if(evIn===null || evExp===null) return false;
+    if(cMode) return C.abs(C.sub(evIn, evExp)) <= tolOf(C.abs(evExp));
+    return Math.abs(evIn - evExp) <= tolOf(evExp);
+  };
+  if(tryConst(true)) return true;
+  if(hasEulerE(expTrim) && tryConst(false)) return true;
+
+  // Equations (e.g. y = 3x - 5 vs 3x - y - 5 = 0) and LHS-dropped equations
+  if(inTrim.includes("=") && expTrim.includes("=")) return equationSame(inTrim, expTrim);
+  if(!inTrim.includes("=") && expTrim.includes("=")){
+    const rhs = expTrim.replace(/^(?:d[a-z]\/d[a-z]|[a-z](?:'|′|\^-1)?\([a-z]\)|[a-zα-ωδΔ][a-z0-9_]{0,4})\s*=\s*/i,"");
+    if(rhs!==expTrim && sameValue(inTrim, rhs, part)) return true;
+  }
+
+  // Vector tuple <-> i/j/k equivalence
+  let inAlg = inTrim, expAlg = expTrim;
+  if(isVec){
+    const vt = vectorTupleToExpr(inTrim); if(vt) inAlg = vt;
+    const ve = vectorTupleToExpr(expTrim); if(ve) expAlg = ve;
+  }
+
+  // Indefinite integral optional "+ c" / "+ k"
+  const stripConst = s=>s.replace(/\s*\+\s*[ck]\s*$/i,"");
+  if(/\+\s*[ck]\s*$/i.test(expAlg)){
+    if(algebraSame(stripConst(inAlg), stripConst(expAlg), isVec)) return true;
+  }
+
+  // Algebraic expression equivalence
+  if(algebraSame(inAlg, expAlg, isVec)) return true;
+  return false;
 }
-function listItems(s){ return normAns(s).split(",").filter(Boolean); }
+function listItems(raw){
+  const pm = expandPlusMinus(raw);
+  if(pm) return pm;
+  const s = texClean(raw).trim().replace(/\s+(?:and|or)\s+/gi,",").replace(/;/g,",");
+  return splitTopLevel(s).filter(Boolean);
+}
 function checkPart(input, part){
   if(!String(input||"").trim()) return false;
   if(part.ordered && !/[,;]/.test(input)) input = String(input).trim().split(/\s+/).join(", ");   // "−7 −3 0 4 6"
   return part.answers.some(acc=>{
-    const n = normAns(acc);
-    if(n.includes(",") && !/[()\[\]]/.test(n)){                               // a list like "2, -3": any order
-      const want = listItems(acc), got = listItems(input);
+    const want = listItems(acc);
+    if(want.length > 1){                                                       // list or ± answer: e.g. "2, -3", "±ln 2", "(-1,2), (3,4)"
+      const got = listItems(input);
       if(want.length!==got.length) return false;
-      if(part.ordered) return want.every((w,i)=>sameValue(got[i], w, part));    // "write in order" questions
+      if(part.ordered) return want.every((w,i)=>sameValue(got[i], w, part));   // "write in order" questions
       const used = new Set();
       return want.every(w=>{ const i = got.findIndex((g,j)=>!used.has(j) && sameValue(g, w, part)); if(i<0) return false; used.add(i); return true; });
     }
@@ -4155,7 +4517,7 @@ function choiceBoxHtml(q){
     : `<div class="mcq-head"><span>Choose one answer</span><span>${q.calculator===false ? "No calculator" : ""}</span></div>`;
   return `<div class="mcq-box">${head}<div class="mcq-list" role="group" aria-label="Answer choices">${rows}</div>
     ${a.feedback ? `<div class="ans-feedback" role="status">${esc(a.feedback)}</div>` : ""}
-    ${a.result ? "" : `<button type="button" class="btn-primary" id="checkChoiceBtn" ${a.choice ? "" : "disabled"}>Check answer</button>`}</div>`;
+    ${a.result ? "" : `<button type="button" class="btn-primary" id="checkChoiceBtn" ${a.choice ? "" : "disabled"}>Check</button>`}</div>`;
 }
 function checkChoiceAnswer(){
   const q = state.current, a = state.ans;
@@ -4175,20 +4537,36 @@ function prettyAnswer(s){
   if(m) return `${m[1] ? esc(m[1].trim()) + " " : ""}<span class="frac-show"><span>${esc(m[2])}</span><span>${esc(m[3])}</span></span>`;
   return esc(str.replace(/\^\(?(-?[0-9a-z+]+)\)?/gi, (x, e)=>[...e].map(c=>SUP[c]||c).join("")));
 }
-function answerInputHtml(p, i, a){
-  const ok = a.ok[i], dis = ok ? "disabled" : "";
+function prettyPartAnswer(p){
+  const base = prettyAnswer(p.display);
+  if(!p.unit) return base;
+  const normDisp = String(p.display||"").trim().toLowerCase(), normUnit = String(p.unit).trim().toLowerCase();
+  if(normDisp.endsWith(normUnit)) return base;
+  return `${base}${p.unit==="%" || p.unit==="°" ? "" : " "}${esc(p.unit)}`;
+}
+function showPiTool(q){
+  const sid = subjectOf(q);
+  return /^alevel-(?:maths|further-maths|physics)/.test(sid);
+}
+function answerInputHtml(p, i, a, q, isLast){
+  const ok = a.ok[i], bad = !!(a.bad && a.bad[i]), dis = ok ? "disabled" : "";
   const partName = p.label ? `part ${esc(p.label)}` : "your answer";
+  const desc = a.feedback ? ` aria-describedby="ansFeedback"` : "";
+  const inv = ` aria-invalid="${bad ? "true" : "false"}"`;
+  const unitHtml = p.unit ? `<span class="ans-unit">${esc(p.unit)}</span>` : "";
   if(p.kind){
     const o = a.drafts[i] || {};
-    const box = (f, ph, lab)=>`<input type="text" inputmode="numeric" class="ans-input frac-in${ok?" ok":""}" data-ans="${i}" data-field="${f}" value="${esc(o[f]||"")}" ${dis} autocomplete="off" placeholder="${ph}" aria-label="${lab} for ${partName}">`;
+    const box = (f, ph, lab)=>`<input type="text" inputmode="numeric" class="ans-input frac-in${ok?" ok":""}${bad?" bad":""}" data-ans="${i}" data-field="${f}" value="${esc(o[f]||"")}" ${dis} autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="${isLast && f==="d" ? "done" : "next"}" placeholder="${ph}" aria-label="${lab} for ${partName}"${inv}${desc}>`;
     return `<div class="frac-wrap">
       ${p.kind==="mixed" ? box("w","","Whole number") : ""}
       <span class="frac-stack">${box("n","","Numerator")}<span class="frac-bar" aria-hidden="true"></span>${box("d","","Denominator")}</span>
-    </div>`;
+    </div>${unitHtml}`;
   }
   const supOn = !!a.sup[i];
-  return `<input type="text" id="ans${i}" class="ans-input${ok?" ok":""}" data-ans="${i}" value="${esc(typeof a.drafts[i]==="string" ? a.drafts[i] : "")}" ${dis} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${p.group ? "" : p.label ? "Answer to part "+esc(p.label) : "Your answer"}" aria-label="${p.group ? `Solution ${i+1}: ${esc(p.prefix||"")}` : p.label ? "Answer to part "+esc(p.label) : "Your answer"}">
+  const piBtn = showPiTool(q) ? `<button type="button" class="ans-tool" data-insert-pi="${i}" aria-label="Insert pi">π</button>` : "";
+  return `<input type="text" id="ans${i}" class="ans-input${ok?" ok":""}${bad?" bad":""}" data-ans="${i}" value="${esc(typeof a.drafts[i]==="string" ? a.drafts[i] : "")}" ${dis} autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="${isLast ? "done" : "next"}" placeholder="${p.group ? "" : p.label ? "Answer to part "+esc(p.label) : "Your answer"}" aria-label="${p.group ? `Solution ${i+1}: ${esc(p.prefix||"")}` : p.label ? "Answer to part "+esc(p.label) : "Your answer"}"${inv}${desc}>${unitHtml}
     ${ok ? "" : `<span class="ans-tools">
+      ${piBtn}
       <button type="button" class="ans-tool" data-insert-sqrt="${i}" aria-label="Insert square root">√</button>
       <button type="button" class="ans-tool${supOn?" on":""}" data-toggle-sup="${i}" aria-pressed="${supOn}" aria-label="Type a power (index)">xⁿ</button>
     </span>`}`;
@@ -4200,9 +4578,9 @@ function answerBoxHtml(q){
   if(a.result){
     const pts = ratingDelta(a.result==="correct" ? "correct" : "wrong", state.hintIndex + (a.result==="correct" ? 0 : 1), q.marks||1);
     const head = a.result==="correct"
-      ? `<div class="ans-result ok">✓ Correct${a.tries ? ` after ${a.tries} wrong ${a.tries===1?"try":"tries"}` : " first time"}!</div>`
-      : `<div class="ans-result bad">Out of tries. Here's the answer and full solution.</div>`;
-    const answers = spec.filter(p=>!p.table).map(p=>`${p.prefix ? esc(p.prefix)+" " : p.label ? `(${esc(p.label)}) ` : ""}${prettyAnswer(p.display)}`).join(spec.some(p=>p.group) ? ", " : " · ");
+      ? `<div class="ans-result ok" role="status" aria-live="polite">✓ Correct${a.tries ? ` after ${a.tries} wrong ${a.tries===1?"try":"tries"}` : " first time"}!</div>`
+      : `<div class="ans-result bad" role="status" aria-live="polite">Out of tries. Here's the answer and full solution.</div>`;
+    const answers = spec.filter(p=>!p.table).map(p=>`${p.prefix ? esc(p.prefix)+" " : p.label ? `(${esc(p.label)}) ` : ""}${prettyPartAnswer(p)}`).join(spec.some(p=>p.group) ? ", " : " · ");
     return `<div class="answer-box done">${head}
       ${spec.some(p=>p.table) ? `<div class="qlist-topic">The completed table is shown above${spec.some((p,i)=>p.table && !a.ok[i]) ? " (answers you missed are highlighted)" : ""}.</div>` : ""}
       ${answers ? `<div class="qlist-topic">Answer: <strong>${answers}</strong></div>` : ""}
@@ -4210,26 +4588,31 @@ function answerBoxHtml(q){
     </div>`;
   }
   const hasTable = spec.some(p=>p.table);
+  const nonTableIdx = spec.map((p,i)=>p.table ? -1 : i).filter(i=>i>=0);
+  const lastIdx = nonTableIdx[nonTableIdx.length - 1];
   const rows = spec.map((p,i)=>p.table ? "" : `<div class="ans-row${p.kind ? " frac-row" : ""}">
       ${p.prefix ? `<span class="ans-label ans-prefix">${esc(p.prefix)}</span>` : p.label ? `<span class="ans-label">(${esc(p.label)})</span>` : ""}
-      ${answerInputHtml(p, i, a)}
+      ${answerInputHtml(p, i, a, q, i===lastIdx)}
       ${a.ok[i] ? `<span class="ans-tick" aria-label="correct">✓</span>` : ""}
     </div>`).join("");
-  const anyText = spec.some(p=>!p.kind && !p.table), anyFrac = spec.some(p=>p.kind);
+  const anyText = spec.some(p=>!p.kind && !p.table), anyFrac = spec.some(p=>p.kind), al = isALevel(subjectOf(q));
   const help = [
+    q.partial ? `Type the answerable part${nonTableIdx.length===1 ? "" : "s"} above to reveal the full solution, then check your working for the remaining parts against the mark scheme.` : "",
     spec.some(p=>p.group) ? `Type one solution in each box, in any order.` : "",
-    anyText ? `Type just the final answer, e.g. <em>12</em>, <em>2.5</em> or <em>5√2</em>. Use <strong>√</strong> for a square root and <strong>x<sup>n</sup></strong> to type a power: tap it, type the power, then tap it again.` : "",
+    anyText ? (al
+      ? `Type just the final answer, e.g. <em>12</em>, <em>2pi/3</em>, <em>5√2</em> or <em>2.9e7</em> (or <em>2.9×10^7</em>). Use <em>+-</em> for ±, <strong>√</strong> for a root and <strong>x<sup>n</sup></strong> for powers.`
+      : `Type just the final answer, e.g. <em>12</em>, <em>2.5</em> or <em>5√2</em>. Use <strong>√</strong> for a square root and <strong>x<sup>n</sup></strong> to type a power: tap it, type the power, then tap it again.`) : "",
     anyFrac ? `For a fraction, put the top number in the upper box and the bottom number in the lower box.` : "",
     hasTable ? `Fill in every empty box in the table.` : "",
     `Wrong tries don't cost points, but if all ${MAX_TRIES} are wrong you lose 1 point. The solution unlocks when you're right, or after ${MAX_TRIES} tries.`
   ].filter(Boolean).join(" ");
-  return `<div class="answer-box">
+  return `<form class="answer-box" id="ansForm" novalidate>
     <div class="ans-head"><span>${hasTable ? (spec.some(p=>!p.table) ? "Complete the table and your answers" : "Complete the table above") : spec.length>1 ? "Your answers" : "Your answer"}</span><span class="try-dots" aria-label="${left} tries left">${dots}</span></div>
     ${rows}
-    ${a.feedback ? `<div class="ans-feedback" role="status">${esc(a.feedback)}</div>` : ""}
-    <button class="btn-primary" id="checkAnsBtn">Check answer</button>
+    ${a.feedback ? `<div class="ans-feedback" id="ansFeedback" role="status" aria-live="polite">${esc(a.feedback)}</div>` : ""}
+    <button type="submit" class="btn-primary" id="checkAnsBtn">Check</button>
     <div class="ans-help">${help}</div>
-  </div>`;
+  </form>`;
 }
 function readDrafts(){
   const a = state.ans;
@@ -4309,10 +4692,11 @@ function attachAnswerHandlers(){
     const cb = document.getElementById("checkChoiceBtn"); if(cb) cb.onclick = checkChoiceAnswer;
   }
   if(typed){
-  const btn = document.getElementById("checkAnsBtn"); if(btn) btn.onclick = checkTypedAnswer;
+  const form = document.getElementById("ansForm");
+  if(form) form.onsubmit = (e)=>{ e.preventDefault(); checkTypedAnswer(); };
   document.querySelectorAll("[data-ans]").forEach(el=>{
-    el.oninput = ()=>{ readDrafts(); el.classList.remove("bad"); };
-    el.onkeydown = (e)=>{ if(e.key==="Enter"){ e.preventDefault(); checkTypedAnswer(); } };
+    el.oninput = ()=>{ readDrafts(); el.classList.remove("bad"); el.setAttribute("aria-invalid","false"); };
+    if(el.closest(".qtable")) el.onkeydown = (e)=>{ if(e.key==="Enter" && !e.isComposing){ e.preventDefault(); checkTypedAnswer(); } };
     if(!el.dataset.field){
       // Power (index) mode: characters typed while it's on come out raised, e.g. 2 -> ².
       el.addEventListener("beforeinput", (e)=>{
@@ -4324,6 +4708,10 @@ function attachAnswerHandlers(){
         insertAtCursor(el, mapped.join(""));
       });
     }
+  });
+  document.querySelectorAll("[data-insert-pi]").forEach(b=>{
+    b.onmousedown = (e)=>e.preventDefault();
+    b.onclick = ()=>{ const el = document.getElementById("ans"+b.dataset.insertPi); if(el) insertAtCursor(el, "π"); };
   });
   document.querySelectorAll("[data-insert-sqrt]").forEach(b=>{
     b.onmousedown = (e)=>e.preventDefault();               // keep the cursor in the box
@@ -4660,7 +5048,7 @@ function msDocHtml(doc){
       return `<tr><td>${i+1}</td><td><strong>${esc(letter)}</strong>${opt ? ` — ${esc(opt)}` : ""}</td><td>${q.marks||1}</td></tr>`;
     }
     const spec = answerSpec(q);
-    const ans = spec ? spec.filter(p=>!p.table).map(p=>`${p.prefix ? esc(p.prefix)+" " : p.label && p.label!=="answer" ? `(${esc(p.label)}) ` : ""}${prettyAnswer(p.display)}`).join(spec.some(p=>p.group) ? ", " : "; ") : "";
+    const ans = spec ? spec.filter(p=>!p.table).map(p=>`${p.prefix ? esc(p.prefix)+" " : p.label && p.label!=="answer" ? `(${esc(p.label)}) ` : ""}${prettyPartAnswer(p)}`).join(spec.some(p=>p.group) ? ", " : "; ") : "";
     return `<tr><td>${i+1}</td><td>${ans || (spec && spec.some(p=>p.table) ? "Table: see below" : "See worked solution")}${spec && spec.some(p=>p.table) && ans ? "; table: see below" : ""}</td><td>${q.marks||1}</td></tr>`;
   }).join("");
   const qs = doc.questions.map((q,i)=>{
@@ -4689,12 +5077,12 @@ function renderPaperView(){
       <div class="sub" style="margin:0 0 10px;">${doc.questions.length} questions · ${doc.total} marks${short ? ` (the closest to ${doc.target} these topics allow)` : ""}. To make a PDF, press Save and choose <strong>Save as PDF</strong> (on a phone: Print, then Share → Save to Files).</div>
       <div class="auth-tabs"><button type="button" data-paper-view="paper" class="${paper.view==="paper"?"on":""}">${what[0]}</button><button type="button" data-paper-view="ms" class="${paper.view==="ms"?"on":""}">${what[1]}</button></div>
       <div class="btn-row" style="margin-top:0;">
-        <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} as PDF</button>
+        <button class="btn-primary" id="paperPrintBtn" disabled>Save ${(paper.view==="ms" ? what[1] : doc.lesson ? what[0] : "paper").toLowerCase()} PDF</button>
         ${doc.assigned || doc.ready ? "" : `<button class="btn-ghost" id="paperNewBtn">New questions</button>`}
       </div>
       ${isAdmin && students.view && doc.lesson && !doc.assigned ? `<div class="btn-row"><button class="btn-primary" id="paperAssignBtn">Set for @${esc(students.view.username)}</button></div>` : ""}
       ${!isGcse(doc.subject) && !isAdmissions(doc.subject) && !doc.lesson && !doc.ready && paper.view==="paper" ? extraPagesToggleHtml() : ""}
-      <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save as a deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise on screen</button></div>
+      <div class="btn-row"><button class="btn-ghost" id="paperDeckBtn">Save deck</button><button class="btn-ghost" id="paperPractiseBtn">Practise</button></div>
     </div>
     <div class="paper-pages">${paper.view==="ms" ? msDocHtml(doc) : paperDocHtml(doc)}</div>`;
 }
@@ -5730,7 +6118,7 @@ function renderShop(){
     </div>`;
   };
   const top = !user
-    ? `<div class="card shop-balance"><div class="coin-big">🪙</div><div class="sub" style="margin:4px 0 12px;">Coins are saved to your account. Log in or create an account to start earning them.</div><button class="btn-primary" id="shopLoginBtn">Log in or create account</button></div>`
+    ? `<div class="card shop-balance"><div class="coin-big">🪙</div><div class="sub" style="margin:4px 0 12px;">Coins are saved to your account. Log in or create an account to start earning them.</div><button class="btn-primary" id="shopLoginBtn">Log in</button></div>`
     : `<div class="card shop-balance">
       <div class="coin-big">🪙 ${bal}</div>
       <div class="sub" style="margin:4px 0 0;">You earn a coin for every whole mark you score on a question, so 2.5 marks earns 2 coins. Hints cost marks, so they cost coins too. Each question pays out once every 20 hours, and questions you add yourself don't earn coins.</div>
@@ -5922,18 +6310,18 @@ function diagramHtml(q, tableMode){
 }
 function inkToolbarHtml(extra = ""){
   return `<div class="ink-bar no-print" role="toolbar" aria-label="Drawing tools">
-    <button type="button" data-ink-toggle aria-pressed="false">✏️ Draw</button>${extra}
+    <button type="button" data-ink-toggle aria-pressed="false" aria-label="Draw" title="Draw">${toolIcon("draw")}</button>${extra}
     <span class="ink-set" data-ink-active hidden>
-      <button type="button" data-ink-tool="pen" aria-pressed="true">Pen</button>
-      <button type="button" data-ink-tool="eraser" aria-pressed="false">Eraser</button>
+      <button type="button" data-ink-tool="pen" aria-pressed="true" aria-label="Pen" title="Pen">${toolIcon("pen")}</button>
+      <button type="button" data-ink-tool="eraser" aria-pressed="false" aria-label="Eraser" title="Eraser">${toolIcon("eraser")}</button>
     </span>
     <span class="ink-set" data-ink-active hidden role="group" aria-label="Pen colour">
       ${questionInk.colors.map(c=>`<button type="button" class="ink-swatch ink-${c}" data-ink-color="${c}" aria-pressed="false" aria-label="${c[0].toUpperCase()+c.slice(1)} pen" title="${c[0].toUpperCase()+c.slice(1)}"></button>`).join("")}
     </span>
     <span class="ink-set" data-ink-active hidden>
-      <button type="button" data-ink-undo disabled>Undo</button>
-      <button type="button" data-ink-clear disabled>Clear</button>
-      <button type="button" data-ink-finger aria-pressed="false" title="When off, fingers scroll and only the pen draws">Finger draws</button>
+      <button type="button" data-ink-undo disabled aria-label="Undo" title="Undo">${toolIcon("undo")}</button>
+      <button type="button" data-ink-clear disabled aria-label="Clear drawing" title="Clear drawing">${toolIcon("clear")}</button>
+      <button type="button" data-ink-finger aria-pressed="false" aria-label="Draw with a finger" title="Draw with a finger. When off, fingers scroll and only the pen draws">${toolIcon("finger")}</button>
     </span>
   </div>`;
 }
@@ -5948,11 +6336,17 @@ function inkQuestionHtml(q, tableMode, extra = ""){
     + (figure ? inkAreaHtml("figure", figure) : "")
     + inkToolbarHtml(extra);
 }
-const hasWorking = typeof working!=="undefined";
+const hasWorking = typeof working!=="undefined";       // the phone app leaves working.js out
+const hasReading = typeof readAloud!=="undefined";      // the phone app leaves it out for now
+function readButtons(q){
+  const t = parseTable(q.table);
+  return readAloud.buttons(q, t ? t.rows.map(row=>row.map(cell=>cell.blank ? null : cell.text)) : null, !!figureHtml(q));
+}
 function practiceInkHtml(q, tableMode, withWorking = false){
+  const reading = withWorking && hasReading ? readButtons(q) : "";
   withWorking = withWorking && hasWorking;
   return `<div data-ink-group="${esc("question:"+q.id)}">
-    ${inkQuestionHtml(q, tableMode, withWorking ? working.buttons() : "")}
+    ${inkQuestionHtml(q, tableMode, reading + (withWorking ? working.buttons() : ""))}
     ${inkAreaHtml("working", "", "ink-working", true)}
     ${withWorking ? `<div class="working no-print" data-working="${esc(q.id)}"></div>` : ""}
   </div>`;
@@ -6027,6 +6421,7 @@ function isGcse(sid){ return String(sid || currentSubject()).startsWith("gcse-")
 function isGcseMaths(sid){ return String(sid || currentSubject()).startsWith("gcse-maths-"); }
 function isCompetition(sid){ return String(sid || currentSubject()).startsWith("comp-"); }
 function isAdmissions(sid){ return String(sid || currentSubject()).startsWith("admissions-"); }
+function isALevel(sid){ return String(sid || currentSubject()).startsWith("alevel-"); }
 const DIFFICULTY_SPLIT = [1/3, 1/3, 1/3];   // Easy, Medium, Hard
 const bandCache = {};
 // Works out a subject's mark cut-offs from its built-in questions (questions students add don't count).
@@ -6121,7 +6516,7 @@ function calcToggleHtml(){
   if(!isGcseMaths()) return "";
   const f = calcFilter();
   const b = (v, l)=>`<button type="button" data-calc="${v}" class="${f===v?"on":""}" aria-pressed="${f===v}">${l}</button>`;
-  return `<div class="seg" role="group" aria-label="Calculator or non-calculator">${b("all","Both")}${b("calc","🧮 Calculator")}${b("noncalc","✏️ Non-calc")}</div>`;
+  return `<div class="seg" role="group" aria-label="Calculator or non-calculator">${b("all","Both")}${b("calc","Calculator")}${b("noncalc","Non-calc")}</div>`;
 }
 document.addEventListener("click", (e)=>{
   const b = e.target.closest("[data-calc]"); if(!b) return;
@@ -6332,6 +6727,7 @@ function render(){
   app.innerHTML = html;
   questionInk.restore(app);
   if(hasWorking) working.restore(app);
+  if(hasReading) readAloud.restore();
   document.body.classList.toggle("printing-paper", state.screen==="paperView" && !!document.querySelector(".paper-doc"));
   document.body.classList.toggle("wide", ["home","select","paperSetup","lessonSetup","roadmap","practice","learn","learnStop","videos","courses","learnTopic","learnQuiz","roadLevel"].includes(state.screen));
   document.body.classList.toggle("practising", state.screen==="practice" || state.screen==="learnQuiz");
@@ -6531,7 +6927,7 @@ function renderSelect(){
   if(!names.length) return `${subjectHeadHtml()}<div class="card"><strong>Questions for ${esc(subjectInfo().name)} are on the way.</strong><div class="sub" style="margin:6px 0 0;">Each topic opens up as soon as it has questions.</div></div>`;
   const multi = new Set(topics.map(areaOf)).size > 1;
   const main = topicPickerHtml(topics, { row, isOn:t=>state.selected.includes(t.topic),
-    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all topics"}</button>`,
+    tools:`<button class="btn-ghost" id="selectAllBtn">${names.every(n=>state.selected.includes(n)) ? "Clear all" : "Select all"}</button>`,
     paneTools:c=>multi && categoryTopicNames(c).length ? `<button class="link-btn" data-select-cat="${esc(c)}">${esc(categorySelectLabel(c, categoryTopicNames(c)))}</button>` : "" });
   const bands = difficultyBands();
   const options = `${isGcseMaths() ? `<label class="field">Paper type</label>${calcToggleHtml()}` : ""}
@@ -6544,7 +6940,7 @@ function renderSelect(){
       <label class="field" for="targetMarksInput">Target marks (optional)</label>
       <input type="number" id="targetMarksInput" min="1" placeholder="e.g. 30" value="${esc(state.targetMarks||"")}">`;
   return subjectHeadHtml() + workHtml(main, options,
-    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start practice</button>`);
+    `<div class="side-count" id="selCount" aria-live="polite">${selectedCountText(state.selected.length)}</div><button class="btn-primary" id="startBtn">Start</button>`);
 }
 
 function renderStats(){
@@ -6620,7 +7016,7 @@ function browseListHtml(){
       ${practiceInkHtml(q, "display")}
       <div class="btn-row">
         <button class="btn-primary" data-practice-q="${esc(q.id)}">Practice this question</button>
-        <button class="btn-ghost" data-deck-open="${esc(q.id)}">Save to deck</button>
+        <button class="btn-ghost" data-deck-open="${esc(q.id)}" title="Save to a deck">Save</button>
       </div>
       ${deckPickerHtml(q.id)}
     </div>`;
@@ -6760,19 +7156,19 @@ function renderPractice(){
     ? q.hints.slice(0, state.hintIndex).map((h,i)=>`<div class="hintbox"><strong>Hint ${i+1}:</strong> ${esc(h)}</div>`).join("")
     : "";
   const hintBtn = state.hintIndex < q.hints.length && !state.solutionShown
-    ? `<button class="btn-ghost" id="hintBtn">Show hint (${state.hintIndex}/${q.hints.length} used, −1 pt each)</button>` : "";
+    ? `<button class="btn-ghost" id="hintBtn" aria-label="Show a hint. ${state.hintIndex} of ${q.hints.length} used. Each one costs 1 point">Hint <small>−1 pt</small></button>` : "";
   const mcq = usesChoices(q), typed = usesTypedAnswer(q);
   if(!state.ans) resetAnswerState();
-  const solBtn = !state.solutionShown && !typed && !mcq ? `<button class="btn-ghost" id="solBtn">Show solution</button>` : "";
+  const solBtn = !state.solutionShown && !typed && !mcq ? `<button class="btn-ghost" id="solBtn">Solution</button>` : "";
   const answerBox = mcq ? choiceBoxHtml(q) : typed ? answerBoxHtml(q) : "";
   const solHtml = state.solutionShown ? `<div class="solbox"><strong>Solution:</strong> ${solutionHtml(q.solution)}${altHtml(q)}${q.subtopic ? `\n\n<span class="qlist-topic">Subtopic: ${esc(q.subtopic)}</span>` : ""}</div>` : "";
-  const assess = (typed || mcq) ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next question" : "Finish"}</button>` : "") : state.solutionShown ? `
+  const assess = (typed || mcq) ? (state.ans.result ? `<button class="btn-primary" id="nextQBtn">${state.queue.length ? "Next" : "Finish"}</button>` : "") : state.solutionShown ? `
     <div>
       <p>How did it go?</p>
       <div class="btn-row">
-        <button class="correct" data-r="correct">Got it right</button>
-        <button class="silly" data-r="silly">Right idea, silly mistake</button>
-        <button class="wrong" data-r="wrong">Got it wrong</button>
+        <button class="correct" data-r="correct">Right</button>
+        <button class="silly" data-r="silly">Silly mistake</button>
+        <button class="wrong" data-r="wrong">Wrong</button>
       </div>
     </div>` : "";
   const reportHtml = state.reportOpen ? `
@@ -6793,21 +7189,21 @@ function renderPractice(){
   const actions = (typed || mcq) ? (state.ans.result ? assess : hintBtn && `<div class="btn-row">${hintBtn}</div>`)
     : state.solutionShown ? assess : `<div class="btn-row">${hintBtn}${solBtn}</div>`;
   return `
-    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End session</button>${prevLink}</div>
+    <div class="prac-top"><button class="link-btn home-link" id="quitBtn">‹ End</button>${prevLink}</div>
     <div class="qmeta">${esc(q.topic)} <span class="pill">${Math.max(1, parseInt(q.marks)||1)} mark${Math.max(1, parseInt(q.marks)||1)===1?"":"s"}</span>${calcPill(q)}${q.year||q.paper ? `<span class="pill">Inspired by ${esc([q.year,q.paper].filter(Boolean).join(" · "))}</span>` : ""}${/^https:\/\//.test(q.link||"") ? ` <a class="pill" href="${esc(q.link)}" target="_blank" rel="noopener noreferrer">🔗 See original</a>` : ""} <span class="pill">${state.practiceOrigin==="browse" ? "Single question" : state.practiceOrigin==="decks" ? "Deck practice — "+state.queue.length+" left" : state.queue.length+" left in queue"}</span>${q.inspiredBy ? `<em>${esc(q.inspiredBy)}</em>` : ""}</div>
     <div class="prac-grid">
       <div class="card">${practiceInkHtml(q, mcq ? "mcq" : typed ? "input" : state.solutionShown ? "answers" : "display", true)}</div>
       <div class="card prac-side">
-        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or press Draw to write on the page. Then show the solution and mark yourself.</div>` : "")}
+        ${answerBox || (!state.solutionShown && !state.hintIndex ? `<div class="sub" style="margin:0;">Work it out on paper, or draw on the page. Then show the solution and mark yourself.</div>` : "")}
         ${hintsHtml}
         ${solHtml}
         ${reportHtml}
         ${deckPickerHtml(q.id)}
         ${videoButtonHtml(q)}
         <div class="prac-links">
-          <button class="skip-link" id="suspendBtn">Don't ask again</button>
-          <button class="skip-link" data-deck-open="${esc(q.id)}">Save to deck</button>
-          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn">Report an issue</button>` : ""}
+          <button class="skip-link" id="suspendBtn" title="Don't ask this question again">Hide</button>
+          <button class="skip-link" data-deck-open="${esc(q.id)}" title="Save to a deck">Save</button>
+          ${!state.reportOpen ? `<button class="skip-link" id="reportBtn" title="Report a problem with this question">Report</button>` : ""}
         </div>
       </div>
     </div>
@@ -6820,7 +7216,7 @@ function videosFor(q){ const walk = LESSON_LIST.filter(l=>(l.walks||[]).includes
 function videoButtonHtml(q){
   const list = videosFor(q); if(!list.length) return "";
   const open = state.video?.qid===q.id, walk = (list[0].walks||[]).includes(q.id);
-  return `<button type="button" class="btn-ghost video-btn" id="videoBtn" aria-expanded="${open}" aria-controls="videoDock"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg>${open ? "Close video" : walk ? "Watch this question worked through" : "Watch the video on this topic"}</button>`;
+  return `<button type="button" class="btn-ghost video-btn" id="videoBtn" aria-expanded="${open}" aria-controls="videoDock"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 4.5v15l12-7.5z"/></svg>${open ? "Close" : walk ? "Worked video" : "Topic video"}</button>`;
 }
 // The video sits outside #app, so it keeps playing when the question above it is redrawn (a hint, an answer, a coin).
 function syncVideo(){
@@ -6904,7 +7300,7 @@ function saveDeckTags(id, change){
 }
 function openDeckHtml(d){
   const n = d.questionIds.length, tags = deckTags(d), unused = allDeckTags().filter(t=>!tags.includes(t));
-  const list = !n ? `<div class="sub">No questions in this deck yet. Use “Save to deck” on any question to add one.</div>`
+  const list = !n ? `<div class="sub">No questions in this deck yet. Use “Save” on any question to add one.</div>`
     : !questionsReadyFor(d.questionIds) ? `<div class="sub">Loading questions…</div>`
     : `<div class="deck-list">${d.questionIds.map(qid=>{ const q = findQuestionById(qid); return `<div class="qlist-row"><div class="qlist-text">${q ? `<div class="deck-q">${esc(q.prompt)}</div>` : `<span class="sub">(question no longer in the bank)</span>`}</div><button class="icon-btn" data-deck-remove-q="${esc(d.id)}|${esc(qid)}">Remove</button></div>`; }).join("")}</div>`;
   return `<section class="deck-open hue" style="--c:${deckColour(d)}" aria-label="${esc(d.name)}">
@@ -7021,14 +7417,14 @@ function renderManage(){
         <option value="" ${cur===""?"selected":""} disabled>Choose one…</option>
         <option value="calc" ${cur==="calc"?"selected":""}>🧮 Calculator</option>
         <option value="noncalc" ${cur==="noncalc"?"selected":""}>✏️ Non-calculator</option>
-      </select>
+      </select>`; })() : ""}
       <label class="field" for="qAnswer">Final answer (optional)</label>
-      <input type="text" id="qAnswer" placeholder="e.g. 12, 3/4 or 5√2. Leave blank for questions that can't be typed (proofs, drawings)" value="${esc(ef && Array.isArray(ef.roots) ? `${ef.variable||"x"} = ${ef.roots.join(` or ${ef.variable||"x"} = `)}` : ef && Array.isArray(ef.answers) && ef.answers.length ? ef.answers[0] : (ef && ef.answer) || "")}">
+      <input type="text" id="qAnswer" placeholder="e.g. 12, 3/4, 2pi/3 or 5√2. Leave blank for questions that can't be typed (proofs, explanations, drawings)" value="${esc(ef && Array.isArray(ef.roots) ? `${ef.variable||"x"} = ${ef.roots.join(` or ${ef.variable||"x"} = `)}` : ef && Array.isArray(ef.answers) && ef.answers.length ? ef.answers[0] : (ef && ef.answer) || "")}">
       <label class="field" for="qAnswerAlt">Other accepted answers (optional, one per line)</label>
       <textarea id="qAnswerAlt" rows="2" placeholder="e.g. 0.75">${esc(ef && Array.isArray(ef.answers) ? ef.answers.slice(1).join("\n") : "")}</textarea>
       <label class="chk" style="margin-bottom:6px;"><input type="checkbox" id="qRoots" ${ef && Array.isArray(ef.roots) ? "checked" : ""}> <span>Separate boxes for each solution, e.g. both solutions of a quadratic (write the answer as "x = -5 or x = 2")</span></label>
       <label class="chk" style="margin-bottom:6px;"><input type="checkbox" id="qExact" ${ef && ef.exact ? "checked" : ""}> <span>Must be written exactly like this (e.g. "simplest form"), so 6/8 won't count for 3/4</span></label>
-      <div class="ans-help" style="margin-top:0;">Students type this to unlock the solution. Numbers are matched sensibly: 12, 12.0, £12 and 12cm all count for 12. A fraction like 3/4 (or 1 3/4) gives students separate top and bottom boxes. Write powers as x^2 and standard form as 3.2x10^4.</div>`; })() : ""}
+      <div class="ans-help" style="margin-top:0;">Students type this to unlock the solution. Numbers are matched sensibly: 12, 12.0, £12 and 12cm all count for 12. A fraction like 3/4 (or 1 3/4) gives students separate top and bottom boxes. Write powers as x^2 and standard form as 3.2x10^4 or 3.2e4.</div>
 
       <label class="field">Inspired by (optional) — credits the real paper's style/topic without implying this is a copy. Should point people to find a similar real question elsewhere (e.g. PMT), for your own original question.</label>
       <div style="display:flex;gap:8px;">
@@ -7039,7 +7435,7 @@ function renderManage(){
 
       <label class="field" for="qTable">Table (optional)</label>
       <textarea id="qTable" rows="3" placeholder="x | -2 | -1 | 0 | 1 | 2&#10;y | 6 | [3] | 2 | [3] | 6">${esc(ef && ef.table ? tableToText(ef.table) : "")}</textarea>
-      <div class="ans-help" style="margin-top:0;">One row per line, cells separated by | . Put an answer in [square brackets] to make an empty cell${isGcseMaths() ? " that students fill in (each gets its own answer box)" : ""}. Use // between alternative answers, e.g. [3/4 // 0.75].</div>
+      <div class="ans-help" style="margin-top:0;">One row per line, cells separated by | . Put an answer in [square brackets] to make an empty cell that students fill in (each gets its own answer box). Use // between alternative answers, e.g. [3/4 // 0.75].</div>
 
       <label class="field">Diagram (optional)</label>
       ${diagramFieldHtml()}
@@ -7067,7 +7463,7 @@ function renderManage(){
 }
 
 // Saves one attempt: updates topic stats, history, scheduling, the session score and coins.
-// "penalty" is points taken off: hints used, plus wrong tries on GCSE typed answers.
+// "penalty" is points taken off: hints used, plus wrong tries on typed answers.
 function recordRating(rating, penalty, extra){
   const q = state.current;
   const marks = q.marks||1;
@@ -7163,7 +7559,7 @@ function attachHandlers(){
     });
     const updateSelection = ()=>{
       syncSelectionFromDOM();
-      selectAllBtn.textContent = topicChecks.every(box=>box.checked) ? "Clear all" : "Select all topics";
+      selectAllBtn.textContent = topicChecks.every(box=>box.checked) ? "Clear all" : "Select all";
       categoryButtons.forEach(({button, category, names})=>{
         button.textContent = categorySelectLabel(category, names);
       });

@@ -13,7 +13,7 @@ const lineAt = (y, x0, x1, lo, hi)=>{ const X = v=>x0+(v-lo)/(hi-lo)*(x1-x0); re
 const BX = 35, BW = 240;
 const cut = (s, id, y, n, h = 44)=>{ for(let i = 1; i<n; i++) s.line(id+i, BX+BW*i/n, y, BX+BW*i/n, y+h, { width:1.8, stroke:"ink", ms:250 }); };
 const strip = (s, id, y, part, c, label, h = 44)=>{ s.rect(id+"f", BX, y, BW*part, h, { fill:c, fade:.4 }); s.rect(id+"o", BX, y, BW, h, { fill:null, stroke:"ink", width:2.5 }); s.math(id+"l", label, BX+BW/2, y-24, { size:22, c }); };
-LESSONS.push({ ...base, ...both("Fractions, decimals and percentages"), id:"gf-fdp", title:"Fractions, decimals and percentages", card:"@f{2}{5} = 0.4 = 40%",
+LESSONS.push({ ...base, ...both("Fractions, decimals and percentages"), id:"gf-fdp", sound:2, title:"Fractions, decimals and percentages", card:"@f{2}{5} = 0.4 = 40%",
   blurb:"Swap between all three, put them in order, and add, subtract and divide fractions.",
   prior:[
     { ...type("3/4 is the same as how many twelfths?", 9, "4 × 3 = 12, so do the same to the top.", { slips:[[3, "Multiply the top by 3 as well."], [11, "Multiply the top and bottom by the same number. Don't add."]] }), why:"4 × 3 = 12 and 3 × 3 = 9, so 3/4 is 9 twelfths." },
@@ -66,7 +66,7 @@ const isoCube = (s, n, u, cx, cy)=>{      // an n by n by n cube seen from a cor
   for(let i = 0; i<=n; i++){ l("ca"+i, P(i,0,0), P(i,n,0)); l("cb"+i, P(0,i,0), P(n,i,0)); l("cc"+i, P(i,0,0), P(i,0,n)); l("cd"+i, P(0,0,i), P(n,0,i)); l("ce"+i, P(0,i,0), P(0,i,n)); l("cf"+i, P(0,0,i), P(0,n,i)); } };
 const digits = (s, id, str, x, y, dp)=>{ s.group(id); [...str].forEach((d, i)=>s.text(id+i, d, x+52*i, y, { size:46, bold:true, in:id })); s.dot(id+"p", x+52*(dp-.5), y-3, 5, { fill:"b", in:id }); };
 const hops = (s, id, x, y, from, to)=>{ for(let i = from; i<to; i++){ const l = x+52*(i-.5), m = l+26; s.path(id+"h"+i, `M${l+3} ${y+12}Q${m} ${y+52} ${l+49} ${y+12}`, { width:3, stroke:"b", in:id }); s.text(id+"n"+i, String(i-from+1), m, y+60, { size:22, c:"b", in:id }); } };
-LESSONS.push({ ...base, ...both("Powers, roots and standard form"), id:"gf-powers", title:"Powers, roots and standard form", card:"4.7 × 10^{4} = 47,000",
+LESSONS.push({ ...base, ...both("Powers, roots and standard form"), id:"gf-powers", sound:2, title:"Powers, roots and standard form", card:"4.7 × 10^{4} = 47,000",
   blurb:"Squares, cubes and roots, the rules for powers, and writing very big and very small numbers.",
   prior:[
     { ...type("What is 2 × 2 × 2?", 8, "2 × 2 = 4. Then double it.", { slips:[[6, "That's 2 + 2 + 2."]] }), why:"2 × 2 = 4, and 4 × 2 = 8." },
@@ -117,7 +117,7 @@ LESSONS.push({ ...base, ...both("Powers, roots and standard form"), id:"gf-power
 const dots = (s, id, rows, cols, x, y, c, gap = 26)=>{ for(let r = 0; r<rows; r++) for(let k = 0; k<cols; k++) s.dot(id+r+"_"+k, x+(k-(cols-1)/2)*gap, y+r*gap, 8, { fill:c }); };
 const leaf = (s, id, n, x, y, prime)=>{ if(prime) s.dot(id+"c", x, y-10, 23, { fill:"c", fade:.18, stroke:"c", width:3 }); s.text(id, String(n), x, y, { size:28, bold:true, c:prime ? "c" : "ink" }); };
 const twig = (s, id, x1, y1, x2, y2)=>s.line(id, x1, y1+10, x2, y2-36, { width:3, stroke:"sub" });
-LESSONS.push({ ...base, ...both("Factors, multiples and primes"), id:"gf-factors", title:"Factors, multiples and primes", card:"84 = 2^{2} × 3 × 7",
+LESSONS.push({ ...base, ...both("Factors, multiples and primes"), id:"gf-factors", sound:2, title:"Factors, multiples and primes", card:"84 = 2^{2} × 3 × 7",
   blurb:"Tell factors from multiples, draw a factor tree, and find the HCF and LCM.",
   prior:[
     { ...type("What is 7 × 12?", 84, "7 × 10 = 70 and 7 × 2 = 14.", { slips:[[74, "7 × 2 is 14, not 4."]] }), why:"7 × 10 = 70 and 7 × 2 = 14, so 7 × 12 = 84." },
@@ -161,7 +161,7 @@ LESSONS.push({ ...base, ...both("Factors, multiples and primes"), id:"gf-factors
 // ---------- Rounding and estimation
 const R1 = lineAt(120, 80, 560, 3600, 3700);
 const R2 = lineAt(126, 90, 550, 64, 81);
-LESSONS.push({ ...base, ...only("Rounding and estimation"), id:"gf-rounding", title:"Rounding and estimation", card:"29.4 × 6.1 ≈ 30 × 6",
+LESSONS.push({ ...base, ...only("Rounding and estimation"), id:"gf-rounding", sound:2, title:"Rounding and estimation", card:"29.4 × 6.1 ≈ 30 × 6",
   blurb:"Round to places and significant figures, estimate without a calculator, and say if it's too big or too small.",
   prior:[
     { ...type("What is 40 × 30?", 1200, "4 × 3 = 12, then put both zeros back.", { slips:[[120, "There are two zeros to put back."], [70, "That's 40 + 30."]] }), why:"4 × 3 = 12, and there are two zeros to put back: 1200." },
@@ -209,7 +209,7 @@ LESSONS.push({ ...base, ...only("Rounding and estimation"), id:"gf-rounding", ti
 
 // ---------- Error intervals
 const E1 = lineAt(120, 80, 560, 13, 15), E2 = lineAt(200, 45, 265, 6.2, 6.4), E3 = lineAt(200, 65, 245, 5.7, 5.8), E4 = lineAt(120, 80, 560, .47, .49), E5 = lineAt(200, 45, 265, 240, 260);
-LESSONS.push({ ...base, ...only("Error intervals"), id:"gf-error-intervals", title:"Error intervals", card:"6.25 ≤ m < 6.35",
+LESSONS.push({ ...base, ...only("Error intervals"), id:"gf-error-intervals", sound:2, title:"Error intervals", card:"6.25 ≤ m < 6.35",
   blurb:"Work out what a rounded number could have been, and write it with the right signs.",
   prior:[
     { ...pick("Which one means \"x is 5 or more, but less than 6\"?", "5 ≤ x < 6", "5 < x ≤ 6", "That leaves out 5 and lets in 6.", "5 ≥ x > 6", "The signs point the wrong way."), why:"≤ includes the 5, and < leaves out the 6, so it's 5 ≤ x < 6." },
