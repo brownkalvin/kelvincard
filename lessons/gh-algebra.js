@@ -21,7 +21,7 @@ const wrong = (s, id, str, y, size = 32)=>s.math(id, str, 165, y, { size, c:"bad
 // A box with words in it, for function machines.
 const machine = (s, id, x, y, w, h, str, c, size = 24)=>{ s.rect(id, x-w/2, y-h/2, w, h, { fill:c, fade:.18, stroke:c, width:3, rx:10 }); s.math(id+"t", str, x, y+size*.32, { size, c, bold:true, fit:w-12 }); };
 
-LESSONS.push({ id:"gh-algebraic-fractions", title:"Algebraic fractions", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"@f{x^{2} + 5x + 6}{x + 3}",
+LESSONS.push({ id:"gh-algebraic-fractions", sound:2, title:"Algebraic fractions", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"@f{x^{2} + 5x + 6}{x + 3}",
   blurb:"Simplify fractions with algebra in them, add and subtract them, and solve equations that contain them.",
   topics:["Algebraic fractions"], practise:[["gcse-maths-higher", "Algebraic fractions", "Higher"], ["gcse-maths-extended", "Algebraic fractions", "Extended"]],
   prior:[
@@ -49,7 +49,7 @@ LESSONS.push({ id:"gh-algebraic-fractions", title:"Algebraic fractions", paced:1
     ["Collect the like terms on the top. The bottom can stay in brackets.", "!@f{3x − 26}{(x + 3)(x − 4)}"]),
   scene({ title:"Example 3: solve an equation", size:30 },
     ["Example three. Solve this. Multiply every term by both bottoms, and the fractions disappear.", "#@f{8}{x + 1} + @f{3}{x − 2} = 5"],
-    ["Each bottom cancels with its own bracket. The 5 had no bottom, so it gets both brackets.", "8(x − 2) + 3(x + 1) = 5(x + 1)(x − 2)", { draw:s=>s.at(.55, ()=>s.callout("c5", 505, 166, "5 gets both brackets", { c:"b", size:18 })),
+    ["Each bottom cancels with its own bracket. The 5 had no bottom, so it gets both brackets.", "8(x − 2) + 3(x + 1) = 5(x + 1)(x − 2)", { draw:s=>s.at(.55, ()=>s.callout("c5", 505, 184, "5 gets both brackets", { c:"b", size:18 })),
       ask:pick("Multiply out 5(x + 1)(x − 2)", "5x² − 5x − 10", "5x² − 10", "There are x terms too: −2x and x.", "5x² − x − 2", "The 5 multiplies every term, not just the first.") }],
     ["The left side simplifies to 11x − 13, and the right side is 5x² − 5x − 10.", "11x − 13 = 5x^{2} − 5x − 10", { say:"The left side simplifies to eleven x minus thirteen, and the right side is five x squared minus five x minus ten.", draw:s=>s.hide("c5") }],
     ["Move everything to the right to make a quadratic equal to zero.", "5x^{2} − 16x + 3 = 0"],
@@ -72,7 +72,7 @@ LESSONS.push({ id:"gh-algebraic-fractions", title:"Algebraic fractions", paced:1
     ["Factorise into (3x + 2)(x − 2) = 0, so the positive solution is 2.", "!(3x + 2)(x − 2) = 0,  \"so\"  x = 2  \"or\"  x = −@f{2}{3}", { say:"Factorise, and the positive solution is two." }]),
 ]});
 
-LESSONS.push({ id:"gh-rearranging", title:"Rearranging harder formulae", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"x = @f{3y + 7}{y − 2}",
+LESSONS.push({ id:"gh-rearranging", sound:2, title:"Rearranging harder formulae", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"x = @f{3y + 7}{y − 2}",
   blurb:"Change the subject of a formula, even with roots and powers, or when the letter you want appears twice.",
   topics:["Rearranging formulae"], practise:[["gcse-maths-higher", "Rearranging formulae", "Higher"], ["gcse-maths-extended", "Rearranging formulae", "Extended"]],
   prior:[
@@ -102,7 +102,7 @@ LESSONS.push({ id:"gh-rearranging", title:"Rearranging harder formulae", paced:1
     ["Example three. Make n the subject. There's a square root, and n is there twice.", "#k = @r{@f{n + 5}{n}}"],
     ["First, square both sides to clear the square root.", "k^{2} = @f{n + 5}{n}"],
     ["Now multiply by n to clear the fraction.", "k^{2}n = n + 5", pick("What's the best next step?", "Take n from both sides", "Divide by k²", "There would still be an n on both sides.", "Divide by n", "That takes you back to a fraction with n in it.")],
-    ["Bring the n terms together and factorise. The single n leaves a 1 behind.", "k^{2}n − n = 5 | n(k^{2} − 1) = 5", s=>s.at(.6, ()=>s.callout("c1", 535, 294, "n = n × 1", { c:"b", size:18 }))],
+    ["Bring the n terms together and factorise. The single n leaves a 1 behind.", "k^{2}n − n = 5 | n(k^{2} − 1) = 5", s=>s.at(.6, ()=>s.callout("c1", 510, 316, "n = n × 1", { c:"b", size:18 }))],
     ["Divide by the bracket k² − 1 to finish.", "!n = @f{5}{k^{2} − 1}", s=>s.hide("c1")]),
   scene("Another way: split the fraction",
     ["Here's example two again. This time, write the top using the bottom, x − 3.", "#y = @f{2x + 7}{x − 3}", type("2(x − 3) is 2x − 6. How much more is 2x + 7?", 13, "How far is it from −6 up to 7?", { slips:[[1, "It starts at −6, below zero. Go up 6 to reach 0, then 7 more."]] })],
@@ -123,7 +123,7 @@ LESSONS.push({ id:"gh-rearranging", title:"Rearranging harder formulae", paced:1
 ]});
 
 const q1 = x=>x*x-2*x-8, q2 = x=>2*x*x-5*x-3, q3 = x=>x*x-3*x-28, q4 = x=>2*x*x-9*x+4;
-LESSONS.push({ id:"gh-quadratic-inequalities", title:"Quadratic inequalities", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"x^{2} − 2x − 8 < 0",
+LESSONS.push({ id:"gh-quadratic-inequalities", sound:2, title:"Quadratic inequalities", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"x^{2} − 2x − 8 < 0",
   blurb:"Use a quick sketch to see which values of x work, then write them down properly.",
   topics:["Quadratic inequalities"], practise:[["gcse-maths-higher", "Quadratic inequalities", "Higher"]],
   prior:[
@@ -174,7 +174,7 @@ LESSONS.push({ id:"gh-quadratic-inequalities", title:"Quadratic inequalities", p
 
 // One or two function machines in a row, with a number going in and one coming out.
 const chain = (s, y, bits)=>bits.forEach(([k, x, str, c, w], i)=>{ if(w) machine(s, k, x, y, w, 62, str, c, 24); else s.math(k, str, x, y+10, { size:30, c, bold:true }); });
-LESSONS.push({ id:"gh-functions", title:"Functions: composite and inverse", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"fg(x) = f(g(x))",
+LESSONS.push({ id:"gh-functions", sound:2, title:"Functions: composite and inverse", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-", card:"fg(x) = f(g(x))",
   blurb:"Use function notation, put one function inside another, and find an inverse.",
   topics:["Functions", "Functions (composite and inverse)"], practise:[["gcse-maths-higher", "Functions", "Higher"], ["gcse-maths-extended", "Functions (composite and inverse)", "Extended"]],
   prior:[
@@ -227,7 +227,7 @@ LESSONS.push({ id:"gh-functions", title:"Functions: composite and inverse", pace
 const it = [1.5]; for(let i = 0; i<5; i++) it.push(Math.cbrt(7-2*it[i]));        // the values in example 2
 const tank = [800]; for(let i = 0; i<5; i++) tank.push(.85*tank[i]+60);           // the litres in example 3
 const root3 = t=>`^{3}@r{${t}}`;
-LESSONS.push({ id:"gh-iteration", title:"Iteration", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"x_{n+1} = ^{3}@r{7 − 2x_{n}}",
+LESSONS.push({ id:"gh-iteration", sound:2, title:"Iteration", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"x_{n+1} = ^{3}@r{7 − 2x_{n}}",
   blurb:"Show that an equation has a solution, then get closer and closer to it with a formula you use again and again.",
   topics:["Iteration"], practise:[["gcse-maths-higher", "Iteration", "Higher"]],
   prior:[
@@ -277,7 +277,7 @@ LESSONS.push({ id:"gh-iteration", title:"Iteration", paced:1, group:"GCSE Maths 
     ["Move everything to the left to get L² − 3L − 5 = 0, which gives L ≈ 4.19.", "!L^{2} − 3L − 5 = 0", { say:"Move everything to the left to get L squared minus three L minus five equals zero, which gives L is about four point one nine." }]),
 ]});
 
-LESSONS.push({ id:"gh-proof", title:"Algebraic proof", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"2n + 1",
+LESSONS.push({ id:"gh-proof", sound:2, title:"Algebraic proof", paced:1, group:"GCSE Maths Higher: Algebra", tier:"Higher", subjects:"gcse-maths-higher", card:"2n + 1",
   blurb:"Use algebra to show that something is true for every number, and finish the proof properly.",
   topics:["Algebraic proof"], practise:[["gcse-maths-higher", "Algebraic proof", "Higher"]],
   prior:[

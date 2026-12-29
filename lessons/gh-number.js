@@ -10,7 +10,7 @@ const total = (s, id, y, name, whole)=>{ s.line(id+"l", 30, y-37, 292, y-37, { s
 const slots = (s, id, x, y, nums, c = "a", w = 64, gap = 34)=>nums.forEach((n, i)=>{ const l = x+i*(w+gap); s.rect(id+"b"+i, l, y, w, 54, { fill:c, fade:.18, stroke:c, width:2.5 }); if(n!=="") s.text(id+"n"+i, String(n), l+w/2, y+37, { size:28, bold:true }); if(i) s.text(id+"x"+i, "×", l-gap/2, y+37, { size:26, c:"sub" }); });
 const bars = (s, id, [l, t, w, h], vals, names, max, { size = 17, c = "a", from = 0 } = {})=>vals.forEach((v, i)=>{ if(i<from) return; const step = w/vals.length, H1 = v/max*h; if(!s.items[id+"y"+i]) s.text(id+"y"+i, String(i), l+(i+.5)*step, t+h+20, { size:17, c:"sub" }); if(!v) return; s.rect(id+"b"+i, l+i*step+4, t+h-H1, step-8, H1, { fill:c, fade:.4, stroke:c, width:2 }); s.text(id+"v"+i, names[i], l+(i+.5)*step, t+h-H1-7, { size, bold:true }); });
 
-LESSONS.push({ ...base("Number", ["Surds"], true), id:"gh-surds", title:"Surds", paced:1, card:"@r{45} = 3@r{5}",
+LESSONS.push({ ...base("Number", ["Surds"], true), id:"gh-surds", sound:2, title:"Surds", paced:1, card:"@r{45} = 3@r{5}",
   blurb:"Simplify surds, add them, and get a root off the bottom of a fraction.",
   prior:[
     { ...type("What is the largest square number that goes into 45?", 9, "Square numbers are 1, 4, 9, 16, 25 and 36.", { slips:[[5, "5 goes into 45, but it isn't a square number."], [3, "3 isn't a square number, but 3 × 3 is."], [1, "1 is a square number, but there's a larger one."]] }), why:"45 = 9 × 5, and 9 is 3 × 3." },
@@ -68,7 +68,7 @@ const dotted = sc=>({ ...sc, steps:sc.steps.map(t=>({ ...t, do(s){ const p = Obj
   if(marks.includes(true)) for(const e of [...it.el.querySelectorAll("text")]) [...e.textContent].forEach((c, i)=>{ if(!/\d/.test(c) || !marks[n++]) return;
     const size = parseFloat(e.style.fontSize), a = e.getStartPositionOfChar(i), b = e.getEndPositionOfChar(i), d = document.createElementNS("http://www.w3.org/2000/svg", "circle"); d.setAttribute("cx", (a.x+b.x)/2); d.setAttribute("cy", a.y-size*.86); d.setAttribute("r", size*.065); e.parentNode.appendChild(d); });
   return it; }; t.do(p); } })) });
-LESSONS.push({ ...base("Number", ["Recurring decimals"], false), id:"gh-recurring", title:"Recurring decimals to fractions", paced:1, card:"0.3636... = @f{4}{11}",
+LESSONS.push({ ...base("Number", ["Recurring decimals"], false), id:"gh-recurring", sound:2, title:"Recurring decimals to fractions", paced:1, card:"0.3636... = @f{4}{11}",
   blurb:"Turn a recurring decimal into a fraction with algebra, and spot which fractions recur.",
   prior:[
     { ...pick("What is 0.4545... × 100?", "45.4545...", "4.5454...", "That's × 10. Move the digits two places.", "45", "The digits after the point carry on for ever."), why:"The digits move two places, and the ones after the point still carry on for ever." },
@@ -123,7 +123,7 @@ LESSONS.push({ ...base("Number", ["Recurring decimals"], false), id:"gh-recurrin
 
 const numberLine = (s, id, y, from, to, step, X, f)=>{ s.line(id+"l", X(from), y, X(to), y, { stroke:"sub", width:2.5 }); for(let i = 0; i<=Math.round((to-from)/step); i++){ const v = from+i*step; s.line(id+"t"+i, X(v), y-7, X(v), y+7, { stroke:"sub", width:2.5 }); s.text(id+"n"+i, f(v), X(v), y+32, { size:22, c:"sub" }); } };
 const interval = (s, id, y, a, b, X)=>{ s.line(id+"r", X(a), y, X(b)-8, y, { stroke:"b", width:6 }); s.dot(id+"a", X(a), y, 8, { fill:"b", stroke:"b" }); s.dot(id+"b", X(b), y, 8, { fill:"panel", fade:.01, stroke:"b", width:3 }); };
-LESSONS.push({ ...base("Number", ["Bounds and error intervals"], true), id:"gh-bounds", title:"Bounds in calculations", paced:1, card:`"biggest" = @f{"biggest"}{"smallest"}`,
+LESSONS.push({ ...base("Number", ["Bounds and error intervals"], true), id:"gh-bounds", sound:2, title:"Bounds in calculations", paced:1, card:`"biggest" = @f{"biggest"}{"smallest"}`,
   blurb:"Find the biggest and smallest an answer could be, and round it to a sensible accuracy.",
   prior:[
     { ...type("A length is 7.4 cm to 1 decimal place. What is its lower bound?", 7.35, "It was rounded to the nearest 0.1. Go down by half of that.", { unit:"cm", slips:[[7.3, "That's a whole 0.1 down. Go down by half of it."], [6.9, "That's 0.5 down. Half of 0.1 is 0.05."], [7.45, "That's the upper bound."]] }), why:"Half of 0.1 is 0.05, and 7.4 − 0.05 = 7.35." },
@@ -168,7 +168,7 @@ LESSONS.push({ ...base("Number", ["Bounds and error intervals"], true), id:"gh-b
     ["Round down to 23, because 24 boxes might overload the lift.", `!"so" 23 "boxes"`]),
 ]});
 
-LESSONS.push({ ...base("Number", ["Counting (product rule)"], false), id:"gh-counting", title:"The product rule for counting", paced:1, card:"26 × 25 × 10 × 9",
+LESSONS.push({ ...base("Number", ["Counting (product rule)"], false), id:"gh-counting", sound:2, title:"The product rule for counting", paced:1, card:"26 × 25 × 10 × 9",
   blurb:"Count choices by multiplying, even when digits can't repeat or there are extra rules.",
   prior:[
     { ...type("What is 6 × 5 × 4?", 120, "6 × 5 is 30.", { slips:[[15, "That's adding. Multiply them."], [34, "Times the 30 by 4, don't add it."]] }), why:"6 × 5 = 30, and 30 × 4 = 120." },
@@ -215,7 +215,7 @@ LESSONS.push({ ...base("Number", ["Counting (product rule)"], false), id:"gh-cou
 ]});
 
 const fish = [300, 360, 432, 518.4, 622.08], van = [16000, 12000, 10800, 9720, 8748], drug = [0, 1, 2, 3, 4, 5, 6, 7].map(n=>200*.82**n);
-LESSONS.push({ ...base("Ratio and proportion", ["Growth and decay", "Exponential growth and decay"], true), id:"gh-growth", title:"Growth and decay", paced:1, card:"N = 300 × 1.2^{t}",
+LESSONS.push({ ...base("Ratio and proportion", ["Growth and decay", "Exponential growth and decay"], true), id:"gh-growth", sound:2, title:"Growth and decay", paced:1, card:"N = 300 × 1.2^{t}",
   blurb:"Use a multiplier and a power to find a value later on, the yearly rate, or how long it takes.",
   prior:[
     { ...type("What do you multiply by to increase something by 12%?", 1.12, "You want 112% of it.", { slips:[[.12, "That finds 12% of it. You want to add that on."], [12, "Write 112% as a decimal."], [1.2, "That's a 20% increase."]] }), why:"100% + 12% = 112%, which is 1.12." },
@@ -259,7 +259,7 @@ LESSONS.push({ ...base("Ratio and proportion", ["Growth and decay", "Exponential
 ]});
 
 const axisNumbers = (s, g, xs, ys)=>{ xs.forEach(v=>s.text("nx"+v, String(v), g.X(v), g.Y(0)+20, { size:16, c:"sub" })); ys.forEach(v=>s.text("ny"+v, String(v), g.X(0)-8, g.Y(v)+6, { size:16, c:"sub", align:"right" })); };
-LESSONS.push({ ...base("Ratio and proportion", ["Direct and inverse proportion"], true), id:"gh-proportion", title:"Direct and inverse proportion", paced:1, card:"y = @f{k}{x}",
+LESSONS.push({ ...base("Ratio and proportion", ["Direct and inverse proportion"], true), id:"gh-proportion", sound:2, title:"Direct and inverse proportion", paced:1, card:"y = @f{k}{x}",
   blurb:"Turn the words into a formula with k in it, even with squares, cubes and roots.",
   prior:[
     { ...type("9k = 45. What is k?", 5, "Divide both sides by 9.", { slips:[[36, "9k means 9 × k, so divide."], [405, "Divide by 9, don't multiply."]] }), why:"45 ÷ 9 = 5." },

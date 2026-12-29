@@ -32,7 +32,7 @@ const paper = (s, id, box, xr, yr, { xs = 1, ys = 1, xl = xs, yl = ys, names = [
   g.behind = (...ids)=>ids.forEach(k=>s.svg.insertBefore(s.items[k].el, nums)); g.curve = (k, ...r)=>{ curve(k, ...r); g.behind(id+k); }; g.at = (x, y)=>[X(x), Y(y)];
   const label = (k, n, x, y, o)=>{ const e = s.text(id+k+n, num(n), x, y, { size:16, c:"sub", enter:"fade", in:id+"nums", ...o }).el.style; e.stroke = "var(--panel)"; e.strokeWidth = 5; e.strokeLinejoin = "round"; e.paintOrder = "stroke"; };
   for(let x = Math.ceil(xr[0]/xl)*xl; x<=xr[1]; x += xl) if(x) label("nx", x, X(x), Y(0)+20); for(let y = Math.ceil(yr[0]/yl)*yl; y<=yr[1]; y += yl) if(y) label("ny", y, X(0)-9, Y(y)+6, { align:"right" });
-  if(names){ s.math(id+"xn", names[0], l+w+10, Y(0)+6, { size:20, c:"sub" }); s.math(id+"yn", names[1], X(0), t-8, { size:20, c:"sub" }); }
+  if(names){ s.math(id+"xn", names[0], l+w+14, Y(0)-4, { size:20, c:"sub" }); s.math(id+"yn", names[1], X(0), t-8, { size:20, c:"sub" }); }
   return g; };
 // Paper with the same scale both ways, so circles are round and right angles look right.
 const square = (s, id, l, t, w, xr, yr, o)=>paper(s, id, [l, t, w, w*(yr[1]-yr[0])/(xr[1]-xr[0])], xr, yr, o);
