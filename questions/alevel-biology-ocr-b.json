@@ -14,8 +14,8 @@
             "10.7 ÷ 174."
           ],
           "solution": "(4.2 + 6.5) ÷ (76 + 98) × 100 = 6.1 % [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q25",
+          "year": "",
+          "paper": "",
           "subtopic": "Combining uncertainties",
           "answer": "6.1",
           "unit": "%",
@@ -30,8 +30,8 @@
             "× 100."
           ],
           "solution": "4 % [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q25",
+          "year": "",
+          "paper": "",
           "subtopic": "Uncertainties",
           "answer": "4",
           "unit": "%"
@@ -45,8 +45,8 @@
             "Add."
           ],
           "solution": "Add the percentage uncertainties [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q25",
+          "year": "",
+          "paper": "",
           "subtopic": "Uncertainties"
         },
         {
@@ -58,8 +58,8 @@
             "Key ideas to use: mean = −10; water potential."
           ],
           "solution": "(i) Deviations 2, 0, −2, 0; Σ = 8; 8 ÷ 3 = 2.67 [M1]\ns = 1.63 [A1]\n(ii) Plot the mean (−10) at 0.6 mol dm⁻³ [B1]\nError bar from −11.6 to −8.4 (± 1 SD) [B1]\n(iii) Below the isotonic point, the solution has a higher water potential than the potato, so water enters — mass increases [B1]\nAbove it, water leaves by osmosis — mass decreases [B1]\nThe bigger the difference in water potential, the bigger the change [B1]\n(iv) Slices not identical in size / not blotted consistently [B1]\nDifferent times in solution / temperature variation / different potatoes [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Osmosis and standard deviation",
           "partial": true,
           "parts": [
@@ -80,8 +80,8 @@
             "Key ideas to use: range of solutions; graph intercept."
           ],
           "solution": "Prepare sucrose solutions 0.0–1.0 mol dm⁻³ by dilution [B1]\nCut potato cylinders of equal size with a cork borer [B1]\nBlot and weigh each [B1]\nPlace in solutions for a set time at constant temperature [B1]\nRemove, blot, reweigh [B1]\nCalculate percentage change in mass [B1]\nRepeat at each concentration and calculate means [B1]\nPlot percentage change against concentration [B1]\nFind concentration with zero change; convert to water potential [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Osmosis practical"
         },
         {
@@ -93,8 +93,8 @@
             "Key ideas to use: spread; overlap."
           ],
           "solution": "SD shows how spread out repeat values are around the mean [B1]\nSmall SD — data are precise / repeatable [B1]\nError bars plotted as mean ± 1 SD [B1]\nAbout 68 % of values lie within ± 1 SD [B1]\nIf error bars of two means overlap, the difference may not be significant [B1]\nIf they don't overlap, the difference is likely to be significant [B1]\nLarge error bars suggest errors in method [B1]\nStatistical test (t-test) gives a more reliable conclusion [B1]\nAnomalies can be identified as values far from the mean [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Error bars"
         },
         {
@@ -106,8 +106,8 @@
             "Skin contains amino acids."
           ],
           "solution": "(i) Acid hydrolyses peptide bonds, releasing individual amino acids [B1]\nFingers would deposit amino acids / oils that would show up as extra spots [B1]\n(ii) 4.6 ÷ 8.0 [M1]\n= 0.58 [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chromatography of amino acids",
           "partial": true,
           "parts": [
@@ -127,8 +127,8 @@
             "Key ideas to use: pencil line; ninhydrin."
           ],
           "solution": "Draw a pencil origin line and spot the sample on it, drying between applications [B1]\nPlace in a solvent below the origin line in a sealed container [B1]\nRemove before the solvent reaches the top; mark the solvent front [B1]\nSpray with ninhydrin to show amino acids, then calculate Rf values [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chromatography"
         },
         {
@@ -140,8 +140,8 @@
             "Key ideas to use: similar Rf values; second solvent."
           ],
           "solution": "Some amino acids have similar Rf values in one solvent [B1]\nSo their spots overlap [B1]\nThe chromatogram is turned 90° and run in a second solvent [B1]\nAmino acids with different solubilities in the second solvent separate [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chromatography"
         },
         {
@@ -153,8 +153,8 @@
             "Water uptake affects mass."
           ],
           "solution": "(i) x-axis: time / hours [B1]\ny-axis: cumulative germination / % [B1]\n(ii) Mass gives quantitative data on growth [B1]\nBut mass changes with water uptake / evaporation, not just growth [B1]\nHard to separate seeds from damp paper; germination (radicle emergence) is what is being studied [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(iv)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Graphs and methods",
           "partial": true,
           "parts": [
@@ -177,8 +177,8 @@
             "Key ideas to use: water content; destructive sampling."
           ],
           "solution": "Fresh mass is quick and doesn't kill the plant [B1]\nBut varies with water content, so unreliable [B1]\nDry mass: dry samples in an oven (e.g. 80 °C) until constant mass [B1]\nMore accurate measure of biomass [B1]\nBut plants are killed, so different plants must be used at each time [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(iv)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Measuring growth"
         },
         {
@@ -190,8 +190,8 @@
             "Key ideas to use: precision vs accuracy; repeats vs calibration."
           ],
           "solution": "Random errors cause readings to vary unpredictably [B1]\nReduce precision; reduced by repeats and means [B1]\nSystematic errors shift all readings in the same direction [B1]\nReduce accuracy; reduced by calibration / zeroing equipment [B1]\nRepeats do not reduce systematic errors [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(iv)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Random and systematic error"
         },
         {
@@ -203,8 +203,8 @@
             "Key ideas to use: rate = 1/time; concentration, volume."
           ],
           "solution": "(i) Independent: temperature [B1]\nDependent: time for disc to rise [B1]\n(ii) Concentration / volume of hydrogen peroxide [B1]\nSize of disc / enzyme concentration / pH [B1]\n(iii) Rate = 1 ÷ time [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme practical",
           "partial": true,
           "parts": [
@@ -227,8 +227,8 @@
             "Gradient."
           ],
           "solution": "Plot product against time [B1]\nDraw a tangent to the curve at time zero [B1]\nChoose two points far apart on the tangent [B1]\nGradient = Δy ÷ Δx [B1]\nUnits, e.g. cm³ s⁻¹ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme practical"
         },
         {
@@ -240,8 +240,8 @@
             "Key ideas to use: water bath; equilibrate."
           ],
           "solution": "Use a thermostatically controlled water bath [B1]\nCheck the temperature with a thermometer [B1]\nPlace enzyme and substrate in the bath separately first [B1]\nSo both reach the set temperature before mixing [B1]\nOtherwise reaction starts at the wrong temperature [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Temperature control"
         },
         {
@@ -281,8 +281,8 @@
             "Tubulin."
           ],
           "solution": "Microtubules [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q22-23",
+          "year": "",
+          "paper": "",
           "subtopic": "Cytoskeleton",
           "parts": [
             {
@@ -300,8 +300,8 @@
             "To the 3′ end."
           ],
           "solution": "5′ to 3′ (adds to the 3′ end of the new strand) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q22-23",
+          "year": "",
+          "paper": "",
           "subtopic": "DNA replication",
           "parts": [
             {
@@ -319,8 +319,8 @@
             "Okazaki fragments."
           ],
           "solution": "DNA polymerase only works 5′→3′, so on the antiparallel lagging strand DNA is made in short (Okazaki) fragments joined by ligase [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q22-23",
+          "year": "",
+          "paper": "",
           "subtopic": "DNA replication"
         },
         {
@@ -332,8 +332,8 @@
             "πr²."
           ],
           "solution": "3.14 × 140² [M1]\n= 61 544 µm² (61 575 with π) [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Field of view",
           "answer": "61 544",
           "unit": "µm²",
@@ -348,8 +348,8 @@
             "Key ideas to use: line up scales; divide."
           ],
           "solution": "Line up the stage micrometer scale with the eyepiece graticule [B1]\nCount divisions and calculate the length of one eyepiece unit (micrometer length ÷ eyepiece divisions); repeat for each objective [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Calibration"
         },
         {
@@ -361,8 +361,8 @@
             "Key ideas to use: divide; units."
           ],
           "solution": "14 ÷ 0.08 [M1]\n= 175 per mm² [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cell counts",
           "answer": "175",
           "unit": "per mm²"
@@ -376,8 +376,8 @@
             "Key ideas to use: neutrophil; stage micrometer."
           ],
           "solution": "(i) Neutrophil [B1]\n(ii) Clear, continuous lines; no shading [B1]\nLabel lines ruled, not crossing; drawing large, in proportion [B1]\n(iii) Stage micrometer [B1]\n(iv) 5 × 2.5 [M1]\n= 12.5 µm (13 µm to 2 s.f.) [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood cells and microscopy",
           "partial": true,
           "parts": [
@@ -405,8 +405,8 @@
             "Key ideas to use: nucleus shape; roles."
           ],
           "solution": "Neutrophils: lobed nucleus, granular cytoplasm [B1]\nPhagocytose pathogens [B1]\nLymphocytes: large round nucleus, little cytoplasm [B1]\nB and T cells — specific immunity [B1]\nMonocytes: large, kidney-shaped nucleus [B1]\nDevelop into macrophages; present antigens [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood cells"
         },
         {
@@ -418,8 +418,8 @@
             "Key ideas to use: contrast; methylene blue, iodine."
           ],
           "solution": "Many cell structures are transparent [B1]\nStains increase contrast [B1]\nDifferent stains bind to different structures [B1]\ne.g. methylene blue stains nuclei / animal cells [B1]\ne.g. iodine stains starch in plant cells [B1]\nDifferential staining (e.g. Gram stain) distinguishes cell types [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Staining"
         }
       ]
@@ -437,8 +437,8 @@
             "Attracted to water."
           ],
           "solution": "Hydrophilic — it is charged / polar, so attracted to water [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q1-2",
+          "year": "",
+          "paper": "",
           "subtopic": "Lipids"
         },
         {
@@ -450,8 +450,8 @@
             "H..."
           ],
           "solution": "Hydrolysis [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q1-2",
+          "year": "",
+          "paper": "",
           "subtopic": "Lipids",
           "parts": [
             {
@@ -469,8 +469,8 @@
             "Key ideas to use: lipid + ase; pancreas."
           ],
           "solution": "Lipase [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q1-2",
+          "year": "",
+          "paper": "",
           "subtopic": "Lipids",
           "parts": [
             {
@@ -488,8 +488,8 @@
             "Phospho..."
           ],
           "solution": "Phosphodiester bond [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Nucleotides",
           "parts": [
             {
@@ -507,8 +507,8 @@
             "C and T."
           ],
           "solution": "Cytosine and thymine [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Nucleotides",
           "parts": [
             {
@@ -526,8 +526,8 @@
             "Hydrogen bonds."
           ],
           "solution": "Keeps the distance between strands constant (one double-ring + one single-ring base) and allows correct hydrogen bonding [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Nucleotides"
         },
         {
@@ -539,8 +539,8 @@
             "Key ideas to use: peptide bond; water released."
           ],
           "solution": "(i) Peptide bond [B1]\n(ii) Condensation [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Peptides"
         },
         {
@@ -552,8 +552,8 @@
             "Key ideas to use: central carbon; four groups."
           ],
           "solution": "Central carbon bonded to an amine group (NH₂) and a carboxyl group (COOH) [B1]\nAnd a hydrogen atom and a variable R group [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Amino acids"
         },
         {
@@ -565,8 +565,8 @@
             "Key ideas to use: R groups; properties."
           ],
           "solution": "Each has a different R group [B1]\nR groups differ in size, charge, polarity — allowing proteins to have many shapes and functions [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Amino acids"
         },
         {
@@ -578,8 +578,8 @@
             "Helices and sheets."
           ],
           "solution": "Zn²⁺ in the active site — cofactor [B1]\nβ-pleated sheet and α-helices — secondary structure [B1]\nHistidines in three places brought together in the active site — tertiary structure (positions in the sequence = primary) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Protein structure and enzymes"
         },
         {
@@ -591,8 +591,8 @@
             "Binding substrate."
           ],
           "solution": "Ion binds to the enzyme, completing the active site shape [B1]\nHelps substrate bind / forms enzyme–substrate complex [B1]\nMay take part in the reaction (e.g. stabilising charges) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cofactors"
         },
         {
@@ -604,8 +604,8 @@
             "Key ideas to use: active site shape; complementary."
           ],
           "solution": "Folding produces a specifically shaped active site [B1]\nOnly substrates with a complementary shape can bind [B1]\nInduced fit — active site moulds around the substrate [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme structure"
         },
         {
@@ -617,8 +617,8 @@
             "Binds zinc."
           ],
           "solution": "Has a similar shape to the substrate / binds to the active site (competitive inhibitor) [B1]\nBinds the zinc ion, so fewer enzyme–substrate complexes form / less ECM protein hydrolysed [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme inhibition"
         },
         {
@@ -630,8 +630,8 @@
             "Key ideas to use: bond type; permanent?."
           ],
           "solution": "Reversible inhibitors bind with weak bonds and can detach [B1]\nIrreversible inhibitors bind with covalent bonds, permanently inactivating the enzyme [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme inhibition"
         },
         {
@@ -643,8 +643,8 @@
             "Key ideas to use: negative feedback; pathway."
           ],
           "solution": "The final product of a metabolic pathway inhibits an enzyme earlier in the pathway [B1]\nSo production slows when there is enough product (negative feedback) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "End-product inhibition"
         },
         {
@@ -656,8 +656,8 @@
             "Key ideas to use: kinetic energy; denaturation."
           ],
           "solution": "Up to optimum, more kinetic energy [B1]\nMore collisions and enzyme–substrate complexes [B1]\nAbove optimum, bonds in tertiary structure break [B1]\nActive site changes shape — enzyme denatured, rate falls [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzymes and temperature"
         },
         {
@@ -669,8 +669,8 @@
             "Key ideas to use: R30 ÷ R20; kinetic energy."
           ],
           "solution": "(i) 21 ÷ 12 [M1]\n= 1.75 [A1]\n(ii) A 10 °C rise roughly doubles the number of successful collisions [B1]\nAs molecules have more kinetic energy [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Q10",
           "partial": true,
           "parts": [
@@ -691,8 +691,8 @@
             "Key ideas to use: binding site; substrate concentration."
           ],
           "solution": "Competitive inhibitors are similar in shape to the substrate and bind the active site [B1]\nTheir effect is reduced by increasing substrate concentration [B1]\nNon-competitive inhibitors bind elsewhere (allosteric site), changing the active site [B1]\nIncreasing substrate does not reverse it [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme inhibition"
         },
         {
@@ -739,8 +739,8 @@
             "Key ideas to use: channel proteins; down a gradient."
           ],
           "solution": "Sodium ions entering a neurone through voltage-gated channels / glucose entering red blood cells via carriers [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q12",
+          "year": "",
+          "paper": "",
           "subtopic": "Membrane transport"
         },
         {
@@ -752,8 +752,8 @@
             "ATP."
           ],
           "solution": "Na⁺/K⁺ pump / mineral ion uptake by root hairs / sucrose loading into phloem [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q12",
+          "year": "",
+          "paper": "",
           "subtopic": "Membrane transport"
         },
         {
@@ -765,8 +765,8 @@
             "Sodium and glucose."
           ],
           "solution": "Sodium–glucose co-transport in the ileum / proton–sucrose co-transport in companion cells [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q12",
+          "year": "",
+          "paper": "",
           "subtopic": "Membrane transport"
         },
         {
@@ -778,8 +778,8 @@
             "Smallest vessels."
           ],
           "solution": "Pulmonary capillaries (around the alveoli) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q19-21",
+          "year": "",
+          "paper": "",
           "subtopic": "Circulation",
           "parts": [
             {
@@ -797,8 +797,8 @@
             "Ventricles."
           ],
           "solution": "Ventricular hypertrophy — larger, stronger ventricles pump more blood per beat [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q19-21",
+          "year": "",
+          "paper": "",
           "subtopic": "Exercise and the heart"
         },
         {
@@ -810,8 +810,8 @@
             "pH."
           ],
           "solution": "Decrease in blood pH (increase in CO₂) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q19-21",
+          "year": "",
+          "paper": "",
           "subtopic": "Heart rate"
         },
         {
@@ -823,8 +823,8 @@
             "Sieve plates, companion cells."
           ],
           "solution": "(i) Through cell walls and spaces between cells, without crossing membranes [B1]\nBlocked at the endodermis by the Casparian strip, so must enter the symplast [B1]\n(ii) Sieve plates with pores allow flow between elements [B1]\nFew organelles, so little resistance to flow [B1]\nCompanion cells with many mitochondria supply ATP for loading [B1]\n(iii) Phloem [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Plant transport"
         },
         {
@@ -836,8 +836,8 @@
             "Key ideas to use: dead vs living; direction and contents."
           ],
           "solution": "Xylem transports water and minerals; phloem transports sucrose and amino acids [B1]\nXylem vessels are dead; phloem sieve tubes are living [B1]\nXylem walls lignified; phloem walls cellulose [B1]\nXylem: no end walls; phloem: sieve plates [B1]\nXylem flow is one way (up); phloem flow is in both directions [B1]\nPhloem has companion cells; xylem has pits [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Plant transport"
         },
         {
@@ -849,8 +849,8 @@
             "Key ideas to use: aphid stylets, ringing; different directions."
           ],
           "solution": "Aphid stylets inserted in phloem show sap is under pressure [B1]\nRemoving a ring of bark causes swelling above, as sugars accumulate [B1]\nRadioactive ¹⁴CO₂ given to leaves appears in phloem and moves to sinks [B1]\nMetabolic inhibitors stop translocation, showing active loading [B1]\nAgainst: sugars move in different directions in the same tube / different rates for different solutes [B1]\nAgainst: sieve plates would be expected to resist flow strongly [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Translocation"
         },
         {
@@ -862,8 +862,8 @@
             "Key ideas to use: maximum oxygen; equipment and safety."
           ],
           "solution": "(i) The maximum rate at which the body can take in and use oxygen during intense exercise [B1]\n(ii) Quick / cheap / no specialist equipment / no need for exhausting exercise [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "VO2 max"
         },
         {
@@ -875,8 +875,8 @@
             "Key ideas to use: 200 ÷ 60; × 15."
           ],
           "solution": "15 × (200 ÷ 60) [M1]\n= 50 cm³ kg⁻¹ min⁻¹ [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "VO2 max",
           "answer": "50",
           "unit": "cm³ kg⁻¹ min⁻¹"
@@ -890,8 +890,8 @@
             "Age, sex."
           ],
           "solution": "Fitness / training level / genetics [B1]\nAge / sex / altitude / body mass [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "VO2 max"
         },
         {
@@ -903,8 +903,8 @@
             "Key ideas to use: partial pressure; cold air."
           ],
           "solution": "(i) Lower atmospheric pressure means lower partial pressure of oxygen [B1]\nSmaller diffusion gradient into the blood / haemoglobin less saturated [B1]\n(ii) Cold air may cause bronchoconstriction / more energy used for heat / affects enzymes [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Altitude"
         },
         {
@@ -916,8 +916,8 @@
             "Key ideas to use: red blood cells; breathing."
           ],
           "solution": "More EPO, so more red blood cells / haemoglobin [B1]\nIncreased ventilation rate [B1]\nMore capillaries / myoglobin / mitochondria [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Altitude acclimatisation"
         },
         {
@@ -929,8 +929,8 @@
             "Key ideas to use: low pO₂; loading in lungs."
           ],
           "solution": "Partial pressure of oxygen in the alveoli is low [B1]\nHigher affinity allows haemoglobin to become saturated in the lungs [B1]\nCurve shifted to the left [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Oxygen dissociation"
         },
         {
@@ -942,8 +942,8 @@
             "Key ideas to use: wide I band; calcium first."
           ],
           "solution": "(i) Long sarcomere / wide I band / visible H zone [B1]\nLittle overlap of actin and myosin [B1]\n(ii) C, B, D, A, E [B2]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sliding filaments"
         },
         {
@@ -955,8 +955,8 @@
             "Thick and thin filaments."
           ],
           "solution": "Section of myofibril between two Z lines [B1]\nThin actin filaments attached to Z lines [B1]\nThick myosin filaments in the middle (A band) [B1]\nI band (actin only), H zone (myosin only), M line in the centre [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Muscle structure"
         },
         {
@@ -968,8 +968,8 @@
             "Key ideas to use: troponin; detachment and re-cocking."
           ],
           "solution": "Ca²⁺ binds to troponin, moving tropomyosin away from binding sites on actin [B1]\nMyosin heads can bind, forming cross-bridges [B1]\nATP binding causes myosin heads to detach [B1]\nATP hydrolysis re-cocks the heads; ATP also pumps Ca²⁺ back into the SR [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Muscle contraction"
         },
         {
@@ -981,8 +981,8 @@
             "Key ideas to use: coronary; chemoreceptors."
           ],
           "solution": "(i) Coronary arteries [B1]\n(ii) Chemoreceptors (aortic and carotid bodies) [B1]\n(iii) Pulmonary artery [B1]\n(iv) Medulla oblongata [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Heart structure"
         },
         {
@@ -994,8 +994,8 @@
             "Key ideas to use: right side first; lungs."
           ],
           "solution": "Vena cava → right atrium → tricuspid valve → right ventricle [B1]\nPulmonary valve → pulmonary artery → lungs [B1]\nPulmonary vein → left atrium → bicuspid valve → left ventricle [B1]\nAortic valve → aorta [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Heart structure"
         },
         {
@@ -1007,8 +1007,8 @@
             "Key ideas to use: two circulations; pressure."
           ],
           "solution": "Right side pumps blood to the lungs (pulmonary circulation) [B1]\nLeft side pumps blood to the body (systemic circulation) [B1]\nBlood passes through the heart twice per circuit [B1]\nAllows high pressure to the body after low pressure in the lungs [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Heart structure"
         },
         {
@@ -1020,8 +1020,8 @@
             "Water used in cells."
           ],
           "solution": "(i) Volume = π × 0.5² × 24 [M1]\n= 18.85 mm³ [M1]\n÷ 5 = 3.8 mm³ min⁻¹ [A1]\n(ii) Some water is used in photosynthesis [B1]\nSome kept for turgor / cell growth [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Transpiration",
           "partial": true,
           "parts": [
@@ -1042,8 +1042,8 @@
             "Key ideas to use: water potential gradient; diffusion shell."
           ],
           "solution": "Water vapour diffuses out through stomata [B1]\nWind removes humid air near the leaf [B1]\nSteeper water potential gradient, so faster transpiration [B1]\nHigh humidity reduces the gradient [B1]\nSo transpiration slows [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Transpiration"
         },
         {
@@ -1055,8 +1055,8 @@
             "Key ideas to use: underwater; airtight."
           ],
           "solution": "Cut the shoot underwater [B1]\nTo prevent air entering xylem [B1]\nAssemble apparatus underwater [B1]\nSeal joints with petroleum jelly — airtight [B1]\nDry leaves; let shoot acclimatise before measuring [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Potometer method"
         },
         {
@@ -1068,8 +1068,8 @@
             "Key ideas to use: cohesion-tension; hydrogen bonds."
           ],
           "solution": "Water evaporates from leaves, lowering water potential [B1]\nCreates tension pulling water up [B1]\nWater molecules cohere by hydrogen bonds — continuous column [B1]\nAdhesion to xylem walls; lignin prevents collapse [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q6(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Xylem transport"
         },
         {
@@ -1081,8 +1081,8 @@
             "Key ideas to use: stomata; cuticle."
           ],
           "solution": "Thick waxy cuticle [B1]\nSunken stomata / hairs trap humid air [B1]\nRolled leaves [B1]\nReduced leaf area / spines [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q6(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Xerophytes"
         },
         {
@@ -1117,8 +1117,8 @@
             "Endo..."
           ],
           "solution": "Endosperm [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q8",
+          "year": "",
+          "paper": "",
           "subtopic": "Seeds",
           "parts": [
             {
@@ -1136,8 +1136,8 @@
             "A..."
           ],
           "solution": "Aleurone layer [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q8",
+          "year": "",
+          "paper": "",
           "subtopic": "Germination",
           "parts": [
             {
@@ -1155,8 +1155,8 @@
             "Enzymes."
           ],
           "solution": "Water, oxygen and a suitable temperature (any two) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q8",
+          "year": "",
+          "paper": "",
           "subtopic": "Germination"
         },
         {
@@ -1168,8 +1168,8 @@
             "× 100."
           ],
           "solution": "17 % [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q13-14",
+          "year": "",
+          "paper": "",
           "subtopic": "Cell cycle",
           "answer": "17",
           "unit": "%"
@@ -1183,8 +1183,8 @@
             "p..."
           ],
           "solution": "p53 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q13-14",
+          "year": "",
+          "paper": "",
           "subtopic": "Cancer",
           "parts": [
             {
@@ -1202,8 +1202,8 @@
             "Blebs."
           ],
           "solution": "Cell shrinks / membrane blebbing / DNA fragmented / phosphatidylserine on outer membrane [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q13-14",
+          "year": "",
+          "paper": "",
           "subtopic": "Apoptosis"
         },
         {
@@ -1215,8 +1215,8 @@
             "Key ideas to use: halving; non-disjunction."
           ],
           "solution": "(i) Chromosome number is halved, from diploid to haploid [B1]\n(ii) Non-disjunction (or unequal crossing over / translocation) [B1]\n(iii) Down's syndrome / Turner's / Klinefelter's [B1]\n(iv) Meiotic errors would be in every cell from birth; late cancers arise from mutations in body cells during mitosis [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Meiosis and chromosome mutations"
         },
         {
@@ -1228,8 +1228,8 @@
             "Key ideas to use: chromosome 21; fails to separate."
           ],
           "solution": "In meiosis, homologous chromosomes or chromatids of chromosome 21 fail to separate [B1]\nOne gamete gets two copies of chromosome 21 [B1]\nFertilisation with a normal gamete gives three copies (trisomy 21) [B1]\nRisk increases with maternal age [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Non-disjunction"
         },
         {
@@ -1241,8 +1241,8 @@
             "Key ideas to use: pairing, crossing over; separation of homologues."
           ],
           "solution": "Prophase I: homologous chromosomes pair up (bivalents) [B1]\nCrossing over at chiasmata [B1]\nMetaphase I: pairs line up randomly on the equator (independent assortment) [B1]\nAnaphase I: homologous chromosomes separate to opposite poles, halving the chromosome number [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Meiosis"
         },
         {
@@ -1254,8 +1254,8 @@
             "Effects on healthy cells."
           ],
           "solution": "Chemotherapy: drugs kill dividing cells — affects healthy dividing cells too (hair loss, nausea) [B1]\nImmunotherapy: e.g. monoclonal antibodies target cancer cells specifically / stimulate the immune system [B1]\nRadiotherapy: ionising radiation damages DNA in tumour cells; some damage to nearby healthy tissue [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cancer treatments"
         },
         {
@@ -1267,8 +1267,8 @@
             "Key ideas to use: specific antigens; drug attached."
           ],
           "solution": "Monoclonal antibodies are complementary to antigens found only on cancer cells [B1]\nA drug / radioactive substance can be attached [B1]\nSo it is delivered directly to cancer cells, reducing harm to healthy cells [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cancer treatments"
         },
         {
@@ -1280,8 +1280,8 @@
             "Key ideas to use: rapidly dividing cells; bone marrow."
           ],
           "solution": "Chemotherapy drugs target rapidly dividing cells [B1]\nHair follicle cells divide rapidly, so are also damaged [B1]\nBone marrow cells are damaged, so fewer white blood cells [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chemotherapy"
         },
         {
@@ -1293,8 +1293,8 @@
             "Repeats."
           ],
           "solution": "(i) Germination is fastest / highest in red light [B1]\nFar-red light inhibits germination / germination increases with time in all colours [B1]\n(ii) Use more seeds / repeat with several dishes per colour [B1]\nCalculate a mean / control temperature and water [B1]\n(iii) 70 − 24 [M1]\n= 46 percentage points [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(i)-(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Germination investigation",
           "partial": true,
           "parts": [
@@ -1314,8 +1314,8 @@
             "Key ideas to use: pr and Pfr; gibberellin."
           ],
           "solution": "Phytochrome exists as Pr and Pfr [B1]\nRed light converts Pr to Pfr [B1]\nPfr is the active form, triggering germination [B1]\nPfr switches on genes for gibberellin synthesis [B1]\nFar-red light converts Pfr back to Pr, inhibiting germination [B1]\nPrevents germination under a leaf canopy, where light is rich in far-red [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(i)-(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Phytochrome and germination"
         },
         {
@@ -1327,8 +1327,8 @@
             "Key ideas to use: water uptake; gibberellin, amylase."
           ],
           "solution": "Seed absorbs water (imbibition) [B1]\nEmbryo produces gibberellin [B1]\nGibberellin moves to the aleurone layer [B1]\nSwitches on genes for amylase [B1]\nAmylase hydrolyses starch in the endosperm to maltose / glucose [B1]\nGlucose used for respiration and growth of the embryo [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(a)(i)-(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Germination"
         }
       ]
@@ -1346,8 +1346,8 @@
             "Mast cells."
           ],
           "solution": "B cells produce IgE antibodies that bind to receptors on mast cells [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q16",
+          "year": "",
+          "paper": "",
           "subtopic": "Allergy"
         },
         {
@@ -1359,8 +1359,8 @@
             "Histamine."
           ],
           "solution": "Allergen binds IgE on mast cells, causing release of histamine, which causes inflammation [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q16",
+          "year": "",
+          "paper": "",
           "subtopic": "Allergy"
         },
         {
@@ -1372,8 +1372,8 @@
             "Block."
           ],
           "solution": "They block histamine receptors, so histamine can't cause its effects [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q16",
+          "year": "",
+          "paper": "",
           "subtopic": "Allergy"
         },
         {
@@ -1385,8 +1385,8 @@
             "Correlation and other factors."
           ],
           "solution": "(i) 50 000 ÷ 260 000 000 × 100 000 [M1]\n= 19 per 100 000 [A1]\n(ii) Deaths fell by about two-thirds after HAART was introduced — suggests it is effective [B1]\nHAART reduces viral replication, so T helper cells are preserved [B1]\nBut deaths may also have fallen due to education / safer sex / earlier diagnosis [B1]\nHAART does not cure HIV — deaths levelled off rather than reaching zero; drug resistance / side effects [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "HIV/AIDS data",
           "partial": true,
           "parts": [
@@ -1406,8 +1406,8 @@
             "Key ideas to use: T helper cells; drug targets."
           ],
           "solution": "HIV infects T helper (CD4) cells [B1]\nReverse transcriptase makes DNA from viral RNA, which integrates into host DNA [B1]\nNew viruses made and T helper cells destroyed [B1]\nFalling T helper count weakens the immune system — opportunistic infections (AIDS) [B1]\nAntiretrovirals inhibit reverse transcriptase / protease / integrase [B1]\nCombination therapy reduces viral load and the chance of resistance [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "HIV"
         },
         {
@@ -1419,8 +1419,8 @@
             "People living longer."
           ],
           "solution": "Incidence is the number of new cases in a period [B1]\nPrevalence is the total number of people with the disease at a time [B1]\nExpressed per 100 000 population [B1]\nWith effective treatment, people with HIV live much longer [B1]\nSo fewer people leave the infected population through death [B1]\nPrevalence rises even if fewer new infections occur [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Epidemiology"
         },
         {
@@ -1432,8 +1432,8 @@
             "Insurance, relationships."
           ],
           "solution": "Social stigma / discrimination at work [B1]\nDifficulty getting insurance / mortgages; psychological stress; duty to inform partners [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ethics of testing"
         },
         {
@@ -1445,8 +1445,8 @@
             "Discrimination."
           ],
           "solution": "For: allows people to plan / make reproductive decisions [B1]\nAgainst: anxiety with no treatment available / risk of discrimination [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ethics of screening"
         },
         {
@@ -1458,8 +1458,8 @@
             "Key ideas to use: trust; encourages testing."
           ],
           "solution": "People are more likely to be tested and treated if results stay private [B1]\nProtects people from discrimination / stigma [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Confidentiality"
         },
         {
@@ -1471,8 +1471,8 @@
             "Key ideas to use: mutation rate; hides in cells."
           ],
           "solution": "HIV mutates rapidly, changing its surface antigens (antigenic variability) [B1]\nIt infects and destroys T helper cells, which are needed for the immune response [B1]\nIt becomes latent / integrates into host DNA, hiding from the immune system [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccines"
         },
         {
@@ -1484,8 +1484,8 @@
             "Key ideas to use: antigens; memory cells."
           ],
           "solution": "Vaccine contains antigens from a dead / weakened pathogen or purified antigen [B1]\nStimulates a primary immune response; B and T cells activated [B1]\nMemory cells formed, giving a rapid secondary response on infection [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccines"
         },
         {
@@ -1497,8 +1497,8 @@
             "Key ideas to use: prevention vs treatment; who receives it."
           ],
           "solution": "Prophylactic vaccines are given before infection to prevent disease [B1]\nTherapeutic vaccines are given to people already infected to boost the immune response [B1]\ne.g. HPV vaccine (prophylactic); experimental HIV / cancer vaccines (therapeutic) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccines"
         },
         {
@@ -1510,8 +1510,8 @@
             "Key ideas to use: safety; no control."
           ],
           "solution": "(i) Cannot cause the disease / cannot revert to a virulent form [B1]\n(ii) No placebo / control group [B1]\nSmall sample / large variation / only one outcome measured / short time [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccine trials"
         },
         {
@@ -1523,8 +1523,8 @@
             "Key ideas to use: live, killed, subunit; mRNA."
           ],
           "solution": "Live attenuated — weakened pathogen (e.g. MMR) [B1]\nInactivated / killed pathogen (e.g. flu injection) [B1]\nSubunit / toxoid / mRNA vaccines containing only antigen or instructions for it [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccine types"
         },
         {
@@ -1536,8 +1536,8 @@
             "Key ideas to use: highly infectious; herd immunity threshold."
           ],
           "solution": "Measles is highly infectious — each case infects many others [B1]\nAbout 95 % must be immune to break chains of transmission [B1]\nProtecting those who can't be vaccinated (herd immunity) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Herd immunity"
         },
         {
@@ -1549,8 +1549,8 @@
             "Key ideas to use: tracing contacts; bactericidal."
           ],
           "solution": "(i) Cases are reported to public health authorities [B1]\nContacts traced and tested / outbreaks monitored / data on incidence collected [B1]\n(ii) Bactericidal [B1]\n(iii) Random mutation produces an allele for resistance [B1]\nAntibiotic kills susceptible bacteria; resistant ones survive (especially if treatment is not completed) [B1]\nResistant bacteria reproduce, so the resistant allele becomes more common [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Tuberculosis and antibiotics"
         },
         {
@@ -1562,8 +1562,8 @@
             "Cell wall, ribosomes."
           ],
           "solution": "Penicillin inhibits enzymes that make peptidoglycan cross-links [B1]\nBacterial cell wall weakens and the cell bursts by osmosis (bactericidal) [B1]\nOthers (e.g. tetracycline) bind bacterial 70S ribosomes, stopping protein synthesis [B1]\nBacteriostatic — stop growth / reproduction [B1]\nHuman cells have no cell wall [B1]\nHuman cytoplasmic ribosomes are 80S, so are not affected [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antibiotics"
         },
         {
@@ -1575,8 +1575,8 @@
             "Key ideas to use: resistance; observed treatment."
           ],
           "solution": "TB bacteria grow slowly and can hide inside macrophages [B1]\nLong treatment needed to kill all bacteria [B1]\nSeveral antibiotics reduce the chance that a bacterium is resistant to all of them [B1]\nPatients may stop early when they feel better, encouraging resistance [B1]\nDOTS — directly observed treatment, short course [B1]\nHealth workers watch patients take their medication to ensure the course is completed [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q31(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "TB treatment"
         },
         {
@@ -1588,8 +1588,8 @@
             "Key ideas to use: destroy pathogens directly; recruit other defences."
           ],
           "solution": "Defensins are produced by epithelial cells / neutrophils [B1]\nThey insert into and damage pathogen membranes, killing them [B1]\nThey aggregate pathogens, making them easier to engulf [B1]\nThey stimulate mast cells to release histamine, causing inflammation [B1]\nThey attract (chemotaxis) and activate phagocytes [B1]\nAct against many pathogens — not specific, rapid [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antimicrobial peptides"
         },
         {
@@ -1601,8 +1601,8 @@
             "Key ideas to use: histamine; vasodilation, permeability."
           ],
           "solution": "Damaged cells and mast cells release histamine [B1]\nArterioles dilate — more blood to the area (redness, heat) [B1]\nCapillaries become more permeable — plasma and proteins leave (swelling) [B1]\nWhite blood cells move into the tissue [B1]\nPhagocytes engulf pathogens [B1]\nHigher temperature reduces pathogen reproduction [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Inflammation"
         },
         {
@@ -1614,8 +1614,8 @@
             "Key ideas to use: speed, memory; cells involved."
           ],
           "solution": "Non-specific responds in the same way to all pathogens [B1]\nFast-acting — e.g. barriers, inflammation, phagocytosis [B1]\nSpecific response targets particular antigens [B1]\nInvolves lymphocytes (B and T cells) [B1]\nSlower the first time [B1]\nProduces memory cells, giving long-term immunity [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Non-specific defences"
         },
         {
@@ -1627,8 +1627,8 @@
             "Key ideas to use: peptide; outer membrane."
           ],
           "solution": "(i) Peptide / amino acids [B1]\n(ii) Lipid tail inserts into the phospholipid bilayer [B1]\nForms pores / disrupts the membrane, so ions and cytosol leak out [B1]\n(iii) Outer membrane of Gram-negative bacteria prevents it reaching the cell membrane [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antibiotics"
         },
         {
@@ -1640,8 +1640,8 @@
             "Key ideas to use: kill vs stop; penicillin, tetracycline."
           ],
           "solution": "Bactericidal antibiotics kill bacteria [B1]\ne.g. penicillin — weakens cell walls so bacteria lyse [B1]\nBacteriostatic antibiotics stop bacteria reproducing; immune system then removes them [B1]\ne.g. tetracycline — inhibits protein synthesis at ribosomes [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antibiotics"
         },
         {
@@ -1653,8 +1653,8 @@
             "Key ideas to use: resistance; cost and profit."
           ],
           "solution": "Bacteria have evolved resistance to many existing antibiotics [B1]\nMultidrug-resistant infections are increasingly hard to treat [B1]\nDeveloping antibiotics is expensive and takes many years [B1]\nLow profits — short courses / new antibiotics held in reserve [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "New antibiotics"
         },
         {
@@ -1666,8 +1666,8 @@
             "Compare with 10."
           ],
           "solution": "Cmax is only 6 times the MIC [B1]\nBelow the optimal ratio of 10, so the dose may not be sufficient / risk of resistance [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Drug dosing"
         },
         {
@@ -1679,8 +1679,8 @@
             "Key ideas to use: lowest concentration; no visible growth."
           ],
           "solution": "The lowest concentration of the antibiotic [B1]\nThat prevents visible growth of the bacteria [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Drug dosing"
         },
         {
@@ -1692,8 +1692,8 @@
             "Key ideas to use: partly resistant survive; selection."
           ],
           "solution": "Low doses kill the most susceptible bacteria but not partly resistant ones [B1]\nPartly resistant bacteria survive and reproduce, selecting for resistance [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Drug dosing"
         },
         {
@@ -1705,8 +1705,8 @@
             "Key ideas to use: memory cells; secondary response."
           ],
           "solution": "Vaccine contains antigens from the virus [B1]\nSpecific B cells / T cells are activated and clone [B1]\nPlasma cells make antibodies [B1]\nMemory cells remain [B1]\nOn infection, rapid secondary response destroys virus before symptoms [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vaccination"
         },
         {
@@ -1718,8 +1718,8 @@
             "Key ideas to use: transmission; vulnerable people."
           ],
           "solution": "Enough people immune that the pathogen can't spread easily [B1]\nInfected people are unlikely to meet susceptible people [B1]\nProtects those who can't be vaccinated (infants, immunocompromised) [B1]\nRequired percentage depends on how infectious the disease is [B1]\ne.g. about 95 % for measles [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Herd immunity"
         },
         {
@@ -1731,8 +1731,8 @@
             "Key ideas to use: mutation; antigen shape."
           ],
           "solution": "Influenza virus mutates frequently [B1]\nChanging the shape of its surface antigens (antigenic drift) [B1]\nMemory cells / antibodies are no longer complementary [B1]\nSo no secondary response [B1]\nVaccine updated to match predicted strains [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antigenic variation"
         },
         {
@@ -1744,8 +1744,8 @@
             "Key ideas to use: variable region; hinge."
           ],
           "solution": "Four polypeptide chains — two heavy, two light, held by disulfide bonds [B1]\nVariable regions form antigen-binding sites complementary to one antigen [B1]\nConstant region binds phagocyte receptors [B1]\nHinge region gives flexibility to bind two antigens — agglutination [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Antibodies"
         },
         {
@@ -1757,8 +1757,8 @@
             "Key ideas to use: own antibodies; duration."
           ],
           "solution": "Active: own immune system makes antibodies; memory cells formed [B1]\ne.g. vaccination / infection [B1]\nPassive: antibodies given; no memory cells, short-lived but immediate [B1]\ne.g. antibodies across placenta / in breast milk / antivenom [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Active and passive immunity"
         },
         {
@@ -1770,8 +1770,8 @@
             "Key ideas to use: cytokines; infected cells."
           ],
           "solution": "Helper T cells bind antigen presented by APCs [B1]\nRelease cytokines activating B cells and cytotoxic T cells [B1]\nCytotoxic T cells bind infected cells presenting antigen [B1]\nRelease perforin, killing the infected cell [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "T cells"
         },
         {
@@ -1826,8 +1826,8 @@
             "Net."
           ],
           "solution": "2 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q3-4",
+          "year": "",
+          "paper": "",
           "subtopic": "Glycolysis",
           "parts": [
             {
@@ -1845,8 +1845,8 @@
             "12 carbons."
           ],
           "solution": "4 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q3-4",
+          "year": "",
+          "paper": "",
           "subtopic": "Calvin cycle",
           "answer": "4"
         },
@@ -1859,8 +1859,8 @@
             "P..."
           ],
           "solution": "Pyruvate [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q3-4",
+          "year": "",
+          "paper": "",
           "subtopic": "Glycolysis",
           "parts": [
             {
@@ -1878,8 +1878,8 @@
             "Facing the stroma."
           ],
           "solution": "Thylakoid membranes [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q6-7",
+          "year": "",
+          "paper": "",
           "subtopic": "Chloroplasts"
         },
         {
@@ -1891,8 +1891,8 @@
             "Less than 1."
           ],
           "solution": "0.93 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q6-7",
+          "year": "",
+          "paper": "",
           "subtopic": "Chromatography",
           "answer": "0.93",
           "relTol": 0.03
@@ -1906,8 +1906,8 @@
             "Moves far."
           ],
           "solution": "It is very soluble in the solvent / less attracted to the paper, so travels further [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q6-7",
+          "year": "",
+          "paper": "",
           "subtopic": "Chromatography"
         },
         {
@@ -1919,8 +1919,8 @@
             "Key ideas to use: lactate; myoglobin."
           ],
           "solution": "To oxidise lactate back to pyruvate / glucose in the liver [B1]\nTo re-oxygenate myoglobin and haemoglobin / support raised metabolic rate and body temperature [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Excess post-exercise oxygen consumption"
         },
         {
@@ -1932,8 +1932,8 @@
             "Key ideas to use: not enough oxygen; NAD regeneration."
           ],
           "solution": "Oxygen demand exceeds supply, so oxidative phosphorylation can't keep up [B1]\nPyruvate is reduced to lactate, regenerating NAD so glycolysis can continue [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Anaerobic respiration"
         },
         {
@@ -1945,8 +1945,8 @@
             "Temperature control; stopping reactions."
           ],
           "solution": "(i) So photosynthesis reaches a steady rate before CO₂ is added [B1]\n(ii) Prevents heating, so temperature stays constant [B1]\n(iii) Kills cells / denatures enzymes, stopping reactions instantly [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Calvin's experiment"
         },
         {
@@ -1958,8 +1958,8 @@
             "Key ideas to use: labelled atoms; follow over time."
           ],
           "solution": "A substrate is labelled with a radioactive isotope (e.g. ¹⁴C) [B1]\nSamples taken at intervals and compounds separated (chromatography) [B1]\nOrder in which compounds become radioactive shows the sequence of reactions [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Radioactive tracers"
         },
         {
@@ -1971,8 +1971,8 @@
             "Key ideas to use: light; even exposure."
           ],
           "solution": "Large surface area to volume ratio [B1]\nAll algae receive similar light [B1]\nQuick sampling through a tap at the bottom [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Lollipop apparatus"
         },
         {
@@ -1984,8 +1984,8 @@
             "GP → TP → hexose."
           ],
           "solution": "(i) RuBisCO [B1]\n(ii) CO₂ combines with RuBP to form GP first [B1]\nGP is reduced to TP using ATP and reduced NADP [B1]\nTP then combines to form hexoses / regenerates RuBP [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Calvin cycle"
         },
         {
@@ -1997,8 +1997,8 @@
             "Key ideas to use: fixation, reduction, regeneration; molecules."
           ],
           "solution": "Carbon fixation: CO₂ + RuBP → 2 GP, catalysed by RuBisCO [B1]\nReduction: GP reduced to TP using reduced NADP and ATP [B1]\nRegeneration: most TP converted back to RuBP using ATP [B1]\nRemaining TP used to make glucose, amino acids, lipids [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Calvin cycle"
         },
         {
@@ -2010,8 +2010,8 @@
             "Key ideas to use: oxygen binding; photorespiration."
           ],
           "solution": "RuBisCO works slowly [B1]\nIt can also bind oxygen instead of CO₂ [B1]\nPhotorespiration wastes energy and releases CO₂ [B1]\nIncreases at high temperature / low CO₂, reducing net photosynthesis [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "RuBisCO"
         },
         {
@@ -2023,8 +2023,8 @@
             "5C + 1C."
           ],
           "solution": "The first product was GP, a 3-carbon compound [B1]\nCO₂ combines with 5-carbon RuBP, forming an unstable 6C compound that splits into two 3C GP molecules [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Scientific method"
         },
         {
@@ -2036,8 +2036,8 @@
             "Key ideas to use: new evidence; peer review."
           ],
           "solution": "New evidence from better techniques / experiments may not fit an existing theory [B1]\nTheory is modified or replaced after peer review and repeated experiments [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Scientific method"
         },
         {
@@ -2049,8 +2049,8 @@
             "Key ideas to use: not used; still regenerated."
           ],
           "solution": "RuBP rises [B1]\nNot used to fix CO₂, but still regenerated from TP [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Calvin cycle"
         },
         {
@@ -2062,8 +2062,8 @@
             "Compensation point."
           ],
           "solution": "(i) 25 × 0.97 × 60 [M1]\n= 1455 µmol [A1]\n(ii) Compensation point — rate of photosynthesis equals rate of respiration [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Net photosynthesis",
           "partial": true,
           "parts": [
@@ -2083,8 +2083,8 @@
             "Key ideas to use: respiration only; CO₂ release."
           ],
           "solution": "No light, so no photosynthesis [B1]\nRespiration continues [B1]\nSo CO₂ is released (net uptake negative) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Net photosynthesis"
         },
         {
@@ -2096,8 +2096,8 @@
             "Assume constant respiration."
           ],
           "solution": "Gross = 18 + 4 [M1]\n= 22 units [A1]\nAssumes respiration rate is the same in light and dark [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Gross and net photosynthesis",
           "partial": true,
           "parts": [
@@ -2117,8 +2117,8 @@
             "Key ideas to use: aerobic respiration; photosynthesis."
           ],
           "solution": "(i) For aerobic respiration [B1]\nTo produce ATP for growth / cell division / enzyme synthesis [B1]\n(ii) Diffusion through the seed coat / root surface from air spaces in the soil [B1]\n(iii) Leaves photosynthesise, producing oxygen [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Germination and respiration"
         },
         {
@@ -2130,8 +2130,8 @@
             "Key ideas to use: respiration; no photosynthesis yet."
           ],
           "solution": "Stored food (starch / lipids) is respired [B1]\nSome energy released as heat [B1]\nCO₂ is lost, so dry mass decreases [B1]\nNo photosynthesis until leaves form, so no new organic matter [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Respiration in seeds"
         },
         {
@@ -2143,8 +2143,8 @@
             "More oxygen needed for lipids."
           ],
           "solution": "RQ = CO₂ produced ÷ O₂ used [B1]\nOily seeds respire lipids [B1]\nLipids have less oxygen per carbon, so need more O₂ — RQ about 0.7 [B1]\nStarchy seeds respire carbohydrate — equal CO₂ and O₂, RQ = 1.0 [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Respiratory substrates"
         },
         {
@@ -2156,8 +2156,8 @@
             "H⁺ ions and bonds."
           ],
           "solution": "(i) Oxygen supply is insufficient for aerobic respiration [B1]\nPyruvate is reduced to lactate to regenerate NAD so glycolysis continues [B1]\n(ii) H⁺ ions interact with charged R groups, breaking ionic / hydrogen bonds [B1]\nActive site changes shape, so fewer enzyme–substrate complexes form [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Anaerobic respiration"
         },
         {
@@ -2169,8 +2169,8 @@
             "Key ideas to use: ATP yield; products."
           ],
           "solution": "Aerobic uses oxygen; anaerobic does not [B1]\nAerobic produces about 30–32 ATP per glucose; anaerobic only 2 [B1]\nAerobic products are CO₂ and water; anaerobic product is lactate [B1]\nAnaerobic occurs only in the cytoplasm; aerobic also in mitochondria [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Anaerobic respiration"
         },
         {
@@ -2182,8 +2182,8 @@
             "Key ideas to use: lactate removal; liver."
           ],
           "solution": "Extra oxygen is needed to repay the oxygen debt [B1]\nLactate is converted back to pyruvate [B1]\nPyruvate is oxidised aerobically or converted to glucose in the liver [B1]\nOxygen also needed to restore myoglobin oxygen and ATP / creatine phosphate stores [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Oxygen debt"
         },
         {
@@ -2195,8 +2195,8 @@
             "Buffer."
           ],
           "solution": "(i) 0.5 ÷ 52.4 × 100 [M1]\n= 0.95 % [A1]\n(ii) Bicarbonate acts as a buffer, removing H⁺ ions [B1]\nSo pH falls less and enzymes / muscle contraction continue for longer [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sodium bicarbonate and performance",
           "partial": true,
           "parts": [
@@ -2271,8 +2271,8 @@
             "FSH and LH."
           ],
           "solution": "Oestrogen and progesterone inhibit FSH and LH secretion, so no follicles mature / no ovulation [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q24",
+          "year": "",
+          "paper": "",
           "subtopic": "Contraception"
         },
         {
@@ -2284,8 +2284,8 @@
             "Key ideas to use: surge mid-cycle; L."
           ],
           "solution": "Luteinising hormone (LH) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q24",
+          "year": "",
+          "paper": "",
           "subtopic": "Menstrual cycle",
           "parts": [
             {
@@ -2303,8 +2303,8 @@
             "Yellow body."
           ],
           "solution": "Corpus luteum [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q24",
+          "year": "",
+          "paper": "",
           "subtopic": "Menstrual cycle",
           "answer": "corpus luteum"
         },
@@ -2317,8 +2317,8 @@
             "q² = 0.22."
           ],
           "solution": "(i) Fewer sperm pass through cervical mucus [B1]\nSo fewer reach the oviduct / egg; sperm may be destroyed by the immune system [B1]\n(ii) q = √0.22 [M1]\n= 0.47 [A1]\n(iii) Homozygous men still father children (fertility reduced, not zero) / heterozygotes unaffected / possible heterozygote advantage [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Fertility and genetics",
           "partial": true,
           "parts": [
@@ -2338,8 +2338,8 @@
             "Injecting sperm."
           ],
           "solution": "IVF: hormones stimulate several eggs to mature [B1]\nEggs collected and mixed with sperm in a dish [B1]\nEmbryos develop for a few days, then 1–2 are transferred to the uterus [B1]\nICSI: a single sperm is injected directly into an egg [B1]\nUsed when sperm can't penetrate the egg / low sperm count [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Infertility treatment"
         },
         {
@@ -2351,8 +2351,8 @@
             "Key ideas to use: seminiferous tubules; mitosis then meiosis."
           ],
           "solution": "Takes place in the seminiferous tubules of the testes [B1]\nSpermatogonia (diploid) divide by mitosis [B1]\nSome grow into primary spermatocytes, which undergo meiosis I to form secondary spermatocytes [B1]\nMeiosis II produces haploid spermatids [B1]\nSpermatids differentiate into spermatozoa, nourished by Sertoli cells [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q2(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Spermatogenesis"
         },
         {
@@ -2364,8 +2364,8 @@
             "Uncertainty about safe levels."
           ],
           "solution": "Alcohol crosses the placenta into fetal blood [B1]\nFetal liver can't break it down well [B1]\nCan cause fetal alcohol spectrum disorder — damage to brain development, low birth mass [B1]\nEarly weeks are critical for organ development, often before a woman knows she is pregnant [B1]\nSome studies show no clear effect of low intake, but no safe level has been proven [B1]\nAdvice is precautionary and simple to follow — justified [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Alcohol and pregnancy"
         },
         {
@@ -2377,8 +2377,8 @@
             "Key ideas to use: villi; small molecules."
           ],
           "solution": "Chorionic villi give a large surface area [B1]\nThin barrier between maternal and fetal blood — short diffusion distance [B1]\nCountercurrent-like flow / maternal blood in spaces maintains concentration gradients [B1]\nOxygen, glucose, amino acids, antibodies cross to the fetus; CO₂ and urea cross back [B1]\nSmall or lipid-soluble substances (alcohol, nicotine, drugs) diffuse across [B1]\nSome viruses (e.g. rubella) can cross [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Placenta"
         },
         {
@@ -2390,8 +2390,8 @@
             "Key ideas to use: carbon monoxide; nicotine."
           ],
           "solution": "Carbon monoxide binds to haemoglobin, reducing oxygen carried [B1]\nLess oxygen reaches the fetus [B1]\nNicotine constricts blood vessels, reducing placental blood flow [B1]\nLess glucose and nutrients reach the fetus [B1]\nLow birth mass / premature birth [B1]\nIncreased risk of miscarriage / stillbirth [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q6(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Smoking and pregnancy"
         },
         {
@@ -2403,8 +2403,8 @@
             "Key ideas to use: feathery stigmas; double fertilisation."
           ],
           "solution": "(i) Large feathery stigmas / anthers hang outside / lots of light pollen [B1]\n(ii) Pollen tube grows down the style, controlled by the tube nucleus [B1]\nEnters the ovule through the micropyle [B1]\nOne male nucleus fuses with the egg (zygote → embryo); the other fuses with the polar nuclei (triploid endosperm) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Plant reproduction"
         },
         {
@@ -2416,8 +2416,8 @@
             "Key ideas to use: petals and scent; pollen."
           ],
           "solution": "Insect-pollinated: large, brightly coloured petals, scent, nectar [B1]\nInsect-pollinated: sticky / spiky pollen, stigmas inside the flower [B1]\nWind-pollinated: small / no petals, no scent or nectar [B1]\nWind-pollinated: lots of light, smooth pollen; feathery stigmas and anthers outside the flower [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Pollination"
         },
         {
@@ -2429,8 +2429,8 @@
             "Key ideas to use: seed and fruit; integuments."
           ],
           "solution": "Zygote develops into the embryo [B1]\nEndosperm forms the food store [B1]\nInteguments become the seed coat (testa); ovule becomes the seed [B1]\nOvary becomes the fruit [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Seed formation"
         },
         {
@@ -2442,8 +2442,8 @@
             "Surgery."
           ],
           "solution": "(i) Increases: FSH / LH [B1]\nDecreases: oestrogen / progesterone [B1]\n(ii) Removal of ovaries / chemotherapy / radiotherapy [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Menopause"
         },
         {
@@ -2455,8 +2455,8 @@
             "Key ideas to use: negative feedback; follicles run out."
           ],
           "solution": "Ovaries run out of follicles [B1]\nLess oestrogen and inhibin produced [B1]\nLess negative feedback on the pituitary, so more FSH is released [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Menopause"
         },
         {
@@ -2468,8 +2468,8 @@
             "Low oestrogen."
           ],
           "solution": "Hot flushes / night sweats [B1]\nReduced bone density — osteoporosis [B1]\nIncreased risk of cardiovascular disease / mood changes [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Menopause"
         },
         {
@@ -2481,8 +2481,8 @@
             "Key ideas to use: prostate surrounds urethra; PSA test reliability."
           ],
           "solution": "(i) Prostate enlarges and presses on the urethra [B1]\nNarrowing it, so urine flow is reduced [B1]\n(ii) Lower testosterone / lower sperm count / erectile dysfunction [B1]\n(iii) The PSA test is unreliable — false positives and false negatives [B1]\nMay lead to unnecessary treatment of slow-growing cancers with side effects [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ageing male reproductive system"
         },
         {
@@ -2494,8 +2494,8 @@
             "Reliable test, effective treatment."
           ],
           "solution": "The condition is an important health problem [B1]\nThere is a detectable early stage [B1]\nA reliable, safe and acceptable test exists [B1]\nEffective treatment is available for early cases [B1]\nBenefits outweigh harms and costs [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Screening programmes"
         },
         {
@@ -2507,8 +2507,8 @@
             "Key ideas to use: puberty; sperm production."
           ],
           "solution": "Development of male sex organs before birth [B1]\nSecondary sexual characteristics at puberty [B1]\ne.g. deepening voice, facial hair, muscle growth [B1]\nStimulates sperm production [B1]\nMade by interstitial (Leydig) cells under LH control [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Testosterone"
         }
       ]
@@ -2526,8 +2526,8 @@
             "Subtract."
           ],
           "solution": "11 500 kcal m⁻² yr⁻¹ [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q10-11",
+          "year": "",
+          "paper": "",
           "subtopic": "Productivity",
           "answer": "11 500",
           "unit": "kcal m⁻² yr⁻¹",
@@ -2542,8 +2542,8 @@
             "After respiration."
           ],
           "solution": "The rate at which energy is stored as biomass in producers after respiratory losses (GPP − R) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q10-11",
+          "year": "",
+          "paper": "",
           "subtopic": "Productivity"
         },
         {
@@ -2555,8 +2555,8 @@
             "1 = one species."
           ],
           "solution": "Between 0 and 1 (D = 1 − Σ(n/N)² also ranges 0–1) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q10-11",
+          "year": "",
+          "paper": "",
           "subtopic": "Biodiversity",
           "parts": [
             {
@@ -2574,8 +2574,8 @@
             "Contraception, education."
           ],
           "solution": "(i) Stable and low in Stage 1; increases rapidly in Stages 2–3 as death rate falls [B1]\nLevels off in Stage 4; may decline slightly in Stage 5 [B1]\n(ii) Access to contraception / family planning [B1]\nWomen's education and employment; lower infant mortality so fewer children needed [B1]\nUrbanisation — children cost more and contribute less to family income [B1]\n(iii) Ageing population / people having children later or not at all / high cost of raising children [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Demographic transition"
         },
         {
@@ -2587,8 +2587,8 @@
             "Key ideas to use: medicine, sanitation, food; population pyramid."
           ],
           "solution": "Improved sanitation and clean water reduce infectious disease [B1]\nBetter food supply / nutrition [B1]\nVaccines and medicines reduce deaths, especially of children [B1]\nBirth rate remains high, so population grows rapidly [B1]\nPopulation pyramid has a wide base — many young people [B1]\nLater, ageing population gives a narrower base and wider top [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Human population growth"
         },
         {
@@ -2600,8 +2600,8 @@
             "Key ideas to use: difference × population; migration."
           ],
           "solution": "(i) 20 per 1000 = 2 % [M1]\n0.02 × 15 million = 300 000 per year [A1]\n(ii) 15 000 000 + 300 000 [M1]\n= 15.3 million [A1]\n(iii) Immigration [B1]\nEmigration [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Population calculations",
           "partial": true,
           "parts": [
@@ -2628,8 +2628,8 @@
             "Measuring."
           ],
           "solution": "More food is needed for a growing population [B1]\nIntensive farming increases yields but uses fertilisers and pesticides — eutrophication, loss of biodiversity [B1]\nClearing land (deforestation) increases CO₂ and habitat loss [B1]\nClimate change, water shortage, pests and disease reduce yields; poverty and distribution / waste also matter [B1]\nSolutions: GM / drought-resistant crops, better storage, reducing waste, sustainable practices [B1]\nMeasure success by surveys of household food access / nutrition (e.g. stunting, malnutrition rates) over time [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Food security"
         },
         {
@@ -2641,8 +2641,8 @@
             "Key ideas to use: yields vs environment; resistance."
           ],
           "solution": "Fertilisers supply nitrates / phosphates, increasing growth and yield [B1]\nPesticides reduce crop losses to pests [B1]\nFertiliser run-off causes eutrophication [B1]\nPesticides may kill non-target species / bioaccumulate in food chains [B1]\nPests evolve resistance [B1]\nCost to farmers; integrated pest management / precision farming reduce harm [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Increasing food production"
         },
         {
@@ -2654,8 +2654,8 @@
             "Key ideas to use: yield, resistance, nutrition; concerns."
           ],
           "solution": "Higher yields — pest resistance / herbicide tolerance [B1]\nDrought / salt tolerance allows farming on poor land [B1]\nImproved nutrition, e.g. Golden Rice with vitamin A [B1]\nConcerns: transfer of genes to wild plants (superweeds) [B1]\nReduced biodiversity / effects on non-target insects [B1]\nCost of seeds and patents for poor farmers; public concerns [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sustainable agriculture"
         },
         {
@@ -2667,8 +2667,8 @@
             "Key ideas to use: bias, sample size; per m²."
           ],
           "solution": "(i) Random selection avoids bias [B1]\nOnly five samples (5 % of the area) — may not be representative [B1]\nSpecies may be clumped; more quadrats needed / check with a running mean [B1]\n(ii) 12 ÷ 5 m² [M1]\n= 2.4 colonies per m² (240 in 100 m²) [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sampling",
           "partial": true,
           "parts": [
@@ -2689,8 +2689,8 @@
             "Key ideas to use: mark-release-recapture; assumptions."
           ],
           "solution": "Capture a sample using traps, mark them harmlessly and release [B1]\nLeave time for marked animals to mix with the population [B1]\nCapture a second sample and count marked animals [B1]\nPopulation = (first sample × second sample) ÷ number marked in second [B1]\nAssumes no migration, births or deaths; marks don't affect survival [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sampling"
         },
         {
@@ -2702,8 +2702,8 @@
             "Mixing, no migration."
           ],
           "solution": "(i) 40 × 50 ÷ 8 [M1]\n= 250 [A1]\n(ii) Marked animals mix randomly with the population [B1]\nMarks don't affect survival / aren't lost [B1]\nNo births, deaths or migration between samples [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Mark-release-recapture",
           "partial": true,
           "parts": [
@@ -2723,8 +2723,8 @@
             "Key ideas to use: N = 100; coral stress."
           ],
           "solution": "(i) Σ(n/N)² = 0.09 + 0.0625 + 0.0225 + 0.01 + 0.01 + 0.0025 + 0.0025 = 0.20 [M1]\nD = 0.80 [A1]\n(ii) Diversity would fall [B1]\nCorals can't tolerate low salinity / sediment blocks light, so sensitive species die [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Simpson's index",
           "partial": true,
           "parts": [
@@ -2743,8 +2743,8 @@
             "Key ideas to use: bleaching; calcium carbonate."
           ],
           "solution": "Higher temperatures cause corals to expel symbiotic algae (bleaching) [B1]\nCorals lose their food source and may die [B1]\nCO₂ dissolves in seawater, lowering pH [B1]\nCalcium carbonate skeletons dissolve / grow more slowly, so reef habitats are lost [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Coral reefs"
         },
         {
@@ -2756,8 +2756,8 @@
             "Key ideas to use: habitats; productivity."
           ],
           "solution": "Complex 3D structure provides many habitats / niches [B1]\nWarm, sunny, shallow water — high productivity [B1]\nSymbiotic algae provide energy at the base of the food web [B1]\nMany food sources support many species [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Biodiversity"
         },
         {
@@ -2829,8 +2829,8 @@
             "Key ideas to use: condensed chromosomes; visible."
           ],
           "solution": "Chromosomes are fully condensed and visible, so can be counted and arranged [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q17-18",
+          "year": "",
+          "paper": "",
           "subtopic": "Karyotypes"
         },
         {
@@ -2842,8 +2842,8 @@
             "XO."
           ],
           "solution": "45 chromosomes, with only one X chromosome (XO) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q17-18",
+          "year": "",
+          "paper": "",
           "subtopic": "Karyotypes",
           "parts": [
             {
@@ -2861,8 +2861,8 @@
             "ff."
           ],
           "solution": "0.25 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q17-18",
+          "year": "",
+          "paper": "",
           "subtopic": "Inheritance",
           "answer": "0.25"
         },
@@ -2875,8 +2875,8 @@
             "Restriction enzyme."
           ],
           "solution": "(i) The base sequence reads the same on both strands in the 5′ to 3′ direction (e.g. GAATTC) [B1]\n(ii) Restriction enzyme / restriction endonuclease [B1]\n(iii) Both cut both strands of DNA at a specific sequence / both are bacterial defences against viruses [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Restriction enzymes"
         },
         {
@@ -2888,8 +2888,8 @@
             "Key ideas to use: staggered cut; base pairing."
           ],
           "solution": "Sticky ends are produced by a staggered cut, leaving short single-stranded overhangs [B1]\nBlunt ends are produced by a straight cut [B1]\nSticky ends can pair with complementary ends from other DNA cut with the same enzyme, making joining easier [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Restriction enzymes"
         },
         {
@@ -2901,8 +2901,8 @@
             "Key ideas to use: guide RNA; recognition sequence."
           ],
           "solution": "Both are bacterial nucleases that cut DNA [B1]\nRestriction enzymes recognise a fixed short sequence [B1]\nCas9 is guided by a programmable guide RNA, so can cut almost any sequence [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(a)-(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "CRISPR-Cas9"
         },
         {
@@ -2914,8 +2914,8 @@
             "Key ideas to use: permanent vs temporary; off-target effects."
           ],
           "solution": "CRISPR permanently knocks out a gene by editing DNA [B1]\nRNAi temporarily silences a gene by destroying its mRNA — reversible / partial knockdown [B1]\nCRISPR may have off-target cuts; knocking out essential genes may be lethal [B1]\nRNAi may not completely silence the gene / off-target effects [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Gene function studies"
         },
         {
@@ -2927,8 +2927,8 @@
             "Key ideas to use: siRNA; complementary mRNA."
           ],
           "solution": "Double-stranded RNA is cut into short siRNA [B1]\nsiRNA joins a protein complex (RISC) [B1]\nSingle strand pairs with complementary mRNA [B1]\nmRNA is cut / blocked, so not translated [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "RNA interference"
         },
         {
@@ -2940,8 +2940,8 @@
             "Key ideas to use: germ line; designer babies."
           ],
           "solution": "Could prevent serious inherited diseases [B1]\nChanges are inherited by future generations — long-term effects unknown [B1]\nOff-target mutations could cause harm [B1]\nConcerns about designer babies / consent of future people [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Gene editing ethics"
         },
         {
@@ -2953,8 +2953,8 @@
             "Removal."
           ],
           "solution": "Coding regions: exons [B1]\nNon-coding regions: introns [B1]\nSplicing removes introns and joins exons [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Splicing"
         },
         {
@@ -2966,8 +2966,8 @@
             "Alternative splicing."
           ],
           "solution": "Pre-mRNA contains several exons [B1]\nExons can be spliced together in different combinations [B1]\nProducing different mRNAs and therefore different polypeptides [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Alternative splicing"
         },
         {
@@ -2979,8 +2979,8 @@
             "Key ideas to use: methyl on cytosine; acetyl on histones."
           ],
           "solution": "Methylation of cytosine prevents transcription factor binding, silencing genes [B1]\nHistone acetylation loosens chromatin, allowing transcription [B1]\nDeacetylation condenses chromatin, preventing transcription [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q35(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Epigenetics"
         },
         {
@@ -2992,8 +2992,8 @@
             "Key ideas to use: founder and bottleneck; sequence of bases."
           ],
           "solution": "(i) Gene: a sequence of DNA bases coding for a polypeptide / functional RNA [B1]\nAllele: an alternative form of a gene [B1]\n(ii) Small number of settlers: founder effect [B1]\nPopulation crash: genetic bottleneck [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genes and population genetics"
         },
         {
@@ -3005,8 +3005,8 @@
             "Same vs different alleles."
           ],
           "solution": "Genotype: the alleles an organism has [B1]\nPhenotype: observable characteristics, from genotype and environment [B1]\nHomozygous: two identical alleles of a gene [B1]\nHeterozygous: two different alleles of a gene [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genetic terms"
         },
         {
@@ -3018,8 +3018,8 @@
             "Key ideas to use: chance; fixation or loss."
           ],
           "solution": "Genetic drift is a random change in allele frequency [B1]\nIn small populations, chance determines which individuals reproduce [B1]\nAlleles may be lost or become fixed regardless of advantage [B1]\nReduces genetic diversity [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genetic drift"
         },
         {
@@ -3031,8 +3031,8 @@
             "Loss of alleles."
           ],
           "solution": "Only a small number of individuals reproduce, carrying a small proportion of the alleles of the original population [B1]\nMany alleles are lost by chance; population regrows from few individuals, so diversity stays low [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genetic diversity"
         },
         {
@@ -3044,8 +3044,8 @@
             "Easier to link alleles to disease."
           ],
           "solution": "Less genetic variation, so fewer confounding genetic factors [B1]\nEasier to identify alleles linked to a disease; good genealogical records help [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genetic homogeneity"
         },
         {
@@ -3057,8 +3057,8 @@
             "Key ideas to use: shared ancestors; homozygous recessive."
           ],
           "solution": "People are more likely to share recessive alleles from common ancestors [B1]\nSo more children inherit two copies and show the disorder [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(a)(iii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Inbreeding"
         },
         {
@@ -3070,8 +3070,8 @@
             "Key ideas to use: fluorescent antibodies; laser."
           ],
           "solution": "Blood cells are labelled with fluorescent antibodies specific to surface proteins [B1]\nCells pass one at a time through a laser beam [B1]\nDetectors measure fluorescence and light scattering of each cell [B1]\nNumbers of each cell type counted rapidly / abnormal cells detected [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Flow cytometry"
         },
         {
@@ -3083,8 +3083,8 @@
             "SNPs."
           ],
           "solution": "DNA from many people with and without the disease is analysed [B1]\nMany SNPs (single nucleotide polymorphisms) across the genome are compared [B1]\nSNPs more common in patients are associated with the disease [B1]\nLarge samples needed; association doesn't prove causation [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Genome-wide association studies"
         },
         {
@@ -3096,8 +3096,8 @@
             "Key ideas to use: speed and cost; comparisons."
           ],
           "solution": "High-throughput sequencing makes sequencing whole genomes fast and cheap [B1]\nGenomes of many people can be compared to find disease-linked mutations [B1]\nPathogen genomes sequenced to track outbreaks / develop vaccines [B1]\nAllows personalised medicine [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "DNA sequencing"
         },
         {
@@ -3109,8 +3109,8 @@
             "Key ideas to use: substitution; haemoglobin shape."
           ],
           "solution": "A substitution in the β-globin gene changes one codon, replacing glutamic acid with valine [B1]\nHaemoglobin molecules stick together at low oxygen, forming fibres [B1]\nRed blood cells become sickle-shaped, carry less oxygen and block capillaries [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sickle cell anaemia"
         },
         {
@@ -3122,8 +3122,8 @@
             "Key ideas to use: heterozygote advantage; selection."
           ],
           "solution": "Heterozygous people (sickle cell trait) are more resistant to malaria [B1]\nSo they survive and reproduce more than homozygous normal people [B1]\nPassing on the allele — balanced polymorphism [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sickle cell and malaria"
         },
         {
@@ -3135,8 +3135,8 @@
             "Key ideas to use: heterozygote phenotype; both alleles expressed."
           ],
           "solution": "Heterozygotes produce both normal and sickle haemoglobin [B1]\nBoth alleles are expressed [B1]\nHeterozygotes have mild symptoms (sickle cell trait) — intermediate phenotype [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Codominance"
         },
         {
@@ -3148,8 +3148,8 @@
             "T only in DNA."
           ],
           "solution": "(i) Both [B1]\n(ii) Neither (in transcription A pairs with U; in translation A pairs with U) [B1]\n(iii) Transcription only [B1]\n(iv) Translation only [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Transcription and translation"
         },
         {
@@ -3161,8 +3161,8 @@
             "Key ideas to use: where, what, enzyme; products."
           ],
           "solution": "Transcription occurs in the nucleus; translation on ribosomes in the cytoplasm [B1]\nTranscription uses DNA as a template; translation uses mRNA [B1]\nTranscription uses RNA polymerase; translation uses ribosomes and tRNA [B1]\nTranscription makes mRNA; translation makes a polypeptide [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Protein synthesis"
         },
         {
@@ -3174,8 +3174,8 @@
             "Key ideas to use: clover leaf; anticodon."
           ],
           "solution": "Single strand folded into a clover-leaf shape by hydrogen bonds [B1]\nHas an anticodon complementary to an mRNA codon [B1]\nBinds a specific amino acid at the 3′ end [B1]\nBrings amino acids to the ribosome in the correct order [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "tRNA"
         },
         {
@@ -3187,8 +3187,8 @@
             "Key ideas to use: X chromosome; one copy."
           ],
           "solution": "The allele is recessive and on the X chromosome [B1]\nMales have only one X, so one recessive allele causes the condition; females need two [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sex linkage"
         },
         {
@@ -3200,8 +3200,8 @@
             "Sons get X from mother."
           ],
           "solution": "Sons receive Xᴮ or Xᵇ from mother, Y from father [M1]\nProbability = 0.5 [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sex linkage",
           "answer": "0.5"
         },
@@ -3214,8 +3214,8 @@
             "Y chromosome."
           ],
           "solution": "Fathers pass their Y chromosome to sons [B1]\nThe allele is on the X chromosome, which goes only to daughters [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sex linkage"
         },
         {
@@ -3227,8 +3227,8 @@
             "1:1:1:1."
           ],
           "solution": "(i) AaBb × aabb [B1]\nGametes AB, Ab, aB, ab and ab [B1]\n(ii) AaBb, Aabb, aaBb, aabb [M1]\n1 smooth yellow : 1 smooth colourless : 1 wrinkled yellow : 1 wrinkled colourless [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Dihybrid test cross",
           "parts": [
             {
@@ -3250,8 +3250,8 @@
             "Coat colour."
           ],
           "solution": "Epistasis is when one gene affects / masks the expression of another gene [B1]\ne.g. in mice, one gene determines whether pigment is made at all [B1]\nIf homozygous recessive (cc), no pigment — albino, whatever the other gene [B1]\nGives modified ratios such as 9 : 3 : 4 [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Epistasis"
         },
         {
@@ -3263,8 +3263,8 @@
             "320 ÷ 16 = 20."
           ],
           "solution": "Ratio 9 : 3 : 3 : 1 [M1]\n320 ÷ 16 = 20 [M1]\n180 : 60 : 60 [A1]\n: 20 [A1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(i)-(ii)",
+          "year": "",
+          "paper": "",
           "subtopic": "Dihybrid cross",
           "answer": "20"
         },
@@ -3277,8 +3277,8 @@
             "Linked genes."
           ],
           "solution": "(i) (52² + 48² + 52² + 48²) ÷ 100 [M1]\n= (2704 + 2304 + 2704 + 2304) ÷ 100 [M1]\nχ² = 100.2 [A1]\n(ii) Much greater than 7.82, so reject the null hypothesis — significant difference from 1 : 1 : 1 : 1 [B1]\n(iii) The genes are linked (on the same chromosome) [B1]\nParental combinations most common; recombinants only from crossing over [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(iii)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chi-squared and linkage",
           "partial": true,
           "parts": [
@@ -3297,8 +3297,8 @@
             "Key ideas to use: recombinants ÷ total; map distance."
           ],
           "solution": "Recombinants = 48 + 52 = 100 [M1]\n100 ÷ 400 × 100 [M1]\n= 25 % [A1]\nShows the genes are linked but crossing over occurs between them [B1]\nHigher frequency means genes are further apart on the chromosome [B1]\nAbout 25 map units apart [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(iii)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Recombination frequency",
           "partial": true,
           "parts": [
@@ -3318,8 +3318,8 @@
             "Key ideas to use: null hypothesis; degrees of freedom."
           ],
           "solution": "State a null hypothesis (no difference between observed and expected) [B1]\nCalculate expected numbers from the predicted ratio [B1]\nCalculate χ² = Σ(O − E)² ÷ E [B1]\nDegrees of freedom = number of categories − 1 [B1]\nCompare with the critical value at p = 0.05 [B1]\nIf χ² is greater, reject the null hypothesis; if less, accept it [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q7(c)(iii)-(v)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chi-squared test"
         },
         {
@@ -3331,8 +3331,8 @@
             "Key ideas to use: aa × Aa; chance."
           ],
           "solution": "(i) 0.25 / 25 % [B1]\n(ii) Parents Aa × Aa; gametes A, a and A, a [B1]\nOffspring AA, Aa, Aa, aa [B1]\n3 normal : 1 albino [B1]\n(iii) Fertilisation is random; small numbers of offspring [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Inheritance",
           "partial": true,
           "parts": [
@@ -3355,8 +3355,8 @@
             "Σ(O−E)²/E."
           ],
           "solution": "(i) Expected = 120 and 40 [M1]\n(8²/120) + (8²/40) = 0.533 + 1.6 [M1]\n= 2.13 [A1]\n(ii) 2.13 < 3.84 [B1]\nSo no significant difference — results fit a 3 : 1 ratio [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Chi-squared",
           "partial": true,
           "parts": [
@@ -3375,8 +3375,8 @@
             "Key ideas to use: xᴮXᵇ; father's X."
           ],
           "solution": "(i) Mother XᴮXᵇ [B1]\nFather XᴮY [B1]\n(ii) 0.5 [B1]\n(iii) Daughters receive the father's Xᴮ [B1]\nSo have at least one dominant allele [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Sex linkage",
           "partial": true,
           "parts": [
@@ -3399,8 +3399,8 @@
             "Key ideas to use: degenerate code; tertiary structure."
           ],
           "solution": "May code for the same amino acid — code is degenerate (silent) [B1]\nMay code for a different amino acid (missense) [B1]\nChanges R group, bonding and tertiary structure — protein may not function [B1]\nMay produce a stop codon, giving a shortened protein (nonsense) [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Gene mutation"
         },
         {
@@ -3412,8 +3412,8 @@
             "Key ideas to use: reading frame; every codon downstream."
           ],
           "solution": "Deletion causes a frameshift [B1]\nEvery codon after the mutation changes [B1]\nMany amino acids differ / early stop codon [B1]\nSubstitution changes at most one codon [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Frameshift"
         },
         {
@@ -3425,8 +3425,8 @@
             "Key ideas to use: pathway; active site."
           ],
           "solution": "Mutation changes base sequence and so amino acid sequence [B1]\nTertiary structure / active site shape changes [B1]\nTyrosine can't bind, so no enzyme–substrate complexes [B1]\nMelanin pathway is blocked [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enzyme deficiency"
         },
         {
@@ -3469,8 +3469,8 @@
             "Ca..."
           ],
           "solution": "Calcium ions (Ca²⁺) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q26",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood clotting",
           "parts": [
             {
@@ -3488,8 +3488,8 @@
             "F..."
           ],
           "solution": "Fibrin [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q26",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood clotting",
           "parts": [
             {
@@ -3507,8 +3507,8 @@
             "A..."
           ],
           "solution": "Aspirin (low dose) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q26",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood clotting",
           "parts": [
             {
@@ -3526,8 +3526,8 @@
             "Osmosis."
           ],
           "solution": "ABA binds receptors on guard cells, causing K⁺ (and other ions) to leave [B1]\nWater potential rises, so water leaves by osmosis; guard cells become flaccid and close the pore [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Stomatal closure"
         },
         {
@@ -3539,8 +3539,8 @@
             "Key ideas to use: K⁺ in; turgid."
           ],
           "solution": "H⁺ pumped out; K⁺ enters guard cells, lowering water potential [B1]\nWater enters by osmosis, guard cells become turgid and the thicker inner walls bend apart [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Stomatal opening"
         },
         {
@@ -3552,8 +3552,8 @@
             "Photosynthesis."
           ],
           "solution": "Open stomata allow CO₂ in for photosynthesis [B1]\nBut also allow water to be lost by transpiration [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Stomata"
         },
         {
@@ -3565,8 +3565,8 @@
             "α and β cells; glycogenesis etc."
           ],
           "solution": "(i) Islets of Langerhans [B1]\n(ii) β cells detect high glucose and secrete insulin [B1]\nInsulin increases glucose uptake into liver / muscle cells (more GLUT channels) [B1]\nInsulin stimulates glycogenesis (glucose → glycogen) [B1]\nα cells detect low glucose and secrete glucagon [B1]\nGlucagon stimulates glycogenolysis and gluconeogenesis in the liver via cAMP [B1]\nNegative feedback returns glucose to the normal level; adrenaline also raises it [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood glucose control"
         },
         {
@@ -3578,8 +3578,8 @@
             "Key ideas to use: receptor, adenylyl cyclase; protein kinase."
           ],
           "solution": "Glucagon binds to receptors on liver cell membranes [B1]\nActivates a G protein [B1]\nActivates adenylyl cyclase [B1]\nConverts ATP to cyclic AMP (second messenger) [B1]\ncAMP activates protein kinase A [B1]\nEnzyme cascade activates glycogen phosphorylase — glycogen broken down to glucose [B1]\nGlucose diffuses out of the liver into the blood [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood glucose control"
         },
         {
@@ -3591,8 +3591,8 @@
             "Water potential and respiration."
           ],
           "solution": "Glucose is the main respiratory substrate [B1]\nBrain cells rely almost entirely on glucose [B1]\nToo low (hypoglycaemia): cells can't respire enough — confusion, coma [B1]\nToo high (hyperglycaemia): lowers blood water potential [B1]\nWater leaves cells by osmosis, causing dehydration [B1]\nGlucose lost in urine; long-term damage to blood vessels, nerves, eyes [B1]\nSo negative feedback by insulin and glucagon keeps it stable [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Homeostasis"
         },
         {
@@ -3604,8 +3604,8 @@
             "Glucose tolerance."
           ],
           "solution": "(i) High dose: type 1 — β cells destroyed, so little insulin made [B1]\nLow dose + high fat: type 2 — insulin resistance with some β cell damage [B1]\n(ii) Glucose tolerance test / fasting blood glucose / urine glucose [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Diabetes models"
         },
         {
@@ -3617,8 +3617,8 @@
             "Measure over 2 hours."
           ],
           "solution": "Person fasts, then drinks a glucose solution [B1]\nBlood glucose measured at intervals for 2 hours [B1]\nIn diabetes, glucose rises higher and takes much longer to return to normal [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Glucose tolerance test"
         },
         {
@@ -3630,8 +3630,8 @@
             "Sensitivity."
           ],
           "solution": "In type 2, the pancreas still produces insulin [B1]\nWeight loss and exercise increase insulin sensitivity of cells [B1]\nReducing sugar intake prevents large rises in blood glucose [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q36(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Diabetes treatment"
         },
         {
@@ -3643,8 +3643,8 @@
             "Key ideas to use: vernalisation; phytochrome."
           ],
           "solution": "(i) Cold treatment (vernalisation) replaces the winter cold needed to switch on flowering genes [B1]\nSo flowering genes are activated even without a winter [B1]\n(ii) Long nights allow Pfr to convert to Pr, so Pfr levels are low at dawn [B1]\nLow Pfr triggers flowering in short-day plants [B1]\nA flash of red light converts Pr to Pfr, so Pfr is high and flowering is inhibited [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Vernalisation and photoperiodism"
         },
         {
@@ -3656,8 +3656,8 @@
             "Key ideas to use: pr and Pfr; day length."
           ],
           "solution": "Phytochrome exists as Pr and Pfr [B1]\nPr absorbs red light (660 nm) and becomes Pfr [B1]\nPfr absorbs far-red light and slowly converts back to Pr in the dark [B1]\nRatio of Pfr to Pr indicates night length [B1]\nLong-day plants flower when Pfr is high; short-day plants when Pfr is low [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Phytochrome"
         },
         {
@@ -3669,8 +3669,8 @@
             "Key ideas to use: control night length; black-out and lights."
           ],
           "solution": "Chrysanthemums are short-day (long-night) plants [B1]\nCovering plants with black-out sheets lengthens the night [B1]\nLow Pfr induces flowering [B1]\nNight-break lighting prevents flowering until required [B1]\nSo flowering can be timed for the market [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q4(e)-(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Commercial control of flowering"
         },
         {
@@ -3682,8 +3682,8 @@
             "Leaky blood vessels."
           ],
           "solution": "(i) Cataract: lens becomes cloudy [B1]\nBlurred / cloudy vision, faded colours [B1]\nGlaucoma: raised pressure damages the optic nerve [B1]\nLoss of peripheral vision first [B1]\n(ii) In wet AMD, new leaky blood vessels grow under the macula, damaging photoreceptors [B1]\nDrug stops new vessel growth, so less leakage and less damage to central vision [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Eye disease"
         },
         {
@@ -3695,8 +3695,8 @@
             "Key ideas to use: focus, light, receptors; signal to brain."
           ],
           "solution": "Cornea — refracts light [B1]\nLens — fine focusing [B1]\nIris — controls pupil size / amount of light entering [B1]\nRetina — contains photoreceptors [B1]\nFovea — high density of cones, sharp colour vision [B1]\nOptic nerve — carries impulses to the brain [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Eye structure"
         },
         {
@@ -3708,8 +3708,8 @@
             "Cones."
           ],
           "solution": "The macula is the central part of the retina [B1]\nIt contains the fovea, densely packed with cones [B1]\nCones give high acuity and colour vision [B1]\nIn AMD, photoreceptors in the macula die / are damaged [B1]\nCentral vision is lost or blurred [B1]\nPeripheral vision (rods) remains, but detail for reading is lost [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Age-related macular degeneration"
         },
         {
@@ -3721,8 +3721,8 @@
             "Key ideas to use: energy conversion; Na⁺ channels."
           ],
           "solution": "(i) They convert light energy into electrical energy (nerve impulses) [B1]\n(ii) Dark: Na⁺ channels open, rod depolarised, releases glutamate (inhibiting bipolar cells) [B1]\nLight: rhodopsin bleached, Na⁺ channels close, rod hyperpolarised, glutamate release stops — bipolar cell depolarises [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Rod cells"
         },
         {
@@ -3734,8 +3734,8 @@
             "Key ideas to use: retinal and opsin; bleaching."
           ],
           "solution": "Light changes retinal from cis to trans form [B1]\nRhodopsin splits into retinal and opsin (bleaching) [B1]\nOpsin triggers a cascade that closes Na⁺ channels [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Rhodopsin"
         },
         {
@@ -3747,8 +3747,8 @@
             "Chemicals."
           ],
           "solution": "Rods / cones — light [B1]\nPacinian corpuscles — pressure / mechanical [B1]\nThermoreceptors — heat / chemoreceptors — chemical [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q5(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Receptors"
         },
         {
@@ -3760,8 +3760,8 @@
             "Key ideas to use: neurotransmitters; speed and duration."
           ],
           "solution": "Vagus (parasympathetic) nerve releases acetylcholine at the SAN [B1]\nDecreases heart rate [B1]\nSympathetic nerve releases noradrenaline at the SAN [B1]\nIncreases heart rate and force of contraction [B1]\nAdrenaline is a hormone carried in the blood, increasing heart rate and stroke volume [B1]\nNerves act quickly and briefly; adrenaline is slower but longer lasting and widespread [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Control of heart rate"
         },
         {
@@ -3773,8 +3773,8 @@
             "Key ideas to use: receptors, medulla, effectors; stretch receptors."
           ],
           "solution": "Muscles respire faster, producing more CO₂, lowering blood pH [B1]\nChemoreceptors detect the fall in pH [B1]\nStretch receptors in muscles detect movement [B1]\nImpulses to the cardiovascular centre in the medulla [B1]\nMore impulses along the sympathetic nerve to the SAN [B1]\nHeart rate increases; adrenaline also released [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Control of heart rate"
         },
         {
@@ -3786,8 +3786,8 @@
             "Key ideas to use: sympathetic and parasympathetic; ganglia."
           ],
           "solution": "Part of the peripheral nervous system controlling involuntary activities [B1]\nTwo divisions — sympathetic and parasympathetic [B1]\nSympathetic: prepares for activity (fight or flight), noradrenaline [B1]\nParasympathetic: rest and digest, acetylcholine [B1]\nOften antagonistic — e.g. heart rate, pupil size [B1]\nMotor pathways have two neurones with a ganglion between [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Autonomic nervous system"
         },
         {
@@ -3799,8 +3799,8 @@
             "Key ideas to use: thromboplastin; fibrinogen."
           ],
           "solution": "Damaged tissue and activated platelets release thromboplastin [B1]\nThromboplastin converts prothrombin to thrombin, with calcium ions [B1]\nThrombin converts soluble fibrinogen to insoluble fibrin [B1]\nFibrin mesh traps red blood cells and platelets, forming a clot [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood clotting"
         },
         {
@@ -3812,8 +3812,8 @@
             "Key ideas to use: vitamin K; thrombin."
           ],
           "solution": "Warfarin blocks the action of vitamin K needed to make clotting factors [B1]\nSo fewer clotting factors are made [B1]\nHeparin inhibits thrombin / activates antithrombin [B1]\nSo fibrin is not formed, reducing clot formation [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood clotting"
         },
         {
@@ -3825,8 +3825,8 @@
             "Key ideas to use: clotting factor; X-linked."
           ],
           "solution": "Faulty allele means a clotting factor (VIII) isn't made [B1]\nCascade can't proceed, so less fibrin forms [B1]\nThe allele is recessive and on the X chromosome [B1]\nMales have one X, so one faulty allele causes the condition [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Haemophilia"
         },
         {
@@ -3838,8 +3838,8 @@
             "No red cells."
           ],
           "solution": "(i) Advantage: no need for blood group matching / contains clotting factors / restores volume [B1]\nDisadvantage: contains no red blood cells, so doesn't restore oxygen-carrying capacity [B1]\n(ii) Extraction of clotting factors / antibodies / albumin for burns patients [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood products"
         },
         {
@@ -3851,8 +3851,8 @@
             "Key ideas to use: antigens and antibodies; agglutination."
           ],
           "solution": "Group B red cells carry B antigens [B1]\nGroup A plasma contains anti-B antibodies [B1]\nAntibodies bind the antigens, causing agglutination / clotting [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood groups"
         },
         {
@@ -3864,8 +3864,8 @@
             "Key ideas to use: calcium; respiration and bacteria."
           ],
           "solution": "Citrate binds calcium ions, preventing clotting [B1]\nCool temperature slows cell metabolism / respiration [B1]\nAnd slows bacterial growth [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood donation"
         },
         {
@@ -3877,8 +3877,8 @@
             "Key ideas to use: beta cells; GLUT4."
           ],
           "solution": "Rise detected by β cells in the islets of Langerhans [B1]\nInsulin secreted into the blood [B1]\nBinds receptors on liver / muscle cells [B1]\nMore glucose channels (GLUT4) in membranes, so more uptake [B1]\nGlucose converted to glycogen (glycogenesis) and respired [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood glucose"
         },
         {
@@ -3890,8 +3890,8 @@
             "Key ideas to use: alpha cells; second messenger."
           ],
           "solution": "Fall detected by α cells [B1]\nGlucagon secreted [B1]\nBinds liver cell receptors; activates adenylyl cyclase → cAMP [B1]\nActivates enzymes for glycogenolysis [B1]\nAnd gluconeogenesis from amino acids / glycerol [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Blood glucose"
         },
         {
@@ -3903,8 +3903,8 @@
             "Diet."
           ],
           "solution": "Type 1: β cells destroyed (autoimmune), no insulin [B1]\nTreated with insulin injections [B1]\nType 2: cells less responsive to insulin / less insulin produced [B1]\nLinked to obesity, age, inactivity [B1]\nTreated with diet, exercise, then drugs (e.g. metformin) / insulin [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Diabetes"
         },
         {
@@ -3916,8 +3916,8 @@
             "Change reversed."
           ],
           "solution": "A change from the set point is detected [B1]\nResponse reverses the change [B1]\nReturns glucose towards normal, then response stops [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Negative feedback"
         },
         {
@@ -3929,8 +3929,8 @@
             "Key ideas to use: childbirth; amplifies."
           ],
           "solution": "e.g. oxytocin in childbirth / depolarisation of neurones [B1]\nChange causes further change in the same direction [B1]\nMoves away from, not back to, a set point [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Positive feedback"
         },
         {
@@ -3942,8 +3942,8 @@
             "Key ideas to use: glucose oxidase; electric current."
           ],
           "solution": "Contains immobilised glucose oxidase [B1]\nEnzyme oxidises glucose [B1]\nProduces a current proportional to glucose concentration [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Glucose testing"
         },
         {
@@ -3955,8 +3955,8 @@
             "Key ideas to use: ultrafiltration; reabsorption."
           ],
           "solution": "High pressure in glomerulus forces small molecules into Bowman's capsule [B1]\nBasement membrane acts as filter; proteins and cells stay in blood [B1]\nGlucose reabsorbed in the PCT by co-transport with Na⁺ [B1]\nLoop of Henle creates low water potential in the medulla [B1]\nWater reabsorbed from collecting duct by osmosis [B1]\nControlled by ADH [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Kidney function"
         },
         {
@@ -3968,8 +3968,8 @@
             "Key ideas to use: osmoreceptors; aquaporins."
           ],
           "solution": "Blood water potential falls [B1]\nDetected by osmoreceptors in the hypothalamus [B1]\nMore ADH released from posterior pituitary [B1]\nADH binds collecting duct cells [B1]\nMore aquaporins inserted into membranes [B1]\nMore water reabsorbed — small volume of concentrated urine [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Osmoregulation"
         },
         {
@@ -3981,8 +3981,8 @@
             "Key ideas to use: microvilli; mitochondria."
           ],
           "solution": "Microvilli give a large surface area [B1]\nMany mitochondria provide ATP [B1]\nFor active transport of Na⁺ out into the blood [B1]\nCreating a gradient for co-transport of glucose / amino acids [B1]\nClose to capillaries — short diffusion distance [B1]\nWater follows by osmosis [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(a)",
+          "year": "",
+          "paper": "",
           "subtopic": "Proximal convoluted tubule"
         },
         {
@@ -3994,8 +3994,8 @@
             "Key ideas to use: partially permeable; countercurrent."
           ],
           "solution": "Blood flows past a partially permeable membrane against dialysis fluid [B1]\nDialysis fluid has no urea, so urea diffuses out [B1]\nFluid contains glucose at normal blood concentration [B1]\nSo no net glucose diffusion; countercurrent keeps gradients [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Dialysis"
         },
         {
@@ -4007,8 +4007,8 @@
             "Key ideas to use: lifestyle; rejection."
           ],
           "solution": "Dialysis: frequent sessions, diet restrictions [B1]\nAvailable without waiting for a donor [B1]\nTransplant: normal life and diet, cheaper long term [B1]\nBut shortage of donors, surgery risk and lifelong immunosuppressants [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Kidney transplant"
         },
         {
@@ -4020,8 +4020,8 @@
             "Key ideas to use: diabetes, hypertension; urea, fluid."
           ],
           "solution": "Causes: diabetes / high blood pressure / infection [B1]\nUrea and waste build up in blood [B1]\nFluid builds up — oedema, high blood pressure [B1]\nIon imbalance (e.g. K⁺) affects heart rhythm [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q7(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Kidney failure"
         },
         {
@@ -4069,8 +4069,8 @@
             "Ranks."
           ],
           "solution": "Spearman's rank correlation coefficient [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q28",
+          "year": "",
+          "paper": "",
           "subtopic": "Statistical tests",
           "parts": [
             {
@@ -4088,8 +4088,8 @@
             "t-test."
           ],
           "solution": "Paired t-test [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q28",
+          "year": "",
+          "paper": "",
           "subtopic": "Statistical tests",
           "parts": [
             {
@@ -4107,8 +4107,8 @@
             "Tangles."
           ],
           "solution": "β-amyloid plaques between neurones / neurofibrillary tangles of tau inside neurones / loss of neurones [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q28",
+          "year": "",
+          "paper": "",
           "subtopic": "Alzheimer's disease"
         },
         {
@@ -4120,8 +4120,8 @@
             "Key ideas to use: correlation; other variables."
           ],
           "solution": "Data show a correlation between drying soil, more ABA and stomatal closure [B1]\nBut correlation doesn't prove causation / where ABA was made isn't shown [B1]\nOther factors may change (e.g. leaf water potential); need experiments adding ABA / sample size [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Evaluating claims"
         },
         {
@@ -4133,8 +4133,8 @@
             "Key ideas to use: apply ABA directly; control."
           ],
           "solution": "Apply ABA solution to leaves of well-watered plants; apply water to controls [B1]\nMeasure stomatal aperture (nail varnish peels) or water loss after a set time [B1]\nControl other variables; repeat with several plants and compare statistically [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Experimental design"
         },
         {
@@ -4146,8 +4146,8 @@
             "Key ideas to use: pattern vs mechanism; controlled experiments."
           ],
           "solution": "A correlation is a relationship where two variables change together [B1]\nA causal relationship means a change in one directly causes the change in the other [B1]\nCausation needs a controlled experiment / known mechanism; a third factor may cause both [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q32(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Correlation"
         },
         {
@@ -4159,8 +4159,8 @@
             "Key ideas to use: before and after; control group."
           ],
           "solution": "Measure resting and maximum heart rate (e.g. after a bleep test) before the programme [B1]\nCalculate estimated VO₂ max [B1]\nOne group follows the training programme for several weeks; a control group does not [B1]\nGroups matched for age, sex, initial fitness; large sample [B1]\nRepeat measurements at the end under the same conditions [B1]\nCompare change using a paired / unpaired t-test; ethical considerations (consent, health) [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Planning investigations"
         },
         {
@@ -4172,8 +4172,8 @@
             "Key ideas to use: heart, lungs, muscles; blood."
           ],
           "solution": "Cardiac muscle enlarges — greater stroke volume and cardiac output [B1]\nLower resting heart rate [B1]\nMore capillaries in muscles [B1]\nMore mitochondria and myoglobin in muscle fibres [B1]\nIncreased blood volume / red blood cells [B1]\nStronger respiratory muscles / better ventilation [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Training effects"
         },
         {
@@ -4185,8 +4185,8 @@
             "Key ideas to use: consent; safety and data."
           ],
           "solution": "Informed consent needed — parental consent for under-16s [B1]\nRight to withdraw at any time [B1]\nHealth screening — exclude students with heart or asthma conditions [B1]\nRisk of injury / overexertion — supervision needed [B1]\nConfidentiality of data [B1]\nAvoid pressure on students; activities appropriate for age [B1]\nLevel-marked (5–6 marks).",
-          "year": "June 2019",
-          "paper": "OCR B Paper 1 Q34(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ethics in research"
         },
         {
@@ -4198,8 +4198,8 @@
             "Time."
           ],
           "solution": "Large group: more data, can identify environmental and genetic risk factors statistically [B1]\nBut takes many years / expensive / loss of participants [B1]\nPedigree analysis shows inheritance patterns within families [B1]\nBut small numbers; shared environment confounds; can't separate genes and environment easily [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Research methods"
         },
         {
@@ -4211,8 +4211,8 @@
             "Key ideas to use: forwards vs backwards; rare diseases."
           ],
           "solution": "Cohort: follows a group over time to see who develops the disease [B1]\nGood for showing risk factors, but slow and expensive [B1]\nCase-control: compares people with the disease to matched people without, looking back at exposures [B1]\nQuicker, good for rare diseases, but relies on memory / records — bias [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Study designs"
         },
         {
@@ -4224,8 +4224,8 @@
             "Key ideas to use: skipping generations; unaffected parents."
           ],
           "solution": "Recessive: can skip generations [B1]\nTwo unaffected parents can have an affected child [B1]\nDominant: every affected person has at least one affected parent [B1]\nTwo affected parents can have an unaffected child [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Pedigree analysis"
         },
         {
@@ -4237,8 +4237,8 @@
             "Key ideas to use: no difference; correlation vs cause."
           ],
           "solution": "(i) There is no difference in MMP activity between grade III tumours and other tumours [B1]\n(ii) The probability that the difference is due to chance is less than 0.01 %, so reject the null hypothesis [B1]\n(iii) Supports a link — higher MMP in more severe tumours [B1]\nBut correlation; severe tumours might produce more MMP rather than MMP causing severity [B1]\nSample size / variation within grades not known; mechanism plausible (MMPs break down ECM, allowing spread) [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Hypothesis testing"
         },
         {
@@ -4250,8 +4250,8 @@
             "Type I errors."
           ],
           "solution": "p is the probability that the results are due to chance [B1]\np < 0.05 means less than 5 % probability that the difference is due to chance [B1]\nSo the null hypothesis is rejected and the result is significant [B1]\n0.05 balances the risk of wrongly rejecting a true null hypothesis [B1]\nAgainst missing a real effect [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Significance"
         },
         {
@@ -4263,8 +4263,8 @@
             "Blood and lymph."
           ],
           "solution": "Malignant cells detach from the primary tumour [B1]\nMMPs digest the extracellular matrix and basement membrane [B1]\nCells invade surrounding tissue and enter blood / lymph vessels [B1]\nCarried to other organs, forming secondary tumours [B1]\nInhibiting MMPs could slow spread [B1]",
-          "year": "June 2019",
-          "paper": "OCR B Paper 2 Q3(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cancer"
         },
         {
@@ -4276,8 +4276,8 @@
             "Key ideas to use: compare groups; bias."
           ],
           "solution": "Both groups perceive breast cancer as a greater risk than uterine cancer [B1]\nHRT users perceive lower risks than non-users [B1]\nUsers may have been informed by doctors / chose HRT because they think risks are low [B1]\nPerceived risk is subjective — may not reflect actual risk; non-users may avoid HRT due to fears [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Questionnaire data"
         },
         {
@@ -4289,8 +4289,8 @@
             "Bias."
           ],
           "solution": "Cheap and quick to collect data from many people [B1]\nCan collect information about opinions and lifestyle [B1]\nResponses may be dishonest / affected by memory [B1]\nSelf-selection bias; questions may be leading [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Questionnaires"
         },
         {
@@ -4302,8 +4302,8 @@
             "Key ideas to use: symptoms and bones; cancer and clots."
           ],
           "solution": "Benefit: relieves menopausal symptoms (hot flushes) [B1]\nBenefit: reduces osteoporosis risk [B1]\nRisk: slightly increased risk of breast cancer [B1]\nRisk: increased risk of blood clots / stroke [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "HRT"
         },
         {
@@ -4315,8 +4315,8 @@
             "Key ideas to use: placebo; double blind."
           ],
           "solution": "Use a placebo (e.g. salt solution) for comparison [B1]\nDouble blind so neither athletes nor researchers know who had which [B1]\nCrossover design — same athletes test both, in random order [B1]\nLarge sample; control diet, rest and conditions [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Trial design"
         },
         {
@@ -4328,8 +4328,8 @@
             "Key ideas to use: overlap; statistical test."
           ],
           "solution": "Bicarbonate gave a faster mean time [B1]\nBut SDs are large relative to the difference — data overlap [B1]\nThe difference may not be significant [B1]\nA statistical test (e.g. paired t-test) is needed; small samples reduce confidence [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Evaluating data"
         }
       ]

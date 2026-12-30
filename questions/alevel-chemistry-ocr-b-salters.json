@@ -16,7 +16,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Elements of life",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · three isotope average",
           "answer": "24.32",
           "relTol": 0.003
         },
@@ -29,8 +28,8 @@
             "Key ideas to use: brick red; f = c/λ."
           ],
           "solution": "(i) Brick red / orange-red [B1]\n(ii) Electrons excited to higher energy levels [B1]\nFall back, emitting light of specific frequency (ΔE = hf) [B1]\n(iii) f = 3.00 × 10⁸ / 6.16 × 10⁻⁷ [M1]\n= 4.87 × 10¹⁴ Hz [A1]\n(iv) E = 6.63 × 10⁻³⁴ × 4.87 × 10¹⁴ [M1]\n= 3.23 × 10⁻¹⁹ J [A1]\n(v) Energy levels are quantised / discrete [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Emission spectra",
           "partial": true,
           "parts": [
@@ -59,8 +58,8 @@
             "Key ideas to use: weighted mean; cr."
           ],
           "solution": "(i) Number of protons + neutrons [B1]\n(ii) ⁵⁴Fe (lighter) is more abundant than heavier isotopes combined [B1]\n(iii) (54 × 5.85 + 56 × 91.75 + 57 × 2.12 + 58 × 0.28) / 100 [M1]\n= 55.91 [A1]\n(iv) X = Cr [B1]\n⁵²₂₆Fe [B1]\n(v) Nuclei are positively charged and repel [B1]\nNeed very high kinetic energy to overcome repulsion [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Atomic structure"
         },
         {
@@ -72,8 +71,8 @@
             "Key ideas to use: weighted mean; levels closer together."
           ],
           "solution": "(i) (84 × 0.56 + 86 × 9.86 + 87 × 7.00 + 88 × 82.58) / 100 [M1]\n= 87.71 [A1]\n(ii) Each line is an electron falling from a higher to a lower level [B1]\nΔE = hf, so each transition gives a fixed frequency [B1]\nLevels get closer at higher energy, so lines converge [B1]\n(iii) 38 protons, 50 neutrons [B1]\n36 electrons [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Isotopes and spectra",
           "partial": true,
           "parts": [
@@ -96,8 +95,8 @@
             "Key ideas to use: [Kr]; shielding."
           ],
           "solution": "(i) Sr: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶ 5s² [B1]\nSr²⁺: same without 5s² [B1]\n(ii) Two outer s electrons [B1]\nLost to give a stable noble gas configuration [B1]\n(iii) Decreases [B1]\nOuter electron further from nucleus [B1]\nMore shielding outweighs extra nuclear charge [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Electron configurations"
         },
         {
@@ -109,8 +108,8 @@
             "Key ideas to use: n × N_A; mass of O."
           ],
           "solution": "(i) n = 1.00 / 87.6 = 0.0114 [M1]\n× 6.02 × 10²³ = 6.87 × 10²¹ atoms [A1]\n(ii) n(O) = 0.80 / 16.0 = 0.0500 [M1]\nAr = 2.00 / 0.0500 = 40 [M1]\nCalcium [A1]\n(iii) Ca + 2H₂O → Ca(OH)₂ + H₂ [B1 B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Moles and formulae",
           "partial": true,
           "parts": [
@@ -134,8 +133,8 @@
             "Key ideas to use: hydroxide solubility; polarisation."
           ],
           "solution": "(i) Less precipitate with Sr, none with Ba [B1]\nHydroxides become more soluble down the group [B1]\n(ii) CaCO₃(s) → CaO(s) + CO₂(g) [B1]\n(iii) Stability increases down the group [B1]\nCation radius increases, charge density decreases [B1]\nCarbonate ion polarised less [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(c)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Group 2 compounds"
         },
         {
@@ -147,8 +146,8 @@
             "Solids stay together."
           ],
           "solution": "(i) Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) [B1 B1]\n(ii) MgO(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂O(l) [B1 B1]\n(iii) CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g) [B1 B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(c)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ionic equations"
         },
         {
@@ -160,8 +159,8 @@
             "Key ideas to use: increases; insoluble."
           ],
           "solution": "(i) Increases down the group [B1]\n(ii) Contain O²⁻ ions [B1]\nWhich react with water / acids to form OH⁻ / water [B1]\n(iii) Mg(OH)₂ antacid [B1]\nCa(OH)₂ for acidic soil [B1]\n(iv) Insoluble, so not absorbed [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q31(c)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Group 2 reactions"
         },
         {
@@ -245,8 +244,8 @@
             "Key ideas to use: demand; octane number."
           ],
           "solution": "(i) More demand for short-chain fractions than supply [B1]\nAlso produces alkenes for polymers [B1]\n(ii) Isomerisation: straight → branched chains [B1]\nReforming: alkanes → cycloalkanes / arenes [B1]\nBoth increase octane number / burn more smoothly [B1]\n(iii) C₁₀H₂₂ → C₈H₁₈ + C₂H₄ [B1]\n(iv) Same functional group, differing by CH₂ [B1]\nFunctional group: atom or group responsible for reactions [B1]\n(v) Less surface contact [B1]\nWeaker id–id bonds [B1]\n(vi) CO₂ — climate change [B1]\nSO₂ / NOₓ — acid rain [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Fuels and catalysis"
         },
         {
@@ -258,8 +257,8 @@
             "Key ideas to use: C₈H₁₈ + 8½O₂; q = mcΔT."
           ],
           "solution": "(i) C₈H₁₈ + 8½O₂ → 8CO + 9H₂O [B1]\n(ii) Five-carbon chain with two CH₃ on C2 and one on C3 [B1]\n(iii) q = 250 × 4.18 × 35.5 = 37 100 J [M1]\nn = 2.73 / 46.0 = 0.0593 [M1]\nΔcH = −625 kJ mol⁻¹ [A1]\n(iv) Heat loss to surroundings [B1]\nUse draught shield / insulation / lid [B1]\nIncomplete combustion [B1]\nEnsure good oxygen supply [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Enthalpy of combustion",
           "partial": true,
           "parts": [
@@ -279,8 +278,8 @@
             "Products − reactants."
           ],
           "solution": "(i) 2C + 3H₂ + ½O₂ → C₂H₅OH [M1]\nΔfH = 2(−394) + 3(−286) − (−1367) [M1]\n= −788 − 858 + 1367 [M1]\n= −279 kJ mol⁻¹ [A1]\n(ii) 3(−394) + 4(−286) − (−105) [M1]\n= −1182 − 1144 + 105 [M1]\n= −2221 kJ mol⁻¹ [A1]\n(iii) Enthalpy change is independent of route [B1]\n(iv) Enthalpy change when 1 mol forms from its elements in standard states [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Hess cycles",
           "partial": true,
           "parts": [
@@ -305,8 +304,8 @@
             "8 CO₂ per octane."
           ],
           "solution": "(i) Hexane [B1]\n2-methylpentane [B1]\n2,2-dimethylbutane [B1]\n(ii) Less surface contact [B1]\nWeaker id–id bonds [B1]\n(iii) Less likely to auto-ignite / knock [B1]\n(iv) CₙH₂ₙ₊₂ [B1]\n(v) n = 1000 / 114 = 8.77 mol; CO₂ = 70.2 mol [M1]\nMass = 3.09 kg [A1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Alkanes and isomers"
         },
         {
@@ -318,8 +317,8 @@
             "5 C–H in ethanol."
           ],
           "solution": "(i) Same bond has different strengths in different molecules [B1]\n(ii) More shared electrons [B1]\nStronger attraction pulls nuclei closer [B1]\n(iii) Broken: 5x + 347 + 358 + 464 + 3(498) = 5x + 2663 [M1]\nFormed: 4(805) + 6(464) = 6004 [M1]\n5x = 1974, x = 395 kJ mol⁻¹ [A1]\n(iv) CO₂ released was absorbed by crops in photosynthesis [B1]\nBut fuel used for farming, fertilisers, transport and distillation releases CO₂ [B1]\nSo not fully carbon neutral [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(d)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Bond enthalpies",
           "partial": true,
           "parts": [
@@ -339,8 +338,8 @@
             "Key ideas to use: broken − formed; only changed bonds."
           ],
           "solution": "(i) Broken 436 + 243 = 679 [M1]\nFormed 2 × 432 = 864 [M1]\nΔH = −185 kJ mol⁻¹ [A1]\n(ii) Broken: C=C + Cl–Cl = 855 [M1]\nFormed: C–C + 2 C–Cl = 1039 [M1]\nΔH = 855 − 1039 [M1]\n= −184 kJ mol⁻¹ [A1]\n(iii) Average bond enthalpies [B1]\nSubstances may not all be gases [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(d)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Bond enthalpy calculations",
           "partial": true,
           "parts": [
@@ -365,8 +364,8 @@
             "Pt/Rh."
           ],
           "solution": "(i) CO from incomplete combustion [B1]\nNO from N₂ + O₂ at high temperature [B1]\nUnburnt hydrocarbons [B1]\nParticulates [B1]\n(ii) 2CO + 2NO → 2CO₂ + N₂ [B1]\nHydrocarbons oxidised to CO₂ and H₂O [B1]\nOn Pt/Rh surface [B1]\n(iii) Renewable [B1]\nUses land needed for food [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q32(d)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Fuels and the environment"
         },
         {
@@ -415,8 +414,8 @@
             "2Br⁻ : 1 Cl₂."
           ],
           "solution": "(i) Br₂: simple molecular, covalent bonds, London forces between molecules [B1]\nNaBr: giant ionic lattice [B1]\n(ii) Cl atoms are smaller, less shielded [B1]\nSo Cl₂ gains electrons more readily — stronger oxidising agent [B1]\n(iii) 2Br⁻ → Br₂ + 2e⁻ [B1]\n(iv) n(NaBr) = 0.257 / 102.9 = 2.50 × 10⁻³; n(Cl₂) = 1.25 × 10⁻³ [M1]\nV = nRT/p = 3.01 × 10⁻⁵ m³ = 30.1 cm³ [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Bromine from seawater",
           "partial": true,
           "parts": [
@@ -436,8 +435,8 @@
             "Key ideas to use: organic layer colours; more electrons."
           ],
           "solution": "(i) Cl₂: pale green / colourless in both [B1]\nBr₂: orange in water, orange-red in cyclohexane [B1]\nI₂: brown in water, violet in cyclohexane [B1]\n(ii) Increases [B1]\nMore electrons, stronger instantaneous dipole–induced dipole bonds [B1]\n(iii) Br₂ + 2I⁻ → 2Br⁻ + I₂ [B1]\nBr₂ is a weaker oxidising agent than Cl₂ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Halogen trends"
         },
         {
@@ -449,8 +448,8 @@
             "Water treatment, PVC."
           ],
           "solution": "(i) Cathode: H₂ [B1]\nAnode: Cl₂ [B1]\n(ii) 2H₂O + 2e⁻ → H₂ + 2OH⁻ [B1]\n2Cl⁻ → Cl₂ + 2e⁻ [B1]\n(iii) Water treatment [B1]\nMaking PVC / bleach [B1]\n(iv) Toxic gas [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(a)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Electrolysis of brine"
         },
         {
@@ -462,8 +461,8 @@
             "Key ideas to use: ammonia; Br⁻ reduces H₂SO₄."
           ],
           "solution": "(i) Ag⁺(aq) + Cl⁻(aq) → AgCl(s) [B1]\n(ii) Add concentrated NH₃ [B1]\nAgBr dissolves; AgI doesn't [B1]\n(iii) 2HBr + H₂SO₄ → Br₂ + SO₂ + 2H₂O [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(e)–(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Halide tests"
         },
         {
@@ -475,8 +474,8 @@
             "Ion size."
           ],
           "solution": "(i) H₂SO₄ oxidises HBr to Br₂ [B1]\nH₃PO₄ is not an oxidising agent, so pure HBr forms [B1]\n(ii) Increases down the group [B1]\nLarger ions lose electrons more easily [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(e)–(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Hydrogen halides"
         },
         {
@@ -488,8 +487,8 @@
             "0 → −1, +1."
           ],
           "solution": "(i) Cl₂ + 2NaOH → NaCl + NaClO + H₂O [B1]\n(ii) Cl: 0 → −1 [B1]\n0 → +1 [B1]\n(iii) Sodium chlorate(I) [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q31(e)–(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Disproportionation"
         },
         {
@@ -501,8 +500,8 @@
             "Key ideas to use: Cl⁻ in seawater; 2 C=C."
           ],
           "solution": "(i) Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ [B1]\nChlorine is a stronger oxidising agent [B1]\n(ii) Br₂ [B1]\nBr 0 → −1 (reduced); S +4 → +6 [B1]\n(iii) Cl₂ pale green gas; Br₂ red-brown liquid [B1]\nI₂ grey-black solid [B1]\n(iv) Toxic [B1]\nCorrosive / volatile [B1]\n(v) Ag⁺(aq) + Br⁻(aq) → AgBr(s) [B1 B1]\n(vi) Seawater has much more Cl⁻ than Br⁻ [B1]\nWhite AgCl masks AgBr [B1]\n(vii) n(I₂) = n(Br₂) = 0.02465 × 0.380 / 2 = 4.68 × 10⁻³ [M1]\n[Br₂] = 0.187 mol dm⁻³ [A1]\n(viii) n(Br₂) = 3.20 / 159.8 = 0.0200; n(C₆H₈) = 0.0100, so 2 C=C [M1]\ne.g. cyclohexa-1,3-diene [A1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 2 Q1",
+          "year": "",
+          "paper": "",
           "subtopic": "Bromine from seawater",
           "partial": true,
           "parts": [
@@ -544,8 +543,8 @@
             "E = hc/λ × N_A."
           ],
           "solution": "(i) Cl atoms are released, not F [B1]\nC–Cl bond is weaker (lower bond enthalpy) [B1]\nHomolytic fission depends on bond strength, not polarity [B1]\n(ii) E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 3.96 × 10⁻⁷ [M1]\n= 5.02 × 10⁻¹⁹ J [M1]\n× 6.02 × 10²³ = 3.02 × 10⁵ J mol⁻¹ [M1]\n= 302 kJ mol⁻¹ [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ozone depletion",
           "partial": true,
           "parts": [
@@ -565,8 +564,8 @@
             "O + O₃ → 2O₂."
           ],
           "solution": "(i) Same phase as reactants [B1]\n(ii) NO₂ + O → NO + O₂ [B1]\nOverall O₃ + O → 2O₂ [B1]\n(iii) Provides alternative route with lower activation enthalpy [B1]\n(iv) Cl• + O₃ → ClO• + O₂ [B1]\nClO• + O → Cl• + O₂ [B1]\n(v) Irritant to lungs / contributes to smog [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Catalytic ozone destruction"
         },
         {
@@ -578,8 +577,8 @@
             "Key ideas to use: O₂ → 2O; E = hf."
           ],
           "solution": "(i) O₂ → 2O (UV) [B1]\nO + O₂ → O₃ [B1]\nO₃ → O₂ + O (UV) [B1]\n(ii) Absorbs high-energy UV [B1]\nWhich damages DNA / causes skin cancer [B1]\n(iii) E = 6.63 × 10⁻³⁴ × 1.20 × 10¹⁵ [M1]\n= 7.96 × 10⁻¹⁹ J [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(a)–(c)",
+          "year": "",
+          "paper": "",
           "subtopic": "Ozone and UV",
           "partial": true,
           "parts": [
@@ -600,8 +599,8 @@
             "Key ideas to use: further substitution; termination; CH₂Cl₂, C₂H₆."
           ],
           "solution": "(i) D: CH₂Cl₂; E: C₂H₆ [B1]\n(ii) Propagation: CH₃Cl + Cl• → CH₂Cl• + HCl [B1]\nCH₂Cl• + Cl₂ → CH₂Cl₂ + Cl• [B1]\nTermination: 2CH₃• → C₂H₆ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Radical substitution"
         },
         {
@@ -613,8 +612,8 @@
             "Key ideas to use: unpaired electron; regenerated."
           ],
           "solution": "(i) Species with an unpaired electron [B1]\n(ii) Cl₂ → 2Cl• (UV) [B1]\n(iii) Each propagation step produces another radical [B1]\nWhich continues the reaction [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Radicals"
         },
         {
@@ -626,8 +625,8 @@
             "C–H broken in troposphere."
           ],
           "solution": "(i) 2,2-dichloro-1,1,1-trifluoroethane [B1]\n(ii) C–H bond allows breakdown in the troposphere [B1]\nSo less reaches the stratosphere [B1]\n(iii) No C–Cl bonds; C–F too strong to break [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q32(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Haloalkanes"
         },
         {
@@ -662,8 +661,8 @@
             "Only COOH with carbonate."
           ],
           "solution": "(i) Instantaneous dipole–induced dipole bonds [B1]\n(ii) HOC₆H₄COOH(s) + 2NaOH(aq) → NaOC₆H₄COONa(aq) + 2H₂O(l) [B1 B1]\n(iii) Effervescence; solid dissolves [B1]\nHOC₆H₄COONa [B1]\n(iv) Dissolve in minimum hot ethanol [B1]\nFilter hot to remove insoluble impurities [B1]\nCool to crystallise [B1]\nFilter under reduced pressure [B1]\nWash with a little cold ethanol and dry [B1]\n(v) Acyl chloride [B1]\nHOC₆H₄CONHCH₃ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Parabens"
         },
         {
@@ -675,8 +674,8 @@
             "Key ideas to use: ester, carboxylic acid; feCl₃."
           ],
           "solution": "(i) Ester [B1]\nCarboxylic acid [B1]\n(ii) HOC₆H₄COOH + (CH₃CO)₂O → CH₃COOC₆H₄COOH + CH₃COOH [B1 B1]\n(iii) Less vigorous reaction [B1]\nNo toxic HCl / cheaper [B1]\n(iv) Add neutral FeCl₃(aq) [B1]\nNo purple colour [B1]\n(v) Theoretical = 2.61 g [M1]\n2.10 / 2.61 [M1]\n= 80.5 % [A1]\n(vi) Forms a soluble ionic salt [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Aspirin"
         },
         {
@@ -688,8 +687,8 @@
             "Key ideas to use: feCl₃ purple; weak acid."
           ],
           "solution": "(i) FeCl₃(aq): purple with phenol [B1]\nNo colour with ethanol [B1]\nNa₂CO₃: fizzing with benzoic acid [B1]\nNo fizz with phenol [B1]\n(ii) Sodium phenoxide [B1]\nPhenyl ethanoate [B1]\n(iii) Phenol is a weaker acid than carbonic acid [B1]\nCan't release CO₂ [B1]\n(iv) Primary [B1]\nTertiary [B1]\n(v) CH₂OH → COOH (or CHO) [B1]\nTertiary: no reaction [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Phenol and alcohols"
         },
         {
@@ -701,8 +700,8 @@
             "AlCl₃ reacts with water."
           ],
           "solution": "(i) Pharmacophore [B1]\n(ii) AlCl₃ reacts with water [B1]\nElectrophilic substitution [B1]\n(iii) Acidified K₂Cr₂O₇, reflux [B1]\n(iv) Warm with Tollens' reagent [B1]\nSilver mirror [B1]\n(v) CN⁻ attacks δ+ C [B1]\nO⁻ intermediate [B1]\nProtonated to C₆H₅CH(OH)CN [B1]\n(vi) HNO₃ + 2H₂SO₄ → NO₂⁺ + H₃O⁺ + 2HSO₄⁻ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Benzocaine synthesis"
         },
         {
@@ -714,8 +713,8 @@
             "Key ideas to use: below 55 °C; esterification."
           ],
           "solution": "(i) Conc. HNO₃ and conc. H₂SO₄ [B1]\nBelow 55 °C [B1]\n(ii) Reaction is slow [B1]\nReflux allows prolonged heating without loss [B1]\n(iii) N-phenylethanamide [B1]\n+ HCl [B1]\n(iv) Ethanol [B1]\nConc. H₂SO₄, heat [B1]\n(v) Catalyst [B1]\nAlso removes water, shifting equilibrium [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Aromatic reactions"
         },
         {
@@ -727,8 +726,8 @@
             "Key ideas to use: intermolecular bonds; shape."
           ],
           "solution": "(i) Shape complementary to the receptor [B1]\nHydrogen bonds / ionic interactions [B1]\nInstantaneous dipole–induced dipole bonds [B1]\n(ii) Receptor is chiral [B1]\nOnly one enantiomer fits [B1]\n(iii) Change solubility / absorption [B1]\nReduce side effects [B1]\n(iv) Pyramidal [B1]\n(v) Lead compound identified [B1]\nClinical trials [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Drug design"
         },
         {
@@ -740,8 +739,8 @@
             "Key ideas to use: ether; isopropyl."
           ],
           "solution": "(i) Ether [B1]\n(ii) Ethanoic anhydride [B1]\n(iii) A: 14 / 137 = 0.102 mol [B1]\nB: 14 / 102 = 0.137 mol — excess [B1]\n(iv) Theoretical = 0.102 × 179 = 18.3 g [B1]\n20 g > 100 % — product still wet / impure [B1]\nDry to constant mass and check melting point [B1]\n(v) Ethanoic acid [B1]\n4-ethoxyphenylammonium ion [B1]\n(vi) C₂H₅O–C₆H₄–NHCOCH₂CH₃ [B1 B1]\n(vii) Two doublets: 1,4-disubstituted ring [B1]\nδ 11 broad: COOH [B1]\nSeptet 1H + doublet 6H: CH(CH₃)₂ [B1]\nFormula check: C₆H₄ + COOH + C₃H₇ = C₁₀H₁₂O₂ [B1]\n4-(propan-2-yl)benzoic acid [B1]\n¹³C: 4 aromatic peaks consistent with para substitution [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 2 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Phenacetin",
           "partial": true,
           "parts": [
@@ -841,7 +840,6 @@
           "year": "",
           "paper": "",
           "subtopic": "The chemical industry",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · initial rate orders",
           "partial": true,
           "parts": [
             {
@@ -863,8 +861,8 @@
             "Rearrange."
           ],
           "solution": "(i) Both wrong: concentrations stay constant, not equal [B1]\nForward and reverse continue at equal rates [B1]\n(ii) Kc = [CH₃OH] / ([CO][H₂]²) [B1]\n(iii) [CO] = 0.0481; [CH₃OH] = 0.0290 [M1]\n[H₂]² = 0.0290 / (4750 × 0.0481) = 1.27 × 10⁻⁴ [M1]\n[H₂] = 0.0113 [M1]\nn(H₂) = 0.0113 × 9.40 = 0.106 mol [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Kc",
           "partial": true,
           "parts": [
@@ -884,8 +882,8 @@
             "Kc changes only with T."
           ],
           "solution": "(i) dm⁶ mol⁻² [B1]\n(ii) Kc decreases [B1]\nYield falls [B1]\n(iii) Kc unchanged [B1]\nConcentrations adjust; yield rises [B1]\n(iv) 0.80² / (0.50 × 1.50³) [M1]\n= 0.379 dm⁶ mol⁻² [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Kc units and changes",
           "partial": true,
           "parts": [
@@ -908,8 +906,8 @@
             "Key ideas to use: shift equilibrium; waste."
           ],
           "solution": "(i) Excess reactant shifts equilibrium right [B1]\nIncreases conversion of the more expensive ethene [B1]\n(ii) Improves overall conversion / reduces waste [B1]\n(iii) Transport links / raw materials [B1]\nWorkforce / water supply / energy [B1]\n(iv) Mass of desired product ÷ total mass of reactants × 100 [B1]\nHigh atom economy means less waste, more sustainable [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(a)–(b)",
+          "year": "",
+          "paper": "",
           "subtopic": "Equilibrium and industry"
         },
         {
@@ -921,8 +919,8 @@
             "T = ΔH / ΔS."
           ],
           "solution": "(i) Exothermic, so low T increases yield [B1]\nBut rate too slow; 525 K is a compromise [B1]\nFewer gas moles on the right, so high pressure increases yield [B1]\nAnd rate; but cost and safety limit to 40 atm [B1]\nCatalyst increases rate at lower T [B1]\nSaving energy costs [B1]\n(ii) Positive: 2 mol gas → 4 mol gas [B1]\n(iii) ΔS = 197.6 + 3(130.7) − 186.2 − 188.7 = +214.8 J K⁻¹ mol⁻¹ [M1]\nΔStotal = 0 when ΔS = ΔH / T [M1]\nT = 206 000 / 214.8 [M1]\n= 959 K [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(c)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Industrial conditions and entropy",
           "partial": true,
           "parts": [
@@ -942,8 +940,8 @@
             "ΔStotal = ΔsysS + ΔsurrS."
           ],
           "solution": "(i) Number of ways of arranging particles and energy [B1]\n(ii) Exothermic reactions release energy to the surroundings [B1]\nEffect is smaller at higher T [B1]\n(iii) 298 K: ΔSsurr = +309 [M1]\nΔStotal = 309 − 198 [M1]\n= +111 J K⁻¹ mol⁻¹ [A1]\n800 K: ΔSsurr = +115 [M1]\nΔStotal = 115 − 198 [M1]\n= −83 J K⁻¹ mol⁻¹ [A1]\n(iv) Feasible at 298 K [B1]\nNot feasible at 800 K [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(c)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Entropy",
           "partial": true,
           "parts": [
@@ -963,8 +961,8 @@
             "Key ideas to use: more above Ea; adsorb, react, desorb."
           ],
           "solution": "(i) Higher T shifts curve right [B1]\nSame area; lower peak [B1]\nMore particles with E ≥ Ea [B1]\nMore successful collisions per second [B1]\n(ii) Reactants adsorb onto active sites [B1]\nBonds weaken, reaction occurs [B1]\nProducts desorb [B1]\n(iii) Impurities adsorb strongly [B1]\nBlocking active sites [B1]\n(iv) Lower temperature, less energy [B1]\nLess CO₂ from fossil fuels [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q34(c)–(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Rates and catalysts"
         },
         {
@@ -976,8 +974,8 @@
             "Ea = −gradient × R."
           ],
           "solution": "(i) Half-life 4000 s [B1]\nSecond half-life also 4000 s [B1]\nConstant half-life shows first order [B1]\n(ii) H⁺ and I⁻ in large excess [B1]\nTheir concentrations barely change [B1]\n(iii) Thiosulfate removes I₂ as it forms [B1]\nBlue appears only when all thiosulfate is used up [B1]\n(iv) I⁻: doubling doubles rate — first order [B1]\nH⁺: doubling no effect — zero order [B1]\nRate = k[H₂O₂][I⁻] [B1]\nk = 5.25 × 10⁻⁶ / (0.030 × 0.010) = 0.0175 [M1]\ndm³ mol⁻¹ s⁻¹ [A1]\nRDS: H₂O₂ + I⁻ → H₂O + IO⁻ [B1]\n(v) Ea = 6.5 × 10³ × 8.314 [M1]\n= 54 kJ mol⁻¹ [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3",
+          "year": "",
+          "paper": "",
           "subtopic": "Iodide–peroxide kinetics",
           "partial": true,
           "parts": [
@@ -1006,8 +1004,8 @@
             "Key ideas to use: t½ = 0.693/k; slowest step."
           ],
           "solution": "(i) Power to which a concentration is raised in the rate equation [B1]\n(ii) Zero: horizontal [B1]\nFirst: straight line through origin [B1]\nSecond: upward curve [B1]\n(iii) Read the time for concentration to halve [B1]\nCheck from different starting points [B1]\n(iv) 0.693 / 1.16 × 10⁻³ [M1]\n= 597 s [A1]\n(v) The slowest step limits overall rate [B1]\nSpecies in or before the RDS appear in the rate equation [B1]\n(vi) k rate constant; A pre-exponential factor [B1]\nEa activation enthalpy [B1]\nR gas constant; T temperature in K [B1]\n(vii) dm³ mol⁻¹ s⁻¹ [B1 B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3",
+          "year": "",
+          "paper": "",
           "subtopic": "Rate equations",
           "partial": true,
           "parts": [
@@ -1030,8 +1028,8 @@
             "Key ideas to use: ln(k₂/k₁); exponential."
           ],
           "solution": "(i) ln(4) = 1.386 [M1]\n1/300 − 1/320 = 2.08 × 10⁻⁴ [M1]\nEa = 1.386 × 8.314 / 2.08 × 10⁻⁴ [M1]\n= 55 400 J mol⁻¹ [M1]\n= 55.4 kJ mol⁻¹ [A1]\n(ii) Plot ln k against 1/T [B1]\nStraight line [B1]\nGradient = −Ea/R [B1]\n(iii) k depends exponentially on T [B1]\nProportion of molecules above Ea rises sharply [B1]\nLarge increase in successful collisions [B1]\n(iv) ln(k/1.0 × 10⁻²) = (55 400 / 8.314)(1/320 − 1/340) [M1]\n= 6663 × 1.84 × 10⁻⁴ = 1.22 [M1]\nk = 1.0 × 10⁻² × e¹·²² [M1]\n= 3.4 × 10⁻² [A1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q3",
+          "year": "",
+          "paper": "",
           "subtopic": "Arrhenius calculations",
           "partial": true,
           "parts": [
@@ -1057,8 +1055,8 @@
             "Q = It."
           ],
           "solution": "(i) Fewer gas moles on the left, so low P increases yield [B1]\nBut low pressure gives slow rate [B1]\nAnd large plant volumes needed [B1]\nCompromise moderate pressure [B1]\n(ii) [CO₂] = 0.0176; [CH₄] = 0.982; [H₂O] = 0.965 [M1]\nKc = 0.0176 × 0.0705⁴ / (0.982 × 0.965²) [M1]\n= 4.76 × 10⁻⁷ [A1]\nmol² dm⁻⁶ [B1]\n(iii) Same — only T changes Kc [B1]\n(iv) 214 + 4(130) − 186 − 2(189) = +170 [B1]\n(v) ΔSsurr = −165 000 / 1023 = −161 [M1]\nΔStotal = 170 − 161 = +9 J K⁻¹ mol⁻¹ [M1]\nPositive, so feasible [A1]\n(vi) Earth emits IR [B1]\nBonds in greenhouse gases absorb IR and vibrate more [B1]\nEnergy re-emitted in all directions / transferred to other molecules [B1]\n(vii) 2H₂O − 4e⁻ → O₂ + 4H⁺ [B1 B1]\n(viii) 20 mol electrons for 10 mol H₂ [M1]\nQ = 1.93 × 10⁶ C; t = 19 300 s [M1]\n= 5.36 hours [A1]\n(ix) Depends on how the electricity is generated [B1]\nGreen if renewable sources are used [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 2 Q3",
+          "year": "",
+          "paper": "",
           "subtopic": "Hydrogen production",
           "partial": true,
           "parts": [
@@ -1203,8 +1201,7 @@
           "solution": "An ester link, $\\mathrm{-C(=O)-O-}$, joins residues. [B1]\nWater is released when an ester link forms. [B1]\nEach monomer must be able to react at both ends so links can continue in both directions along a chain. [B1]",
           "year": "",
           "paper": "",
-          "subtopic": "Polymers and life",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · condensation link"
+          "subtopic": "Polymers and life"
         },
         {
           "id": "chem-ocrb-2022-p2-02-a",
@@ -1215,8 +1212,8 @@
             "Key ideas to use: but-1-ene; adsorption."
           ],
           "solution": "(i) But-1-ene [B1]\n(ii) 11 σ, 1 π [B1]\n(iii) CH₃ groups on opposite sides [B1]\n(iv) No — one carbon has two identical CH₃ groups [B1]\n(v) –CH₂–C(CH₃)₂– [B1]\n(vi) Instantaneous dipole–induced dipole bonds [B1]\n(vii) Arrow from C=C to H of H–Br; H–Br breaks [B1]\nCarbocation intermediate [B1]\nBr⁻ attacks, giving 2-bromobutane [B1]\n(viii) Nickel, 150 °C [B1]\n(ix) C₁₂H₂₆ [B1]\n(x) Adsorption [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Butenes and polybutene"
         },
         {
@@ -1228,8 +1225,8 @@
             "Key ideas to use: –CH₂–CHX–; molecules between chains."
           ],
           "solution": "(i) –CH₂–CH₂– [B1]\n–CH₂–CH(CH₃)– [B1]\n–CH₂–CHCl– [B1]\n(ii) Saturated, strong C–C and C–H [B1]\nNon-polar [B1]\n(iii) Plasticiser molecules get between chains [B1]\nWeaken intermolecular bonds, making PVC flexible [B1]\n(iv) High pressure, high temperature [B1]\nOr Ziegler–Natta catalyst [B1]\n(v) Chains pack closely / more crystalline [B1]\nStronger intermolecular bonds [B1]\n(vi) Addition [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Addition polymers"
         },
         {
@@ -1241,8 +1238,8 @@
             "Key ideas to use: tertiary structure; saturation."
           ],
           "solution": "(i) Tetrahedral C with H, NH₂, COOH, CH₂OH [B1]\nTwo mirror images in 3D [B1]\nChiral centre labelled [B1]\n(ii) ⁺H₃NCH₂COO⁻ [B1]\n(iii) Ser–Gly and Gly–Ser drawn with –CONH– [B1 B1]\nCondensation — water eliminated [B1]\n(iv) Primary: sequence of amino acids [B1]\nα-helix: coil [B1]\nHeld by hydrogen bonds between C=O and N–H [B1]\n(v) Heat breaks bonds holding tertiary structure [B1]\nActive site changes shape — denatured [B1]\n(vi) Peak at pH 8 [B1]\nActivity falls either side [B1]\npH changes ionisation of R groups, altering active site [B1]\n(vii) Only true at low concentration [B1]\nAt high concentration, active sites saturated — rate levels off [B1]\n(viii) Substrate binds by intermolecular bonds [B1]\nLowering activation enthalpy [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4",
+          "year": "",
+          "paper": "",
           "subtopic": "Amino acids and enzymes"
         },
         {
@@ -1254,8 +1251,8 @@
             "Complementary bases."
           ],
           "solution": "(i) Primary: sequence of amino acids [B1]\nPeptide bonds [B1]\nSecondary: α-helix / β-sheet [B1]\nHydrogen bonds between backbone C=O and N–H [B1]\nTertiary: 3D folding [B1]\nR-group interactions: H bonds, ionic, S–S [B1]\n(ii) Double helix [B1]\nSugar–phosphate backbone [B1]\nDeoxyribose sugar [B1]\nBases on the inside [B1]\nStrands held by H bonds [B1]\n(iii) A pairs with T (2 H bonds) [B1]\nC pairs with G (3 H bonds) [B1]\nShapes complementary [B1]\n(iv) Triplet of bases codes for an amino acid [B1]\nmRNA copies the code [B1]\ntRNA brings amino acids in sequence [B1]\n(v) Peptide (amide) bonds [B1]\nBroken by acid / enzymes [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4",
+          "year": "",
+          "paper": "",
           "subtopic": "Proteins and DNA"
         },
         {
@@ -1267,8 +1264,8 @@
             "Key ideas to use: amide links; HCl."
           ],
           "solution": "(i) –NH(CH₂)₆NH–CO(CH₂)₄CO– [B1 B1]\nHexane-1,6-diamine [B1]\nHexanedioic acid [B1]\n(ii) –OCH₂CH₂O–CO–C₆H₄–CO– [B1 B1]\n(iii) Rigid, straight chains [B1]\nPack closely [B1]\nMany hydrogen bonds between chains [B1]\n(iv) Ester bonds [B1]\nHydrolysed by water / microorganisms [B1]\n(v) Acid: hexanedioic acid [B1]\n+ H₃N⁺(CH₂)₆NH₃⁺ [B1]\nAlkali: hexanedioate ions [B1]\n+ hexane-1,6-diamine [B1]\n(vi) Faster reaction [B1]\nAt room temperature [B1]\n(vii) HCl [B1 B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q4",
+          "year": "",
+          "paper": "",
           "subtopic": "Condensation polymers"
         },
         {
@@ -1280,8 +1277,8 @@
             "Saturation of active sites."
           ],
           "solution": "(i) Each triplet codes for one amino acid: GGU glycine, GCC alanine [B1]\nOrder of codons gives the order of amino acids [B1]\n(ii) Carbon with four different groups [B1]\n3D drawings as mirror images [B1 B1]\n(iii) H₂NCH(CH₃)CONHCH(CH₂OH)COOH with –CONH– circled [B1 B1]\n(iv) Zwitterion [B1]\nH₃N⁺CH(CH₃)COO⁻ + H₃O⁺ → H₃N⁺CH(CH₃)COOH + H₂O [B1]\nH₃N⁺CH(CH₃)COO⁻ + OH⁻ → H₂NCH(CH₃)COO⁻ + H₂O [B1]\n(v) Between C=O of one chain [B1]\nAnd N–H of the adjacent chain [B1]\nδ+ H attracted to lone pair on δ− O [B1]\n(vi) E enzyme, S substrate, ES enzyme–substrate complex [B1]\nEP enzyme–product complex, P product [B1]\nSubstrate binds to active site [B1]\nAt low [S], rate ∝ [S] — more ES formed [B1]\nAt high [S], all active sites occupied [B1]\nRate levels off (zero order in S) [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q35",
+          "year": "",
+          "paper": "",
           "subtopic": "Proteins and enzymes"
         },
         {
@@ -1339,7 +1336,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Oceans",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · weak acid approximation",
           "answer": "2.87",
           "relTol": 0.003
         },
@@ -1354,7 +1350,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Oceans",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · solubility stoichiometry",
           "answer": "2.00 × 10⁻⁴",
           "relTol": 0.015
         },
@@ -1367,8 +1362,8 @@
             "Key ideas to use: [F⁻]/[HF] = Ka/[H⁺]; remineralisation."
           ],
           "solution": "(i) Ka = [H⁺][F⁻] / [HF]; mol dm⁻³ [B1 B1]\n(ii) Ka = 10⁻³·¹⁴ [M1]\nRatio = 10⁻³·¹⁴ / 10⁻⁵·⁰ [M1]\n= 72 [A1]\n(iii) PO₄³⁻ [B1]\nFormed by losing H⁺ [B1]\n(iv) SnF₂ + 2OH⁻ → Sn(OH)₂ + 2F⁻ [B1]\n(v) Tetrahedral [B1]\n(vi) If IP > Ksp, precipitate forms [B1]\nIf IP < Ksp, solid dissolves [B1]\n(vii) 19.0 / 504.5 × 10⁶ [M1]\n= 37 700 ppm [A1]\n(viii) F⁻ replaces OH⁻ in hydroxyapatite [B1]\nForming fluoroapatite [B1]\nFluoroapatite less soluble in acid [B1]\nPromotes remineralisation [B1]\nInhibits bacterial acid production [B1]\nWorks through equilibrium in saliva, not a hard layer [B1]\n(ix) 7.24 × 10⁻⁴ mol dm⁻³ [B1]\n(x) Partially dissociates [B1]\nStrong H–F bond [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Fluoride chemistry",
           "partial": true,
           "parts": [
@@ -1396,8 +1391,8 @@
             "Key ideas to use: [Ca²⁺][F⁻]²; 4s³."
           ],
           "solution": "(i) Ksp = [Ca²⁺][F⁻]² [B1]\nmol³ dm⁻⁹ [B1]\n(ii) 4s³ = 3.9 × 10⁻¹¹ [M1]\ns³ = 9.75 × 10⁻¹² [M1]\ns = 2.1 × 10⁻⁴ mol dm⁻³ [A1]\n(iii) Extra F⁻ shifts equilibrium left [B1]\nLess CaF₂ dissolves [B1]\n(iv) s × 0.010² = 3.9 × 10⁻¹¹ [M1]\ns = 3.9 × 10⁻⁷ [M1]\nmol dm⁻³ [A1]\n(v) H⁺ reacts with CO₃²⁻ to form HCO₃⁻ [B1]\nLowers [CO₃²⁻] [B1]\nCaCO₃ ⇌ Ca²⁺ + CO₃²⁻ shifts right [B1]\n(vi) CO₂(g) ⇌ CO₂(aq) [B1]\nCO₂ + H₂O ⇌ H₂CO₃ [B1]\nH₂CO₃ ⇌ H⁺ + HCO₃⁻ [B1]\n(vii) Less CO₃²⁻ available [B1]\nShells dissolve / can't form [B1]\n(viii) Gases less soluble at higher T [B1]\nDissolving is exothermic [B1]\n(ix) Product of ion concentrations in a saturated solution [B1]\nRaised to the powers in the equation [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Solubility and Ksp",
           "partial": true,
           "parts": [
@@ -1422,8 +1417,8 @@
             "Key ideas to use: √(Ka c); ka × ratio."
           ],
           "solution": "(i) [H⁺] = √(7.24 × 10⁻⁵) [M1]\n= 8.51 × 10⁻³ [M1]\npH = 2.07 [A1]\n(ii) [H⁺] = 7.24 × 10⁻⁴ × 0.100 / 0.150 [M1]\n= 4.83 × 10⁻⁴ [M1]\npH = 3.32 [A1]\n(iii) F⁻ reacts with added H⁺ [B1]\n[HF]/[F⁻] changes little [B1]\n(iv) HCO₃⁻ ⇌ H⁺ + CO₃²⁻ [B1]\nAdded H⁺ reacts with CO₃²⁻ [B1]\nLarge reservoir keeps pH ~8.1 [B1]\n(v) [H⁺] = 2.0 × 10⁻¹³ [M1]\npH = 12.70 [A1]\n(vi) Kw = [H⁺][OH⁻] [B1]\n1.0 × 10⁻¹⁴ mol² dm⁻⁶ [B1]\n(vii) Kw larger at higher T [B1]\n[H⁺] still equals [OH⁻] [B1]\n(viii) Acid: proton donor [B1]\nBase: proton acceptor [B1]\n(ix) HF / F⁻ [B1]\nH₃O⁺ / H₂O [B1]\nHF acid, H₂O base [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Acids, bases and buffers",
           "partial": true,
           "parts": [
@@ -1455,8 +1450,8 @@
             "Key ideas to use: theoretical 6.45 g; ka constant."
           ],
           "solution": "(i) Theoretical = 0.0250 × 258 = 6.45 g [M1]\nYield = 80.3 % [A1]\n(ii) [H⁺] = 3.47 × 10⁻¹⁴; [OH⁻] = 1.0 × 10⁻¹⁴ / 3.47 × 10⁻¹⁴ [M1]\n= 0.288 mol dm⁻³ [A1]\n(iii) H₂CO₃ acid; HCO₃⁻ conjugate base [B1]\n(iv) Added H⁺ combines with HCO₃⁻ [B1]\nEquilibrium shifts left [B1]\nAdded OH⁻ removes H⁺; H₂CO₃ dissociates [B1]\nLarge reservoirs keep the ratio nearly constant [B1]\n(v) Ka = 10⁻⁷·⁴⁰ × 11.3 = 4.50 × 10⁻⁷ [M1]\n[H⁺] at 7.20 = 6.31 × 10⁻⁸ [M1]\nRatio = 4.50 × 10⁻⁷ / 6.31 × 10⁻⁸ [M1]\n= 7.1 [A1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Buffers and pH",
           "partial": true,
           "parts": [
@@ -1485,8 +1480,8 @@
             "Key ideas to use: √(Ka c); kw changes."
           ],
           "solution": "(i) [H⁺] = √(7.4 × 10⁻⁴ × 0.0500) [M1]\n= 6.08 × 10⁻³ [M1]\npH = 2.22 [A1]\n(ii) 3.13 [B1]\n(iii) 3.13 [B1]\n(iv) Weak acid partially dissociates [B1]\nLower [H⁺] [B1]\n(v) [OH⁻] = 0.0400 [M1]\n[H⁺] = 2.5 × 10⁻¹³ [M1]\npH = 12.60 [A1]\n(vi) Kw = [H⁺][OH⁻] [B1]\n(vii) Kw varies with temperature [B1]\nNeutral means [H⁺] = [OH⁻], not pH 7 [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Weak acids",
           "partial": true,
           "parts": [
@@ -1517,8 +1512,8 @@
             "Key ideas to use: Le Chatelier; CO₃²⁻ reduced."
           ],
           "solution": "(i) CO₂(g) ⇌ CO₂(aq) [B1]\nCO₂(aq) + H₂O ⇌ H⁺ + HCO₃⁻ [B1]\nHCO₃⁻ ⇌ H⁺ + CO₃²⁻ [B1]\n(ii) More CO₂ dissolves; equilibria shift right [B1]\n[H⁺] rises [B1]\n(iii) H⁺ reacts with CO₃²⁻ [B1]\nLess CO₃²⁻ for CaCO₃ shells [B1]\nCaCO₃ dissolves [B1]\n(iv) Dissolving is exothermic [B1]\nLower T shifts equilibrium right [B1]\n(v) CO₂ dissolves in surface water [B1]\nUsed by phytoplankton in photosynthesis [B1]\nCarbonate sediments store carbon long term [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q33",
+          "year": "",
+          "paper": "",
           "subtopic": "Carbon dioxide in oceans"
         },
         {
@@ -1652,7 +1647,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Developing metals",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · electrochemical cell",
           "answer": "+1.10",
           "exact": true
         },
@@ -1665,8 +1659,8 @@
             "Key ideas to use: iron(III) oxide; similar 3d/4s energies."
           ],
           "solution": "(i) Iron(III) oxide [B1]\n(ii) CaO(s) + H₂O(l) → Ca²⁺(aq) + 2OH⁻(aq) [B1 B1]\n(iii) CaO + CO₂ → CaCO₃ [B1]\n(iv) Ca s-block; Fe d-block [B1]\n(v) Fe³⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ [B1]\n4s and 3d electrons have similar energies, so 2 or 3 can be lost [B1]\n(vi) Iron(III) hydroxide, orange-brown [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(a)–(e)",
+          "year": "",
+          "paper": "",
           "subtopic": "Cement and calcium"
         },
         {
@@ -1678,8 +1672,8 @@
             "Key ideas to use: blue, green, orange-brown; d-orbital splitting."
           ],
           "solution": "(i) Cu²⁺ blue; Fe²⁺ green; Fe³⁺ orange-brown precipitates [B1 B1 B1]\n(ii) Cu²⁺ + 2OH⁻ → Cu(OH)₂ [B1]\nFe²⁺ + 2OH⁻ → Fe(OH)₂ [B1]\nFe³⁺ + 3OH⁻ → Fe(OH)₃ [B1]\n(iii) Ligands split the d orbitals [B1]\nElectrons absorb visible light to move to higher d orbitals [B1]\nRemaining light is seen [B1]\n(iv) Oxidised by O₂ to Fe(OH)₃ [B1]\n(v) Deep blue [B1]\n(vi) Forms an ion with an incomplete d sub-shell [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Transition metal ions"
         },
         {
@@ -1691,8 +1685,8 @@
             "Sacrificial protection."
           ],
           "solution": "(i) Zn(s) → Zn²⁺(aq) + 2e⁻ [B1]\nCu²⁺(aq) + 2e⁻ → Cu(s) [B1]\n(ii) Completes the circuit [B1]\nAllows ions to move without mixing solutions [B1]\n(iii) 1.10 V [B1]\n(iv) No — Ag⁺/Ag (+0.80) is more positive than Fe²⁺/Fe (−0.44) [B1]\n(v) Yes [B1]\nMnO₄⁻ (+1.51) is more positive than Cl₂/Cl⁻ (+1.36), so Cl⁻ oxidised [B1]\n(vi) Standard [ion] = 1 mol dm⁻³ [B1]\nlog 1 = 0, so E = E° [B1]\n(vii) E = −0.76 + 0.0295 × log 0.20 [M1]\n= −0.78 V [A1]\n(viii) Zn is more negative than Fe, so Zn is oxidised [B1]\nIron is not oxidised (no blue Fe²⁺) [B1]\nCu is more positive, so Fe is oxidised faster (blue near nail) [B1]\nO₂ + 2H₂O + 4e⁻ → 4OH⁻ gives pink at the cathode [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q3",
+          "year": "",
+          "paper": "",
           "subtopic": "Cells and the Nernst equation",
           "partial": true,
           "parts": [
@@ -1718,8 +1712,8 @@
             "Complementary colour."
           ],
           "solution": "(i) Use a burette / pipette to measure 75.0 cm³ of stock [B1]\nTransfer to a 100 cm³ volumetric flask [B1]\nMake up to the mark with distilled water and invert [B1]\n(ii) Make several standard solutions of known concentration [B1]\nMeasure absorbance of each [B1]\nPlot absorbance against concentration with best-fit line [B1]\n(iii) n(Cu²⁺) = 0.165 × 0.100 = 0.0165 [M1]\nMass = 1.05 g [M1]\n% = 69.9 % [A1]\n(iv) Cu²⁺ solution is blue, so absorbs orange light most [B1]\nGives the greatest sensitivity [B1]\n(v) Molecule or ion with a lone pair forming a dative bond to a metal ion [B1]\n(vi) Octahedral [B1]\nSix water ligands [B1]\n90° bond angles [B1]\n(vii) Ligands split the d orbitals into different energy levels [B1]\nElectrons absorb visible light to move to higher levels [B1]\nComplementary colour is seen [B1]\nDifferent ligands give different splitting, so different colours [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q4",
+          "year": "",
+          "paper": "",
           "subtopic": "Colorimetry and complexes",
           "partial": true,
           "parts": [
@@ -1740,8 +1734,8 @@
             "Key ideas to use: pt electrode; mnO₄⁻ oxidises Cl⁻."
           ],
           "solution": "(i) Zn in 1.0 mol dm⁻³ Zn²⁺ [B1]\nPt in 1.0 mol dm⁻³ Fe²⁺ and Fe³⁺ [B1]\nSalt bridge and high-resistance voltmeter [B1]\n(ii) 1.53 V [B1]\n(iii) Electrons in the wire [B1]\nIons in the solutions / salt bridge [B1]\n(iv) Zn is more negative than Fe, so Zn oxidised instead (sacrificial) [B1]\nSn is less negative than Fe [B1]\nSo exposed Fe oxidises faster [B1]\n(v) n(MnO₄⁻) = 4.16 × 10⁻⁴ [M1]\nn(Fe²⁺) = 2.08 × 10⁻³ [M1]\n× 10 = 0.0208 mol [M1]\nMass = 1.16 g [M1]\n% = 19.7 % [A1]\nMethod: pipette, burette, end point first permanent pink [B1]\n(vi) MnO₄⁻ (1.51) can oxidise Cl⁻ (1.36) [B1]\nSo titre would be too high [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q34",
+          "year": "",
+          "paper": "",
           "subtopic": "Electrode potentials",
           "parts": [
             {
@@ -1765,8 +1759,8 @@
             "Key ideas to use: fe → Fe²⁺; kinetics."
           ],
           "solution": "(i) Fe → Fe²⁺ + 2e⁻ [B1]\nO₂ + 2H₂O + 4e⁻ → 4OH⁻ [B1]\n(ii) 2Fe + O₂ + 2H₂O → 2Fe(OH)₂ [B1]\nFurther oxidised to Fe₂O₃·xH₂O [B1]\nWater is the electrolyte and a reactant [B1]\n(iii) Barrier (paint / oil) keeps out water and O₂ [B1]\nWorks only while intact [B1]\nSacrificial zinc [B1]\nOxidised in preference to iron [B1]\n(iv) +7 [B1]\n+4 [B1]\n+2 [B1]\n(v) 2MnO₄⁻ + 16H⁺ + 5Sn²⁺ → 2Mn²⁺ + 8H₂O + 5Sn⁴⁺ [B1 B1]\n(vi) Reaction may be very slow [B1]\nHigh activation enthalpy [B1]\nConditions not standard [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q34",
+          "year": "",
+          "paper": "",
           "subtopic": "Redox and corrosion",
           "parts": [
             {
@@ -1784,8 +1778,8 @@
             "Key ideas to use: lone pairs; d¹⁰."
           ],
           "solution": "(i) Ligand: molecule or ion that donates a lone pair to a metal ion [B1]\nCoordination number: number of dative bonds [B1]\n(ii) Octahedral [B1]\nTetrahedral [B1]\n(iii) [Cu(H₂O)₆]²⁺ + 4Cl⁻ ⇌ [CuCl₄]²⁻ + 6H₂O [B1 B1]\nBlue to yellow-green [B1]\n(iv) Different ligands split d orbitals differently [B1]\nDifferent frequency absorbed [B1]\n(v) Cu⁺ is 3d¹⁰ [B1]\nNo d–d transitions [B1]\n(vi) Blue precipitate first [B1]\nDissolves in excess [B1]\nDeep blue [Cu(NH₃)₄(H₂O)₂]²⁺ [B1]\n(vii) Donates two lone pairs [B1]\ne.g. ethanedioate / ethane-1,2-diamine [B1]\n(viii) Central metal ion with ligands bonded by dative bonds [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 1 Q34",
+          "year": "",
+          "paper": "",
           "subtopic": "Transition metal complexes",
           "parts": [
             {
@@ -1885,7 +1879,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Colour by design",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · absorbance dilution",
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 415 196\" width=\"415\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><path d=\"M57 22V152H381 M57 147.6L339 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"57\" y1=\"152\" x2=\"57\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"53\" y=\"175\" >0</text><line x1=\"151\" y1=\"152\" x2=\"151\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"147\" y=\"175\" >2</text><line x1=\"245\" y1=\"152\" x2=\"245\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"241\" y=\"175\" >4</text><line x1=\"339\" y1=\"152\" x2=\"339\" y2=\"158\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"335\" y=\"175\" >6</text><line x1=\"51\" y1=\"108\" x2=\"57\" y2=\"108\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"113\" text-anchor=\"end\">0.2</text><line x1=\"51\" y1=\"64\" x2=\"57\" y2=\"64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"69\" text-anchor=\"end\">0.4</text><line x1=\"51\" y1=\"20\" x2=\"57\" y2=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"47\" y=\"25\" text-anchor=\"end\">0.6</text><text x=\"58\" y=\"24\" >Absorbance</text><text x=\"209\" y=\"188\" >Concentration (μmol dm⁻³)</text></g></svg>",
             "alt": "Absorbance is plotted against concentration in micromoles per cubic decimetre. The straight calibration line has intercept 0.020 and slope 0.080 per concentration unit."
@@ -1905,7 +1898,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Colour by design",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · photon energy dye",
           "answer": "218",
           "unit": "kJ mol-1"
         },
@@ -1919,8 +1911,7 @@
           "solution": "In a conjugated system, π electrons are delocalised. [B1]\nExtending conjugation can narrow the energy gap for the electronic transition. [B1]\nLower-energy photons have longer wavelength since $E=hc/\\lambda$. [B1]",
           "year": "",
           "paper": "",
-          "subtopic": "Colour by design",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · conjugation shift"
+          "subtopic": "Colour by design"
         },
         {
           "id": "chem-ocrb-coverage-transmitted-colour",
@@ -1933,7 +1924,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Colour by design",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · transmitted colour",
           "parts": [
             {
               "label": "a",
@@ -1950,8 +1940,8 @@
             "Extended delocalisation."
           ],
           "solution": "(i) NaNO₂ and HCl (nitrous acid) [B1]\nBelow 10 °C [B1]\nDiazonium ion unstable at higher temperature [B1]\n(ii) C₆H₅N₂⁺ + C₆H₅OH → C₆H₅N=NC₆H₄OH + H⁺ [B1 B1]\n(iii) Extended delocalised system (chromophore) including –N=N– [B1]\nElectrons absorb visible light [B1]\nComplementary colour seen [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Section A",
+          "year": "",
+          "paper": "",
           "subtopic": "Azo dyes",
           "parts": [
             {
@@ -1969,8 +1959,8 @@
             "Key ideas to use: complementary; E = hc/λ."
           ],
           "solution": "(i) Orange / red [B1]\n(ii) E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 4.90 × 10⁻⁷ [M1]\n= 4.06 × 10⁻¹⁹ [M1]\nJ [A1]\n(iii) –OH, –NH₂ extend delocalisation and change colour [B1]\n–SO₃⁻Na⁺ makes the dye water-soluble [B1]\nGroups can also bond the dye to fibres [B1]\n(iv) Absorbance is proportional to concentration; use a calibration curve [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Section A",
+          "year": "",
+          "paper": "",
           "subtopic": "Colour and absorption",
           "parts": [
             {
@@ -1993,8 +1983,8 @@
             "Delocalisation energy."
           ],
           "solution": "(i) Ionic bonds between –SO₃⁻ and –NH₃⁺ of the protein [B1]\nHydrogen bonds [B1]\nInstantaneous dipole–induced dipole bonds [B1]\n(ii) Kekulé predicts hydrogenation enthalpy of −360 kJ mol⁻¹ [B1]\nActual is less exothermic (−208) [B1]\nDelocalised electrons make benzene more stable [B1]\n(iii) Part of a molecule responsible for its colour [B1]\nUsually an extended delocalised system [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Section A",
+          "year": "",
+          "paper": "",
           "subtopic": "Dyes and fibres"
         }
       ]
@@ -2014,7 +2004,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Practical skills",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · concordant burette",
           "parts": [
             {
               "label": "mean",
@@ -2037,8 +2026,8 @@
             "Larger titre."
           ],
           "solution": "(i) Pipette 25.0 cm³ Fe³⁺ into a conical flask; add excess KI [B1]\nTitrate with thiosulfate from a burette [B1]\nWhen pale yellow, add starch [B1]\nContinue until blue-black disappears [B1]\nRepeat for concordant titres [B1]\n(ii) n(S₂O₃²⁻) = 1.63 × 10⁻³ = n(Fe³⁺) [M1]\n÷ 0.0250 [M1]\n= 0.065 mol dm⁻³ [A1]\n(iii) Titre would be 10 times larger (32 cm³) [B1]\nLower percentage uncertainty [B1]\n(iv) Forms blue-black complex with I₂ [B1]\nGives a sharp end point [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Iodine–thiosulfate titration",
           "parts": [
             {
@@ -2057,8 +2046,8 @@
             "Key ideas to use: two readings; within 0.10."
           ],
           "solution": "(i) 0.10 / 3.20 × 100 [M1]\n= 3.1 % [A1]\n(ii) Much lower uncertainty [B1]\n(iii) Titres within 0.10 cm³ [B1]\n(iv) Weigh solid accurately [B1]\nDissolve in a beaker of distilled water [B1]\nTransfer with washings to a volumetric flask [B1]\nMake up to the mark and invert [B1]\n(v) Water would dilute the titrant [B1]\nMaking the titre too large [B1]\n(vi) Makes the colour change easier to see [B1]\n(vii) Overshooting the end point / air bubble in jet [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 2 Q1(f)",
+          "year": "",
+          "paper": "",
           "subtopic": "Uncertainty and titrations",
           "partial": true,
           "parts": [
@@ -2079,8 +2068,8 @@
             "Time for precipitate."
           ],
           "solution": "Equal volumes of each haloalkane in separate tubes with ethanol as a common solvent [B1]\nWarm AgNO₃(aq) and tubes to the same temperature in a water bath [B1]\nAdd AgNO₃ to each at the same time; start timing [B1]\nRecord time for a precipitate to appear [B1]\nIodo fastest (yellow), then bromo (cream), chloro slowest (white) [B1]\nRate depends on C–X bond enthalpy: C–I weakest, broken most easily [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Comparing hydrolysis rates"
         },
         {
@@ -2092,8 +2081,8 @@
             "Key ideas to use: condenser vertical; separating funnel."
           ],
           "solution": "(i) Round-bottomed flask with vertical Liebig condenser [B1]\nWater in at bottom, out at top; anti-bumping granules [B1]\nAllows heating without losing volatile substances [B1]\n(ii) Pour into a separating funnel, stopper, invert and vent [B1]\nAllow layers to separate; identify by density or adding water [B1]\nRun off lower layer into separate container [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Organic preparation"
         },
         {
@@ -2105,8 +2094,8 @@
             "Key ideas to use: substitution vs elimination; lone pair."
           ],
           "solution": "(i) Aqueous: propan-2-ol [B1]\nEthanolic: propene [B1]\n(ii) Concentrated ethanolic ammonia [B1]\n(iii) Propanone [B1]\n(iv) Amines [B1]\n(v) Lone pair on N accepts H⁺ from water, forming RNH₃⁺ + OH⁻ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q1(d)",
+          "year": "",
+          "paper": "",
           "subtopic": "Haloalkane reactions",
           "parts": [
             {
@@ -2136,8 +2125,8 @@
             "Key ideas to use: compare moles; heat losses."
           ],
           "solution": "(i) n(Zn) = 0.0183; n(Cu²⁺) = 0.0100 [M1]\nCuSO₄ is limiting [A1]\n(ii) q = 50.0 × 4.18 × 10.5 = 2195 J [M1]\n÷ 0.0100 [M1]\nΔH = −219 kJ mol⁻¹ [A1]\n(iii) −152.4 − 64.4 = −216.8 kJ mol⁻¹ [B1]\n(iv) Heat lost to surroundings and container [B1]\nUse a lid and insulated cup [B1]\nThermometer precision ±0.5 °C — large % error [B1]\nUse a more precise thermometer / data logger [B1]\nMass of solution taken as 50 g; c assumed as water [B1]\nExtrapolate a cooling curve to correct for heat loss [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Enthalpy of Zn + CuSO₄",
           "parts": [
             {
@@ -2165,8 +2154,8 @@
             "Key ideas to use: surface area; two readings."
           ],
           "solution": "(i) Large surface area [B1]\nReaction is fast, so less heat lost [B1]\n(ii) Record temperature before and after adding Zn [B1]\nDraw best-fit line through the cooling section [B1]\nExtrapolate back to time of mixing; read ΔT [B1]\n(iii) 0.2 / 10.5 × 100 [M1]\n= 1.9 % [A1]\n(iv) Limiting reagent is Cu²⁺ [B1]\nExtra Zn has nothing to react with [B1]\n(v) 2 / 217 × 100 [M1]\n= 0.9 % [A1]\n(vi) Bonds formed release more energy than bonds broken [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Calorimetry data",
           "partial": true,
           "parts": [
@@ -2193,8 +2182,8 @@
             "ΔH = ΔH₁ − ΔH₂."
           ],
           "solution": "(i) Decomposition requires strong heating [B1]\nTemperature change can't be measured accurately [B1]\n(ii) MgCO₃ → MgO + CO₂ on top [B1]\nBoth react with 2HCl to form MgCl₂ + H₂O (+ CO₂) [B1]\nΔH₁ and ΔH₂ arrows [B1]\n(iii) ΔH = −45 − (−151) [M1]\n= +106 kJ mol⁻¹ [A1]\n(iv) Measure a known volume of excess HCl into an insulated cup [B1]\nRecord initial temperature [B1]\nWeigh the solid accurately and add [B1]\nStir and record maximum temperature [B1]\nCalculate q = mcΔT ÷ moles of solid [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 3 Q2",
+          "year": "",
+          "paper": "",
           "subtopic": "Indirect enthalpy measurement",
           "partial": true,
           "parts": [
@@ -2411,7 +2400,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Chemical literacy",
-          "inspiredBy": "OCR B Salters A-Level Chemistry practice · uncertainty intervals",
           "parts": [
             {
               "label": "i",
@@ -2434,8 +2422,8 @@
             "Key ideas to use: carboxylate + amine; ethyl ester."
           ],
           "solution": "(i) R–COO⁻ (carboxylate salt) [B1]\nR′NH₂ (amine) [B1]\n(ii) Empirical C₉H₁₀O₂ = 150, so molecular formula C₉H₁₀O₂ [B1]\n5H at 7.4–8.0: monosubstituted benzene ring [B1]\n2H quartet at 4.4: CH₂ next to CH₃ and attached to O [B1]\n3H triplet at 1.4: CH₃ next to CH₂ [B1]\nRemaining C and O: C=O of an ester [B1]\nH is ethyl benzoate, C₆H₅COOCH₂CH₃ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(f)–(g)",
+          "year": "",
+          "paper": "",
           "subtopic": "Spectroscopy problem",
           "parts": [
             {
@@ -2453,8 +2441,8 @@
             "Key ideas to use: symmetry of ring; ¹³C rare."
           ],
           "solution": "(i) 7 [B1 B1]\n(ii) C=O ~166 ppm [B1]\nO–CH₂ ~61 ppm [B1]\n(iii) ¹³C is only 1 % of carbon [B1]\nSo neighbouring ¹³C atoms are rare [B1]\n(iv) Monosubstituted ring has a mirror plane [B1]\nC1, C2/C6, C3/C5, C4 [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(f)–(g)",
+          "year": "",
+          "paper": "",
           "subtopic": "¹³C NMR",
           "parts": [
             {
@@ -2472,8 +2460,8 @@
             "Key ideas to use: C=O, C–O; C₆H₅CO⁺."
           ],
           "solution": "(i) C=O ~1720 cm⁻¹ [B1]\nC–O ~1100–1300 cm⁻¹ [B1]\nAromatic C–H ~3050 cm⁻¹ [B1]\n(ii) C₆H₅CO⁺ [B1]\nLoss of •OCH₂CH₃ [B1]\n(iii) C₆H₅⁺ [B1]\n(iv) Molecular ion [B1]\nMr of C₉H₁₀O₂ [B1]",
-          "year": "June 2022",
-          "paper": "OCR B Paper 1 Q35(f)–(g)",
+          "year": "",
+          "paper": "",
           "subtopic": "IR and mass spectrometry",
           "parts": [
             {
@@ -2496,8 +2484,8 @@
             "Key ideas to use: reduction; agNO₃ in ethanol."
           ],
           "solution": "(i) Reduction [B1]\n(ii) 6 × 10⁻⁵ mol × 58 [M1]\n= 3.5 × 10⁻³ g [A1]\n(iii) Gas chromatography [B1]\n(iv) 15: CH₃⁺ [B1]\n43: CH₃CO⁺ [B1]\n58: molecular ion [B1]\n(v) Nucleophilic substitution [B1]\n(vi) Use 1-chloro-, 1-bromo- and 1-iodobutane [B1]\nSame conditions with AgNO₃ in aqueous ethanol at the same temperature [B1]\nTime the precipitate appearing [B1]\nIodo fastest — C–I weakest bond but least polar [B1]\nSo bond enthalpy is more important [B1]\nIf polarity dominated, chloro would be fastest [B1]\n(vii) Secondary [B1]\nC–OH carbon bonded to two other carbons [B1]\n(viii) Tollens' reagent, warm [B1]\nSilver mirror with propanal only [B1]\n(ix) CN⁻ attacks δ+ C [B1]\nO⁻ intermediate [B1]\nProtonated by H⁺ [B1]\n(x) Hydroxyl and nitrile [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 2 Q4",
+          "year": "",
+          "paper": "",
           "subtopic": "Ketone bodies",
           "parts": [
             {
@@ -2536,8 +2524,8 @@
             "Key ideas to use: 13.75 mol; linear."
           ],
           "solution": "(i) Giant ionic lattice [B1]\nAlternating Ca²⁺ and C₂²⁻ ions [B1]\n(ii) Benefits: makes ethyne / useful products; uses cheap raw materials [B1 B1]\nDisadvantages: very high energy (electric furnace); CO₂ emissions [B1 B1]\n(iii) n(C₂H₂) = 330 / 24.0 = 13.75 mol [M1]\nMass CaC₂ = 13.75 × 64.1 = 881 g [M1]\nPurity = 80.1 % [A1]\n(iv) 2C₂H₂ + 3O₂ → 2CO₂ + 2H₂O + 2C (any balanced) [B1]\n(v) Ca₃P₂ + 6H₂O → 3Ca(OH)₂ + 2PH₃ [B1 B1]\n(vi) C≡N triple bond, N lone pair [B1]\nNH₂: two N–H and one lone pair [B1]\n(vii) 180° [B1]\nTwo regions of electron density around C [B1]\nRepel as far apart as possible [B1]\n(viii) Ethyne + HCl → chloroethene [B1]\nCH₂=CHCl [B1]\nPolymerise to –CH₂–CHCl– [B1]",
-          "year": "June 2023",
-          "paper": "OCR B Paper 2 Q5",
+          "year": "",
+          "paper": "",
           "subtopic": "Calcium carbide",
           "parts": [
             {

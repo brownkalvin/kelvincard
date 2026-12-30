@@ -15,8 +15,7 @@
           "solution": "The sum is $n^2+(n+1)^2=2n(n+1)+1$. [M1 A1]\n$n(n+1)$ is even, so $2n(n+1)$ is divisible by 4 and the remainder is 1. [A1]",
           "year": "",
           "paper": "",
-          "subtopic": "Proof",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · consecutive square remainder"
+          "subtopic": "Proof"
         },
         {
           "id": "math-ocrb-proof-01",
@@ -27,8 +26,8 @@
             "Show $N$ is not divisible by any $p_i$, so its prime factor must be outside the list."
           ],
           "solution": "Assume there are finitely many primes $p_1, p_2, \\dots, p_n$. [B1]\nLet $N = p_1 p_2 \\cdots p_n + 1$. Since $N > 1$, $N$ has at least one prime factor $q$. [M1]\nDividing $N$ by any $p_i$ leaves remainder $1$, so none of $p_1, \\dots, p_n$ divides $N$. [M1]\nThus $q$ is a prime not in the list, contradicting that the list was complete. [A1]\nHence there are infinitely many prime numbers. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Proof by contradiction"
         },
         {
@@ -40,8 +39,8 @@
             "Try $n = 3$ for $2^n + 1$."
           ],
           "solution": "(a) Let $x = 0.5$: $x^2 = 0.25 < 0.5$, disproving $x^2 > x$. [M1 A1]\n(b) Let $n = 3$: $2^3 + 1 = 9 = 3 \\times 3$, which is not prime. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Disproof by counterexample"
         },
         {
@@ -53,8 +52,8 @@
             "Expand and rearrange; equality occurs when $(a - b)^2 = 0$."
           ],
           "solution": "For all $a, b \\in \\mathbb{R}$, $(a - b)^2 \\ge 0$ since squares of real numbers are non-negative. [B1 M1]\nExpanding gives $a^2 - 2ab + b^2 \\ge 0$. [M1]\nRearranging yields $a^2 + b^2 \\ge 2ab$. [A1]\nEquality holds if and only if $a = b$. [B1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Direct algebraic inequality proof"
         },
         {
@@ -66,8 +65,8 @@
             "Explain why among any three consecutive integers, at least one is a multiple of $2$ and one is a multiple of $3$."
           ],
           "solution": "$n^3 - n = n(n^2 - 1) = (n - 1)n(n + 1)$, the product of three consecutive integers. [M1 A1]\nAmong any three consecutive integers, at least one is even (divisible by $2$). [B1]\nExactly one of them is a multiple of $3$. [B1]\nSince $2$ and $3$ are coprime, their product $(n-1)n(n+1)$ is always divisible by $6$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Divisibility proof"
         },
         {
@@ -79,8 +78,8 @@
             "Rewrite as $2^p = 3^q$ and compare even vs odd."
           ],
           "solution": "Since $3 > 1$, $\\log_2 3 > 0$. Assume $\\log_2 3 = \\frac{p}{q}$ for positive integers $p, q$. [B1]\nThen $2^{p/q} = 3 \\implies 2^p = 3^q$. [M1 M1]\nFor $p, q \\in \\mathbb{Z}^+$, $2^p$ is even while $3^q$ is odd, which is impossible. [A1]\nThis contradiction proves $\\log_2 3$ is irrational. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Irrationality of a logarithm"
         },
         {
@@ -145,8 +144,8 @@
             "Substitute $x = 1$, $x = -2$, then equate $x^2$ coefficients."
           ],
           "solution": "$\\frac{5x + 1}{(x - 1)(x + 2)^2} \\equiv \\frac{A}{x - 1} + \\frac{B}{x + 2} + \\frac{C}{(x + 2)^2}$. [B1]\n$5x + 1 \\equiv A(x + 2)^2 + B(x - 1)(x + 2) + C(x - 1)$. [M1]\n$x = 1 \\implies 6 = 9A \\implies A = \\frac{2}{3}$. [A1]\n$x = -2 \\implies -9 = -3C \\implies C = 3$. [A1]\nComparing $x^2$: $0 = A + B \\implies B = -\\frac{2}{3}$. [M1]\nHence $\\frac{2}{3(x - 1)} - \\frac{2}{3(x + 2)} + \\frac{3}{(x + 2)^2}$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Partial fractions",
           "answer": "2/(3(x - 1)) - 2/(3(x + 2)) + 3/(x + 2)²",
           "exact": "symbolic"
@@ -160,8 +159,8 @@
             "Write $f(x) = 2 + \\frac{5}{x - 1}$ to see the range is $y > 2$."
           ],
           "solution": "(a) $y(x - 1) = 2x + 3 \\implies x(y - 2) = y + 3 \\implies f^{-1}(x) = \\frac{x + 3}{x - 2}$. [M1 A1]\nSince $f(x) = 2 + \\frac{5}{x - 1} > 2$ for $x > 1$, the domain of $f^{-1}$ is $x > 2$. [M1 A1]\n(b) $g(x) = f^{-1}(4) = \\frac{7}{2} \\implies x^2 = \\frac{5}{2} \\implies x = \\pm\\frac{\\sqrt{10}}{2}$. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Inverse and composite functions",
           "parts": [
             {
@@ -196,8 +195,8 @@
             "Factorise the resulting quadratic inequality."
           ],
           "solution": "$(2x - 5)^2 \\le (x + 1)^2$. [M1]\n$4x^2 - 20x + 25 \\le x^2 + 2x + 1 \\implies 3x^2 - 22x + 24 \\le 0$. [M1 A1]\n$(3x - 4)(x - 6) \\le 0$. [M1]\nHence $\\frac{4}{3} \\le x \\le 6$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Modulus inequalities",
           "answer": "4/3 ≤ x ≤ 6",
           "exact": "symbolic"
@@ -211,8 +210,8 @@
             "Divide $p(x)$ by $(x + 1)$ and factorise the resulting quadratic."
           ],
           "solution": "(a) $p(-1) = -2 + a + 5 + b = 0 \\implies a + b = -3$. [M1]\n$p(2) = 16 + 4a - 10 + b = 12 \\implies 4a + b = 6$. [M1]\nSubtracting: $3a = 9 \\implies a = 3$, so $b = -6$. [A1 A1]\n(b) $2x^3 + 3x^2 - 5x - 6 = (x + 1)(2x^2 + x - 6) = (x + 1)(2x - 3)(x + 2)$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Factor and remainder theorems",
           "parts": [
             {
@@ -241,8 +240,8 @@
             "Validity requires $|-2x| < 1$."
           ],
           "solution": "$(1 - 2x)^{-1/2} = 1 + \\left(-\\frac{1}{2}\\right)(-2x) + \\frac{(-\\frac{1}{2})(-\\frac{3}{2})}{2}(-2x)^2 + \\frac{(-\\frac{1}{2})(-\\frac{3}{2})(-\\frac{5}{2})}{6}(-2x)^3 + \\cdots$. [M1 M1]\n$= 1 + x + \\frac{3}{2}x^2 + \\frac{5}{2}x^3 + \\cdots$. [A1 A1]\nValid for $|-2x| < 1$, i.e. $|x| < \\frac{1}{2}$. [B1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Binomial expansion for negative fractional index",
           "parts": [
             {
@@ -324,8 +323,8 @@
             "Reflecting in the $x$-axis negates the $y$-coordinate of the vertex."
           ],
           "solution": "(a) $y = (x - 2)^2 + 3$. [M1 A1]\n(b) Translation by vector $\\begin{pmatrix}2 \\\\ 3\\end{pmatrix}$. [B1]\nOriginal minimum is $(2, 3)$; after reflection in the $x$-axis it becomes a maximum at $(2, -3)$. [M1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Completing the square and transformations",
           "partial": true,
           "parts": [
@@ -350,8 +349,8 @@
             "For $y = |f(x)|$, any point with $y < 0$ is reflected above the $x$-axis."
           ],
           "solution": "(a) Stationary point: $(3 + 1, 2(-4) + 3) = (4, -5)$; $(0, 5) \\mapsto (1, 13)$. [M1 A1 A1]\n(b) Stationary point: $\\left(-\\frac{3}{2}, -4\\right)$; $y$-intercept stays $(0, 5)$. [A1 A1]\n(c) Stationary point becomes $(3, 4)$ and $y$-intercept stays $(0, 5)$. [B1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Combined graph transformations",
           "parts": [
             {
@@ -398,8 +397,8 @@
             "Compare the vertical distance from the centre $(4, -3)$ to $y = 1$ with the radius."
           ],
           "solution": "(a) $(x - 4)^2 - 16 + (y + 3)^2 - 9 + 9 = 0 \\implies (x - 4)^2 + (y + 3)^2 = 16$. [M1 A1]\nCentre $(4, -3)$, radius $r = 4$. [A1]\n(b) Distance from $(4, -3)$ to $y = 1$ is $1 - (-3) = 4 = r$, so $y = 1$ is tangent. [M1 A1]\nPoint of contact is $(4, 1)$ (directly above the centre). [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Circle geometry and tangency",
           "partial": true,
           "parts": [
@@ -429,8 +428,8 @@
             "Substitute $x = t^2 + 1$ and $y = 2t - 3$ directly into $x = y + 6$ for part (b)."
           ],
           "solution": "(a) $t = \\frac{y + 3}{2} \\implies x = \\frac{(y + 3)^2}{4} + 1 = \\frac{1}{4}y^2 + \\frac{3}{2}y + \\frac{13}{4}$. [M1 A1 A1]\n(b) $t^2 + 1 = (2t - 3) + 6 \\implies t^2 - 2t - 2 = 0 \\implies t = 1 \\pm \\sqrt{3}$. [M1 A1]\nPoints: $(5 + 2\\sqrt{3}, -1 + 2\\sqrt{3})$ and $(5 - 2\\sqrt{3}, -1 - 2\\sqrt{3})$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Parametric curves and intersections",
           "parts": [
             {
@@ -454,8 +453,8 @@
             "Check both solutions satisfy $x + 4 \\ge 0$."
           ],
           "solution": "For $x \\ge 2$: $3x - 6 = x + 4 \\implies 2x = 10 \\implies x = 5$ (valid). [M1 A1]\nFor $x < 2$: $-3x + 6 = x + 4 \\implies 4x = 2 \\implies x = \\frac{1}{2}$ (valid). [M1 A1]\nGeometrically, the line $y = x + 4$ intersects both arms of the V-shaped graph $y = 3|x - 2|$ at $\\left(\\frac{1}{2}, \\frac{9}{2}\\right)$ and $(5, 9)$. [B1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Modulus graphs and intersections",
           "roots": [
             "1/2",
@@ -691,8 +690,8 @@
             "Use $S_n = \\frac{n}{2}(2a + (n-1)d) > 1000$ and solve the quadratic."
           ],
           "solution": "(a) $7d = 28 \\implies d = 4$, so $a = 17 - 12 = 5$. [M1 A1 A1]\n(b) $S_n = \\frac{n}{2}(10 + 4(n - 1)) = 2n^2 + 3n > 1000 \\implies 2n^2 + 3n - 1000 > 0$. [M1]\nPositive root: $n = \\frac{-3 + \\sqrt{9 + 8000}}{4} \\approx 21.62$. [M1]\nSmallest integer $n = 22$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Arithmetic series",
           "parts": [
             {
@@ -721,8 +720,8 @@
             "Divide the two equations to obtain $1 - r^2 = \\frac{3}{4}$."
           ],
           "solution": "$a(1 + r) = 15$ and $\\frac{a}{1 - r} = 20$ (with $|r| < 1$). [B1 B1]\nEliminating $a$: $20(1 - r)(1 + r) = 15 \\implies 1 - r^2 = \\frac{3}{4} \\implies r^2 = \\frac{1}{4}$. [M1 A1]\n$r = \\frac{1}{2} \\implies a = 20(1 - \\frac{1}{2}) = 10$. [A1]\n$r = -\\frac{1}{2} \\implies a = 20(1 + \\frac{1}{2}) = 30$. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Geometric series and sum to infinity",
           "answer": "(10, 1/2), (30, -1/2)",
           "fraction": false
@@ -736,8 +735,8 @@
             "Set $L = 2 - \\frac{3}{L} \\implies L^2 - 2L + 3 = 0$ and check the discriminant!"
           ],
           "solution": "(a) $u_2 = 2 - \\frac{3}{4} = \\frac{5}{4}$. [B1]\n$u_3 = 2 - \\frac{12}{5} = -\\frac{2}{5}$. [A1]\n$u_4 = 2 - \\frac{3}{-2/5} = \\frac{19}{2}$. [A1]\n(b) Any limit $L$ satisfies $L = 2 - \\frac{3}{L} \\implies L^2 - 2L + 3 = 0$. [M1]\nDiscriminant $\\Delta = (-2)^2 - 12 = -8 < 0$, so there are no real limits and the sequence cannot converge. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Recurrence relations and convergence",
           "partial": true,
           "parts": [
@@ -768,8 +767,8 @@
             "The second sum is a geometric series with first term $4$ and common ratio $\\frac{1}{3}$."
           ],
           "solution": "First sum: $n = 20 - 5 + 1 = 16$, $u_5 = 13$, $u_{20} = 58$. [M1]\n$\\sum_{r=5}^{20}(3r - 2) = \\frac{16}{2}(13 + 58) = 8 \\times 71 = 568$. [A1]\nSecond sum: $a = 12(\\frac{1}{3}) = 4$, $r = \\frac{1}{3}$, so $S_\\infty = \\frac{4}{1 - 1/3} = 6$. [M1 A1]\nTotal $= 568 + 6 = 574$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Sigma notation",
           "answer": "574"
         },
@@ -782,8 +781,8 @@
             "Apply $S_{10} = \\frac{a(r^{10} - 1)}{r - 1}$."
           ],
           "solution": "The $10$ deposits have values $500, 500(1.035), \\dots, 500(1.035)^9$. [M1 A1]\nGeometric series with $a = 500$, $r = 1.035$, $n = 10$: [M1]\n$S_{10} = \\frac{500(1.035^{10} - 1)}{1.035 - 1} = \\frac{500(1.035^{10} - 1)}{0.035}$. [A1]\n$S_{10} = £5865.70$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Financial modelling with geometric series",
           "prefix": "£",
           "answer": "5865.70",
@@ -944,7 +943,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Trigonometry",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · sine quadratic",
           "roots": [
             "90",
             "210",
@@ -962,8 +960,8 @@
             "Solve $\\sin(\\theta + \\alpha) = 0.5$ in the shifted interval $[\\alpha, 2\\pi + \\alpha]$."
           ],
           "solution": "(a) $R = \\sqrt{3^2 + 4^2} = 5$, $\\alpha = \\arctan\\!\\left(\\frac{4}{3}\\right) \\approx 0.9273\\text{ rad}$. [M1 A1 A1]\n(b) $\\sin(\\theta + 0.9273) = \\frac{2.5}{5} = 0.5$. [M1]\n$\\theta + 0.9273 = \\frac{5\\pi}{6} \\approx 2.6180$ or $\\frac{13\\pi}{6} \\approx 6.8068$. [M1]\n$\\theta = 1.69$ or $\\theta = 5.88$ (2 d.p.). [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Harmonic form",
           "parts": [
             {
@@ -995,8 +993,8 @@
             "Factorise $2\\tan^2 x - 3\\tan x - 2 = (2\\tan x + 1)(\\tan x - 2) = 0$."
           ],
           "solution": "$2(1 + \\tan^2 x) - 3\\tan x = 4 \\implies 2\\tan^2 x - 3\\tan x - 2 = 0$. [M1 A1]\n$(2\\tan x + 1)(\\tan x - 2) = 0 \\implies \\tan x = -\\frac{1}{2}$ or $\\tan x = 2$. [M1 A1]\n$\\tan x = 2 \\implies x = 63.4^\\circ, 243.4^\\circ$. [A1]\n$\\tan x = -\\frac{1}{2} \\implies x = 153.4^\\circ, 333.4^\\circ$. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Reciprocal trig equations",
           "roots": [
             "63.4",
@@ -1017,8 +1015,8 @@
             "The denominator is $0$ when $\\cos 2x = -1$, i.e. $\\cos x = 0$."
           ],
           "solution": "$\\frac{\\sin 2x}{1 + \\cos 2x} = \\frac{2\\sin x\\cos x}{1 + (2\\cos^2 x - 1)} = \\frac{2\\sin x\\cos x}{2\\cos^2 x}$. [M1 M1]\nCancelling $2\\cos x$ (for $\\cos x \\neq 0$) gives $\\frac{\\sin x}{\\cos x} = \\tan x$. [A1]\nUndefined when $1 + \\cos 2x = 0 \\implies \\cos x = 0 \\implies x = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Double-angle identities"
         },
         {
@@ -1030,8 +1028,8 @@
             "Substitute $u = 3\\theta$ and $u = 2\\theta$ carefully."
           ],
           "solution": "For small $\\theta$: $\\sin 3\\theta \\approx 3\\theta$, $\\tan 2\\theta \\approx 2\\theta$. [B1 B1]\n$\\cos 2\\theta \\approx 1 - \\frac{(2\\theta)^2}{2} = 1 - 2\\theta^2$, so $1 - \\cos 2\\theta \\approx 2\\theta^2$. [M1 A1]\nTherefore $\\frac{\\sin 3\\theta + \\tan 2\\theta}{1 - \\cos 2\\theta} \\approx \\frac{3\\theta + 2\\theta}{2\\theta^2} = \\frac{5\\theta}{2\\theta^2} = \\frac{5}{2\\theta}$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Small-angle approximations"
         },
         {
@@ -1043,8 +1041,8 @@
             "Segment area $= \\frac{1}{2}r^2(\\theta - \\sin\\theta)$."
           ],
           "solution": "(a) $16 + 8\\theta = 26 \\implies \\theta = \\frac{10}{8} = 1.25\\text{ rad}$. [M1 A1]\n(b) Area $= \\frac{1}{2}(8^2)(1.25 - \\sin 1.25) = 32(1.25 - 0.9490) \\approx 9.63\\text{ cm}^2$. [M1 M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Radians, sectors and segments",
           "parts": [
             {
@@ -1202,7 +1200,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Exponentials and logarithms",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · log domain",
           "prefix": "x =",
           "answer": "5"
         },
@@ -1215,8 +1212,8 @@
             "Take natural logarithms of the positive roots."
           ],
           "solution": "Let $u = e^x$: $u^2 - 5u + 6 = 0 \\implies (u - 2)(u - 3) = 0$. [M1 A1]\nSo $e^x = 2$ or $e^x = 3$. [A1]\nHence $x = \\ln 2$ or $x = \\ln 3$. [M1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Hidden quadratics in exponentials",
           "roots": [
             "ln 2",
@@ -1234,8 +1231,8 @@
             "Remember to reject any root for which $x - 1 \\le 0$."
           ],
           "solution": "$\\log_2((x + 3)(x - 1)) = 5 \\implies x^2 + 2x - 3 = 2^5 = 32$. [M1 A1]\n$x^2 + 2x - 35 = 0 \\implies (x + 7)(x - 5) = 0$. [M1]\nSince we require $x > 1$, reject $x = -7$, giving $x = 5$. [A1 B1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Logarithmic equations",
           "prefix": "x =",
           "answer": "5"
@@ -1249,8 +1246,8 @@
             "Differentiate $\\theta$ with respect to $t$: $\\frac{\\mathrm{d}\\theta}{\\mathrm{d}t} = -70ke^{-kt}$."
           ],
           "solution": "(a) $62 = 20 + 70e^{-5k} \\implies e^{-5k} = \\frac{42}{70} = \\frac{3}{5}$. [M1 A1]\n$k = \\frac{1}{5}\\ln\\!\\left(\\frac{5}{3}\\right) \\approx 0.1022$. [A1]\n(b) $\\frac{\\mathrm{d}\\theta}{\\mathrm{d}t} = -70ke^{-kt}$; at $t = 5$, $\\frac{\\mathrm{d}\\theta}{\\mathrm{d}t} = -70(0.10217)(0.6) = -4.29^\\circ\\text{C min}^{-1}$. [M1 M1]\nRate of cooling is $4.29^\\circ\\text{C min}^{-1}$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Exponential cooling model",
           "parts": [
             {
@@ -1276,8 +1273,8 @@
             "Compute the gradient from the two given points on the $(\\ln x, \\ln y)$ line."
           ],
           "solution": "$\\ln y = \\ln a + n\\ln x$. [B1]\nGradient $n = \\frac{6.1 - 2.5}{3 - 1} = 1.8$. [M1 A1]\n$\\ln a = 2.5 - 1.8(1) = 0.7 \\implies a = e^{0.7} \\approx 2.01$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Linearising power laws",
           "parts": [
             {
@@ -1302,8 +1299,8 @@
             "Collect all $x$ terms on one side and factor out $x$."
           ],
           "solution": "$(2x - 1)\\ln 3 = (x + 2)\\ln 5$. [M1]\n$x(2\\ln 3 - \\ln 5) = 2\\ln 5 + \\ln 3$. [M1 A1]\n$x = \\frac{2\\ln 5 + \\ln 3}{\\ln(9/5)} \\approx \\frac{4.3175}{0.5878} \\approx 7.35$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Exponential equations with different bases",
           "prefix": "x =",
           "answer": "7.35",
@@ -1398,7 +1395,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Differentiation",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · damped signal maximum",
           "partial": true,
           "parts": [
             {
@@ -1423,8 +1419,8 @@
             "Divide by $h$ and take the limit as $h \\to 0$."
           ],
           "solution": "$f'(x) = \\lim_{h \\to 0}\\frac{(x + h)^3 - x^3}{h}$. [B1]\n$= \\lim_{h \\to 0}\\frac{x^3 + 3x^2h + 3xh^2 + h^3 - x^3}{h}$. [M1 A1]\n$= \\lim_{h \\to 0}(3x^2 + 3xh + h^2)$. [M1]\n$= 3x^2$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Differentiation from first principles"
         },
         {
@@ -1436,8 +1432,8 @@
             "Solve $\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 0$ and check the sign of $\\frac{\\mathrm{d}^2y}{\\mathrm{d}x^2}$ (or sign change of $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$)."
           ],
           "solution": "$\\frac{\\mathrm{d}y}{\\mathrm{d}x} = \\frac{2xe^{2x} - e^{2x}}{x^2} = \\frac{e^{2x}(2x - 1)}{x^2}$. [M1 A1]\nStationary point: $2x - 1 = 0 \\implies x = \\frac{1}{2}$, $y = 2e$. [M1 A1]\nFor $0 < x < \\frac{1}{2}$, $\\frac{\\mathrm{d}y}{\\mathrm{d}x} < 0$; for $x > \\frac{1}{2}$, $\\frac{\\mathrm{d}y}{\\mathrm{d}x} > 0$. [M1]\nHence $\\left(\\frac{1}{2}, 2e\\right)$ is a local minimum. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Quotient rule and stationary points",
           "parts": [
             {
@@ -1465,8 +1461,8 @@
             "Substitute $x = 2, y = 1$ to find $\\frac{\\mathrm{d}y}{\\mathrm{d}x}$."
           ],
           "solution": "Differentiating wrt $x$: $2x + 3y + 3x\\frac{\\mathrm{d}y}{\\mathrm{d}x} - 4y\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 0$. [M1 A1 A1]\nAt $(2, 1)$: $4 + 3 + (6 - 4)\\frac{\\mathrm{d}y}{\\mathrm{d}x} = 0 \\implies \\frac{\\mathrm{d}y}{\\mathrm{d}x} = -\\frac{7}{2}$. [M1 A1]\nTangent: $y - 1 = -\\frac{7}{2}(x - 2) \\implies 7x + 2y = 16$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Implicit differentiation",
           "answer": "7x + 2y = 16",
           "exact": "symbolic"
@@ -1480,8 +1476,8 @@
             "The normal gradient is the negative reciprocal of the tangent gradient."
           ],
           "solution": "$\\frac{\\mathrm{d}x}{\\mathrm{d}t} = -3\\sin t$, $\\frac{\\mathrm{d}y}{\\mathrm{d}t} = 2\\cos t \\implies \\frac{\\mathrm{d}y}{\\mathrm{d}x} = -\\frac{2}{3}\\cot t$. [M1 A1]\nAt $t = \\frac{\\pi}{4}$: point is $\\left(\\frac{3\\sqrt{2}}{2}, \\sqrt{2}\\right)$ and tangent gradient is $-\\frac{2}{3}$. [B1]\nNormal gradient $= \\frac{3}{2}$. [M1]\n$y - \\sqrt{2} = \\frac{3}{2}\\left(x - \\frac{3\\sqrt{2}}{2}\\right) \\implies 6x - 4y = 5\\sqrt{2}$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Parametric differentiation",
           "answer": "6x - 4y = 5√2",
           "exact": "symbolic"
@@ -1495,8 +1491,8 @@
             "Apply the chain rule $\\frac{\\mathrm{d}V}{\\mathrm{d}t} = \\frac{\\mathrm{d}V}{\\mathrm{d}r}\\cdot\\frac{\\mathrm{d}r}{\\mathrm{d}t}$."
           ],
           "solution": "$V = \\frac{4}{3}\\pi r^3 \\implies \\frac{\\mathrm{d}V}{\\mathrm{d}r} = 4\\pi r^2$. [B1 M1]\n$\\frac{\\mathrm{d}r}{\\mathrm{d}t} = \\frac{\\mathrm{d}V/\\mathrm{d}t}{\\mathrm{d}V/\\mathrm{d}r} = \\frac{12}{4\\pi r^2} = \\frac{3}{\\pi r^2}$. [M1 A1]\nWhen $r = 3$: $\\frac{\\mathrm{d}r}{\\mathrm{d}t} = \\frac{3}{9\\pi} = \\frac{1}{3\\pi}\\text{ cm s}^{-1}$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Connected rates of change",
           "answer": "1/(3π)",
           "unit": "cm s⁻¹",
@@ -1626,7 +1622,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Integration",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · integrate reciprocal square",
           "answer": "12/5"
         },
         {
@@ -1638,8 +1633,8 @@
             "Then $\\frac{\\mathrm{d}u}{\\mathrm{d}x} = \\frac{1}{x}$ and $v = \\frac{x^3}{3}$."
           ],
           "solution": "Let $u = \\ln x$, $\\frac{\\mathrm{d}v}{\\mathrm{d}x} = x^2 \\implies \\frac{\\mathrm{d}u}{\\mathrm{d}x} = \\frac{1}{x}$, $v = \\frac{x^3}{3}$. [M1]\n$\\int x^2\\ln x\\,\\mathrm{d}x = \\frac{x^3}{3}\\ln x - \\int \\frac{x^2}{3}\\,\\mathrm{d}x = \\frac{x^3}{3}\\ln x - \\frac{x^3}{9}$. [M1 A1]\nEvaluating from $1$ to $e$: $\\left(\\frac{e^3}{3}(1) - \\frac{e^3}{9}\\right) - \\left(0 - \\frac{1}{9}\\right)$. [M1 A1]\n$= \\frac{2e^3 + 1}{9}$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Integration by parts",
           "answer": "(2e³ + 1)/9",
           "exact": "symbolic"
@@ -1653,8 +1648,8 @@
             "Split $\\frac{u - 1}{\\sqrt{u}} = u^{1/2} - u^{-1/2}$."
           ],
           "solution": "$u = 1 + x^2 \\implies \\mathrm{d}u = 2x\\,\\mathrm{d}x$ and $x^2 = u - 1$; limits $u = 1$ to $u = 5$. [M1 B1]\nIntegral $= \\frac{1}{2}\\int_1^5 \\frac{u - 1}{u^{1/2}}\\,\\mathrm{d}u = \\frac{1}{2}\\int_1^5 (u^{1/2} - u^{-1/2})\\,\\mathrm{d}u$. [M1]\n$= \\frac{1}{2}\\left[\\frac{2}{3}u^{3/2} - 2u^{1/2}\\right]_1^5 = \\left[\\frac{1}{3}u^{3/2} - u^{1/2}\\right]_1^5$. [A1]\n$= \\left(\\frac{5\\sqrt{5}}{3} - \\sqrt{5}\\right) - \\left(\\frac{1}{3} - 1\\right) = \\frac{2\\sqrt{5} + 2}{3}$. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Integration by substitution",
           "answer": "(2√5 + 2)/3",
           "exact": "symbolic"
@@ -1668,8 +1663,8 @@
             "Integrate term by term and evaluate between $0$ and $\\frac{\\pi}{4}$."
           ],
           "solution": "$\\cos^2(2x) = \\frac{1}{2}(1 + \\cos 4x)$. [M1 A1]\n$\\int_0^{\\pi/4}\\frac{1}{2}(1 + \\cos 4x)\\,\\mathrm{d}x = \\left[\\frac{1}{2}x + \\frac{1}{8}\\sin 4x\\right]_0^{\\pi/4}$. [M1 A1]\n$= \\left(\\frac{\\pi}{8} + 0\\right) - (0 + 0) = \\frac{\\pi}{8}$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Trigonometric integration",
           "answer": "π/8",
           "exact": "symbolic"
@@ -1683,8 +1678,8 @@
             "Notice $2x + 1$ is the exact derivative of $x^2 + x$!"
           ],
           "solution": "$\\int \\frac{1}{y}\\,\\mathrm{d}y = \\int \\frac{2x + 1}{x^2 + x}\\,\\mathrm{d}x$. [M1]\n$\\ln|y| = \\ln|x^2 + x| + C$. [M1 A1]\n$y = A(x^2 + x)$ where $A = e^C$. [M1 A1]\nWhen $x = 2, y = 6$: $6 = A(4 + 2) \\implies A = 1$. [M1]\nHence $y = x^2 + x$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Separable differential equations",
           "answer": "y = x² + x",
           "exact": "symbolic"
@@ -1698,8 +1693,8 @@
             "Integrate $(4x - x^2) - x = 3x - x^2$ from $0$ to $3$."
           ],
           "solution": "Intersections: $4x - x^2 = x \\implies x(3 - x) = 0 \\implies x = 0, 3$. [M1 A1]\nArea $= \\int_0^3 (3x - x^2)\\,\\mathrm{d}x = \\left[\\frac{3}{2}x^2 - \\frac{1}{3}x^3\\right]_0^3$. [M1 A1]\n$= \\frac{27}{2} - 9 = \\frac{9}{2}$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Area between curves",
           "answer": "9/2"
         },
@@ -1859,7 +1854,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Numerical methods",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · log trapezium",
           "parts": [
             {
               "label": "Estimate",
@@ -1885,8 +1879,8 @@
             "Test the bounds $1.3275$ and $1.3285$."
           ],
           "solution": "(a) $f(1.3) = -0.203 < 0$ and $f(1.4) = 0.544 > 0$. [M1]\nSign change and $f$ is continuous on $[1.3, 1.4] \\implies$ root $\\alpha \\in (1.3, 1.4)$. [A1]\n(b) $f(1.3275) \\approx -0.0053 < 0$ and $f(1.3285) \\approx +0.0020 > 0$. [M1 A1]\nSign change and continuity imply $1.3275 < \\alpha < 1.3285$, so $\\alpha = 1.328$ (3 d.p.). [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Change of sign"
         },
         {
@@ -1898,8 +1892,8 @@
             "Check $f'(\\ln 4)$ — a horizontal tangent cannot meet the $x$-axis!"
           ],
           "solution": "(a) $f'(x) = e^x - 4$. At $x_0 = 2$: $f(2) = e^2 - 8 \\approx -0.6109$, $f'(2) = e^2 - 4 \\approx 3.3891$. [M1]\n$x_1 = 2 - \\frac{-0.61094}{3.38906} \\approx 2.18027$. [M1 A1]\n$x_2 = 2.18027 - \\frac{8.8487 - 8.7211}{8.8487 - 4} \\approx 2.1539$. [A1]\n(b) At $x_0 = \\ln 4$, $f'(\\ln 4) = 4 - 4 = 0$, giving division by zero (horizontal tangent parallel to the $x$-axis). [B1 B1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Newton-Raphson method and failure",
           "partial": true,
           "parts": [
@@ -1926,8 +1920,8 @@
             "$g'(x) = \\frac{3x^2}{5}$; convergence requires $|g'(\\alpha)| < 1$, and $g'(\\alpha) > 0$ gives staircase convergence."
           ],
           "solution": "(a) $x_1 = 0.20160$, $x_2 = 0.20164$, $x_3 = 0.20164$ (5 d.p.). [M1 A1 A1]\n(b) $g'(x) = \\frac{3x^2}{5}$; near $\\alpha \\approx 0.2016$, $g'(\\alpha) \\approx 0.024$. [M1]\nSince $0 < g'(\\alpha) < 1$, the iteration converges rapidly with a staircase diagram. [A1 B1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Fixed-point iteration",
           "partial": true,
           "parts": [
@@ -1966,8 +1960,8 @@
             "Check whether the curve is concave up ($\\text{f}''(x) > 0$) on $[0, 2]$."
           ],
           "solution": "$h = 0.5$; $y_0 = 1$, $y_1 = \\sqrt{1.125} \\approx 1.06066$, $y_2 = \\sqrt{2} \\approx 1.41421$, $y_3 = \\sqrt{4.375} \\approx 2.09165$, $y_4 = 3$. [M1 A1]\n$I \\approx \\frac{0.5}{2}\\left[1 + 3 + 2(1.06066 + 1.41421 + 2.09165)\\right] = 0.25(4 + 9.13305) \\approx 3.283$. [M1 A1]\nThe curve is convex (concave upwards) on $[0, 2]$, so chords lie above the curve: overestimate. [B1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Trapezium rule",
           "parts": [
             {
@@ -1994,8 +1988,8 @@
             "Lower sum uses right endpoints ($1.5, 2, 2.5, 3$); upper sum uses left endpoints ($1, 1.5, 2, 2.5$)."
           ],
           "solution": "Width $h = 0.5$. Since $\\frac{1}{x}$ is decreasing: [B1]\nLower bound $= 0.5\\left(\\frac{1}{1.5} + \\frac{1}{2} + \\frac{1}{2.5} + \\frac{1}{3}\\right) = 0.5\\left(\\frac{2}{3} + \\frac{1}{2} + \\frac{2}{5} + \\frac{1}{3}\\right) = 0.95$. [M1 A1]\nUpper bound $= 0.5\\left(1 + \\frac{2}{3} + \\frac{1}{2} + \\frac{2}{5}\\right) = \\frac{77}{60} \\approx 1.283$. [M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Upper and lower Riemann bounds",
           "parts": [
             {
@@ -2105,8 +2099,8 @@
             "Divide $\\overrightarrow{AB}$ by its magnitude $|\\overrightarrow{AB}|$."
           ],
           "solution": "(a) $\\overrightarrow{AB} = \\begin{pmatrix}3 \\\\ 4 \\\\ -2\\end{pmatrix}$ and $\\overrightarrow{BC} = \\begin{pmatrix}3 \\\\ 4 \\\\ -2\\end{pmatrix}$. [M1 A1]\nSince $\\overrightarrow{AB} = \\overrightarrow{BC}$ (parallel) and they share point $B$, $A, B, C$ are collinear. [A1]\n(b) $|\\overrightarrow{AB}| = \\sqrt{9 + 16 + 4} = \\sqrt{29}$, so unit vector is $\\frac{1}{\\sqrt{29}}\\begin{pmatrix}3 \\\\ 4 \\\\ -2\\end{pmatrix}$. [M1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "3D collinearity and unit vectors",
           "partial": true,
           "parts": [
@@ -2126,8 +2120,8 @@
             "Equate coefficients of the non-parallel vectors $\\mathbf{a}$ and $\\mathbf{b}$."
           ],
           "solution": "$\\overrightarrow{OM} = \\frac{1}{2}(\\mathbf{a} + \\mathbf{b})$ and $\\overrightarrow{AP} = \\frac{1}{3}\\mathbf{b} - \\mathbf{a}$. [B1 B1]\n$\\overrightarrow{OQ} = \\frac{\\lambda}{2}\\mathbf{a} + \\frac{\\lambda}{2}\\mathbf{b} = (1 - \\mu)\\mathbf{a} + \\frac{\\mu}{3}\\mathbf{b}$. [M1]\nEquating: $\\frac{\\lambda}{2} = 1 - \\mu$ and $\\frac{\\lambda}{2} = \\frac{\\mu}{3} \\implies 1 - \\mu = \\frac{\\mu}{3} \\implies \\mu = \\frac{3}{4}$. [M1 A1]\nHence $\\overrightarrow{OQ} = \\frac{1}{4}\\mathbf{a} + \\frac{1}{4}\\mathbf{b}$. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Vector geometry ratio proof",
           "answer": "(1/4)a + (1/4)b",
           "exact": "symbolic"
@@ -2141,8 +2135,8 @@
             "Apply $\\cos(\\angle AOC) = \\frac{OA^2 + OC^2 - AC^2}{2\\cdot OA\\cdot OC}$."
           ],
           "solution": "$OA = 4$, $OC = \\sqrt{0^2 + 3^2 + 2^2} = \\sqrt{13}$, $AC = \\sqrt{4^2 + 3^2 + 2^2} = \\sqrt{29}$. [M1 A1]\n$\\cos(\\angle AOC) = \\frac{16 + 13 - 29}{2(4)\\sqrt{13}} = 0$. [M1 A1]\nHence $\\angle AOC = 90.0^\\circ$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "3D distances and angles",
           "answer": "90.0",
           "unit": "°",
@@ -2157,8 +2151,8 @@
             "Solve the resulting quadratic in $k$."
           ],
           "solution": "$4k^2 + (k^2 - 2k + 1) + 4 = 49$. [M1 A1]\n$5k^2 - 2k - 44 = 0$. [M1]\nUsing the quadratic formula: $k = \\frac{2 \\pm \\sqrt{4 + 880}}{10} = \\frac{1 \\pm \\sqrt{221}}{5} \\approx 3.17$ or $-2.77$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Magnitude of 3D vectors",
           "roots": [
             "(1 + √221)/5",
@@ -2176,8 +2170,8 @@
             "Compute $|\\overrightarrow{OR}|$."
           ],
           "solution": "$\\overrightarrow{OR} = \\overrightarrow{OP} + \\frac{1}{3}\\overrightarrow{PQ} = \\begin{pmatrix}2 \\\\ -1 \\\\ 5\\end{pmatrix} + \\frac{1}{3}\\begin{pmatrix}-6 \\\\ 6 \\\\ -3\\end{pmatrix} = \\begin{pmatrix}0 \\\\ 1 \\\\ 4\\end{pmatrix}$. [M1 A1 A1]\nPoint $R(0, 1, 4)$, distance $OR = \\sqrt{0^2 + 1^2 + 4^2} = \\sqrt{17}$. [M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Section formula in 3D",
           "parts": [
             {
@@ -2244,8 +2238,8 @@
             "Think about voluntary response bias (strong opinions over-represented) vs random selection across strata."
           ],
           "solution": "(a) $\\frac{44}{195} \\times 40 \\approx 9.03 \\to 9$ countries. [M1 A1]\n(b) Self-selected surveys suffer from voluntary response bias, attracting people with strong opinions or internet access. [B1 B1]\nStratified random sampling guarantees every stratum is represented proportionally without selection bias. [B1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Stratified sampling and bias",
           "partial": true,
           "parts": [
@@ -2264,8 +2258,8 @@
             "Subtracting a constant shifts the mean by $-20$ and leaves standard deviation unchanged."
           ],
           "solution": "(a) $\\bar{x} = \\frac{2450}{10} = 245\\text{ ms}$. [B1]\n$s^2 = \\frac{602500 - 10(245^2)}{9} = \\frac{602500 - 600250}{9} = \\frac{2250}{9} = 250 \\implies s = \\sqrt{250} \\approx 15.8\\text{ ms}$. [M1 A1]\n(b) Corrected mean $= 225\\text{ ms}$; corrected $s \\approx 15.8\\text{ ms}$ (unchanged). [B1 B1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Sample standard deviation and coding",
           "parts": [
             {
@@ -2305,8 +2299,8 @@
             "Positive skew pulls the mean to the right of the median."
           ],
           "solution": "(a) $\\text{IQR} = 330 - 210 = 120$; upper fence $= 330 + 1.5(120) = 510$. [M1 A1]\nSince $680 > 510$, $680$ is an outlier. [A1]\n(b) Positively skewed (right whisker and upper half of box are much longer); the mean is pulled higher than the median. [B1 B1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Box plots, outliers and skew",
           "partial": true,
           "parts": [
@@ -2350,8 +2344,8 @@
             "Quota splits into groups with target counts without needing a sampling frame, chosen non-randomly."
           ],
           "solution": "Systematic sampling uses a sampling frame and selects every $k\\text{th}$ item after a random starting point; advantage: objective and evenly spread across the frame. [B1 B1]\nQuota sampling divides the population into subgroups with fixed quotas and selects non-randomly until quotas are met; advantage: cheap, fast, and needs no sampling frame. [B1 B1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Comparing sampling methods"
         },
         {
@@ -2363,8 +2357,8 @@
             "Leaving $-999$ in would distort both $\\ln x$ (undefined!) and summary statistics."
           ],
           "solution": "(a) PMCC measures linear correlation only, so it understates a strong curved relationship until linearised. [B1 B1]\n(b) $-999$ is a sentinel code for missing data, not a genuine GDP; $\\ln(-999)$ is undefined and including it in means/regression would severely corrupt the results. [B1 B1 B1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Data cleaning and bivariate transformation"
         },
         {
@@ -2423,7 +2417,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Probability",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · club conditional",
           "parts": [
             {
               "label": "Probability",
@@ -2451,8 +2444,8 @@
             "Apply Bayes' theorem: $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$."
           ],
           "solution": "(a) $P(B) = (0.3)(0.6) + (0.7)(0.2) = 0.18 + 0.14 = 0.32$. [M1 M1 A1]\n(b) $P(A \\mid B) = \\frac{0.18}{0.32} = \\frac{9}{16} = 0.5625$. [M1 A1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Conditional probability and Bayes' theorem",
           "parts": [
             {
@@ -2475,8 +2468,8 @@
             "Compare $P(C \\cap D)$ with $P(C)P(D) = 0.20$."
           ],
           "solution": "(a) $P(C \\cap D) = 0.5 + 0.4 - 0.72 = 0.18$. [M1 A1]\n(b) $P(C)P(D) = 0.20 \\neq 0.18$, so $C$ and $D$ are not independent. [M1 A1]\n$P(C \\cap D') = 0.5 - 0.18 = 0.32$. [B1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Addition rule and independence",
           "parts": [
             {
@@ -2509,8 +2502,8 @@
             "Late by bus $= 70 - 49 = 21$; compare $P(\\text{On time}\\mid\\text{Train})$ with $P(\\text{On time})$."
           ],
           "solution": "(a) Total late $= 200 - (64 + 49 + 45) = 42$, so $P(\\text{late}) = \\frac{42}{200} = 0.21$. [M1 A1]\n(b) Late bus commuters $= 70 - 49 = 21$, so $P(\\text{Bus}\\mid\\text{late}) = \\frac{21}{42} = 0.5$. [M1 A1]\n(c) $P(\\text{On time}\\mid\\text{Train}) = \\frac{64}{80} = 0.80 \\neq 0.79 = P(\\text{On time})$, so not independent. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Two-way tables and conditional probability",
           "parts": [
             {
@@ -2541,8 +2534,8 @@
             "Maximum is $5$ means all $\\le 5$ minus all $\\le 4$: $\\left(\\frac{5}{6}\\right)^3 - \\left(\\frac{4}{6}\\right)^3$."
           ],
           "solution": "(a) $P(\\text{all different}) = \\frac{6 \\times 5 \\times 4}{216} = \\frac{5}{9}$. [M1 A1]\n(b) $P(\\text{at least two same}) = 1 - \\frac{5}{9} = \\frac{4}{9}$. [B1]\n$P(\\max = 5) = \\frac{5^3 - 4^3}{6^3} = \\frac{125 - 64}{216} = \\frac{61}{216}$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Combinatorial probability",
           "parts": [
             {
@@ -2570,8 +2563,8 @@
             "Pairs summing to $4$: $(1,3), (2,2), (3,1)$."
           ],
           "solution": "(a) $10c = 1 \\implies c = 0.1$. [M1 A1]\n(b) $P(X_1 + X_2 = 4) = P(1,3) + P(2,2) + P(3,1) = (0.4)(0.2) + (0.3)(0.3) + (0.2)(0.4)$. [M1 A1]\n$= 0.08 + 0.09 + 0.08 = 0.25$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Discrete distributions",
           "parts": [
             {
@@ -2666,7 +2659,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Distributions",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · sensor normal range",
           "answer": "0.8185",
           "tolerance": 0.0006
         },
@@ -2679,8 +2671,8 @@
             "For binomial: $\\mathrm{E}(X) = np$, $\\sigma = \\sqrt{np(1-p)}$."
           ],
           "solution": "(a) $P(X = 3) = \\binom{25}{3}(0.12)^3(0.88)^{22} \\approx 0.2387$. [M1 A1]\n(b) $P(X \\ge 5) = 1 - P(X \\le 4) = 1 - 0.8266 = 0.173$ (3 s.f.). [M1 A1]\n(c) $\\mu = 25(0.12) = 3$; $\\sigma = \\sqrt{25(0.12)(0.88)} = \\sqrt{2.64} \\approx 1.62$. [B1 B1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Binomial distribution",
           "parts": [
             {
@@ -2715,8 +2707,8 @@
             "Middle $95\\%$ corresponds to $\\pm 1.96\\sigma$."
           ],
           "solution": "(a) $P(M < 800) = \\Phi\\!\\left(-\\frac{10}{12}\\right) = \\Phi(-0.8333) \\approx 0.2023$. [M1 A1]\n(b) $810 \\pm 1.96(12) = [786.5, 833.5]\\text{ g}$. [M1 A1]\n(c) $P(M > 800)^3 = (1 - 0.2023)^3 = 0.7977^3 \\approx 0.508$. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Normal distribution",
           "parts": [
             {
@@ -2754,8 +2746,8 @@
             "Subtract the two equations to solve for $\\sigma$ first."
           ],
           "solution": "$\\frac{70 - \\mu}{\\sigma} = 0.8416$ and $\\frac{45 - \\mu}{\\sigma} = -1.2816$. [B1 B1 M1]\nSubtracting: $\\frac{25}{\\sigma} = 2.1232 \\implies \\sigma = \\frac{25}{2.1232} \\approx 11.8$. [M1 A1]\n$\\mu = 70 - 0.8416(11.775) \\approx 60.1$. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Inverse normal simultaneous equations",
           "parts": [
             {
@@ -2781,8 +2773,8 @@
             "Use $\\mathrm{E}(X) = \\frac{n+1}{2}$ and $\\mathrm{Var}(X) = \\frac{n^2 - 1}{12}$ (or calculate directly)."
           ],
           "solution": "(a) $P(X \\ge 6) = \\frac{3}{8}$. [B1]\n(b) $\\mathrm{E}(X) = \\frac{1 + 8}{2} = 4.5$. [M1 A1]\n$\\mathrm{Var}(X) = \\frac{8^2 - 1}{12} = \\frac{63}{12} = 5.25$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Discrete uniform distribution",
           "parts": [
             {
@@ -2813,8 +2805,8 @@
             "Standardise $62$ and $67$ with $\\text{SE} = 2$."
           ],
           "solution": "(a) $\\bar{X} \\sim \\mathrm{N}\\!\\left(64, \\frac{10^2}{25}\\right) = \\mathrm{N}(64, 2^2)$. [M1 A1]\n(b) $P(62 < \\bar{X} < 67) = P(-1 < Z < 1.5) = \\Phi(1.5) - \\Phi(-1)$. [M1 M1]\n$= 0.9332 - 0.1587 = 0.7745 \\approx 0.775$. [M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Sampling distribution of the mean",
           "parts": [
             {
@@ -2897,8 +2889,7 @@
           "solution": "$H_0:p=0.8$ and $H_1:p<0.8$. [B1]\nUnder $H_0$, $X\\sim B(10,0.8)$ and the p-value is $P(X\\le5)=0.0327935$. [M1 A1]\nReject $H_0$ because $0.0327935<0.05$. There is evidence of a lower survival probability. [A1]",
           "year": "",
           "paper": "",
-          "subtopic": "Hypothesis testing",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · small sample binomial"
+          "subtopic": "Hypothesis testing"
         },
         {
           "id": "math-ocrb-hyp-01",
@@ -2909,8 +2900,8 @@
             "Compute $P(X \\le 11)$ and compare with $0.05$."
           ],
           "solution": "$H_0: p = 0.75$, $H_1: p < 0.75$ where $p$ is the germination probability. [B1]\nUnder $H_0$, $X \\sim \\mathrm{B}(20, 0.75)$. [B1]\n$P(X \\le 11) \\approx 0.0409$. [M1 A1]\nSince $0.0409 < 0.05$, reject $H_0$. [M1]\nThere is sufficient evidence at the $5\\%$ level that the germination rate is lower than $75\\%$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "One-tailed binomial test"
         },
         {
@@ -2922,8 +2913,8 @@
             "Compare $|z| = \\left|\\frac{504.5 - 500}{2}\\right| = 2.25$ with $1.96$."
           ],
           "solution": "$H_0: \\mu = 500$, $H_1: \\mu \\neq 500$ (two-tailed, $2.5\\%$ per tail). [B1]\nUnder $H_0$, $\\bar{W} \\sim \\mathrm{N}(500, 8^2/16) = \\mathrm{N}(500, 2^2)$. [B1]\n$z = \\frac{504.5 - 500}{2} = 2.25$. [M1 A1]\nCritical value is $1.96$ (or two-tailed $p = 0.0244 < 0.05$). Since $2.25 > 1.96$, reject $H_0$. [M1 A1]\nSufficient evidence at the $5\\%$ level that the mean weight differs from $500\\text{ g}$. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Two-tailed normal mean test"
         },
         {
@@ -2935,8 +2926,8 @@
             "Compare $|r| = 0.52$ with $0.5140$."
           ],
           "solution": "$H_0: \\rho = 0$, $H_1: \\rho \\neq 0$ where $\\rho$ is the population correlation coefficient. [B1 B1]\nTwo-tailed $5\\%$ critical value for $n = 15$ is $\\pm 0.5140$. [B1]\nSince $|-0.52| = 0.52 > 0.5140$, reject $H_0$. [M1 A1]\nThere is sufficient evidence at the $5\\%$ level of linear correlation between $x$ and $y$. [A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Correlation hypothesis test"
         },
         {
@@ -2948,8 +2939,8 @@
             "$P(X \\ge k) = 1 - P(X \\le k - 1)$."
           ],
           "solution": "(a) Under $H_0$, $X \\sim \\mathrm{B}(18, \\frac{1}{6})$. [B1]\n$P(X \\ge 6) = 1 - P(X \\le 5) = 1 - 0.9329 = 0.0671 > 0.05$. [M1]\n$P(X \\ge 7) = 1 - P(X \\le 6) = 1 - 0.9766 = 0.0234 < 0.05$. [M1]\nCritical region: $X \\ge 7$. [A1]\n(b) Actual significance level $= 0.0234$ ($2.34\\%$). [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Binomial critical region",
           "parts": [
             {
@@ -2978,8 +2969,8 @@
             "Relate failing to reject $H_0$ to insufficient evidence / sample size."
           ],
           "solution": "The $p$-value is the probability, assuming $H_0$ is true, of obtaining a test statistic at least as extreme as the observed value. [B1 B1 B1]\nFailing to reject $H_0$ only means the sample did not provide strong enough evidence against $H_0$ at the chosen significance level (a small true difference might not be detected with a small sample). [B1 B1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/02",
+          "year": "",
+          "paper": "",
           "subtopic": "Interpreting p-values and conclusions"
         },
         {
@@ -3020,7 +3011,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Kinematics",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · accelerate and stop",
           "answer": "36",
           "unit": "m"
         },
@@ -3033,8 +3023,8 @@
             "In the final $1\\text{ s}$, treat motion backwards from rest: $s = \\frac{1}{2}|a|(1^2)$."
           ],
           "solution": "(a) $0 = 24^2 + 2a(48) \\implies a = -6\\text{ m s}^{-2}$ (deceleration $6\\text{ m s}^{-2}$). [M1 A1]\n$0 = 24 - 6t \\implies t = 4\\text{ s}$. [M1 A1]\n(b) Distance in final second $= \\frac{1}{2}(6)(1^2) = 3\\text{ m}$. [M1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Constant deceleration SUVAT",
           "parts": [
             {
@@ -3065,8 +3055,8 @@
             "Velocity changes sign at $t = 6$, so split distance into $[0, 6]$ and $[6, 8]$."
           ],
           "solution": "(a) $\\frac{\\mathrm{d}v}{\\mathrm{d}t} = 6 - 2t = 0 \\implies t = 3\\text{ s}$, $v_{\\max} = 9\\text{ m s}^{-1}$. [M1 A1]\n(b) $s(t) = 3t^2 - \\frac{1}{3}t^3$; at $t = 8$: $s(8) = 192 - \\frac{512}{3} = \\frac{64}{3}\\text{ m}$. [M1 A1]\nAt $t = 6$: $s(6) = 108 - 72 = 36\\text{ m}$. [B1]\nTotal distance $= 36 + \\left(36 - \\frac{64}{3}\\right) = \\frac{152}{3} \\approx 50.7\\text{ m}$. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "1D variable acceleration",
           "parts": [
             {
@@ -3101,14 +3091,18 @@
           "id": "math-ocrb-kin-03",
           "marks": 7,
           "prompt": "A football is kicked from level ground at $18\\text{ m s}^{-1}$ at an angle of $35^\\circ$ above the horizontal. Take $g = 9.8\\text{ m s}^{-2}$.\n(a) Find the horizontal range. (4)\n(b) Find the speed of the ball $1.5\\text{ s}$ after being kicked. (3)",
-          "diagram": {"svg": "<svg viewBox=\"12 159.9 341 117.3\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:409px\"><line x1=\"20\" y1=\"230\" x2=\"345\" y2=\"230\"/><line x1=\"26\" y1=\"230\" x2=\"20\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"230\" x2=\"32\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"230\" x2=\"44\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"230\" x2=\"56\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"230\" x2=\"68\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"230\" x2=\"80\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"230\" x2=\"92\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"230\" x2=\"104\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"230\" x2=\"116\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"230\" x2=\"128\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"230\" x2=\"140\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"230\" x2=\"152\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"230\" x2=\"164\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"230\" x2=\"176\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"230\" x2=\"188\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"230\" x2=\"200\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"230\" x2=\"212\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"230\" x2=\"224\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"230\" x2=\"236\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"230\" x2=\"248\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"230\" x2=\"260\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"230\" x2=\"272\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"230\" x2=\"284\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"302\" y1=\"230\" x2=\"296\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"314\" y1=\"230\" x2=\"308\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"326\" y1=\"230\" x2=\"320\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"338\" y1=\"230\" x2=\"332\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><path d=\"M45,226 Q180,131.5 315,226\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"226\" r=\"4\" fill=\"currentColor\"/><line x1=\"45\" y1=\"226\" x2=\"95\" y2=\"191\"/><polygon points=\"99.1,188.1 94.4,195.9 90.2,189.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"93.1\" y=\"179.1\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">18 m s⁻¹</text><line x1=\"45\" y1=\"226\" x2=\"115\" y2=\"226\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M79,226 A34,34 0 0 0 72.9,206.5\" stroke-width=\"1.5\"/><text x=\"83.1\" y=\"219\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">35°</text><line x1=\"45\" y1=\"250\" x2=\"315\" y2=\"250\" stroke-width=\"1\"/><polygon points=\"315,250 308.6,252.9 308.6,247.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"45,250 51.4,247.1 51.4,252.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"266\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">range</text></svg>", "alt": "A football kicked at 18 m s⁻¹, 35° above level ground.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"12 159.9 341 117.3\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:409px\"><line x1=\"20\" y1=\"230\" x2=\"345\" y2=\"230\"/><line x1=\"26\" y1=\"230\" x2=\"20\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"230\" x2=\"32\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"230\" x2=\"44\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"230\" x2=\"56\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"230\" x2=\"68\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"230\" x2=\"80\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"230\" x2=\"92\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"230\" x2=\"104\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"230\" x2=\"116\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"230\" x2=\"128\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"230\" x2=\"140\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"230\" x2=\"152\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"230\" x2=\"164\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"230\" x2=\"176\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"230\" x2=\"188\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"230\" x2=\"200\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"230\" x2=\"212\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"230\" x2=\"224\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"230\" x2=\"236\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"230\" x2=\"248\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"230\" x2=\"260\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"230\" x2=\"272\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"230\" x2=\"284\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"302\" y1=\"230\" x2=\"296\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"314\" y1=\"230\" x2=\"308\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"326\" y1=\"230\" x2=\"320\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"338\" y1=\"230\" x2=\"332\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><path d=\"M45,226 Q180,131.5 315,226\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><circle cx=\"45\" cy=\"226\" r=\"4\" fill=\"currentColor\"/><line x1=\"45\" y1=\"226\" x2=\"95\" y2=\"191\"/><polygon points=\"99.1,188.1 94.4,195.9 90.2,189.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"93.1\" y=\"179.1\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">18 m s⁻¹</text><line x1=\"45\" y1=\"226\" x2=\"115\" y2=\"226\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M79,226 A34,34 0 0 0 72.9,206.5\" stroke-width=\"1.5\"/><text x=\"83.1\" y=\"219\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">35°</text><line x1=\"45\" y1=\"250\" x2=\"315\" y2=\"250\" stroke-width=\"1\"/><polygon points=\"315,250 308.6,252.9 308.6,247.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"45,250 51.4,247.1 51.4,252.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"266\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">range</text></svg>",
+            "alt": "A football kicked at 18 m s⁻¹, 35° above level ground.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Range $= \\frac{U^2\\sin 2\\alpha}{g}$.",
             "At $t = 1.5$, find $v_x = 18\\cos 35^\\circ$ and $v_y = 18\\sin 35^\\circ - 9.8(1.5)$."
           ],
           "solution": "(a) $u_x = 18\\cos 35^\\circ \\approx 14.745$, $u_y = 18\\sin 35^\\circ \\approx 10.324$. [B1]\nTime of flight $= \\frac{2(10.324)}{9.8} \\approx 2.107\\text{ s}$. [M1 A1]\nRange $= 14.745 \\times 2.107 \\approx 31.1\\text{ m}$. [A1]\n(b) At $t = 1.5$: $v_y = 10.324 - 14.7 = -4.376\\text{ m s}^{-1}$. [M1]\nSpeed $= \\sqrt{14.745^2 + (-4.376)^2} \\approx 15.4\\text{ m s}^{-1}$. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Projectile range and speed",
           "parts": [
             {
@@ -3134,8 +3128,8 @@
             "Eliminate $t$ using $\\sin^2 2t + \\cos^2 2t = 1$."
           ],
           "solution": "(a) $\\mathbf{r} = \\left(\\frac{3}{2}\\sin 2t + c_1\\right)\\mathbf{i} + (-2\\cos 2t + c_2)\\mathbf{j}$. [M1 A1]\nAt $t = 0$: $c_1 = 0$, $-2 + c_2 = -2 \\implies c_2 = 0$, so $\\mathbf{r} = \\frac{3}{2}\\sin 2t\\,\\mathbf{i} - 2\\cos 2t\\,\\mathbf{j}$. [M1 A1]\n(b) $\\left(\\frac{2x}{3}\\right)^2 + \\left(\\frac{y}{2}\\right)^2 = 1 \\implies \\frac{4x^2}{9} + \\frac{y^2}{4} = 1$ (an ellipse). [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "2D trigonometric vector kinematics",
           "parts": [
             {
@@ -3157,8 +3151,8 @@
             "Check whether the $\\mathbf{j}$-components also match at that same time $t$."
           ],
           "solution": "$\\mathbf{r}_A = (2 + 3t)\\mathbf{i} + (5 + t)\\mathbf{j}$, $\\mathbf{r}_B = (10 - t)\\mathbf{i} + (-1 + 4t)\\mathbf{j}$. [B1 B1]\n$\\mathbf{i}$: $2 + 3t = 10 - t \\implies t = 2\\text{ hours}$. [M1]\nCheck $\\mathbf{j}$ at $t = 2$: $5 + 2 = 7$ and $-1 + 8 = 7$ (match!). [A1]\nThey collide at $t = 2\\text{ h}$ at position $(8\\mathbf{i} + 7\\mathbf{j})\\text{ km}$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Constant-velocity vector collision",
           "partial": true,
           "parts": [
@@ -3239,7 +3233,11 @@
           "id": "math-ocrb-n26-55",
           "marks": 8,
           "prompt": "A ball is kicked from level ground at 20 m s⁻¹, at an angle $\\alpha$ above the horizontal where $\\tan\\alpha = \\frac{3}{4}$. A wall 3 m high stands 24 m away. Take $g = 9.8$ m s⁻².\n(a) Show that the ball passes over the wall. (5)\n(b) Find the speed of the ball as it passes over the wall. (3)",
-          "diagram": {"svg": "<svg viewBox=\"12 158.1 341 119.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:409px\"><line x1=\"20\" y1=\"230\" x2=\"345\" y2=\"230\"/><line x1=\"26\" y1=\"230\" x2=\"20\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"230\" x2=\"32\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"230\" x2=\"44\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"230\" x2=\"56\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"230\" x2=\"68\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"230\" x2=\"80\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"230\" x2=\"92\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"230\" x2=\"104\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"230\" x2=\"116\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"230\" x2=\"128\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"230\" x2=\"140\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"230\" x2=\"152\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"230\" x2=\"164\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"230\" x2=\"176\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"230\" x2=\"188\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"230\" x2=\"200\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"230\" x2=\"212\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"230\" x2=\"224\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"230\" x2=\"236\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"230\" x2=\"248\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"230\" x2=\"260\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"230\" x2=\"272\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"230\" x2=\"284\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"302\" y1=\"230\" x2=\"296\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"314\" y1=\"230\" x2=\"308\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"326\" y1=\"230\" x2=\"320\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"338\" y1=\"230\" x2=\"332\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><circle cx=\"45\" cy=\"226\" r=\"4\" fill=\"currentColor\"/><line x1=\"45\" y1=\"226\" x2=\"93.7\" y2=\"189.3\"/><polygon points=\"97.7,186.3 93.4,194.2 88.9,188.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"91.7\" y=\"177.3\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 m s⁻¹</text><line x1=\"45\" y1=\"226\" x2=\"115\" y2=\"226\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M79,226 A34,34 0 0 0 72.2,205.5\" stroke-width=\"1.5\"/><text x=\"82.9\" y=\"218.3\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\"><tspan font-style=\"italic\">α</tspan></text><line x1=\"239.4\" y1=\"230\" x2=\"239.4\" y2=\"196\" stroke-width=\"4\"/><text x=\"247.4\" y=\"218\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">3 m</text><line x1=\"45\" y1=\"250\" x2=\"239.4\" y2=\"250\" stroke-width=\"1\"/><polygon points=\"239.4,250 233,252.9 233,247.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"45,250 51.4,247.1 51.4,252.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"142.2\" y=\"266\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">24 m</text></svg>", "alt": "A ball kicked from level ground at 20 m s⁻¹ at angle α above the horizontal. A 3 m wall stands 24 m away.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"12 158.1 341 119.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:409px\"><line x1=\"20\" y1=\"230\" x2=\"345\" y2=\"230\"/><line x1=\"26\" y1=\"230\" x2=\"20\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"230\" x2=\"32\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"230\" x2=\"44\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"230\" x2=\"56\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"230\" x2=\"68\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"230\" x2=\"80\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"230\" x2=\"92\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"230\" x2=\"104\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"230\" x2=\"116\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"230\" x2=\"128\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"230\" x2=\"140\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"230\" x2=\"152\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"230\" x2=\"164\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"230\" x2=\"176\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"230\" x2=\"188\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"230\" x2=\"200\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"230\" x2=\"212\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"230\" x2=\"224\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"230\" x2=\"236\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"230\" x2=\"248\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"230\" x2=\"260\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"230\" x2=\"272\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"230\" x2=\"284\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"302\" y1=\"230\" x2=\"296\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"314\" y1=\"230\" x2=\"308\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"326\" y1=\"230\" x2=\"320\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"338\" y1=\"230\" x2=\"332\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><circle cx=\"45\" cy=\"226\" r=\"4\" fill=\"currentColor\"/><line x1=\"45\" y1=\"226\" x2=\"93.7\" y2=\"189.3\"/><polygon points=\"97.7,186.3 93.4,194.2 88.9,188.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"91.7\" y=\"177.3\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">20 m s⁻¹</text><line x1=\"45\" y1=\"226\" x2=\"115\" y2=\"226\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M79,226 A34,34 0 0 0 72.2,205.5\" stroke-width=\"1.5\"/><text x=\"82.9\" y=\"218.3\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\"><tspan font-style=\"italic\">α</tspan></text><line x1=\"239.4\" y1=\"230\" x2=\"239.4\" y2=\"196\" stroke-width=\"4\"/><text x=\"247.4\" y=\"218\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">3 m</text><line x1=\"45\" y1=\"250\" x2=\"239.4\" y2=\"250\" stroke-width=\"1\"/><polygon points=\"239.4,250 233,252.9 233,247.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"45,250 51.4,247.1 51.4,252.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"142.2\" y=\"266\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">24 m</text></svg>",
+            "alt": "A ball kicked from level ground at 20 m s⁻¹ at angle α above the horizontal. A 3 m wall stands 24 m away.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "$\\tan\\alpha = \\frac{3}{4}$ comes from a 3-4-5 triangle, so $\\sin\\alpha = \\frac{3}{5}$ and $\\cos\\alpha = \\frac{4}{5}$.",
             "Use the horizontal motion to find the time, then the vertical motion to find the height.",
@@ -3266,7 +3264,11 @@
           "id": "math-ocrb-n26-56",
           "marks": 7,
           "prompt": "A stone is thrown horizontally from the top of a vertical cliff 44.1 m high and lands in the sea 36 m from the foot of the cliff. Take $g = 9.8$ m s⁻².\n(a) Find the time the stone is in the air. (2)\n(b) Find the speed at which it was thrown. (1)\n(c) Find the angle to the horizontal at which the stone is moving when it hits the sea. (3)\n(d) Air resistance has been ignored. How would including it change your answer to part (b)? (1)",
-          "diagram": {"svg": "<svg viewBox=\"22 17.8 306 247.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:367px\"><polyline points=\"30,50 110,50 110,210 30,210\"/><line x1=\"110\" y1=\"210\" x2=\"320\" y2=\"210\"/><line x1=\"40\" y1=\"50\" x2=\"33\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"50\" x2=\"43\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"50\" x2=\"53\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"70\" y1=\"50\" x2=\"63\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"50\" x2=\"73\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"90\" y1=\"50\" x2=\"83\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"100\" y1=\"50\" x2=\"93\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"50\" x2=\"103\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><circle cx=\"110\" cy=\"45\" r=\"4\" fill=\"currentColor\"/><line x1=\"114\" y1=\"45\" x2=\"167\" y2=\"45\"/><polygon points=\"172,45 163.8,48.7 163.8,41.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"143\" y=\"37\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">speed</text><path d=\"M110,45 Q200.0,45 290,210\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"50\" x2=\"92\" y2=\"210\" stroke-width=\"1\"/><polygon points=\"92,210 89.1,203.6 94.9,203.6\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"92,50 94.9,56.4 89.1,56.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"85\" y=\"135\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">44.1 m</text><text x=\"250\" y=\"254\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">sea</text><line x1=\"110\" y1=\"226\" x2=\"290\" y2=\"226\" stroke-width=\"1\"/><polygon points=\"290,226 283.6,228.9 283.6,223.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"110,226 116.4,223.1 116.4,228.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"242\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">36 m</text></svg>", "alt": "A stone thrown horizontally from a 44.1 m cliff, landing in the sea 36 m from its foot.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"22 17.8 306 247.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:367px\"><polyline points=\"30,50 110,50 110,210 30,210\"/><line x1=\"110\" y1=\"210\" x2=\"320\" y2=\"210\"/><line x1=\"40\" y1=\"50\" x2=\"33\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"50\" x2=\"43\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"50\" x2=\"53\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"70\" y1=\"50\" x2=\"63\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"50\" x2=\"73\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"90\" y1=\"50\" x2=\"83\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"100\" y1=\"50\" x2=\"93\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"50\" x2=\"103\" y2=\"57\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><circle cx=\"110\" cy=\"45\" r=\"4\" fill=\"currentColor\"/><line x1=\"114\" y1=\"45\" x2=\"167\" y2=\"45\"/><polygon points=\"172,45 163.8,48.7 163.8,41.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"143\" y=\"37\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">speed</text><path d=\"M110,45 Q200.0,45 290,210\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/><line x1=\"92\" y1=\"50\" x2=\"92\" y2=\"210\" stroke-width=\"1\"/><polygon points=\"92,210 89.1,203.6 94.9,203.6\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"92,50 94.9,56.4 89.1,56.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"85\" y=\"135\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">44.1 m</text><text x=\"250\" y=\"254\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">sea</text><line x1=\"110\" y1=\"226\" x2=\"290\" y2=\"226\" stroke-width=\"1\"/><polygon points=\"290,226 283.6,228.9 283.6,223.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"110,226 116.4,223.1 116.4,228.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"180\" y=\"242\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">36 m</text></svg>",
+            "alt": "A stone thrown horizontally from a 44.1 m cliff, landing in the sea 36 m from its foot.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Thrown horizontally means the starting vertical velocity is zero.",
             "The angle comes from the vertical and horizontal velocities at impact.",
@@ -3303,14 +3305,18 @@
           "id": "math-ocrb-force-01",
           "marks": 7,
           "prompt": "A sledge of mass $10\\text{ kg}$ is pulled along rough horizontal snow ($\\mu = 0.2$) by a rope at $30^\\circ$ above the horizontal with tension $40\\text{ N}$. Take $g = 9.8\\text{ m s}^{-2}$.\n(a) Find the normal reaction force from the snow. (2)\n(b) Find the acceleration of the sledge. (5)",
-          "diagram": {"svg": "<svg viewBox=\"12 64.8 296 120.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:355px\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\"/><line x1=\"26\" y1=\"150\" x2=\"20\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><polygon points=\"122,114 178,114 178,150 122,150\"/><line x1=\"178\" y1=\"132\" x2=\"244.7\" y2=\"93.5\"/><polygon points=\"249,91 243.7,98.3 240.1,91.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"253\" y=\"84\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">40 N</text><line x1=\"178\" y1=\"132\" x2=\"256\" y2=\"132\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M216,132 A38,38 0 0 0 210.9,113\" stroke-width=\"1.5\"/><text x=\"220.5\" y=\"125.6\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">30°</text><text x=\"150\" y=\"103\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10 kg</text><text x=\"150\" y=\"174\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">rough snow</text></svg>", "alt": "A 10 kg sledge on rough snow pulled with 40 N at 30° above the horizontal.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"12 64.8 296 120.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:355px\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\"/><line x1=\"26\" y1=\"150\" x2=\"20\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"38\" y1=\"150\" x2=\"32\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"50\" y1=\"150\" x2=\"44\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"62\" y1=\"150\" x2=\"56\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"74\" y1=\"150\" x2=\"68\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"86\" y1=\"150\" x2=\"80\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"98\" y1=\"150\" x2=\"92\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"110\" y1=\"150\" x2=\"104\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"122\" y1=\"150\" x2=\"116\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"134\" y1=\"150\" x2=\"128\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"146\" y1=\"150\" x2=\"140\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"158\" y1=\"150\" x2=\"152\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"170\" y1=\"150\" x2=\"164\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"182\" y1=\"150\" x2=\"176\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"194\" y1=\"150\" x2=\"188\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"206\" y1=\"150\" x2=\"200\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"218\" y1=\"150\" x2=\"212\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"230\" y1=\"150\" x2=\"224\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"242\" y1=\"150\" x2=\"236\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"254\" y1=\"150\" x2=\"248\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"266\" y1=\"150\" x2=\"260\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"278\" y1=\"150\" x2=\"272\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"150\" x2=\"284\" y2=\"157\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><polygon points=\"122,114 178,114 178,150 122,150\"/><line x1=\"178\" y1=\"132\" x2=\"244.7\" y2=\"93.5\"/><polygon points=\"249,91 243.7,98.3 240.1,91.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"253\" y=\"84\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">40 N</text><line x1=\"178\" y1=\"132\" x2=\"256\" y2=\"132\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><path d=\"M216,132 A38,38 0 0 0 210.9,113\" stroke-width=\"1.5\"/><text x=\"220.5\" y=\"125.6\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">30°</text><text x=\"150\" y=\"103\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">10 kg</text><text x=\"150\" y=\"174\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">rough snow</text></svg>",
+            "alt": "A 10 kg sledge on rough snow pulled with 40 N at 30° above the horizontal.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Vertically: $R + 40\\sin 30^\\circ = 10g$.",
             "Horizontally: $40\\cos 30^\\circ - \\mu R = 10a$."
           ],
           "solution": "(a) $R = 10(9.8) - 40\\sin 30^\\circ = 98 - 20 = 78\\text{ N}$. [M1 A1]\n(b) $F = 0.2 \\times 78 = 15.6\\text{ N}$. [M1 A1]\n$40\\cos 30^\\circ - 15.6 = 10a \\implies 34.641 - 15.6 = 10a$. [M1 A1]\n$a = 1.90\\text{ m s}^{-2}$. [A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Horizontal motion with inclined tension and friction",
           "parts": [
             {
@@ -3330,14 +3336,18 @@
           "id": "math-ocrb-force-02",
           "marks": 7,
           "prompt": "Two particles of masses $2\\text{ kg}$ and $5\\text{ kg}$ hang vertically at the ends of a light inextensible string passing over a smooth fixed pulley. The system is released from rest. Take $g = 9.8\\text{ m s}^{-2}$.\n(a) Find the acceleration of the particles and the tension in the string. (5)\n(b) Find the downward force exerted by the string on the pulley. (2)",
-          "diagram": {"svg": "<svg viewBox=\"65.8 -3 168.5 169\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:202px\"><line x1=\"110\" y1=\"12\" x2=\"190\" y2=\"12\"/><line x1=\"116\" y1=\"12\" x2=\"110\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"128\" y1=\"12\" x2=\"122\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"140\" y1=\"12\" x2=\"134\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"152\" y1=\"12\" x2=\"146\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164\" y1=\"12\" x2=\"158\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"176\" y1=\"12\" x2=\"170\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"188\" y1=\"12\" x2=\"182\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"50\"/><circle cx=\"150\" cy=\"50\" r=\"24\"/><circle cx=\"150\" cy=\"50\" r=\"2\" fill=\"currentColor\"/><line x1=\"126\" y1=\"50\" x2=\"126\" y2=\"130\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"50\" x2=\"174\" y2=\"130\" stroke-width=\"1.5\"/><polygon points=\"111,130 141,130 141,158 111,158\"/><polygon points=\"159,130 189,130 189,158 159,158\"/><text x=\"104\" y=\"149\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2 kg</text><text x=\"196\" y=\"149\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">5 kg</text></svg>", "alt": "Masses of 2 kg and 5 kg hanging on either side of a fixed pulley.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"65.8 -3 168.5 169\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:202px\"><line x1=\"110\" y1=\"12\" x2=\"190\" y2=\"12\"/><line x1=\"116\" y1=\"12\" x2=\"110\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"128\" y1=\"12\" x2=\"122\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"140\" y1=\"12\" x2=\"134\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"152\" y1=\"12\" x2=\"146\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164\" y1=\"12\" x2=\"158\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"176\" y1=\"12\" x2=\"170\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"188\" y1=\"12\" x2=\"182\" y2=\"5\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"50\"/><circle cx=\"150\" cy=\"50\" r=\"24\"/><circle cx=\"150\" cy=\"50\" r=\"2\" fill=\"currentColor\"/><line x1=\"126\" y1=\"50\" x2=\"126\" y2=\"130\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"50\" x2=\"174\" y2=\"130\" stroke-width=\"1.5\"/><polygon points=\"111,130 141,130 141,158 111,158\"/><polygon points=\"159,130 189,130 189,158 159,158\"/><text x=\"104\" y=\"149\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">2 kg</text><text x=\"196\" y=\"149\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">5 kg</text></svg>",
+            "alt": "Masses of 2 kg and 5 kg hanging on either side of a fixed pulley.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Write $5g - T = 5a$ and $T - 2g = 2a$.",
             "Force on the pulley is $2T$ downwards."
           ],
           "solution": "(a) $5g - T = 5a$ and $T - 2g = 2a$. [M1 M1]\nAdding: $3g = 7a \\implies a = \\frac{3}{7}(9.8) = 4.2\\text{ m s}^{-2}$. [M1 A1]\n$T = 2(9.8 + 4.2) = 28\\text{ N}$. [A1]\n(b) Force on pulley $= 2T = 56\\text{ N}$ vertically downwards. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Atwood machine pulley",
           "alt": [
             {
@@ -3369,14 +3379,18 @@
           "id": "math-ocrb-force-03",
           "marks": 7,
           "prompt": "A parcel of mass $4\\text{ kg}$ is projected up a rough slope inclined at $25^\\circ$ to the horizontal ($\\mu = 0.3$) with initial speed $8\\text{ m s}^{-1}$. Take $g = 9.8\\text{ m s}^{-2}$.\n(a) Find the deceleration of the parcel as it moves up the slope. (4)\n(b) Find how far up the slope it travels before coming to rest, and determine whether it then slides back down. (3)",
-          "diagram": {"svg": "<svg viewBox=\"22 69.1 301 148.9\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:361px\"><polygon points=\"30,210 315,210 315,77.1\"/><path d=\"M82,210 A52,52 0 0 0 77.1,188\" stroke-width=\"1.5\"/><text x=\"89.6\" y=\"201.8\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">25°</text><polygon points=\"97.4,178.6 133.6,161.7 122.2,137.2 86,154.1\"/><text x=\"94.6\" y=\"131.9\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4 kg</text><line x1=\"139.7\" y1=\"136.8\" x2=\"176.8\" y2=\"119.5\"/><polygon points=\"181.4,117.3 175.5,124.1 172.4,117.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"176.3\" y=\"104.5\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">8 m s⁻¹</text></svg>", "alt": "A 4 kg parcel projected up a 25° slope at 8 m s⁻¹.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"22 69.1 301 148.9\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:361px\"><polygon points=\"30,210 315,210 315,77.1\"/><path d=\"M82,210 A52,52 0 0 0 77.1,188\" stroke-width=\"1.5\"/><text x=\"89.6\" y=\"201.8\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">25°</text><polygon points=\"97.4,178.6 133.6,161.7 122.2,137.2 86,154.1\"/><text x=\"94.6\" y=\"131.9\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4 kg</text><line x1=\"139.7\" y1=\"136.8\" x2=\"176.8\" y2=\"119.5\"/><polygon points=\"181.4,117.3 175.5,124.1 172.4,117.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"176.3\" y=\"104.5\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">8 m s⁻¹</text></svg>",
+            "alt": "A 4 kg parcel projected up a 25° slope at 8 m s⁻¹.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Going up, both gravity component $mg\\sin 25^\\circ$ and friction $\\mu mg\\cos 25^\\circ$ act down the slope.",
             "At rest, compare $mg\\sin 25^\\circ$ with $\\mu mg\\cos 25^\\circ$ (i.e. compare $\\tan 25^\\circ$ with $\\mu$)."
           ],
           "solution": "(a) $R = 4g\\cos 25^\\circ$, so $a = -g(\\sin 25^\\circ + 0.3\\cos 25^\\circ)$. [M1 M1]\n$a = -9.8(0.4226 + 0.2719) = -6.81\\text{ m s}^{-2}$ (deceleration $6.81\\text{ m s}^{-2}$). [M1 A1]\n(b) $0 = 8^2 - 2(6.806)s \\implies s = 4.70\\text{ m}$. [M1 A1]\nSince $\\tan 25^\\circ \\approx 0.466 > 0.3 = \\mu$, gravity exceeds max friction, so it slides back down. [B1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Motion up a rough inclined plane",
           "parts": [
             {
@@ -3413,8 +3427,8 @@
             "Removing $\\mathbf{F}$ leaves resultant $-\\mathbf{F}$."
           ],
           "solution": "(a) $\\mathbf{F} = -(5 - 9)\\mathbf{i} - (-2 + 5)\\mathbf{j} = (4\\mathbf{i} - 3\\mathbf{j})\\text{ N}$. [M1 A1]\n(b) Resultant force $= -\\mathbf{F} = (-4\\mathbf{i} + 3\\mathbf{j})\\text{ N}$, magnitude $5\\text{ N}$. [M1 A1]\n$|\\mathbf{a}| = \\frac{5}{3}\\text{ m s}^{-2}$. [A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Equilibrium and removing a force",
           "parts": [
             {
@@ -3439,8 +3453,8 @@
             "Solve $v(t) = 0$ for $t > 0$."
           ],
           "solution": "$a = \\frac{6 - 2t}{0.5} = 12 - 4t$. [B1]\n$v = 12t - 2t^2$ (since $v(0) = 0$). [M1 A1]\nAt rest again: $2t(6 - t) = 0 \\implies t = 6\\text{ s}$. [A1]\n$s = \\int_0^6 (12t - 2t^2)\\,\\mathrm{d}t = \\left[6t^2 - \\frac{2}{3}t^3\\right]_0^6 = 216 - 144 = 72\\text{ m}$. [M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Variable force and Newton's second law",
           "parts": [
             {
@@ -3461,7 +3475,11 @@
           "id": "math-ocrb-n26-53",
           "marks": 9,
           "prompt": "A car of mass 1200 kg pulls a trailer of mass 400 kg along a straight horizontal road with a light, inextensible tow rope that is parallel to the road. The driving force is 3000 N. The resistance to motion is 500 N on the car and 300 N on the trailer.\n(a) Find the acceleration of the car. (3)\n(b) Find the tension in the rope. (2)\n(c) The rope breaks when the speed is 12 m s⁻¹. Find how far the trailer travels after this before it stops, assuming that the resistance stays the same. (4)",
-          "diagram": {"svg": "<svg viewBox=\"-3 60.8 366 104.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:439px\"><line x1=\"5\" y1=\"130\" x2=\"355\" y2=\"130\"/><line x1=\"11\" y1=\"130\" x2=\"5\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"23\" y1=\"130\" x2=\"17\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"35\" y1=\"130\" x2=\"29\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"47\" y1=\"130\" x2=\"41\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"59\" y1=\"130\" x2=\"53\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"71\" y1=\"130\" x2=\"65\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"83\" y1=\"130\" x2=\"77\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"95\" y1=\"130\" x2=\"89\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"107\" y1=\"130\" x2=\"101\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"119\" y1=\"130\" x2=\"113\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"131\" y1=\"130\" x2=\"125\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"143\" y1=\"130\" x2=\"137\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"155\" y1=\"130\" x2=\"149\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"167\" y1=\"130\" x2=\"161\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"179\" y1=\"130\" x2=\"173\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"191\" y1=\"130\" x2=\"185\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"203\" y1=\"130\" x2=\"197\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"215\" y1=\"130\" x2=\"209\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"227\" y1=\"130\" x2=\"221\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"239\" y1=\"130\" x2=\"233\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"251\" y1=\"130\" x2=\"245\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"263\" y1=\"130\" x2=\"257\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"275\" y1=\"130\" x2=\"269\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"287\" y1=\"130\" x2=\"281\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"299\" y1=\"130\" x2=\"293\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"311\" y1=\"130\" x2=\"305\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"323\" y1=\"130\" x2=\"317\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"335\" y1=\"130\" x2=\"329\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"347\" y1=\"130\" x2=\"341\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><polygon points=\"58,96 128,96 128,122 58,122\"/><circle cx=\"93\" cy=\"122\" r=\"8\"/><polygon points=\"195,122 275,122 275,108 258,104 247,88 215,88 206,105 195,107\"/><circle cx=\"213\" cy=\"122\" r=\"8\"/><circle cx=\"257\" cy=\"122\" r=\"8\"/><line x1=\"128\" y1=\"116\" x2=\"195\" y2=\"116\"/><text x=\"161\" y=\"109\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">rope</text><line x1=\"275\" y1=\"115\" x2=\"314\" y2=\"115\"/><polygon points=\"319,115 310.8,118.7 310.8,111.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"307\" y=\"105\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3000 N</text><text x=\"93\" y=\"88\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">400 kg</text><text x=\"233\" y=\"80\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1200 kg</text><line x1=\"58\" y1=\"110\" x2=\"25\" y2=\"110\"/><polygon points=\"20,110 28.2,106.3 28.2,113.7\" fill=\"currentColor\" stroke=\"none\"/><text x=\"34\" y=\"100\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">300 N</text><line x1=\"201\" y1=\"98\" x2=\"168\" y2=\"98\"/><polygon points=\"163,98 171.2,94.3 171.2,101.7\" fill=\"currentColor\" stroke=\"none\"/><text x=\"177\" y=\"90\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">500 N</text><text x=\"93\" y=\"154\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">trailer</text><text x=\"235\" y=\"154\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">car</text></svg>", "alt": "A 1200 kg car towing a 400 kg trailer with a level rope. The driving force is 3000 N. The resistance is 500 N on the car and 300 N on the trailer.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"-3 60.8 366 104.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:439px\"><line x1=\"5\" y1=\"130\" x2=\"355\" y2=\"130\"/><line x1=\"11\" y1=\"130\" x2=\"5\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"23\" y1=\"130\" x2=\"17\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"35\" y1=\"130\" x2=\"29\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"47\" y1=\"130\" x2=\"41\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"59\" y1=\"130\" x2=\"53\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"71\" y1=\"130\" x2=\"65\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"83\" y1=\"130\" x2=\"77\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"95\" y1=\"130\" x2=\"89\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"107\" y1=\"130\" x2=\"101\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"119\" y1=\"130\" x2=\"113\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"131\" y1=\"130\" x2=\"125\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"143\" y1=\"130\" x2=\"137\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"155\" y1=\"130\" x2=\"149\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"167\" y1=\"130\" x2=\"161\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"179\" y1=\"130\" x2=\"173\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"191\" y1=\"130\" x2=\"185\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"203\" y1=\"130\" x2=\"197\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"215\" y1=\"130\" x2=\"209\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"227\" y1=\"130\" x2=\"221\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"239\" y1=\"130\" x2=\"233\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"251\" y1=\"130\" x2=\"245\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"263\" y1=\"130\" x2=\"257\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"275\" y1=\"130\" x2=\"269\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"287\" y1=\"130\" x2=\"281\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"299\" y1=\"130\" x2=\"293\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"311\" y1=\"130\" x2=\"305\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"323\" y1=\"130\" x2=\"317\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"335\" y1=\"130\" x2=\"329\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"347\" y1=\"130\" x2=\"341\" y2=\"137\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><polygon points=\"58,96 128,96 128,122 58,122\"/><circle cx=\"93\" cy=\"122\" r=\"8\"/><polygon points=\"195,122 275,122 275,108 258,104 247,88 215,88 206,105 195,107\"/><circle cx=\"213\" cy=\"122\" r=\"8\"/><circle cx=\"257\" cy=\"122\" r=\"8\"/><line x1=\"128\" y1=\"116\" x2=\"195\" y2=\"116\"/><text x=\"161\" y=\"109\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">rope</text><line x1=\"275\" y1=\"115\" x2=\"314\" y2=\"115\"/><polygon points=\"319,115 310.8,118.7 310.8,111.3\" fill=\"currentColor\" stroke=\"none\"/><text x=\"307\" y=\"105\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3000 N</text><text x=\"93\" y=\"88\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">400 kg</text><text x=\"233\" y=\"80\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1200 kg</text><line x1=\"58\" y1=\"110\" x2=\"25\" y2=\"110\"/><polygon points=\"20,110 28.2,106.3 28.2,113.7\" fill=\"currentColor\" stroke=\"none\"/><text x=\"34\" y=\"100\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">300 N</text><line x1=\"201\" y1=\"98\" x2=\"168\" y2=\"98\"/><polygon points=\"163,98 171.2,94.3 171.2,101.7\" fill=\"currentColor\" stroke=\"none\"/><text x=\"177\" y=\"90\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">500 N</text><text x=\"93\" y=\"154\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">trailer</text><text x=\"235\" y=\"154\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">car</text></svg>",
+            "alt": "A 1200 kg car towing a 400 kg trailer with a level rope. The driving force is 3000 N. The resistance is 500 N on the car and 300 N on the trailer.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Treat the car and trailer as one object to find the acceleration. The tension cancels out.",
             "For the tension, look at the trailer on its own.",
@@ -3496,7 +3514,11 @@
           "id": "math-ocrb-n26-54",
           "marks": 9,
           "prompt": "A box of mass 5 kg is on a rough plane inclined at $\\alpha$ to the horizontal, where $\\sin\\alpha = \\frac{3}{5}$. The coefficient of friction is 0.25. A rope parallel to the plane pulls the box up the slope with force $P$ newtons. Take $g = 9.8$ m s⁻².\n(a) Find the smallest value of $P$ that stops the box from sliding down. (5)\n(b) Find the value of $P$ that makes the box accelerate up the plane at 0.5 m s⁻². (4)",
-          "diagram": {"svg": "<svg viewBox=\"22 37 235.8 181\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:283px\"><polygon points=\"30,210 249.8,210 249.8,45\"/><path d=\"M82,210 A52,52 0 0 0 71.6,178.8\" stroke-width=\"1.5\"/><text x=\"87.9\" y=\"195.7\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\"><tspan font-style=\"italic\">α</tspan></text><polygon points=\"106.3,152.7 138.3,128.7 122.1,107.1 90.1,131.1\"/><text x=\"94.3\" y=\"106.7\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5 kg</text><line x1=\"131.5\" y1=\"116.3\" x2=\"162.7\" y2=\"92.9\"/><polygon points=\"166.7,89.9 162.3,97.7 157.9,91.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160.7\" y=\"79.9\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\"><tspan font-style=\"italic\">P</tspan></text></svg>", "alt": "A 5 kg box on a slope at angle α, pulled up the slope by a force P parallel to it.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"22 37 235.8 181\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:283px\"><polygon points=\"30,210 249.8,210 249.8,45\"/><path d=\"M82,210 A52,52 0 0 0 71.6,178.8\" stroke-width=\"1.5\"/><text x=\"87.9\" y=\"195.7\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\"><tspan font-style=\"italic\">α</tspan></text><polygon points=\"106.3,152.7 138.3,128.7 122.1,107.1 90.1,131.1\"/><text x=\"94.3\" y=\"106.7\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5 kg</text><line x1=\"131.5\" y1=\"116.3\" x2=\"162.7\" y2=\"92.9\"/><polygon points=\"166.7,89.9 162.3,97.7 157.9,91.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160.7\" y=\"79.9\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\"><tspan font-style=\"italic\">P</tspan></text></svg>",
+            "alt": "A 5 kg box on a slope at angle α, pulled up the slope by a force P parallel to it.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Resolve at right angles to the plane to get the reaction, then use friction $= \\mu R$ at its limit.",
             "Friction always acts against the way the box moves or is about to move. Its direction is different in (a) and (b)."
@@ -3530,7 +3552,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Moments",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · two support beam",
           "diagram": {
             "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" viewBox=\"0 0 462 200\" width=\"462\"><g fill=\"currentColor\" font-family=\"system-ui,sans-serif\" font-size=\"14\"><rect x=\"51\" y=\"83\" width=\"360\" height=\"11\" fill=\"currentColor\" fill-opacity=\".14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M40 126L51 95 62 126Z M400 126L411 95 422 126Z M231 57V79l-4-6m4 6l4-6 M366 57V79l-4-6m4 6l4-6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"194\" y=\"44\" >Beam weight</text><text x=\"345\" y=\"44\" >100 N</text><line x1=\"51\" y1=\"150\" x2=\"411\" y2=\"150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"51\" y1=\"144\" x2=\"51\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"231\" y1=\"144\" x2=\"231\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"366\" y1=\"144\" x2=\"366\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"411\" y1=\"144\" x2=\"411\" y2=\"156\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"46\" y=\"175\" >0</text><text x=\"215\" y=\"175\" >2 m</text><text x=\"343\" y=\"175\" >3.5 m</text><text x=\"402\" y=\"175\" >4 m</text></g></svg>",
             "alt": "Horizontal beam supported at both ends. Its weight acts at the midpoint, 2 metres from the left, and a 100 newton load acts 3.5 metres from the left."
@@ -3554,14 +3575,18 @@
           "id": "math-ocrb-mom-01",
           "marks": 6,
           "prompt": "A uniform beam $AB$ of length $4\\text{ m}$ and mass $12\\text{ kg}$ rests horizontally on supports at $C$ and $D$ where $AC = 0.5\\text{ m}$ and $AD = 3.5\\text{ m}$. A mass of $8\\text{ kg}$ is placed at $B$. Take $g = 9.8\\text{ m s}^{-2}$.\nFind the reaction forces at $C$ and $D$. (6)",
-          "diagram": {"svg": "<svg viewBox=\"16.2 8.8 347.6 219.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:417px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"352\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><polygon points=\"76.2,109 66.2,127 86.2,127\"/><text x=\"76.2\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><polygon points=\"293.8,109 283.8,127 303.8,127\"/><text x=\"293.8\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">D</tspan></text><polygon points=\"317,78 343,78 343,100 317,100\"/><text x=\"330\" y=\"71\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform beam, 12 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"76.2\" y1=\"156\" x2=\"76.2\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"76.2\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"76.2,163 69.9,165.9 69.9,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"58.1\" y=\"179\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.5 m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"293.8\" y1=\"182\" x2=\"293.8\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"293.8\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"293.8,189 287.4,191.9 287.4,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"166.9\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.5 m</text><line x1=\"40\" y1=\"208\" x2=\"40\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"208\" x2=\"330\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"215\" x2=\"330\" y2=\"215\" stroke-width=\"1\"/><polygon points=\"330,215 323.6,217.9 323.6,212.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,215 46.4,212.1 46.4,217.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"210\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4 m</text></svg>", "alt": "A level 4 m beam AB on supports at C, 0.5 m from A, and D, 3.5 m from A. An 8 kg mass is at B.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"16.2 8.8 347.6 219.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:417px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"352\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><polygon points=\"76.2,109 66.2,127 86.2,127\"/><text x=\"76.2\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><polygon points=\"293.8,109 283.8,127 303.8,127\"/><text x=\"293.8\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">D</tspan></text><polygon points=\"317,78 343,78 343,100 317,100\"/><text x=\"330\" y=\"71\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">8 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform beam, 12 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"76.2\" y1=\"156\" x2=\"76.2\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"76.2\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"76.2,163 69.9,165.9 69.9,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"58.1\" y=\"179\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.5 m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"293.8\" y1=\"182\" x2=\"293.8\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"293.8\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"293.8,189 287.4,191.9 287.4,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"166.9\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3.5 m</text><line x1=\"40\" y1=\"208\" x2=\"40\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"208\" x2=\"330\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"215\" x2=\"330\" y2=\"215\" stroke-width=\"1\"/><polygon points=\"330,215 323.6,217.9 323.6,212.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,215 46.4,212.1 46.4,217.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"210\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4 m</text></svg>",
+            "alt": "A level 4 m beam AB on supports at C, 0.5 m from A, and D, 3.5 m from A. An 8 kg mass is at B.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Take moments about $C$: $CD = 3\\text{ m}$, midpoint is $1.5\\text{ m}$ from $C$, $B$ is $3.5\\text{ m}$ from $C$.",
             "Use $R_C + R_D = 20g$."
           ],
           "solution": "Moments about $C$: $3R_D = 12g(1.5) + 8g(3.5) = 18g + 28g = 46g$. [M1 M1]\n$R_D = \\frac{46(9.8)}{3} \\approx 150.3\\text{ N}$. [A1]\nVertically: $R_C = 20(9.8) - 150.27 = 45.7\\text{ N}$. [M1 M1 A1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Uniform beam on two supports",
           "alt": [
             {
@@ -3590,14 +3615,18 @@
           "id": "math-ocrb-mom-02",
           "marks": 7,
           "prompt": "A uniform ladder of length $6\\text{ m}$ and weight $200\\text{ N}$ leans against a smooth vertical wall at $65^\\circ$ to rough horizontal ground. A person of weight $700\\text{ N}$ stands $4\\text{ m}$ up the ladder from the base.\nFind the minimum coefficient of friction $\\mu$ between the ladder and the ground for equilibrium. (7)",
-          "diagram": {"svg": "<svg viewBox=\"27 12.7 269.7 252.3\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:324px\"><line x1=\"35\" y1=\"230\" x2=\"164.5\" y2=\"230\"/><line x1=\"41\" y1=\"230\" x2=\"35\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"53\" y1=\"230\" x2=\"47\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"65\" y1=\"230\" x2=\"59\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"77\" y1=\"230\" x2=\"71\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"89\" y1=\"230\" x2=\"83\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"101\" y1=\"230\" x2=\"95\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"113\" y1=\"230\" x2=\"107\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"125\" y1=\"230\" x2=\"119\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"137\" y1=\"230\" x2=\"131\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"149\" y1=\"230\" x2=\"143\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"161\" y1=\"230\" x2=\"155\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"230\" x2=\"164.5\" y2=\"20.7\"/><line x1=\"164.5\" y1=\"224\" x2=\"171.5\" y2=\"230\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"212\" x2=\"171.5\" y2=\"218\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"200\" x2=\"171.5\" y2=\"206\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"188\" x2=\"171.5\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"176\" x2=\"171.5\" y2=\"182\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"164\" x2=\"171.5\" y2=\"170\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"152\" x2=\"171.5\" y2=\"158\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"140\" x2=\"171.5\" y2=\"146\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"128\" x2=\"171.5\" y2=\"134\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"116\" x2=\"171.5\" y2=\"122\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"104\" x2=\"171.5\" y2=\"110\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"92\" x2=\"171.5\" y2=\"98\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"80\" x2=\"171.5\" y2=\"86\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"68\" x2=\"171.5\" y2=\"74\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"56\" x2=\"171.5\" y2=\"62\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"44\" x2=\"171.5\" y2=\"50\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"32\" x2=\"171.5\" y2=\"38\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"230\" x2=\"164.5\" y2=\"48.7\" stroke-width=\"4\"/><path d=\"M112,230 A32,32 0 0 0 93.5,201\" stroke-width=\"1.5\"/><text x=\"122.2\" y=\"208.1\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">65°</text><circle cx=\"131.3\" cy=\"73.8\" r=\"4.5\"/><line x1=\"131.3\" y1=\"78.3\" x2=\"131.3\" y2=\"94.5\"/><line x1=\"124.1\" y1=\"84.6\" x2=\"138.5\" y2=\"84.6\"/><line x1=\"131.3\" y1=\"94.5\" x2=\"125.9\" y2=\"106.2\"/><line x1=\"131.3\" y1=\"94.5\" x2=\"136.7\" y2=\"106.2\"/><text x=\"116.3\" y=\"87.2\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">700 N</text><line x1=\"68.2\" y1=\"224.5\" x2=\"120.3\" y2=\"112.7\" stroke-width=\"1\"/><polygon points=\"120.3,112.7 120.2,119.7 115.1,117.3\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"68.2,224.5 68.3,217.5 73.5,219.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"86.3\" y=\"164.6\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4 m</text><text x=\"178.5\" y=\"160\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">smooth wall</text><text x=\"38\" y=\"254\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">rough ground</text><text x=\"178.5\" y=\"136\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">ladder 200 N, 6 m</text></svg>", "alt": "A 6 m ladder leaning on a smooth wall at 65° to rough ground. A person of weight 700 N stands 4 m up the ladder.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"27 12.7 269.7 252.3\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:324px\"><line x1=\"35\" y1=\"230\" x2=\"164.5\" y2=\"230\"/><line x1=\"41\" y1=\"230\" x2=\"35\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"53\" y1=\"230\" x2=\"47\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"65\" y1=\"230\" x2=\"59\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"77\" y1=\"230\" x2=\"71\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"89\" y1=\"230\" x2=\"83\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"101\" y1=\"230\" x2=\"95\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"113\" y1=\"230\" x2=\"107\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"125\" y1=\"230\" x2=\"119\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"137\" y1=\"230\" x2=\"131\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"149\" y1=\"230\" x2=\"143\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"161\" y1=\"230\" x2=\"155\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"230\" x2=\"164.5\" y2=\"20.7\"/><line x1=\"164.5\" y1=\"224\" x2=\"171.5\" y2=\"230\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"212\" x2=\"171.5\" y2=\"218\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"200\" x2=\"171.5\" y2=\"206\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"188\" x2=\"171.5\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"176\" x2=\"171.5\" y2=\"182\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"164\" x2=\"171.5\" y2=\"170\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"152\" x2=\"171.5\" y2=\"158\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"140\" x2=\"171.5\" y2=\"146\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"128\" x2=\"171.5\" y2=\"134\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"116\" x2=\"171.5\" y2=\"122\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"104\" x2=\"171.5\" y2=\"110\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"92\" x2=\"171.5\" y2=\"98\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"80\" x2=\"171.5\" y2=\"86\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"68\" x2=\"171.5\" y2=\"74\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"56\" x2=\"171.5\" y2=\"62\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"44\" x2=\"171.5\" y2=\"50\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"164.5\" y1=\"32\" x2=\"171.5\" y2=\"38\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"230\" x2=\"164.5\" y2=\"48.7\" stroke-width=\"4\"/><path d=\"M112,230 A32,32 0 0 0 93.5,201\" stroke-width=\"1.5\"/><text x=\"122.2\" y=\"208.1\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">65°</text><circle cx=\"131.3\" cy=\"73.8\" r=\"4.5\"/><line x1=\"131.3\" y1=\"78.3\" x2=\"131.3\" y2=\"94.5\"/><line x1=\"124.1\" y1=\"84.6\" x2=\"138.5\" y2=\"84.6\"/><line x1=\"131.3\" y1=\"94.5\" x2=\"125.9\" y2=\"106.2\"/><line x1=\"131.3\" y1=\"94.5\" x2=\"136.7\" y2=\"106.2\"/><text x=\"116.3\" y=\"87.2\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">700 N</text><line x1=\"68.2\" y1=\"224.5\" x2=\"120.3\" y2=\"112.7\" stroke-width=\"1\"/><polygon points=\"120.3,112.7 120.2,119.7 115.1,117.3\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"68.2,224.5 68.3,217.5 73.5,219.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"86.3\" y=\"164.6\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">4 m</text><text x=\"178.5\" y=\"160\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">smooth wall</text><text x=\"38\" y=\"254\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">rough ground</text><text x=\"178.5\" y=\"136\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">ladder 200 N, 6 m</text></svg>",
+            "alt": "A 6 m ladder leaning on a smooth wall at 65° to rough ground. A person of weight 700 N stands 4 m up the ladder.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Take moments about the base to find the wall reaction $S$.",
             "Vertically $R = 900\\text{ N}$, horizontally $F = S$, and $\\mu \\ge \\frac{S}{R}$."
           ],
           "solution": "Vertically: $R = 200 + 700 = 900\\text{ N}$. [B1]\nMoments about base: $S(6\\sin 65^\\circ) = 200(3\\cos 65^\\circ) + 700(4\\cos 65^\\circ) = 3400\\cos 65^\\circ$. [M1 M1 A1]\n$S = \\frac{3400}{6\\tan 65^\\circ} \\approx 264.2\\text{ N}$. [A1]\n$\\mu \\ge \\frac{264.2}{900} \\approx 0.294$. [M1 A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Ladder with climber",
           "answer": "0.294",
           "relTol": 0.015
@@ -3606,14 +3635,18 @@
           "id": "math-ocrb-mom-03",
           "marks": 6,
           "prompt": "A non-uniform rod $AB$ of length $3\\text{ m}$ and weight $60\\text{ N}$ is held horizontally by two vertical strings at $A$ and $B$. When a weight of $30\\text{ N}$ is hung $0.5\\text{ m}$ from $B$, the tension at $B$ is $50\\text{ N}$.\nFind the distance of the rod's centre of mass from $A$. (6)",
-          "diagram": {"svg": "<svg viewBox=\"16 8.8 338 212.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:406px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"48\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"48\" x2=\"56\" y2=\"48\"/><line x1=\"30\" y1=\"48\" x2=\"24\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"42\" y1=\"48\" x2=\"36\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"54\" y1=\"48\" x2=\"48\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"49\" y=\"76\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">string</text><line x1=\"330\" y1=\"100\" x2=\"330\" y2=\"48\" stroke-width=\"1.5\"/><line x1=\"314\" y1=\"48\" x2=\"346\" y2=\"48\"/><line x1=\"320\" y1=\"48\" x2=\"314\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"332\" y1=\"48\" x2=\"326\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"344\" y1=\"48\" x2=\"338\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"321\" y=\"76\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">string</text><line x1=\"281.7\" y1=\"109\" x2=\"281.7\" y2=\"142\"/><polygon points=\"281.7,147 278,138.8 285.3,138.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"281.7\" y=\"162\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">30 N</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">non-uniform rod, 60 N</text><line x1=\"281.7\" y1=\"175\" x2=\"281.7\" y2=\"187\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"175\" x2=\"330\" y2=\"187\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"281.7\" y1=\"182\" x2=\"330\" y2=\"182\" stroke-width=\"1\"/><polygon points=\"330,182 323.6,184.9 323.6,179.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"281.7,182 288.1,179.1 288.1,184.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"305.8\" y=\"198\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.5 m</text><line x1=\"40\" y1=\"201\" x2=\"40\" y2=\"213\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"201\" x2=\"330\" y2=\"213\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"208\" x2=\"330\" y2=\"208\" stroke-width=\"1\"/><polygon points=\"330,208 323.6,210.9 323.6,205.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,208 46.4,205.1 46.4,210.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"203\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3 m</text></svg>", "alt": "A level 3 m rod AB hung from vertical strings at A and B, with a 30 N weight hung 0.5 m from B.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"16 8.8 338 212.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:406px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"48\" stroke-width=\"1.5\"/><line x1=\"24\" y1=\"48\" x2=\"56\" y2=\"48\"/><line x1=\"30\" y1=\"48\" x2=\"24\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"42\" y1=\"48\" x2=\"36\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"54\" y1=\"48\" x2=\"48\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"49\" y=\"76\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">string</text><line x1=\"330\" y1=\"100\" x2=\"330\" y2=\"48\" stroke-width=\"1.5\"/><line x1=\"314\" y1=\"48\" x2=\"346\" y2=\"48\"/><line x1=\"320\" y1=\"48\" x2=\"314\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"332\" y1=\"48\" x2=\"326\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"344\" y1=\"48\" x2=\"338\" y2=\"41\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><text x=\"321\" y=\"76\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">string</text><line x1=\"281.7\" y1=\"109\" x2=\"281.7\" y2=\"142\"/><polygon points=\"281.7,147 278,138.8 285.3,138.8\" fill=\"currentColor\" stroke=\"none\"/><text x=\"281.7\" y=\"162\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">30 N</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">non-uniform rod, 60 N</text><line x1=\"281.7\" y1=\"175\" x2=\"281.7\" y2=\"187\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"175\" x2=\"330\" y2=\"187\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"281.7\" y1=\"182\" x2=\"330\" y2=\"182\" stroke-width=\"1\"/><polygon points=\"330,182 323.6,184.9 323.6,179.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"281.7,182 288.1,179.1 288.1,184.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"305.8\" y=\"198\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.5 m</text><line x1=\"40\" y1=\"201\" x2=\"40\" y2=\"213\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"201\" x2=\"330\" y2=\"213\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"208\" x2=\"330\" y2=\"208\" stroke-width=\"1\"/><polygon points=\"330,208 323.6,210.9 323.6,205.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,208 46.4,205.1 46.4,210.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"203\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3 m</text></svg>",
+            "alt": "A level 3 m rod AB hung from vertical strings at A and B, with a 30 N weight hung 0.5 m from B.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Take moments about $A$: $3T_B = 60x + 30(2.5)$.",
             "Substitute $T_B = 50$ and solve for $x$."
           ],
           "solution": "Moments about $A$: $3(50) = 60x + 30(2.5)$. [M1 M1 A1]\n$150 = 60x + 75 \\implies 60x = 75$. [M1]\n$x = 1.25\\text{ m}$ from $A$. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Centre of mass of a non-uniform rod",
           "answer": "1.25",
           "unit": "m"
@@ -3622,14 +3655,18 @@
           "id": "math-ocrb-mom-04",
           "marks": 7,
           "prompt": "A uniform shelf $AB$ of length $1.2\\text{ m}$ and weight $50\\text{ N}$ is hinged to a wall at $A$ and supported horizontally by a light strut $CD$ attached from $C$ ($0.8\\text{ m}$ from $A$ along the shelf) to $D$ ($0.6\\text{ m}$ directly below $A$ on the wall).\n(a) Find the thrust $T$ in the strut $CD$. (4)\n(b) Find the horizontal and vertical components of the force at hinge $A$. (3)",
-          "diagram": {"svg": "<svg viewBox=\"-31.1 134 346.9 230.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:416px\"><line x1=\"60\" y1=\"142\" x2=\"60\" y2=\"319\"/><line x1=\"60\" y1=\"148\" x2=\"53\" y2=\"142\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"160\" x2=\"53\" y2=\"154\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"172\" x2=\"53\" y2=\"166\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"184\" x2=\"53\" y2=\"178\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"196\" x2=\"53\" y2=\"190\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"208\" x2=\"53\" y2=\"202\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"220\" x2=\"53\" y2=\"214\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"232\" x2=\"53\" y2=\"226\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"244\" x2=\"53\" y2=\"238\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"256\" x2=\"53\" y2=\"250\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"268\" x2=\"53\" y2=\"262\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"280\" x2=\"53\" y2=\"274\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"292\" x2=\"53\" y2=\"286\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"304\" x2=\"53\" y2=\"298\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"316\" x2=\"53\" y2=\"310\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"170\" x2=\"290\" y2=\"170\" stroke-width=\"5\"/><line x1=\"60\" y1=\"285\" x2=\"213.3\" y2=\"170\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"170\" r=\"4\" fill=\"currentColor\"/><text x=\"36\" y=\"175\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"304\" y=\"175\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><text x=\"36\" y=\"290\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">D</tspan></text><text x=\"213.3\" y=\"160\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><line x1=\"18\" y1=\"170\" x2=\"18\" y2=\"285\" stroke-width=\"1\"/><polygon points=\"18,285 15.1,278.6 20.9,278.6\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"18,170 20.9,176.4 15.1,176.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"12\" y=\"231.5\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.6 m</text><line x1=\"60\" y1=\"309\" x2=\"213.3\" y2=\"309\" stroke-width=\"1\"/><polygon points=\"213.3,309 206.9,311.9 206.9,306.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60,309 66.4,306.1 66.4,311.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"136.7\" y=\"325\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.8 m</text><line x1=\"60\" y1=\"337\" x2=\"290\" y2=\"337\" stroke-width=\"1\"/><polygon points=\"290,337 283.6,339.9 283.6,334.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60,337 66.4,334.1 66.4,339.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175\" y=\"353\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1.2 m</text></svg>", "alt": "A level 1.2 m shelf AB hinged to a wall at A. A strut runs from C, 0.8 m along the shelf, to D on the wall 0.6 m below A.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"-31.1 134 346.9 230.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:416px\"><line x1=\"60\" y1=\"142\" x2=\"60\" y2=\"319\"/><line x1=\"60\" y1=\"148\" x2=\"53\" y2=\"142\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"160\" x2=\"53\" y2=\"154\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"172\" x2=\"53\" y2=\"166\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"184\" x2=\"53\" y2=\"178\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"196\" x2=\"53\" y2=\"190\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"208\" x2=\"53\" y2=\"202\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"220\" x2=\"53\" y2=\"214\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"232\" x2=\"53\" y2=\"226\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"244\" x2=\"53\" y2=\"238\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"256\" x2=\"53\" y2=\"250\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"268\" x2=\"53\" y2=\"262\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"280\" x2=\"53\" y2=\"274\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"292\" x2=\"53\" y2=\"286\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"304\" x2=\"53\" y2=\"298\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"316\" x2=\"53\" y2=\"310\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"60\" y1=\"170\" x2=\"290\" y2=\"170\" stroke-width=\"5\"/><line x1=\"60\" y1=\"285\" x2=\"213.3\" y2=\"170\" stroke-width=\"3\"/><circle cx=\"60\" cy=\"170\" r=\"4\" fill=\"currentColor\"/><text x=\"36\" y=\"175\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"304\" y=\"175\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><text x=\"36\" y=\"290\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">D</tspan></text><text x=\"213.3\" y=\"160\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><line x1=\"18\" y1=\"170\" x2=\"18\" y2=\"285\" stroke-width=\"1\"/><polygon points=\"18,285 15.1,278.6 20.9,278.6\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"18,170 20.9,176.4 15.1,176.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"12\" y=\"231.5\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">0.6 m</text><line x1=\"60\" y1=\"309\" x2=\"213.3\" y2=\"309\" stroke-width=\"1\"/><polygon points=\"213.3,309 206.9,311.9 206.9,306.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60,309 66.4,306.1 66.4,311.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"136.7\" y=\"325\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">0.8 m</text><line x1=\"60\" y1=\"337\" x2=\"290\" y2=\"337\" stroke-width=\"1\"/><polygon points=\"290,337 283.6,339.9 283.6,334.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60,337 66.4,334.1 66.4,339.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"175\" y=\"353\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">1.2 m</text></svg>",
+            "alt": "A level 1.2 m shelf AB hinged to a wall at A. A strut runs from C, 0.8 m along the shelf, to D on the wall 0.6 m below A.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Notice $ACD$ is a $0.6\\text{-}0.8\\text{-}1.0$ ($3\\text{-}4\\text{-}5$) right triangle, so $\\sin\\theta = \\frac{3}{5}, \\cos\\theta = \\frac{4}{5}$.",
             "The strut pushes upwards and away from the wall along $\\overrightarrow{DC}$."
           ],
           "solution": "(a) $\\sin\\theta = \\frac{0.6}{1.0} = 0.6$, $\\cos\\theta = 0.8$. [B1]\nMoments about $A$: $(T\\sin\\theta)(0.8) = 50(0.6) \\implies 0.48T = 30 \\implies T = 62.5\\text{ N}$. [M1 M1 A1]\n(b) Horizontally: $H = T\\cos\\theta = 50\\text{ N}$ (into the wall). [M1]\nVertically: $V + T\\sin\\theta = 50 \\implies V = 50 - 37.5 = 12.5\\text{ N}$ (upwards). [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Hinged shelf supported by a strut",
           "parts": [
             {
@@ -3655,14 +3692,18 @@
           "id": "math-ocrb-mom-05",
           "marks": 5,
           "prompt": "A uniform seesaw $PQ$ of length $4\\text{ m}$ and mass $16\\text{ kg}$ pivots at its midpoint $O$. A child of mass $28\\text{ kg}$ sits at $P$.\nWhere must a second child of mass $35\\text{ kg}$ sit so the seesaw balances horizontally, and what is the reaction force at $O$? Take $g = 9.8\\text{ m s}^{-2}$. (5)",
-          "diagram": {"svg": "<svg viewBox=\"6.2 8.8 347.6 193.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:417px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"18\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">P</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">Q</tspan></text><polygon points=\"185,109 175,127 195,127\"/><text x=\"185\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">O</tspan></text><circle cx=\"40\" cy=\"64\" r=\"5\"/><line x1=\"40\" y1=\"69\" x2=\"40\" y2=\"87\"/><line x1=\"32\" y1=\"76\" x2=\"48\" y2=\"76\"/><line x1=\"40\" y1=\"87\" x2=\"34\" y2=\"100\"/><line x1=\"40\" y1=\"87\" x2=\"46\" y2=\"100\"/><text x=\"40\" y=\"52\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">28 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform seesaw, 16 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"185\" y1=\"156\" x2=\"185\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"185\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"185,163 178.6,165.9 178.6,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"112.5\" y=\"158\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2 m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"182\" x2=\"330\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"330\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"330,189 323.6,191.9 323.6,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4 m</text></svg>", "alt": "A level 4 m seesaw PQ on a pivot at its midpoint O. A 28 kg child is at P.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"6.2 8.8 347.6 193.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:417px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"18\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">P</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">Q</tspan></text><polygon points=\"185,109 175,127 195,127\"/><text x=\"185\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">O</tspan></text><circle cx=\"40\" cy=\"64\" r=\"5\"/><line x1=\"40\" y1=\"69\" x2=\"40\" y2=\"87\"/><line x1=\"32\" y1=\"76\" x2=\"48\" y2=\"76\"/><line x1=\"40\" y1=\"87\" x2=\"34\" y2=\"100\"/><line x1=\"40\" y1=\"87\" x2=\"46\" y2=\"100\"/><text x=\"40\" y=\"52\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">28 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform seesaw, 16 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"185\" y1=\"156\" x2=\"185\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"185\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"185,163 178.6,165.9 178.6,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"112.5\" y=\"158\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">2 m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"182\" x2=\"330\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"330\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"330,189 323.6,191.9 323.6,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">4 m</text></svg>",
+            "alt": "A level 4 m seesaw PQ on a pivot at its midpoint O. A 28 kg child is at P.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Take moments about $O$: $28g(2) = 35g(x)$.",
             "Reaction at $O$ supports all three masses."
           ],
           "solution": "Moments about $O$: $28g(2) = 35gx \\implies x = \\frac{56}{35} = 1.6\\text{ m}$ from $O$ towards $Q$. [M1 A1 A1]\nReaction at $O$: $R = (16 + 28 + 35)(9.8) = 79 \\times 9.8 = 774.2\\text{ N}$. [M1 A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/01",
+          "year": "",
+          "paper": "",
           "subtopic": "Balanced seesaw",
           "parts": [
             {
@@ -3684,7 +3725,11 @@
           "id": "math-ocrb-n26-57",
           "marks": 8,
           "prompt": "A uniform plank $AB$ of length 6 m and mass 30 kg rests horizontally on two supports, one at $A$ and one at $C$, where $AC = 5$ m. A painter of mass 70 kg stands on the plank at a distance $x$ m from $A$.\n(a) Find $x$ when the forces from the two supports are equal. (4)\n(b) Find the greatest value of $x$ for which the plank stays horizontal. (3)\n(c) State how you have used the fact that the plank is uniform. (1)",
-          "diagram": {"svg": "<svg viewBox=\"16.2 8.8 337.6 219.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:405px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><polygon points=\"40,109 30,127 50,127\"/><polygon points=\"281.7,109 271.7,127 291.7,127\"/><text x=\"281.7\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><circle cx=\"141.5\" cy=\"64\" r=\"5\"/><line x1=\"141.5\" y1=\"69\" x2=\"141.5\" y2=\"87\"/><line x1=\"133.5\" y1=\"76\" x2=\"149.5\" y2=\"76\"/><line x1=\"141.5\" y1=\"87\" x2=\"135.5\" y2=\"100\"/><line x1=\"141.5\" y1=\"87\" x2=\"147.5\" y2=\"100\"/><text x=\"141.5\" y=\"52\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">70 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform plank, 30 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"141.5\" y1=\"156\" x2=\"141.5\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"141.5\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"141.5,163 135.1,165.9 135.1,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"90.8\" y=\"158\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"281.7\" y1=\"182\" x2=\"281.7\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"281.7\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"281.7,189 275.3,191.9 275.3,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160.8\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5 m</text><line x1=\"40\" y1=\"208\" x2=\"40\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"208\" x2=\"330\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"215\" x2=\"330\" y2=\"215\" stroke-width=\"1\"/><polygon points=\"330,215 323.6,217.9 323.6,212.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,215 46.4,212.1 46.4,217.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"210\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6 m</text></svg>", "alt": "A level 6 m plank AB on supports at A and at C, 5 m from A. A 70 kg painter stands x metres from A.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"16.2 8.8 337.6 219.2\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:405px\"><polygon points=\"40,100 330,100 330,109 40,109\"/><text x=\"28\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">A</tspan></text><text x=\"342\" y=\"110\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">B</tspan></text><polygon points=\"40,109 30,127 50,127\"/><polygon points=\"281.7,109 271.7,127 291.7,127\"/><text x=\"281.7\" y=\"143\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">C</tspan></text><circle cx=\"141.5\" cy=\"64\" r=\"5\"/><line x1=\"141.5\" y1=\"69\" x2=\"141.5\" y2=\"87\"/><line x1=\"133.5\" y1=\"76\" x2=\"149.5\" y2=\"76\"/><line x1=\"141.5\" y1=\"87\" x2=\"135.5\" y2=\"100\"/><line x1=\"141.5\" y1=\"87\" x2=\"147.5\" y2=\"100\"/><text x=\"141.5\" y=\"52\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">70 kg</text><text x=\"185\" y=\"28\" font-size=\"14\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">uniform plank, 30 kg</text><line x1=\"40\" y1=\"156\" x2=\"40\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"141.5\" y1=\"156\" x2=\"141.5\" y2=\"168\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"163\" x2=\"141.5\" y2=\"163\" stroke-width=\"1\"/><polygon points=\"141.5,163 135.1,165.9 135.1,160.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,163 46.4,160.1 46.4,165.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"90.8\" y=\"158\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\"><tspan font-style=\"italic\">x</tspan> m</text><line x1=\"40\" y1=\"182\" x2=\"40\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"281.7\" y1=\"182\" x2=\"281.7\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"189\" x2=\"281.7\" y2=\"189\" stroke-width=\"1\"/><polygon points=\"281.7,189 275.3,191.9 275.3,186.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,189 46.4,186.1 46.4,191.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160.8\" y=\"184\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">5 m</text><line x1=\"40\" y1=\"208\" x2=\"40\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"330\" y1=\"208\" x2=\"330\" y2=\"220\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"40\" y1=\"215\" x2=\"330\" y2=\"215\" stroke-width=\"1\"/><polygon points=\"330,215 323.6,217.9 323.6,212.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"40,215 46.4,212.1 46.4,217.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"185\" y=\"210\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">6 m</text></svg>",
+            "alt": "A level 6 m plank AB on supports at A and at C, 5 m from A. A 70 kg painter stands x metres from A.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "Equal forces means each support carries half of the total weight.",
             "Take moments about $A$, so the force at $A$ doesn't appear.",
@@ -3715,7 +3760,11 @@
           "id": "math-ocrb-n26-58",
           "marks": 8,
           "prompt": "A uniform ladder of length 5 m and mass 20 kg rests with its top against a smooth vertical wall and its foot on rough horizontal ground, 3 m from the wall. Take $g = 9.8$ m s⁻².\n(a) Find the force that the wall exerts on the ladder. (4)\n(b) Find the smallest possible value of the coefficient of friction between the ladder and the ground. (3)\n(c) Explain how the answer to part (b) would be affected if a person stood near the top of the ladder. (1)",
-          "diagram": {"svg": "<svg viewBox=\"27 34.1 272.8 264.9\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:327px\"><line x1=\"35\" y1=\"230\" x2=\"200.1\" y2=\"230\"/><line x1=\"41\" y1=\"230\" x2=\"35\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"53\" y1=\"230\" x2=\"47\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"65\" y1=\"230\" x2=\"59\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"77\" y1=\"230\" x2=\"71\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"89\" y1=\"230\" x2=\"83\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"101\" y1=\"230\" x2=\"95\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"113\" y1=\"230\" x2=\"107\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"125\" y1=\"230\" x2=\"119\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"137\" y1=\"230\" x2=\"131\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"149\" y1=\"230\" x2=\"143\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"161\" y1=\"230\" x2=\"155\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"173\" y1=\"230\" x2=\"167\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"185\" y1=\"230\" x2=\"179\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"197\" y1=\"230\" x2=\"191\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"230\" x2=\"200.1\" y2=\"42.1\"/><line x1=\"200.1\" y1=\"224\" x2=\"207.1\" y2=\"230\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"212\" x2=\"207.1\" y2=\"218\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"200\" x2=\"207.1\" y2=\"206\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"188\" x2=\"207.1\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"176\" x2=\"207.1\" y2=\"182\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"164\" x2=\"207.1\" y2=\"170\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"152\" x2=\"207.1\" y2=\"158\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"140\" x2=\"207.1\" y2=\"146\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"128\" x2=\"207.1\" y2=\"134\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"116\" x2=\"207.1\" y2=\"122\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"104\" x2=\"207.1\" y2=\"110\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"92\" x2=\"207.1\" y2=\"98\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"80\" x2=\"207.1\" y2=\"86\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"68\" x2=\"207.1\" y2=\"74\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"56\" x2=\"207.1\" y2=\"62\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"44\" x2=\"207.1\" y2=\"50\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"230\" x2=\"200.1\" y2=\"70.1\" stroke-width=\"4\"/><line x1=\"60.8\" y1=\"215.6\" x2=\"180.9\" y2=\"55.7\" stroke-width=\"1\"/><polygon points=\"180.9,55.7 179.3,62.5 174.8,59.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60.8,215.6 62.4,208.8 66.9,212.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"112.8\" y=\"129.6\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5 m</text><line x1=\"80\" y1=\"252\" x2=\"200.1\" y2=\"252\" stroke-width=\"1\"/><polygon points=\"200.1,252 193.7,254.9 193.7,249.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"80,252 86.4,249.1 86.4,254.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"140\" y=\"269\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3 m</text><text x=\"214.1\" y=\"160\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">smooth wall</text><text x=\"38\" y=\"288\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">rough ground</text><text x=\"214.1\" y=\"136\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">ladder 20 kg</text></svg>", "alt": "A 5 m ladder leaning on a smooth wall, with its foot on rough ground 3 m from the wall.", "caption": "Not to scale"},
+          "diagram": {
+            "svg": "<svg viewBox=\"27 34.1 272.8 264.9\" xmlns=\"http://www.w3.org/2000/svg\" data-kit=\"mechanics\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" style=\"width:100%;max-width:327px\"><line x1=\"35\" y1=\"230\" x2=\"200.1\" y2=\"230\"/><line x1=\"41\" y1=\"230\" x2=\"35\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"53\" y1=\"230\" x2=\"47\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"65\" y1=\"230\" x2=\"59\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"77\" y1=\"230\" x2=\"71\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"89\" y1=\"230\" x2=\"83\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"101\" y1=\"230\" x2=\"95\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"113\" y1=\"230\" x2=\"107\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"125\" y1=\"230\" x2=\"119\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"137\" y1=\"230\" x2=\"131\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"149\" y1=\"230\" x2=\"143\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"161\" y1=\"230\" x2=\"155\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"173\" y1=\"230\" x2=\"167\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"185\" y1=\"230\" x2=\"179\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"197\" y1=\"230\" x2=\"191\" y2=\"237\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"230\" x2=\"200.1\" y2=\"42.1\"/><line x1=\"200.1\" y1=\"224\" x2=\"207.1\" y2=\"230\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"212\" x2=\"207.1\" y2=\"218\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"200\" x2=\"207.1\" y2=\"206\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"188\" x2=\"207.1\" y2=\"194\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"176\" x2=\"207.1\" y2=\"182\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"164\" x2=\"207.1\" y2=\"170\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"152\" x2=\"207.1\" y2=\"158\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"140\" x2=\"207.1\" y2=\"146\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"128\" x2=\"207.1\" y2=\"134\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"116\" x2=\"207.1\" y2=\"122\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"104\" x2=\"207.1\" y2=\"110\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"92\" x2=\"207.1\" y2=\"98\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"80\" x2=\"207.1\" y2=\"86\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"68\" x2=\"207.1\" y2=\"74\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"56\" x2=\"207.1\" y2=\"62\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"200.1\" y1=\"44\" x2=\"207.1\" y2=\"50\" stroke-width=\"1\" stroke-opacity=\"0.6\"/><line x1=\"80\" y1=\"230\" x2=\"200.1\" y2=\"70.1\" stroke-width=\"4\"/><line x1=\"60.8\" y1=\"215.6\" x2=\"180.9\" y2=\"55.7\" stroke-width=\"1\"/><polygon points=\"180.9,55.7 179.3,62.5 174.8,59.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"60.8,215.6 62.4,208.8 66.9,212.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"112.8\" y=\"129.6\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"end\">5 m</text><line x1=\"80\" y1=\"252\" x2=\"200.1\" y2=\"252\" stroke-width=\"1\"/><polygon points=\"200.1,252 193.7,254.9 193.7,249.1\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"80,252 86.4,249.1 86.4,254.9\" fill=\"currentColor\" stroke=\"none\"/><text x=\"140\" y=\"269\" font-size=\"13\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">3 m</text><text x=\"214.1\" y=\"160\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">smooth wall</text><text x=\"38\" y=\"288\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">rough ground</text><text x=\"214.1\" y=\"136\" font-size=\"12\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"start\">ladder 20 kg</text></svg>",
+            "alt": "A 5 m ladder leaning on a smooth wall, with its foot on rough ground 3 m from the wall.",
+            "caption": "Not to scale"
+          },
           "hints": [
             "The ladder, wall and ground make a 3-4-5 triangle.",
             "Take moments about the foot, so friction and the ground's normal reaction don't appear.",
@@ -3752,7 +3801,6 @@
           "year": "",
           "paper": "",
           "subtopic": "Mathematical comprehension and modelling",
-          "inspiredBy": "OCR B (MEI) A-Level Maths practice · cooling model half life",
           "parts": [
             {
               "label": "A",
@@ -3782,8 +3830,8 @@
             "A curve $y = f(x)$ must be single-valued (each $x$ gives only one $y$)."
           ],
           "solution": "(a) $\\frac{\\pi^2 A^2}{1200^2} = 0.15 \\implies A = \\frac{1200\\sqrt{0.15}}{\\pi}$. [M1 M1]\n$A \\approx 148\\text{ m}$ (3 s.f.). [A1]\n(b) A function $y = f(x)$ assigns only one $y$-value to each $x$, so it cannot represent a river that bends back over itself. [B1 B1]\nMoreover, the small-amplitude approximation loses accuracy when $A/D$ is no longer small. [B1]",
-          "year": "2023",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Comprehension: modelling sinuosity",
           "partial": true,
           "parts": [
@@ -3804,8 +3852,8 @@
             "Check the two nearest integers around $\\sqrt{22.5} \\approx 4.74$."
           ],
           "solution": "(a) $C'(n) = 400 - \\frac{9000}{n^2} = 0 \\implies n^2 = 22.5 \\implies n \\approx 4.743$. [M1 A1]\n$C''(n) = \\frac{18000}{n^3} > 0$ for $n > 0$, confirming a minimum. [M1 A1]\n(b) $C(4) = 1600 + 2250 = £3850$; $C(5) = 2000 + 1800 = £3800$. [M1]\nOptimal integer is $n = 5$ stores with minimum cost $£3800$. [A1]",
-          "year": "2022",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Comprehension: discrete optimisation",
           "partial": true,
           "parts": [
@@ -3837,8 +3885,8 @@
             "Separate variables and write $\\frac{1}{P(1-P)} = \\frac{1}{P} + \\frac{1}{1-P}$."
           ],
           "solution": "(a) $\\frac{\\mathrm{d}}{\\mathrm{d}P}[kP(1 - P)] = k(1 - 2P) = 0 \\implies P = 0.5$ (and second derivative $-2k < 0$). [M1 A1]\n(b) $\\int \\frac{1}{P(1 - P)}\\,\\mathrm{d}P = \\int k\\,\\mathrm{d}t$. [M1]\n$\\frac{1}{P(1 - P)} = \\frac{1}{P} + \\frac{1}{1 - P}$. [M1]\nIntegrating gives $\\ln P - \\ln(1 - P) = kt + c \\implies \\ln\\!\\left(\\frac{P}{1 - P}\\right) = kt + c$. [M1 A1]",
-          "year": "2021",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Comprehension: logistic differential equation"
         },
         {
@@ -3850,8 +3898,8 @@
             "Compute $\\frac{(1.5)^{12} - 128}{128} \\times 100\\%$."
           ],
           "solution": "(a) $\\left(\\frac{3}{2}\\right)^m = 2^n \\implies 3^m = 2^{m + n}$. [M1]\nFor positive integers $m, n$, $3^m$ is odd while $2^{m+n}$ is even (or by unique prime factorisation), which is impossible. [M1 A1]\n(b) $(1.5)^{12} \\approx 129.746$, $2^7 = 128$. Percentage difference $= \\frac{129.746 - 128}{128} \\times 100\\% \\approx 1.36\\%$. [M1 A1]",
-          "year": "2020",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Comprehension: musical tuning and number proof",
           "partial": true,
           "parts": [
@@ -3872,8 +3920,8 @@
             "Evaluate $W_{\\text{summer}} / W_{\\text{winter}}$ directly."
           ],
           "solution": "(a) Maximum when $\\alpha + \\beta = 90^\\circ \\implies \\beta = 90^\\circ - 38^\\circ = 52^\\circ$. [M1 A1]\n(b) Summer: $W_s = W_0\\sin(62^\\circ + 35^\\circ) = W_0\\sin 97^\\circ$; Winter: $W_w = W_0\\sin(15^\\circ + 35^\\circ) = W_0\\sin 50^\\circ$. [M1 A1]\nRatio $= \\frac{\\sin 97^\\circ}{\\sin 50^\\circ} \\approx \\frac{0.9925}{0.7660} \\approx 1.30$. [A1]",
-          "year": "2024",
-          "paper": "OCR MEI H640/03",
+          "year": "",
+          "paper": "",
           "subtopic": "Comprehension: solar panel trigonometry",
           "partial": true,
           "parts": [
