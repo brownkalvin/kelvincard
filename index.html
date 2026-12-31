@@ -6402,8 +6402,8 @@ function inkQuestionHtml(q, tableMode, extra = ""){
     + (figure ? inkAreaHtml("figure", figure) : "")
     + inkToolbarHtml(extra);
 }
-const hasWorking = typeof working!=="undefined";       // the phone app leaves working.js out
-const hasReading = typeof readAloud!=="undefined";      // the phone app leaves it out for now
+const hasWorking = typeof working!=="undefined";       // false only if working.js didn't load
+const hasReading = typeof readAloud!=="undefined";      // false only if read-aloud.js didn't load
 function readButtons(q){
   const t = parseTable(q.table);
   return readAloud.buttons(q, t ? t.rows.map(row=>row.map(cell=>cell.blank ? null : cell.text)) : null, !!figureHtml(q));
