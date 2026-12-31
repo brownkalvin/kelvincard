@@ -908,7 +908,7 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 /* Roadmap */
 .road-own{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;padding:20px 22px;margin-bottom:26px;border:2px solid var(--accent);border-radius:18px;background:var(--panel);}
 .road-own>div{flex:1 1 300px;} .road-own h2{margin:0 0 4px;font-size:1.3rem;} .road-own p,.road-rec>p{margin:0;color:var(--sub);} .road-own .btn-primary{width:auto;padding-inline:24px;}
-.road-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;}
+.road-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;} .road-presets + .shelf-name{margin-top:28px;}
 .road-preset{display:flex;padding:0;border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel);color:var(--ink);text-align:left;}
 .road-preset:hover:not(:disabled){border-color:var(--c);background:var(--tint);} .road-preset:disabled{opacity:.6;cursor:default;}
 .road-weeks{flex:0 0 82px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--c);color:#fff;font-size:.84rem;font-weight:600;} .road-weeks b{font-size:2.1rem;line-height:1;} .road-weeks.road-grade small{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;opacity:.92;margin-bottom:2px;} .road-weeks.road-grade b{font-size:1.75rem;}
@@ -2856,7 +2856,7 @@ const LESSON_LIST = [
   { id:"al-units", title:"Quantities, units and models", group:"Mechanics", mins:3, on:/^alevel-maths-aqa/, topics:["Quantities and units in mechanics"] },
   { id:"al-modelling", title:"Comprehension and modelling", group:"Pure", mins:3, on:/^alevel-maths-ocr-b-mei/, topics:["Mathematical comprehension and modelling"] },
   { id:"gx-number-sets", title:"Number types and sets", group:"Extended: Number", mins:3, on:/^gcse-maths-extended/, topics:["Number types and sets"] },
-  { id:"gx-indices", title:"Negative and fractional indices", group:"Extended: Algebra", mins:2, on:/^gcse-maths-extended/, topics:["Indices"] },
+  { id:"gx-indices", title:"Negative and fractional indices", group:"Extended: Algebra", mins:3, on:/^gcse-maths-extended/, topics:["Indices"] },
   { id:"gx-differentiation", title:"Differentiation", group:"Extended: Algebra", mins:3, on:/^gcse-maths-extended/, topics:["Differentiation"] },
   { id:"gx-line-segments", title:"Gradient, midpoint and length", group:"Extended: Geometry", mins:2, on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
   { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
@@ -5460,6 +5460,7 @@ function recommendTopics(target, focus = "balanced"){
   else if(focus==="stretch") Object.values(lanes).forEach(l=>l.sort((a, b)=>b.hardCnt-a.hardCnt));
   const untried = [];
   while(Object.values(lanes).some(l=>l.length)) Object.values(lanes).forEach(l=>{ if(l.length) untried.push(l.shift()); });
+  const mixed = t=>/^Challenge problems/.test(t.name) ? 1 : 0; untried.sort((a, b)=>mixed(a)-mixed(b));      // hard mixed questions wait until the topics have been met
   return [...all.filter(t=>t.kind==="weak").sort(byPct), ...untried, ...all.filter(t=>t.kind==="secure").sort(byPct)];
 }
 function roadSlots(d){
@@ -5682,7 +5683,7 @@ function roadPlanHtml(r){
   const map = list=>{ const a = list[0][1], z = list[list.length-1][1], join = i=>(across(i)+across(i+1))/2;       // where the road enters and leaves this week
     return `<div class="road-map" data-world="${list[0][0].week}" data-from="${a ? join(a-1) : ""}" data-to="${z<total-1 ? join(z) : ""}"><canvas aria-hidden="true"></canvas><ol>${list.map(([s, i])=>row(s, i)).join("")}</ol></div>`; };
   return `<section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c}">
-      <div class="hero-text"><p>${esc(r.name)}, aiming for grade ${esc(r.target)}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
+      <div class="hero-text"><p>${esc(r.name)}${/^Aim for /.test(r.name) ? "" : `, aiming for grade ${esc(r.target)}`}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
         <div class="road-bar" role="img" aria-label="${done} of ${r.sessions.length} sessions done"><i style="width:${100*done/r.sessions.length}%"></i></div><p>${done} of ${plural(r.sessions.length, "session")} done</p></div>
       <div class="hero-actions">${next<0 ? "" : `<button class="hero-main" data-road-go="${next}">Start${r.sessions[next].ready ? "" : `, ${r.minutes} minutes`}</button>`}<button id="roadNewBtn">New roadmap</button></div></section>
     ${book ? examNoteHtml(book) : ""}
