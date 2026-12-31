@@ -908,10 +908,10 @@ body.has-tabbar .toast{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
 /* Roadmap */
 .road-own{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;padding:20px 22px;margin-bottom:26px;border:2px solid var(--accent);border-radius:18px;background:var(--panel);}
 .road-own>div{flex:1 1 300px;} .road-own h2{margin:0 0 4px;font-size:1.3rem;} .road-own p,.road-rec>p{margin:0;color:var(--sub);} .road-own .btn-primary{width:auto;padding-inline:24px;}
-.road-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;}
+.road-presets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:12px;} .road-presets + .shelf-name{margin-top:28px;}
 .road-preset{display:flex;padding:0;border:1.5px solid var(--edge);border-radius:16px;overflow:hidden;background:var(--panel);color:var(--ink);text-align:left;}
 .road-preset:hover:not(:disabled){border-color:var(--c);background:var(--tint);} .road-preset:disabled{opacity:.6;cursor:default;}
-.road-weeks{flex:0 0 82px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--c);color:#fff;font-size:.84rem;font-weight:600;} .road-weeks b{font-size:2.1rem;line-height:1;}
+.road-weeks{flex:0 0 82px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--c);color:#fff;font-size:.84rem;font-weight:600;} .road-weeks b{font-size:2.1rem;line-height:1;} .road-weeks.road-grade small{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;opacity:.92;margin-bottom:2px;} .road-weeks.road-grade b{font-size:1.75rem;}
 .road-preset-text{display:flex;flex-direction:column;gap:3px;padding:14px 15px;font-size:.88rem;line-height:1.4;} .road-preset-text strong{font-size:1.04rem;} .road-preset-text small{color:var(--ct);font-weight:600;font-size:.82rem;margin-top:3px;}
 .road-q{max-width:640px;margin-inline:auto;padding:22px 24px;} .road-q h2,.road-rec h2{font-size:1.4rem;margin:0 0 8px;}
 .road-q .seg{display:flex;} .road-q .seg button{flex:1;min-height:46px;padding:8px 4px;font-size:1rem;}
@@ -2856,7 +2856,7 @@ const LESSON_LIST = [
   { id:"al-units", title:"Quantities, units and models", group:"Mechanics", mins:3, on:/^alevel-maths-aqa/, topics:["Quantities and units in mechanics"] },
   { id:"al-modelling", title:"Comprehension and modelling", group:"Pure", mins:3, on:/^alevel-maths-ocr-b-mei/, topics:["Mathematical comprehension and modelling"] },
   { id:"gx-number-sets", title:"Number types and sets", group:"Extended: Number", mins:3, on:/^gcse-maths-extended/, topics:["Number types and sets"] },
-  { id:"gx-indices", title:"Negative and fractional indices", group:"Extended: Algebra", mins:2, on:/^gcse-maths-extended/, topics:["Indices"] },
+  { id:"gx-indices", title:"Negative and fractional indices", group:"Extended: Algebra", mins:3, on:/^gcse-maths-extended/, topics:["Indices"] },
   { id:"gx-differentiation", title:"Differentiation", group:"Extended: Algebra", mins:3, on:/^gcse-maths-extended/, topics:["Differentiation"] },
   { id:"gx-line-segments", title:"Gradient, midpoint and length", group:"Extended: Geometry", mins:2, on:/^gcse-maths-extended/, topics:["Gradient, midpoint and length"] },
   { id:"gx-parallel-perpendicular", title:"Parallel and perpendicular lines", group:"Extended: Geometry", mins:3, on:/^gcse-maths-extended/, topics:["Parallel and perpendicular lines"] },
@@ -5393,6 +5393,44 @@ const ROAD_PRESETS = [
   { id:"top", name:"Aim for the top", text:"More time on the hardest questions, set for the highest grade.", weeks:8, perWeek:4, minutes:60, perSession:3, top:true },
   { id:"full", name:"Whole course", text:"Twelve weeks through every topic, then back over them with harder questions.", weeks:12, perWeek:4, minutes:45, perSession:3 }
 ];
+const GRADE_ROADMAPS = {
+  "gcse-foundation": [
+    { id:"grade-3", target:"3", badge:"3", unit:"Grade", name:"Aim for Grade 3", weeks:4, perWeek:3, minutes:30, perSession:2, focus:"core", targetPapers:["grade-3"], text:"Secure the core Foundation marks across Number, Ratio, Algebra and Geometry, finishing with a Grade 3 target paper." },
+    { id:"grade-4", target:"4", badge:"4", unit:"Grade", name:"Aim for Grade 4", weeks:6, perWeek:3, minutes:45, perSession:2, focus:"balanced", targetPapers:["grade-3","grade-4"], text:"Build a reliable GCSE pass across every core topic, with regular recaps and Grade 3 & 4 target papers." },
+    { id:"grade-5", target:"5", badge:"5", unit:"Grade", name:"Aim for Grade 5", weeks:8, perWeek:4, minutes:45, perSession:2, focus:"stretch", targetPapers:["grade-4","grade-5"], text:"Master the full Foundation course and crossover questions, finishing with Grade 4 & 5 target papers." }
+  ],
+  "gcse-higher": [
+    { id:"grade-5", target:"5", badge:"5", unit:"Grade", name:"Aim for Grade 5", weeks:5, perWeek:3, minutes:35, perSession:2, focus:"core", targetPapers:["grade-5"], text:"Lock in every accessible Higher mark with steady sessions and a Grade 5 target paper." },
+    { id:"grade-7", target:"7", badge:"7", unit:"Grade", name:"Aim for Grade 7", weeks:8, perWeek:4, minutes:45, perSession:2, focus:"balanced", targetPapers:["grade-5","grade-7"], text:"Cover the full Higher spec with harder problem-solving passes and Grade 5 & 7 target papers." },
+    { id:"grade-9", target:"9", badge:"9", unit:"Grade", name:"Aim for Grade 9", weeks:10, perWeek:4, minutes:60, perSession:3, focus:"stretch", targetPapers:["grade-7","grade-9"], text:"Train on multi-step Grade 8–9 questions across the full spec, with Grade 7 & 9 target papers." }
+  ],
+  "alevel": [
+    { id:"grade-c", target:"C", badge:"C", unit:"Grade", name:"Aim for Grade C", weeks:5, perWeek:3, minutes:40, perSession:2, focus:"core", targetPapers:["grade-c"], text:"Nail the core A-Level methods and routine exam marks, finishing with a Grade C target paper." },
+    { id:"grade-a", target:"A", badge:"A", unit:"Grade", name:"Aim for Grade A", weeks:8, perWeek:4, minutes:50, perSession:2, focus:"balanced", targetPapers:["grade-c","grade-a"], text:"Full course coverage with harder multi-step exam practice and Grade C & A target papers." },
+    { id:"grade-a-star", target:"A*", badge:"A*", unit:"Grade", name:"Aim for Grade A*", weeks:10, perWeek:4, minutes:60, perSession:3, focus:"stretch", targetPapers:["grade-a","grade-a-star"], text:"Push for the top grade with synoptic hard-question passes and Grade A & A* target papers." }
+  ],
+  "admissions": [
+    { id:"score-6", target:"6.0", badge:"6–7", unit:"Score", name:"Aim for 6.0–7.0", weeks:5, perWeek:4, minutes:45, perSession:2, focus:"balanced", targetPapers:["grade-6","grade-7"], text:"Build speed and accuracy on core admissions topics with a timed exam-standard drill." },
+    { id:"score-75", target:"8.0", badge:"7.5+", unit:"Score", name:"Aim for 7.5+", weeks:8, perWeek:5, minutes:60, perSession:3, focus:"stretch", targetPapers:["grade-6","grade-7","grade-75","grade-75-stem"], text:"Top-decile problem solving across every paper section, capped with stretch drills." }
+  ],
+  "comp": [
+    { id:"bronze", target:"Bronze", badge:"Brz", unit:"Award", name:"Aim for Bronze", weeks:3, perWeek:3, minutes:30, perSession:2, focus:"core", targetPapers:[], text:"Focus on accessible early-paper questions to lock in your first certificate." },
+    { id:"silver", target:"Silver", badge:"Slv", unit:"Award", name:"Aim for Silver", weeks:5, perWeek:4, minutes:45, perSession:2, focus:"balanced", targetPapers:[], text:"Sharpen mid-paper problem solving and reasoning across every topic." },
+    { id:"gold", target:"Gold", badge:"Gld", unit:"Award", name:"Aim for Gold", weeks:8, perWeek:4, minutes:60, perSession:3, focus:"stretch", targetPapers:[], text:"Full stretch preparation targeting the toughest competition problems." }
+  ]
+};
+function gradeRoadmaps(sid = currentSubject()){
+  const scale = subjectInfo(sid).grades || "alevel";
+  const base = scale==="alevel-biology" ? GRADE_ROADMAPS.alevel : scale.startsWith("comp-") ? GRADE_ROADMAPS.comp : GRADE_ROADMAPS[scale] || GRADE_ROADMAPS.alevel;
+  const grades = GRADE_SCALES[scale] || GRADE_BOUNDARIES;
+  return base.map(g=>{
+    const tgt = scale==="comp-bmo" ? (g.id==="bronze" ? "Merit" : g.id==="silver" ? "Dist." : "Gold") : (sid==="admissions-esat" && g.id==="score-6" ? "7.0" : g.target);
+    const name = scale==="comp-bmo" ? `Aim for ${tgt==="Dist." ? "Distinction" : tgt}` : (sid==="admissions-esat" && g.id==="score-6" ? "Aim for 7.0" : g.name);
+    const badge = scale==="comp-bmo" ? (g.id==="bronze" ? "Mrt" : g.id==="silver" ? "Dst" : "Gld") : (sid==="admissions-esat" && g.id==="score-6" ? "7.0" : g.badge);
+    const match = grades.find(x=>x.grade===tgt) || grades[0];
+    return { ...g, target:tgt, name, badge, color:match.color };
+  });
+}
 let road = null;          // the survey being filled in: { subject, step, weeks, perWeek, minutes, target, topics }
 
 function loadRoadmaps(){ return loadJSON(ROADMAP_KEY, {}) || {}; }
@@ -5407,18 +5445,22 @@ function targetGrades(){ return (GRADE_SCALES[subjectInfo().grades] || GRADE_BOU
 function plural(n, word){ return `${n} ${word}${n===1?"":"s"}`; }
 
 // Every topic, most useful first: below the target grade (weakest first), then untried (taking areas in turn), then secure.
-function recommendTopics(target){
+function recommendTopics(target, focus = "balanced"){
   const goal = targetGrades().find(g=>g.grade===target) || targetGrades()[0], stats = statsForRange(null);
   const all = getAllTopics().filter(t=>t.questions.length).map(t=>{
     const s = stats[topicKey(t.subject, t.topic)], pct = pctFor(s), area = areaOf(t);
-    if(pct===null) return { name:t.topic, area, kind:"untried", why:"Not tried yet" };
+    const easyCnt = t.questions.filter(q=>(q.marks||1)<=3).length, hardCnt = t.questions.filter(q=>(q.marks||1)>=5).length;
+    if(pct===null) return { name:t.topic, area, kind:"untried", why:"Not tried yet", easyCnt, hardCnt };
     const from = `${pct}% from ${plural(s.seen, "question")}`;
-    return pct<goal.min ? { name:t.topic, area, pct, kind:"weak", why:`${from}, below ${goal.grade}` } : { name:t.topic, area, pct, kind:"secure", why:`${from}, on target` };
+    return pct<goal.min ? { name:t.topic, area, pct, kind:"weak", why:`${from}, below ${goal.grade}`, easyCnt, hardCnt } : { name:t.topic, area, pct, kind:"secure", why:`${from}, on target`, easyCnt, hardCnt };
   });
   const byPct = (a, b)=>a.pct-b.pct, lanes = {};
   all.filter(t=>t.kind==="untried").forEach(t=>{ (lanes[t.area] = lanes[t.area] || []).push(t); });
+  if(focus==="core") Object.values(lanes).forEach(l=>l.sort((a, b)=>b.easyCnt-a.easyCnt));
+  else if(focus==="stretch") Object.values(lanes).forEach(l=>l.sort((a, b)=>b.hardCnt-a.hardCnt));
   const untried = [];
   while(Object.values(lanes).some(l=>l.length)) Object.values(lanes).forEach(l=>{ if(l.length) untried.push(l.shift()); });
+  const mixed = t=>/^Challenge problems/.test(t.name) ? 1 : 0; untried.sort((a, b)=>mixed(a)-mixed(b));      // hard mixed questions wait until the topics have been met
   return [...all.filter(t=>t.kind==="weak").sort(byPct), ...untried, ...all.filter(t=>t.kind==="secure").sort(byPct)];
 }
 function roadSlots(d){
@@ -5426,31 +5468,41 @@ function roadSlots(d){
   return { total, papers, recaps, learn:total-papers-recaps };
 }
 function suggestedTopics(d, perSession = 2){
-  return recommendTopics(d.target).filter(t=>t.kind!=="secure").slice(0, roadSlots(d).learn*perSession).map(t=>t.name);
+  return recommendTopics(d.target, d.focus).filter(t=>t.kind!=="secure").slice(0, roadSlots(d).learn*perSession).map(t=>t.name);
 }
 // Which question sizes suit this go at a topic, for this target grade.
-function roadLevels(target, pass, passes){
+function roadLevels(target, pass, passes, focus){
+  if(focus==="core") return ["easy","medium"];
+  if(focus==="stretch") return pass>0 ? ["hard"] : ["medium","hard"];
   const grades = targetGrades(), rank = Math.max(0, grades.findIndex(g=>g.grade===target))/Math.max(1, grades.length-1);   // 0 is the top grade
   if(rank>.7) return ["easy","medium"];
   if(pass>0) return ["medium","hard"];
   return passes===1 && rank<=.35 ? ["easy","medium","hard"] : ["easy","medium"];
 }
 function planRoadmap(d){
-  const slots = roadSlots(d), order = recommendTopics(d.target).map(t=>t.name).filter(n=>d.topics.includes(n));
+  const slots = roadSlots(d), order = recommendTopics(d.target, d.focus).map(t=>t.name).filter(n=>d.topics.includes(n));
   const used = order.slice(0, slots.learn*3), learn = [];
   if(used.length>=slots.learn){            // share the topics out evenly, 1 to 3 in a session
     for(let i=0, at=0; i<slots.learn; i++){ const size = Math.ceil((used.length-at)/(slots.learn-i)); learn.push({ kind:"learn", pass:0, topics:used.slice(at, at+size) }); at += size; }
   } else for(let i=0; i<slots.learn; i++) learn.push({ kind:"learn", pass:Math.floor(i/used.length), topics:[used[i%used.length]] });
   const passes = learn[learn.length-1].pass + 1;
-  learn.forEach(s=>{ s.levels = roadLevels(d.target, s.pass, passes); });
+  learn.forEach(s=>{ s.levels = roadLevels(d.target, s.pass, passes, d.focus); });
   const list = [], gap = learn.length/(slots.recaps+1);
   let made = 0, since = [];
   learn.forEach((s, i)=>{
     list.push(s); since.push(...s.topics);
-    if(made<slots.recaps && i+1>=Math.round(gap*(made+1))){ list.push({ kind:"recap", topics:[...new Set(since)].slice(-5), levels:roadLevels(d.target, 0, 1) }); since = []; made++; }
+    if(made<slots.recaps && i+1>=Math.round(gap*(made+1))){ list.push({ kind:"recap", topics:[...new Set(since)].slice(-5), levels:roadLevels(d.target, 0, 1, d.focus) }); since = []; made++; }
   });
+  const availPapers = readyPapers[currentSubject()]?.papers || [];
+  const targetReady = (d.targetPapers || []).map(k=>availPapers.find(p=>p.key===k)).filter(Boolean);
   for(let i=0; i<slots.papers; i++) list.splice(Math.round((list.length-i)*(.5+.5*(i+1)/slots.papers))+i, 0, { kind:"paper" });
-  list.forEach((s, i)=>{ if(s.kind==="paper") s.topics = [...new Set(list.slice(0, i).flatMap(x=>x.kind==="learn" ? x.topics : []))]; });
+  const paperIndices = list.map((s, i)=>s.kind==="paper" ? i : -1).filter(i=>i>=0);
+  if(targetReady.length && paperIndices.length){
+    // Put the capstone target paper on the final paper slot, and any earlier checkpoint target paper(s) before it.
+    const assigned = targetReady.slice(-paperIndices.length), offset = paperIndices.length - assigned.length;
+    assigned.forEach((p, idx)=>{ const s = list[paperIndices[offset + idx]]; s.ready = p.key; s.title = p.title; s.topics = []; });
+  }
+  list.forEach((s, i)=>{ if(s.kind==="paper" && !s.ready) s.topics = [...new Set(list.slice(0, i).flatMap(x=>x.kind==="learn" ? x.topics : []))]; });
   return { name:d.name || "My roadmap", weeks:d.weeks, perWeek:d.perWeek, minutes:d.minutes, target:d.target, topics:order, left:order.slice(used.length), start:dayStart(Date.now()),
     sessions:list.map((s, i)=>({ ...s, week:Math.floor(i/d.perWeek), done:false })) };
 }
@@ -5468,6 +5520,19 @@ function usePreset(id){
   if(!d.topics.length) d.topics = recommendTopics(d.target).slice(0, roadSlots(d).learn).map(t=>t.name);     // everything is already on target
   saveRoadmap(planRoadmap(d)); openRoad();
 }
+function useGradeRoadmap(id){
+  const g = gradeRoadmaps().find(x=>x.id===id); if(!g) return;
+  const d = { ...newRoadDraft(), ...g };
+  d.topics = suggestedTopics(d, g.perSession);
+  if(!d.topics.length) d.topics = recommendTopics(d.target, g.focus).slice(0, roadSlots(d).learn).map(t=>t.name);
+  saveRoadmap(planRoadmap(d)); openRoad();
+}
+function gradeRoadmapsHtml(){
+  const list = gradeRoadmaps(); if(!list.length) return "";
+  return `<h2 class="shelf-name">Target-grade roadmaps</h2><p class="sub course-intro">Tailored question difficulty, topic order and target-grade papers for the grade you want.</p>
+    <div class="road-presets">${list.map(g=>`<button class="road-preset hue" style="--c:${g.color}" data-grade-roadmap="${esc(g.id)}"><span class="road-weeks road-grade"><small>${esc(g.unit)}</small><b>${esc(g.badge)}</b></span>
+      <span class="road-preset-text"><strong>${esc(g.name)}</strong><span>${esc(g.text)}</span><small>${plural(g.weeks, "week")} · ${g.perWeek} sessions/week · ${g.minutes} min</small></span></button>`).join("")}</div>`;
+}
 
 function segHtml(label, attr, options, value){
   return `<div class="seg" role="group" aria-label="${esc(label)}">${options.map(([v, l])=>`<button type="button" ${attr}="${esc(v)}" class="${String(v)===String(value)?"on":""}" aria-pressed="${String(v)===String(value)}">${esc(l)}</button>`).join("")}</div>`;
@@ -5477,12 +5542,14 @@ function areaColours(){ const cats = [...new Set(getAllTopics().map(areaOf))], a
 function renderRoadmap(){
   if(!road || road.subject!==currentSubject()) openRoad();
   if(!getAllTopics().some(t=>t.questions.length)) return `${subjectHeadHtml()}<div class="card">There aren't any ${esc(subjectInfo().name)} questions yet.</div>`;
+  if(!readyPapers[currentSubject()]) loadReadyPapers(currentSubject());
   const saved = currentRoadmap();
   return subjectHeadHtml() + (road.step ? roadSurveyHtml() : saved ? roadPlanHtml(saved) : roadStartHtml());
 }
 function roadStartHtml(){
   const weak = recommendTopics(road.target).filter(t=>t.kind==="weak").length;
   return courseCardsHtml()+`<section class="road-own"><div><h2>Build your own roadmap</h2><p>Three quick questions: your time, your target grade and your topics. We'll suggest topics from your stats.</p></div><button class="btn-primary" id="roadStartBtn">Start the survey</button></section>
+    ${gradeRoadmapsHtml()}
     <h2 class="shelf-name">Ready-made roadmaps</h2>
     <div class="road-presets">${ROAD_PRESETS.map((p, i)=>{
       const off = p.weakOnly && !weak;
@@ -5616,7 +5683,7 @@ function roadPlanHtml(r){
   const map = list=>{ const a = list[0][1], z = list[list.length-1][1], join = i=>(across(i)+across(i+1))/2;       // where the road enters and leaves this week
     return `<div class="road-map" data-world="${list[0][0].week}" data-from="${a ? join(a-1) : ""}" data-to="${z<total-1 ? join(z) : ""}"><canvas aria-hidden="true"></canvas><ol>${list.map(([s, i])=>row(s, i)).join("")}</ol></div>`; };
   return `<section class="hero hue road-hero" style="--c:${subjectLook(currentSubject()).c}">
-      <div class="hero-text"><p>${esc(r.name)}, aiming for grade ${esc(r.target)}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
+      <div class="hero-text"><p>${esc(r.name)}${/^Aim for /.test(r.name) ? "" : `, aiming for grade ${esc(r.target)}`}</p><h2>${next<0 ? "Roadmap finished" : `Next: ${esc(title(r.sessions[next]))}`}</h2>
         <div class="road-bar" role="img" aria-label="${done} of ${r.sessions.length} sessions done"><i style="width:${100*done/r.sessions.length}%"></i></div><p>${done} of ${plural(r.sessions.length, "session")} done</p></div>
       <div class="hero-actions">${next<0 ? "" : `<button class="hero-main" data-road-go="${next}">Start${r.sessions[next].ready ? "" : `, ${r.minutes} minutes`}</button>`}<button id="roadNewBtn">New roadmap</button></div></section>
     ${book ? examNoteHtml(book) : ""}
@@ -5632,7 +5699,7 @@ function startRoadSession(i){
   const all = getAllTopics().filter(t=>t.questions.length), names = [...new Set(s.topics.flatMap(n=>all.filter(t=>t.topic===n || t.group===n).map(t=>t.topic)))];
   if(s.ready){       // one of the ready-made papers, opened straight away
     const sid = currentSubject(), p = readyPapers[sid]?.papers?.find(x=>x.key===s.ready);
-    if(!p){ if(readyPapers[sid] && readyPapers[sid].papers===undefined) delete readyPapers[sid]; loadReadyPapers(sid); state.roadTries = (state.roadTries||0)+1; if(state.roadTries<60 && state.screen==="roadLevel") setTimeout(()=>startRoadSession(i), 100); else { state.roadTries = 0; alert("Couldn't open the paper. Check your internet connection."); } return; }
+    if(!p){ if(readyPapers[sid] && readyPapers[sid].papers===undefined) delete readyPapers[sid]; loadReadyPapers(sid); state.roadTries = (state.roadTries||0)+1; if(state.roadTries<60 && ["roadmap","roadLevel"].includes(state.screen)) setTimeout(()=>startRoadSession(i), 100); else { state.roadTries = 0; alert("Couldn't open the paper. Check your internet connection."); } return; }
     state.roadTries = 0; paper.doc = { ...readyPaperDoc(sid, p), road:true }; paper.view = "paper"; state.screen = "paperView"; render(); window.scrollTo(0,0); return;
   }
   if(s.kind==="paper"){ openSubjectTab("paperSetup"); if(names.length) paper.topics = names; paper.marks = Math.max(20, r.minutes); render(); window.scrollTo(0,0); return; }
@@ -5672,7 +5739,7 @@ function attachRoadmap(){
   const finish = ()=>{ state.roadOpen = {}; render(); window.scrollTo(0,0);
     document.querySelectorAll(".road-week[open] .road-stop").forEach((el, i)=>animateIn(el, [{ opacity:0, transform:"translateY(14px)" }, { opacity:1, transform:"none" }], 340, undefined, { delay:i*60, fill:"backwards" })); };
   on("roadMakeBtn", ()=>{ saveRoadmap(planRoadmap(road)); openRoad(); finish(); });
-  each("data-road-preset", id=>{ usePreset(id); finish(); }); each("data-dated-course", id=>{ startCourse(id); openRoad(); finish(); });
+  each("data-road-preset", id=>{ usePreset(id); finish(); }); each("data-grade-roadmap", id=>{ useGradeRoadmap(id); finish(); }); each("data-dated-course", id=>{ startCourse(id); openRoad(); finish(); });
   each("data-road-go", i=>openRoadLevel(+i));
   on("roadNewBtn", ()=>{ const r = currentRoadmap(); if(r.sessions.some(s=>s.done && !r.sessions.every(x=>x.done)) && !confirm("Start a new roadmap? This one and its ticks will be removed. Your answers and stats are kept.")) return;
     saveRoadmap({ sessions:[] }); openRoad(); render(); window.scrollTo(0,0); });
@@ -6336,8 +6403,8 @@ function inkQuestionHtml(q, tableMode, extra = ""){
     + (figure ? inkAreaHtml("figure", figure) : "")
     + inkToolbarHtml(extra);
 }
-const hasWorking = typeof working!=="undefined";       // the phone app leaves working.js out
-const hasReading = typeof readAloud!=="undefined";      // the phone app leaves it out for now
+const hasWorking = typeof working!=="undefined";       // false only if working.js didn't load
+const hasReading = typeof readAloud!=="undefined";      // false only if read-aloud.js didn't load
 function readButtons(q){
   const t = parseTable(q.table);
   return readAloud.buttons(q, t ? t.rows.map(row=>row.map(cell=>cell.blank ? null : cell.text)) : null, !!figureHtml(q));
